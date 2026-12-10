@@ -8,12 +8,12 @@ One key frame drives both, so the thumbnail and the first seconds of the video s
      series' lettering (auto-fit, readable on a phone);
   3. hook (H = 2.5 s): reveal (white flash / iris-in for rubber-hose), slow push-in, title pop with overshoot, then the
      picture dissolves into the film's own first frame; audio = whoosh + hit + a slice of the series theme;
-  4. one x264 pass: hook + film, video capped so the file stays under MAX_MIB (replaces fitsize for long grainy films);
+  4. one x264 pass: hook + film, video capped so the file stays under MAX_MIB (380: the app delivery limit is 400 MiB);
   5. captions and chapters shifted by H; a light QA (format, duration, loudness, size, thumbnail) written to hook.json.
 Idempotent: a film that already has hook.json is skipped unless FORCE=1 (the hook is never stacked twice).
 
 usage: hook.py <dir with final.mp4, captions.en.srt, metadata.json, metadata.md> [--sp screenplay.json] [--text "A|B C"]
-       [--t SECONDS] [--style slug] [--music-dir toon/music] [--preset fast] [--max-mib 470] [--no-video]
+       [--t SECONDS] [--style slug] [--music-dir toon/music] [--preset fast] [--max-mib 380] [--no-video]
 """
 import argparse, ast, json, os, re, shutil, subprocess, sys, tempfile, math
 import numpy as np
@@ -325,7 +325,7 @@ def shift_meta(d, dt):
 def main():
     ap = argparse.ArgumentParser(); ap.add_argument("dir"); ap.add_argument("--sp"); ap.add_argument("--text"); ap.add_argument("--t", type=float)
     ap.add_argument("--style"); ap.add_argument("--music-dir", default=os.path.join(TOON, "music"))
-    ap.add_argument("--preset", default=os.environ.get("PRESET", "fast")); ap.add_argument("--max-mib", type=float, default=470)
+    ap.add_argument("--preset", default=os.environ.get("PRESET", "fast")); ap.add_argument("--max-mib", type=float, default=380)
     ap.add_argument("--no-video", action="store_true", help="thumbnail + preview frames only")
     a = ap.parse_args(); d = a.dir; mp4 = os.path.join(d, "final.mp4"); rep_p = os.path.join(d, "hook.json")
     if os.path.exists(rep_p) and os.environ.get("FORCE") != "1" and not a.no_video:
@@ -410,7 +410,7 @@ def main():
         v = json.loads(sh(["ffprobe", "-v", "error", "-select_streams", "v:0", "-show_entries", "stream=codec_name,width,height,pix_fmt,r_frame_rate",
                            "-of", "json", outp], text=True).stdout)["streams"][0]
         gates = {"format": v["codec_name"] == "h264" and v["width"] == W and v["height"] == H and v["pix_fmt"] == "yuv420p",
-                 "duration": abs(nd - total) < .25, "size_under_500MiB": size < 500 * 1048576,
+                 "duration": abs(nd - total) < .25, "size_under_400MiB": size < 400 * 1048576,
                  "loudness": abs(I + 14) <= 1.5 and P <= -.5, "thumbnail": os.path.getsize(thumb) < 2e6}
         rep.update(runtime_s=round(nd, 2), size_mib=round(size / 1048576, 1), video_kbps_cap=vk, loudness_I=I, peak=P, gates=gates,
                    qa="PASS" if all(gates.values()) else "FAIL")

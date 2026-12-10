@@ -74,7 +74,7 @@ TT=$(printf '%s' "$THUMB" | cut -f1); TX=$(printf '%s' "$THUMB" | cut -f2)
 log "thumbnail t=$TT"
 (cd "$LEMO" && node core/render/still.mjs "$WD/page" "$TT" --q "thumb=$TX" --prefix thumb_ --out "$WD/out/thumbs")
 ffmpeg -v error -y -i "$(ls "$WD"/out/thumbs/thumb_* | head -1)" -vf scale=1280:720:flags=lanczos -q:v 3 "$WD/out/thumbnail.jpg"
-# YouTube thumbnail + matching 2.5 s hook intro (one x264 pass, capped < 500 MiB); captions/chapters shift with it
+# YouTube thumbnail + matching 2.5 s hook intro (one x264 pass, capped < 400 MiB (app upload limit)); captions/chapters shift with it
 log "hook + youtube thumbnail"; $PY "$HERE/hook.py" "$WD/out" --sp "$SP" --music-dir "${TOON_MUSIC:-$TOON/music}" || { log "hook failed, size cap only"; sh "$HERE/fitsize.sh" "$WD/out/final.mp4"; }
 log "qa"; $PY "$HERE/post.py" qa "$ID" "$WD" "$WD/out/final.mp4" || true
 echo "{\"render_s\": $((T1 - T0)), \"workers\": $WORKERS, \"fps\": $FPS}" > "$WD/out/bench.json"
