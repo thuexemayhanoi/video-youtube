@@ -411,7 +411,9 @@ def main():
         outp = os.path.join(tmp, "final.mp4")
         fc = (f"[0:v]scale=out_color_matrix=bt709:out_range=tv,format=yuv420p,setsar=1,fps={FPS}[hv];[2:v]setsar=1,fps={FPS},format=yuv420p[fv];"
               "[hv][fv]concat=n=2:v=1:a=0[v];[1:a]aformat=sample_fmts=fltp:sample_rates=48000:channel_layouts=stereo[ha];"
-              "[2:a]aformat=sample_fmts=fltp:sample_rates=48000:channel_layouts=stereo[fa];[ha][fa]concat=n=2:v=0:a=1[a]")
+              "[2:a]aformat=sample_fmts=fltp:sample_rates=48000:channel_layouts=stereo[fa];[ha][fa]concat=n=2:v=0:a=1,"
+              # true-peak guard: the AAC re-encode can push a -14 LUFS mix over -1 dBTP; a 4x-oversampled limiter at -2 dBFS only touches those peaks
+              "aresample=192000,alimiter=limit=0.79:level=disabled:attack=0.5:release=40:asc=1,aresample=48000[a]")
         sh(["ffmpeg", "-v", "error", "-y", "-i", hv, "-i", ha, "-i", mp4, "-filter_complex", fc, "-map", "[v]", "-map", "[a]",
             "-c:v", "libx264", "-preset", a.preset, "-crf", "18", "-maxrate", f"{vk}k", "-bufsize", f"{2 * vk}k", "-profile:v", "high",
             "-pix_fmt", "yuv420p", "-color_range", "tv", "-colorspace", "bt709", "-color_primaries", "bt709", "-color_trc", "bt709",
