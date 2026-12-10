@@ -19,7 +19,7 @@ Rule: an episode is DONE only when final MP4 + thumbnail + SRT + metadata are on
 | MC-02 | midcentury-toon | DELIVERED v2 (hook+thumbnail) | QA PASS 12/12 | 11:05 | https://drive.google.com/drive/folders/1uaBKFlINQ2M-qopFFzZtCHvGZq8hQVeD | 2026-12-10 19:16Z |
 | MC-01 | midcentury-toon | DELIVERED v2 (hook+thumbnail) | QA PASS 12/12 | 11:30 | https://drive.google.com/drive/folders/1Qj89CHTzIJ5BpNdQAzLNpGk23lj4o98k | 2026-12-10 19:10Z |
 | MC-04 | midcentury-toon | DELIVERED v2 (hook+thumbnail) | QA PASS 12/12 | 12:52 | https://drive.google.com/drive/folders/1IGMogCGglPsQB7euy-IIBJ9o33uqg3_x | 2026-12-10 19:26Z |
-| MC-05 | midcentury-toon | QA_PASS · Drive (MP4 via app) | 11/11 | 13:24 | https://drive.google.com/drive/folders/1ik_E9ZcYE3AyE1IM9UpKM1-R-QyUggiD | 2026-12-10 11:55Z |
+| MC-05 | midcentury-toon | DELIVERED v2 (hook+thumbnail) | QA PASS 12/12 | 13:27 | https://drive.google.com/drive/folders/1ik_E9ZcYE3AyE1IM9UpKM1-R-QyUggiD | 2026-12-10 19:34Z |
 | AN-04 | cel-anime-80s | DELIVERED v2: hook 2.5s + YouTube thumbnail; MP4 370MiB via app | 11/11+hook | 12:18 | https://drive.google.com/drive/folders/1qdtf1KaQuz0MyTK5awYfgLmk4lOxdAWp | 2026-12-10 12:54Z |
 | RH-04 | rubber-hose | DELIVERED v2: hook 2.5s + YouTube thumbnail; MP4 369MiB via app | 11/11+hook | 11:26 | https://drive.google.com/drive/folders/15G8A8OTNpEnM6Ij3NGW4hT2yqUChXVJq | 2026-12-10 12:47Z |
 | AN-03 | cel-anime-80s | DELIVERED v2: hook 2.5s + YouTube thumbnail; MP4 369MiB via app | 11/11+hook | 11:09 | https://drive.google.com/drive/folders/1sBfe7MRRrLey8aued37i0hNEBYcgbDe6 | 2026-12-10 13:02Z |
