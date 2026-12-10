@@ -419,9 +419,18 @@ def main():
             "-pix_fmt", "yuv420p", "-color_range", "tv", "-colorspace", "bt709", "-color_primaries", "bt709", "-color_trc", "bt709",
             "-c:a", "aac", "-b:a", f"{ak}k", "-ar", "48000", "-movflags", "+faststart", outp])
         # QA before replacing anything
+        def meter(f):
+            r = subprocess.run(["ffmpeg", "-hide_banner", "-nostats", "-i", f, "-vn", "-af", "ebur128=peak=true", "-f", "null", "-"], capture_output=True, text=True)
+            return float(re.findall(r"I:\s+(-?[\d.]+) LUFS", r.stderr)[-1]), float(re.findall(r"Peak:\s+(-?[\d.]+) dBFS", r.stderr)[-1])
+        I, P = meter(outp)
+        for lim in (.63, .5):   # resampling + AAC can overshoot the limiter: re-encode the audio only (picture copied) until TP <= -1
+            if P <= -1: break
+            fx = os.path.join(tmp, "peak.mp4")
+            sh(["ffmpeg", "-v", "error", "-y", "-i", outp, "-map", "0", "-c:v", "copy", "-af",
+                f"aresample=192000,alimiter=limit={lim}:level=disabled:attack=0.5:release=40:asc=1,aresample=48000,alimiter=limit={lim + .1}:level=disabled",
+                "-c:a", "aac", "-b:a", f"{ak}k", "-ar", "48000", "-movflags", "+faststart", fx])
+            os.replace(fx, outp); I, P = meter(outp)
         nd = duration(outp); size = os.path.getsize(outp)
-        r = subprocess.run(["ffmpeg", "-hide_banner", "-nostats", "-i", outp, "-vn", "-af", "ebur128=peak=true", "-f", "null", "-"], capture_output=True, text=True)
-        I = float(re.findall(r"I:\s+(-?[\d.]+) LUFS", r.stderr)[-1]); P = float(re.findall(r"Peak:\s+(-?[\d.]+) dBFS", r.stderr)[-1])
         v = json.loads(sh(["ffprobe", "-v", "error", "-select_streams", "v:0", "-show_entries", "stream=codec_name,width,height,pix_fmt,r_frame_rate",
                            "-of", "json", outp], text=True).stdout)["streams"][0]
         gates = {"format": v["codec_name"] == "h264" and v["width"] == W and v["height"] == H and v["pix_fmt"] == "yuv420p",
