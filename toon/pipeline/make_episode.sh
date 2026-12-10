@@ -1,14 +1,16 @@
 #!/bin/sh
 # Build one Toon Universe episode end to end from toon/episodes/<ID>/screenplay.json.
 # usage: sh toon/pipeline/make_episode.sh <ID> [--preview FROM LEN]
-# env: LEMO (Lemo-Opuscar checkout), TOON_WORK (work root, default /root/toon/work), TOON_MUSIC (cue library root,
+# exit 4 = timeline runtime outside RT_MIN..RT_MAX (fix with write_screenplay --fit)
+# env: TOON_EPISODES (screenplay root, default toon/episodes), LEMO (Lemo-Opuscar checkout), TOON_WORK (work root, default /root/toon/work), TOON_MUSIC (cue library root,
 #      default toon/music), WORKERS (render workers, default 2), FPS (default 30), PY (python with numpy/scipy/soundfile/kokoro deps)
 # Steps are cached: voices only re-synthesise changed lines; a finished final.mp4 is never rebuilt unless FORCE=1.
 set -eu
 ID="$1"; shift
 HERE=$(cd "$(dirname "$0")" && pwd); TOON=$(dirname "$HERE")
 LEMO="${LEMO:-$HOME/lemo-opuscar}"; PY="${PY:-$LEMO/.venv/bin/python}"
-WD="${TOON_WORK:-/root/toon/work}/$ID"; SP="$TOON/episodes/$ID/screenplay.json"
+WD="${TOON_WORK:-/root/toon/work}/$ID"; SP="${TOON_EPISODES:-$TOON/episodes}/$ID/screenplay.json"
+RT_MIN="${RT_MIN:-615}"; RT_MAX="${RT_MAX:-885}"   # QA gate is 600-900 s; keep a margin for credits/rounding
 FPS="${FPS:-30}"; WORKERS="${WORKERS:-2}"
 [ -f "$SP" ] || { echo "no screenplay: $SP" >&2; exit 2; }
 STYLE=$($PY -c "import json,sys;print(json.load(open(sys.argv[1]))['style'])" "$SP")
@@ -26,6 +28,9 @@ if [ -s "$WD/out/final.mp4" ] && [ "${FORCE:-0}" != 1 ] && [ "${1:-}" != --previ
 
 log "voices"; $PY "$HERE/voices.py" "$SP" "$WD"
 log "timeline"; $PY "$HERE/timeline.py" "$SP" "$WD"
+DUR=$($PY -c "import json,sys;print(round(json.load(open(sys.argv[1]))['dur']))" "$WD/timeline.json"); echo "$DUR" > "$WD/timeline_dur"
+if [ "$DUR" -lt "$RT_MIN" ] || [ "$DUR" -gt "$RT_MAX" ]; then
+  log "runtime ${DUR}s outside ${RT_MIN}-${RT_MAX}s: screenplay needs a length fit"; [ "${1:-}" = --preview ] || exit 4; fi
 for f in index.html film.js rig.js sets.js sets2.js objects.js props.js toon.js look.js fonts; do ln -sfn "$ENGINE/$f" "$WD/page/$f"; done
 ln -sfn ../timeline.json "$WD/page/timeline.json"; ln -sfn ../voices/lips.json "$WD/page/lips.json"
 log "mix"; $PY "$HERE/mix.py" "$WD" "$MUSIC"

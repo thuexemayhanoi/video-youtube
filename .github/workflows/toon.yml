@@ -1,11 +1,14 @@
-name: Toon Universe render
+name: Toon Universe produce
 
-# Renders Toon Universe episodes whose screenplay is committed in toon/episodes/<ID>/screenplay.json.
+# Produces Toon Universe episodes end to end: screenplay (Claude API, unless one is committed) -> voices -> timeline
+# -> runtime fit (Claude API, at most 2 rounds) -> music/SFX mix -> render -> mux -> captions/metadata -> thumbnail -> QA.
 # Trigger: push a file toon/queue/<batch>.json = {"ids": ["SF-02", "SF-03"]} to main.
-# Job write: IDs without a screenplay get one from the Claude API (toon/pipeline/write_screenplay.py), committed to main.
-# Output per episode: a GitHub release "toon-<ID>" with final.mp4, thumbnail.jpg, captions.en.srt, metadata.md/json, qa-report.md,
-# and a status commit on branch toon-status (toon-status/<ID>.json + log tail) so a session without Actions API access can follow it.
-# Only the write job calls a paid API (Claude); voices are Kokoro (offline), music comes from the committed cue library.
+# The repo is public, so nothing readable leaves the runner: screenplays are written outside the repo tree and never
+# committed; the film, thumbnail, captions, metadata and screenplay go into one AES-256 bundle whose key is wrapped with
+# toon/keys/toon-pub.pem (only the owner's session holds the private key), published as prerelease "toon-<ID>".
+# Progress/QA numbers (no text) go to branch toon-status (status/<ID>.json) so a session without Actions API access can follow.
+# Paid API: only Claude (screenplay + fit calls; token usage recorded in status/<ID>.json). Voices are Kokoro (offline),
+# music comes from the committed cue library.
 on:
   push:
     branches: [main]
@@ -20,7 +23,6 @@ jobs:
     runs-on: ubuntu-24.04
     outputs:
       ids: ${{ steps.ids.outputs.ids }}
-      render: ${{ steps.ids.outputs.render }}
     steps:
       - uses: actions/checkout@v4
         with: { fetch-depth: 2 }
@@ -30,19 +32,30 @@ jobs:
           ids=$(python3 -c "
           import json,sys,os
           out=[]
-          render=True
           for f in sys.argv[1:]:
-              if os.path.exists(f):
-                  q=json.load(open(f)); out+= [i for i in q['ids'] if i not in out]; render = render and q.get('render', True)
-          print(json.dumps(out)); open(os.environ['GITHUB_OUTPUT'],'a').write('render=%s\\n' % str(render).lower())" $files)
+              if os.path.exists(f): out+= [i for i in json.load(open(f))['ids'] if i not in out]
+          print(json.dumps(out))" $files)
           echo "ids=$ids" >> "$GITHUB_OUTPUT"; echo "episodes: $ids"
 
-  write:
+  produce:
     needs: plan
     if: needs.plan.outputs.ids != '[]'
     runs-on: ubuntu-24.04
-    timeout-minutes: 150
+    timeout-minutes: 300
+    strategy:
+      fail-fast: false
+      max-parallel: 10
+      matrix:
+        id: ${{ fromJSON(needs.plan.outputs.ids) }}
     env:
+      ID: ${{ matrix.id }}
+      LEMO: ${{ github.workspace }}/../lemo-opuscar
+      LEMO_REF: 439b98af
+      TOON_WORK: ${{ github.workspace }}/../work
+      TOON_EPISODES: ${{ github.workspace }}/../episodes
+      WORKERS: "3"
+      FPS: "30"
+      GH_TOKEN: ${{ github.token }}
       ANTHROPIC_FEDERATION_RULE_ID: ${{ vars.ANTHROPIC_FEDERATION_RULE_ID }}
       ANTHROPIC_ORGANIZATION_ID: ${{ vars.ANTHROPIC_ORGANIZATION_ID }}
       ANTHROPIC_SERVICE_ACCOUNT_ID: ${{ vars.ANTHROPIC_SERVICE_ACCOUNT_ID }}
@@ -54,45 +67,16 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
-      - name: Write missing screenplays
+      - name: Status started
+        run: python toon/pipeline/ci_status.py "$ID" started
+      - name: Screenplay
         run: |
-          ids=$(python3 -c "import json,os;print(' '.join(i for i in json.loads('${{ needs.plan.outputs.ids }}') if not os.path.exists(f'toon/episodes/{i}/screenplay.json')))")
-          echo "to write: ${ids:-none}"; [ -z "$ids" ] && exit 0
-          pip install -q anthropic
-          python -m toon.pipeline.write_screenplay $ids || echo "::warning::some screenplays failed (see toon/episodes/<ID>/writer.json)"
-      - name: Commit screenplays
-        if: always()
-        run: |
-          git config user.name "toon-bot"; git config user.email "toon-bot@users.noreply.github.com"
-          git add toon/episodes/*/screenplay.json toon/episodes/*/writer.json toon/episodes/*/screenplay.rejected.json 2>/dev/null || true
-          git diff --cached --quiet && exit 0
-          git commit -qm "toon: screenplays via Claude API (${{ needs.plan.outputs.ids }})"
-          for k in 1 2 3 4; do git pull -q --rebase origin main && git push -q origin HEAD:main && break; sleep $((k * 5)); done
-
-  render:
-    needs: [plan, write]
-    if: ${{ !cancelled() && needs.plan.outputs.ids != '[]' && needs.plan.outputs.render != 'false' }}
-    runs-on: ubuntu-24.04
-    timeout-minutes: 240
-    strategy:
-      fail-fast: false
-      max-parallel: 6
-      matrix:
-        id: ${{ fromJSON(needs.plan.outputs.ids) }}
-    env:
-      LEMO: ${{ github.workspace }}/../lemo-opuscar
-      LEMO_REF: 439b98af
-      TOON_WORK: ${{ github.workspace }}/../work
-      WORKERS: "3"
-      FPS: "30"
-      GH_TOKEN: ${{ github.token }}
-    steps:
-      - uses: actions/checkout@v4
-        with: { ref: main }   # picks up screenplays the write job just committed
+          mkdir -p "$TOON_EPISODES"
+          if [ -f "toon/episodes/$ID/screenplay.json" ]; then cp -r "toon/episodes/$ID" "$TOON_EPISODES/"; echo "committed screenplay"
+          else pip install -q anthropic && python -m toon.pipeline.write_screenplay "$ID"; fi
+          test -f "$TOON_EPISODES/$ID/screenplay.json"
       - uses: actions/setup-node@v4
         with: { node-version: "22" }
-      - uses: actions/setup-python@v5
-        with: { python-version: "3.12" }
       - name: Cache Lemo + models
         uses: actions/cache@v4
         with:
@@ -117,41 +101,35 @@ jobs:
           mkdir -p ~/bin && cd ~/bin
           curl -fsSL https://johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz | tar -xJ --strip-components=1 --wildcards '*/ffmpeg' '*/ffprobe'
           echo "$HOME/bin" >> "$GITHUB_PATH"
-      - name: Build ${{ matrix.id }}
+      - name: Build
         run: |
           ffmpeg -version | head -1
-          set -o pipefail
-          sh toon/pipeline/make_episode.sh "${{ matrix.id }}" 2>&1 | tee build.log
-      - name: Publish release assets
-        if: success()
+          python toon/pipeline/ci_status.py "$ID" building >/dev/null || true
+          rc=0
+          for round in 0 1 2; do
+            rc=0; sh toon/pipeline/make_episode.sh "$ID" >> build.log 2>&1 || rc=$?
+            tail -n 5 build.log
+            [ "$rc" = 4 ] || break
+            [ "$round" = 2 ] && break
+            [ -f "toon/episodes/$ID/screenplay.json" ] && { echo "committed screenplay is out of runtime range"; break; }
+            pip install -q anthropic
+            python -m toon.pipeline.write_screenplay --fit "$ID" "$(cat "$TOON_WORK/$ID/timeline_dur")" || break
+          done
+          exit $rc
+      - name: Publish encrypted bundle
         run: |
-          O="$TOON_WORK/${{ matrix.id }}/out"; ls -la "$O"
-          tag="toon-${{ matrix.id }}"
-          # The repo is public: the film stays unreleased until the owner uploads it, so the bundle is encrypted
-          # (AES-256 with a one-time key, wrapped by toon/keys/toon-pub.pem; only the owner's session holds the private key).
-          k=$(openssl rand -hex 32); id="${{ matrix.id }}"
-          tar -cf - -C "$O" final.mp4 thumbnail.jpg captions.en.srt metadata.md metadata.json qa-report.md qa.json bench.json \
-            | openssl enc -aes-256-cbc -pbkdf2 -iter 200000 -salt -pass "pass:$k" -out "$id.bundle.enc"
-          printf '%s' "$k" | openssl pkeyutl -encrypt -pubin -inkey toon/keys/toon-pub.pem -pkeyopt rsa_padding_mode:oaep -out "$id.key.enc"
-          unset k; sha256sum "$id.bundle.enc" > "$id.bundle.sha256"
+          O="$TOON_WORK/$ID/out"; S="$TOON_EPISODES/$ID"; ls -la "$O"
+          cp "$S/screenplay.json" "$O/screenplay.json"; cp "$S/writer.json" "$O/writer.json" 2>/dev/null || true; cp build.log "$O/build.log"
+          k=$(openssl rand -hex 32)
+          tar -cf - -C "$O" final.mp4 thumbnail.jpg captions.en.srt metadata.md metadata.json qa-report.md qa.json bench.json screenplay.json build.log \
+              $(cd "$O" && ls writer.json 2>/dev/null) \
+            | openssl enc -aes-256-cbc -pbkdf2 -iter 200000 -salt -pass "pass:$k" -out "$ID.bundle.enc"
+          printf '%s' "$k" | openssl pkeyutl -encrypt -pubin -inkey toon/keys/toon-pub.pem -pkeyopt rsa_padding_mode:oaep -out "$ID.key.enc"
+          unset k; sha256sum "$ID.bundle.enc" > "$ID.bundle.sha256"
+          tag="toon-$ID"
           gh release delete "$tag" -y --cleanup-tag 2>/dev/null || true
-          gh release create "$tag" --title "$id render (encrypted)" --notes "Encrypted Toon Universe render of $id. Not published anywhere." --prerelease \
-            "$id.bundle.enc" "$id.key.enc" "$id.bundle.sha256" "$O/qa.json"
+          gh release create "$tag" --title "$ID render (encrypted)" --notes "Encrypted Toon Universe render of $ID. Not published anywhere." --prerelease \
+            "$ID.bundle.enc" "$ID.key.enc" "$ID.bundle.sha256"
       - name: Status
         if: always()
-        run: |
-          id="${{ matrix.id }}"; O="$TOON_WORK/$id/out"
-          git config user.name "toon-bot"; git config user.email "toon-bot@users.noreply.github.com"
-          git fetch origin toon-status 2>/dev/null && git checkout -q -B toon-status origin/toon-status || git checkout -q --orphan toon-status
-          git rm -rq --cached . 2>/dev/null || true; mkdir -p status
-          python3 - "$id" "$O" "${{ job.status }}" "${{ github.run_id }}" <<'EOF'
-          import json, os, sys, datetime
-          i, o, st, run = sys.argv[1:5]
-          qa = json.load(open(f"{o}/qa.json")) if os.path.exists(f"{o}/qa.json") else None
-          json.dump({"id": i, "job": st, "run": run, "qa": qa, "at": datetime.datetime.utcnow().isoformat() + "Z",
-                     "release": f"toon-{i}" if st == "success" else None}, open(f"status/{i}.json", "w"), indent=1)
-          EOF
-          tail -c 20000 build.log > "status/$id.log" 2>/dev/null || true
-          git add status/"$id".json status/"$id".log
-          git commit -qm "status $id: ${{ job.status }}" || true
-          for k in 1 2 3 4; do git pull -q --rebase origin toon-status 2>/dev/null; git push -q origin toon-status && break; sleep $((k * 5)); done
+        run: python toon/pipeline/ci_status.py "$ID" "${{ job.status }}" --log build.log

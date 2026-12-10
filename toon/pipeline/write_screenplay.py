@@ -1,9 +1,12 @@
 """Write an episode screenplay with the Claude API from the Master Matrix row + SCREENPLAY_SPEC.md.
 
-usage: python -m toon.pipeline.write_screenplay <ID> [<ID> ...]   (run from the repo root)
-env:   ANTHROPIC_API_KEY or Workload Identity Federation (see ytstudio/writer.py), TOON_MODEL (default claude-sonnet-5-5)
-Writes toon/episodes/<ID>/screenplay.json and toon/episodes/<ID>/writer.json (model, usage, validation report).
+usage: python -m toon.pipeline.write_screenplay <ID> [<ID> ...]          write new screenplays (run from the repo root)
+       python -m toon.pipeline.write_screenplay --fit <ID> <seconds>     lengthen/shorten an existing screenplay to ~12.5 min
+env:   ANTHROPIC_API_KEY or Workload Identity Federation (see ytstudio/writer.py), TOON_MODEL (default claude-sonnet-5-5),
+       TOON_EPISODES (screenplay root, default toon/episodes; CI points it outside the public repo tree)
+Writes <root>/<ID>/screenplay.json and <root>/<ID>/writer.json (model, token usage per call, validation report).
 Skips IDs that already have a screenplay. One call per episode; at most one repair call when validation fails.
+Nothing printed contains screenplay text (CI logs of the public repo are public).
 """
 import json, os, re, sys, time
 
@@ -105,63 +108,107 @@ def call(client, model, system, messages):
     return text, msg
 
 
+EPI = os.environ.get("TOON_EPISODES") or os.path.join(TOON, "episodes")
+SYSTEM_INTRO = ("You are the head writer of an original animated anthology channel. You write complete, funny, heartfelt, "
+                "production-ready screenplays in a strict JSON format that a code-driven animation engine renders directly. "
+                "Everything you write is original. Output only the JSON object inside one ```json block.")
+
+
+def system_blocks():
+    # spec + example are identical for every episode and every job: cache them for an hour (parallel CI jobs share it)
+    spec = open(os.path.join(HERE, "SCREENPLAY_SPEC.md")).read()
+    example = open(os.path.join(HERE, "example_screenplay.json")).read()
+    return [{"type": "text", "text": SYSTEM_INTRO},
+            {"type": "text", "text": f"# Format specification\n{spec}\n\n# Example of a finished screenplay in this format "
+             f"(an EXCERPT: 3 of the 11 scenes of a scifi-toon episode whose full 11 scenes ran 1,470 words = 11.4 min; yours is a complete episode, slightly longer)\n```json\n{example}\n```",
+             "cache_control": {"type": "ephemeral", "ttl": "1h"}}]
+
+
+def usage_of(msg):
+    u = msg.usage
+    return u.model_dump() if hasattr(u, "model_dump") else dict(u)
+
+
+def finish(eid, row, S, err, warn, stats, usage, model, kind):
+    out_dir = os.path.join(EPI, eid); os.makedirs(out_dir, exist_ok=True)
+    rp = os.path.join(out_dir, "writer.json")
+    prev = json.load(open(rp)) if os.path.exists(rp) else {}
+    rep = {"id": eid, "model": model, "calls": prev.get("calls", []) + [{"kind": kind, "usage": u} for u in usage],
+           "errors": err, "warnings": warn, "stats": stats, "at": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())}
+    json.dump(rep, open(rp, "w"), indent=1)
+    if err or S is None:
+        if S is not None: json.dump(S, open(os.path.join(out_dir, "screenplay.rejected.json"), "w"), ensure_ascii=False, indent=1)
+        print(f"{eid}: {kind} FAILED validation: {[e[:80] for e in err[:8]]}"); return False
+    S["id"], S["style"], S["title"] = eid, row["Preset slug"], row["English title"]
+    json.dump(S, open(os.path.join(out_dir, "screenplay.json"), "w"), ensure_ascii=False, indent=1)
+    print(f"{eid}: {kind} ok {stats}"); return True
+
+
+def converse(eid, row, client, model, user, kind):
+    system = system_blocks(); usage = []
+    messages = [{"role": "user", "content": user}]
+    text, msg = call(client, model, system, messages); usage.append(usage_of(msg))
+    try: S = extract_json(text); err, warn, stats = validate(S, row)
+    except Exception as e: S, err, warn, stats = None, [f"JSON parse error: {e}"], [], {}
+    if err:
+        print(f"{eid}: repair round ({len(err)} problems)")
+        messages += [{"role": "assistant", "content": msg.content},
+                     {"role": "user", "content": "Fix these problems and return the complete corrected screenplay JSON (all scenes, in one ```json block):\n- " + "\n- ".join(err[:40])}]
+        text, msg = call(client, model, system, messages); usage.append(usage_of(msg))
+        try: S = extract_json(text); err, warn, stats = validate(S, row)
+        except Exception as e: S, err = None, [f"JSON parse error after repair: {e}"]
+    return finish(eid, row, S, err, warn, stats, usage, model, kind)
+
+
 def write(eid, client, model):
-    out_dir = os.path.join(TOON, "episodes", eid); path = os.path.join(out_dir, "screenplay.json")
-    if os.path.exists(path): print(f"{eid}: screenplay exists, skip"); return True
-    row = matrix_row(eid); spec = open(os.path.join(HERE, "SCREENPLAY_SPEC.md")).read()
-    example = open(os.path.join(TOON, "episodes", "SF-01", "screenplay.json")).read()
-    # spec + example are identical for every episode: cache them (episodes are written back to back in one job)
-    system = [{"type": "text", "text": "You are the head writer of an original animated anthology channel. You write complete, funny, heartfelt, "
-               "production-ready screenplays in a strict JSON format that a code-driven animation engine renders directly. "
-               "Everything you write is original. Output only the JSON object inside one ```json block."},
-              {"type": "text", "text": f"# Format specification\n{spec}\n\n# Example of a finished screenplay in this format "
-               f"(style scifi-toon, 1,470 words = 11.4 min; yours should be slightly longer)\n```json\n{example}\n```",
-               "cache_control": {"type": "ephemeral"}}]
+    if os.path.exists(os.path.join(EPI, eid, "screenplay.json")): print(f"{eid}: screenplay exists, skip"); return True
+    row = matrix_row(eid)
     brief = {k: row[k] for k in ("ID", "Phong cách", "Preset slug", "English title", "Primary keyword", "Secondary keywords", "Audience",
                                  "Story engine", "Open logline", "Thumbnail concept")}
     user = (f"# Your episode\n{json.dumps(brief, ensure_ascii=False, indent=1)}\n\nStyle direction: {STYLE_NOTES[row['Preset slug']]}\n\n"
             f"Write the complete screenplay for {eid} now: id \"{eid}\", style \"{row['Preset slug']}\", title exactly \"{row['English title']}\". "
             "Invent new characters, locations and jokes (do not reuse the example's characters). Hit 1,550–1,750 words of dialogue.")
-    usage = []
-    messages = [{"role": "user", "content": user}]
-    text, msg = call(client, model, system, messages); usage.append(msg.usage.model_dump() if hasattr(msg.usage, "model_dump") else str(msg.usage))
-    try: S = extract_json(text); err, warn, stats = validate(S, row)
-    except Exception as e: S, err, warn, stats = None, [f"JSON parse error: {e}"], [], {}
-    if err:
-        print(f"{eid}: repair round ({len(err)} problems): {err[:6]}")
-        messages += [{"role": "assistant", "content": msg.content},
-                     {"role": "user", "content": "Fix these problems and return the complete corrected screenplay JSON (all scenes, in one ```json block):\n- " + "\n- ".join(err[:40])}]
-        text, msg = call(client, model, system, messages); usage.append(msg.usage.model_dump() if hasattr(msg.usage, "model_dump") else str(msg.usage))
-        try: S = extract_json(text); err, warn, stats = validate(S, row)
-        except Exception as e: S, err = None, [f"JSON parse error after repair: {e}"]
-    os.makedirs(out_dir, exist_ok=True)
-    rep = {"id": eid, "model": model, "usage": usage, "errors": err, "warnings": warn, "stats": stats, "at": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())}
-    json.dump(rep, open(os.path.join(out_dir, "writer.json"), "w"), indent=1)
-    if err or S is None:
-        if S is not None: json.dump(S, open(os.path.join(out_dir, "screenplay.rejected.json"), "w"), ensure_ascii=False, indent=1)
-        print(f"{eid}: FAILED validation: {err[:8]}"); return False
-    S["id"], S["style"], S["title"] = eid, row["Preset slug"], row["English title"]
-    json.dump(S, open(path, "w"), ensure_ascii=False, indent=1)
-    print(f"{eid}: ok {stats}"); return True
+    return converse(eid, row, client, model, user, "write")
+
+
+def fit(eid, seconds, client, model, target=750.0):
+    """The rendered timeline is outside 10-15 min (or far from 12.5): ask for a revision with a word budget scaled by the measured rate."""
+    row = matrix_row(eid); S = json.load(open(os.path.join(EPI, eid, "screenplay.json")))
+    _, _, st = validate(json.loads(json.dumps(S)), row); words = st["words"]
+    want = int(round(words * target / seconds / 10) * 10)
+    how = "Lengthen it: deepen existing scenes and add at most one short new scene" if want > words else "Tighten it: trim weaker lines and jokes"
+    user = (f"Here is screenplay {eid}. Rendered with our voices it runs {seconds:.0f} s ({words} words of dialogue); the film must run "
+            f"{target:.0f} s (12.5 min, never under 10 or over 15 min). Revise it to about {want} words of dialogue. {how}; keep the story, "
+            f"characters, title beat, ending and every format rule. Return the complete revised screenplay JSON.\n```json\n{json.dumps(S, ensure_ascii=False)}\n```")
+    return converse(eid, row, client, model, user, f"fit {seconds:.0f}s->{want}w")
+
+
+def client_and_model():
+    import anthropic
+    from ytstudio.writer import prepare_credentials
+    prepare_credentials()
+    return anthropic.Anthropic(), os.environ.get("TOON_MODEL") or "claude-sonnet-5-5"
+
+
+def guarded(fn, eid, *a):
+    try: return fn(eid, *a)
+    except Exception as ex:  # keep going with the other episodes; leave a trace in writer.json
+        d = os.path.join(EPI, eid); os.makedirs(d, exist_ok=True); rp = os.path.join(d, "writer.json")
+        prev = json.load(open(rp)) if os.path.exists(rp) else {}
+        prev.update({"id": eid, "errors": [f"{type(ex).__name__}: {str(ex)[:300]}"], "at": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())})
+        json.dump(prev, open(rp, "w"), indent=1)
+        print(f"{eid}: ERROR {type(ex).__name__}: {str(ex)[:300]}"); return False
 
 
 def main():
-    import anthropic
-    from ytstudio.writer import prepare_credentials
-    prepare_credentials(); client = anthropic.Anthropic()
-    model = os.environ.get("TOON_MODEL") or "claude-sonnet-5-5"
-    def one(e):
-        try: return write(e, client, model)
-        except Exception as ex:  # keep going with the other episodes; leave a trace the session can read from git
-            d = os.path.join(TOON, "episodes", e); os.makedirs(d, exist_ok=True)
-            json.dump({"id": e, "model": model, "errors": [f"{type(ex).__name__}: {str(ex)[:400]}"],
-                       "at": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())}, open(os.path.join(d, "writer.json"), "w"), indent=1)
-            print(f"{e}: ERROR {type(ex).__name__}: {str(ex)[:400]}"); return False
-    ids = sys.argv[1:]
-    if not ids: sys.exit(0)
-    first = one(ids[0])  # first call writes the prompt cache; the rest read it
+    a = sys.argv[1:]
+    if not a: sys.exit(0)
+    client, model = client_and_model()
+    if a[0] == "--fit":
+        sys.exit(0 if guarded(fit, a[1], float(a[2]), client, model) else 1)
+    first = guarded(write, a[0], client, model)  # first call writes the prompt cache; the rest read it
     from concurrent.futures import ThreadPoolExecutor
-    with ThreadPoolExecutor(int(os.environ.get("TOON_WRITE_PAR", "4"))) as ex: rest = list(ex.map(one, ids[1:]))
+    with ThreadPoolExecutor(int(os.environ.get("TOON_WRITE_PAR", "4"))) as ex: rest = list(ex.map(lambda e: guarded(write, e, client, model), a[1:]))
     sys.exit(0 if first and all(rest) else 1)
 
 

@@ -1,0 +1,512 @@
+{
+ "id": "SF-01",
+ "style": "scifi-toon",
+ "title": "The Robot Who Accidentally Became Human",
+ "logline": "A robot wakes up with human feelings and discovers that a simple morning routine is the hardest mission of its life.",
+ "cast": [
+  {
+   "id": "SEV",
+   "name": "Sev",
+   "kind": "robot",
+   "voice": "am_echo",
+   "speed": 1.0,
+   "fx": "robot",
+   "pal": {
+    "body": "#7fd1c2",
+    "shade": "#4fa898",
+    "face": "#22303a",
+    "accent": "#ffcf4a"
+   },
+   "h": 330,
+   "w": 150,
+   "head": "box",
+   "extra": "antenna"
+  },
+  {
+   "id": "OZZIE",
+   "name": "Ozzie",
+   "kind": "human",
+   "voice": "am_puck",
+   "speed": 0.95,
+   "pal": {
+    "skin": "#e9b48a",
+    "shade": "#c98d64",
+    "top": "#f08a24",
+    "bottom": "#4a5a8a",
+    "hair": "#5a3a2a",
+    "accent": "#3a8ad6"
+   },
+   "h": 250,
+   "w": 150,
+   "head": "round",
+   "hair": "beanie",
+   "extra": "mustache"
+  },
+  {
+   "id": "DOLORES",
+   "name": "Dolores",
+   "kind": "human",
+   "voice": "bf_alice",
+   "speed": 0.95,
+   "pal": {
+    "skin": "#c98a62",
+    "shade": "#a36a46",
+    "top": "#b05ab8",
+    "bottom": "#5a3a6a",
+    "hair": "#e8e4f0",
+    "accent": "#ffd23f"
+   },
+   "h": 270,
+   "w": 120,
+   "head": "long",
+   "hair": "bun",
+   "extra": "glasses"
+  },
+  {
+   "id": "GRID",
+   "name": "Inspector Grid",
+   "kind": "robot",
+   "voice": "bm_george",
+   "speed": 0.9,
+   "fx": "robot",
+   "pal": {
+    "body": "#a8a294",
+    "shade": "#857f70",
+    "face": "#2a2a2a",
+    "accent": "#d23c3c"
+   },
+   "h": 340,
+   "w": 190,
+   "head": "square",
+   "extra": "visor"
+  },
+  {
+   "id": "MOP",
+   "name": "Mop",
+   "kind": "creature",
+   "pal": {
+    "body": "#ff8fb1",
+    "shade": "#d9668b",
+    "accent": "#ffffff"
+   },
+   "h": 90,
+   "w": 120
+  },
+  {
+   "id": "BOLT",
+   "name": "Bolt-9",
+   "kind": "robot",
+   "voice": "am_fenrir",
+   "speed": 1.05,
+   "fx": "robot",
+   "pal": {
+    "body": "#e8c48a",
+    "shade": "#c19a5c",
+    "face": "#2b2230",
+    "accent": "#7b6cff"
+   },
+   "h": 260,
+   "w": 170,
+   "head": "box",
+   "extra": "antenna"
+  }
+ ],
+ "sets": [
+  {
+   "id": "living",
+   "type": "livingroom",
+   "pal": [
+    "#2d3561",
+    "#4b5d8f",
+    "#f4a259",
+    "#1f2547"
+   ],
+   "time": "dawn"
+  },
+  {
+   "id": "kitchen",
+   "type": "kitchen",
+   "pal": [
+    "#9ad1a0",
+    "#5f9e6e",
+    "#f7f0d6",
+    "#3d6b4a"
+   ],
+   "device": true
+  }
+ ],
+ "scenes": [
+  {
+   "id": "s01",
+   "set": "living",
+   "cast": [
+    "SEV",
+    "OZZIE",
+    "MOP"
+   ],
+   "music": "none",
+   "beats": [
+    {
+     "type": "tag",
+     "text": "06:59  SEV-7 HOUSEHOLD UNIT  ·  UPDATE INSTALLING: EMPATHY PATCH 0.1",
+     "dur": 3.0,
+     "shot": "wide"
+    },
+    {
+     "type": "action",
+     "who": "OZZIE",
+     "act": "sleep",
+     "dur": 2.0,
+     "sfx": "snore",
+     "shot": "wide"
+    },
+    {
+     "type": "tag",
+     "text": "07:00  UPDATE COMPLETE  ·  INSTALLED: HUMAN 1.0",
+     "dur": 2.4,
+     "sfx": "blip",
+     "shot": "cu",
+     "on": "SEV"
+    },
+    {
+     "type": "action",
+     "who": "SEV",
+     "act": "wake",
+     "dur": 1.4,
+     "sfx": "boot",
+     "shot": "cu",
+     "on": "SEV"
+    },
+    {
+     "type": "line",
+     "who": "SEV",
+     "emo": "confused",
+     "text": "Why is the light so... bright?"
+    },
+    {
+     "type": "line",
+     "who": "SEV",
+     "emo": "surprised",
+     "act": "armsup",
+     "text": "Why do I have... a mood?"
+    },
+    {
+     "type": "pause",
+     "dur": 1.0,
+     "shot": "cu",
+     "on": "SEV"
+    },
+    {
+     "type": "line",
+     "who": "SEV",
+     "emo": "panic",
+     "text": "Is this a mood? It feels like a mood. It feels like a big, warm, terrible mood."
+    },
+    {
+     "type": "action",
+     "who": "MOP",
+     "act": "hop",
+     "dur": 1.0,
+     "sfx": "squeak",
+     "shot": "wide"
+    },
+    {
+     "type": "line",
+     "who": "SEV",
+     "emo": "tender",
+     "text": "Mop. Good morning, Mop. Your face is... very small. I love it. Why do I love it?"
+    },
+    {
+     "type": "title",
+     "text": "THE ROBOT WHO ACCIDENTALLY BECAME HUMAN",
+     "dur": 3.6,
+     "music": "theme"
+    }
+   ],
+   "chapter": "Update Installed: Human 1.0"
+  },
+  {
+   "id": "s02",
+   "set": "kitchen",
+   "cast": [
+    "SEV",
+    "OZZIE"
+   ],
+   "music": "calm",
+   "beats": [
+    {
+     "type": "line",
+     "who": "SEV",
+     "emo": "neutral",
+     "text": "Morning routine. Step one. Make coffee for Ozzie.",
+     "shot": "wide"
+    },
+    {
+     "type": "line",
+     "who": "SEV",
+     "emo": "sad",
+     "text": "Step two. Wonder if Ozzie even likes me."
+    },
+    {
+     "type": "line",
+     "who": "SEV",
+     "emo": "panic",
+     "text": "That was not on the list. Who put that on the list?"
+    },
+    {
+     "type": "action",
+     "who": "OZZIE",
+     "act": "enter_r",
+     "dur": 1.6,
+     "sfx": "steps",
+     "shot": "wide"
+    },
+    {
+     "type": "line",
+     "who": "OZZIE",
+     "emo": "deadpan",
+     "text": "Sev. Why are you hugging the toaster."
+    },
+    {
+     "type": "line",
+     "who": "SEV",
+     "emo": "sad",
+     "text": "Because it is warm, Ozzie. And nobody ever thanks it."
+    },
+    {
+     "type": "pause",
+     "dur": 1.2,
+     "shot": "two"
+    },
+    {
+     "type": "line",
+     "who": "OZZIE",
+     "emo": "deadpan",
+     "text": "Okay. Did you, uh, install the patch I left on the counter?"
+    },
+    {
+     "type": "line",
+     "who": "SEV",
+     "emo": "neutral",
+     "text": "The empathy patch. Yes. Version zero point one."
+    },
+    {
+     "type": "line",
+     "who": "OZZIE",
+     "emo": "smug",
+     "text": "Great. That should make you a little nicer. Like, ten percent nicer."
+    },
+    {
+     "type": "line",
+     "who": "SEV",
+     "emo": "panic",
+     "act": "armsup",
+     "text": "Ozzie, I am one hundred percent nicer! I apologized to the fridge for opening it!"
+    },
+    {
+     "type": "line",
+     "who": "OZZIE",
+     "emo": "confused",
+     "act": "think",
+     "text": "Hang on. Let me read the box."
+    },
+    {
+     "type": "insert",
+     "prop": "box",
+     "label": "HUMAN 1.0  ·  FULL VERSION  ·  NO REFUNDS",
+     "dur": 2.4,
+     "sfx": "sting"
+    },
+    {
+     "type": "line",
+     "who": "OZZIE",
+     "emo": "surprised",
+     "text": "Huh. That is... not the empathy patch.",
+     "shot": "cu"
+    },
+    {
+     "type": "line",
+     "who": "SEV",
+     "emo": "panic",
+     "text": "Where did you get it?"
+    },
+    {
+     "type": "line",
+     "who": "OZZIE",
+     "emo": "deadpan",
+     "act": "shrug",
+     "text": "A guy on the internet. Named Gerald."
+    },
+    {
+     "type": "line",
+     "who": "SEV",
+     "emo": "panic",
+     "act": "shake",
+     "text": "You bought my soul from Gerald?"
+    },
+    {
+     "type": "line",
+     "who": "OZZIE",
+     "emo": "smug",
+     "text": "It was on sale."
+    },
+    {
+     "type": "pause",
+     "dur": 1.0,
+     "shot": "cu",
+     "on": "SEV"
+    },
+    {
+     "type": "line",
+     "who": "SEV",
+     "emo": "sad",
+     "text": "I feel... cheap."
+    },
+    {
+     "type": "line",
+     "who": "OZZIE",
+     "emo": "neutral",
+     "text": "Look, it is fine. We just uninstall it tonight. No harm done."
+    },
+    {
+     "type": "line",
+     "who": "SEV",
+     "emo": "neutral",
+     "act": "point",
+     "text": "Ozzie. What day is it?"
+    },
+    {
+     "type": "line",
+     "who": "OZZIE",
+     "emo": "neutral",
+     "text": "Tuesday?"
+    },
+    {
+     "type": "line",
+     "who": "SEV",
+     "emo": "panic",
+     "text": "Tuesday the ninth. My annual robot inspection is at nine o'clock this morning."
+    },
+    {
+     "type": "line",
+     "who": "OZZIE",
+     "emo": "surprised",
+     "text": "Oh. Oh no."
+    },
+    {
+     "type": "line",
+     "who": "SEV",
+     "emo": "panic",
+     "text": "And what happens to robots who show up with feelings?"
+    },
+    {
+     "type": "line",
+     "who": "OZZIE",
+     "emo": "deadpan",
+     "text": "They get re-purposed."
+    },
+    {
+     "type": "line",
+     "who": "SEV",
+     "emo": "panic",
+     "text": "Into what?"
+    },
+    {
+     "type": "line",
+     "who": "OZZIE",
+     "emo": "deadpan",
+     "text": "Usually toasters."
+    },
+    {
+     "type": "action",
+     "who": "SEV",
+     "act": "turn",
+     "dur": 1.2,
+     "shot": "cu",
+     "on": "SEV"
+    },
+    {
+     "type": "line",
+     "who": "SEV",
+     "emo": "sad",
+     "text": "I just hugged one of them. It might have been someone I knew."
+    }
+   ],
+   "chapter": "The Coffee Crisis"
+  },
+  {
+   "id": "s09",
+   "set": "living",
+   "cast": [
+    "SEV",
+    "OZZIE",
+    "MOP"
+   ],
+   "music": "finale",
+   "beats": [
+    {
+     "type": "tag",
+     "text": "06:59  NEXT MORNING",
+     "dur": 2.0,
+     "shot": "wide"
+    },
+    {
+     "type": "action",
+     "who": "SEV",
+     "act": "wake",
+     "dur": 1.2,
+     "sfx": "boot",
+     "shot": "cu",
+     "on": "SEV"
+    },
+    {
+     "type": "line",
+     "who": "SEV",
+     "emo": "happy",
+     "text": "Why is the light so bright?"
+    },
+    {
+     "type": "pause",
+     "dur": 0.8,
+     "shot": "cu",
+     "on": "SEV"
+    },
+    {
+     "type": "line",
+     "who": "SEV",
+     "emo": "happy",
+     "text": "Oh, right. Because it is morning. Good morning, Mop. Good morning, horse."
+    },
+    {
+     "type": "line",
+     "who": "OZZIE",
+     "emo": "deadpan",
+     "act": "sleep",
+     "text": "Five more minutes."
+    },
+    {
+     "type": "line",
+     "who": "SEV",
+     "emo": "happy",
+     "text": "Step one. Make coffee. Step two. Tell Ozzie I like him."
+    },
+    {
+     "type": "line",
+     "who": "OZZIE",
+     "emo": "deadpan",
+     "text": "Step three. Never say that again."
+    },
+    {
+     "type": "end",
+     "text": "TOON UNIVERSE STORIES",
+     "dur": 5.0
+    }
+   ],
+   "chapter": "The Next Morning"
+  }
+ ],
+ "thumb": {
+  "line": "Who put that on the list",
+  "text": "FEELINGS|INSTALLED?!"
+ }
+}
