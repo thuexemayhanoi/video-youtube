@@ -1,8 +1,8 @@
 {
  "id": "AN-09",
- "state": "building",
+ "state": "success",
  "run": "48542621154",
- "at": "2026-12-10T12:15:21.391405+00:00",
+ "at": "2026-12-10T13:30:12.010277+00:00",
  "writer": {
   "model": "claude-sonnet-5-5",
   "calls": [
@@ -35,8 +35,105 @@
    "scenes": 11
   }
  },
- "timeline_dur": null,
- "qa": null,
- "bench": null,
- "mix": null
+ "timeline_dur": "785",
+ "qa": {
+  "id": "AN-09",
+  "status": "PASS",
+  "gates": [
+   {
+    "gate": "01 Format: H.264 1920x1080 yuv420p",
+    "pass": true,
+    "evidence": "h264 1920x1080 yuv420p 30.00 fps"
+   },
+   {
+    "gate": "02 Audio: AAC stereo 48 kHz",
+    "pass": true,
+    "evidence": "aac 2ch 48000"
+   },
+   {
+    "gate": "03 Runtime 10\u201315 min",
+    "pass": true,
+    "evidence": "784.5 s = 13.07 min"
+   },
+   {
+    "gate": "04 Loudness \u221214 \u00b11.5 LUFS, peak \u2264 \u22120.5 dBFS",
+    "pass": true,
+    "evidence": "I=-14.3 LUFS, peak=-1.2 dBFS"
+   },
+   {
+    "gate": "05 No long black/frozen gaps (>2 s, outside title/end)",
+    "pass": true,
+    "evidence": "0 black spans []"
+   },
+   {
+    "gate": "06 Dialogue coverage + voices",
+    "pass": true,
+    "evidence": "184 lines, speech 68% of runtime"
+   },
+   {
+    "gate": "07 Music + SFX present",
+    "pass": true,
+    "evidence": "cues ['calm', 'finale', 'sad', 'tension', 'theme', 'weird'] fallbacks [] \u00b7 sfx 182"
+   },
+   {
+    "gate": "08 Motion: not a slideshow",
+    "pass": true,
+    "evidence": "216 shots, characters animated every frame (boil, blink, lip-sync, walk)"
+   },
+   {
+    "gate": "09 Captions: English SRT matches lines",
+    "pass": true,
+    "evidence": "185 cues for 184 lines"
+   },
+   {
+    "gate": "10 Thumbnail 1280x720+ JPG < 2 MB",
+    "pass": true,
+    "evidence": "103 KB"
+   },
+   {
+    "gate": "11 Metadata: title/description/chapters/tags/hashtags",
+    "pass": true,
+    "evidence": "11 chapters, 13 tags"
+   }
+  ],
+  "runtime_s": 784.5,
+  "size_mb": 488.9,
+  "checked": "2026-12-10T13:29:53Z"
+ },
+ "bench": {
+  "render_s": 2075,
+  "workers": 3,
+  "fps": 30
+ },
+ "mix": {
+  "dur": 784.514,
+  "samples": 37656672,
+  "cues_used": [
+   "calm",
+   "finale",
+   "sad",
+   "tension",
+   "theme",
+   "weird"
+  ],
+  "cue_fallbacks": [],
+  "sfx_events": 182,
+  "sfx_auto": 142,
+  "sfx_missing": [],
+  "peak": 0.8900000000000824,
+  "speech_cover": 0.6809264504308825
+ },
+ "log": [
+  "[12:15:22] AN-09 voices",
+  "voices: 184 lines, 534.2 s of speech, synthesized 184",
+  "[12:18:08] AN-09 timeline",
+  "timeline: 784.5 s (13.08 min), 11 scenes, 184 lines (534 s speech), 216 shots",
+  "[12:18:08] AN-09 mix",
+  "[12:18:15] AN-09 render video (3 workers, 30 fps)",
+  "[12:52:50] AN-09 mux",
+  "[13:29:04] AN-09 metadata + captions",
+  "[13:29:04] AN-09 thumbnail t=267.52",
+  "[13:29:05] AN-09 qa",
+  "[13:29:53] AN-09 done render=2075s"
+ ]
 }
