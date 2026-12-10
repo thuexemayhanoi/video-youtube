@@ -34,7 +34,25 @@ STYLE_NOTES = {
     "cel-anime-80s": "80s Cel Anime: cinematic, atmospheric, sincere; neon cities, trains, deserts, skies, machines; mystery or adventure "
                      "with wonder and melancholy rather than gags; quieter pacing with meaningful pauses, tags for place/time; every human "
                      "uses build 'tall' and an eye colour (pal.eye). Humour is light; emotion and mystery lead.",
+    "comic-history": "Comic History Cartoon: a FICTIONAL kingdom/era told like a comic-page history explainer; the people are cut-paper puppets "
+                     "on printed storybook backgrounds. Slapstick squabbles over absurd laws, rulers and inventions, with one serious, quieter "
+                     "scene before the ending. Use tags as pasted year/place slips (\"YEAR 1312 · THE KINGDOM OF ...\"); never present it as real "
+                     "history and never use real people, real countries or real events.",
+    "manga-panels": "Manga Panels: a black-and-white manga told panel by panel; mystery/drama with sharp reveals, inner-voice lines "
+                    "(\"off\": true for narration or thoughts of the lead), cliffhanger scene buttons, quiet held beats after big hits. "
+                    "Exactly one cast member has a `spot` item printed in the one red spot colour (e.g. \"her scarf\").",
 }
+PANEL = ("comic-history", "manga-panels")
+PANEL_RULES = (
+    "\n\nPANEL-STYLE RULES (this episode is drawn by an image generator, not the vector engine, so the format differs):\n"
+    "- Every cast member needs \"look\": one sentence the illustrator will draw from, 25-45 words: age, build, face, hair, clothes and ONE signature "
+    "item, e.g. \"a plump middle-aged king with a curly red beard, an oversized wobbly gold crown, a purple robe with white fur trim, always "
+    "holding a small coin jar\". Keep looks visually distinct (different silhouettes, hair, clothes). kind: human|object|creature (animals are creature or object). "
+    "\"pal\" may be omitted; \"body\", \"head\", \"hair\", \"extra\" are not used.\n"
+    "- Every set needs \"look\": one sentence describing the place to draw as an empty background (no people), 20-40 words. \"type\" is free text, \"pal\" may be omitted. "
+    "Use 4-6 sets.\n- No device beats. Insert beats name any prop and add \"look\": what the close-up shows (an object, a document, a map), "
+    "and a short \"label\". Keep the number of different insert props to 8 or fewer.\n"
+    "- Max 5 cast members (fewer drawings, stronger identities).")
 
 
 def matrix_row(eid):
@@ -44,16 +62,23 @@ def matrix_row(eid):
 def validate(S, row):
     err, warn = [], []
     cast = {c.get("id"): c for c in S.get("cast", [])}; sets = {s.get("id"): s for s in S.get("sets", [])}
+    panel = row["Preset slug"] in PANEL
     if S.get("style") != row["Preset slug"]: err.append(f"style must be {row['Preset slug']}")
-    if not 3 <= len(cast) <= 7: err.append(f"cast size {len(cast)} (3-7)")
+    if not 3 <= len(cast) <= (5 if panel else 7): err.append(f"cast size {len(cast)} (3-{5 if panel else 7})")
     voices = [c.get("voice") for c in cast.values() if c.get("kind") != "creature"]
     for cid, c in cast.items():
         if c.get("kind") not in ("human", "robot", "object", "creature"): err.append(f"{cid}: bad kind {c.get('kind')}")
         if c.get("kind") != "creature" and c.get("voice") not in VOICES: err.append(f"{cid}: bad voice {c.get('voice')}")
+        if panel:
+            if len(str(c.get("look", "")).split()) < 12: err.append(f"{cid}: needs a 25-45 word \"look\" description")
+            c.setdefault("pal", {}); continue
         if c.get("kind") == "object" and c.get("body") not in BODIES: err.append(f"{cid}: bad body {c.get('body')}")
         if not isinstance(c.get("pal"), dict): err.append(f"{cid}: pal must be an object")
     if len(set(voices)) < len(voices): warn.append("duplicate voices")
     for s in sets.values():
+        if panel:
+            if len(str(s.get("look", "")).split()) < 10: err.append(f"set {s.get('id')}: needs a 20-40 word \"look\" description")
+            s.setdefault("pal", ["#F1E8D2", "#BFAF8F", "#C8463A", "#2B2219"]); s.setdefault("type", "street"); continue
         if s.get("type") not in SETS: err.append(f"set {s.get('id')}: bad type {s.get('type')}")
         if not (isinstance(s.get("pal"), list) and len(s["pal"]) == 4): err.append(f"set {s.get('id')}: pal must be 4 hex colours")
     words = lines = other = titles = ends = 0
@@ -77,7 +102,8 @@ def validate(S, row):
             elif ty in ("action", "insert", "pause", "tag", "device"):
                 other += 1
                 if ty == "action" and b.get("act") not in ACTS: err.append(f"{sc.get('id')}: bad act {b.get('act')}")
-                if b.get("prop") and b["prop"] not in PROPS: b.pop("prop")
+                if b.get("prop") and b["prop"] not in PROPS and not panel: b.pop("prop")
+                if panel and ty == "device": err.append(f"{sc.get('id')}: no device beats in this style")
                 if ty == "device" and b.get("out") not in PROPS: err.append(f"{sc.get('id')}: device out must be a prop")
                 if ty == "device" and not sets.get(sc.get("set"), {}).get("device"): err.append(f"{sc.get('id')}: device beat in a set without device")
             elif ty == "title": titles += 1
@@ -167,7 +193,8 @@ def write(eid, client, model):
                                  "Story engine", "Open logline", "Thumbnail concept")}
     user = (f"# Your episode\n{json.dumps(brief, ensure_ascii=False, indent=1)}\n\nStyle direction: {STYLE_NOTES[row['Preset slug']]}\n\n"
             f"Write the complete screenplay for {eid} now: id \"{eid}\", style \"{row['Preset slug']}\", title exactly \"{row['English title']}\". "
-            "Invent new characters, locations and jokes (do not reuse the example's characters). Hit 1,550–1,750 words of dialogue.")
+            "Invent new characters, locations and jokes (do not reuse the example's characters). Hit 1,550–1,750 words of dialogue."
+            + (PANEL_RULES if row["Preset slug"] in PANEL else ""))
     return converse(eid, row, client, model, user, "write")
 
 

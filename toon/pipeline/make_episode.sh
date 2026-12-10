@@ -17,6 +17,7 @@ STYLE=$($PY -c "import json,sys;print(json.load(open(sys.argv[1]))['style'])" "$
 case "$STYLE" in
   scifi-toon) ENGINE="$TOON/engine/scifi"; GRAIN=1 ;;
   rubber-hose|midcentury-toon|cel-anime-80s) ENGINE="$TOON/engine/scifi"; GRAIN=0 ;;
+  manga-panels|comic-history) ENGINE="$TOON/engine/panels"; GRAIN=0 ;;
   *) ENGINE="$TOON/engine/$STYLE"; GRAIN=1 ;;
 esac
 [ -d "$ENGINE" ] || { echo "no engine for style $STYLE ($ENGINE)" >&2; exit 3; }
@@ -31,7 +32,22 @@ log "timeline"; $PY "$HERE/timeline.py" "$SP" "$WD"
 DUR=$($PY -c "import json,sys;print(round(json.load(open(sys.argv[1]))['dur']))" "$WD/timeline.json"); echo "$DUR" > "$WD/timeline_dur"
 if [ "$DUR" -lt "$RT_MIN" ] || [ "$DUR" -gt "$RT_MAX" ]; then
   log "runtime ${DUR}s outside ${RT_MIN}-${RT_MAX}s: screenplay needs a length fit"; [ "${1:-}" = --preview ] || exit 4; fi
-for f in index.html film.js rig.js sets.js sets2.js objects.js props.js toon.js look.js fonts; do ln -sfn "$ENGINE/$f" "$WD/page/$f"; done
+for f in "$ENGINE"/*; do case "$f" in *.py) ;; *) ln -sfn "$f" "$WD/page/$(basename "$f")" ;; esac; done
+if [ "$ENGINE" = "$TOON/engine/panels" ]; then
+  # generated art: plan the missing images, draw them on CPU (stable-diffusion.cpp + FLUX.2 klein 4B), retry failures once
+  # with new seeds, then print them (screentone / cut paper) and measure the figures → art/manifest.json
+  if [ ! -s "$WD/art/manifest.json" ] || [ "${FORCE_ART:-0}" = 1 ]; then
+    for round in 1 2; do
+      $PY "$HERE/art.py" plan "$SP" "$WD"
+      N=$($PY -c "import json,sys;print(len(json.load(open(sys.argv[1]))['tasks']))" "$WD/art/job.json")
+      [ "$N" = 0 ] && break
+      [ "$round" = 2 ] && $PY -c "import json,sys;J=json.load(open(sys.argv[1]));[t.update(seed=t['seed']+1000) for t in J['tasks']];json.dump(J,open(sys.argv[1],'w'))" "$WD/art/job.json"
+      log "art: generating $N images (round $round)"; python3 "$TOON/imggen/sdgen.py" --job "$WD/art/job.json" --out "$WD/art/gen" || true
+    done
+    log "art: print"; $PY "$HERE/art.py" prep "$SP" "$WD" || { log "art incomplete"; exit 5; }
+  fi
+  ln -sfn ../art "$WD/page/art"
+fi
 ln -sfn ../timeline.json "$WD/page/timeline.json"; ln -sfn ../voices/lips.json "$WD/page/lips.json"
 log "mix"; $PY "$HERE/mix.py" "$WD" "$MUSIC"
 
