@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Restore the whole video production stack in a fresh cloud session (CPU-only, free/open-source).
 #   bash production-kit/install.sh            # everything
-#   bash production-kit/install.sh voice      # only some parts: whiteboard lemo vieneu ffmpeg chatterbox acestep whisper voice music
+#   bash production-kit/install.sh voice      # only some parts: whiteboard lemo vieneu ffmpeg chatterbox acestep whisper voice music imagegen
 # Idempotent: every step skips what is already installed. Never stores or asks for secrets. Pins are in versions.lock.
 # Needs these hosts in the environment's network allowlist (besides package registries + github.com):
 #   huggingface.co cdn-lfs.huggingface.co cdn-lfs.hf.co cdn-lfs-us-1.hf.co us.aws.cdn.hf.co
@@ -11,7 +11,7 @@ set -euo pipefail
 KIT="$(cd "$(dirname "$0")" && pwd)"
 . "$KIT/versions.lock"
 VK="${VIDEO_KIT:-$HOME/video-kit}"; mkdir -p "$VK/bin" "$VK/src" "$VK/logs"
-PARTS="${*:-whiteboard lemo vieneu ffmpeg whisper chatterbox acestep}"
+PARTS="${*:-whiteboard lemo vieneu ffmpeg whisper chatterbox acestep imagegen}"
 has() { case " $PARTS " in *" $1 "*) return 0;; *) return 1;; esac; }
 command -v uv >/dev/null || { curl -LsSf https://astral.sh/uv/install.sh | sh; export PATH="$HOME/.local/bin:$PATH"; }
 hf() {  # hf <venv-python> <repo> [allow-pattern ...] -> snapshot into the HF cache (or --local-dir via HF_LOCAL_DIR)
@@ -79,5 +79,14 @@ if has acestep; then  # ACE-Step 1.5 (MIT) CPU build: GPU-only packages filtered
   # the whole main bundle (~10 GB) is required by ACE-Step's own model check, even with the LM switched off
   HF_LOCAL_DIR="$A/checkpoints" hf "$V/bin/python" ACE-Music/Ace-Step1.5 >/dev/null
   echo "✓ acestep $(git -C "$A" rev-parse --short HEAD)"
+fi
+if has imagegen; then  # free CPU image generator for the ✦ styles: stable-diffusion.cpp (MIT) + FLUX.2 [klein] 4B (Apache-2.0)
+  # build ~15 min on 4 vCPU, ~40 min on 2 vCPU; 5.3 GB of models; peak RAM ~3 GB while generating (toon/imggen/README.md)
+  export SDCPP_HOME="$VK/sdcpp" SDCPP_REF="$SDCPP_COMMIT"
+  sh "$KIT/../toon/imggen/setup_sdcpp.sh" >/dev/null
+  (cd "$SDCPP_HOME/models" && printf '%s  %s\n' "$IMGGEN_SHA256_DIT" flux-2-klein-4b-Q4_0.gguf "$IMGGEN_SHA256_LLM" Qwen3-4B-Q4_K_M.gguf \
+     "$IMGGEN_SHA256_VAE" flux2-vae.safetensors | sha256sum -c --quiet) || { echo "✗ imagegen: model checksum mismatch in $SDCPP_HOME/models"; exit 1; }
+  ln -sf "$(cd "$KIT/.." && pwd)/toon/imggen/sdgen.py" "$VK/bin/gen_image_local.py"   # $LEMO_GEN_IMAGE (env.sh)
+  python3 "$VK/bin/gen_image_local.py" --check
 fi
 echo "Done. Activate tools with:  . $KIT/env.sh"

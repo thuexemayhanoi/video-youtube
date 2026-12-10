@@ -15,3 +15,8 @@ IMAGEIO_FFMPEG=0.8.2                             # bundles static FFmpeg 9.0.2 (
 VIENEU=3.8.7                                   # VieNeu-TTS v3 Turbo ONNX (Apache-2.0), via vieneu-tts skill
 WHISPER_MEDIUM_HF_REV=08e178d48790749d25932bbc082711ddcfdfbc4f                      # Systran/faster-whisper-medium (MIT)
 # Lemo venv: kokoro-onnx / faster-whisper / numba / onnxruntime = 0.6.1 1.2.1 0.68.1 1.32.0
+# Image generator for the ✦ styles (install.sh imagegen; toon/imggen/). Verified 2026-12-10 on a 2-vCPU CPU-only container.
+SDCPP_COMMIT=1f843098c1f25f432846aa7e4fc11011b53ff51c          # stable-diffusion.cpp (MIT), same pin as toon/imggen/setup_sdcpp.sh
+IMGGEN_SHA256_DIT=d1023499ef3f2f82ff7c50e6778495195c1b6cc34835741778868428111f9ff4   # leejet/FLUX.2-klein-4B-GGUF@3b1f5a9 flux-2-klein-4b-Q4_0.gguf (Apache-2.0)
+IMGGEN_SHA256_LLM=f6f851777709861056efcdad3af01da38b31223a3ba26e61a4f8bf3a2195813a   # unsloth/Qwen3-4B-GGUF@22c9fc8 Qwen3-4B-Q4_K_M.gguf (Apache-2.0)
+IMGGEN_SHA256_VAE=868fe7b343cc8f3a19dbcfcafbc3d5f888802be3f89bd81b65b3621a066ce8f3   # Comfy-Org/Flux-2-Klein-4B@5b3abca split_files/vae/flux2-vae.safetensors (Apache-2.0)
