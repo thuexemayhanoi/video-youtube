@@ -1,0 +1,10 @@
+[
+ {"name":"theme","caption":"Quirky retro sci-fi sitcom main theme, theremin lead melody, analog bass, square-wave arpeggio, retro drum machine, spring reverb, minor key, playful and weird, cartoon comedy, no vocals","bpm":120,"key":"D minor","seed":101,"dur":60},
+ {"name":"comedy","caption":"Light bouncy comedy underscore for an animated sitcom, pizzicato strings, tuba, bassoon, slide whistle accents, xylophone, playful sneaky, no vocals","bpm":110,"key":"F major","seed":102,"dur":60},
+ {"name":"tension","caption":"Suspenseful sci-fi cartoon underscore, pulsing analog synth bass, tremolo strings, ticking clock percussion, dark theremin swells, building tension, no vocals","bpm":96,"key":"E minor","seed":103,"dur":60},
+ {"name":"calm","caption":"Gentle warm domestic morning underscore, soft Rhodes electric piano, light vibraphone, brushed drums, cozy and quiet, slightly melancholy, no vocals","bpm":84,"key":"A major","seed":104,"dur":60},
+ {"name":"chase","caption":"Frantic cartoon chase music, fast surf guitar, driving drums, brass stabs, analog synth arpeggios, chaotic energetic comedy, no vocals","bpm":152,"key":"G minor","seed":105,"dur":60},
+ {"name":"sad","caption":"Tender bittersweet animated film underscore, solo felt piano, soft string pad, slow, emotional and sincere, no vocals","bpm":70,"key":"C major","seed":106,"dur":60},
+ {"name":"weird","caption":"Bizarre alien world lounge music, wobbly theremin, toy piano, polka accordion, odd time feel, funny and strange, no vocals","bpm":100,"key":"Bb major","seed":107,"dur":60},
+ {"name":"finale","caption":"Triumphant upbeat retro sci-fi sitcom finale, theremin melody with brass, bright square-wave arpeggios, retro drum machine, happy ending, no vocals","bpm":124,"key":"D major","seed":108,"dur":60}
+]

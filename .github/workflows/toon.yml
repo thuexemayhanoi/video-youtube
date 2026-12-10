@@ -89,9 +89,16 @@ jobs:
         run: |
           O="$TOON_WORK/${{ matrix.id }}/out"; ls -la "$O"
           tag="toon-${{ matrix.id }}"
+          # The repo is public: the film stays unreleased until the owner uploads it, so the bundle is encrypted
+          # (AES-256 with a one-time key, wrapped by toon/keys/toon-pub.pem; only the owner's session holds the private key).
+          k=$(openssl rand -hex 32); id="${{ matrix.id }}"
+          tar -cf - -C "$O" final.mp4 thumbnail.jpg captions.en.srt metadata.md metadata.json qa-report.md qa.json bench.json \
+            | openssl enc -aes-256-cbc -pbkdf2 -iter 200000 -salt -pass "pass:$k" -out "$id.bundle.enc"
+          printf '%s' "$k" | openssl pkeyutl -encrypt -pubin -inkey toon/keys/toon-pub.pem -pkeyopt rsa_padding_mode:oaep -out "$id.key.enc"
+          unset k; sha256sum "$id.bundle.enc" > "$id.bundle.sha256"
           gh release delete "$tag" -y --cleanup-tag 2>/dev/null || true
-          gh release create "$tag" --title "${{ matrix.id }} render" --notes "Toon Universe render of ${{ matrix.id }} (not published to YouTube)." --prerelease \
-            "$O/final.mp4#${{ matrix.id }}.mp4" "$O/thumbnail.jpg" "$O/captions.en.srt" "$O/metadata.md" "$O/metadata.json" "$O/qa-report.md" "$O/qa.json" "$O/bench.json"
+          gh release create "$tag" --title "$id render (encrypted)" --notes "Encrypted Toon Universe render of $id. Not published anywhere." --prerelease \
+            "$id.bundle.enc" "$id.key.enc" "$id.bundle.sha256" "$O/qa.json"
       - name: Status
         if: always()
         run: |
