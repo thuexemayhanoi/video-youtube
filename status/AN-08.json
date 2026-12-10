@@ -1,9 +1,40 @@
 {
  "id": "AN-08",
- "state": "started",
+ "state": "building",
  "run": "48540750165",
- "at": "2026-12-10T11:58:43.045170+00:00",
- "writer": null,
+ "at": "2026-12-10T12:02:52.979625+00:00",
+ "writer": {
+  "model": "claude-sonnet-5-5",
+  "calls": [
+   {
+    "kind": "write",
+    "usage": {
+     "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 0
+     },
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 7579,
+     "inference_geo": "global",
+     "input_tokens": 476,
+     "output_tokens": 27739,
+     "output_tokens_details": {
+      "thinking_tokens": 13710
+     },
+     "server_tool_use": null,
+     "service_tier": "standard",
+     "speed": "standard"
+    }
+   }
+  ],
+  "errors": [],
+  "stats": {
+   "words": 1403,
+   "lines": 183,
+   "other_beats": 55,
+   "scenes": 11
+  }
+ },
  "timeline_dur": null,
  "qa": null,
  "bench": null,
