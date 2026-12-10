@@ -15,7 +15,8 @@ Two ways to call it:
   sdgen.py --job job.json --out dir
       Runs a list of tasks {"name","prompt","w","h","seed","steps","ref":[names of earlier tasks or paths]} and writes
       report.json with seconds and peak RSS per image.
-env: SDCPP_HOME (default ~/sdcpp; see setup_sdcpp.sh), SD_THREADS (default: all cores), SD_AREA (pixels per image for
+env: SDCPP_HOME (default ~/sdcpp; see setup_sdcpp.sh), SD_BIN (another sd-cli build), SD_DIFFUSION (diffusion model file
+     in $SDCPP_HOME/models), SD_EXTRA (extra sd-cli flags), SD_THREADS (default: all cores), SD_AREA (pixels per image for
      --aspect, default 1024*576), SD_NICE (niceness of sd-cli, default 10, so a render running beside it keeps priority)
 Exit codes as gen_image.py: 0 ok, 2 no image, 3 wrong aspect, 4 setup problem (missing binary/model/reference, bad argument).
 """
@@ -23,8 +24,10 @@ import argparse, hashlib, json, os, resource, struct, subprocess, sys, time
 from fractions import Fraction
 
 H = os.environ.get("SDCPP_HOME", os.path.expanduser("~/sdcpp"))
-BIN = os.path.join(H, "bin", "sd-cli"); M = os.path.join(H, "models")
-MODEL = {"diffusion": "flux-2-klein-4b-Q4_0.gguf", "llm": "Qwen3-4B-Q4_K_M.gguf", "vae": "flux2-vae.safetensors"}
+BIN = os.environ.get("SD_BIN") or os.path.join(H, "bin", "sd-cli"); M = os.path.join(H, "models")
+MODEL = {"diffusion": os.environ.get("SD_DIFFUSION", "flux-2-klein-4b-Q4_0.gguf"), "llm": "Qwen3-4B-Q4_K_M.gguf",
+         "vae": "flux2-vae.safetensors"}
+EXTRA = os.environ.get("SD_EXTRA", "").split()   # extra sd-cli flags, e.g. "--attn-type flash"
 LICENCES = {"stable-diffusion.cpp": "MIT", "FLUX.2 [klein] 4B": "Apache-2.0", "Qwen3-4B": "Apache-2.0",
             "FLUX.2 VAE": "Apache-2.0"}
 MIN_BYTES = 8 * 1024
@@ -116,20 +119,33 @@ def gen(prompt, out_png, w, h, refs=(), seed=42, steps=4, timeout=None):
            "--cfg-scale", "1.0", "--sampling-method", "euler", "--seed", str(seed), "-o", out_png,
            "-t", os.environ.get("SD_THREADS", str(os.cpu_count()))]
     for r in refs: cmd += ["-r", r]
+    cmd += EXTRA
     nice = int(os.environ.get("SD_NICE", "10"))
     t0 = time.time(); before = resource.getrusage(resource.RUSAGE_CHILDREN).ru_maxrss
     try:
         p = subprocess.run(cmd, capture_output=True, text=True, timeout=timeout,
                            preexec_fn=(lambda: os.nice(nice)) if nice else None)
         rc, tail = p.returncode, (p.stdout + p.stderr)[-1500:]
+        stages = stage_times(p.stdout + p.stderr)
     except subprocess.TimeoutExpired as e:
+        stages = {}
         rc, tail = -9, f"timed out after {timeout} s\n" + ((e.stdout or b"")[-800:].decode(errors="ignore") if isinstance(e.stdout, bytes) else str(e.stdout or "")[-800:])
     sec = time.time() - t0; rss = resource.getrusage(resource.RUSAGE_CHILDREN).ru_maxrss
     for r in refs:
         if ".ref" in os.path.basename(r) and r.startswith(out_png[:-4]): os.remove(r)
     ok = rc == 0 and os.path.exists(out_png) and os.path.getsize(out_png) >= MIN_BYTES
     return {"ok": ok, "sec": round(sec, 1), "peak_rss_gb": round(max(rss, before) / 1e6, 2), "w": w, "h": h, "steps": steps,
-            "seed": seed, "refs": shown, "tail": "" if ok else tail}
+            "seed": seed, "refs": shown, "stages": stages, "tail": "" if ok else tail}
+
+
+def stage_times(log):
+    """sd-cli's own timings ("... completed, taking 12.34s", "loading tensors completed, taking ..."): where the time goes."""
+    import re
+    out = {}
+    for m in re.finditer(r"([A-Za-z_][\w /.-]{2,60}?)\s+(?:completed|done),?\s+(?:taking|in)\s+([\d.]+)\s*(ms|s)\b", log):
+        k = m.group(1).strip().split("] ")[-1][-40:]; v = float(m.group(2)) / (1000 if m.group(3) == "ms" else 1)
+        out[k] = round(out.get(k, 0) + v, 2)
+    return out
 
 
 def main():

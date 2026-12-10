@@ -1,0 +1,91 @@
+name: Image generator speed bench (stable-diffusion.cpp variants, CPU)
+
+# Same tasks, one free standard runner per variant, in parallel: build (portable AVX2 vs -march=native), attention type,
+# reference size, Q4_0 vs Q8_0. Trigger: push toon/imggen/bench/<name>.json {"tasks": [...], "variants": [{id, build, q8, env}]}.
+# Timings (per-stage, from sd-cli's own log) are printed; images + report are an encrypted prerelease imgbench-<name>-<id>
+# (key wrapped with toon/keys/toon-pub.pem, like every other output). The test prompts are generic, not from a screenplay.
+on:
+  push:
+    branches: [main]
+    paths: ["toon/imggen/bench/*.json"]
+
+permissions:
+  contents: write
+
+concurrency: { group: imggen-bench, cancel-in-progress: false }
+
+jobs:
+  plan:
+    runs-on: ubuntu-24.04
+    outputs:
+      name: ${{ steps.p.outputs.name }}
+      variants: ${{ steps.p.outputs.variants }}
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 2 }
+      - id: p
+        run: |
+          f=$(git diff --name-only --diff-filter=AM HEAD~1 HEAD -- 'toon/imggen/bench/*.json' | head -1)
+          echo "name=$(basename "$f" .json)" >> "$GITHUB_OUTPUT"
+          echo "variants=$(python3 -c "import json,sys; print(json.dumps(json.load(open(sys.argv[1]))['variants']))" "$f")" >> "$GITHUB_OUTPUT"
+
+  bench:
+    needs: plan
+    runs-on: ubuntu-24.04
+    timeout-minutes: 300
+    strategy:
+      fail-fast: false
+      matrix:
+        v: ${{ fromJSON(needs.plan.outputs.variants) }}
+    env:
+      SDCPP_HOME: ${{ github.workspace }}/../sdcpp
+      SDCPP_REF: 1f843098c1f25f432846aa7e4fc11011b53ff51c
+      SD_BUILD: ${{ matrix.v.build }}
+      SD_Q8: ${{ matrix.v.q8 && '1' || '0' }}
+      GH_TOKEN: ${{ github.token }}
+      N: ${{ needs.plan.outputs.name }}
+      V: ${{ matrix.v.id }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: CPU
+        id: cpu
+        run: |
+          lscpu | grep -E "Model name|^CPU\(s\)|Thread|Core|Socket"; lscpu | grep Flags | tr ' ' '\n' | grep -E "avx|amx|vnni|bf16|fma|f16c" | tr '\n' ' '; echo
+          echo "model=$(lscpu | sed -n 's/^Model name:[[:space:]]*//p' | tr -c 'A-Za-z0-9' '-')" >> "$GITHUB_OUTPUT"
+      - uses: actions/cache@v4
+        with:
+          path: ${{ github.workspace }}/../sdcpp/bin
+          key: sdcpp-bin-${{ env.SDCPP_REF }}-${{ matrix.v.build }}-${{ matrix.v.build == 'native' && steps.cpu.outputs.model || 'any' }}-v2
+      - uses: actions/cache@v4
+        with:
+          path: ${{ github.workspace }}/../sdcpp/models
+          key: sdcpp-models-flux2-klein-4b-${{ matrix.v.q8 && 'q4q8' || 'q4' }}-v1
+          restore-keys: sdcpp-models-flux2-klein-4b-q4-v1
+      - name: Setup
+        run: |
+          T0=$(date +%s); sh toon/imggen/setup_sdcpp.sh >/dev/null; echo "setup $(( $(date +%s) - T0 )) s"
+          ls -la "$SDCPP_HOME/bin" "$SDCPP_HOME/models"
+      - name: Generate
+        run: |
+          f=toon/imggen/bench/$N.json; mkdir -p "out/$V"
+          python3 -c "import json,sys; v=[x for x in json.load(open(sys.argv[1]))['variants'] if x['id']==sys.argv[2]][0]; print('\n'.join(f'{k}={w}' for k,w in v.get('env',{}).items()))" "$f" "$V" > env.txt
+          cat env.txt; set -a; . ./env.txt; set +a
+          [ "$SD_BUILD" = native ] && export SD_BIN="$SDCPP_HOME/bin/sd-cli-native"
+          python3 -c "import json,sys; j=json.load(open(sys.argv[1])); j.pop('variants'); json.dump(j, open('job.json','w'))" "$f"
+          /usr/bin/time -v python3 toon/imggen/sdgen.py --job job.json --out "out/$V" 2> "out/$V/time.txt" || echo "::warning::$V had failures"
+          grep -E "Maximum resident|Elapsed" "out/$V/time.txt"
+          python3 -c "
+          import json,sys
+          for r in json.load(open(sys.argv[1])): print(f\"{r['name']:12} {r['w']}x{r['h']} refs={len(r['refs'])} ok={r['ok']} total={r['sec']}s stages={r.get('stages')}\")
+          " "out/$V/report.json"
+      - name: Publish (encrypted)
+        if: always()
+        run: |
+          [ -d "out/$V" ] || exit 0
+          t="imgbench-$N-$V"; k=$(openssl rand -hex 32)
+          tar -cf - -C out "$V" | openssl enc -aes-256-cbc -pbkdf2 -iter 200000 -salt -pass "pass:$k" -out "$t.bundle.enc"
+          printf '%s' "$k" | openssl pkeyutl -encrypt -pubin -inkey toon/keys/toon-pub.pem -pkeyopt rsa_padding_mode:oaep -out "$t.key.enc"
+          unset k; sha256sum "$t.bundle.enc" > "$t.bundle.sha256"
+          gh release delete "$t" -y --cleanup-tag 2>/dev/null || true
+          gh release create "$t" --prerelease --title "$t (encrypted)" --notes "Encrypted image-generator bench output." \
+            "$t.bundle.enc" "$t.key.enc" "$t.bundle.sha256"

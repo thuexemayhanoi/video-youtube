@@ -1,0 +1,71 @@
+{
+ "steps": 4,
+ "note": "speed bench 02: same prompts/seeds as bench-01 (mg_ref no ref 768x1024, mg_shock 1 ref 1024x576, mg_station no ref 1024x576)",
+ "tasks": [
+  {
+   "name": "mg_ref",
+   "w": 768,
+   "h": 1024,
+   "seed": 7,
+   "prompt": "Character reference: a 16-year-old high-school girl named Rin, short black bob haircut with one star-shaped hair clip on the left, round glasses, sailor school uniform with a dark scarf, holding a small spiral notebook. Front view, half body, neutral calm expression, plain white background. Black-and-white Japanese manga page art inked with a G-pen: crisp tapering lines, thick outer contour, thin inner detail, solid spot blacks in hair and deep shadow, fine parallel hatching, halftone screentone dots for greys. No text, no letters, no speech balloons, no signature."
+  },
+  {
+   "name": "mg_shock",
+   "w": 1024,
+   "h": 576,
+   "seed": 12,
+   "ref": [
+    "mg_ref"
+   ],
+   "prompt": "Close-up of the same girl as in the reference image (same face, bob haircut, star hair clip, round glasses) looking shocked, eyes wide, a sweat drop on her cheek, dramatic focus lines radiating behind her head, manga panel. Black-and-white Japanese manga page art inked with a G-pen: crisp tapering lines, thick outer contour, thin inner detail, solid spot blacks in hair and deep shadow, fine parallel hatching, halftone screentone dots for greys. No text, no letters, no speech balloons, no signature."
+  },
+  {
+   "name": "mg_station",
+   "w": 1024,
+   "h": 576,
+   "seed": 13,
+   "prompt": "An empty old train station platform at night, a big round station clock reading 2:17, long dramatic shadows, a single flickering lamp, wide establishing manga panel. Black-and-white Japanese manga page art inked with a G-pen: crisp tapering lines, thick outer contour, thin inner detail, solid spot blacks in hair and deep shadow, fine parallel hatching, halftone screentone dots for greys. No text, no letters, no speech balloons, no signature."
+  }
+ ],
+ "variants": [
+  {
+   "id": "base",
+   "build": "avx2",
+   "env": {}
+  },
+  {
+   "id": "native",
+   "build": "native",
+   "env": {}
+  },
+  {
+   "id": "native-flash",
+   "build": "native",
+   "env": {
+    "SD_EXTRA": "--attn-type flash"
+   }
+  },
+  {
+   "id": "native-int8attn",
+   "build": "native",
+   "env": {
+    "SD_EXTRA": "--attn-type int8"
+   }
+  },
+  {
+   "id": "native-ref512",
+   "build": "native",
+   "env": {
+    "SD_REF_AREA": "262144"
+   }
+  },
+  {
+   "id": "native-q8",
+   "build": "native",
+   "q8": true,
+   "env": {
+    "SD_DIFFUSION": "flux-2-klein-4b-Q8_0.gguf"
+   }
+  }
+ ]
+}
