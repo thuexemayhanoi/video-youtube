@@ -43,3 +43,4 @@ Rule: an episode is DONE only when final MP4 + thumbnail + SRT + metadata are on
 | RH-07 | rubber-hose | DELIVERED (hook+thumbnail) | QA PASS 12/12 | 12:02 | https://drive.google.com/drive/folders/10TbPqbSPrCO9l1is1x7nE0A9WctY6irX | 2026-12-10 16:47Z |
 | RH-08 | rubber-hose | DELIVERED (hook+thumbnail) | QA PASS 12/12 | 11:50 | https://drive.google.com/drive/folders/1iROVpCwespjopEk7Buw3PkbE47WoIu_- | 2026-12-10 17:01Z |
 | AN-08 | cel-anime-80s | DELIVERED (hook+thumbnail) | QA PASS 12/12 | 13:00 | https://drive.google.com/drive/folders/1o36FJt7p6iaIJ_6DqrcP-3wplBzLrwom | 2026-12-10 17:11Z |
+| AN-06 | cel-anime-80s | DELIVERED (hook+thumbnail) | QA PASS 12/12 | 12:51 | https://drive.google.com/drive/folders/1ZMAWHd3DC3fvuxbOTCiQTLiYGMZZiTAF | 2026-12-10 17:22Z |
