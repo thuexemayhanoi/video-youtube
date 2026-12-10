@@ -1,0 +1,11 @@
+{
+  "id": "demo-001",
+  "status": "ready",
+  "title": "デモ：APIから自動で動画を作成",
+  "description": "ytstudio パイプラインのテスト動画です。",
+  "scenes": [
+    { "heading": "デモ：APIから自動で動画を作成", "narration": "これはJSONの台本から自動で作成したデモ動画です。" },
+    { "label": "01", "heading": "APIからデータを取得", "text": "WordPress、RSS、JSONに対応しています。", "narration": "まず、WordPressやRSS、JSONのAPIからデータを取得して台本にします。" },
+    { "label": "02", "heading": "音声と字幕を自動生成", "text": "チャンネルごとに声と言語を設定できます。", "narration": "次に、チャンネルごとの声で読み上げ、字幕も自動で作成します。" }
+  ]
+}

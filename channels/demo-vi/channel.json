@@ -1,0 +1,12 @@
+{
+  "name": "Kênh Demo Tiếng Việt",
+  "language": "vi",
+  "formats": ["long", "short"],
+  "tts": { "provider": "edge", "voice": "vi-VN-HoaiMyNeural", "rate": "+0%" },
+  "subtitles": { "burn_long": false, "burn_short": true },
+  "theme": { "primary": "#264653", "accent": "#e9c46a" },
+  "outro": { "heading": "Đăng ký kênh để xem tập tiếp theo", "narration": "Đăng ký kênh để xem tập tiếp theo nhé." },
+  "default_tags": ["demo"],
+  "hashtags": ["#demo"],
+  "description_footer": "Video được dựng tự động bằng ytstudio."
+}

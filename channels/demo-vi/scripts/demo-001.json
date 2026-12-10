@@ -1,0 +1,34 @@
+{
+  "id": "demo-001",
+  "status": "ready",
+  "title": "DEMO: Quy trình tạo video YouTube tự động từ API",
+  "description": "Video mẫu kiểm tra pipeline ytstudio: kéo dữ liệu từ API, lồng tiếng, phụ đề và ghép video.",
+  "tags": ["tự động hóa", "youtube"],
+  "scenes": [
+    {
+      "heading": "DEMO: Tạo video YouTube tự động từ API",
+      "narration": "Đây là video mẫu được dựng hoàn toàn tự động từ một kịch bản JSON."
+    },
+    {
+      "label": "01",
+      "heading": "Kéo dữ liệu từ API",
+      "text": "WordPress, RSS hoặc bất kỳ JSON nào đều thành kịch bản.",
+      "narration": "Bước một, hệ thống kéo dữ liệu từ WordPress, RSS hoặc một API JSON bất kỳ, rồi chuyển thành kịch bản.",
+      "chapter": true
+    },
+    {
+      "label": "02",
+      "heading": "Lồng tiếng và phụ đề",
+      "text": "Mỗi kênh có giọng đọc, ngôn ngữ và phong cách riêng.",
+      "narration": "Bước hai, mỗi cảnh được lồng tiếng theo giọng đọc của kênh, đồng thời tạo phụ đề tự động.",
+      "chapter": true
+    },
+    {
+      "label": "03",
+      "heading": "Ghép video 16:9 và Shorts 9:16",
+      "text": "Kèm thumbnail, phụ đề SRT và metadata để đăng YouTube.",
+      "narration": "Bước ba, các cảnh được ghép thành video ngang và Shorts dọc, kèm thumbnail, phụ đề và mô tả.",
+      "chapter": true
+    }
+  ]
+}
