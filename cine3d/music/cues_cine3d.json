@@ -1,0 +1,7 @@
+[
+ {"name": "stylized", "caption": "Warm orchestral score for a family animated feature film, sweeping strings, french horn melody, celesta and piano sparkles, soft choir pad, sense of wonder building to a hopeful swell, cinematic, no vocals", "bpm": 92, "key": "D major", "seed": 301, "dur": 60},
+ {"name": "lowpoly", "caption": "Calm ambient exploration score for an indie open-world game trailer, marimba and kalimba ostinato, airy synth pads, soft hand percussion, gentle flute melody, hopeful and peaceful, no vocals", "bpm": 100, "key": "F major", "seed": 302, "dur": 60},
+ {"name": "celshaded", "caption": "Energetic anime action adventure score, driving taiko and drum kit, punchy electric guitar riffs, brass stabs, fast string ostinato, heroic synth lead, bright and exciting, no vocals", "bpm": 150, "key": "E minor", "seed": 303, "dur": 60},
+ {"name": "claymation", "caption": "Whimsical stop-motion comedy score, pizzicato strings, clarinet melody, bouncy tuba bass, glockenspiel and woodblock accents, playful and cosy, British village charm, no vocals", "bpm": 112, "key": "G major", "seed": 304, "dur": 60},
+ {"name": "photoreal", "caption": "Elegant minimal cinematic score for a premium short film, solo felt piano, warm cello line, soft ambient textures and gentle swells, slow and emotional, intimate, no vocals", "bpm": 72, "key": "A minor", "seed": 305, "dur": 60}
+]

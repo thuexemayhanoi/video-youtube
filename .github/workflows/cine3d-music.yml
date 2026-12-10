@@ -1,0 +1,87 @@
+name: Cine3D music cues (ACE-Step 1.5, CPU)
+
+# Generates the Cine3D test-clip cues on GitHub runners, one cue per job, in parallel (same method as the Toon library, separate
+# folder and trigger so Toon Universe is untouched). Trigger: push cine3d/music/jobs/<name>.json = {"style": "cine3d", "cues": []}.
+# ACE-Step 1.5 (MIT) and its weights (ACE-Music/Ace-Step1.5, MIT) are pinned in production-kit/versions.lock.
+on:
+  push:
+    branches: [main]
+    paths: ["cine3d/music/jobs/*.json"]
+
+permissions:
+  contents: write
+
+
+jobs:
+  plan:
+    runs-on: ubuntu-24.04
+    outputs:
+      cues: ${{ steps.c.outputs.cues }}
+      style: ${{ steps.c.outputs.style }}
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 2 }
+      - id: c
+        run: |
+          f=$(git diff --name-only --diff-filter=AM HEAD~1 HEAD -- 'cine3d/music/jobs/*.json' | head -1)
+          python3 - "$f" >> "$GITHUB_OUTPUT" <<'PY'
+          import json, os, sys
+          j = json.load(open(sys.argv[1])); st = j["style"]
+          names = [c["name"] for c in json.load(open(f"cine3d/music/cues_{st}.json"))]
+          want = j.get("cues") or [n for n in names if not os.path.exists(f"cine3d/music/{st}/{n}.ogg")]
+          assert all(n in names for n in want), want
+          print("style=" + st); print("cues=" + json.dumps(want))
+          PY
+          cat "$GITHUB_OUTPUT"
+
+  gen:
+    needs: plan
+    if: needs.plan.outputs.cues != '[]'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      matrix:
+        cue: ${{ fromJSON(needs.plan.outputs.cues) }}
+    env:
+      STYLE: ${{ needs.plan.outputs.style }}
+      VIDEO_KIT: ${{ github.workspace }}/../video-kit
+    steps:
+      - uses: actions/checkout@v4
+      - name: Free disk (model bundle is ~10 GB)
+        run: |
+          sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc /opt/hostedtoolcache/CodeQL /usr/local/share/boost || true
+          df -h / | tail -1; free -g | head -2
+      - name: Install ACE-Step 1.5 (CPU) + weights
+        run: |
+          curl -LsSf https://astral.sh/uv/install.sh | sh; echo "$HOME/.local/bin" >> "$GITHUB_PATH"; export PATH="$HOME/.local/bin:$PATH"
+          bash production-kit/install.sh acestep
+      - name: Generate cue ${{ matrix.cue }}
+        run: |
+          export ACESTEP_DIR="$VIDEO_KIT/src/ACE-Step-1.5" ACESTEP_PY="$VIDEO_KIT/acestep-venv/bin/python" CUES_OUT="$RUNNER_TEMP/cues"
+          /usr/bin/time -v "$ACESTEP_PY" cine3d/music/gen_cues.py "$STYLE" "${{ matrix.cue }}" 2> >(tail -25 >&2)
+          ls -la "$CUES_OUT"
+      - uses: actions/upload-artifact@v4
+        with: { name: "cue-${{ matrix.cue }}", path: "${{ runner.temp }}/cues/${{ matrix.cue }}.wav", retention-days: 3, if-no-files-found: error }
+
+  commit:
+    needs: [plan, gen]
+    if: always() && needs.plan.outputs.cues != '[]'
+    runs-on: ubuntu-24.04
+    env:
+      STYLE: ${{ needs.plan.outputs.style }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: { path: "${{ runner.temp }}/a", pattern: "cue-*" }
+      - name: Convert to OGG and commit
+        run: |
+          sudo apt-get -qq update && sudo apt-get -qq install -y ffmpeg >/dev/null
+          mkdir -p "cine3d/music/$STYLE"; n=0
+          for w in "$RUNNER_TEMP"/a/cue-*/*.wav; do [ -f "$w" ] || continue
+            b=$(basename "$w" .wav); ffmpeg -nostdin -loglevel error -y -i "$w" -c:a libvorbis -q:a 6 "cine3d/music/$STYLE/$b.ogg"; n=$((n+1)); done
+          ls -la "cine3d/music/$STYLE"; [ "$n" -gt 0 ] || { echo "no cue generated"; exit 1; }
+          git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add "cine3d/music/$STYLE"; git commit -qm "cine3d: $STYLE cue library (+$n cues, ACE-Step 1.5 on Actions)"
+          for i in 1 2 3 4; do git pull -q --rebase origin main && git push -q origin HEAD:main && break; sleep $((i*5)); done
+          echo "total: $(ls cine3d/music/$STYLE/*.ogg | wc -l) / $(python3 -c "import json;print(len(json.load(open('cine3d/music/cues_$STYLE.json'))))")"
