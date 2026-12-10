@@ -1,8 +1,8 @@
 {
  "id": "CH-05",
- "state": "building",
+ "state": "success",
  "run": "48560776108",
- "at": "2026-12-10T14:12:43.021526+00:00",
+ "at": "2026-12-10T14:16:46.640218+00:00",
  "writer": {
   "model": "claude-sonnet-5-5",
   "calls": [
@@ -55,8 +55,15 @@
    "scenes": 10
   }
  },
- "timeline_dur": null,
+ "timeline_dur": "759",
  "qa": null,
  "bench": null,
- "mix": null
+ "mix": null,
+ "log": [
+  "[14:12:44] CH-05 voices",
+  "voices: 174 lines, 523.4 s of speech, synthesized 174",
+  "[14:16:42] CH-05 timeline",
+  "timeline: 759.2 s (12.65 min), 10 scenes, 174 lines (523 s speech), 221 shots",
+  "[14:16:42] CH-05 art: 39 images missing; drawn by toon-art.yml workers (art_drive.py), stopping here"
+ ]
 }
