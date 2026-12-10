@@ -1,0 +1,9 @@
+gen/
+up/
+img/
+out/
+stills/
+fonts/
+kit.js
+tools/prep.py
+events.json

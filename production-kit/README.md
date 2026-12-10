@@ -25,7 +25,7 @@ Thư mục này + Google Drive là nơi lưu lâu dài. Phiên mới: `bash prod
 | Local Audio Lab + Foley | ✅ | `audio-lab/`, SFX procedural |
 | edge-tts (vi-VN) | ✅ qua proxy | Được chủ sở hữu duyệt dùng thương mại |
 | ytstudio (repo này) | ✅ | Claude API viết kịch bản, GitHub Actions render, Drive qua MCP |
-| Image generator line-art | ❌ thiếu | Hiện vẽ bằng code (`draw_scenes.py`) |
+| Image generator (sd.cpp + FLUX.2 klein 4B) | ✅ đã test, pin `1f84309` | MIT + Apache-2.0, CPU, không API key. `install.sh imagegen`, `$LEMO_GEN_IMAGE`; xem `toon/imggen/README.md` |
 
 ## Quy trình whiteboard đã kiểm chứng
 1. SRT tiếng Việt → `make_annotations.py` (chia cảnh theo câu, map cue → vùng vẽ).

@@ -5,7 +5,8 @@ Free, offline after setup, no API key, commercial use allowed: **stable-diffusio
 | File | What it does |
 |---|---|
 | `setup_sdcpp.sh` | Builds `sd-cli` at a pinned commit (portable AVX2 build) and downloads the three model files. Re-runs are no-ops. |
-| `sdgen.py` | Generator CLI. Same arguments as Lemo-Opuscar `core/image/gen_image.py` (prompt, `--aspect`, `--ref`, `--out`, `--name`, `--check`, exit codes 0/2/4) plus `--job` for a batch with references between tasks and a timing/RAM report. |
+| `sdgen.py` | Generator CLI. Same arguments as Lemo-Opuscar `core/image/gen_image.py` (prompt, `--aspect`, `--ref`, `--edit`, `--out`, `--name`, `--timeout`, `--retries`, `--check`, exit codes 0/2/3/4) plus `--job` for a batch with references between tasks and a timing/RAM report. |
+| `examples/manga-pilot/` | A 46 s Lemo-Opuscar Manga Panels pilot made only from this generator (prompts, film code, mix, build; no images in git). |
 | `jobs/*.json` | Batch jobs. Pushing one runs `.github/workflows/imggen.yml` and publishes the images as an encrypted prerelease `imggen-<name>`. |
 | `../pipeline/art.py` | Plans a film's drawings from its screenplay (character body references, five expression busts per character made from that reference, one background per set, insert close-ups, a cover) and prints them for the engine. |
 | `../engine/panels/prep.py` | The print step: manga screentone (lines kept, flat greys turned into 45° dots, one spot colour) or cut-paper (keyed figure, card edge, print colours). |
@@ -54,3 +55,87 @@ It prints the saved path and uses the same exit codes, so a style's `gen_all.sh`
 
 No key or login is used. Generated images of unreleased films are published only inside AES-256 bundles whose key is wrapped with
 `toon/keys/toon-pub.pem`; the private key is never in the repository.
+
+## Lemo-Opuscar drop-in: what is verified (parallel session, 2026-12-10)
+
+`sdgen.py` takes every argument Lemo's `core/image/gen_image.py` takes, so a style's own generation script runs unchanged once
+`GEN` points at it (`production-kit/install.sh imagegen` links it as `$VK/bin/gen_image_local.py`, `env.sh` exports `$LEMO_GEN_IMAGE`):
+
+```
+GEN=$LEMO_GEN_IMAGE            # instead of GEN="$LIB/core/image/gen_image.py" in tools/gen_all.sh
+python3 "$GEN" --check         # exit 0 when sd-cli + the three model files are there
+python3 "$GEN" "<prompt> $(cat tools/style_suffix.txt)" --aspect 16:9 --out gen --name run --ref gen/char_ref_*.png --timeout 360
+```
+
+| Lemo contract | sdgen.py |
+|---|---|
+| `--timeout` / `--retries` / `--reasoning` (the demos pass `--timeout 360`) | accepted; `--timeout` is raised to at least 1800 s on CPU; `--reasoning` is ignored |
+| exit 0 / 2 / 3 / 4 | same: 2 no image, 3 wrong aspect, 4 setup (missing binary, model or reference, bad argument, `--edit` without `--ref`) |
+| `--edit` (first `--ref` is the image to change) | FLUX.2 reference editing: "Edit image 1 … keep everything else"; output keeps the image's aspect when `--aspect` is not given |
+| output `<out>/<name>_<date-time>.png`, path printed | same, plus `<name>_<date-time>.json` (prompt, seed, refs, model files, licences, seconds, peak RAM) for the film's `CREDITS` |
+| re-running a script redraws the same picture | the seed comes from `--name` unless `--seed` is given; a retry uses the next seed |
+
+Lemo's own `gen_image.py --check` still answers "codex not found" (exit 4): in the film brief, answer its "which image tool?"
+question with this generator (Lemo's "another image tool" path, `core/README.md`, "Image generation"). Do not edit Lemo's `core/`.
+
+CPU knobs: `SD_AREA` (pixels per image, default 1024×576), `SD_REF_AREA` (shrink references first; each reference costs as many
+tokens as its pixels), `SD_THREADS`, `SD_NICE` (default 10, so a render running beside it keeps priority).
+
+## Measured on a 2-vCPU container (Xeon 2.1 GHz, AVX-512, 7.8 GB RAM, no GPU)
+
+Same pins as above (sd.cpp `1f84309`, klein 4B Q4_0, Qwen3-4B Q4_K_M, FLUX.2 VAE), 4 steps, Euler, `-t 2`.
+
+| Job | Size | References | Time | Peak RAM |
+|---|---|---|---|---|
+| text-to-image, short prompt | 512×512 | — | 11.4 min (text 9 s · sampling 617 s ≈ 150 s/step · VAE decode 56 s) | ~2.9 GB |
+| character reference, Lemo manga prompt (~250 words with the style suffix) | 416×560 | — | 11.0 min | 2.95 GB |
+| background, no reference (Lemo prompt + suffix) | 640×368 | — | 13.2 min | 2.95 GB |
+| new pose from the reference | 640×368 | 1 (shrunk to 288×384) | 17.4 min | 3.23 GB |
+| eye close-up from the reference (ESRGAN ran beside it) | 736×320 | 1 | 18.9 min | 3.24 GB |
+| back view from the reference (ESRGAN ran beside it) | 416×560 | 1 | 21.7 min | 3.23 GB |
+| Real-ESRGAN anime 6B ×4, 1 thread beside a generation | 416×560 → 1664×2240 | — | 4.6–5.2 min | < 1 GB |
+| Lemo render of the 46 s pilot, 1080p30, 2 workers | — | — | 2.5 min | — |
+
+- Weights are loaded per phase (text encoder 1.8 GB → freed → DiT 2.35 GB → VAE 0.1 GB), so peak RAM stays near 3 GB: a 4 GB
+  machine is enough. Speed is the limit: plan ~11 min per plain image and ~17 min per image with one reference on 2 vCPUs;
+  a free 4-vCPU runner is about twice as fast, an 8-core desktop about four times.
+- Text tokens join the image tokens in the DiT, and a reference adds its own tokens: a 250-word prompt adds ~300 tokens to the
+  ~900 of a 640×368 image, a 288×384 reference another ~430. Keep prompts tight and shrink references (`SD_REF_AREA`).
+- Building `sd-cli` from source took ~40 min on 2 vCPUs (PCH on). With `-DSD_BUILD_PCH=OFF` this commit fails
+  (`name_conversion.cpp` misses `#include <set>`); `setup_sdcpp.sh` already force-includes it.
+- Small, CPU-sized drawings print well once upscaled ×4 with Real-ESRGAN x4plus anime 6B (BSD-3-Clause,
+  `sd-cli -M upscale --upscale-model RealESRGAN_x4plus_anime_6B.pth`) before the screentone step.
+
+## Character consistency test (Manga Panels prompts, one reference, CPU sizes)
+
+Pilot "2:17" (`examples/manga-pilot/`, 46 s, Lemo-Opuscar Manga Panels): one character reference (`mio_ref`, no reference
+itself), then three drawings each given that same reference (`--ref`, never a later output), plus two backgrounds. All six
+were usable on the first try; nothing was redrawn.
+
+| Drawing | Kept from the reference | Drift |
+|---|---|---|
+| `mio_run` full-body leap, 16:9 | face, blunt bangs, duffle coat with toggles, checked scarf, backpack, the red ticket in her hand | the single high ponytail became twin tails |
+| `mio_eye` eye close-up, 21:9 | bangs, eye shape and liner, sweat drop, lamp in the iris | the mole is out of frame |
+| `mio_back` back view, 3:4 | single high ponytail with the white ribbon, scarf, coat, backpack, red ticket in the right hand | framed to the knees instead of full body |
+
+- Flat pure green (#00FF00) backgrounds and the flat pure red spot colour came out clean enough for Lemo's keyer and
+  `prep.py` without any fix-up; no lettering appeared when the prompt ended with the style suffix ("no text…").
+- Hairstyle is the weakest trait at CPU sizes: name it as a count in every prompt ("ONE single high ponytail, not twin tails")
+  and redraw a drifted drawing with `--seed <n>` rather than editing it.
+- Same reference for every shot, one reference per character, the character's 3–4 silhouette features repeated verbatim in
+  every prompt (Comfy-Org's consistent-characters technique, applied without their cloud service).
+
+## Other models checked (licence read from the Hugging Face model card metadata, 2026-12-10)
+
+| Model | Licence | Fit |
+|---|---|---|
+| FLUX.2 [klein] 4B (+ leejet GGUF) | Apache-2.0 | **used** |
+| FLUX.2 [klein] 9B · FLUX.1 [dev] family | non-commercial | excluded |
+| FLUX.3 Image Klein / Klein Base | "flux-kommunity-license", gated | excluded (gated, terms not verified) |
+| Anima / Anima2 (anime, light) | CircleStone Labs non-commercial | excluded |
+| SDXL-Turbo | Stability non-commercial community | excluded |
+| Z-Image-Turbo 6B | Apache-2.0 | fallback, slower |
+| Animagine XL 4.0 (SDXL anime) | OpenRAIL++ (commercial, with use restrictions) | possible fallback; no reference editing |
+| Segmind Vega / SSD-1B (distilled SDXL) | Apache-2.0 | fast fallback for backgrounds; no reference editing |
+| Stable Diffusion 1.5 + LCM-LoRA + IP-Adapter | CreativeML OpenRAIL-M / OpenRAIL++ / Apache-2.0 | fastest; IP-Adapter only through sd.cpp DGL scripts |
+| Real-ESRGAN x4plus anime 6B (upscaler) | BSD-3-Clause | used for the ×4 print upscale |

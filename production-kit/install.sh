@@ -50,7 +50,7 @@ fi
 if has ffmpeg; then  # FFmpeg 7+ (static, from PyPI imageio-ffmpeg) beside the system 6.x — never replaces it
   [ -x "$VK/ffmpeg7/.venv/bin/python" ] || uv venv -q --python 3.12 "$VK/ffmpeg7/.venv"
   uv pip install -q --python "$VK/ffmpeg7/.venv/bin/python" "imageio-ffmpeg==$IMAGEIO_FFMPEG"
-  ln -sf "$("$VK/ffmpeg7/.venv/bin/python" -c 'import imageio_ffmpeg as i;print(i.get_ffmpeg_exe())')" "$VK/bin/ffmpeg9"
+  ln -sf "$(env -u IMAGEIO_FFMPEG_EXE "$VK/ffmpeg7/.venv/bin/python" -c 'import imageio_ffmpeg as i;print(i.get_ffmpeg_exe())')" "$VK/bin/ffmpeg9"
   "$VK/bin/ffmpeg9" -hide_banner -version | head -1
 fi
 
