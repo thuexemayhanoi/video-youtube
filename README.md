@@ -10,19 +10,51 @@ Nhiệm vụ (Issue / file JSON / Run workflow)
 
 ---
 
-## 1. Cài Anthropic API vào GitHub (làm 1 lần)
+## 1. Kết nối Claude API với GitHub (làm 1 lần)
 
-1. **Lấy API key**: vào <https://console.anthropic.com> → đăng nhập (tài khoản Console tính tiền riêng với gói claude.ai)
-   → **Billing**: nạp credit và đặt **giới hạn chi tiêu** (spend limit) → **API Keys** → **Create Key** → copy key `sk-ant-...`.
-2. **Thêm vào repo**: GitHub → repo `video-youtube` → **Settings → Secrets and variables → Actions**
-   → **New repository secret**:
-   | Name | Bắt buộc | Dùng cho |
+Chọn **một** trong hai cách. Cả hai đều cần tài khoản <https://platform.claude.com> (Console, tính tiền riêng với gói claude.ai):
+vào **Billing** nạp credit và đặt **giới hạn chi tiêu** (spend limit) trước.
+
+### Cách A — "Quy trình CI" / Workload Identity Federation (khuyên dùng, không cần lưu key)
+
+GitHub Actions tự chứng minh danh tính bằng OIDC token ngắn hạn; không có key nào để lộ hay xoay vòng.
+
+1. Console → **Kết nối với Claude API** → chọn **Quy trình CI** → ô **GitHub Actions**
+   (hoặc <https://platform.claude.com/keys/workload-identity> → *Connect workload*).
+2. Điền quy tắc (federation rule):
+   | Trường | Giá trị |
+   |---|---|
+   | Issuer | `https://token.actions.githubusercontent.com` |
+   | Audience | `https://api.anthropic.com` |
+   | Subject prefix | `repo:thuexemayhanoi/video-youtube:` |
+   | Claim `repository_owner` | `thuexemayhanoi` |
+   | Workspace | workspace dùng cho dự án video (nên tạo riêng để theo dõi chi phí) |
+3. Wizard cấp các mã định danh (không phải bí mật). GitHub → **Settings → Secrets and variables → Actions → tab Variables** → thêm:
+   | Variable | Ví dụ | Bắt buộc |
    |---|---|---|
-   | `ANTHROPIC_API_KEY` | ✅ | Claude viết kịch bản |
-   | `PEXELS_API_KEY` | khuyên dùng | Ảnh minh hoạ miễn phí (<https://www.pexels.com/api/>) — không có thì dùng nền màu |
-   | `GOOGLE_TTS_API_KEY` | tuỳ chọn | Giọng Google Cloud TTS (khi kênh đặt `"provider": "google"`) |
-3. (Tuỳ chọn) tab **Variables** → `CLAUDE_MODEL` để đổi model. Mặc định: `claude-opus-5-5`.
-4. **Settings → Actions → General → Workflow permissions**: nếu workflow báo lỗi push hoặc comment, chọn *Read and write permissions*.
+   | `ANTHROPIC_FEDERATION_RULE_ID` | `fdrl_...` | ✅ |
+   | `ANTHROPIC_ORGANIZATION_ID` | UUID (Console → Settings → Organization) | ✅ |
+   | `ANTHROPIC_SERVICE_ACCOUNT_ID` | `svac_...` | ✅ |
+   | `ANTHROPIC_WORKSPACE_ID` | `wrkspc_...` | khi rule áp cho nhiều workspace |
+4. **Không** tạo secret `ANTHROPIC_API_KEY` (nếu có, workflow sẽ ưu tiên key).
+
+Workflow đã có `permissions: id-token: write` và tự lấy token mới trước mỗi lần gọi Claude.
+Nếu lỗi `401 Authentication failed`: Console → trang federation → tab lịch sử sẽ ghi lý do bị từ chối (ví dụ sai subject).
+
+### Cách B — "Nơi khác" / API key (nhanh nhất)
+
+1. Console → **API Keys** → **Create Key** → copy `sk-ant-...`.
+2. GitHub → **Settings → Secrets and variables → Actions → New repository secret** → `ANTHROPIC_API_KEY`.
+
+### Secrets/Variables khác
+
+| Tên | Loại | Dùng cho |
+|---|---|---|
+| `PEXELS_API_KEY` | Secret, khuyên dùng | Ảnh minh hoạ miễn phí (<https://www.pexels.com/api/>) — không có thì dùng nền màu |
+| `GOOGLE_TTS_API_KEY` | Secret, tuỳ chọn | Giọng Google Cloud TTS (khi kênh đặt `"provider": "google"`) |
+| `CLAUDE_MODEL` | Variable, tuỳ chọn | Đổi model. Mặc định: `claude-opus-5-5` |
+
+**Settings → Actions → General → Workflow permissions**: nếu workflow báo lỗi push hoặc comment, chọn *Read and write permissions*.
 
 > ⚠️ Không dán API key vào chat, code hay file commit. Chỉ lưu trong GitHub Secrets.
 

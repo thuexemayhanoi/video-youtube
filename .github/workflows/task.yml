@@ -38,6 +38,7 @@ on:
 permissions:
   contents: write
   issues: write
+  id-token: write   # Workload Identity Federation (đăng nhập Claude API không cần key)
 
 concurrency:
   group: video-task-${{ github.event.issue.number || github.run_id }}
@@ -55,6 +56,13 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 120
     env:
+      # Cách 1 (khuyên dùng): Workload Identity Federation — điền ở Settings -> Variables
+      ANTHROPIC_FEDERATION_RULE_ID: ${{ vars.ANTHROPIC_FEDERATION_RULE_ID }}
+      ANTHROPIC_ORGANIZATION_ID: ${{ vars.ANTHROPIC_ORGANIZATION_ID }}
+      ANTHROPIC_SERVICE_ACCOUNT_ID: ${{ vars.ANTHROPIC_SERVICE_ACCOUNT_ID }}
+      ANTHROPIC_WORKSPACE_ID: ${{ vars.ANTHROPIC_WORKSPACE_ID }}
+      ANTHROPIC_IDENTITY_TOKEN_FILE: ${{ github.workspace }}/../gha-oidc.jwt
+      # Cách 2: API key — Settings -> Secrets (bỏ trống nếu dùng cách 1)
       ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
       PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
       GOOGLE_TTS_API_KEY: ${{ secrets.GOOGLE_TTS_API_KEY }}
@@ -64,11 +72,15 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - name: Kiểm tra secret
+      - name: Kiểm tra đăng nhập Claude API
         if: github.event_name != 'issue_comment'
         run: |
-          if [ -z "$ANTHROPIC_API_KEY" ]; then
-            echo "::error::Chưa có secret ANTHROPIC_API_KEY (Settings -> Secrets and variables -> Actions)"
+          if [ -n "$ANTHROPIC_FEDERATION_RULE_ID" ] && [ -n "$ANTHROPIC_ORGANIZATION_ID" ]; then
+            echo "Đăng nhập: Workload Identity Federation (không dùng key)"
+          elif [ -n "$ANTHROPIC_API_KEY" ]; then
+            echo "Đăng nhập: API key"
+          else
+            echo "::error::Chưa cấu hình Claude API: thêm Variables ANTHROPIC_FEDERATION_RULE_ID + ANTHROPIC_ORGANIZATION_ID + ANTHROPIC_SERVICE_ACCOUNT_ID (WIF), hoặc Secret ANTHROPIC_API_KEY"
             exit 1
           fi
 

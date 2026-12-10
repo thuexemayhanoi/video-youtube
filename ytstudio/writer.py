@@ -128,10 +128,41 @@ def build_prompt(task: dict, channel: dict) -> str:
     return "\n\n".join(parts)
 
 
+CRED_VARS = ("ANTHROPIC_API_KEY", "ANTHROPIC_AUTH_TOKEN", "ANTHROPIC_FEDERATION_RULE_ID", "ANTHROPIC_ORGANIZATION_ID",
+             "ANTHROPIC_SERVICE_ACCOUNT_ID", "ANTHROPIC_WORKSPACE_ID", "ANTHROPIC_IDENTITY_TOKEN_FILE")
+
+
+def prepare_credentials():
+    """Chuẩn bị đăng nhập cho SDK.
+
+    - Bỏ biến rỗng (GitHub đặt secret/variable chưa tạo thành chuỗi rỗng; ANTHROPIC_API_KEY rỗng vẫn
+      được ưu tiên và làm hỏng Workload Identity Federation).
+    - Chạy trong GitHub Actions với WIF: lấy OIDC token MỚI (token GitHub chỉ sống ~5 phút) ghi vào
+      ANTHROPIC_IDENTITY_TOKEN_FILE ngay trước khi tạo client.
+    """
+    for k in CRED_VARS:
+        if k in os.environ and not os.environ[k].strip():
+            del os.environ[k]
+    url, bearer = os.environ.get("ACTIONS_ID_TOKEN_REQUEST_URL"), os.environ.get("ACTIONS_ID_TOKEN_REQUEST_TOKEN")
+    token_file = os.environ.get("ANTHROPIC_IDENTITY_TOKEN_FILE")
+    if "ANTHROPIC_API_KEY" in os.environ or not (url and bearer and token_file
+                                                and os.environ.get("ANTHROPIC_FEDERATION_RULE_ID")):
+        return
+    sep = "&" if "?" in url else "?"
+    req = urllib.request.Request(f"{url}{sep}audience=https://api.anthropic.com",
+                                 headers={"Authorization": f"Bearer {bearer}"})
+    with urllib.request.urlopen(req, timeout=30) as r:
+        jwt = json.loads(r.read())["value"]
+    with open(token_file, "w") as f:
+        f.write(jwt)
+    os.chmod(token_file, 0o600)
+
+
 def call_claude(prompt: str, model: str | None = None, client=None) -> tuple[dict, dict]:
     """Gọi Claude với structured output. Trả về (dữ liệu JSON, thông tin usage)."""
     if client is None:
         import anthropic
+        prepare_credentials()
         client = anthropic.Anthropic()
     model = model or os.environ.get("CLAUDE_MODEL") or DEFAULT_MODEL
     with client.beta.messages.stream(

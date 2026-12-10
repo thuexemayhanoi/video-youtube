@@ -99,3 +99,35 @@ class TestTasks(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class CredentialTest(unittest.TestCase):
+    def test_empty_vars_removed_and_no_fetch_with_key(self):
+        import os
+        from unittest import mock
+        from ytstudio import writer
+        env = {"ANTHROPIC_API_KEY": "", "ANTHROPIC_WORKSPACE_ID": " ", "ANTHROPIC_FEDERATION_RULE_ID": ""}
+        with mock.patch.dict(os.environ, env, clear=False), \
+                mock.patch("urllib.request.urlopen", side_effect=AssertionError("no fetch")):
+            writer.prepare_credentials()
+            for k in env:
+                self.assertNotIn(k, os.environ)
+
+    def test_wif_fetches_fresh_token(self):
+        import io, json, os, tempfile
+        from unittest import mock
+        from ytstudio import writer
+        tok = os.path.join(tempfile.mkdtemp(), "jwt")
+        env = {"ACTIONS_ID_TOKEN_REQUEST_URL": "https://example.invalid/t?v=1",
+               "ACTIONS_ID_TOKEN_REQUEST_TOKEN": "bearer", "ANTHROPIC_FEDERATION_RULE_ID": "fdrl_x",
+               "ANTHROPIC_IDENTITY_TOKEN_FILE": tok}
+        seen = {}
+
+        def fake_open(req, timeout=0):
+            seen["url"] = req.full_url
+            return io.BytesIO(json.dumps({"value": "jwt-123"}).encode())
+        with mock.patch.dict(os.environ, env, clear=False), mock.patch("urllib.request.urlopen", fake_open):
+            os.environ.pop("ANTHROPIC_API_KEY", None)
+            writer.prepare_credentials()
+        self.assertIn("&audience=https://api.anthropic.com", seen["url"])
+        self.assertEqual(open(tok).read(), "jwt-123")
