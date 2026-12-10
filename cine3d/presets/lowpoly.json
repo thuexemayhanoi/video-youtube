@@ -1,0 +1,21 @@
+{
+ "name": "Cinematic Low-poly 3D",
+ "set_demo": "island",
+ "fps": 30,
+ "prompt": "Cinematic low-poly 3D: faceted flat-shaded geometry with few segments, limited saturated palette, soft distance fog, tilt-shift miniature depth of field, golden-hour sun with long shadows, clean bloom, no textures.",
+ "opuscar98_refs": [
+  "1985 Out of Africa · 3D Biplane over the Rift Valley (golden light)"
+ ],
+ "engine_preset": {
+  "file": "engine/looks.js",
+  "key": "lowpoly",
+  "source": "{ ...base, id: 'lowpoly', seg: .35, flat: true, env: .15, exposure: 1.0,\n    post: { dof: { aper: 30, taps: 28, max: 12 }, bloom: [0.2, 0.4, 0.9], ao: false,\n      grade: { contrast: .06, sat: 1.18, warm: .12, lift: [.02, .02, .035], vignette: .25, grain: .012, letterbox: 0, ca: 0 }}}"
+ },
+ "reuse": {
+  "characters": "engine/rig.js (kid, bot) — colours, hair, hat, scarf, scale per film",
+  "motion": "rig actions: walk/run auto from path, sit, hold, holdup, wave, point, jump, nod, bounce, fly, sleep, wake, scan, tilt…",
+  "expressions": "neutral happy joy sad curious surprised determined (+ blink, talk from voice timing)",
+  "cameras": "engine/cams.js move / orbit / follow / static + fov, focus, shake, roll",
+  "sets": "engine/sets.js meadow, island, rooftops, kitchen, desk"
+ }
+}

@@ -1,0 +1,22 @@
+{
+ "name": "Stylized 3D Cinematic",
+ "set_demo": "meadow",
+ "fps": 30,
+ "prompt": "Feature-animation stylized 3D: soft PBR materials, sheen cloth, rounded characters with big expressive eyes, warm key light with cool rim, atmospheric haze, shallow depth of field, gentle bloom on practical lights, 2.39:1 letterbox, warm filmic grade.",
+ "opuscar98_refs": [
+  "1965 The Sound of Music · Storybook 3D Alpine Aerial",
+  "2017 The Shape of Water · 3D Underwater Teal Caustics (haze/colour)"
+ ],
+ "engine_preset": {
+  "file": "engine/looks.js",
+  "key": "stylized",
+  "source": "{ ...base, id: 'stylized', env: .35, exposure: 1.05,\n    post: { dof: { aper: 22, taps: 32, max: 14 }, bloom: [0.35, 0.6, 0.8], ao: false,\n      grade: { contrast: .12, sat: 1.12, warm: .25, lift: [.01, .005, .02], vignette: .38, grain: .02, letterbox: .12, ca: .6 }}}"
+ },
+ "reuse": {
+  "characters": "engine/rig.js (kid, bot) — colours, hair, hat, scarf, scale per film",
+  "motion": "rig actions: walk/run auto from path, sit, hold, holdup, wave, point, jump, nod, bounce, fly, sleep, wake, scan, tilt…",
+  "expressions": "neutral happy joy sad curious surprised determined (+ blink, talk from voice timing)",
+  "cameras": "engine/cams.js move / orbit / follow / static + fov, focus, shake, roll",
+  "sets": "engine/sets.js meadow, island, rooftops, kitchen, desk"
+ }
+}

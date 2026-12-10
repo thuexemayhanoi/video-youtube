@@ -1,0 +1,21 @@
+{
+ "name": "Claymation 3D",
+ "set_demo": "kitchen",
+ "fps": 12,
+ "prompt": "Stop-motion claymation look: matte plasticine with thumbprint noise, animated on twos (12 fps), slight surface boil every frame, warm tungsten practicals, miniature-set depth of field, soft vignette and film grain.",
+ "opuscar98_refs": [
+  "(no OPUSCAR 98 entry is claymation; look designed for Cine3D)"
+ ],
+ "engine_preset": {
+  "file": "engine/looks.js",
+  "key": "claymation",
+  "source": "{ ...base, id: 'claymation', fps: 12, boil: .0035, seg: .8, env: .1, exposure: 1.02,\n    post: { dof: { aper: 34, taps: 32, max: 16 }, bloom: [0.15, 0.4, 0.9], ao: false,\n      grade: { contrast: .1, sat: 1.08, warm: .3, lift: [.015, .01, 0], vignette: .42, grain: .03, letterbox: 0, ca: 0 }}}"
+ },
+ "reuse": {
+  "characters": "engine/rig.js (kid, bot) — colours, hair, hat, scarf, scale per film",
+  "motion": "rig actions: walk/run auto from path, sit, hold, holdup, wave, point, jump, nod, bounce, fly, sleep, wake, scan, tilt…",
+  "expressions": "neutral happy joy sad curious surprised determined (+ blink, talk from voice timing)",
+  "cameras": "engine/cams.js move / orbit / follow / static + fov, focus, shake, roll",
+  "sets": "engine/sets.js meadow, island, rooftops, kitchen, desk"
+ }
+}
