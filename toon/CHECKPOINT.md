@@ -18,3 +18,4 @@ Rule: an episode is DONE only when final MP4 + thumbnail + SRT + metadata are on
 | SF-10 | scifi-toon | QA_PASS · Drive (MP4 via app) · loudness fixed | 11/11 | 13:44 | https://drive.google.com/drive/folders/1FQBMOUPbCTbGAFpA23NvQYieMki2nFkO | 2026-12-10 11:29Z |
 | MC-02 | midcentury-toon | QA_PASS · Drive (MP4 via app) | 11/11 | 11:02 | https://drive.google.com/drive/folders/1uaBKFlINQ2M-qopFFzZtCHvGZq8hQVeD | 2026-12-10 11:42Z |
 | MC-01 | midcentury-toon | QA_PASS · Drive (MP4 via app) | 11/11 | 11:28 | https://drive.google.com/drive/folders/1Qj89CHTzIJ5BpNdQAzLNpGk23lj4o98k | 2026-12-10 11:46Z |
+| MC-04 | midcentury-toon | QA_PASS · Drive (MP4 via app) | 11/11 | 12:50 | https://drive.google.com/drive/folders/1IGMogCGglPsQB7euy-IIBJ9o33uqg3_x | 2026-12-10 11:52Z |
