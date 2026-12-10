@@ -1,6 +1,6 @@
 # Cine3D checkpoint
 
-Updated 2026-12-10 16:50 UTC.
+Updated 2026-12-10 20:05 UTC.
 
 | Item | Status | Evidence |
 |---|---|---|
@@ -10,9 +10,10 @@ Updated 2026-12-10 16:50 UTC.
 | 5 looks | DONE: stylized, lowpoly, celshaded, claymation, photoreal | `engine/looks.js`, `presets/*.json` |
 | Reusable kit | DONE: 2 rigs, 20+ actions, 7 expressions, 5 sets, 4 camera types, post stack, automatic footsteps | `engine/` |
 | Audio | DONE: Kokoro VO + lip-sync timing, 30 procedural SFX, music ducking, −14 LUFS | `tools/audio.py` |
-| Test clips (5 × 40–46 s) | IN_PROGRESS: stills QA passed for all five; full 1080p render running locally (nice 15, below Toon) | `films/*/build/` (private) |
-| Actions benchmark | IN_PROGRESS: run 48596601433 (5 looks × 1/2 pages) | `cine3d-render.yml` |
-| Report | TODO after renders | `docs/REPORT.md` |
+| Test clips (5 × 40–46 s) | DONE: all five rendered 1080p30 locally, `studio/qa/film_qa.py` PASS, contact sheets checked, MP4s sent to owner | `films/*/build/*_final.mp4` (private) |
+| Actions benchmark | DONE: run 48596601433, 10/10 jobs success; 2 pages give no gain, parallelise by scene | `docs/REPORT.md` §2 |
+| Report | DONE: speeds, quality, CPU/RAM, 0 đ, 10–15 min feasibility (scene-parallel Actions) | `docs/REPORT.md` |
+| Director pass | DONE: claymation 36 s framing repaired; photoreal 31.7 s head crop noted (fix: wider fov), not re-rendered | `studio/tools/director_lint.py` |
 
 ## Not done, and why
 

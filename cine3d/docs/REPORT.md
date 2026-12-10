@@ -12,7 +12,7 @@ Cost of everything below: **0 đ** — no paid API, no GPU, no new service.
 | Cinematic Low-poly 3D | Gull Island Light | 44 s | 1320 | 1.127 | 24.8 min | 46.8 MiB | PASS · −14.1 · TP −1.4 |
 | Cel-shaded 3D | Rooftop Kite Chase | 42 s | 1260 | 0.942 | 19.8 min | 72.9 MiB | PASS · −14.1 · TP −1.0 |
 | Claymation 3D | Tea for Two | 44 s | 1320 | 1.708 | 37.6 min | 376.1 MiB | PASS · −14.2 · TP −0.8 |
-| Photorealistic CGI | (see §5) | | | | | | |
+| Photorealistic CGI | Night Shift | 40 s | 1200 | 1.995 | 39.9 min | 240.2 MiB | PASS · −15.3 · TP −0.9 |
 
 Local machine: 4 vCPU, shared with the Toon delivery worker (load 7–9), Cine3D at `nice 15`. Speeds are therefore
 pessimistic for this box. Peak RSS of a render ≈ 0.55 GB (Chromium + encoder); CPU use ~0.9 of one job's share.
@@ -68,4 +68,21 @@ render locally (≈ 6–10 h per 12 min film on this box).
   presets in `engine/looks.js` + `presets/*.json`.
 
 ## 5. Photoreal local result
-Pending (render started 18:42 UTC); filled in when it finishes.
+"Night Shift", 40 s, 1200 frames, 1.995 s/frame (39.9 min) on an idle box after a container restart; the first attempt,
+shared with the Toon worker, ran at ~2.8 s/frame and was lost at 660/1200 frames when the container restarted (no
+resume: the render restarted from frame 0). QA PASS: −15.3 LUFS, TP −0.9, LRA 10.9 (wide music dynamics, acceptable).
+
+Contact-sheet notes: reflections, depth of field and bokeh read as intended. One framing flaw: at ≈ 31.7 s the
+celebrating robot's head is cropped by the top edge (medium close-up with arms raised). Fix for a re-render: widen that
+shot's fov or raise its aim point; not re-rendered for this test (39 min for a 1 s defect).
+
+## 6. Summary
+| Look | Local s/frame | Actions s/frame (best–worst) | Relative cost | Best use |
+|---|---|---|---|---|
+| Cel-shaded 3D | 0.94 | 1.83–2.40 | 1.0× | Action, comedy, long series |
+| Low-poly 3D | 1.13 | 2.20–3.84 | 1.2× | Calm stories, landscapes |
+| Stylized 3D Cinematic | 1.26 | 1.67 | 1.3× | Fairy tales, hero series |
+| Claymation 3D | 1.71 | 1.69–1.93 | 1.8× | Kids, cosy stories (cap bitrate) |
+| Photorealistic CGI | 2.00 | 3.84–4.85 | 2.1× | Short specials, product-like scenes |
+
+All five looks: PASS on QA, 0 đ, CPU only, ≈ 0.55 GB RAM per render job.
