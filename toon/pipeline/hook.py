@@ -135,7 +135,8 @@ def align(plan, cues):
 
 def pick_time(mp4, cues, chap, dur, thumb_line, mono, forced=None, S=None):
     """Prefer a close-up of the lead mid-line (expressive face, lip-sync); burned captions are cropped away below."""
-    if forced is not None: return forced, {}
+    if forced is not None:   # owner's pick: keep the caption-safe close-up crop when a caption is on screen then
+        return forced, {"mode": "closeup" if any(s - .2 <= forced <= e + 1.0 for s, e, _ in cues) else "gap", "forced": True}
     plan = shot_plan(S) if S and S.get("scenes") and S["scenes"][0].get("beats") else []
     spans = align(plan, cues) if plan else None
     if spans:
@@ -162,7 +163,8 @@ def pick_time(mp4, cues, chap, dur, thumb_line, mono, forced=None, S=None):
             r["score"] = float(r["prior"] + sc[i] - 6 * max(0, abs(r["mean"] - .48) - .2) - (8 if r["diff"] > .06 or r["mean"] < .12 else 0))
         best = max(rows, key=lambda r: r["score"])
         best["t"] = steady(mp4, best["t"])
-        return best["t"], {"mode": "closeup", "lead": lead, "who": best["who"], "emo": best["emo"], "candidates": len(rows), "score": round(best["score"], 2)}
+        alts = [r["t"] for r in sorted(rows, key=lambda r: -r["score"])[1:12]]
+        return best["t"], {"alts": alts, "mode": "closeup", "lead": lead, "who": best["who"], "emo": best["emo"], "candidates": len(rows), "score": round(best["score"], 2)}
     # no shot plan (panel styles / mismatch): caption-free moments, scored on the picture alone
     anchor = None
     if thumb_line:
