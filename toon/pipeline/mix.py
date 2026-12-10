@@ -95,6 +95,24 @@ def render_sfx(name, dur):
     return np.asarray(x, dtype=np.float64) * SFX_GAIN.get(name, .7)
 
 
+def tighten(a, thr_db=-45.0, keep=0.25):
+    """Generated cues end with several seconds of silence (and can hold a long gap): cut every silent run longer than
+    2*keep down to 2*keep, so loops and crossfades never drop into a hole. Cuts happen inside silence, so no clicks."""
+    f = int(0.05 * SR); n = len(a) // f
+    if n < 4: return a
+    rms = np.sqrt(np.mean(a[: n * f].reshape(n, f, -1) ** 2, axis=(1, 2)))
+    loud = 20 * np.log10(rms + 1e-12) > thr_db; kf = max(1, int(keep / 0.05)); out = []; i = 0
+    while i < n:
+        j = i
+        while j < n and loud[j] == loud[i]: j += 1
+        if loud[i] or j - i <= 2 * kf: out.append(a[i * f: j * f])
+        else:
+            head = 0 if i == 0 else kf; tail = 0 if j == n else kf   # trim leading/trailing silence completely
+            out.append(a[i * f: (i + head) * f]); out.append(a[(j - tail) * f: j * f])
+        i = j
+    return np.concatenate(out) if out else a
+
+
 def load_cue(music_dir, cue, cache, missing):
     if cue in cache: return cache[cue]
     for c in [cue] + FALLBACK.get(cue, []):
@@ -103,6 +121,7 @@ def load_cue(music_dir, cue, cache, missing):
             a, sr = sf.read(p, dtype="float64", always_2d=True)
             assert sr == SR, f"{p}: {sr} Hz"
             if a.shape[1] == 1: a = np.repeat(a, 2, 1)
+            a = tighten(a)
             a = a / max(1e-9, np.sqrt(np.mean(a ** 2)) / .12)   # RMS-normalise every cue to the same bed level
             if c != cue: missing.append(f"{cue}->{c}")
             cache[cue] = a; return a
