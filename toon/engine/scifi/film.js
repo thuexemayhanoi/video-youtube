@@ -188,7 +188,7 @@ window.render = (t) => {
   else scene(sc, shot, t);
   post(g, LOOK, t, t - shot.t0 < 1 / 24);
   T.S.lwScale = 1;
-  if (shot.type !== 'title' && shot.type !== 'end') { tagOverlay(t); subtitles(t); }
+  if (shot.type !== 'title' && shot.type !== 'end' && !QS.get('thumb')) { tagOverlay(t); subtitles(t); }
   if (QS.get('thumb')) thumbOverlay();
 };
 function thumbOverlay() {

@@ -68,6 +68,7 @@ jobs:
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
       - name: Status started
+        continue-on-error: true
         run: python toon/pipeline/ci_status.py "$ID" started
       - name: Screenplay
         run: |
@@ -132,4 +133,5 @@ jobs:
             "$ID.bundle.enc" "$ID.key.enc" "$ID.bundle.sha256"
       - name: Status
         if: always()
+        continue-on-error: true
         run: python toon/pipeline/ci_status.py "$ID" "${{ job.status }}" --log build.log
