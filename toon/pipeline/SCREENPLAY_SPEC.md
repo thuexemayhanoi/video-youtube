@@ -6,11 +6,14 @@ for simple, readable staging: 2–4 characters talking in one place per scene.
 
 ```
 { "id": "SF-02", "style": "<preset slug>", "title": "<English title, exactly as given>",
-  "logline": "...", "thumb": {"line": "<distinctive words from one dramatic line>", "text": "TWO WORD|HOOK!"},
+  "logline": "...", "thumb": {"line": "<distinctive words from one dramatic line of the LEAD character>", "text": "THREE TO SIX|WORD HOOK!"},
   "cast":  [ <character>, ... ],      // 3–6 characters
   "sets":  [ <set>, ... ],            // 3–7 locations
   "scenes": [ <scene>, ... ] }        // 9–13 scenes
 ```
+- `thumb.text` is the YouTube thumbnail + 2.5 s intro title: 3–6 punchy words (not the full title unless it is ≤ 6 words),
+  `|` marks the line break, all caps, one clear emotion or question (e.g. "THE MOON|IS MISSING!"). `thumb.line` picks a close-up
+  line of the lead with a strong emotion (surprised/panic/angry/happy).
 
 ## character
 ```

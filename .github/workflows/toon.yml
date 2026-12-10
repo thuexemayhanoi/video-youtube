@@ -143,7 +143,7 @@ jobs:
           cp "$S/screenplay.json" "$O/screenplay.json"; cp "$S/writer.json" "$O/writer.json" 2>/dev/null || true; cp build.log "$O/build.log"
           k=$(openssl rand -hex 32)
           tar -cf - -C "$O" final.mp4 thumbnail.jpg captions.en.srt metadata.md metadata.json qa-report.md qa.json bench.json screenplay.json build.log \
-              $(cd "$O" && ls writer.json 2>/dev/null) \
+              $(cd "$O" && ls writer.json youtube_thumbnail.jpg hook.json 2>/dev/null) \
             | openssl enc -aes-256-cbc -pbkdf2 -iter 200000 -salt -pass "pass:$k" -out "$ID.bundle.enc"
           printf '%s' "$k" | openssl pkeyutl -encrypt -pubin -inkey toon/keys/toon-pub.pem -pkeyopt rsa_padding_mode:oaep -out "$ID.key.enc"
           unset k; sha256sum "$ID.bundle.enc" > "$ID.bundle.sha256"

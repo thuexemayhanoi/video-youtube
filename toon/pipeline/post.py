@@ -132,6 +132,7 @@ def qa(eid, wd, mp4):
     srt = os.path.join(out, "captions.en.srt"); nsrt = open(srt).read().count("-->") if os.path.exists(srt) else 0
     mj = os.path.join(out, "metadata.json"); md = json.load(open(mj)) if os.path.exists(mj) else {}
     thumb = os.path.join(out, "thumbnail.jpg")
+    hk = json.load(open(os.path.join(out, "hook.json"))) if os.path.exists(os.path.join(out, "hook.json")) else {}
     mix = json.load(open(os.path.join(wd, "mix_report.json"))) if os.path.exists(os.path.join(wd, "mix_report.json")) else {}
     G = [
         ("01 Format: H.264 1920x1080 yuv420p", v["codec_name"] == "h264" and v["width"] == 1920 and v["height"] == 1080 and v.get("pix_fmt") == "yuv420p", f"{v['codec_name']} {v['width']}x{v['height']} {v.get('pix_fmt')} {fps:.2f} fps"),
@@ -144,6 +145,8 @@ def qa(eid, wd, mp4):
         ("08 Motion: not a slideshow", len(T["shots"]) >= 60, f"{len(T['shots'])} shots, characters animated every frame (boil, blink, lip-sync, walk)"),
         ("09 Captions: English SRT matches lines", nsrt >= len(T["lines"]), f"{nsrt} cues for {len(T['lines'])} lines"),
         ("10 Thumbnail 1280x720+ JPG < 2 MB", os.path.exists(thumb) and os.path.getsize(thumb) < 2e6, f"{os.path.getsize(thumb) // 1024 if os.path.exists(thumb) else '-'} KB"),
+        ("12 Hook 2–3 s + YouTube thumbnail 1280x720 (same key frame)", hk.get("qa") == "PASS" and 2 <= hk.get("hook_s", 0) <= 3 and os.path.exists(os.path.join(out, "youtube_thumbnail.jpg")) and os.path.getsize(os.path.join(out, "youtube_thumbnail.jpg")) < 2e6,
+         f"hook {hk.get('hook_s')} s at t={hk.get('frame_t')} \"{hk.get('text')}\" · {hk.get('size_mib')} MiB"),
         ("11 Metadata: title/description/chapters/tags/hashtags", bool(md) and len(md.get("chapters", [])) >= 3 and len(md.get("youtube_title", "")) <= 100 and md.get("tags"), f"{len(md.get('chapters', []))} chapters, {len(md.get('tags', []))} tags"),
     ]
     ok = all(g[1] for g in G)

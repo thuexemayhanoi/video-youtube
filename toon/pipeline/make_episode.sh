@@ -64,7 +64,7 @@ log "render video ($WORKERS workers, $FPS fps)"
 (cd "$LEMO" && node core/render/video.mjs "$WD/page" --fps "$FPS" --workers "$WORKERS" --out "$WD/out/video.mp4")
 T1=$(date +%s)
 log "mux"; (cd "$LEMO" && LEMO_COLOR=bt709 sh core/render/mux.sh "$WD/out/video.mp4" "$WD/mix.wav" "$WD/out/final.mp4" "$FPS" "$GRAIN")
-sh "$HERE/loudfix.sh" "$WD/out/final.mp4"; sh "$HERE/fitsize.sh" "$WD/out/final.mp4"
+sh "$HERE/loudfix.sh" "$WD/out/final.mp4"
 log "metadata + captions"; $PY "$HERE/post.py" meta "$ID" "$WD"
 THUMB=$($PY -c "
 import json,sys; S=json.load(open(sys.argv[1])); T=json.load(open(sys.argv[2])); th=S.get('thumb',{})
@@ -74,6 +74,8 @@ TT=$(printf '%s' "$THUMB" | cut -f1); TX=$(printf '%s' "$THUMB" | cut -f2)
 log "thumbnail t=$TT"
 (cd "$LEMO" && node core/render/still.mjs "$WD/page" "$TT" --q "thumb=$TX" --prefix thumb_ --out "$WD/out/thumbs")
 ffmpeg -v error -y -i "$(ls "$WD"/out/thumbs/thumb_* | head -1)" -vf scale=1280:720:flags=lanczos -q:v 3 "$WD/out/thumbnail.jpg"
+# YouTube thumbnail + matching 2.5 s hook intro (one x264 pass, capped < 500 MiB); captions/chapters shift with it
+log "hook + youtube thumbnail"; $PY "$HERE/hook.py" "$WD/out" --sp "$SP" --music-dir "${TOON_MUSIC:-$TOON/music}" || { log "hook failed, size cap only"; sh "$HERE/fitsize.sh" "$WD/out/final.mp4"; }
 log "qa"; $PY "$HERE/post.py" qa "$ID" "$WD" "$WD/out/final.mp4" || true
 echo "{\"render_s\": $((T1 - T0)), \"workers\": $WORKERS, \"fps\": $FPS}" > "$WD/out/bench.json"
 log "done render=$((T1 - T0))s"
