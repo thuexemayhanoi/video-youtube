@@ -82,7 +82,10 @@ def meta(eid, wd):
             f"CAST\n" + (", ".join(cast) if cast else "Original characters") + "\n\n"
             "ABOUT THIS FILM\n"
             "Original story and characters. Animation is generated in code; voices are synthetic (text-to-speech) "
-            "and music was composed with an AI music model. This is a work of fiction. English subtitles included.\n\n"
+            "and music was composed with an AI music model. "
+            + ("The illustrations were drawn with an open image-generation model and printed in code. " if style in ("comic-history", "manga-panels") else "")
+            + ("The kingdom, people and events are invented; this is not real history. " if style == "comic-history" else "")
+            + "This is a work of fiction. English subtitles included.\n\n"
             + " ".join("#" + re.sub(r"[^A-Za-z0-9]", "", w.title()) for w in [prim] + STYLE_TAGS[style][:2] + ["Animation"]))
     tags = []
     for t in [prim] + sec + STYLE_TAGS[style] + [title.lower(), "animated short film", "cartoon", "animation", "original animation", "funny cartoon" if M["Story engine"] == "Comedy" else f"{M['Story engine'].lower()} cartoon"]:
