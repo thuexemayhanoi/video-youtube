@@ -13,3 +13,4 @@ Rule: an episode is DONE only when final MP4 + thumbnail + SRT + metadata are on
 | SF-05 | scifi-toon | QA_PASS · Drive (MP4 via app) | 11/11 | 12:05 | https://drive.google.com/drive/folders/1NGEWl35Q2Pb99VW7akPvHNk20FOcVQ1e | 2026-12-10 11:15Z |
 | SF-06 | scifi-toon | QA_PASS · Drive (MP4 via app) | 11/11 | 12:09 | https://drive.google.com/drive/folders/1WPRgiTGM1o9LSezSvBBn3Cmw0FNrRCr1 | 2026-12-10 11:15Z |
 | SF-07 | scifi-toon | QA_PASS · Drive (MP4 via app) | 11/11 | 11:33 | https://drive.google.com/drive/folders/1gLMH_h39aaF_0uCt9rkX0t1wWlDVb_N5 | 2026-12-10 11:15Z |
+| SF-08 | scifi-toon | QA_PASS · Drive (MP4 via app) | 11/11 | 11:26 | https://drive.google.com/drive/folders/1MZyZNPG83lLrQC92PlDVvnIS9-j1-1O1 | 2026-12-10 11:17Z |
