@@ -1,67 +1,11 @@
 {
  "id": "AN-07",
- "state": "cancelled",
- "run": "48540750165",
- "at": "2026-12-10T12:09:07.118769+00:00",
- "writer": {
-  "model": "claude-sonnet-5-5",
-  "calls": [
-   {
-    "kind": "write",
-    "usage": {
-     "cache_creation": {
-      "ephemeral_1h_input_tokens": 0,
-      "ephemeral_5m_input_tokens": 0
-     },
-     "cache_creation_input_tokens": 0,
-     "cache_read_input_tokens": 7579,
-     "inference_geo": "global",
-     "input_tokens": 454,
-     "output_tokens": 36453,
-     "output_tokens_details": {
-      "thinking_tokens": 21648
-     },
-     "server_tool_use": null,
-     "service_tier": "standard",
-     "speed": "standard"
-    }
-   }
-  ],
-  "errors": [],
-  "stats": {
-   "words": 1537,
-   "lines": 201,
-   "other_beats": 54,
-   "scenes": 12
-  }
- },
- "timeline_dur": "757",
+ "state": "started",
+ "run": "48542621154",
+ "at": "2026-12-10T12:09:35.021076+00:00",
+ "writer": null,
+ "timeline_dur": null,
  "qa": null,
  "bench": null,
- "mix": {
-  "dur": 756.748,
-  "samples": 36323904,
-  "cues_used": [
-   "calm",
-   "finale",
-   "sad",
-   "tension",
-   "theme",
-   "weird"
-  ],
-  "cue_fallbacks": [],
-  "sfx_events": 172,
-  "sfx_auto": 143,
-  "sfx_missing": [],
-  "peak": 0.8900000000000878,
-  "speech_cover": 0.6802709862904605
- },
- "log": [
-  "[12:04:06] AN-07 voices",
-  "voices: 201 lines, 514.8 s of speech, synthesized 201",
-  "[12:06:51] AN-07 timeline",
-  "timeline: 756.7 s (12.61 min), 12 scenes, 201 lines (515 s speech), 236 shots",
-  "[12:06:52] AN-07 mix",
-  "[12:06:59] AN-07 render video (3 workers, 30 fps)"
- ]
+ "mix": null
 }
