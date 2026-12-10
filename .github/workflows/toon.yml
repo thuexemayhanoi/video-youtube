@@ -23,6 +23,7 @@ jobs:
     runs-on: ubuntu-24.04
     outputs:
       ids: ${{ steps.ids.outputs.ids }}
+      sealed: ${{ steps.ids.outputs.sealed }}
     steps:
       - uses: actions/checkout@v4
         with: { fetch-depth: 2 }
@@ -35,7 +36,10 @@ jobs:
           for f in sys.argv[1:]:
               if os.path.exists(f): out+= [i for i in json.load(open(f))['ids'] if i not in out]
           print(json.dumps(out))" $files)
-          echo "ids=$ids" >> "$GITHUB_OUTPUT"; echo "episodes: $ids"
+          sealed=$(python3 -c "
+          import json,sys,os
+          print(json.dumps(sorted({i for f in sys.argv[1:] if os.path.exists(f) for i in json.load(open(f)).get('sealed', [])})))" $files)
+          echo "ids=$ids" >> "$GITHUB_OUTPUT"; echo "sealed=$sealed" >> "$GITHUB_OUTPUT"; echo "episodes: $ids sealed inbox: $sealed"
 
   produce:
     needs: plan
@@ -66,6 +70,8 @@ jobs:
       SDCPP_HOME: ${{ github.workspace }}/../sdcpp
       SDCPP_REF: 1f843098c1f25f432846aa7e4fc11011b53ff51c
       RCLONE_CONF: ${{ secrets.RCLONE_CONF }}   # optional: owner's rclone config for Google Drive (never in the repo)
+      ART_EXTERNAL: "1"   # panel styles: generated art is drawn in parallel by toon-art.yml; a run without it stops after the screenplay (exit 6)
+      SEALED: ${{ contains(fromJSON(needs.plan.outputs.sealed), matrix.id) }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -116,10 +122,20 @@ jobs:
       - name: Image generator (stable-diffusion.cpp + FLUX.2 klein 4B, CPU)
         if: startsWith(env.ID, 'CH-') || startsWith(env.ID, 'MG-')
         run: sh toon/imggen/setup_sdcpp.sh >/dev/null && python3 toon/imggen/sdgen.py --check
+      - name: Sealed inbox (screenplay + drawn art from the owner's session)
+        if: env.SEALED == 'true'
+        run: |
+          gh release delete "inbox-$ID" -y --cleanup-tag 2>/dev/null || true
+          gh release create "inbox-$ID" --prerelease --title "inbox $ID (sealed)" --notes "Encrypted hand-over. Nothing readable here."
+          python toon/pipeline/sealed.py recv "inbox-$ID" film "$TOON_EPISODES/$ID" --timeout 10800
+          mkdir -p "$TOON_WORK/$ID"; [ -d "$TOON_EPISODES/$ID/art" ] && mv "$TOON_EPISODES/$ID/art" "$TOON_WORK/$ID/art"
+          gh release delete "inbox-$ID" -y --cleanup-tag 2>/dev/null || true
+          ls "$TOON_EPISODES/$ID"; ls "$TOON_WORK/$ID/art/gen" 2>/dev/null | wc -l
       - name: Screenplay
         run: |
           mkdir -p "$TOON_EPISODES"
-          if [ -f "toon/episodes/$ID/screenplay.json" ]; then cp -r "toon/episodes/$ID" "$TOON_EPISODES/"; echo "committed screenplay"
+          if [ -f "$TOON_EPISODES/$ID/screenplay.json" ]; then echo "screenplay from the sealed inbox"
+          elif [ -f "toon/episodes/$ID/screenplay.json" ]; then cp -r "toon/episodes/$ID" "$TOON_EPISODES/"; echo "committed screenplay"
           else pip install -q anthropic && python -m toon.pipeline.write_screenplay "$ID"; fi
           test -f "$TOON_EPISODES/$ID/screenplay.json"
       - name: Build
@@ -130,6 +146,7 @@ jobs:
           for round in 0 1 2; do
             rc=0; sh toon/pipeline/make_episode.sh "$ID" >> build.log 2>&1 || rc=$?
             tail -n 5 build.log
+            [ "$rc" = 6 ] && { echo "art needed: screenplay-only bundle"; touch script_only; rc=0; break; }
             [ "$rc" = 4 ] || break
             [ "$round" = 2 ] && break
             [ -f "toon/episodes/$ID/screenplay.json" ] && { echo "committed screenplay is out of runtime range"; break; }
@@ -142,17 +159,18 @@ jobs:
           O="$TOON_WORK/$ID/out"; S="$TOON_EPISODES/$ID"; ls -la "$O"
           cp "$S/screenplay.json" "$O/screenplay.json"; cp "$S/writer.json" "$O/writer.json" 2>/dev/null || true; cp build.log "$O/build.log"
           k=$(openssl rand -hex 32)
-          tar -cf - -C "$O" final.mp4 thumbnail.jpg captions.en.srt metadata.md metadata.json qa-report.md qa.json bench.json screenplay.json build.log \
-              $(cd "$O" && ls writer.json youtube_thumbnail.jpg hook.json 2>/dev/null) \
+          if [ -f script_only ]; then L="screenplay.json build.log $(cd "$O" && ls writer.json 2>/dev/null)"
+          else L="final.mp4 thumbnail.jpg captions.en.srt metadata.md metadata.json qa-report.md qa.json bench.json screenplay.json build.log $(cd "$O" && ls writer.json youtube_thumbnail.jpg hook.json 2>/dev/null)"; fi
+          tar -cf - -C "$O" $L \
             | openssl enc -aes-256-cbc -pbkdf2 -iter 200000 -salt -pass "pass:$k" -out "$ID.bundle.enc"
           printf '%s' "$k" | openssl pkeyutl -encrypt -pubin -inkey toon/keys/toon-pub.pem -pkeyopt rsa_padding_mode:oaep -out "$ID.key.enc"
           unset k; sha256sum "$ID.bundle.enc" > "$ID.bundle.sha256"
-          tag="toon-$ID"
+          tag="toon-$ID"; [ -f script_only ] && tag="toon-$ID-script"
           gh release delete "$tag" -y --cleanup-tag 2>/dev/null || true
-          gh release create "$tag" --title "$ID render (encrypted)" --notes "Encrypted Toon Universe render of $ID. Not published anywhere." --prerelease \
+          gh release create "$tag" --title "$ID $([ -f script_only ] && echo screenplay || echo render) (encrypted)" --notes "Encrypted Toon Universe render of $ID. Not published anywhere." --prerelease \
             "$ID.bundle.enc" "$ID.key.enc" "$ID.bundle.sha256"
       - name: Upload film to Google Drive (only if the owner added secret RCLONE_CONF)
-        if: env.RCLONE_CONF != ''
+        if: env.RCLONE_CONF != '' && hashFiles('script_only') == ''
         continue-on-error: true
         run: |
           mkdir -p ~/.config/rclone && umask 077 && printf '%s\n' "$RCLONE_CONF" > ~/.config/rclone/rclone.conf

@@ -1,0 +1,66 @@
+[
+ {
+  "name": "theme",
+  "caption": "playful storybook history cartoon main theme, marching snare, tuba, pizzicato strings, glockenspiel, bright brass fanfare, cheeky and curious, no vocals",
+  "bpm": 120,
+  "key": "Bb major",
+  "seed": 700,
+  "dur": 60
+ },
+ {
+  "name": "comedy",
+  "caption": "comic history cartoon underscore, bouncy bassoon, tuba, ukulele, slide whistle accents, woodblock, silly and light, no vocals",
+  "bpm": 112,
+  "key": "F major",
+  "seed": 701,
+  "dur": 60
+ },
+ {
+  "name": "tension",
+  "caption": "historical mystery underscore, low cellos, harpsichord ostinato, timpani, sneaky pizzicato, suspenseful but playful, no vocals",
+  "bpm": 92,
+  "key": "D minor",
+  "seed": 702,
+  "dur": 60
+ },
+ {
+  "name": "calm",
+  "caption": "gentle period piece, lute and recorder, soft strings, warm and peaceful village morning, no vocals",
+  "bpm": 76,
+  "key": "G major",
+  "seed": 703,
+  "dur": 60
+ },
+ {
+  "name": "chase",
+  "caption": "comedic historical chase, galloping strings, snare rolls, brass stabs, kazoo, fast and frantic, no vocals",
+  "bpm": 158,
+  "key": "C minor",
+  "seed": 704,
+  "dur": 60
+ },
+ {
+  "name": "sad",
+  "caption": "tender storybook moment, solo oboe, soft strings, music box, slow and wistful, no vocals",
+  "bpm": 66,
+  "key": "E minor",
+  "seed": 705,
+  "dur": 60
+ },
+ {
+  "name": "weird",
+  "caption": "quirky medieval oddity, crumhorn, harpsichord, bassoon, wobbly flute, odd and funny, no vocals",
+  "bpm": 100,
+  "key": "A minor",
+  "seed": 706,
+  "dur": 60
+ },
+ {
+  "name": "finale",
+  "caption": "triumphant comic history finale, full brass band, cymbals, marching drums, joyful and grand, no vocals",
+  "bpm": 126,
+  "key": "Eb major",
+  "seed": 707,
+  "dur": 60
+ }
+]

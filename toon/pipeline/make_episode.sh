@@ -41,6 +41,7 @@ if [ "$ENGINE" = "$TOON/engine/panels" ]; then
       $PY "$HERE/art.py" plan "$SP" "$WD"
       N=$($PY -c "import json,sys;print(len(json.load(open(sys.argv[1]))['tasks']))" "$WD/art/job.json")
       [ "$N" = 0 ] && break
+      [ "${ART_EXTERNAL:-0}" = 1 ] && { log "art: $N images missing; drawn by toon-art.yml workers (art_drive.py), stopping here"; exit 6; }
       [ "$round" = 2 ] && $PY -c "import json,sys;J=json.load(open(sys.argv[1]));[t.update(seed=t['seed']+1000) for t in J['tasks']];json.dump(J,open(sys.argv[1],'w'))" "$WD/art/job.json"
       log "art: generating $N images (round $round)"; python3 "$TOON/imggen/sdgen.py" --job "$WD/art/job.json" --out "$WD/art/gen" || true
     done

@@ -1,0 +1,66 @@
+[
+ {
+  "name": "theme",
+  "caption": "modern manga drama main theme, driving piano, electric guitar, strings, punchy drums, emotional and hopeful, no vocals",
+  "bpm": 128,
+  "key": "E major",
+  "seed": 800,
+  "dur": 60
+ },
+ {
+  "name": "comedy",
+  "caption": "slice-of-life manga comedy underscore, pizzicato strings, glockenspiel, light acoustic guitar, playful clarinet, no vocals",
+  "bpm": 118,
+  "key": "C major",
+  "seed": 801,
+  "dur": 60
+ },
+ {
+  "name": "tension",
+  "caption": "manga suspense underscore, pulsing synth bass, ticking percussion, low strings, piano stabs, mysterious and tense, no vocals",
+  "bpm": 96,
+  "key": "F# minor",
+  "seed": 802,
+  "dur": 60
+ },
+ {
+  "name": "calm",
+  "caption": "quiet manga afternoon, soft piano, warm pads, gentle acoustic guitar, rain-day calm, no vocals",
+  "bpm": 78,
+  "key": "D major",
+  "seed": 803,
+  "dur": 60
+ },
+ {
+  "name": "chase",
+  "caption": "manga action chase, fast rock drums, distorted guitar riff, strings ostinato, urgent and energetic, no vocals",
+  "bpm": 165,
+  "key": "B minor",
+  "seed": 804,
+  "dur": 60
+ },
+ {
+  "name": "sad",
+  "caption": "emotional manga moment, solo piano, cello, soft strings swell, slow and bittersweet, no vocals",
+  "bpm": 64,
+  "key": "A minor",
+  "seed": 805,
+  "dur": 60
+ },
+ {
+  "name": "weird",
+  "caption": "strange manga dream sequence, music box, reversed piano, airy synth pads, celesta, eerie and curious, no vocals",
+  "bpm": 98,
+  "key": "G minor",
+  "seed": 806,
+  "dur": 60
+ },
+ {
+  "name": "finale",
+  "caption": "uplifting manga finale, big piano chords, soaring strings, rock drums, heartfelt and victorious, no vocals",
+  "bpm": 132,
+  "key": "E major",
+  "seed": 807,
+  "dur": 60
+ }
+]
