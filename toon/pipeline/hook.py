@@ -112,11 +112,12 @@ def align(plan, cues):
     norm = lambda x: re.sub(r"[^a-z0-9]+", " ", x.lower()).strip()
     spans, j = [], 0
     for p in plan:
-        lt = norm(p["text"]); s = e = None
+        lt = norm(p["text"]); s = e = None; pos = 0
         while j < len(cues):
-            ct = norm(cues[j][2].split(":", 1)[1] if ":" in cues[j][2][:40] else cues[j][2])
-            if ct and ct in lt: s = cues[j][0] if s is None else s; e = cues[j][1]; j += 1
-            elif s is None and j < len(cues) - 1 and norm(cues[j + 1][2]).endswith(ct): j += 1
+            ct = norm(re.sub(r"^[A-Z][A-Z0-9 .'()\-]*:\s", "", cues[j][2]))     # drop the "SPEAKER: " prefix only
+            k = lt.find(ct, pos) if ct else -1
+            if k >= 0 and k - pos <= 2:        # contiguous continuation of this line (a split long line)
+                s = cues[j][0] if s is None else s; e = cues[j][1]; j += 1; pos = k + len(ct)
             else: break
         if s is None: return None
         spans.append((s, e))
