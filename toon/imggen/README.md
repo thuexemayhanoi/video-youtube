@@ -39,6 +39,24 @@ Nothing above duplicates an installed tool: there was no image generator in the 
 Measured on a GitHub `ubuntu-24.04` runner (4 vCPU, 16 GB): see the bench section below (filled from `imggen-bench-01/report.json`).
 Never run it in the same machine at the same time as ACE-Step music generation (ACE-Step peaks near 14 GB).
 
+## Bench 01 results (GitHub ubuntu-24.04, 4 vCPU / 16 GB, run 48522196085, 2026-12-10)
+
+| Image | Size | References | Seconds |
+|---|---|---|---|
+| mg_ref (manga character sheet) | 768×1024 | 0 | 1162 |
+| mg_run (same girl, rain street) | 1024×576 | 1 | 1650 |
+| mg_shock (same girl, close-up) | 1024×576 | 1 | 1690 |
+| mg_station (background, no people) | 1024×576 | 0 | 879 |
+| ch_ref (comic king character sheet) | 768×1024 | 0 | 1145 |
+| ch_throne (same king + guard) | 1024×576 | 1 | 1648 |
+| ch_sneeze (same king, crowd scene) | 1024×576 | 1 | 1680 |
+
+- All 7 OK, peak RAM 5.4 GB, 395 % CPU, 2 h 44 min wall time in total.
+- Without a reference: about 15–19 min per image. With one reference image: about 27–28 min.
+- Character consistency with `--ref`: face, hair, glasses, star clip (manga) and crown, beard, robe (comic) stay the same across scenes. Style is clean; no text artefacts.
+- Consequence: one film's ~40 drawings take about 16 h on one runner. They must be spread over parallel jobs
+  (references and backgrounds first, then everything that uses a reference): about 1.5 h per film with 20 parallel jobs.
+
 ## Using it from Lemo-Opuscar (✦ styles such as text-flash-cuts, manga-panels, comic-history)
 
 Lemo-Opuscar's style scripts call `core/image/gen_image.py`. Without changing the upstream repository, call this file instead with the
