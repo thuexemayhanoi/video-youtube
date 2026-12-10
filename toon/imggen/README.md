@@ -57,6 +57,14 @@ Never run it in the same machine at the same time as ACE-Step music generation (
 - Consequence: one film's ~40 drawings take about 16 h on one runner. They must be spread over parallel jobs
   (references and backgrounds first, then everything that uses a reference): about 1.5 h per film with 20 parallel jobs.
 
+### Status of the parallel art path (2026-12-10)
+
+`toon-art.yml` + `toon/pipeline/sealed.py` + `art_drive.py` are in place, but the owner's cloud session may not create or
+write GitHub releases (proxy answers 403), so it cannot hand tasks to the workers. Not worked around.
+Owner decision needed (CHỜ DUYỆT): a repository secret (e.g. `TOON_RUN_KEY`, random, never in the repo) would let the
+screenplay job, the image workers and the render job encrypt to each other entirely on Actions, with no session step.
+Until then CH/MG runs stop after the runtime-fitted screenplay (`toon-<ID>-script` bundle).
+
 ## Using it from Lemo-Opuscar (✦ styles such as text-flash-cuts, manga-panels, comic-history)
 
 Lemo-Opuscar's style scripts call `core/image/gen_image.py`. Without changing the upstream repository, call this file instead with the
