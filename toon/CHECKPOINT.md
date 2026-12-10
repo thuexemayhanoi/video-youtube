@@ -4,7 +4,7 @@ Rule: an episode is DONE only when final MP4 + thumbnail + SRT + metadata are on
 
 | ID | Style | Status | QA | Runtime | Drive | Updated |
 |---|---|---|---|---|---|---|
-| SF-01 | scifi-toon | QA_PASS | 11/11 PASS | 686 s | https://drive.google.com/drive/folders/1EJ38DwuelorYN0LVAunKvL-IJiByq4F3 (thumb+SRT+meta; MP4 sent via app) | 2026-12-10 10:26Z |
+| SF-01 | scifi-toon | DELIVERED v2 (hook+thumbnail) | QA PASS 12/12 | 11:28 | https://drive.google.com/drive/folders/1EJ38DwuelorYN0LVAunKvL-IJiByq4F3 | 2026-12-10 17:52Z |
 | CH-* (10) | comic-history | IN_PROGRESS — image generator R&D: stable-diffusion.cpp + FLUX.2 klein 4B (Apache-2.0) bench on Actions | — | — | — | 2026-12-10 09:53Z |
 | MG-* (10) | manga-panels | IN_PROGRESS — image generator R&D (same as CH) | — | — | — | 2026-12-10 09:53Z |
 | SF-02 | scifi-toon | QA_PASS | 11/11 PASS | 758 s | https://drive.google.com/drive/folders/1lsqVXUOYJbMqRh57EF4kiCr8LdDljz9T (thumb+SRT+meta; MP4 sent via app) | 2026-12-10 10:30Z |
