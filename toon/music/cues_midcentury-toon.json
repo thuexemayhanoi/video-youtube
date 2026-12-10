@@ -1,0 +1,66 @@
+[
+ {
+  "name": "theme",
+  "caption": "1950s mid-century cartoon main theme, cool lounge jazz, vibraphone melody, walking upright bass, brushed drums, muted trumpet, optimistic and stylish, no vocals",
+  "bpm": 126,
+  "key": "F major",
+  "seed": 300,
+  "dur": 60
+ },
+ {
+  "name": "comedy",
+  "caption": "1950s educational film comedy underscore, bouncy bassoon, flute, xylophone, pizzicato strings, harpsichord, cheerful and quirky, no vocals",
+  "bpm": 116,
+  "key": "C major",
+  "seed": 301,
+  "dur": 60
+ },
+ {
+  "name": "tension",
+  "caption": "1950s space age suspense, theremin, low strings, timpani rolls, bongo pulse, mysterious and curious, no vocals",
+  "bpm": 94,
+  "key": "E minor",
+  "seed": 302,
+  "dur": 60
+ },
+ {
+  "name": "calm",
+  "caption": "1950s easy listening, soft vibraphone, celeste, lush strings, gentle guitar, relaxed suburban afternoon, no vocals",
+  "bpm": 80,
+  "key": "D major",
+  "seed": 303,
+  "dur": 60
+ },
+ {
+  "name": "chase",
+  "caption": "1950s mid-century cartoon chase, swinging big band, frantic bongos, brass hits, fast walking bass, zany, no vocals",
+  "bpm": 160,
+  "key": "G minor",
+  "seed": 304,
+  "dur": 60
+ },
+ {
+  "name": "sad",
+  "caption": "1950s tender moment, solo flute and soft strings, slow, warm and wistful, no vocals",
+  "bpm": 68,
+  "key": "Bb major",
+  "seed": 305,
+  "dur": 60
+ },
+ {
+  "name": "weird",
+  "caption": "1950s exotica, space age pop, electric organ, theremin, marimba, bongos, odd and dreamy, no vocals",
+  "bpm": 104,
+  "key": "Ab major",
+  "seed": 306,
+  "dur": 60
+ },
+ {
+  "name": "finale",
+  "caption": "1950s cartoon finale, bright big band, trumpets and saxophones, swinging drums, optimistic tomorrowland ending, no vocals",
+  "bpm": 132,
+  "key": "F major",
+  "seed": 307,
+  "dur": 60
+ }
+]

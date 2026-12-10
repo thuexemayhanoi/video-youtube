@@ -53,6 +53,17 @@ for l in lines:
         t = np.arange(len(y)) / SR; rm = y * np.sin(2 * np.pi * 55 * t)
         d = int(.006 * SR); comb = y.copy(); comb[d:] += .45 * y[:-d]
         y = .78 * comb + .22 * rm; y = peq(y, 1800, 3, 1.2)
+    if fx == "small":   # tiny creature: +3 semitones (shorter, higher)
+        y = resample_poly(y, 84, 100)
+    if fx == "big":     # giant / deep: -2 semitones
+        y = resample_poly(y, 112, 100)
+    if fx == "ghost":   # airy echo
+        y = bp(y, 150, 7000); out = y.copy()
+        for k, a in ((.09, .45), (.19, .25), (.31, .12)):
+            d = int(k * SR); out = np.concatenate([out, np.zeros(d)]) if len(out) < len(y) + d else out; out[d:d + len(y)] += a * y
+        y = out
+    if fx == "radio" or fx == "vintage":   # old radio / 1930s recording band
+        y = bp(y, 300, 3800) * 1.5; y = np.tanh(y * 1.3)
     if l["off"]:        # earpiece voice: telephone band
         y = bp(y, 380, 3400) * 1.6; y = np.tanh(y * 1.5)
     y = np.concatenate([np.zeros(int(.04 * SR)), y, np.zeros(int(.06 * SR))])

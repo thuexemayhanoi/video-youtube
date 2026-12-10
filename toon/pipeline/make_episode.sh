@@ -26,7 +26,7 @@ if [ -s "$WD/out/final.mp4" ] && [ "${FORCE:-0}" != 1 ] && [ "${1:-}" != --previ
 
 log "voices"; $PY "$HERE/voices.py" "$SP" "$WD"
 log "timeline"; $PY "$HERE/timeline.py" "$SP" "$WD"
-for f in index.html film.js rig.js sets.js props.js toon.js look.js fonts; do ln -sfn "$ENGINE/$f" "$WD/page/$f"; done
+for f in index.html film.js rig.js sets.js sets2.js objects.js props.js toon.js look.js fonts; do ln -sfn "$ENGINE/$f" "$WD/page/$f"; done
 ln -sfn ../timeline.json "$WD/page/timeline.json"; ln -sfn ../voices/lips.json "$WD/page/lips.json"
 log "mix"; $PY "$HERE/mix.py" "$WD" "$MUSIC"
 

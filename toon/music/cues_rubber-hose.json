@@ -1,0 +1,66 @@
+[
+ {
+  "name": "theme",
+  "caption": "1930s cartoon main title, hot jazz big band, muted trumpet, clarinet, banjo, tuba bass, swinging ragtime piano, scratchy vintage recording feel, bouncy and cheerful, no vocals",
+  "bpm": 132,
+  "key": "C major",
+  "seed": 200,
+  "dur": 60
+ },
+ {
+  "name": "comedy",
+  "caption": "1930s cartoon comedy underscore, bouncy ragtime piano, pizzicato strings, clarinet runs, slide whistle, woodblock, xylophone, playful and silly, no vocals",
+  "bpm": 120,
+  "key": "F major",
+  "seed": 201,
+  "dur": 60
+ },
+ {
+  "name": "tension",
+  "caption": "1930s cartoon suspense music, creeping bassoon and tuba, tremolo strings, muted trumpet stabs, tiptoe pizzicato, spooky but funny, no vocals",
+  "bpm": 92,
+  "key": "D minor",
+  "seed": 202,
+  "dur": 60
+ },
+ {
+  "name": "calm",
+  "caption": "1930s gentle cartoon waltz, celesta, soft strings, music box, harp glissandos, sweet and sleepy, vintage, no vocals",
+  "bpm": 84,
+  "key": "G major",
+  "seed": 203,
+  "dur": 60
+ },
+ {
+  "name": "chase",
+  "caption": "1930s cartoon chase music, frantic hot jazz, galloping drums, trumpet and trombone runs, fast stride piano, chaotic slapstick, no vocals",
+  "bpm": 168,
+  "key": "Bb major",
+  "seed": 204,
+  "dur": 60
+ },
+ {
+  "name": "sad",
+  "caption": "1930s cartoon sad moment, solo violin, slow piano, gentle muted trumpet, bittersweet and tender, vintage, no vocals",
+  "bpm": 66,
+  "key": "A minor",
+  "seed": 205,
+  "dur": 60
+ },
+ {
+  "name": "weird",
+  "caption": "1930s spooky cartoon dance, xylophone skeleton dance, bassoon, wobbling theremin, tuba oom-pah, odd and funny, no vocals",
+  "bpm": 108,
+  "key": "E minor",
+  "seed": 206,
+  "dur": 60
+ },
+ {
+  "name": "finale",
+  "caption": "1930s cartoon grand finale, full hot jazz band, trumpets, clarinet, banjo, stomping rhythm, triumphant happy ending, no vocals",
+  "bpm": 138,
+  "key": "C major",
+  "seed": 207,
+  "dur": 60
+ }
+]

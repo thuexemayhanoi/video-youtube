@@ -1,0 +1,66 @@
+[
+ {
+  "name": "theme",
+  "caption": "1980s anime opening theme instrumental, city pop, analog synth lead, slap bass, gated reverb drums, bright electric guitar, nostalgic and adventurous, no vocals",
+  "bpm": 128,
+  "key": "E major",
+  "seed": 400,
+  "dur": 60
+ },
+ {
+  "name": "comedy",
+  "caption": "1980s anime slice of life comedy underscore, light synth bells, funky bass, playful drum machine, cheerful, no vocals",
+  "bpm": 112,
+  "key": "G major",
+  "seed": 401,
+  "dur": 60
+ },
+ {
+  "name": "tension",
+  "caption": "1980s anime mystery underscore, dark analog synth pads, pulsing sequencer bass, sparse electric piano, nocturnal suspense, no vocals",
+  "bpm": 92,
+  "key": "C# minor",
+  "seed": 402,
+  "dur": 60
+ },
+ {
+  "name": "calm",
+  "caption": "1980s anime night city ambience, soft FM electric piano, warm synth pads, gentle saxophone, rainy and calm, no vocals",
+  "bpm": 78,
+  "key": "D major",
+  "seed": 403,
+  "dur": 60
+ },
+ {
+  "name": "chase",
+  "caption": "1980s anime action chase, fast synthwave, driving sequencer, gated drums, electric guitar riffs, intense, no vocals",
+  "bpm": 150,
+  "key": "A minor",
+  "seed": 404,
+  "dur": 60
+ },
+ {
+  "name": "sad",
+  "caption": "1980s anime emotional ballad underscore, solo piano with soft synth strings, slow and heartfelt, no vocals",
+  "bpm": 68,
+  "key": "F major",
+  "seed": 405,
+  "dur": 60
+ },
+ {
+  "name": "weird",
+  "caption": "1980s anime surreal dream sequence, shimmering synth arpeggios, reversed pads, glassy bells, floating and strange, no vocals",
+  "bpm": 96,
+  "key": "Bb minor",
+  "seed": 406,
+  "dur": 60
+ },
+ {
+  "name": "finale",
+  "caption": "1980s anime ending theme instrumental, uplifting city pop, synth brass, slap bass, saxophone solo, hopeful sunrise, no vocals",
+  "bpm": 120,
+  "key": "E major",
+  "seed": 407,
+  "dur": 60
+ }
+]
