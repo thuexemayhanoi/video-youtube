@@ -63,6 +63,9 @@ jobs:
       ANTHROPIC_IDENTITY_TOKEN_FILE: ${{ github.workspace }}/../gha-oidc.jwt
       ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
       TOON_MODEL: ${{ vars.TOON_MODEL }}
+      SDCPP_HOME: ${{ github.workspace }}/../sdcpp
+      SDCPP_REF: 1f843098c1f25f432846aa7e4fc11011b53ff51c
+      RCLONE_CONF: ${{ secrets.RCLONE_CONF }}   # optional: owner's rclone config for Google Drive (never in the repo)
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -102,6 +105,17 @@ jobs:
             tar -xJf ff.tar.xz --strip-components=2 --wildcards '*/bin/ffmpeg' '*/bin/ffprobe' && rm ff.tar.xz
           fi
           ./ffmpeg -version | head -1; echo "$HOME/ffbin" >> "$GITHUB_PATH"
+      - name: Cache image generator binary
+        if: startsWith(env.ID, 'CH-') || startsWith(env.ID, 'MG-')
+        uses: actions/cache@v4
+        with: { path: "${{ github.workspace }}/../sdcpp/bin", key: "sdcpp-bin-${{ env.SDCPP_REF }}-avx2" }
+      - name: Cache image generator models
+        if: startsWith(env.ID, 'CH-') || startsWith(env.ID, 'MG-')
+        uses: actions/cache@v4
+        with: { path: "${{ github.workspace }}/../sdcpp/models", key: "sdcpp-models-flux2-klein-4b-q4-v1" }
+      - name: Image generator (stable-diffusion.cpp + FLUX.2 klein 4B, CPU)
+        if: startsWith(env.ID, 'CH-') || startsWith(env.ID, 'MG-')
+        run: sh toon/imggen/setup_sdcpp.sh >/dev/null && python3 toon/imggen/sdgen.py --check
       - name: Screenplay
         run: |
           mkdir -p "$TOON_EPISODES"
@@ -137,6 +151,27 @@ jobs:
           gh release delete "$tag" -y --cleanup-tag 2>/dev/null || true
           gh release create "$tag" --title "$ID render (encrypted)" --notes "Encrypted Toon Universe render of $ID. Not published anywhere." --prerelease \
             "$ID.bundle.enc" "$ID.key.enc" "$ID.bundle.sha256"
+      - name: Upload film to Google Drive (only if the owner added secret RCLONE_CONF)
+        if: env.RCLONE_CONF != ''
+        continue-on-error: true
+        run: |
+          mkdir -p ~/.config/rclone && umask 077 && printf '%s\n' "$RCLONE_CONF" > ~/.config/rclone/rclone.conf
+          command -v rclone >/dev/null || { curl -fsSL -o rc.zip https://downloads.rclone.org/rclone-current-linux-amd64.zip && unzip -q -j rc.zip '*/rclone' -d ~/ffbin && rm rc.zip; }
+          R=$(sed -n 's/^\[\(.*\)\]$/\1/p' ~/.config/rclone/rclone.conf | head -1)
+          eval "$(python3 - <<'PY'
+          import json, os, shlex
+          i = os.environ["ID"]; row = next(r for r in json.load(open("toon/matrix.json")) if r["ID"] == i)
+          F = {"SF": "13lei0sQM6vw8ELc1CcsHQa-lbDs28pT1", "AN": "1ZNywNbC7q4drkQqyMmDaWbwLxjx39SIa", "RH": "1oXa3FsLbloJOh7jRiSijf2l4a9rfl1ET",
+               "MC": "1v4ShtVkfObKlobuFXjNnrIhWFptAL_BR", "CH": "1EXCr8SLEPAxNx864ZA8x4l8ibGF8o7Y5", "MG": "1N6EJiTsAxs3P1RCc3KQWypnuuYk3z6FL"}
+          t = row["English title"].replace("\u2019", "'"); slug = "-".join("".join(ch for ch in t if ch.isalnum() or ch == " ").split())
+          print(f"FOLDER_ID={F[i[:2]]}; SUB={shlex.quote(i + ' \u2013 ' + t)}; FILE={shlex.quote(i + '_' + slug + '_1080p.mp4')}")
+          PY
+          )"
+          O="$TOON_WORK/$ID/out"
+          for f in thumbnail.jpg captions.en.srt metadata.md; do rclone copyto "$O/$f" "$R:$SUB/$f" --drive-root-folder-id "$FOLDER_ID" -q; done
+          rclone copyto "$O/final.mp4" "$R:$SUB/$FILE" --drive-root-folder-id "$FOLDER_ID" --drive-chunk-size 64M -q
+          rclone lsl "$R:$SUB" --drive-root-folder-id "$FOLDER_ID" | sed 's/^/drive: /'
+          rm -f ~/.config/rclone/rclone.conf
       - name: Status
         if: always()
         continue-on-error: true
