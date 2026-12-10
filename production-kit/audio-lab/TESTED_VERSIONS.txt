@@ -1,0 +1,5 @@
+Lemo-Opuscar revision 439b98af08b04400f8fd8a8dd19cd773c0c96532 (99 style entries + _template)
+Local fixture: Python 3.12.16, Node 24.22.3, Chromium 156.0.8078.129, FFmpeg 7.1.6
+Kokoro runtime: kokoro-onnx 0.5.0, onnxruntime 1.32.0, soundfile 0.14.0, NumPy 2.3.5
+Native voice pack: voice-2.tar SHA256 7e03348a29f21405269e9db9456d81e0e27e8a9ac5ba3509fc4720702e0c26ea
+Only the original add-on source and pilot inputs are shared (no upstream docs, models, executables or externally sourced footage).
