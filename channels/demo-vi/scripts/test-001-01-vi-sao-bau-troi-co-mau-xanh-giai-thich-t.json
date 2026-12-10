@@ -1,0 +1,65 @@
+{
+  "id": "test-001-01-vi-sao-bau-troi-co-mau-xanh-giai-thich-t",
+  "status": "ready",
+  "task": "test-001",
+  "language": "vi",
+  "format": "short",
+  "title": "Vì sao bầu trời có màu xanh? Giải thích trong 1 phút",
+  "description": "Ánh sáng Mặt Trời trông gần như trắng, vậy tại sao bầu trời ban ngày lại có màu xanh? Câu trả lời nằm ở một hiện tượng vật lý gọi là tán xạ Rayleigh.\n\nTrong video ngắn này, chúng ta cùng tìm hiểu cách các phân tử khí trong không khí làm tán xạ ánh sáng, vì sao màu xanh chiếm ưu thế và vì sao hoàng hôn lại chuyển sang màu cam đỏ.\n\nNội dung được giải thích đơn giản, dễ hiểu, phù hợp cho mọi người.",
+  "tags": [
+    "vì sao bầu trời màu xanh",
+    "tán xạ Rayleigh",
+    "kiến thức phổ thông",
+    "vật lý dễ hiểu",
+    "ánh sáng mặt trời",
+    "hoàng hôn màu đỏ",
+    "khoa học thường thức",
+    "giải thích khoa học",
+    "shorts kiến thức"
+  ],
+  "source": "",
+  "scenes": [
+    {
+      "heading": "Vì sao bầu trời màu xanh?",
+      "text": "",
+      "narration": "Ánh sáng Mặt Trời gần như màu trắng, vậy tại sao bầu trời lại xanh? Câu trả lời chỉ mất một phút thôi.",
+      "image_query": "clear blue sky clouds",
+      "chapter": true
+    },
+    {
+      "heading": "Ánh sáng trắng gồm nhiều màu",
+      "text": "Đỏ, cam, vàng, lục, lam, chàm, tím",
+      "narration": "Ánh sáng Mặt Trời thật ra là hỗn hợp của nhiều màu, giống như cầu vồng. Mỗi màu có một bước sóng khác nhau.",
+      "image_query": "prism rainbow light spectrum",
+      "label": "01"
+    },
+    {
+      "heading": "Gặp phân tử khí trong không khí",
+      "text": "Chủ yếu là nitơ và oxy",
+      "narration": "Khi đi vào khí quyển, ánh sáng va chạm với các phân tử khí rất nhỏ như nitơ và oxy. Chúng làm ánh sáng bị bật ra nhiều hướng, gọi là tán xạ.",
+      "image_query": "sunlight through atmosphere",
+      "label": "02"
+    },
+    {
+      "heading": "Tán xạ Rayleigh",
+      "text": "Bước sóng càng ngắn, tán xạ càng mạnh",
+      "narration": "Theo tán xạ Rayleigh, ánh sáng có bước sóng ngắn như màu xanh lam bị tán xạ mạnh hơn nhiều so với màu đỏ. Vì vậy ánh xanh lan khắp bầu trời và đến mắt ta từ mọi phía.",
+      "image_query": "blue sky sun rays",
+      "label": "03"
+    },
+    {
+      "heading": "Sao không phải màu tím?",
+      "text": "Ít ánh tím hơn, mắt kém nhạy với màu tím",
+      "narration": "Màu tím còn tán xạ mạnh hơn, nhưng ánh sáng Mặt Trời chứa ít tím hơn và mắt người cũng nhạy với màu xanh hơn. Nên ta thấy trời xanh.",
+      "image_query": "human eye close up",
+      "label": "04"
+    },
+    {
+      "heading": "Hoàng hôn thì sao?",
+      "text": "Ánh sáng đi qua lớp khí quyển dày hơn",
+      "narration": "Lúc hoàng hôn, ánh sáng phải đi qua lớp không khí dài hơn, phần lớn màu xanh đã bị tán xạ mất. Còn lại màu cam và đỏ, tạo nên bầu trời rực rỡ.",
+      "image_query": "orange sunset sky horizon",
+      "label": "05"
+    }
+  ]
+}
