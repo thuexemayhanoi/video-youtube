@@ -1,0 +1,96 @@
+{
+ "id": "bench-celshaded",
+ "title": "bench",
+ "look": "celshaded",
+ "set": "rooftops",
+ "fps": 30,
+ "dur": 10,
+ "cast": {
+  "juno": {
+   "kind": "kid",
+   "top": "#e84a5f",
+   "bottom": "#2d3a8c",
+   "hair": "#2b2d42",
+   "hairStyle": "spiky",
+   "scarf": null,
+   "shoes": "#f4f4f4",
+   "backpack": null
+  },
+  "pip": {
+   "kind": "bot",
+   "body": "#ffffff",
+   "trim": "#ffd23f",
+   "glow": "#7ff3ff",
+   "lamp": "#fff0b0",
+   "light": false
+  }
+ },
+ "blocking": {
+  "juno": {
+   "path": [
+    [
+     0,
+     0.2,
+     0.05,
+     -13.2
+    ],
+    [
+     10,
+     0.2,
+     0.05,
+     -13.2
+    ]
+   ],
+   "acts": [
+    [
+     0,
+     10,
+     "auto",
+     "happy"
+    ]
+   ]
+  },
+  "pip": {
+   "path": [
+    [
+     0,
+     1.3,
+     1.4,
+     -13.4
+    ],
+    [
+     10,
+     1.3,
+     1.4,
+     -13.4
+    ]
+   ],
+   "acts": [
+    [
+     0,
+     10,
+     "auto",
+     "happy"
+    ]
+   ]
+  }
+ },
+ "shots": [
+  {
+   "t0": 0,
+   "t1": 10,
+   "type": "orbit",
+   "center": [
+    0.75,
+    0.9,
+    -13.3
+   ],
+   "r": 3.2,
+   "h": 1.4,
+   "a0": -30,
+   "a1": 30,
+   "fov": 36,
+   "focus": "juno"
+  }
+ ]
+}

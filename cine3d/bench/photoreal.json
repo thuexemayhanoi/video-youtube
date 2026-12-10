@@ -1,0 +1,72 @@
+{
+ "id": "bench-photoreal",
+ "title": "bench",
+ "look": "photoreal",
+ "set": "desk",
+ "fps": 30,
+ "dur": 10,
+ "cast": {
+  "pip": {
+   "kind": "bot",
+   "body": "#d9dde2",
+   "trim": "#c8643a",
+   "glow": "#8ff0ff",
+   "lamp": "#ffc864",
+   "light": true,
+   "metal": true,
+   "scale": 0.32
+  }
+ },
+ "blocking": {
+  "pip": {
+   "path": [
+    [
+     0,
+     -0.5,
+     0,
+     0.12
+    ],
+    [
+     10,
+     -0.5,
+     0,
+     0.12
+    ]
+   ],
+   "acts": [
+    [
+     0,
+     10,
+     "auto",
+     "happy"
+    ]
+   ]
+  }
+ },
+ "shots": [
+  {
+   "t0": 0,
+   "t1": 10,
+   "type": "orbit",
+   "center": [
+    -0.5,
+    0.15,
+    0.12
+   ],
+   "r": 0.8,
+   "h": 0.3,
+   "a0": -30,
+   "a1": 30,
+   "fov": 36,
+   "focus": "pip"
+  }
+ ],
+ "fx": {
+  "lampOn": [
+   [
+    0,
+    1
+   ]
+  ]
+ }
+}

@@ -1,0 +1,103 @@
+{
+ "id": "bench-stylized",
+ "title": "bench",
+ "look": "stylized",
+ "set": "meadow",
+ "fps": 30,
+ "dur": 10,
+ "cast": {
+  "juno": {
+   "kind": "kid",
+   "top": "#f2b632",
+   "bottom": "#2f4c7a",
+   "hair": "#3a2418",
+   "hairStyle": "bob",
+   "scarf": "#c9443a",
+   "backpack": "#5a7d4a"
+  },
+  "pip": {
+   "kind": "bot",
+   "body": "#e9edf0",
+   "trim": "#ff8a3d",
+   "glow": "#7ff3ff",
+   "lamp": "#ffc864",
+   "light": true
+  }
+ },
+ "blocking": {
+  "juno": {
+   "path": [
+    [
+     0,
+     -0.7,
+     0,
+     -0.5
+    ],
+    [
+     10,
+     -0.7,
+     0,
+     -0.5
+    ]
+   ],
+   "acts": [
+    [
+     0,
+     10,
+     "auto",
+     "happy"
+    ]
+   ]
+  },
+  "pip": {
+   "path": [
+    [
+     0,
+     0.45,
+     1.05,
+     -1.05
+    ],
+    [
+     10,
+     0.45,
+     1.05,
+     -1.05
+    ]
+   ],
+   "acts": [
+    [
+     0,
+     10,
+     "auto",
+     "happy"
+    ]
+   ]
+  }
+ },
+ "shots": [
+  {
+   "t0": 0,
+   "t1": 10,
+   "type": "orbit",
+   "center": [
+    -0.12499999999999997,
+    0.9,
+    -0.775
+   ],
+   "r": 3.2,
+   "h": 1.4,
+   "a0": -30,
+   "a1": 30,
+   "fov": 36,
+   "focus": "juno"
+  }
+ ],
+ "fx": {
+  "glow": [
+   [
+    0,
+    0.6
+   ]
+  ]
+ }
+}

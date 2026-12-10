@@ -7,3 +7,4 @@ toon/episodes/
 
 # Cine3D film scripts and renders stay private (sent to runners through the sealed inbox)
 cine3d/films/
+cine3d/bench/build/
