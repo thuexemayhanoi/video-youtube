@@ -13,7 +13,7 @@ if [ ! -x "$H/bin/sd-cli" ]; then
   git submodule update -q --init --depth 1 ggml thirdparty/libwebp thirdparty/libwebm
   # portable x86-64 build (AVX2/FMA/F16C), not -march=native: the binary is cached and reused on other runners
   cmake -S . -B build -DCMAKE_BUILD_TYPE=Release -DGGML_NATIVE=OFF -DGGML_AVX=ON -DGGML_AVX2=ON -DGGML_FMA=ON -DGGML_F16C=ON \
-        -DSD_BUILD_PCH=OFF >/dev/null
+        -DCMAKE_CXX_FLAGS="-include set" >/dev/null
   cmake --build build --config Release -j "$J" --target sd-cli >/dev/null
   cp build/bin/sd-cli "$H/bin/sd-cli"
 fi
