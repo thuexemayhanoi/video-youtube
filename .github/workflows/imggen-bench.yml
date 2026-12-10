@@ -68,7 +68,7 @@ jobs:
       - name: Generate
         run: |
           f=toon/imggen/bench/$N.json; mkdir -p "out/$V"
-          python3 -c "import json,sys; v=[x for x in json.load(open(sys.argv[1]))['variants'] if x['id']==sys.argv[2]][0]; print('\n'.join(f'{k}={w}' for k,w in v.get('env',{}).items()))" "$f" "$V" > env.txt
+          python3 -c "import json,sys,shlex; v=[x for x in json.load(open(sys.argv[1]))['variants'] if x['id']==sys.argv[2]][0]; print('\n'.join(f'{k}={shlex.quote(str(w))}' for k,w in v.get('env',{}).items()))" "$f" "$V" > env.txt
           cat env.txt; set -a; . ./env.txt; set +a
           [ "$SD_BUILD" = native ] && export SD_BIN="$SDCPP_HOME/bin/sd-cli-native"
           python3 -c "import json,sys; j=json.load(open(sys.argv[1])); j.pop('variants'); json.dump(j, open('job.json','w'))" "$f"
