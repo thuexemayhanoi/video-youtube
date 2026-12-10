@@ -54,7 +54,15 @@ Nếu lỗi `401 Authentication failed`: Console → trang federation → tab l�
 | `GOOGLE_TTS_API_KEY` | Secret, tuỳ chọn | Giọng Google Cloud TTS (khi kênh đặt `"provider": "google"`) |
 | `CLAUDE_MODEL` | Variable, tuỳ chọn | Đổi model. Mặc định: `claude-opus-5-5` |
 
-### Tự tải video lên Google Drive (tuỳ chọn)
+### Video lên Google Drive qua Claude Code (mặc định)
+
+Mỗi lần chạy, workflow đẩy video sang nhánh tạm `renders/<mã lần chạy>`. Claude Code (người quản lý)
+lấy video từ nhánh đó, tải lên folder Drive **Video YouTube - Thành phẩm/<kênh>/** bằng kết nối Google Drive,
+rồi xoá nhánh tạm. Không cần cấu hình gì thêm. Giới hạn: mỗi file ≤ 95MB.
+
+Dựng lại kịch bản đã có mà không gọi Claude: đẩy `tasks/inbox/<tên>.json` với nội dung `{"rerender": "<mã nhiệm vụ cũ>"}`.
+
+### Tự tải video lên Google Drive bằng rclone (tuỳ chọn, chạy tự động không cần Claude Code)
 
 Mỗi lần chạy xong, video được chép vào folder Drive theo cấu trúc `<kênh>/<mã video>/<long|short>/`.
 Drive cá nhân (Gmail) không nhận service account, nên dùng **rclone** với đăng nhập Google của chính chủ:

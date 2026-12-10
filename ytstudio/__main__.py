@@ -114,9 +114,12 @@ def cmd_task(a):
     summary_path = Path(a.summary) if a.summary else None
     if a.file:
         src = Path(a.file)
-        task = validate(json.loads(src.read_text(encoding="utf-8")))
+        task = json.loads(src.read_text(encoding="utf-8"))
         task_id = src.stem
-        mode = "write"
+        if task.get("rerender"):  # {"rerender": "<mã nhiệm vụ cũ>"}: dựng lại kịch bản đã có, không gọi Claude
+            mode, glob_id = "render", str(task["rerender"])
+        else:
+            task, mode = validate(task), "write"
     else:
         event = json.loads(Path(os.environ["GITHUB_EVENT_PATH"]).read_text(encoding="utf-8"))
         issue = event["issue"]
@@ -126,6 +129,7 @@ def cmd_task(a):
         task = parse_issue_body(issue.get("body", ""))
         if mode == "write":
             task = validate(task)
+        glob_id = task_id
     if mode == "write":
         paths, usage = write_scripts(task, task_id)
         rendered = []
@@ -135,9 +139,9 @@ def cmd_task(a):
             rendered = render_jobs(ch, jobs, None, Path(a.out), a.preset)
         md = summary_markdown(task, task_id, paths, usage, rendered)
     else:  # /render: dựng các kịch bản đã viết cho issue này
-        paths = sorted(Path(ROOT / "channels").glob(f"*/scripts/{task_id}-*.json"))
+        paths = sorted(Path(ROOT / "channels").glob(f"*/scripts/{glob_id}-*.json"))
         if not paths:
-            raise SystemExit(f"Chưa có kịch bản nào cho {task_id}")
+            raise SystemExit(f"Chưa có kịch bản nào cho {glob_id}")
         rendered = []
         for cid in sorted({p.parent.parent.name for p in paths}):
             ch = load_channel(cid)
@@ -151,12 +155,12 @@ def cmd_task(a):
                 jobs.append((p, s))
             rendered += render_jobs(ch, jobs, None, Path(a.out), a.preset)
         ok = sum(r["ok"] for r in rendered)
-        md = f"### 🎞️ Render `{task_id}`: {ok}/{len(rendered)} video thành công\n\n" + "\n".join(
+        md = f"### 🎞️ Render `{glob_id}`: {ok}/{len(rendered)} video thành công\n\n" + "\n".join(
             f"- {'✅' if r['ok'] else '❌'} `{r['id']}` ({r['format']}) {r.get('duration', '')}s {r.get('error', '')}"
             for r in rendered)
         from .tasks import run_url
         if run_url():
-            md += f"\n\nTải video ở mục Artifacts: {run_url()}\n"
+            md += f"\n\nLần chạy: {run_url()}\n"
     print(md)
     if summary_path:
         summary_path.parent.mkdir(parents=True, exist_ok=True)

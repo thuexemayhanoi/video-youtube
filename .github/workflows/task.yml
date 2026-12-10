@@ -144,6 +144,22 @@ jobs:
           path: output/
           retention-days: 7
 
+      - name: Gửi video cho Claude Code (nhánh renders/<run>)
+        if: always() && hashFiles('output/**') != ''
+        run: |
+          # Claude Code lấy video từ nhánh này, tải lên Google Drive rồi xoá nhánh.
+          dir="$RUNNER_TEMP/renders"; rm -rf "$dir"; mkdir -p "$dir"
+          cp -r output "$dir/"
+          find "$dir/output" -type f -size +95M -print -delete | sed 's/^/Bỏ qua (>95MB, giới hạn GitHub): /'
+          cd "$dir"
+          git init -q -b "renders/${GITHUB_RUN_ID}"
+          git config user.name "ytstudio-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A && git commit -q -m "Video run ${GITHUB_RUN_ID}"
+          auth=$(git -C "$GITHUB_WORKSPACE" config --get http.https://github.com/.extraheader || true)
+          git -c http.https://github.com/.extraheader="$auth" push -q "$GITHUB_SERVER_URL/$GITHUB_REPOSITORY.git" "HEAD:refs/heads/renders/${GITHUB_RUN_ID}"
+          echo "📦 Video ở nhánh renders/${GITHUB_RUN_ID} — chờ Claude Code tải lên Drive" | tee -a "$GITHUB_STEP_SUMMARY"
+
       - name: Tải video lên Google Drive
         if: always() && hashFiles('output/**') != ''
         env:
