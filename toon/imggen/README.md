@@ -57,6 +57,25 @@ Never run it in the same machine at the same time as ACE-Step music generation (
 - Consequence: one film's ~40 drawings take about 16 h on one runner. They must be spread over parallel jobs
   (references and backgrounds first, then everything that uses a reference): about 1.5 h per film with 20 parallel jobs.
 
+## Bench 02 results (speed variants in parallel, run 48577908633, 2026-12-10)
+
+Same 3 images as bench 01 (mg_ref 768×1024 no ref, mg_shock 1024×576 one ref, mg_station 1024×576 no ref), 4 steps, seconds per image.
+GitHub gives each job a different CPU, so the variant and the CPU are listed together.
+
+| Variant | Runner CPU | mg_ref | mg_shock (1 ref) | mg_station | Wall |
+|---|---|---|---|---|---|
+| base (generic AVX2 build) | Intel Xeon 6975P-C | 1163 | 1659 | 855 | 61 min |
+| native (-march=native, AVX-512) + ref area 512² | Intel Xeon 6975P-C | 999 | 1496 | 788 | 55 min |
+| native + Q8_0 diffusion weights | AMD EPYC 9V74 | 1077 | 1592 | 815 | 58 min |
+| native | AMD EPYC 9V45 | 730 | 1083 | 561 | 40 min |
+| native + flash / int8 attention | — | failed (workflow quoting), re-run as bench 03 | | | |
+
+- On the same CPU (Xeon 6975P-C) the native build is 8–14 % faster than the AVX2 build. Q8 weights are not faster.
+- The runner CPU matters more than any flag: an EPYC 9V45 runner is ~35 % faster than a Xeon 6975P-C runner.
+- Quality is unchanged (same model, same steps); the images are in the encrypted prereleases `imgbench-bench-02-<variant>`.
+- Planning figure for the 789 CH/MG images with the native build: ~9–17 min per image → ~150–190 runner-hours,
+  about 8–10 h wall time with 20 parallel jobs. 0 đ (free public-repo runners). Still blocked by the hand-off decision above.
+
 ### Status of the parallel art path (2026-12-10)
 
 `toon-art.yml` + `toon/pipeline/sealed.py` + `art_drive.py` are in place, but the owner's cloud session may not create or
