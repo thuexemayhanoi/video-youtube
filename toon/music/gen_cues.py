@@ -1,11 +1,14 @@
-"""Generate a style's original cue library with ACE-Step 1.5 (CPU). usage: python gen_cues.py <style> (reads cues_<style>.json)"""
+"""Generate a style's original cue library with ACE-Step 1.5 (CPU). usage: python gen_cues.py <style> [cue ...] (reads cues_<style>.json)
+env: ACESTEP_DIR, ACESTEP_PY, ACESTEP_WRAP, CUES_OUT (default: <this dir>/<style>)"""
 import json, os, subprocess, sys, glob, shutil, time
 style = sys.argv[1]; HERE = os.path.dirname(os.path.abspath(__file__))
 cues = json.load(open(f"{HERE}/cues_{style}.json"))
 AS = os.environ.get("ACESTEP_DIR", "/root/video-kit/src/ACE-Step-1.5"); PY = os.environ.get("ACESTEP_PY", "/root/video-kit/acestep-venv/bin/python")
-WRAP = "/home/user/video-youtube/production-kit/tools/acestep_cpu.py"
-out = f"{HERE}/{style}"; os.makedirs(out, exist_ok=True)
+WRAP = os.environ.get("ACESTEP_WRAP", os.path.join(HERE, "..", "..", "production-kit", "tools", "acestep_cpu.py"))
+only = set(sys.argv[2:]); fails = 0
+out = os.environ.get("CUES_OUT", f"{HERE}/{style}"); os.makedirs(out, exist_ok=True)
 for c in cues:
+    if only and c["name"] not in only: continue
     dst = f"{out}/{c['name']}.wav"
     if os.path.exists(dst): print("skip", dst); continue
     tmp = f"{out}/_tmp_{c['name']}"; shutil.rmtree(tmp, ignore_errors=True); os.makedirs(tmp)
@@ -17,5 +20,6 @@ for c in cues:
     open(f"{tmp}/c.toml", "w").write(toml)
     t = time.time(); r = subprocess.run([PY, WRAP, "-c", f"{tmp}/c.toml"], cwd=AS, capture_output=True, text=True)
     w = glob.glob(f"{tmp}/*.wav")
-    if r.returncode or not w: print("FAIL", c["name"], r.returncode, r.stderr[-800:], flush=True); continue
+    if r.returncode or not w: print("FAIL", c["name"], r.returncode, r.stderr[-800:], flush=True); fails += 1; continue
     shutil.move(w[0], dst); shutil.rmtree(tmp); print(f"ok {c['name']} {time.time()-t:.0f}s", flush=True)
+sys.exit(1 if fails else 0)
