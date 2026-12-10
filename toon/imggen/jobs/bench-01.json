@@ -1,0 +1,66 @@
+{
+ "steps": 4,
+ "tasks": [
+  {
+   "name": "mg_ref",
+   "w": 768,
+   "h": 1024,
+   "seed": 7,
+   "prompt": "Character reference: a 16-year-old high-school girl named Rin, short black bob haircut with one star-shaped hair clip on the left, round glasses, sailor school uniform with a dark scarf, holding a small spiral notebook. Front view, half body, neutral calm expression, plain white background. Black-and-white Japanese manga page art inked with a G-pen: crisp tapering lines, thick outer contour, thin inner detail, solid spot blacks in hair and deep shadow, fine parallel hatching, halftone screentone dots for greys. No text, no letters, no speech balloons, no signature."
+  },
+  {
+   "name": "mg_run",
+   "w": 1024,
+   "h": 576,
+   "seed": 11,
+   "ref": [
+    "mg_ref"
+   ],
+   "prompt": "The same girl as in the reference image (same face, bob haircut, star hair clip, round glasses, sailor uniform) sprinting down a rainy city street at night, low dynamic camera angle, motion speed lines behind her, puddles splashing, wide manga panel. Black-and-white Japanese manga page art inked with a G-pen: crisp tapering lines, thick outer contour, thin inner detail, solid spot blacks in hair and deep shadow, fine parallel hatching, halftone screentone dots for greys. No text, no letters, no speech balloons, no signature."
+  },
+  {
+   "name": "mg_shock",
+   "w": 1024,
+   "h": 576,
+   "seed": 12,
+   "ref": [
+    "mg_ref"
+   ],
+   "prompt": "Close-up of the same girl as in the reference image (same face, bob haircut, star hair clip, round glasses) looking shocked, eyes wide, a sweat drop on her cheek, dramatic focus lines radiating behind her head, manga panel. Black-and-white Japanese manga page art inked with a G-pen: crisp tapering lines, thick outer contour, thin inner detail, solid spot blacks in hair and deep shadow, fine parallel hatching, halftone screentone dots for greys. No text, no letters, no speech balloons, no signature."
+  },
+  {
+   "name": "mg_station",
+   "w": 1024,
+   "h": 576,
+   "seed": 13,
+   "prompt": "An empty old train station platform at night, a big round station clock reading 2:17, long dramatic shadows, a single flickering lamp, wide establishing manga panel. Black-and-white Japanese manga page art inked with a G-pen: crisp tapering lines, thick outer contour, thin inner detail, solid spot blacks in hair and deep shadow, fine parallel hatching, halftone screentone dots for greys. No text, no letters, no speech balloons, no signature."
+  },
+  {
+   "name": "ch_ref",
+   "w": 768,
+   "h": 1024,
+   "seed": 21,
+   "prompt": "Character reference: a plump medieval king with a curly red beard, a tall golden crown slightly too big for him, a purple robe with a white ermine collar, holding a glass coin jar. Full body, front view, friendly worried expression, plain white background. Original European comic-book illustration, ligne claire: clean even black ink outlines, flat bright colours, light halftone dots in the shadows, warm cream paper tone, playful cartoon proportions. No text, no letters, no speech balloons, no signature."
+  },
+  {
+   "name": "ch_throne",
+   "w": 1024,
+   "h": 576,
+   "seed": 22,
+   "ref": [
+    "ch_ref"
+   ],
+   "prompt": "The same king as in the reference image (same red beard, oversized golden crown, purple robe with ermine collar) sitting on a stone throne in a castle hall, angrily pointing at a nervous knight in armour, comic panel. Original European comic-book illustration, ligne claire: clean even black ink outlines, flat bright colours, light halftone dots in the shadows, warm cream paper tone, playful cartoon proportions. No text, no letters, no speech balloons, no signature."
+  },
+  {
+   "name": "ch_sneeze",
+   "w": 1024,
+   "h": 576,
+   "seed": 23,
+   "ref": [
+    "ch_ref"
+   ],
+   "prompt": "The same king as in the reference image (same red beard, oversized golden crown, purple robe with ermine collar) caught in the middle of a huge sneeze, crown flying off his head, coins bursting out of the jar, castle courtyard, comic panel. Original European comic-book illustration, ligne claire: clean even black ink outlines, flat bright colours, light halftone dots in the shadows, warm cream paper tone, playful cartoon proportions. No text, no letters, no speech balloons, no signature."
+  }
+ ]
+}

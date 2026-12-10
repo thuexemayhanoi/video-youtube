@@ -2,8 +2,8 @@
 # Download + verify + decrypt an encrypted render bundle published by .github/workflows/toon.yml.
 # usage: sh toon/pipeline/fetch_release.sh <ID> [dest_dir]   (needs the private key at $TOON_KEY, never committed)
 set -eu
-ID=$1; DEST=${2:-/root/toon/deliver/$ID}; KEY=${TOON_KEY:-/root/toon/keys/toon-priv.pem}
-REPO=${TOON_REPO:-thuexemayhanoi/video-youtube}; URL=https://github.com/$REPO/releases/download/toon-$ID
+ID=$1; DEST=${2:-/root/toon/deliver/$ID}; TAG=${TOON_TAG:-toon-$ID}; KEY=${TOON_KEY:-/root/toon/keys/toon-priv.pem}
+REPO=${TOON_REPO:-thuexemayhanoi/video-youtube}; URL=https://github.com/$REPO/releases/download/$TAG
 T=$(mktemp -d); trap 'rm -rf "$T"' EXIT
 for f in "$ID.bundle.enc" "$ID.key.enc" "$ID.bundle.sha256"; do curl -fsSL --retry 4 -o "$T/$f" "$URL/$f"; done
 (cd "$T" && sha256sum -c "$ID.bundle.sha256" >/dev/null) || { echo "sha256 mismatch"; exit 1; }

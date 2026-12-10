@@ -1,0 +1,51 @@
+name: Image generator (stable-diffusion.cpp, CPU)
+
+# Runs image jobs with stable-diffusion.cpp + FLUX.2 [klein] 4B (all Apache-2.0/MIT, free, no API key) on a standard runner.
+# Trigger: push toon/imggen/jobs/<name>.json (see toon/imggen/sdgen.py --job). Output: encrypted prerelease "imggen-<name>"
+# (images + report.json; key wrapped with toon/keys/toon-pub.pem). Timing/RAM numbers are printed in the log.
+on:
+  push:
+    branches: [main]
+    paths: ["toon/imggen/jobs/*.json"]
+
+permissions:
+  contents: write
+
+jobs:
+  gen:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 240
+    env:
+      SDCPP_HOME: ${{ github.workspace }}/../sdcpp
+      SDCPP_REF: 1f843098c1f25f432846aa7e4fc11011b53ff51c
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 2 }
+      - uses: actions/cache@v4
+        with:
+          path: ${{ github.workspace }}/../sdcpp/bin
+          key: sdcpp-bin-${{ env.SDCPP_REF }}-avx2
+      - uses: actions/cache@v4
+        with:
+          path: ${{ github.workspace }}/../sdcpp/models
+          key: sdcpp-models-flux2-klein-4b-q4-v1
+      - name: Setup stable-diffusion.cpp + FLUX.2 klein 4B
+        run: |
+          lscpu | grep -E "Model name|^CPU\(s\)|Flags" | cut -c1-200; free -g | head -2
+          sh toon/imggen/setup_sdcpp.sh
+          python3 toon/imggen/sdgen.py --check
+      - name: Generate
+        run: |
+          for f in $(git diff --name-only --diff-filter=AM HEAD~1 HEAD -- 'toon/imggen/jobs/*.json'); do
+            n=$(basename "$f" .json); mkdir -p "out/$n"
+            /usr/bin/time -v python3 toon/imggen/sdgen.py --job "$f" --out "out/$n" 2> "out/$n/time.txt" || echo "::warning::$n had failures"
+            grep -E "Maximum resident|Elapsed" "out/$n/time.txt"; tail -n 30 "out/$n/time.txt" | grep -iE "error|fail" | head -5 || true
+            k=$(openssl rand -hex 32)
+            tar -cf - -C out "$n" | openssl enc -aes-256-cbc -pbkdf2 -iter 200000 -salt -pass "pass:$k" -out "$n.bundle.enc"
+            printf '%s' "$k" | openssl pkeyutl -encrypt -pubin -inkey toon/keys/toon-pub.pem -pkeyopt rsa_padding_mode:oaep -out "$n.key.enc"
+            unset k; sha256sum "$n.bundle.enc" > "$n.bundle.sha256"
+            gh release delete "imggen-$n" -y --cleanup-tag 2>/dev/null || true
+            gh release create "imggen-$n" --prerelease --title "imggen $n (encrypted)" --notes "Encrypted image-generator output." \
+              "$n.bundle.enc" "$n.key.enc" "$n.bundle.sha256"
+          done
