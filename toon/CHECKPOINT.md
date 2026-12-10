@@ -10,7 +10,7 @@ Rule: an episode is DONE only when final MP4 + thumbnail + SRT + metadata are on
 | SF-02 | scifi-toon | DELIVERED v2 (hook+thumbnail) | QA PASS 12/12 | 12:40 | https://drive.google.com/drive/folders/1lsqVXUOYJbMqRh57EF4kiCr8LdDljz9T | 2026-12-10 18:00Z |
 | SF-03 | scifi-toon | DELIVERED v2 (hook+thumbnail) | QA PASS 12/12 | 13:21 | https://drive.google.com/drive/folders/12CGg55Oym8OdNVdCZ6zo_fNo_3z6NBd4 | 2026-12-10 18:09Z |
 | SF-04 | scifi-toon | DELIVERED v2 (hook+thumbnail) | QA PASS 12/12 | 12:07 | https://drive.google.com/drive/folders/197f0XAqjEjnNhhzMPH096Zx190R_41aq | 2026-12-10 18:18Z |
-| SF-05 | scifi-toon | QA_PASS · Drive (MP4 via app) | 11/11 | 12:05 | https://drive.google.com/drive/folders/1NGEWl35Q2Pb99VW7akPvHNk20FOcVQ1e | 2026-12-10 11:15Z |
+| SF-05 | scifi-toon | DELIVERED v2 (hook+thumbnail) | QA PASS 12/12 | 12:08 | https://drive.google.com/drive/folders/1NGEWl35Q2Pb99VW7akPvHNk20FOcVQ1e | 2026-12-10 18:26Z |
 | SF-06 | scifi-toon | QA_PASS · Drive (MP4 via app) | 11/11 | 12:09 | https://drive.google.com/drive/folders/1WPRgiTGM1o9LSezSvBBn3Cmw0FNrRCr1 | 2026-12-10 11:15Z |
 | SF-07 | scifi-toon | QA_PASS · Drive (MP4 via app) | 11/11 | 11:33 | https://drive.google.com/drive/folders/1gLMH_h39aaF_0uCt9rkX0t1wWlDVb_N5 | 2026-12-10 11:15Z |
 | SF-08 | scifi-toon | QA_PASS · Drive (MP4 via app) | 11/11 | 11:26 | https://drive.google.com/drive/folders/1MZyZNPG83lLrQC92PlDVvnIS9-j1-1O1 | 2026-12-10 11:17Z |
