@@ -7,9 +7,39 @@ import { drawProp } from './props.js';
 
 export const WHITE = '#ffffff', MOUTH_IN = '#4a1a2a', TONGUE = '#e8637a';
 
-export function eye(cx, cy, rx, ry, { lid = 0, look = [0, 0], pupil = 4.5, skin = '#f2c9a0', closed = false, lw = 6, jitter = 0, lower = 0, happy = false } = {}) {
+export let EYES = 'toon', IRIS = '#3a6fd6';
+export let GLOVES = false;
+export function setEyes(kind, gloves = false) { EYES = kind || 'toon'; GLOVES = gloves; }
+export function eye(cx, cy, rx, ry, { lid = 0, look = [0, 0], pupil = 4.5, skin = '#f2c9a0', closed = false, lw = 6, jitter = 0, lower = 0, happy = false, iris = null } = {}) {
   if (closed) { stroke(arc(cx, cy + ry * .15, rx * .8, ry * .45, Math.PI * .1, Math.PI * .9, 14), lw); return; }
   if (happy) { stroke(arc(cx, cy + ry * .35, rx * .8, ry * .6, Math.PI * 1.1, Math.PI * 1.9, 14), lw); return; }
+  const dark = (() => { const h = String(skin); if (h[0] !== '#' || h.length < 7) return false; const v = [1, 3, 5].map(i => parseInt(h.slice(i, i + 2), 16)); return .3 * v[0] + .59 * v[1] + .11 * v[2] < 90; })();
+  if (EYES === 'pie') {   // 1930s pie-cut eyes: tall black oval with a wedge of white
+    const px = cx + look[0] * rx * .25 + jitter, py = cy + look[1] * ry * .2, er = rx * .62, eh = ry * .92;
+    shape(ell(px, py, er, eh, 30), { fill: dark ? WHITE : INK, lw, shade: () => fillOnly([[px + er * .15, py - eh * .55], [px + er * .7, py - eh * .78], [px + er * .55, py - eh * .2]], dark ? INK : WHITE, { boil: .4 }) });
+    if (lid > 0) { const yl = py - eh + lid * 2 * eh; fillOnly([[px - er * 1.4, py - eh * 1.4], [px + er * 1.4, py - eh * 1.4], [px + er * 1.4, yl], [px - er * 1.4, yl]], skin, { boil: .5 }); stroke([[px - er * 1.2, yl], [px + er * 1.2, yl]], lw); }
+    return;
+  }
+  if (EYES === 'dot') {   // 1950s graphic: small solid ovals, lid as a flat line
+    const px = cx + look[0] * rx * .3 + jitter, py = cy + look[1] * ry * .25, er = rx * .34, eh = ry * .48;
+    fillOnly(ell(px, py, er, eh, 20), dark ? WHITE : INK, { boil: .3 });
+    if (lid > .15) { const yl = py - eh + lid * 2 * eh; fillOnly([[px - er * 1.6, py - eh * 1.6], [px + er * 1.6, py - eh * 1.6], [px + er * 1.6, yl], [px - er * 1.6, yl]], skin, { boil: .3 }); stroke([[px - er * 1.5, yl], [px + er * 1.5, yl]], lw * .8); }
+    if (lower > .2) stroke([[px - er * 1.3, py + eh * .9], [px + er * 1.3, py + eh * .9]], lw * .6);
+    return;
+  }
+  if (EYES === 'anime') {   // 80s cel: tall eye, coloured iris, two highlights, heavy upper lash
+    const ix = cx + look[0] * rx * .35 + jitter, iy = cy + look[1] * ry * .2 + ry * .08, ir = rx * .58, ih = ry * .74, ic = iris || IRIS;
+    shape(ell(cx, cy, rx, ry, 36), { fill: WHITE, lw: lw * .7, shade: () => {
+      fillOnly(ell(ix, iy, ir, ih, 28), ic, { boil: .2 });
+      fillOnly(ell(ix, iy + ih * .25, ir * .9, ih * .55, 24), '#00000033', { boil: .2 });
+      fillOnly(ell(ix, iy, ir * .45, ih * .5, 20), '#120c20', { boil: .2 });
+      fillOnly(ell(ix - ir * .35, iy - ih * .4, ir * .28, ih * .2, 14), WHITE, { boil: 0 });
+      fillOnly(ell(ix + ir * .3, iy + ih * .35, ir * .14, ih * .1, 10), WHITE, { boil: 0 });
+      if (lid > 0) { const yl = cy - ry + lid * 2 * ry; fillOnly([[cx - rx * 1.3, cy - ry * 1.4], [cx + rx * 1.3, cy - ry * 1.4], [cx + rx * 1.3, yl], [cx - rx * 1.3, yl]], skin, { boil: .3 }); }
+    } });
+    stroke(arc(cx, cy + ry * .05, rx * 1.08, ry * 1.04, Math.PI * 1.05, Math.PI * 1.95, 16), lw * 1.5);
+    return;
+  }
   shape(ell(cx, cy, rx, ry, 36), {
     fill: WHITE, lw, shade: () => {
       dot(cx + look[0] * rx * .55 + jitter, cy + look[1] * ry * .5, pupil);
@@ -84,7 +114,7 @@ function armTargets(act, u, t, talking, ss) {
 function arm(sx, sy, L, tgt, w, col, handCol, face) {
   const ex = sx + tgt[0] * L, ey = sy + tgt[1] * L;
   shape(noodle([sx, sy], [ex, ey], -L * .18 * (tgt[1] < 0 ? -1 : 1), w, w * .85), { fill: col, lw: 6 });
-  hand(ex, ey, Math.atan2(ey - sy, ex - sx), w * .95, handCol, { fist: !!tgt[2] });
+  hand(ex, ey, Math.atan2(ey - sy, ex - sx), w * (GLOVES ? 1.25 : .95), GLOVES ? WHITE : handCol, { fist: !!tgt[2] });
 }
 
 // —— the main draw ——
@@ -117,7 +147,7 @@ function face(c, st, e, cx, cy, s, skin) {
   const happyEye = st.emo === 'happy' && st.talk < .05 && (Math.floor(st.t * 1.5) % 3 === 0);
   for (const side of [-1, 1]) {
     const ex = cx + side * gap * .52 + 10 * s, ey = cy - (e.asym && side > 0 ? 6 * s : 0);
-    eye(ex, ey, rx * (side > 0 ? 1 : .94), ry, { lid: blink ? 1 : e.lid, look: [lookX, lookY], pupil: e.pupil * s, skin, closed: sleeping, jitter: jit, happy: happyEye, lw: 6 });
+    eye(ex, ey, rx * (side > 0 ? 1 : .94), ry, { lid: blink ? 1 : e.lid, look: [lookX, lookY], pupil: e.pupil * s, skin, closed: sleeping, jitter: jit, happy: happyEye, lw: 6, iris: c.pal && c.pal.eye });
     // brow
     const by = ey - ry - 10 * s - e.brow * 10 * s, tilt = (e.v ? -side * .35 : side * (e.tilt || 0) * .3) + (e.asym && side > 0 ? -.3 : 0);
     stroke([[ex - rx * .8, by + tilt * rx * .5 * side], [ex + rx * .8, by - tilt * rx * .5 * side]], 7);

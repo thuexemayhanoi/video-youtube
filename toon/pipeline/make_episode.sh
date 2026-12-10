@@ -14,6 +14,7 @@ FPS="${FPS:-30}"; WORKERS="${WORKERS:-2}"
 STYLE=$($PY -c "import json,sys;print(json.load(open(sys.argv[1]))['style'])" "$SP")
 case "$STYLE" in
   scifi-toon) ENGINE="$TOON/engine/scifi"; GRAIN=1 ;;
+  rubber-hose|midcentury-toon|cel-anime-80s) ENGINE="$TOON/engine/scifi"; GRAIN=0 ;;
   *) ENGINE="$TOON/engine/$STYLE"; GRAIN=1 ;;
 esac
 [ -d "$ENGINE" ] || { echo "no engine for style $STYLE ($ENGINE)" >&2; exit 3; }
@@ -25,7 +26,7 @@ if [ -s "$WD/out/final.mp4" ] && [ "${FORCE:-0}" != 1 ] && [ "${1:-}" != --previ
 
 log "voices"; $PY "$HERE/voices.py" "$SP" "$WD"
 log "timeline"; $PY "$HERE/timeline.py" "$SP" "$WD"
-for f in index.html film.js rig.js sets.js props.js toon.js fonts; do ln -sfn "$ENGINE/$f" "$WD/page/$f"; done
+for f in index.html film.js rig.js sets.js props.js toon.js look.js fonts; do ln -sfn "$ENGINE/$f" "$WD/page/$f"; done
 ln -sfn ../timeline.json "$WD/page/timeline.json"; ln -sfn ../voices/lips.json "$WD/page/lips.json"
 log "mix"; $PY "$HERE/mix.py" "$WD" "$MUSIC"
 

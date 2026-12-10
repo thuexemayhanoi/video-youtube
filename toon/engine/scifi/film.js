@@ -1,16 +1,18 @@
 // film.js — Sci-Fi Sitcom Toon episode player: timeline.json (+ lips.json) → render(t). Deterministic, any frame in any order.
 import { clamp, lerp, hash, TAU, ss, eio, back } from '/core/lib.js';
 import * as T from './toon.js';
-import { drawChar } from './rig.js';
+import { drawChar, setEyes } from './rig.js';
+import { lookFor, post } from './look.js';
 import { drawSet, FLOOR, fabricator } from './sets.js';
 import { drawProp } from './props.js';
 
 const cv = document.getElementById('c');
 const QS = new URLSearchParams(location.search);
 const g = T.init(cv);
-g.wordSpacing = "12px";
+g.wordSpacing = "5px";
 const TL = await (await fetch('timeline.json')).json();
 const LIPS = await (await fetch('lips.json')).json();
+const LOOK = lookFor(QS.get('style') || TL.style); T.setInk(LOOK.ink); setEyes(LOOK.eyes, LOOK.gloves);
 const CAST = Object.fromEntries(TL.cast.map(c => [c.id, c]));
 const SETS = Object.fromEntries(TL.sets.map(s => [s.id, s]));
 for (const sc of TL.scenes) sc.bl = TL.beats.filter(b => b.scene === sc.id);
@@ -165,7 +167,7 @@ function scene(sc, shot, t) {
   if (shot.type === 'cu' && L && L.emo === 'panic' && t >= L.t0 && t < L.t0 + .45) { shx = (hash(Math.floor(t * 24)) - .5) * 16; shy = (hash(Math.floor(t * 24) + 9) - .5) * 12; }
   T.reset(); T.screenRect(S.pal[0]);
   T.translate(960 + shx, 540 + shy); T.scale(cam.z); T.translate(-cam.cx, -cam.cy);
-  T.S.lwScale = 1;
+  T.S.lwScale = LOOK.lws;
   const stSet = { device: deviceState(sc, t) };
   const horn = sc.bl.find(b => b.sfx === 'horn'); if (horn && t >= horn.t0) stSet.bus = (t - horn.t0) / 1.6;
   drawSet(S, q12(t), stSet);
@@ -178,11 +180,13 @@ window.DUR = LEN > 0 ? Math.min(LEN, TL.dur - FROM) : TL.dur;
 window.render = (t) => {
   t += FROM;
   t = clamp(t, 0, TL.dur - 1e-3);
-  T.frame(t, { amp: 1.7 });
+  T.frame(t, { amp: LOOK.amp }); T.S.lwScale = LOOK.lws;
   const shot = find(TL.shots, t), sc = TL.scenes.find(s => t >= s.t0 && t < s.t1) || TL.scenes[TL.scenes.length - 1];
   if (shot.type === 'title' || shot.type === 'end') titleCard(shot, t, shot.type);
   else if (shot.type === 'insert') insertShot(shot, sc, t);
   else scene(sc, shot, t);
+  post(g, LOOK, t, t - shot.t0 < 1 / 24);
+  T.S.lwScale = 1;
   if (shot.type !== 'title' && shot.type !== 'end') { tagOverlay(t); subtitles(t); }
   if (QS.get('thumb')) thumbOverlay();
 };

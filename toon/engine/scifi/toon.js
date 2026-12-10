@@ -5,7 +5,8 @@
 // 3) flat colour: fill → draw hard-edged shadow blocks inside the clip → stroke last
 import { clamp, lerp, hash, vnoise, TAU } from '/core/lib.js';
 export const W = 1920, H = 1080;
-export const INK = '#1b1422';
+export let INK = '#1b1422';
+export function setInk(c) { INK = c; }
 export let g = null;
 export function init(canvas) { g = canvas.getContext('2d'); return g; }
 
