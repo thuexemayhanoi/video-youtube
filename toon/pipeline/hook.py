@@ -63,8 +63,8 @@ def chapters_of(md):
     return [float(c["t"]) for c in ch]
 
 
-def grab(mp4, t, size=None, n=1):
-    vf = "scale=in_color_matrix=bt709:in_range=tv" + (f":w={size[0]}:h={size[1]}" if size else "") + (",fps=4" if n > 1 else "") + ",format=rgb24"
+def grab(mp4, t, size=None, n=1, fps=4):
+    vf = "scale=in_color_matrix=bt709:in_range=tv" + (f":w={size[0]}:h={size[1]}" if size else "") + (f",fps={fps}" if n > 1 else "") + ",format=rgb24"
     w, h = size or (W, H)
     raw = sh(["ffmpeg", "-v", "error", "-ss", f"{t:.3f}", "-i", mp4, "-vf", vf, "-frames:v", str(n), "-f", "rawvideo", "-"]).stdout
     a = np.frombuffer(raw, np.uint8)
@@ -78,6 +78,15 @@ def score_frame(a, b, mono):
     lap = (np.abs(4 * g[1:-1, 1:-1] - g[:-2, 1:-1] - g[2:, 1:-1] - g[1:-1, :-2] - g[1:-1, 2:])).mean()
     diff = np.abs(a.astype(np.int16) - b.astype(np.int16)).mean() / 255 if b is not None else .2
     return dict(colour=0 if mono else colour, contrast=float(g.std()), sharp=float(lap), mean=float(g.mean()), diff=float(diff))
+
+
+def steady(mp4, t, half=.5, fps=10):
+    """Blinks and in-between mouth shapes are brief: take the frame closest to the median of the surrounding second."""
+    fr = grab(mp4, max(0, t - half), (320, 180), n=int(2 * half * fps) + 1, fps=fps)
+    if len(fr) < 3: return t
+    st = np.stack([f[:140].astype(np.float32) for f in fr]); med = np.median(st, 0)
+    d = np.abs(st - med).mean((1, 2, 3)); i = int(np.argmin(d))
+    return round(max(0, t - half) + i / fps, 2)
 
 
 STRONG = {"surprised": 1.2, "panic": 1.2, "scared": 1.0, "angry": 1.0, "happy": .8, "excited": 1.0, "proud": .6, "sad": .5}
@@ -152,6 +161,7 @@ def pick_time(mp4, cues, chap, dur, thumb_line, mono, forced=None, S=None):
         for i, r in enumerate(rows):
             r["score"] = float(r["prior"] + sc[i] - 6 * max(0, abs(r["mean"] - .48) - .2) - (8 if r["diff"] > .06 or r["mean"] < .12 else 0))
         best = max(rows, key=lambda r: r["score"])
+        best["t"] = steady(mp4, best["t"])
         return best["t"], {"mode": "closeup", "lead": lead, "who": best["who"], "emo": best["emo"], "candidates": len(rows), "score": round(best["score"], 2)}
     # no shot plan (panel styles / mismatch): caption-free moments, scored on the picture alone
     anchor = None
