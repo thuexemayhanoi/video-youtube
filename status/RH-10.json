@@ -1,9 +1,62 @@
 {
  "id": "RH-10",
- "state": "started",
+ "state": "failure",
  "run": "48542670041",
- "at": "2026-12-10T12:09:58.654000+00:00",
- "writer": null,
+ "at": "2026-12-10T12:14:08.538025+00:00",
+ "writer": {
+  "model": "claude-sonnet-5-5",
+  "calls": [
+   {
+    "kind": "write",
+    "usage": {
+     "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 0
+     },
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 7579,
+     "inference_geo": "global",
+     "input_tokens": 471,
+     "output_tokens": 15015,
+     "output_tokens_details": {
+      "thinking_tokens": 2401
+     },
+     "server_tool_use": null,
+     "service_tier": "standard",
+     "speed": "standard"
+    }
+   },
+   {
+    "kind": "write",
+    "usage": {
+     "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 0
+     },
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 7579,
+     "inference_geo": "global",
+     "input_tokens": 15594,
+     "output_tokens": 14838,
+     "output_tokens_details": {
+      "thinking_tokens": 1169
+     },
+     "server_tool_use": null,
+     "service_tier": "standard",
+     "speed": "standard"
+    }
+   }
+  ],
+  "errors": [
+   "dialogue too short: 1330 words (need 1550-1750)"
+  ],
+  "stats": {
+   "words": 1330,
+   "lines": 147,
+   "other_beats": 61,
+   "scenes": 11
+  }
+ },
  "timeline_dur": null,
  "qa": null,
  "bench": null,
