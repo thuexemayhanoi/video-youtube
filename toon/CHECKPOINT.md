@@ -20,3 +20,4 @@ Rule: an episode is DONE only when final MP4 + thumbnail + SRT + metadata are on
 | MC-01 | midcentury-toon | QA_PASS · Drive (MP4 via app) | 11/11 | 11:28 | https://drive.google.com/drive/folders/1Qj89CHTzIJ5BpNdQAzLNpGk23lj4o98k | 2026-12-10 11:46Z |
 | MC-04 | midcentury-toon | QA_PASS · Drive (MP4 via app) | 11/11 | 12:50 | https://drive.google.com/drive/folders/1IGMogCGglPsQB7euy-IIBJ9o33uqg3_x | 2026-12-10 11:52Z |
 | MC-05 | midcentury-toon | QA_PASS · Drive (MP4 via app) | 11/11 | 13:24 | https://drive.google.com/drive/folders/1ik_E9ZcYE3AyE1IM9UpKM1-R-QyUggiD | 2026-12-10 11:55Z |
+| AN-04 | cel-anime-80s | QA_PASS · Drive (MP4 re-encode <480MiB pending) | 11/11 | 12:16 | https://drive.google.com/drive/folders/1qdtf1KaQuz0MyTK5awYfgLmk4lOxdAWp | 2026-12-10 11:58Z |

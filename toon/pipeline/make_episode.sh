@@ -64,7 +64,7 @@ log "render video ($WORKERS workers, $FPS fps)"
 (cd "$LEMO" && node core/render/video.mjs "$WD/page" --fps "$FPS" --workers "$WORKERS" --out "$WD/out/video.mp4")
 T1=$(date +%s)
 log "mux"; (cd "$LEMO" && LEMO_COLOR=bt709 sh core/render/mux.sh "$WD/out/video.mp4" "$WD/mix.wav" "$WD/out/final.mp4" "$FPS" "$GRAIN")
-sh "$HERE/loudfix.sh" "$WD/out/final.mp4"
+sh "$HERE/loudfix.sh" "$WD/out/final.mp4"; sh "$HERE/fitsize.sh" "$WD/out/final.mp4"
 log "metadata + captions"; $PY "$HERE/post.py" meta "$ID" "$WD"
 THUMB=$($PY -c "
 import json,sys; S=json.load(open(sys.argv[1])); T=json.load(open(sys.argv[2])); th=S.get('thumb',{})
