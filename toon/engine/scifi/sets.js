@@ -4,6 +4,7 @@
 import { clamp, lerp, hash, TAU } from '/core/lib.js';
 import { INK, push, pop, translate, rotate, scale, shape, fillOnly, stroke, ell, arc, spline, rr, rect, noodle, quad, dot, text, bands } from './toon.js';
 import { drawProp } from './props.js';
+import { drawSet2 } from './sets2.js';
 
 export const FLOOR = 900;
 const X0 = -700, X1 = 2620;
@@ -111,6 +112,6 @@ export function drawSet(S, t, st = {}) {
     case 'space':
       fillOnly(rect(X0, -400, X1 - X0, 2000), '#05060f', { boil: 0 }); for (let i = 0; i < 120; i++) dot(X0 + hash(i) * (X1 - X0), -300 + hash(i + 7) * 1500, 2 + hash(i + 2) * 3, '#ffffff');
       shape(ell(1500, 1500, 1200, 700, 60), { fill: p[1] }); break;
-    default: wall(p); floor(p);
+    default: if (!drawSet2(S, t, st)) { wall(p); floor(p); }
   }
 }

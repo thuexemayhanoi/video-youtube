@@ -3,6 +3,7 @@ import { clamp, lerp, hash, TAU, ss, eio, back } from '/core/lib.js';
 import * as T from './toon.js';
 import { drawChar, setEyes } from './rig.js';
 import { lookFor, post } from './look.js';
+import './objects.js';
 import { drawSet, FLOOR, fabricator } from './sets.js';
 import { drawProp } from './props.js';
 

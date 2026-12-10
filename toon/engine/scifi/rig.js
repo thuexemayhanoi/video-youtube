@@ -86,7 +86,7 @@ export const EMO = {
 };
 
 // —— arm targets per action (relative to shoulder, in body units, facing right) ——
-function armTargets(act, u, t, talking, ss) {
+export function armTargets(act, u, t, talking, ss) {
   // returns [[fx,fy,fist],[bx,by,fist]]  (front arm, back arm) in units of arm length
   const osc = Math.sin(t * TAU * 1.3), osc2 = Math.sin(t * TAU * 2.1 + 1);
   const rest = [[.12, .95, 0], [-.12, .95, 0]];
@@ -111,12 +111,14 @@ function armTargets(act, u, t, talking, ss) {
   }
 }
 
-function arm(sx, sy, L, tgt, w, col, handCol, face) {
+export function arm(sx, sy, L, tgt, w, col, handCol, face) {
   const ex = sx + tgt[0] * L, ey = sy + tgt[1] * L;
   shape(noodle([sx, sy], [ex, ey], -L * .18 * (tgt[1] < 0 ? -1 : 1), w, w * .85), { fill: col, lw: 6 });
   hand(ex, ey, Math.atan2(ey - sy, ex - sx), w * (GLOVES ? 1.25 : .95), GLOVES ? WHITE : handCol, { fist: !!tgt[2] });
 }
 
+export const KINDS = {};
+export const registerKind = (k, fn) => { KINDS[k] = fn; };
 // —— the main draw ——
 // st: { emo, talk (0..1 mouth), act, u (0..1 progress of act), t, look:[x,y], blink, face (+1/-1), bob, prop }
 export function drawChar(c, st) {
@@ -133,12 +135,12 @@ export function drawChar(c, st) {
   if (st.walk) { dy -= Math.abs(Math.sin(t * TAU * 2)) * 10; rot += Math.sin(t * TAU * 2) * .03; }
   sy *= 1 + .012 * Math.sin(t * TAU * .5 + H);                          // breathing
   translate(dx, dy); rotate(rot); scale(st.face, sy);
-  if (k === 'robot') robot(c, st, e); else human(c, st, e);
+  if (KINDS[k]) KINDS[k](c, st, e); else if (k === 'robot') robot(c, st, e); else human(c, st, e);
   pop();
   if (st.act === 'sleep' && !st.dormant) zz(W * .3 * st.face, -H * 1.05, t);
 }
 
-function face(c, st, e, cx, cy, s, skin) {
+export function face(c, st, e, cx, cy, s, skin) {
   // big white eyes touching, brows, mouth; s = face scale
   const blink = st.blink, wide = e.wide || 1, lookX = st.look[0], lookY = st.look[1];
   const rx = 24 * s * wide, ry = 30 * s * wide, gap = rx * .95;
@@ -159,7 +161,7 @@ function face(c, st, e, cx, cy, s, skin) {
 
 function human(c, st, e) {
   const P = c.pal, H = c.h, W = c.w, t = st.t;
-  const headR = H * .2, bodyTop = -H * .62, hip = -H * .24, shoulderY = bodyTop + H * .06;
+  const tall = c.build === 'tall', headR = H * (tall ? .115 : .2), bodyTop = -H * (tall ? .72 : .62), hip = -H * (tall ? .44 : .24), shoulderY = bodyTop + H * .06;
   const legW = W * .16, step = st.walk ? Math.sin(t * TAU * 2) * 18 : 0;
   // legs + shoes
   for (const [lx, o] of [[-W * .16, step], [W * .16, -step]]) {
