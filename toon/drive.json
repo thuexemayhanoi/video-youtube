@@ -1,0 +1,11 @@
+{
+ "root": {"title": "TOON UNIVERSE – 60 FILMS", "id": "1jJ6aDDD6ZwHFOlKaryhrftmbAa9iGad7"},
+ "styles": {
+  "scifi-toon":      {"prefix": "SF", "id": "13lei0sQM6vw8ELc1CcsHQa-lbDs28pT1"},
+  "cel-anime-80s":   {"prefix": "AN", "id": "1ZNywNbC7q4drkQqyMmDaWbwLxjx39SIa"},
+  "rubber-hose":     {"prefix": "RH", "id": "1oXa3FsLbloJOh7jRiSijf2l4a9rfl1ET"},
+  "midcentury-toon": {"prefix": "MC", "id": "1v4ShtVkfObKlobuFXjNnrIhWFptAL_BR"},
+  "comic-history":   {"prefix": "CH", "id": "1EXCr8SLEPAxNx864ZA8x4l8ibGF8o7Y5"},
+  "manga-panels":    {"prefix": "MG", "id": "1N6EJiTsAxs3P1RCc3KQWypnuuYk3z6FL"}
+ }
+}

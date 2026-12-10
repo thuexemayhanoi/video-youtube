@@ -1,0 +1,112 @@
+name: Toon Universe render
+
+# Renders Toon Universe episodes whose screenplay is committed in toon/episodes/<ID>/screenplay.json.
+# Trigger: push a file toon/queue/<batch>.json = {"ids": ["SF-02", "SF-03"]} to main.
+# Output per episode: a GitHub release "toon-<ID>" with final.mp4, thumbnail.jpg, captions.en.srt, metadata.md/json, qa-report.md,
+# and a status commit on branch toon-status (toon-status/<ID>.json + log tail) so a session without Actions API access can follow it.
+# Nothing here calls a paid API: voices are Kokoro (offline), music comes from the committed cue library.
+on:
+  push:
+    branches: [main]
+    paths: ["toon/queue/*.json"]
+
+permissions:
+  contents: write
+
+jobs:
+  plan:
+    runs-on: ubuntu-24.04
+    outputs:
+      ids: ${{ steps.ids.outputs.ids }}
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 2 }
+      - id: ids
+        run: |
+          files=$(git diff --name-only --diff-filter=AM HEAD~1 HEAD -- 'toon/queue/*.json' || true)
+          ids=$(python3 -c "
+          import json,sys,os
+          out=[]
+          for f in sys.argv[1:]:
+              if os.path.exists(f): out+= [i for i in json.load(open(f))['ids'] if i not in out]
+          print(json.dumps(out))" $files)
+          echo "ids=$ids" >> "$GITHUB_OUTPUT"; echo "episodes: $ids"
+
+  render:
+    needs: plan
+    if: needs.plan.outputs.ids != '[]'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 240
+    strategy:
+      fail-fast: false
+      max-parallel: 6
+      matrix:
+        id: ${{ fromJSON(needs.plan.outputs.ids) }}
+    env:
+      LEMO: ${{ github.workspace }}/../lemo-opuscar
+      LEMO_REF: 439b98af
+      TOON_WORK: ${{ github.workspace }}/../work
+      WORKERS: "3"
+      FPS: "30"
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: "22" }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: Cache Lemo + models
+        uses: actions/cache@v4
+        with:
+          path: |
+            ${{ github.workspace }}/../lemo-opuscar
+            ~/.cache/ms-playwright
+          key: lemo-${{ env.LEMO_REF }}-v1
+      - name: Lemo-Opuscar (MIT code) + Kokoro voice pack
+        run: |
+          if [ ! -f "$LEMO/core/tts/kokoro-v1.0.onnx" ]; then
+            rm -rf "$LEMO"; git clone --filter=blob:none --no-checkout https://github.com/lemomo-ai/lemo-opuscar.git "$LEMO"
+            cd "$LEMO" && git sparse-checkout set --no-cone '/*' '!/styles/*/demo/' && git checkout -q "$LEMO_REF"
+            npm ci --omit=dev
+            curl -fsSL -o core/tts/kokoro-v1.0.onnx https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/kokoro-v1.0.onnx
+            curl -fsSL -o core/tts/voices-v1.0.bin https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/voices-v1.0.bin
+          fi
+          cd "$LEMO" && [ -d node_modules ] || npm ci --omit=dev
+          python -m venv "$LEMO/.venv" && "$LEMO/.venv/bin/pip" install -q numpy scipy soundfile soxr pillow fonttools kokoro-onnx
+          cd "$LEMO" && node node_modules/playwright-core/cli.js install --with-deps chromium >/dev/null
+      - name: FFmpeg 7+ (static)
+        run: |
+          mkdir -p ~/bin && cd ~/bin
+          curl -fsSL https://johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz | tar -xJ --strip-components=1 --wildcards '*/ffmpeg' '*/ffprobe'
+          echo "$HOME/bin" >> "$GITHUB_PATH"
+      - name: Build ${{ matrix.id }}
+        run: |
+          ffmpeg -version | head -1
+          set -o pipefail
+          sh toon/pipeline/make_episode.sh "${{ matrix.id }}" 2>&1 | tee build.log
+      - name: Publish release assets
+        if: success()
+        run: |
+          O="$TOON_WORK/${{ matrix.id }}/out"; ls -la "$O"
+          tag="toon-${{ matrix.id }}"
+          gh release delete "$tag" -y --cleanup-tag 2>/dev/null || true
+          gh release create "$tag" --title "${{ matrix.id }} render" --notes "Toon Universe render of ${{ matrix.id }} (not published to YouTube)." --prerelease \
+            "$O/final.mp4#${{ matrix.id }}.mp4" "$O/thumbnail.jpg" "$O/captions.en.srt" "$O/metadata.md" "$O/metadata.json" "$O/qa-report.md" "$O/qa.json" "$O/bench.json"
+      - name: Status
+        if: always()
+        run: |
+          id="${{ matrix.id }}"; O="$TOON_WORK/$id/out"
+          git config user.name "toon-bot"; git config user.email "toon-bot@users.noreply.github.com"
+          git fetch origin toon-status 2>/dev/null && git checkout -q -B toon-status origin/toon-status || git checkout -q --orphan toon-status
+          git rm -rq --cached . 2>/dev/null || true; mkdir -p status
+          python3 - "$id" "$O" "${{ job.status }}" "${{ github.run_id }}" <<'EOF'
+          import json, os, sys, datetime
+          i, o, st, run = sys.argv[1:5]
+          qa = json.load(open(f"{o}/qa.json")) if os.path.exists(f"{o}/qa.json") else None
+          json.dump({"id": i, "job": st, "run": run, "qa": qa, "at": datetime.datetime.utcnow().isoformat() + "Z",
+                     "release": f"toon-{i}" if st == "success" else None}, open(f"status/{i}.json", "w"), indent=1)
+          EOF
+          tail -c 20000 build.log > "status/$id.log" 2>/dev/null || true
+          git add status/"$id".json status/"$id".log
+          git commit -qm "status $id: ${{ job.status }}" || true
+          for k in 1 2 3 4; do git pull -q --rebase origin toon-status 2>/dev/null; git push -q origin toon-status && break; sleep $((k * 5)); done

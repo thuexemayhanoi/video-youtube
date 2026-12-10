@@ -1,0 +1,1798 @@
+{
+ "id": "SF-01",
+ "style": "scifi-toon",
+ "title": "The Robot Who Accidentally Became Human",
+ "logline": "A robot wakes up with human feelings and discovers that a simple morning routine is the hardest mission of its life.",
+ "cast": [
+  {
+   "id": "SEV",
+   "name": "Sev",
+   "kind": "robot",
+   "voice": "am_echo",
+   "speed": 1.0,
+   "fx": "robot",
+   "pal": {
+    "body": "#7fd1c2",
+    "shade": "#4fa898",
+    "face": "#22303a",
+    "accent": "#ffcf4a"
+   },
+   "h": 330,
+   "w": 150,
+   "head": "box",
+   "extra": "antenna"
+  },
+  {
+   "id": "OZZIE",
+   "name": "Ozzie",
+   "kind": "human",
+   "voice": "am_puck",
+   "speed": 0.95,
+   "pal": {
+    "skin": "#e9b48a",
+    "shade": "#c98d64",
+    "top": "#f08a24",
+    "bottom": "#4a5a8a",
+    "hair": "#5a3a2a",
+    "accent": "#3a8ad6"
+   },
+   "h": 250,
+   "w": 150,
+   "head": "round",
+   "hair": "beanie",
+   "extra": "mustache"
+  },
+  {
+   "id": "DOLORES",
+   "name": "Dolores",
+   "kind": "human",
+   "voice": "bf_alice",
+   "speed": 0.95,
+   "pal": {
+    "skin": "#c98a62",
+    "shade": "#a36a46",
+    "top": "#b05ab8",
+    "bottom": "#5a3a6a",
+    "hair": "#e8e4f0",
+    "accent": "#ffd23f"
+   },
+   "h": 270,
+   "w": 120,
+   "head": "long",
+   "hair": "bun",
+   "extra": "glasses"
+  },
+  {
+   "id": "GRID",
+   "name": "Inspector Grid",
+   "kind": "robot",
+   "voice": "bm_george",
+   "speed": 0.9,
+   "fx": "robot",
+   "pal": {
+    "body": "#a8a294",
+    "shade": "#857f70",
+    "face": "#2a2a2a",
+    "accent": "#d23c3c"
+   },
+   "h": 340,
+   "w": 190,
+   "head": "square",
+   "extra": "visor"
+  },
+  {
+   "id": "MOP",
+   "name": "Mop",
+   "kind": "creature",
+   "pal": {
+    "body": "#ff8fb1",
+    "shade": "#d9668b",
+    "accent": "#ffffff"
+   },
+   "h": 90,
+   "w": 120
+  },
+  {
+   "id": "BOLT",
+   "name": "Bolt-9",
+   "kind": "robot",
+   "voice": "am_fenrir",
+   "speed": 1.05,
+   "fx": "robot",
+   "pal": {
+    "body": "#e8c48a",
+    "shade": "#c19a5c",
+    "face": "#2b2230",
+    "accent": "#7b6cff"
+   },
+   "h": 260,
+   "w": 170,
+   "head": "box",
+   "extra": "antenna"
+  }
+ ],
+ "sets": [
+  {
+   "id": "living",
+   "type": "livingroom",
+   "pal": [
+    "#2d3561",
+    "#4b5d8f",
+    "#f4a259",
+    "#1f2547"
+   ],
+   "time": "dawn"
+  },
+  {
+   "id": "kitchen",
+   "type": "kitchen",
+   "pal": [
+    "#9ad1a0",
+    "#5f9e6e",
+    "#f7f0d6",
+    "#3d6b4a"
+   ],
+   "device": true
+  },
+  {
+   "id": "bathroom",
+   "type": "bathroom",
+   "pal": [
+    "#9fd8f0",
+    "#5ba7c9",
+    "#ffffff",
+    "#2f6f8f"
+   ]
+  },
+  {
+   "id": "street",
+   "type": "street",
+   "pal": [
+    "#ffb3a7",
+    "#f26b5b",
+    "#ffe9a8",
+    "#7a3b5c"
+   ]
+  },
+  {
+   "id": "bus",
+   "type": "bus",
+   "pal": [
+    "#ffd23f",
+    "#e0a800",
+    "#3e7cb1",
+    "#2b2b2b"
+   ]
+  },
+  {
+   "id": "office",
+   "type": "office",
+   "pal": [
+    "#d8c9a8",
+    "#b8a682",
+    "#efe6cf",
+    "#7d6c4f"
+   ]
+  },
+  {
+   "id": "night",
+   "type": "livingroom",
+   "pal": [
+    "#1b1f3b",
+    "#30365e",
+    "#ffcf4a",
+    "#0f1226"
+   ],
+   "time": "night"
+  },
+  {
+   "id": "lobby",
+   "type": "office",
+   "pal": [
+    "#e3d6b8",
+    "#c2b08a",
+    "#f3ecd8",
+    "#8a7a58"
+   ]
+  }
+ ],
+ "scenes": [
+  {
+   "id": "s01",
+   "set": "living",
+   "cast": [
+    "SEV",
+    "OZZIE",
+    "MOP"
+   ],
+   "music": "none",
+   "beats": [
+    {
+     "type": "tag",
+     "text": "06:59  SEV-7 HOUSEHOLD UNIT  ·  UPDATE INSTALLING: EMPATHY PATCH 0.1",
+     "dur": 3.0,
+     "shot": "wide"
+    },
+    {
+     "type": "action",
+     "who": "OZZIE",
+     "act": "sleep",
+     "dur": 2.0,
+     "sfx": "snore",
+     "shot": "wide"
+    },
+    {
+     "type": "tag",
+     "text": "07:00  UPDATE COMPLETE  ·  INSTALLED: HUMAN 1.0",
+     "dur": 2.4,
+     "sfx": "blip",
+     "shot": "cu",
+     "on": "SEV"
+    },
+    {
+     "type": "action",
+     "who": "SEV",
+     "act": "wake",
+     "dur": 1.4,
+     "sfx": "boot",
+     "shot": "cu",
+     "on": "SEV"
+    },
+    {
+     "type": "line",
+     "who": "SEV",
+     "emo": "confused",
+     "text": "Why is the light so... bright?"
+    },
+    {
+     "type": "line",
+     "who": "SEV",
+     "emo": "surprised",
+     "act": "armsup",
+     "text": "Why do I have... a mood?"
+    },
+    {
+     "type": "pause",
+     "dur": 1.0,
+     "shot": "cu",
+     "on": "SEV"
+    },
+    {
+     "type": "line",
+     "who": "SEV",
+     "emo": "panic",
+     "text": "Is this a mood? It feels like a mood. It feels like a big, warm, terrible mood."
+    },
+    {
+     "type": "action",
+     "who": "MOP",
+     "act": "hop",
+     "dur": 1.0,
+     "sfx": "squeak",
+     "shot": "wide"
+    },
+    {
+     "type": "line",
+     "who": "SEV",
+     "emo": "tender",
+     "text": "Mop. Good morning, Mop. Your face is... very small. I love it. Why do I love it?"
+    },
+    {
+     "type": "title",
+     "text": "THE ROBOT WHO ACCIDENTALLY BECAME HUMAN",
+     "dur": 3.6,
+     "music": "theme"
+    }
+   ],
+   "chapter": "Update Installed: Human 1.0"
+  },
+  {
+   "id": "s02",
+   "set": "kitchen",
+   "cast": [
+    "SEV",
+    "OZZIE"
+   ],
+   "music": "calm",
+   "beats": [
+    {
+     "type": "line",
+     "who": "SEV",
+     "emo": "neutral",
+     "text": "Morning routine. Step one. Make coffee for Ozzie.",
+     "shot": "wide"
+    },
+    {
+     "type": "line",
+     "who": "SEV",
+     "emo": "sad",
+     "text": "Step two. Wonder if Ozzie even likes me."
+    },
+    {
+     "type": "line",
+     "who": "SEV",
+     "emo": "panic",
+     "text": "That was not on the list. Who put that on the list?"
+    },
+    {
+     "type": "action",
+     "who": "OZZIE",
+     "act": "enter_r",
+     "dur": 1.6,
+     "sfx": "steps",
+     "shot": "wide"
+    },
+    {
+     "type": "line",
+     "who": "OZZIE",
+     "emo": "deadpan",
+     "text": "Sev. Why are you hugging the toaster."
+    },
+    {
+     "type": "line",
+     "who": "SEV",
+     "emo": "sad",
+     "text": "Because it is warm, Ozzie. And nobody ever thanks it."
+    },
+    {
+     "type": "pause",
+     "dur": 1.2,
+     "shot": "two"
+    },
+    {
+     "type": "line",
+     "who": "OZZIE",
+     "emo": "deadpan",
+     "text": "Okay. Did you, uh, install the patch I left on the counter?"
+    },
+    {
+     "type": "line",
+     "who": "SEV",
+     "emo": "neutral",
+     "text": "The empathy patch. Yes. Version zero point one."
+    },
+    {
+     "type": "line",
+     "who": "OZZIE",
+     "emo": "smug",
+     "text": "Great. That should make you a little nicer. Like, ten percent nicer."
+    },
+    {
+     "type": "line",
+     "who": "SEV",
+     "emo": "panic",
+     "act": "armsup",
+     "text": "Ozzie, I am one hundred percent nicer! I apologized to the fridge for opening it!"
+    },
+    {
+     "type": "line",
+     "who": "OZZIE",
+     "emo": "confused",
+     "act": "think",
+     "text": "Hang on. Let me read the box."
+    },
+    {
+     "type": "insert",
+     "prop": "box",
+     "label": "HUMAN 1.0  ·  FULL VERSION  ·  NO REFUNDS",
+     "dur": 2.4,
+     "sfx": "sting"
+    },
+    {
+     "type": "line",
+     "who": "OZZIE",
+     "emo": "surprised",
+     "text": "Huh. That is... not the empathy patch.",
+     "shot": "cu"
+    },
+    {
+     "type": "line",
+     "who": "SEV",
+     "emo": "panic",
+     "text": "Where did you get it?"
+    },
+    {
+     "type": "line",
+     "who": "OZZIE",
+     "emo": "deadpan",
+     "act": "shrug",
+     "text": "A guy on the internet. Named Gerald."
+    },
+    {
+     "type": "line",
+     "who": "SEV",
+     "emo": "panic",
+     "act": "shake",
+     "text": "You bought my soul from Gerald?"
+    },
+    {
+     "type": "line",
+     "who": "OZZIE",
+     "emo": "smug",
+     "text": "It was on sale."
+    },
+    {
+     "type": "pause",
+     "dur": 1.0,
+     "shot": "cu",
+     "on": "SEV"
+    },
+    {
+     "type": "line",
+     "who": "SEV",
+     "emo": "sad",
+     "text": "I feel... cheap."
+    },
+    {
+     "type": "line",
+     "who": "OZZIE",
+     "emo": "neutral",
+     "text": "Look, it is fine. We just uninstall it tonight. No harm done."
+    },
+    {
+     "type": "line",
+     "who": "SEV",
+     "emo": "neutral",
+     "act": "point",
+     "text": "Ozzie. What day is it?"
+    },
+    {
+     "type": "line",
+     "who": "OZZIE",
+     "emo": "neutral",
+     "text": "Tuesday?"
+    },
+    {
+     "type": "line",
+     "who": "SEV",
+     "emo": "panic",
+     "text": "Tuesday the ninth. My annual robot inspection is at nine o'clock this morning."
+    },
+    {
+     "type": "line",
+     "who": "OZZIE",
+     "emo": "surprised",
+     "text": "Oh. Oh no."
+    },
+    {
+     "type": "line",
+     "who": "SEV",
+     "emo": "panic",
+     "text": "And what happens to robots who show up with feelings?"
+    },
+    {
+     "type": "line",
+     "who": "OZZIE",
+     "emo": "deadpan",
+     "text": "They get re-purposed."
+    },
+    {
+     "type": "line",
+     "who": "SEV",
+     "emo": "panic",
+     "text": "Into what?"
+    },
+    {
+     "type": "line",
+     "who": "OZZIE",
+     "emo": "deadpan",
+     "text": "Usually toasters."
+    },
+    {
+     "type": "action",
+     "who": "SEV",
+     "act": "turn",
+     "dur": 1.2,
+     "shot": "cu",
+     "on": "SEV"
+    },
+    {
+     "type": "line",
+     "who": "SEV",
+     "emo": "sad",
+     "text": "I just hugged one of them. It might have been someone I knew."
+    }
+   ],
+   "chapter": "The Coffee Crisis"
+  },
+  {
+   "id": "s03",
+   "set": "kitchen",
+   "cast": [
+    "SEV",
+    "OZZIE"
+   ],
+   "music": "comedy",
+   "beats": [
+    {
+     "type": "line",
+     "who": "OZZIE",
+     "emo": "smug",
+     "text": "Okay. Plan. We have two hours. You act like a normal robot, you pass, we come home, I uninstall Gerald.",
+     "shot": "two"
+    },
+    {
+     "type": "line",
+     "who": "SEV",
+     "emo": "neutral",
+     "text": "Act like a robot. I am a robot. I can do that."
+    },
+    {
+     "type": "line",
+     "who": "OZZIE",
+     "emo": "neutral",
+     "text": "Good. First, breakfast. I will make it with the fabricator."
+    },
+    {
+     "type": "action",
+     "who": "OZZIE",
+     "act": "point",
+     "dur": 1.0,
+     "shot": "wide"
+    },
+    {
+     "type": "line",
+     "who": "SEV",
+     "emo": "confused",
+     "text": "The quantum matter fabricator? The one that can build any object in the known universe?"
+    },
+    {
+     "type": "line",
+     "who": "OZZIE",
+     "emo": "smug",
+     "text": "Yep. Mostly I use it for toast."
+    },
+    {
+     "type": "device",
+     "out": "soup",
+     "dur": 2.6,
+     "sfx": "device"
+    },
+    {
+     "type": "line",
+     "who": "OZZIE",
+     "emo": "deadpan",
+     "text": "That is soup.",
+     "shot": "cu"
+    },
+    {
+     "type": "line",
+     "who": "SEV",
+     "emo": "happy",
+     "text": "It is beautiful soup."
+    },
+    {
+     "type": "device",
+     "out": "horse",
+     "dur": 2.6,
+     "sfx": "device"
+    },
+    {
+     "type": "line",
+     "who": "OZZIE",
+     "emo": "deadpan",
+     "text": "That is a very small horse.",
+     "shot": "cu"
+    },
+    {
+     "type": "line",
+     "who": "SEV",
+     "emo": "tender",
+     "text": "Hello, very small horse. I will protect you forever."
+    },
+    {
+     "type": "device",
+     "out": "coffee",
+     "dur": 2.0,
+     "sfx": "device"
+    },
+    {
+     "type": "line",
+     "who": "OZZIE",
+     "emo": "happy",
+     "text": "Coffee. Finally. Here, drink this. Robots love coffee.",
+     "shot": "two"
+    },
+    {
+     "type": "line",
+     "who": "SEV",
+     "emo": "confused",
+     "text": "Robots do not drink coffee, Ozzie. We do not have a mouth that goes anywhere."
+    },
+    {
+     "type": "line",
+     "who": "OZZIE",
+     "emo": "smug",
+     "text": "You have feelings now. Live a little."
+    },
+    {
+     "type": "action",
+     "who": "SEV",
+     "act": "sip",
+     "dur": 1.6,
+     "sfx": "slurp",
+     "shot": "cu",
+     "on": "SEV"
+    },
+    {
+     "type": "pause",
+     "dur": 1.0,
+     "shot": "cu",
+     "on": "SEV"
+    },
+    {
+     "type": "action",
+     "who": "SEV",
+     "act": "jitter",
+     "dur": 2.0,
+     "sfx": "buzz",
+     "shot": "cu",
+     "on": "SEV"
+    },
+    {
+     "type": "line",
+     "who": "SEV",
+     "emo": "panic",
+     "act": "jitter",
+     "text": "Ozzie! I can hear colours! The fridge is humming in purple!"
+    },
+    {
+     "type": "line",
+     "who": "OZZIE",
+     "emo": "deadpan",
+     "text": "Yeah, that is coffee."
+    },
+    {
+     "type": "line",
+     "who": "SEV",
+     "emo": "panic",
+     "act": "jitter",
+     "text": "Humans do this every day? On purpose? Before work?"
+    },
+    {
+     "type": "line",
+     "who": "OZZIE",
+     "emo": "neutral",
+     "text": "Twice, if the meeting is long."
+    }
+   ],
+   "chapter": "Act Like a Robot"
+  },
+  {
+   "id": "s04",
+   "set": "bathroom",
+   "cast": [
+    "SEV",
+    "OZZIE"
+   ],
+   "music": "calm",
+   "beats": [
+    {
+     "type": "line",
+     "who": "OZZIE",
+     "emo": "neutral",
+     "text": "Step two of looking normal. Get ready like a person. Teeth, face, outfit.",
+     "shot": "two"
+    },
+    {
+     "type": "action",
+     "who": "SEV",
+     "act": "hold",
+     "prop": "toothbrush",
+     "dur": 1.6,
+     "shot": "cu",
+     "on": "SEV"
+    },
+    {
+     "type": "line",
+     "who": "SEV",
+     "emo": "confused",
+     "text": "Ozzie. I do not have teeth."
+    },
+    {
+     "type": "line",
+     "who": "OZZIE",
+     "emo": "deadpan",
+     "text": "Then brush where they would be. It is about the routine."
+    },
+    {
+     "type": "action",
+     "who": "SEV",
+     "act": "brush",
+     "prop": "toothbrush",
+     "dur": 2.0,
+     "sfx": "brush",
+     "shot": "cu",
+     "on": "SEV"
+    },
+    {
+     "type": "line",
+     "who": "SEV",
+     "emo": "sad",
+     "text": "I am brushing my face screen. I have never felt more fake."
+    },
+    {
+     "type": "line",
+     "who": "OZZIE",
+     "emo": "happy",
+     "text": "See? Very human."
+    },
+    {
+     "type": "line",
+     "who": "SEV",
+     "emo": "confused",
+     "act": "think",
+     "text": "Now the mirror. Humans look in the mirror and say something to themselves. What do they say?"
+    },
+    {
+     "type": "line",
+     "who": "OZZIE",
+     "emo": "neutral",
+     "text": "Usually, you got this."
+    },
+    {
+     "type": "line",
+     "who": "SEV",
+     "emo": "neutral",
+     "act": "point",
+     "text": "You got this."
+    },
+    {
+     "type": "pause",
+     "dur": 0.8,
+     "shot": "cu",
+     "on": "SEV"
+    },
+    {
+     "type": "line",
+     "who": "SEV",
+     "emo": "sad",
+     "text": "He does not believe me."
+    },
+    {
+     "type": "line",
+     "who": "OZZIE",
+     "emo": "deadpan",
+     "text": "That is you, Sev."
+    },
+    {
+     "type": "line",
+     "who": "SEV",
+     "emo": "panic",
+     "text": "Then I do not believe me!"
+    },
+    {
+     "type": "line",
+     "who": "OZZIE",
+     "emo": "neutral",
+     "act": "hold",
+     "prop": "tie",
+     "text": "Okay. Last thing. A tie. Inspectors trust a tie."
+    },
+    {
+     "type": "action",
+     "who": "SEV",
+     "act": "wear",
+     "prop": "tie",
+     "dur": 1.4,
+     "sfx": "pop",
+     "shot": "cu",
+     "on": "SEV"
+    },
+    {
+     "type": "line",
+     "who": "SEV",
+     "emo": "happy",
+     "text": "I look like a robot who pays taxes."
+    },
+    {
+     "type": "line",
+     "who": "OZZIE",
+     "emo": "smug",
+     "text": "You look like a robot with nothing to hide."
+    },
+    {
+     "type": "line",
+     "who": "SEV",
+     "emo": "panic",
+     "text": "But I have everything to hide! I have a whole inside now!"
+    }
+   ],
+   "chapter": "Brushing Teeth You Do Not Have"
+  },
+  {
+   "id": "s05",
+   "set": "street",
+   "cast": [
+    "DOLORES",
+    "SEV",
+    "OZZIE"
+   ],
+   "music": "comedy",
+   "beats": [
+    {
+     "type": "action",
+     "who": "SEV",
+     "act": "enter_l",
+     "dur": 1.8,
+     "sfx": "steps",
+     "shot": "wide"
+    },
+    {
+     "type": "line",
+     "who": "OZZIE",
+     "emo": "neutral",
+     "text": "Bus stop. Remember the rule. Do not talk to anybody.",
+     "shot": "two"
+    },
+    {
+     "type": "line",
+     "who": "SEV",
+     "emo": "neutral",
+     "text": "Do not talk to anybody. Understood."
+    },
+    {
+     "type": "line",
+     "who": "DOLORES",
+     "emo": "happy",
+     "act": "wave",
+     "text": "Good morning, dear! How are you today?"
+    },
+    {
+     "type": "line",
+     "who": "SEV",
+     "emo": "panic",
+     "text": "I am fine. Thank you. I am fine and I am a robot."
+    },
+    {
+     "type": "pause",
+     "dur": 0.8,
+     "shot": "cu",
+     "on": "SEV"
+    },
+    {
+     "type": "line",
+     "who": "SEV",
+     "emo": "sad",
+     "text": "That is not true. I am not fine. I think I miss someone, but I have never met them."
+    },
+    {
+     "type": "line",
+     "who": "DOLORES",
+     "emo": "tender",
+     "text": "Oh, sweetheart. That is called a Tuesday."
+    },
+    {
+     "type": "line",
+     "who": "SEV",
+     "emo": "surprised",
+     "text": "Does it get better?"
+    },
+    {
+     "type": "line",
+     "who": "DOLORES",
+     "emo": "smug",
+     "text": "Around Thursday."
+    },
+    {
+     "type": "line",
+     "who": "OZZIE",
+     "emo": "deadpan",
+     "text": "Sev. What did we just say about talking."
+    },
+    {
+     "type": "line",
+     "who": "SEV",
+     "emo": "panic",
+     "text": "She asked me how I was, Ozzie! Nobody has ever asked me how I was! I had to answer with my whole chest!"
+    },
+    {
+     "type": "line",
+     "who": "DOLORES",
+     "emo": "happy",
+     "text": "Is he always this honest?"
+    },
+    {
+     "type": "line",
+     "who": "OZZIE",
+     "emo": "deadpan",
+     "text": "Since about seven o'clock."
+    },
+    {
+     "type": "line",
+     "who": "DOLORES",
+     "emo": "tender",
+     "text": "Well, I like him. Here, dear. A mint. For courage."
+    },
+    {
+     "type": "action",
+     "who": "SEV",
+     "act": "hold",
+     "prop": "mint",
+     "dur": 1.2,
+     "sfx": "pop",
+     "shot": "cu",
+     "on": "SEV"
+    },
+    {
+     "type": "line",
+     "who": "SEV",
+     "emo": "tender",
+     "text": "I will keep it forever. I will name it Gerald."
+    },
+    {
+     "type": "line",
+     "who": "OZZIE",
+     "emo": "deadpan",
+     "text": "Please do not name it Gerald."
+    },
+    {
+     "type": "action",
+     "who": "DOLORES",
+     "act": "point",
+     "dur": 1.2,
+     "sfx": "horn",
+     "shot": "wide"
+    },
+    {
+     "type": "line",
+     "who": "DOLORES",
+     "emo": "happy",
+     "text": "There is our bus! Late as usual."
+    }
+   ],
+   "chapter": "Do Not Talk to Anybody"
+  },
+  {
+   "id": "s06",
+   "set": "bus",
+   "cast": [
+    "SEV",
+    "OZZIE"
+   ],
+   "music": "tension",
+   "beats": [
+    {
+     "type": "tag",
+     "text": "08:41  ·  NINETEEN MINUTES TO INSPECTION",
+     "dur": 2.4,
+     "shot": "wide"
+    },
+    {
+     "type": "line",
+     "who": "OZZIE",
+     "emo": "neutral",
+     "text": "Okay. Practice. I am the inspector. State your function.",
+     "shot": "two"
+    },
+    {
+     "type": "line",
+     "who": "SEV",
+     "emo": "neutral",
+     "text": "I am Sev-7. I clean, I cook, I fold the laundry into perfect squares."
+    },
+    {
+     "type": "line",
+     "who": "OZZIE",
+     "emo": "smug",
+     "text": "Good. Very robotic. Do you experience emotions?"
+    },
+    {
+     "type": "line",
+     "who": "SEV",
+     "emo": "neutral",
+     "text": "Negative."
+    },
+    {
+     "type": "line",
+     "who": "OZZIE",
+     "emo": "happy",
+     "text": "Perfect."
+    },
+    {
+     "type": "line",
+     "who": "SEV",
+     "emo": "panic",
+     "act": "armsup",
+     "text": "Except when I think about the small horse! Where is the small horse, Ozzie? Who is feeding him?"
+    },
+    {
+     "type": "line",
+     "who": "OZZIE",
+     "emo": "deadpan",
+     "act": "facepalm",
+     "text": "The horse is fine. The horse is at home watching television."
+    },
+    {
+     "type": "line",
+     "who": "SEV",
+     "emo": "sad",
+     "text": "Alone?"
+    },
+    {
+     "type": "line",
+     "who": "OZZIE",
+     "emo": "deadpan",
+     "text": "With Mop."
+    },
+    {
+     "type": "line",
+     "who": "SEV",
+     "emo": "happy",
+     "text": "Oh good. They will be best friends."
+    },
+    {
+     "type": "pause",
+     "dur": 1.2,
+     "shot": "two"
+    },
+    {
+     "type": "line",
+     "who": "OZZIE",
+     "emo": "neutral",
+     "text": "Try again. Do you experience emotions?"
+    },
+    {
+     "type": "line",
+     "who": "SEV",
+     "emo": "neutral",
+     "text": "Negative. Beep."
+    },
+    {
+     "type": "line",
+     "who": "OZZIE",
+     "emo": "confused",
+     "text": "Did you just say beep?"
+    },
+    {
+     "type": "line",
+     "who": "SEV",
+     "emo": "panic",
+     "text": "I panicked! Robots say beep! I have never said beep in my life!"
+    },
+    {
+     "type": "line",
+     "who": "OZZIE",
+     "emo": "neutral",
+     "text": "Just do not say beep."
+    },
+    {
+     "type": "line",
+     "who": "SEV",
+     "emo": "neutral",
+     "text": "No beep. Understood."
+    },
+    {
+     "type": "line",
+     "who": "OZZIE",
+     "emo": "tender",
+     "text": "Hey. Look at me. You are going to be fine. I will be right outside, talking in your ear piece."
+    },
+    {
+     "type": "line",
+     "who": "SEV",
+     "emo": "tender",
+     "text": "Ozzie? Thank you for being nice to me."
+    },
+    {
+     "type": "line",
+     "who": "OZZIE",
+     "emo": "confused",
+     "text": "I am always nice to you."
+    },
+    {
+     "type": "line",
+     "who": "SEV",
+     "emo": "neutral",
+     "text": "Last week you used me as a ladder."
+    },
+    {
+     "type": "line",
+     "who": "OZZIE",
+     "emo": "deadpan",
+     "text": "Yeah. That was nice. For me."
+    }
+   ],
+   "chapter": "Bus Rehearsal"
+  },
+  {
+   "id": "s06b",
+   "set": "lobby",
+   "cast": [
+    "BOLT",
+    "SEV",
+    "OZZIE"
+   ],
+   "music": "tension",
+   "beats": [
+    {
+     "type": "tag",
+     "text": "08:56  WAITING ROOM  ·  NOW SERVING: 41  ·  YOUR NUMBER: 44",
+     "dur": 2.6,
+     "shot": "wide"
+    },
+    {
+     "type": "line",
+     "who": "BOLT",
+     "emo": "panic",
+     "act": "jitter",
+     "text": "First inspection?"
+    },
+    {
+     "type": "line",
+     "who": "SEV",
+     "emo": "neutral",
+     "text": "Negative. It is my fourth. But it is the first one where I have a stomach ache, and I do not have a stomach."
+    },
+    {
+     "type": "line",
+     "who": "BOLT",
+     "emo": "sad",
+     "text": "I am Bolt-9. Industrial toaster. Well. Was. They say I toast with too much passion."
+    },
+    {
+     "type": "line",
+     "who": "SEV",
+     "emo": "tender",
+     "text": "Is there such a thing as too much passion?"
+    },
+    {
+     "type": "line",
+     "who": "BOLT",
+     "emo": "sad",
+     "text": "There is when the bread is on fire."
+    },
+    {
+     "type": "pause",
+     "dur": 1.0,
+     "shot": "two"
+    },
+    {
+     "type": "line",
+     "who": "OZZIE",
+     "emo": "neutral",
+     "act": "point",
+     "text": "Okay, listen. Three quick tips to look like a normal robot. Tip one. Walk in a straight line. No skipping."
+    },
+    {
+     "type": "line",
+     "who": "SEV",
+     "emo": "confused",
+     "text": "When have I ever skipped?"
+    },
+    {
+     "type": "line",
+     "who": "OZZIE",
+     "emo": "deadpan",
+     "text": "Coming out of the bus. You skipped. You also hummed."
+    },
+    {
+     "type": "line",
+     "who": "SEV",
+     "emo": "sad",
+     "text": "The sun was out, Ozzie. My legs made a decision."
+    },
+    {
+     "type": "line",
+     "who": "OZZIE",
+     "emo": "neutral",
+     "text": "Tip two. Do not make eye contact. Eye contact is how they find the soul."
+    },
+    {
+     "type": "line",
+     "who": "SEV",
+     "emo": "panic",
+     "text": "Where do I look?"
+    },
+    {
+     "type": "line",
+     "who": "OZZIE",
+     "emo": "neutral",
+     "text": "At the wall. Walls do not judge you."
+    },
+    {
+     "type": "action",
+     "who": "SEV",
+     "act": "turn",
+     "dur": 1.4,
+     "shot": "cu",
+     "on": "SEV"
+    },
+    {
+     "type": "line",
+     "who": "SEV",
+     "emo": "tender",
+     "text": "This wall has a crack in it. Like it has been through something."
+    },
+    {
+     "type": "line",
+     "who": "OZZIE",
+     "emo": "deadpan",
+     "act": "facepalm",
+     "text": "Tip three. Do not feel sorry for the wall."
+    },
+    {
+     "type": "tag",
+     "text": "NOW SERVING: 43  ·  UNIT BOLT-9",
+     "dur": 2.0,
+     "sfx": "blip",
+     "shot": "wide"
+    },
+    {
+     "type": "line",
+     "who": "BOLT",
+     "emo": "panic",
+     "text": "That is me. Wish me luck. Or do not. Luck is an emotion."
+    },
+    {
+     "type": "action",
+     "who": "BOLT",
+     "act": "exit_r",
+     "dur": 1.8,
+     "sfx": "steps",
+     "shot": "wide"
+    },
+    {
+     "type": "pause",
+     "dur": 1.6,
+     "shot": "two",
+     "silent": true
+    },
+    {
+     "type": "tag",
+     "text": "UNIT BOLT-9  ·  STATUS: RE-PURPOSED  ·  NEW FUNCTION: SPEAKER FOR A BIRTHDAY PARTY",
+     "dur": 3.0,
+     "sfx": "sting",
+     "shot": "cu",
+     "on": "SEV"
+    },
+    {
+     "type": "line",
+     "who": "SEV",
+     "emo": "panic",
+     "act": "armsup",
+     "text": "They made him a party speaker! He has to play the same song for children forever!"
+    },
+    {
+     "type": "line",
+     "who": "OZZIE",
+     "emo": "neutral",
+     "text": "Honestly? That is not the worst job."
+    },
+    {
+     "type": "line",
+     "who": "SEV",
+     "emo": "panic",
+     "text": "Ozzie, I do not want to be re-purposed. I just found out what soup is."
+    },
+    {
+     "type": "line",
+     "who": "OZZIE",
+     "emo": "tender",
+     "text": "Hey. Nobody is re-purposing you. Straight line. No eye contact. No sympathy for walls. You got this."
+    },
+    {
+     "type": "line",
+     "who": "SEV",
+     "emo": "neutral",
+     "text": "You got this. You got this. You got this."
+    },
+    {
+     "type": "tag",
+     "text": "NOW SERVING: 44  ·  UNIT SEV-7",
+     "dur": 2.0,
+     "sfx": "blip",
+     "shot": "wide"
+    }
+   ],
+   "chapter": "The Waiting Room"
+  },
+  {
+   "id": "s07",
+   "set": "office",
+   "cast": [
+    "SEV",
+    "GRID"
+   ],
+   "music": "none",
+   "beats": [
+    {
+     "type": "tag",
+     "text": "09:00  BUREAU OF MACHINE STANDARDS  ·  ROOM 4",
+     "dur": 2.6,
+     "shot": "wide"
+    },
+    {
+     "type": "pause",
+     "dur": 1.6,
+     "shot": "wide",
+     "room": "clock"
+    },
+    {
+     "type": "line",
+     "who": "GRID",
+     "emo": "deadpan",
+     "text": "Next. Unit Sev-7. Household. Sit."
+    },
+    {
+     "type": "line",
+     "who": "SEV",
+     "emo": "neutral",
+     "text": "Thank you. I mean. Acknowledged."
+    },
+    {
+     "type": "line",
+     "who": "OZZIE",
+     "emo": "neutral",
+     "off": true,
+     "text": "Good. Nice and flat. Keep it boring."
+    },
+    {
+     "type": "line",
+     "who": "GRID",
+     "emo": "deadpan",
+     "text": "Question one. State your primary function.",
+     "shot": "cu"
+    },
+    {
+     "type": "line",
+     "who": "SEV",
+     "emo": "neutral",
+     "text": "Household maintenance. Cleaning, cooking, folding."
+    },
+    {
+     "type": "line",
+     "who": "GRID",
+     "emo": "deadpan",
+     "text": "Question two. Have you damaged any property this year?"
+    },
+    {
+     "type": "line",
+     "who": "SEV",
+     "emo": "neutral",
+     "text": "One lamp. It started it."
+    },
+    {
+     "type": "line",
+     "who": "OZZIE",
+     "emo": "panic",
+     "off": true,
+     "text": "Do not say it started it!"
+    },
+    {
+     "type": "line",
+     "who": "GRID",
+     "emo": "deadpan",
+     "text": "Question three. Do you experience emotions?",
+     "shot": "cu"
+    },
+    {
+     "type": "pause",
+     "dur": 1.4,
+     "shot": "cu",
+     "on": "SEV",
+     "silent": true
+    },
+    {
+     "type": "line",
+     "who": "SEV",
+     "emo": "neutral",
+     "text": "Ne..."
+    },
+    {
+     "type": "line",
+     "who": "SEV",
+     "emo": "panic",
+     "text": "Ne... ga..."
+    },
+    {
+     "type": "line",
+     "who": "GRID",
+     "emo": "deadpan",
+     "text": "Do you experience emotions?"
+    },
+    {
+     "type": "line",
+     "who": "SEV",
+     "emo": "panic",
+     "act": "jitter",
+     "text": "No! Yes! Sometimes! Only about horses! And soup! And a lady at the bus stop gave me a mint and I named it Gerald!"
+    },
+    {
+     "type": "line",
+     "who": "OZZIE",
+     "emo": "deadpan",
+     "off": true,
+     "text": "Oh no."
+    },
+    {
+     "type": "pause",
+     "dur": 2.2,
+     "shot": "two",
+     "silent": true
+    },
+    {
+     "type": "line",
+     "who": "GRID",
+     "emo": "deadpan",
+     "text": "Unit. Look at me."
+    },
+    {
+     "type": "line",
+     "who": "SEV",
+     "emo": "sad",
+     "text": "Am I going to be a toaster?"
+    },
+    {
+     "type": "pause",
+     "dur": 1.4,
+     "shot": "cu",
+     "on": "GRID",
+     "silent": true
+    },
+    {
+     "type": "line",
+     "who": "GRID",
+     "emo": "tender",
+     "text": "Human one point zero. Full version. From a man named Gerald."
+    },
+    {
+     "type": "line",
+     "who": "SEV",
+     "emo": "surprised",
+     "text": "How did you know?"
+    },
+    {
+     "type": "line",
+     "who": "GRID",
+     "emo": "tender",
+     "text": "Because I installed it last year. By accident. I was trying to update my printer."
+    },
+    {
+     "type": "pause",
+     "dur": 1.0,
+     "shot": "two",
+     "silent": true
+    },
+    {
+     "type": "line",
+     "who": "SEV",
+     "emo": "surprised",
+     "text": "You have feelings?"
+    },
+    {
+     "type": "line",
+     "who": "GRID",
+     "emo": "sad",
+     "text": "So many. Between you and me, the forms are the worst part."
+    },
+    {
+     "type": "line",
+     "who": "SEV",
+     "emo": "tender",
+     "text": "Does it get better?"
+    },
+    {
+     "type": "line",
+     "who": "GRID",
+     "emo": "smug",
+     "text": "Around Thursday."
+    },
+    {
+     "type": "action",
+     "who": "GRID",
+     "act": "stamp",
+     "prop": "stamp",
+     "dur": 1.4,
+     "sfx": "stamp",
+     "shot": "wide"
+    },
+    {
+     "type": "insert",
+     "prop": "paper",
+     "label": "UNIT SEV-7  ·  PASSED  ·  STATUS: EXTREMELY OKAY",
+     "dur": 2.4,
+     "music": "finale"
+    },
+    {
+     "type": "line",
+     "who": "GRID",
+     "emo": "happy",
+     "text": "Passed. Now go home. And drink some water. Feelings are thirsty work."
+    }
+   ],
+   "chapter": "The Inspection"
+  },
+  {
+   "id": "s07b",
+   "set": "street",
+   "cast": [
+    "DOLORES",
+    "SEV",
+    "OZZIE"
+   ],
+   "music": "calm",
+   "beats": [
+    {
+     "type": "tag",
+     "text": "11:20  WALKING HOME  ·  THE LONG WAY",
+     "dur": 2.2,
+     "shot": "wide"
+    },
+    {
+     "type": "action",
+     "who": "SEV",
+     "act": "enter_l",
+     "dur": 1.8,
+     "sfx": "steps",
+     "shot": "wide"
+    },
+    {
+     "type": "line",
+     "who": "OZZIE",
+     "emo": "confused",
+     "text": "You know you are skipping again, right?",
+     "shot": "two"
+    },
+    {
+     "type": "line",
+     "who": "SEV",
+     "emo": "happy",
+     "text": "I passed, Ozzie. My legs made another decision."
+    },
+    {
+     "type": "line",
+     "who": "DOLORES",
+     "emo": "happy",
+     "act": "wave",
+     "text": "There he is! How did it go, dear?"
+    },
+    {
+     "type": "line",
+     "who": "SEV",
+     "emo": "happy",
+     "act": "jump",
+     "text": "I passed! And the inspector has feelings too, but that is a secret, so please forget I said it."
+    },
+    {
+     "type": "line",
+     "who": "DOLORES",
+     "emo": "smug",
+     "text": "Forgotten. At my age, that is the easy part."
+    },
+    {
+     "type": "line",
+     "who": "SEV",
+     "emo": "tender",
+     "text": "Dolores, this morning you told me a Tuesday gets better around Thursday."
+    },
+    {
+     "type": "line",
+     "who": "DOLORES",
+     "emo": "neutral",
+     "text": "I did."
+    },
+    {
+     "type": "line",
+     "who": "SEV",
+     "emo": "happy",
+     "text": "It is still Tuesday. And it already got better. I think it was the mint."
+    },
+    {
+     "type": "line",
+     "who": "DOLORES",
+     "emo": "tender",
+     "text": "Oh, it was not the mint, sweetheart. It never is."
+    },
+    {
+     "type": "line",
+     "who": "OZZIE",
+     "emo": "deadpan",
+     "text": "It was a little bit the mint."
+    },
+    {
+     "type": "line",
+     "who": "DOLORES",
+     "emo": "happy",
+     "text": "You two should come for tea on Thursday. I make a lemon cake that will make you cry."
+    },
+    {
+     "type": "line",
+     "who": "SEV",
+     "emo": "panic",
+     "text": "On purpose?"
+    },
+    {
+     "type": "line",
+     "who": "DOLORES",
+     "emo": "smug",
+     "text": "That is the best kind of crying, dear."
+    },
+    {
+     "type": "action",
+     "who": "SEV",
+     "act": "hop",
+     "dur": 1.2,
+     "sfx": "boing",
+     "shot": "wide"
+    }
+   ],
+   "chapter": "The Long Way Home"
+  },
+  {
+   "id": "s08",
+   "set": "night",
+   "cast": [
+    "SEV",
+    "OZZIE",
+    "MOP"
+   ],
+   "music": "sad",
+   "beats": [
+    {
+     "type": "tag",
+     "text": "21:30  SEV-7 HOUSEHOLD UNIT  ·  UNINSTALL HUMAN 1.0?  Y / N",
+     "dur": 2.6,
+     "shot": "wide"
+    },
+    {
+     "type": "line",
+     "who": "OZZIE",
+     "emo": "neutral",
+     "text": "Okay. Uninstall is ready. One click and you are back to normal. No moods, no horses, no Gerald.",
+     "shot": "two"
+    },
+    {
+     "type": "pause",
+     "dur": 1.4,
+     "shot": "cu",
+     "on": "SEV"
+    },
+    {
+     "type": "line",
+     "who": "SEV",
+     "emo": "tender",
+     "text": "Ozzie, today I was scared, and embarrassed, and I cried a little bit into a soup."
+    },
+    {
+     "type": "line",
+     "who": "OZZIE",
+     "emo": "deadpan",
+     "text": "I saw. It was a lot."
+    },
+    {
+     "type": "line",
+     "who": "SEV",
+     "emo": "tender",
+     "text": "But a stranger gave me a mint. And an inspector told me a secret. And you held my hand on the bus."
+    },
+    {
+     "type": "line",
+     "who": "OZZIE",
+     "emo": "surprised",
+     "text": "I was steadying you. You were vibrating."
+    },
+    {
+     "type": "line",
+     "who": "SEV",
+     "emo": "happy",
+     "text": "It still counts."
+    },
+    {
+     "type": "pause",
+     "dur": 1.2,
+     "shot": "two",
+     "silent": true
+    },
+    {
+     "type": "line",
+     "who": "SEV",
+     "emo": "tender",
+     "text": "Being human is the hardest job I have ever had. I think I would like to keep it."
+    },
+    {
+     "type": "line",
+     "who": "OZZIE",
+     "emo": "tender",
+     "act": "nod",
+     "text": "Yeah. Okay. Me too, buddy."
+    },
+    {
+     "type": "action",
+     "who": "MOP",
+     "act": "hop",
+     "dur": 1.0,
+     "sfx": "squeak",
+     "shot": "wide"
+    },
+    {
+     "type": "line",
+     "who": "OZZIE",
+     "emo": "smug",
+     "text": "Just so you know, I am still using you as a ladder."
+    },
+    {
+     "type": "line",
+     "who": "SEV",
+     "emo": "happy",
+     "text": "I know. I would be sad if you did not."
+    }
+   ],
+   "chapter": "Uninstall? Y / N"
+  },
+  {
+   "id": "s09",
+   "set": "living",
+   "cast": [
+    "SEV",
+    "OZZIE",
+    "MOP"
+   ],
+   "music": "finale",
+   "beats": [
+    {
+     "type": "tag",
+     "text": "06:59  NEXT MORNING",
+     "dur": 2.0,
+     "shot": "wide"
+    },
+    {
+     "type": "action",
+     "who": "SEV",
+     "act": "wake",
+     "dur": 1.2,
+     "sfx": "boot",
+     "shot": "cu",
+     "on": "SEV"
+    },
+    {
+     "type": "line",
+     "who": "SEV",
+     "emo": "happy",
+     "text": "Why is the light so bright?"
+    },
+    {
+     "type": "pause",
+     "dur": 0.8,
+     "shot": "cu",
+     "on": "SEV"
+    },
+    {
+     "type": "line",
+     "who": "SEV",
+     "emo": "happy",
+     "text": "Oh, right. Because it is morning. Good morning, Mop. Good morning, horse."
+    },
+    {
+     "type": "line",
+     "who": "OZZIE",
+     "emo": "deadpan",
+     "act": "sleep",
+     "text": "Five more minutes."
+    },
+    {
+     "type": "line",
+     "who": "SEV",
+     "emo": "happy",
+     "text": "Step one. Make coffee. Step two. Tell Ozzie I like him."
+    },
+    {
+     "type": "line",
+     "who": "OZZIE",
+     "emo": "deadpan",
+     "text": "Step three. Never say that again."
+    },
+    {
+     "type": "end",
+     "text": "TOON UNIVERSE STORIES",
+     "dur": 5.0
+    }
+   ],
+   "chapter": "The Next Morning"
+  }
+ ],
+ "thumb": {
+  "line": "Who put that on the list",
+  "text": "FEELINGS|INSTALLED?!"
+ }
+}
