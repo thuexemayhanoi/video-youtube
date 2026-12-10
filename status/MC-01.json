@@ -1,9 +1,60 @@
 {
  "id": "MC-01",
- "state": "started",
+ "state": "building",
  "run": "48530395681",
- "at": "2026-12-10T10:59:45.994144+00:00",
- "writer": null,
+ "at": "2026-12-10T11:04:25.318524+00:00",
+ "writer": {
+  "model": "claude-sonnet-5-5",
+  "calls": [
+   {
+    "kind": "write",
+    "usage": {
+     "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 0
+     },
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 7579,
+     "inference_geo": "global",
+     "input_tokens": 469,
+     "output_tokens": 17241,
+     "output_tokens_details": {
+      "thinking_tokens": 4125
+     },
+     "server_tool_use": null,
+     "service_tier": "standard",
+     "speed": "standard"
+    }
+   },
+   {
+    "kind": "write",
+    "usage": {
+     "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 0
+     },
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 7579,
+     "inference_geo": "global",
+     "input_tokens": 17771,
+     "output_tokens": 16659,
+     "output_tokens_details": {
+      "thinking_tokens": 2810
+     },
+     "server_tool_use": null,
+     "service_tier": "standard",
+     "speed": "standard"
+    }
+   }
+  ],
+  "errors": [],
+  "stats": {
+   "words": 1499,
+   "lines": 173,
+   "other_beats": 65,
+   "scenes": 10
+  }
+ },
  "timeline_dur": null,
  "qa": null,
  "bench": null,
