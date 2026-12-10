@@ -54,6 +54,25 @@ Nếu lỗi `401 Authentication failed`: Console → trang federation → tab l�
 | `GOOGLE_TTS_API_KEY` | Secret, tuỳ chọn | Giọng Google Cloud TTS (khi kênh đặt `"provider": "google"`) |
 | `CLAUDE_MODEL` | Variable, tuỳ chọn | Đổi model. Mặc định: `claude-opus-5-5` |
 
+### Tự tải video lên Google Drive (tuỳ chọn)
+
+Mỗi lần chạy xong, video được chép vào folder Drive theo cấu trúc `<kênh>/<mã video>/<long|short>/`.
+Drive cá nhân (Gmail) không nhận service account, nên dùng **rclone** với đăng nhập Google của chính chủ:
+
+1. Trên máy tính cá nhân, cài rclone: <https://rclone.org/downloads/> (Windows: tải file zip, giải nén).
+2. Mở Terminal/PowerShell trong thư mục rclone, chạy:
+   ```bash
+   rclone authorize "drive"
+   ```
+   Trình duyệt mở ra → đăng nhập Google → **Allow**. Terminal in ra một đoạn JSON `{"access_token":...}`.
+3. GitHub → **Settings → Secrets and variables → Actions**:
+   - tab **Secrets** → `GDRIVE_RCLONE_TOKEN` = toàn bộ đoạn JSON vừa in ra (từ `{` đến `}`).
+   - tab **Variables** → `GDRIVE_FOLDER_ID` = mã folder Drive (phần sau `/folders/` trong link folder).
+
+Chưa điền thì workflow bỏ qua bước Drive, video vẫn có trong Artifacts 7 ngày.
+Token này cho phép đọc/ghi Drive của bạn: chỉ lưu ở GitHub Secrets; muốn thu hồi vào
+<https://myaccount.google.com/permissions> → xoá quyền của rclone.
+
 **Settings → Actions → General → Workflow permissions**: nếu workflow báo lỗi push hoặc comment, chọn *Read and write permissions*.
 
 > ⚠️ Không dán API key vào chat, code hay file commit. Chỉ lưu trong GitHub Secrets.

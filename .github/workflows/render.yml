@@ -56,3 +56,24 @@ jobs:
           name: videos-${{ inputs.channel }}-${{ github.run_number }}
           path: output/
           retention-days: 7
+
+      - name: Tải video lên Google Drive
+        if: always() && hashFiles('output/**') != ''
+        env:
+          GDRIVE_RCLONE_TOKEN: ${{ secrets.GDRIVE_RCLONE_TOKEN }}
+          GDRIVE_FOLDER_ID: ${{ vars.GDRIVE_FOLDER_ID }}
+        run: |
+          if [ -z "$GDRIVE_RCLONE_TOKEN" ] || [ -z "$GDRIVE_FOLDER_ID" ]; then
+            echo "Bỏ qua Drive: chưa có secret GDRIVE_RCLONE_TOKEN hoặc variable GDRIVE_FOLDER_ID"; exit 0
+          fi
+          command -v rclone >/dev/null || { sudo apt-get update -qq && sudo apt-get install -y -qq rclone >/dev/null; }
+          conf="$RUNNER_TEMP/rclone.conf"
+          umask 077
+          printf '[gdrive]\ntype = drive\nscope = drive\ntoken = %s\n' "$(printf '%s' "$GDRIVE_RCLONE_TOKEN" | tr -d '\n')" > "$conf"
+          # output/<kênh>/<mã video>/<long|short>/video.mp4 -> cùng cấu trúc trong folder Drive
+          rclone copy output/ gdrive: --config "$conf" --drive-root-folder-id "$GDRIVE_FOLDER_ID" \
+            --transfers 4 --stats-one-line -v
+          rm -f "$conf"
+          link="https://drive.google.com/drive/folders/$GDRIVE_FOLDER_ID"
+          echo "📁 Đã tải lên Google Drive: $link" | tee -a "$GITHUB_STEP_SUMMARY"
+          [ -f summary.md ] && printf '\n📁 Video trên Google Drive: %s\n' "$link" >> summary.md || true
