@@ -63,6 +63,9 @@ def _imgs(fragment: str) -> list[str]:
 
 
 def slugify(s: str) -> str:
+    import unicodedata
+    s = unicodedata.normalize("NFKD", (s or "").replace("đ", "d").replace("Đ", "D"))
+    s = "".join(c for c in s if not unicodedata.combining(c))
     return re.sub(r"[^a-zA-Z0-9]+", "-", s).strip("-").lower()[:60] or "video"
 
 

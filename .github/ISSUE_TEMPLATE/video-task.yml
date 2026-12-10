@@ -1,0 +1,48 @@
+name: 🎬 Video task
+description: Giao nhiệm vụ cho Claude viết kịch bản và dựng video
+title: "[Video] "
+body:
+  - type: input
+    attributes:
+      label: Kênh
+      description: ID kênh = tên thư mục trong channels/ (vd. demo-vi)
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Nhiệm vụ
+      description: Chủ đề, góc nhìn, ý chính cần có, điều cần tránh...
+    validations:
+      required: true
+  - type: input
+    attributes:
+      label: Số video
+      value: "1"
+  - type: dropdown
+    attributes:
+      label: Định dạng
+      options:
+        - Video dài (16:9)
+        - Shorts (9:16)
+  - type: input
+    attributes:
+      label: Số phút
+      description: Chỉ áp dụng cho video dài
+      value: "5"
+  - type: input
+    attributes:
+      label: Ngôn ngữ
+      description: Bỏ trống = dùng ngôn ngữ của kênh (vi, en, ja, ko, zh, th, es, ...)
+  - type: input
+    attributes:
+      label: Nguồn tham khảo
+      description: URL bài viết / API JSON làm tư liệu (tuỳ chọn)
+  - type: textarea
+    attributes:
+      label: Ghi chú
+  - type: dropdown
+    attributes:
+      label: Render
+      options:
+        - Viết kịch bản và dựng video luôn
+        - Chờ tôi duyệt kịch bản (bình luận /render để dựng)

@@ -1,11 +1,36 @@
 {
   "name": "デモチャンネル",
   "language": "ja",
-  "formats": ["short"],
-  "tts": { "provider": "edge", "voice": "ja-JP-NanamiNeural", "rate": "+0%" },
-  "subtitles": { "burn_long": false, "burn_short": true },
-  "theme": { "primary": "#3a0ca3", "accent": "#f72585" },
-  "outro": { "heading": "チャンネル登録をお願いします", "narration": "チャンネル登録をお願いします。" },
-  "default_tags": ["demo"],
-  "hashtags": ["#demo"]
+  "profile": {
+    "niche": "雑学・豆知識",
+    "audience": "日本の一般視聴者",
+    "tone": "親しみやすく簡潔",
+    "notes": "Demo channel"
+  },
+  "formats": [
+    "short"
+  ],
+  "tts": {
+    "provider": "edge",
+    "voice": "ja-JP-NanamiNeural",
+    "rate": "+0%"
+  },
+  "subtitles": {
+    "burn_long": false,
+    "burn_short": true
+  },
+  "theme": {
+    "primary": "#3a0ca3",
+    "accent": "#f72585"
+  },
+  "outro": {
+    "heading": "チャンネル登録をお願いします",
+    "narration": "チャンネル登録をお願いします。"
+  },
+  "default_tags": [
+    "demo"
+  ],
+  "hashtags": [
+    "#demo"
+  ]
 }

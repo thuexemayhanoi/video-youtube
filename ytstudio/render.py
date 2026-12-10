@@ -131,6 +131,8 @@ def plan_scenes(script: dict, channel: dict, lang: str, nospace: bool, portrait:
     if channel.get("outro") and script.get("outro", True):
         scenes.append({**channel["outro"], "_kind": "outro", "image": channel["outro"].get("image")})
     tts = {**channel.get("tts", {}), **script.get("tts", {})}
+    if os.environ.get("YTSTUDIO_TTS"):  # ghi đè provider, vd. "none" khi test
+        tts["provider"] = os.environ["YTSTUDIO_TTS"]
     maxlen = (13 if portrait else 24) if nospace else (26 if portrait else 46)
     for i, sc in enumerate(scenes):
         sc.setdefault("_kind", "title" if i == 0 else "content")

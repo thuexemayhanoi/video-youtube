@@ -1,0 +1,153 @@
+name: Video task
+
+# Nhận nhiệm vụ -> Claude (Anthropic API) viết kịch bản -> dựng video -> báo cáo
+# 3 cửa nhận việc:
+#   1. Issue tiêu đề "[Video] ..." (form 🎬 Video task); bình luận "/render" để dựng kịch bản đã duyệt
+#   2. Đẩy file JSON vào tasks/inbox/
+#   3. Actions -> Video task -> Run workflow
+on:
+  issues:
+    types: [opened]
+  issue_comment:
+    types: [created]
+  push:
+    branches: [main]
+    paths: ["tasks/inbox/*.json"]
+  workflow_dispatch:
+    inputs:
+      channel:
+        description: "ID kênh (thư mục trong channels/)"
+        required: true
+      brief:
+        description: "Nhiệm vụ / chủ đề"
+        required: true
+      count:
+        description: "Số video"
+        default: "1"
+      format:
+        description: "long | short"
+        default: "long"
+      minutes:
+        description: "Số phút (video dài)"
+        default: "5"
+      render:
+        description: "Dựng video luôn?"
+        type: boolean
+        default: true
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: video-task-${{ github.event.issue.number || github.run_id }}
+  cancel-in-progress: false
+
+jobs:
+  task:
+    if: >-
+      github.event_name == 'push' || github.event_name == 'workflow_dispatch' ||
+      (github.event_name == 'issues' && startsWith(github.event.issue.title, '[Video]') &&
+       contains(fromJSON('["OWNER","MEMBER","COLLABORATOR"]'), github.event.issue.author_association)) ||
+      (github.event_name == 'issue_comment' && !github.event.issue.pull_request &&
+       startsWith(github.event.issue.title, '[Video]') && startsWith(github.event.comment.body, '/render') &&
+       contains(fromJSON('["OWNER","MEMBER","COLLABORATOR"]'), github.event.comment.author_association))
+    runs-on: ubuntu-24.04
+    timeout-minutes: 120
+    env:
+      ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+      PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
+      GOOGLE_TTS_API_KEY: ${{ secrets.GOOGLE_TTS_API_KEY }}
+      CLAUDE_MODEL: ${{ vars.CLAUDE_MODEL }}
+      GH_TOKEN: ${{ github.token }}
+      ISSUE: ${{ github.event.issue.number }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Kiểm tra secret
+        if: github.event_name != 'issue_comment'
+        run: |
+          if [ -z "$ANTHROPIC_API_KEY" ]; then
+            echo "::error::Chưa có secret ANTHROPIC_API_KEY (Settings -> Secrets and variables -> Actions)"
+            exit 1
+          fi
+
+      - name: Báo đã nhận việc
+        if: env.ISSUE != ''
+        run: gh issue comment "$ISSUE" --body "⏳ Đã nhận nhiệm vụ, đang xử lý... ($GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID)"
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Cài ffmpeg, font đa ngôn ngữ, thư viện
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg fonts-dejavu-core fonts-noto-core fonts-noto-cjk
+          pip install -q -r requirements.txt
+
+      - name: Tạo nhiệm vụ từ Run workflow
+        if: github.event_name == 'workflow_dispatch'
+        env:
+          IN_CHANNEL: ${{ inputs.channel }}
+          IN_BRIEF: ${{ inputs.brief }}
+          IN_COUNT: ${{ inputs.count }}
+          IN_FORMAT: ${{ inputs.format }}
+          IN_MINUTES: ${{ inputs.minutes }}
+          IN_RENDER: ${{ inputs.render }}
+        run: |
+          python - <<'EOF'
+          import json, os
+          t = {"channel": os.environ["IN_CHANNEL"].strip(), "brief": os.environ["IN_BRIEF"],
+               "count": int(os.environ["IN_COUNT"] or 1), "format": os.environ["IN_FORMAT"].strip() or "long",
+               "minutes": float(os.environ["IN_MINUTES"] or 5), "render": os.environ["IN_RENDER"] == "true"}
+          path = f"tasks/inbox/run-{os.environ['GITHUB_RUN_ID']}.json"
+          open(path, "w", encoding="utf-8").write(json.dumps(t, ensure_ascii=False, indent=2))
+          print(path)
+          EOF
+
+      - name: Xử lý nhiệm vụ
+        run: |
+          : > summary.md
+          if [ -n "$ISSUE" ]; then
+            python -m ytstudio task --summary summary.md
+          else
+            status=0
+            for f in tasks/inbox/*.json; do
+              [ -e "$f" ] || continue
+              echo "== $f"
+              python -m ytstudio task --file "$f" --summary part.md || { status=1; echo "❌ Lỗi khi xử lý \`$f\`" > part.md; }
+              cat part.md >> summary.md; echo >> summary.md
+            done
+            exit $status
+          fi
+
+      - name: Lưu video (Artifacts)
+        if: always() && hashFiles('output/**') != ''
+        uses: actions/upload-artifact@v4
+        with:
+          name: videos-${{ github.run_id }}
+          path: output/
+          retention-days: 7
+
+      - name: Commit kịch bản & kết quả
+        if: always()
+        run: |
+          git config user.name "ytstudio-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add channels tasks
+          if git diff --cached --quiet; then echo "Không có thay đổi"; exit 0; fi
+          git commit -q -m "ytstudio: kết quả nhiệm vụ (run ${GITHUB_RUN_ID})"
+          for i in 1 2 3 4; do
+            git pull -q --rebase origin "${GITHUB_REF_NAME:-main}" && git push -q origin HEAD:"${GITHUB_REF_NAME:-main}" && exit 0
+            sleep $((i * 5))
+          done
+          exit 1
+
+      - name: Báo cáo
+        if: always()
+        run: |
+          [ -s summary.md ] || echo "❌ Nhiệm vụ lỗi — xem log: $GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID" > summary.md
+          cat summary.md >> "$GITHUB_STEP_SUMMARY"
+          if [ -n "$ISSUE" ]; then gh issue comment "$ISSUE" --body-file summary.md; fi

@@ -10,6 +10,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import os
 import shutil
 import sys
 import time
@@ -83,22 +84,90 @@ def cmd_render(a):
     if not jobs:
         print("Không có kịch bản 'ready' để render.")
         return 1
-    fails = 0
+    results = render_jobs(ch, jobs, a.format, Path(a.out), a.preset)
+    fails = sum(not r["ok"] for r in results)
+    print(f"Xong: {len(results)} video, {fails} lỗi -> {a.out}")
+    return 1 if fails else 0
+
+
+def render_jobs(ch, jobs, fmt_override, out_root: Path, preset="medium"):
+    results = []
     for f, s in jobs:
-        fmts = [a.format] if a.format else ([s["format"]] if s.get("format") else ch["formats"])
+        fmts = [fmt_override] if fmt_override else ([s["format"]] if s.get("format") else ch["formats"])
         for fmt in fmts:
-            out = Path(a.out) / ch["id"] / s["id"] / fmt
+            out = out_root / ch["id"] / s["id"] / fmt
             print(f"▶ [{ch['id']}] {s['id']} ({fmt}) — {s.get('title', '')}")
             t0 = time.time()
             try:
-                meta = render_script(s, ch, fmt, out, f.parent, a.preset)
+                meta = render_script(s, ch, fmt, out, f.parent, preset)
                 print(f"  ✔ {out}/video.mp4  {meta['duration_sec']}s  ({time.time() - t0:.0f}s render)")
+                results.append({"id": s["id"], "format": fmt, "ok": True, "duration": meta["duration_sec"]})
             except Exception as e:  # một video lỗi không làm hỏng cả lô
-                fails += 1
                 print(f"  ✘ lỗi: {e}")
-    print(f"Xong: {len(jobs)} kịch bản, {fails} lỗi -> {a.out}")
-    return 1 if fails else 0
+                results.append({"id": s["id"], "format": fmt, "ok": False, "error": str(e)[:300]})
+    return results
 
+
+def cmd_task(a):
+    """Xử lý nhiệm vụ: từ file tasks/inbox/*.json hoặc từ sự kiện GitHub Issue."""
+    from .tasks import parse_issue_body, summary_markdown, validate, write_scripts
+    summary_path = Path(a.summary) if a.summary else None
+    if a.file:
+        src = Path(a.file)
+        task = validate(json.loads(src.read_text(encoding="utf-8")))
+        task_id = src.stem
+        mode = "write"
+    else:
+        event = json.loads(Path(os.environ["GITHUB_EVENT_PATH"]).read_text(encoding="utf-8"))
+        issue = event["issue"]
+        task_id = f"issue-{issue['number']}"
+        body = (event.get("comment") or {}).get("body", "")
+        mode = "render" if body.strip().lower().startswith("/render") else "write"
+        task = parse_issue_body(issue.get("body", ""))
+        if mode == "write":
+            task = validate(task)
+    if mode == "write":
+        paths, usage = write_scripts(task, task_id)
+        rendered = []
+        if task.get("render", True):
+            ch = load_channel(task["channel"])
+            jobs = [(p, json.loads(p.read_text(encoding="utf-8"))) for p in paths]
+            rendered = render_jobs(ch, jobs, None, Path(a.out), a.preset)
+        md = summary_markdown(task, task_id, paths, usage, rendered)
+    else:  # /render: dựng các kịch bản đã viết cho issue này
+        paths = sorted(Path(ROOT / "channels").glob(f"*/scripts/{task_id}-*.json"))
+        if not paths:
+            raise SystemExit(f"Chưa có kịch bản nào cho {task_id}")
+        rendered = []
+        for cid in sorted({p.parent.parent.name for p in paths}):
+            ch = load_channel(cid)
+            jobs = []
+            for p in paths:
+                if p.parent.parent.name != cid:
+                    continue
+                s = json.loads(p.read_text(encoding="utf-8"))
+                s["status"] = "ready"
+                p.write_text(json.dumps(s, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+                jobs.append((p, s))
+            rendered += render_jobs(ch, jobs, None, Path(a.out), a.preset)
+        ok = sum(r["ok"] for r in rendered)
+        md = f"### 🎞️ Render `{task_id}`: {ok}/{len(rendered)} video thành công\n\n" + "\n".join(
+            f"- {'✅' if r['ok'] else '❌'} `{r['id']}` ({r['format']}) {r.get('duration', '')}s {r.get('error', '')}"
+            for r in rendered)
+        from .tasks import run_url
+        if run_url():
+            md += f"\n\nTải video ở mục Artifacts: {run_url()}\n"
+    print(md)
+    if summary_path:
+        summary_path.parent.mkdir(parents=True, exist_ok=True)
+        summary_path.write_text(md, encoding="utf-8")
+    if a.file and a.done_dir:
+        done = Path(a.done_dir)
+        done.mkdir(parents=True, exist_ok=True)
+        (done / f"{task_id}.md").write_text(md, encoding="utf-8")
+        (done / f"{task_id}.json").write_text(Path(a.file).read_text(encoding="utf-8"), encoding="utf-8")
+        Path(a.file).unlink()
+    return 0
 
 
 def main(argv=None):
@@ -128,8 +197,15 @@ def main(argv=None):
     r.add_argument("--tts", choices=["none", "edge", "google", "files"])
     r.add_argument("--preset", default="medium", help="x264 preset (veryfast để test nhanh)")
     r.add_argument("--out", default=str(ROOT / "output"))
+    t = sub.add_parser("task", help="nhận nhiệm vụ -> Claude viết kịch bản -> render")
+    t.add_argument("--file", help="tasks/inbox/<id>.json (bỏ trống = đọc sự kiện GitHub Issue)")
+    t.add_argument("--summary", help="ghi báo cáo markdown ra file")
+    t.add_argument("--done-dir", default=str(ROOT / "tasks" / "done"))
+    t.add_argument("--preset", default="medium")
+    t.add_argument("--out", default=str(ROOT / "output"))
     a = p.parse_args(argv)
-    return {"channels": cmd_channels, "new-channel": cmd_new, "pull": cmd_pull, "render": cmd_render}[a.cmd](a) or 0
+    return {"channels": cmd_channels, "new-channel": cmd_new, "pull": cmd_pull, "render": cmd_render,
+            "task": cmd_task}[a.cmd](a) or 0
 
 
 if __name__ == "__main__":

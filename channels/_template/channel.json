@@ -1,11 +1,34 @@
 {
   "name": "Tên kênh",
   "language": "en",
-  "formats": ["long", "short"],
-  "tts": { "provider": "edge", "voice": "en-US-AndrewMultilingualNeural", "rate": "+0%" },
-  "subtitles": { "burn_long": false, "burn_short": true },
-  "theme": { "primary": "#1d3557", "accent": "#ffb703" },
-  "fonts": { "bold": null, "regular": null, "subtitle": null },
+  "profile": {
+    "niche": "",
+    "audience": "",
+    "tone": "",
+    "notes": ""
+  },
+  "formats": [
+    "long",
+    "short"
+  ],
+  "tts": {
+    "provider": "edge",
+    "voice": "en-US-AndrewMultilingualNeural",
+    "rate": "+0%"
+  },
+  "subtitles": {
+    "burn_long": false,
+    "burn_short": true
+  },
+  "theme": {
+    "primary": "#1d3557",
+    "accent": "#ffb703"
+  },
+  "fonts": {
+    "bold": null,
+    "regular": null,
+    "subtitle": null
+  },
   "outro": {
     "heading": "Subscribe for more",
     "text": "",

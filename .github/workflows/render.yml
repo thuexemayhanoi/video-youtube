@@ -1,0 +1,58 @@
+name: Render videos
+
+on:
+  workflow_dispatch:
+    inputs:
+      channel:
+        description: "ID kênh (thư mục trong channels/)"
+        required: true
+      scripts:
+        description: "Đường dẫn kịch bản, cách nhau bởi dấu cách (bỏ trống = mọi kịch bản status ready)"
+        default: ""
+      format:
+        description: "long | short | bỏ trống = theo kịch bản/kênh"
+        default: ""
+      tts:
+        description: "Ghi đè giọng đọc: edge | google | none | bỏ trống"
+        default: ""
+
+permissions:
+  contents: read
+
+jobs:
+  render:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 120
+    env:
+      GOOGLE_TTS_API_KEY: ${{ secrets.GOOGLE_TTS_API_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - name: Cài ffmpeg, font, thư viện
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg fonts-dejavu-core fonts-noto-core fonts-noto-cjk
+          pip install -q -r requirements.txt
+      - name: Tests
+        run: python -m unittest discover -s tests -t .
+      - name: Render
+        env:
+          CH: ${{ inputs.channel }}
+          SCRIPTS: ${{ inputs.scripts }}
+          FMT: ${{ inputs.format }}
+          TTS: ${{ inputs.tts }}
+        run: |
+          args=(render --channel "$CH")
+          [ -n "$SCRIPTS" ] && { read -ra s <<< "$SCRIPTS"; args+=(--script "${s[@]}"); }
+          [ -n "$FMT" ] && args+=(--format "$FMT")
+          [ -n "$TTS" ] && args+=(--tts "$TTS")
+          python -m ytstudio "${args[@]}"
+      - uses: actions/upload-artifact@v4
+        if: always() && hashFiles('output/**') != ''
+        with:
+          name: videos-${{ inputs.channel }}-${{ github.run_number }}
+          path: output/
+          retention-days: 7
