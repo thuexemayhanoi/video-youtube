@@ -11,9 +11,10 @@ if [ ! -x "$H/bin/sd-cli" ]; then
   git remote add origin https://github.com/leejet/stable-diffusion.cpp.git
   git fetch -q --depth 1 origin "$REF" && git checkout -q FETCH_HEAD
   git submodule update -q --init --depth 1 ggml thirdparty/libwebp thirdparty/libwebm
+  # upstream name_conversion.cpp uses std::set without <set> at this commit (GCC 13 on ubuntu-24.04 rejects it); patch the local copy only
+  grep -q '^#include <set>' src/name_conversion.cpp || sed -i '1i #include <set>' src/name_conversion.cpp
   # portable x86-64 build (AVX2/FMA/F16C), not -march=native: the binary is cached and reused on other runners
-  cmake -S . -B build -DCMAKE_BUILD_TYPE=Release -DGGML_NATIVE=OFF -DGGML_AVX=ON -DGGML_AVX2=ON -DGGML_FMA=ON -DGGML_F16C=ON \
-        -DCMAKE_CXX_FLAGS="-include set" >/dev/null
+  cmake -S . -B build -DCMAKE_BUILD_TYPE=Release -DGGML_NATIVE=OFF -DGGML_AVX=ON -DGGML_AVX2=ON -DGGML_FMA=ON -DGGML_F16C=ON >/dev/null
   cmake --build build --config Release -j "$J" --target sd-cli >/dev/null
   cp build/bin/sd-cli "$H/bin/sd-cli"
 fi
