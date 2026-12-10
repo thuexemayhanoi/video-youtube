@@ -51,6 +51,7 @@ jobs:
           [ -n "$TTS" ] && args+=(--tts "$TTS")
           python -m ytstudio "${args[@]}"
       - uses: actions/upload-artifact@v4
+        continue-on-error: true   # hết dung lượng Artifacts không làm hỏng lần chạy; video vẫn lên Drive
         if: always() && hashFiles('output/**') != ''
         with:
           name: videos-${{ inputs.channel }}-${{ github.run_number }}
