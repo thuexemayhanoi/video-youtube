@@ -35,3 +35,4 @@ Rule: an episode is DONE only when final MP4 + thumbnail + SRT + metadata are on
 | RH-03 | rubber-hose | DELIVERED (hook+thumbnail) | QA PASS 12/12 | 14:38 | https://drive.google.com/drive/folders/1zblS5C8RTXKeCcr8j46QAo1VpFIWoNmc | 2026-12-10 15:29Z |
 | MC-07 | midcentury-toon | DELIVERED (hook+thumbnail) | QA PASS 12/12 | 12:28 | https://drive.google.com/drive/folders/189d5JlG6UXRO0MXIv68owpim-jyhGljn | 2026-12-10 15:39Z |
 | MC-08 | midcentury-toon | DELIVERED (hook+thumbnail) | QA PASS 12/12 | 12:06 | https://drive.google.com/drive/folders/1u2iqMO9EzUMjIMgQNQOsKsRgia_4AD3t | 2026-12-10 15:48Z |
+| MC-09 | midcentury-toon | DELIVERED (hook+thumbnail) | QA PASS 12/12 | 13:07 | https://drive.google.com/drive/folders/1lfSRkViwIzBUW0esGf7c9bdEUeouZrcY | 2026-12-10 15:55Z |
