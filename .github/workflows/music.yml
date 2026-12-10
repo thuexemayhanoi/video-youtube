@@ -13,7 +13,6 @@ on:
 permissions:
   contents: write
 
-concurrency: { group: music-${{ github.sha }}, cancel-in-progress: false }
 
 jobs:
   plan:
