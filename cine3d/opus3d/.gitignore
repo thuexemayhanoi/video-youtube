@@ -1,0 +1,16 @@
+# tài sản tải về khi cài (CC0/OFL) — xem assets/manifest.json + tools/fetch_assets.sh
+assets/hdri/
+assets/tex/
+assets/fonts/
+# đầu ra render (video lên Google Drive, không vào repo công khai)
+films/*/renders/
+films/*/out/
+films/*/deliver/
+films/*/stills/
+films/*/voice/*.wav
+films/*/voice/*.mp3
+films/*/voice/.cache/
+films/*/music/
+# phim (kịch bản, giọng, cảnh) giữ riêng như quy ước toon/ và cine3d/ — trừ bảng mẫu nhân vật
+films/*
+!films/_modelsheet/
