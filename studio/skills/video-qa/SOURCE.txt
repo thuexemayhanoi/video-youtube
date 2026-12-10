@@ -1,0 +1,1 @@
+source: https://github.com/iamaanahmad/agents-video-editing-skills @ 46b6dc3e4f8a5e2104d18ac13190d0d8a2fea932 skills/video-qa (MIT)
