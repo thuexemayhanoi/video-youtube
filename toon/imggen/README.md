@@ -76,6 +76,18 @@ GitHub gives each job a different CPU, so the variant and the CPU are listed tog
 - Planning figure for the 789 CH/MG images with the native build: ~9–17 min per image → ~150–190 runner-hours,
   about 8–10 h wall time with 20 parallel jobs. 0 đ (free public-repo runners). Still blocked by the hand-off decision above.
 
+## Bench 03 results (attention variants, run 48581675216, 2026-12-10)
+
+| Variant | Runner CPU | mg_ref | mg_shock (1 ref) | mg_station | Wall |
+|---|---|---|---|---|---|
+| native + `--attn-type flash` | Intel Xeon 6975P-C | 1039 | 1500 | 786 | 55 min |
+| native + `--attn-type int8` | AMD EPYC 7763 | failed at start (0.1 s, sd-cli rejects the option in the pinned build) | | | |
+
+- Flash attention gives no speed-up on CPU: on the same Xeon 6975P-C it matches native (999 / 1496 / 788 s). ~90 % of
+  the time is the 4 sampling steps, VAE decode is 75–100 s. Peak RAM 5.4 GB.
+- Decision: keep the plain native build, no attention flag. The remaining lever is the runner CPU (EPYC 9V45 ~35 % faster),
+  which cannot be chosen on free runners. Bench series closed.
+
 ### Status of the parallel art path (2026-12-10)
 
 `toon-art.yml` + `toon/pipeline/sealed.py` + `art_drive.py` are in place, but the owner's cloud session may not create or
