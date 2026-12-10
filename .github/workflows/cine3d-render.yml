@@ -1,0 +1,86 @@
+name: Cine3D render (three.js on CPU, parallel segments)
+
+# Renders Cine3D films (cine3d/engine, three.js r170 in headless Chromium/SwiftShader) on free runners, one job per film segment.
+# Film scripts are NOT in the public repo: each job receives its film.json through the sealed inbox (toon/pipeline/sealed.py recv;
+# the owner session runs `sealed.py send`). Rendered segments are encrypted to the owner key (sealed.py seal) as assets of the
+# prerelease cine3d-<run_id>; the owner opens them locally, joins the segments and muxes the audio (cine3d/tools/audio.py).
+# Lemo-Opuscar is pinned to commit 439b98af (v2.0.0) for three, playwright-core, fonts and Poly Haven assets. No paid API.
+on:
+  workflow_dispatch:
+    inputs:
+      films: { description: 'JSON list of film ids', default: '["stylized","lowpoly","celshaded","claymation","photoreal"]' }
+      segs: { description: 'segments per film', default: '2' }
+      workers: { description: 'Chromium pages per runner', default: '2' }
+
+permissions:
+  contents: write
+
+env:
+  LEMO_SHA: 439b98af08b04400f8fd8a8dd19cd773c0c96532
+
+jobs:
+  plan:
+    runs-on: ubuntu-24.04
+    outputs:
+      matrix: ${{ steps.m.outputs.matrix }}
+      tag: ${{ steps.m.outputs.tag }}
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: m
+        run: |
+          tag="cine3d-${{ github.run_id }}"
+          python3 - >> "$GITHUB_OUTPUT" <<PY
+          import json
+          films = json.loads('${{ inputs.films }}'); n = int('${{ inputs.segs }}')
+          print("matrix=" + json.dumps({"include": [{"film": f, "seg": i, "segs": n} for f in films for i in range(n)]}))
+          PY
+          echo "tag=$tag" >> "$GITHUB_OUTPUT"
+          gh release create "$tag" --prerelease --title "$tag (encrypted)" --notes "Encrypted Cine3D render segments (sealed inbox)." --target "$GITHUB_SHA"
+          cat "$GITHUB_OUTPUT"
+
+  render:
+    needs: plan
+    runs-on: ubuntu-24.04
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      matrix: ${{ fromJSON(needs.plan.outputs.matrix) }}
+    env:
+      GH_TOKEN: ${{ github.token }}
+      TAG: ${{ needs.plan.outputs.tag }}
+      NAME: ${{ matrix.film }}-s${{ matrix.seg }}
+      LEMO_ROOT: ${{ github.workspace }}/../lemo
+      PLAYWRIGHT_BROWSERS_PATH: ${{ github.workspace }}/../pw
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - name: Lemo-Opuscar (pinned) + Chromium
+        run: |
+          git init -q "$LEMO_ROOT" && cd "$LEMO_ROOT"
+          git remote add origin https://github.com/lemomo-ai/lemo-opuscar.git
+          git sparse-checkout set --no-cone /core/assets/polyhaven/ /core/fonts/ /package.json /package-lock.json
+          git fetch -q --depth 1 --filter=blob:none origin "$LEMO_SHA" && git checkout -q FETCH_HEAD
+          npm ci --no-audit --no-fund --silent
+          npx playwright-core install chromium
+          sudo apt-get -qq update && sudo apt-get -qq install -y ffmpeg >/dev/null
+          nproc; free -g | head -2
+      - name: Receive film script (sealed)
+        run: |
+          python3 toon/pipeline/sealed.py recv "$TAG" "$NAME" "$RUNNER_TEMP/in" --timeout 3600
+          mkdir -p "cine3d/films/${{ matrix.film }}" && cp -r "$RUNNER_TEMP/in/." "cine3d/films/${{ matrix.film }}/"
+          ls -la "cine3d/films/${{ matrix.film }}" "cine3d/films/${{ matrix.film }}/build" || true
+      - name: Render segment ${{ matrix.seg }}/${{ matrix.segs }}
+        working-directory: cine3d
+        run: |
+          read FROM TO < <(python3 -c "import json;d=json.load(open('films/${{ matrix.film }}/film.json'))['dur'];n=${{ matrix.segs }};i=${{ matrix.seg }};print(round(d*i/n,3),round(d*(i+1)/n,3))")
+          out="films/${{ matrix.film }}/build/seg${{ matrix.seg }}.mp4"
+          /usr/bin/time -v node tools/render.mjs "films/${{ matrix.film }}/film.json" --from "$FROM" --to "$TO" --workers "${{ inputs.workers }}" --out "$out" 2> >(tail -30 >&2)
+          cp "films/${{ matrix.film }}/build/render_stats.json" "films/${{ matrix.film }}/build/stats_s${{ matrix.seg }}.json"
+          cat "films/${{ matrix.film }}/build/stats_s${{ matrix.seg }}.json"
+      - name: Seal output to the owner key
+        run: |
+          b="cine3d/films/${{ matrix.film }}/build"
+          python3 toon/pipeline/sealed.py seal "$TAG" "$NAME" "$b/seg${{ matrix.seg }}.mp4" "$b/stats_s${{ matrix.seg }}.json"

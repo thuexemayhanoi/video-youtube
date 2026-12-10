@@ -4,3 +4,6 @@ __pycache__/
 *.pyc
 .env
 toon/episodes/
+
+# Cine3D film scripts and renders stay private (sent to runners through the sealed inbox)
+cine3d/films/

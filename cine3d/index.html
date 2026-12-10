@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Cine3D</title>
+<link rel="stylesheet" href="/lemo/core/fonts/fonts.css">
+<style>
+  @font-face { font-family: 'Cine'; src: local('DejaVu Serif'), local('Georgia'); }
+  html, body { margin: 0; background: #000; overflow: hidden; }
+  #stage { position: relative; width: 1920px; height: 1080px; }
+  #stage canvas { display: block; width: 100%; height: 100%; }
+  .title { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; pointer-events: none;
+           color: #fff8ec; text-shadow: 0 4px 24px rgba(0,0,0,.55); opacity: 0; font-family: 'Fredoka', 'Cine', Georgia, serif; }
+  .title.upper { justify-content: flex-start; padding-top: 110px; box-sizing: border-box; }
+  .title.lower { justify-content: flex-end; padding-bottom: 150px; box-sizing: border-box; }
+  .title .t { font-size: 96px; letter-spacing: .04em; font-weight: 700; }
+  .title .s { font-size: 34px; letter-spacing: .3em; text-transform: uppercase; margin-top: 18px; opacity: .85; }
+</style>
+<script type="importmap">{ "imports": { "three": "/node_modules/three/build/three.module.js", "three/addons/": "/node_modules/three/examples/jsm/" } }</script>
+</head><body><div id="stage"><div id="title" class="title"></div></div>
+<script type="module" src="/engine/main.js"></script></body></html>
