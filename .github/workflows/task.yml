@@ -144,6 +144,14 @@ jobs:
           path: output/
           retention-days: 7
 
+      - name: Dọn nhánh renders cũ (giữ 5 lần chạy gần nhất)
+        if: always()
+        continue-on-error: true
+        run: |
+          old=$(git ls-remote --heads origin 'renders/*' | awk '{print $2}' | sed 's#refs/heads/##' \
+                | sort -t/ -k2 -n | head -n -5)
+          for b in $old; do git push -q origin --delete "$b" && echo "Đã xoá $b"; done
+
       - name: Gửi video cho Claude Code (nhánh renders/<run>)
         if: always() && hashFiles('output/**') != ''
         run: |
