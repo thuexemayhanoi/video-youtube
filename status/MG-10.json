@@ -1,8 +1,8 @@
 {
  "id": "MG-10",
- "state": "building",
+ "state": "success",
  "run": "48560776108",
- "at": "2026-12-10T14:44:45.615369+00:00",
+ "at": "2026-12-10T14:49:43.485784+00:00",
  "writer": {
   "model": "claude-sonnet-5-5",
   "calls": [
@@ -55,8 +55,15 @@
    "scenes": 11
   }
  },
- "timeline_dur": null,
+ "timeline_dur": "783",
  "qa": null,
  "bench": null,
- "mix": null
+ "mix": null,
+ "log": [
+  "[14:44:47] MG-10 voices",
+  "voices: 183 lines, 535.9 s of speech, synthesized 183",
+  "[14:49:39] MG-10 timeline",
+  "timeline: 783.4 s (13.06 min), 11 scenes, 183 lines (536 s speech), 234 shots",
+  "[14:49:40] MG-10 art: 43 images missing; drawn by toon-art.yml workers (art_drive.py), stopping here"
+ ]
 }
