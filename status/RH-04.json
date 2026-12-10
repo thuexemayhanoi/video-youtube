@@ -1,8 +1,8 @@
 {
  "id": "RH-04",
- "state": "building",
+ "state": "success",
  "run": "48527864434",
- "at": "2026-12-10T10:52:25.268020+00:00",
+ "at": "2026-12-10T11:53:52.522365+00:00",
  "writer": {
   "model": "claude-sonnet-5-5",
   "calls": [
@@ -55,8 +55,107 @@
    "scenes": 11
   }
  },
- "timeline_dur": null,
- "qa": null,
- "bench": null,
- "mix": null
+ "timeline_dur": "684",
+ "qa": {
+  "id": "RH-04",
+  "status": "PASS",
+  "gates": [
+   {
+    "gate": "01 Format: H.264 1920x1080 yuv420p",
+    "pass": true,
+    "evidence": "h264 1920x1080 yuv420p 30.00 fps"
+   },
+   {
+    "gate": "02 Audio: AAC stereo 48 kHz",
+    "pass": true,
+    "evidence": "aac 2ch 48000"
+   },
+   {
+    "gate": "03 Runtime 10\u201315 min",
+    "pass": true,
+    "evidence": "684.4 s = 11.41 min"
+   },
+   {
+    "gate": "04 Loudness \u221214 \u00b11.5 LUFS, peak \u2264 \u22120.5 dBFS",
+    "pass": true,
+    "evidence": "I=-14.3 LUFS, peak=-1.2 dBFS"
+   },
+   {
+    "gate": "05 No long black/frozen gaps (>2 s, outside title/end)",
+    "pass": true,
+    "evidence": "0 black spans []"
+   },
+   {
+    "gate": "06 Dialogue coverage + voices",
+    "pass": true,
+    "evidence": "175 lines, speech 67% of runtime"
+   },
+   {
+    "gate": "07 Music + SFX present",
+    "pass": true,
+    "evidence": "cues ['calm', 'chase', 'comedy', 'finale', 'sad', 'tension', 'theme', 'weird'] fallbacks [] \u00b7 sfx 201"
+   },
+   {
+    "gate": "08 Motion: not a slideshow",
+    "pass": true,
+    "evidence": "218 shots, characters animated every frame (boil, blink, lip-sync, walk)"
+   },
+   {
+    "gate": "09 Captions: English SRT matches lines",
+    "pass": true,
+    "evidence": "181 cues for 175 lines"
+   },
+   {
+    "gate": "10 Thumbnail 1280x720+ JPG < 2 MB",
+    "pass": true,
+    "evidence": "90 KB"
+   },
+   {
+    "gate": "11 Metadata: title/description/chapters/tags/hashtags",
+    "pass": true,
+    "evidence": "11 chapters, 13 tags"
+   }
+  ],
+  "runtime_s": 684.37,
+  "size_mb": 683.3,
+  "checked": "2026-12-10T11:53:32Z"
+ },
+ "bench": {
+  "render_s": 2064,
+  "workers": 3,
+  "fps": 30
+ },
+ "mix": {
+  "dur": 684.37,
+  "samples": 32849760,
+  "cues_used": [
+   "calm",
+   "chase",
+   "comedy",
+   "finale",
+   "sad",
+   "tension",
+   "theme",
+   "weird"
+  ],
+  "cue_fallbacks": [],
+  "sfx_events": 201,
+  "sfx_auto": 157,
+  "sfx_missing": [],
+  "peak": 0.8900000000002318,
+  "speech_cover": 0.6718527623946111
+ },
+ "log": [
+  "[10:52:26] RH-04 voices",
+  "voices: 175 lines, 459.8 s of speech, synthesized 175",
+  "[10:56:01] RH-04 timeline",
+  "timeline: 684.4 s (11.41 min), 11 scenes, 175 lines (460 s speech), 218 shots",
+  "[10:56:01] RH-04 mix",
+  "[10:56:08] RH-04 render video (3 workers, 30 fps)",
+  "[11:30:32] RH-04 mux",
+  "[11:52:38] RH-04 metadata + captions",
+  "[11:52:38] RH-04 thumbnail t=17.80",
+  "[11:52:39] RH-04 qa",
+  "[11:53:32] RH-04 done render=2064s"
+ ]
 }
