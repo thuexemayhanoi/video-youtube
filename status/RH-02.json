@@ -1,9 +1,40 @@
 {
  "id": "RH-02",
- "state": "started",
+ "state": "building",
  "run": "48527864434",
- "at": "2026-12-10T10:46:44.405263+00:00",
- "writer": null,
+ "at": "2026-12-10T10:51:34.374246+00:00",
+ "writer": {
+  "model": "claude-sonnet-5-5",
+  "calls": [
+   {
+    "kind": "write",
+    "usage": {
+     "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 0
+     },
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 7579,
+     "inference_geo": "global",
+     "input_tokens": 476,
+     "output_tokens": 34471,
+     "output_tokens_details": {
+      "thinking_tokens": 19314
+     },
+     "server_tool_use": null,
+     "service_tier": "standard",
+     "speed": "standard"
+    }
+   }
+  ],
+  "errors": [],
+  "stats": {
+   "words": 1472,
+   "lines": 200,
+   "other_beats": 65,
+   "scenes": 11
+  }
+ },
  "timeline_dur": null,
  "qa": null,
  "bench": null,
