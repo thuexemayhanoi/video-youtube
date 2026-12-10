@@ -137,6 +137,7 @@ jobs:
 
       - name: Lưu video (Artifacts)
         if: always() && hashFiles('output/**') != ''
+        continue-on-error: true   # hết dung lượng Artifacts không làm hỏng lần chạy; video vẫn lên Drive
         uses: actions/upload-artifact@v4
         with:
           name: videos-${{ github.run_id }}
