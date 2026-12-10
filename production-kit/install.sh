@@ -1,25 +1,83 @@
 #!/usr/bin/env bash
-# Restore the video production kit in a fresh session. Idempotent; never overwrites an existing install.
-# Free/open-source only. Does NOT download models, call paid APIs or modify originals.
+# Restore the whole video production stack in a fresh cloud session (CPU-only, free/open-source).
+#   bash production-kit/install.sh            # everything
+#   bash production-kit/install.sh voice      # only some parts: whiteboard lemo vieneu ffmpeg chatterbox acestep whisper voice music
+# Idempotent: every step skips what is already installed. Never stores or asks for secrets. Pins are in versions.lock.
+# Needs these hosts in the environment's network allowlist (besides package registries + github.com):
+#   huggingface.co cdn-lfs.huggingface.co cdn-lfs.hf.co cdn-lfs-us-1.hf.co us.aws.cdn.hf.co
+#   cas-bridge.xethub.hf.co cas-server.xethub.hf.co transfer.xethub.hf.co download.pytorch.org download-r2.pytorch.org
+#   speech.platform.bing.com   (optional: edge-tts online voices, owner-approved)
 set -euo pipefail
-WB_REPO=https://github.com/geeklee/srt-whiteboard-animation
-WB_COMMIT=696a7243c0e6ffb6827676e539c2ca5ebae2bf6b
-LEMO_REPO=https://github.com/lemomo-ai/lemo-opuscar.git
-LEMO_COMMIT=439b98af08b04400f8fd8a8dd19cd773c0c96532
-WB_DIR="$HOME/.claude/skills/srt-whiteboard-animation"
 KIT="$(cd "$(dirname "$0")" && pwd)"
+. "$KIT/versions.lock"
+VK="${VIDEO_KIT:-$HOME/video-kit}"; mkdir -p "$VK/bin" "$VK/src" "$VK/logs"
+PARTS="${*:-whiteboard lemo vieneu ffmpeg whisper chatterbox acestep}"
+has() { case " $PARTS " in *" $1 "*) return 0;; *) return 1;; esac; }
+command -v uv >/dev/null || { curl -LsSf https://astral.sh/uv/install.sh | sh; export PATH="$HOME/.local/bin:$PATH"; }
+hf() {  # hf <venv-python> <repo> [allow-pattern ...] -> snapshot into the HF cache (or --local-dir via HF_LOCAL_DIR)
+  local py=$1 repo=$2; shift 2
+  "$py" - "$repo" "$@" <<'PY'
+import os, sys
+from huggingface_hub import snapshot_download
+repo, pats = sys.argv[1], sys.argv[2:] or None
+print(snapshot_download(repo, allow_patterns=pats, local_dir=os.environ.get("HF_LOCAL_DIR") or None))
+PY
+}
 
-if [ ! -d "$WB_DIR/.git" ]; then
-  git clone "$WB_REPO" "$WB_DIR"
-  git -C "$WB_DIR" checkout -q "$WB_COMMIT"
-else
-  echo "skip: $WB_DIR exists ($(git -C "$WB_DIR" rev-parse --short HEAD))"
+if has whiteboard; then  # SRT whiteboard animation skill (MIT), original kept untouched
+  D="$HOME/.claude/skills/srt-whiteboard-animation"
+  [ -d "$D/.git" ] || { git clone -q "$WB_REPO" "$D"; git -C "$D" checkout -q "$WB_COMMIT"; }
+  [ -x "$D/.venv/bin/python" ] || python3 "$D/scripts/prepare_env.py"
+  "$D/.venv/bin/python" -c "import cv2, numpy, av, PIL" && echo "✓ whiteboard $(git -C "$D" rev-parse --short HEAD)"
 fi
-[ -x "$WB_DIR/.venv/bin/python" ] || python3 "$WB_DIR/scripts/prepare_env.py"
-"$WB_DIR/.venv/bin/python" -c "import cv2, numpy, av, PIL; print('whiteboard venv OK')"
 
-if [ -n "${WITH_LEMO:-}" ] && [ ! -d "$HOME/lemo-opuscar/.git" ]; then
-  git clone "$LEMO_REPO" "$HOME/lemo-opuscar" && git -C "$HOME/lemo-opuscar" checkout -q "$LEMO_COMMIT"
+if has lemo || has voice || has music; then  # Lemo-Opuscar pinned (99 styles) + voice + music tiers + instruments
+  L="$HOME/lemo-opuscar"
+  if [ ! -d "$L/.git" ]; then
+    git clone -q --filter=blob:none "$LEMO_REPO" "$L"; git -C "$L" checkout -q "$LEMO_COMMIT"
+  fi
+  git -C "$L" config lemo.managed false   # stop setup.sh from resetting the pinned revision to upstream main
+  (cd "$L" && sh plugin/skills/lemo-opuscar/scripts/setup.sh deps voice music)
+  (cd "$L" && sh tools/fetch.sh instruments all)
+  echo "✓ lemo $(git -C "$L" rev-parse --short HEAD) ($(ls "$L/styles" | grep -vc '^_') style dirs)"
 fi
-command -v ffmpeg >/dev/null && ffmpeg -hide_banner -version | head -1 || echo "WARN: ffmpeg missing (apt-get install -y ffmpeg)"
-echo "Kit tools: $KIT/whiteboard/tools  | clean hand: $KIT/whiteboard/assets/hand-clean.png"
+
+if has vieneu; then  # Vietnamese TTS (Apache-2.0), via the vieneu-tts skill if present, else pinned pip install
+  VS=$(ls -d "$HOME"/.claude/skills/*/vieneu-tts "$HOME"/.claude/skills/synced/*/vieneu-tts 2>/dev/null | head -1 || true)
+  if [ -n "$VS" ]; then sh "$VS/scripts/setup.sh"; else echo "! vieneu-tts skill not found: enable it in claude.ai Skills"; fi
+fi
+
+if has ffmpeg; then  # FFmpeg 7+ (static, from PyPI imageio-ffmpeg) beside the system 6.x — never replaces it
+  [ -x "$VK/ffmpeg7/.venv/bin/python" ] || uv venv -q --python 3.12 "$VK/ffmpeg7/.venv"
+  uv pip install -q --python "$VK/ffmpeg7/.venv/bin/python" "imageio-ffmpeg==$IMAGEIO_FFMPEG"
+  ln -sf "$("$VK/ffmpeg7/.venv/bin/python" -c 'import imageio_ffmpeg as i;print(i.get_ffmpeg_exe())')" "$VK/bin/ffmpeg9"
+  "$VK/bin/ffmpeg9" -hide_banner -version | head -1
+fi
+
+if has whisper; then  # faster-whisper medium (MIT) for Vietnamese auto-subtitles; small comes with vieneu/lemo
+  PY="$HOME/lemo-opuscar/.venv/bin/python"; [ -x "$PY" ] || PY="$HOME/.vieneu-tts/venv/bin/python"
+  hf "$PY" Systran/faster-whisper-medium >/dev/null && echo "✓ whisper medium"
+fi
+
+if has chatterbox; then  # Chatterbox TTS (MIT), CPU torch 2.6, Python 3.11 venv
+  V="$VK/chatterbox/.venv"; [ -x "$V/bin/python" ] || uv venv -q --python 3.11 "$V"
+  uv pip install -q --python "$V/bin/python" --index-url https://download.pytorch.org/whl/cpu "torch==$CB_TORCH" "torchaudio==$CB_TORCH"
+  uv pip install -q --python "$V/bin/python" "chatterbox-tts==$CHATTERBOX" --extra-index-url https://download.pytorch.org/whl/cpu --index-strategy unsafe-best-match
+  uv pip install -q --python "$V/bin/python" "setuptools<81"   # resemble-perth watermarker needs pkg_resources
+  hf "$V/bin/python" ResembleAI/chatterbox ve.safetensors t3_cfg.safetensors s3gen.safetensors tokenizer.json conds.pt >/dev/null
+  echo "✓ chatterbox $CHATTERBOX"
+fi
+
+if has acestep; then  # ACE-Step 1.5 (MIT) CPU build: GPU-only packages filtered out
+  A="$VK/src/ACE-Step-1.5"
+  [ -d "$A/.git" ] || { git clone -q "$ACESTEP_REPO" "$A"; git -C "$A" checkout -q "$ACESTEP_COMMIT"; }
+  V="$VK/acestep-venv"; [ -x "$V/bin/python" ] || uv venv -q --python 3.11 "$V"
+  grep -vE "^(--extra-index-url|torch|torchvision|torchaudio|flash-attn|triton|mlx)" "$A/requirements.txt" > "$VK/src/acestep-cpu-req.txt"
+  uv pip install -q --python "$V/bin/python" --index-url https://download.pytorch.org/whl/cpu "torch==$AS_TORCH" "torchvision==$AS_TORCHVISION" "torchaudio==$AS_TORCH"
+  uv pip install -q --python "$V/bin/python" -r "$VK/src/acestep-cpu-req.txt" --extra-index-url https://download.pytorch.org/whl/cpu --index-strategy unsafe-best-match
+  uv pip install -q --python "$V/bin/python" --no-deps -e "$A"
+  # the whole main bundle (~10 GB) is required by ACE-Step's own model check, even with the LM switched off
+  HF_LOCAL_DIR="$A/checkpoints" hf "$V/bin/python" ACE-Music/Ace-Step1.5 >/dev/null
+  echo "✓ acestep $(git -C "$A" rev-parse --short HEAD)"
+fi
+echo "Done. Activate tools with:  . $KIT/env.sh"

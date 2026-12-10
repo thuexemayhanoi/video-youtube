@@ -1,0 +1,7 @@
+{
+ "model": "medium",
+ "lang": "vi",
+ "asr_text": "Ánh sáng mặt trời gần như màu trắng, vậy tại sao bầu trời lại xanh? Cầu trả lời chỉ mất một phút thôi. Ánh sáng mặt trời thật ra là hỗn hợp của nhiều màu, giống như cầu vồng. Mỗi màu có một bước sóng khác nhau. Khi đi vào khí quyển, ánh sáng va chạm với các phân tử khí rất nhỏ như nitơ và oxy, chúng làm ánh sáng bị bật ra nhiều hướng, gọi là tán xạ. Kéo tán xạ dây lầy, ánh sáng có bước sóng ngắn nhưng màu xanh làm bị tán xạ mạnh hơn nhiều so với màu đỏ. Vì vậy, ánh sáng lan khắp bầu trời và đến mắt ta từ mọi phía. Màu tím còn tán xạ mạnh hơn, nhưng ánh sáng mặt trời chữa ít tím hơn và mắt người cũng nhạy với màu xanh hơn. Người ta thấy trời xanh. Lúc hoàng hôn, ánh sáng phải đi qua lớp khung khí dài hơn, phần lớn màu xanh đã bị tán xạ mất. Còn lại màu cam và đỏ tạo nên bầu trời rực rỡ. Bạc ký kênh để xem tập tiếp theo nhé.",
+ "wer_vs_script": 0.057,
+ "cues": 26
+}

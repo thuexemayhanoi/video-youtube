@@ -1,26 +1,30 @@
 # Production Kit — whiteboard / Lemo / audio (lưu trữ lâu dài)
 
 Container cloud là tạm thời: `~/.claude/skills`, `~/lemo-opuscar`, `/root/video-kit` sẽ mất khi phiên kết thúc.
-Thư mục này + Google Drive là nơi lưu lâu dài. Phiên mới: `bash production-kit/install.sh` (thêm `WITH_LEMO=1` nếu cần Lemo).
+Thư mục này + Google Drive là nơi lưu lâu dài. Phiên mới: `bash production-kit/install.sh && . production-kit/env.sh` — xem `AGENT.md`, `SKILLS.md`, `versions.lock`.
 
 ## Môi trường đã kiểm kê (2026-12-10)
 | Thành phần | Giá trị |
 |---|---|
 | OS / CPU / RAM / GPU | Ubuntu 24.04 · 4 vCPU Xeon 2.1 GHz · 15 GiB · **không GPU** |
 | Python / Node / npm | 3.13.18 / 22.23.5 / 10.9.9 |
-| FFmpeg | 6.1.1 (có libass, loudnorm, ebur128, sidechaincompress). Lemo khuyến nghị 7+ |
+| FFmpeg | hệ thống 6.1.1 (giữ nguyên) + **9.0.2** riêng `$FFMPEG9` (libass, x264, loudnorm, sidechaincompress) |
 | Chromium | Playwright, /opt/pw-browsers |
 
 ## Danh mục công cụ (registry)
 | Công cụ | Trạng thái | Ghi chú |
 |---|---|---|
-| srt-whiteboard-animation | ✅ cài, pin `696a7243` | MIT. venv riêng: opencv, numpy, av, Pillow. Bản gốc không sửa |
-| Lemo-Opuscar | ✅ core, pin `439b98af` | 99 style. Tầng voice/music chưa cài |
-| Local Audio Lab (handoff) | ✅ bản trial | `audio-lab/`. Nhạc/foley procedural tự tạo, ducking, master |
+| srt-whiteboard-animation | ✅ cài, pin `696a7243` | MIT. venv riêng. Bản gốc không sửa |
+| Lemo-Opuscar | ✅ core + voice + music, pin `439b98af` | 99 style giữ nguyên; 1.4 GB nhạc cụ |
+| VieNeu-TTS v3 Turbo | ✅ đã test | Giọng Việt offline, Apache-2.0 |
+| Kokoro ONNX | ✅ đã test | Chỉ tiếng Anh |
+| Chatterbox | ✅ đã test | Giọng nhân vật Anh, chậm trên CPU |
+| ACE-Step 1.5 | ✅ đã test | Nhạc nguyên bản, chạy qua `tools/acestep_cpu.py` |
+| faster-whisper medium | ✅ đã test | `tools/autosub.py` phụ đề tự động |
+| FFmpeg 9.0.2 | ✅ đã test | `$FFMPEG9` |
+| Local Audio Lab + Foley | ✅ | `audio-lab/`, SFX procedural |
+| edge-tts (vi-VN) | ✅ qua proxy | Được chủ sở hữu duyệt dùng thương mại |
 | ytstudio (repo này) | ✅ | Claude API viết kịch bản, GitHub Actions render, Drive qua MCP |
-| edge-tts (vi-VN) | ⚠️ chặn trong container (403) | Chạy được trong GitHub Actions; **quyền thương mại chưa rõ → HOLD** |
-| Kokoro | ⛔ không cài | Chỉ tiếng Anh — handoff cấm ép đọc tiếng Việt |
-| Whisper ASR, Chatterbox, ACE-Step, Remotion | ⛔ chưa cài | Nặng / cần duyệt |
 | Image generator line-art | ❌ thiếu | Hiện vẽ bằng code (`draw_scenes.py`) |
 
 ## Quy trình whiteboard đã kiểm chứng

@@ -1,0 +1,15 @@
+{
+ "load_s": 10.8,
+ "cb01": {
+  "dur": 4.4,
+  "gen_s": 109.7,
+  "rtf": 24.93,
+  "exaggeration": 0.8
+ },
+ "cb02": {
+  "dur": 4.96,
+  "gen_s": 61.7,
+  "rtf": 12.43,
+  "exaggeration": 0.35
+ }
+}
