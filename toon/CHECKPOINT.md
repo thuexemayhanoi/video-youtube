@@ -26,3 +26,4 @@ Rule: an episode is DONE only when final MP4 + thumbnail + SRT + metadata are on
 | AN-02 | cel-anime-80s | DELIVERED v2 (hook+YT thumb) | PASS + hook QA PASS | 13:25 | https://drive.google.com/drive/folders/1l2LvSuBZAt7-Fmi0gSQ6TPE5ECqJwf4h | 2026-12-10 13:20Z |
 | AN-01 | cel-anime-80s | DELIVERED v2 (hook+YT thumb) | PASS + hook QA PASS | 13:24 | https://drive.google.com/drive/folders/19mUXldyVJYUMkHHQ9LBEylWyXR23U0nX | 2026-12-10 13:37Z |
 | MC-03 | midcentury-toon | DELIVERED v2 (hook+YT thumb) | PASS + hook QA PASS | 13:38 | https://drive.google.com/drive/folders/1lfCeDml94YPsjpMohkc8X1Rylenie-QO | 2026-12-10 13:46Z |
+| AN-05 | cel-anime-80s | DELIVERED v2 (hook+YT thumb) | PASS + hook QA PASS | 12:38 | https://drive.google.com/drive/folders/1ThXlSETxGW8aUBhIhU9Wm3xLs5oRVQPp | 2026-12-10 13:55Z |
