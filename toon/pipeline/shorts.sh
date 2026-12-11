@@ -5,6 +5,7 @@
 #   2. pick the moment (shorts.py pick), render it natively in 9:16 (engine vert=1: camera follows the speaker, word-by-word
 #      captions, 3 s hook title from the episode thumbnail text, end card)
 #   3. audio = the episode's final mix for the same span (fades, -14 LUFS), mux, QA, metadata (shorts.py meta)
+# TIMING_TOL (s, default .1): raise only after drift_check.py shows the voice track stays aligned inside the film
 # env: LEMO (Lemo-Opuscar checkout), DELIVER (/root/toon/deliver), SHORTS (/root/toon/shorts), WORKERS (3)
 set -eu
 ID="$1"; HERE=$(cd "$(dirname "$0")" && pwd); TOON=$(dirname "$HERE")
@@ -19,8 +20,8 @@ elif [ -s "$SW/timeline.json" ] && [ -s "$SW/voices/lips.json" ] && [ "${FORCE:-
 else WD="$SW"; log "voices"; $PY "$HERE/voices.py" "$SP" "$WD" >/dev/null; log "timeline"; $PY "$HERE/timeline.py" "$SP" "$WD" >/dev/null; fi
 FIN=$(ffprobe -v error -show_entries format=duration -of csv=p=0 "$D/final.mp4")
 python3 - "$WD/timeline.json" "$D/hook.json" "$FIN" <<'EOF'
-import json,sys; T=json.load(open(sys.argv[1])); H=json.load(open(sys.argv[2])); d=T['dur']+H.get('audio_s',H['hook_s'])-float(sys.argv[3])
-print(f"timing check: timeline+hook - final = {d:+.3f} s"); sys.exit(0 if abs(d) < .1 else 7)
+import json,sys,os; T=json.load(open(sys.argv[1])); H=json.load(open(sys.argv[2])); d=T['dur']+H.get('audio_s',H['hook_s'])-float(sys.argv[3])
+print(f"timing check: timeline+hook - final = {d:+.3f} s"); sys.exit(0 if abs(d) < float(os.environ.get('TIMING_TOL', '.1')) else 7)
 EOF
 STYLE=$(python3 -c "import json,sys;print(json.load(open(sys.argv[1]))['style'])" "$WD/timeline.json")
 for f in "$TOON/engine/scifi"/*; do ln -sfn "$f" "$SW/page/$(basename "$f")"; done
