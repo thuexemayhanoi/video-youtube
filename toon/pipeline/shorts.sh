@@ -5,6 +5,7 @@
 #   2. pick the moment (shorts.py pick), render it natively in 9:16 (engine vert=1: camera follows the speaker, word-by-word
 #      captions, 3 s hook title from the episode thumbnail text, end card)
 #   3. audio = the episode's final mix for the same span (fades, -14 LUFS), mux, QA, metadata (shorts.py meta)
+# PICK_UNTIL (timeline s): keep the Short before a local voice/mix offset step found by drift_check.py
 # TIMING_TOL (s, default .1): raise only after drift_check.py shows the voice track stays aligned inside the film
 # env: LEMO (Lemo-Opuscar checkout), DELIVER (/root/toon/deliver), SHORTS (/root/toon/shorts), WORKERS (3)
 set -eu
@@ -26,7 +27,7 @@ EOF
 STYLE=$(python3 -c "import json,sys;print(json.load(open(sys.argv[1]))['style'])" "$WD/timeline.json")
 for f in "$TOON/engine/scifi"/*; do ln -sfn "$f" "$SW/page/$(basename "$f")"; done
 ln -sfn "$WD/timeline.json" "$SW/page/timeline.json"; ln -sfn "$WD/voices/lips.json" "$SW/page/lips.json"
-python3 "$HERE/shorts.py" pick "$WD/timeline.json" "$D/hook.json" > "$OUT/pick.json"
+python3 "$HERE/shorts.py" pick "$WD/timeline.json" "$D/hook.json" ${PICK_UNTIL:+--until "$PICK_UNTIL"} > "$OUT/pick.json"
 eval "$(python3 - "$OUT/pick.json" "$D/hook.json" <<'EOF'
 import json,sys,urllib.parse as U; P=json.load(open(sys.argv[1])); H=json.load(open(sys.argv[2]))
 q=U.urlencode({'vert':1,'from':P['from'],'len':P['len'],'hook':H.get('text',''),'cta':'FULL EPISODE|ON THE CHANNEL'},quote_via=U.quote)

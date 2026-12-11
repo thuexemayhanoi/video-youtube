@@ -15,7 +15,7 @@ import json, sys, re, os
 STRONG = {'panic', 'surprised', 'angry', 'happy', 'confused', 'smug'}
 
 
-def pick(tl_path, hook_path, lo=40.0, hi=55.0):
+def pick(tl_path, hook_path, lo=40.0, hi=55.0, until=None):
     T = json.load(open(tl_path)); H = json.load(open(hook_path)) if hook_path and os.path.exists(hook_path) else {}
     L, shots, scenes = T['lines'], T['shots'], T['scenes']
     hook_t = H.get('frame_t', -1) - H.get('hook_s', 2.5) if H.get('frame_t') else -1
@@ -33,6 +33,7 @@ def pick(tl_path, hook_path, lo=40.0, hi=55.0):
             d = end - start
             if d < lo: continue
             if d > hi: break
+            if until is not None and end > until: break   # timeline only matches the delivered mix up to here (drift_check.py)
             if any(not (end <= x0 or start >= x1) for x0, x1 in bad): continue
             w = L[i:j + 1]
             sp = {l['who'] for l in w}
@@ -91,7 +92,8 @@ if __name__ == '__main__':
     a = sys.argv[1:]
     if a and a[0] == 'pick':
         lo = float(a[a.index('--min') + 1]) if '--min' in a else 40.0; hi = float(a[a.index('--max') + 1]) if '--max' in a else 55.0
-        print(json.dumps(pick(a[1], a[2], lo, hi), ensure_ascii=False))
+        until = float(a[a.index('--until') + 1]) if '--until' in a else None
+        print(json.dumps(pick(a[1], a[2], lo, hi, until), ensure_ascii=False))
     elif a and a[0] == 'meta':
         meta(*a[1:5])
     else:
