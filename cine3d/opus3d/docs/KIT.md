@@ -58,7 +58,8 @@ chua.hold(bowlGroup, 'L', { p: [0, -.05, .035], r: [Math.PI / 2, 0, 0] });      
 const set = makeSet(S, { railGap: true });   // set.handBowl, set.chopsticks, set.jar, set.label (key), set.lanterns, set.smoke(t, cam), set.grains
 ```
 - Khớp thêm: `footL/R` (bước chân dưới gấu: `stepL/R = [tiến, nhấc, gập]`), `skirt` (vạt áo), `ikL/R` + `poleL/R`, `curlL/R`, `thumbL/R`.
-- Thêm vai: một mục trong `ROLES` (màu da, áo, hoa văn `robePattern`, đai, mũ `osa|xungthien`, bổ tử `crane|dragon`, ria/râu, `heavy`).
+- Vai có sẵn (`ROLES`, v2.1): `quynh`, `chua`, `vuaLe` (mũ bình thiên, áo vàng rồng), `quanVan` (quan văn ô sa, hạc), `coDiem` (nữ, khăn vấn, `female: true`), `linh` (nón dấu), `dan` (khăn, áo nâu). Model sheet: `films/_modelsheet ?view=cast|castfaces`.
+- Thêm vai: một mục trong `ROLES` (màu da, áo, hoa văn `robePattern`, đai `màu|'sash'|null`, mũ `osa|xungthien|binhthien|nondau|khan|khanvan|none`, bổ tử `crane|dragon|none`, ria/râu, `heavy`, `female`, `lip`).
 - Tương thích 5 preset: `texMat` theo shading (toon/flat/clay/pbr), đầu low-poly cắt mặt, clay nắn nhẹ.
 
 ### Look điện ảnh (`engine/looks.js`, `engine/postx.js`)

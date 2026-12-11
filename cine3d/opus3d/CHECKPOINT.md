@@ -12,7 +12,9 @@
 | Phim thử 30 s × 5 preset (`films/tq30`, không commit) | ✅ QA PASS | Drive "Cine3D Opus3D v2 – test 5 phong cách 3D (Trạng Quỳnh 30s)" |
 | Báo cáo v2 | ✅ | `docs/REPORT.md` (phần v2) |
 
-Việc tiếp theo v2: (1) chọn phong cách cho phim Trạng Quỳnh dài (chủ dự án); (2) tạc đầu/tay bằng Blender → GLB; (3) thêm vai (vua Lê, quan, lính, cô Điểm, dân) vào `ROLES`; (4) bối cảnh phủ chúa, chợ, đình, bến sông; (5) chạy thử GitHub Actions.
+| v2.1: 5 vai mới `vuaLe`, `quanVan`, `coDiem` (nữ), `linh`, `dan` + 5 kiểu mũ (bình thiên, nón dấu, khăn, khăn vấn, không mũ) | ✅ | `_modelsheet ?view=cast` |
+
+Việc tiếp theo v2: (1) chọn phong cách cho phim Trạng Quỳnh dài — **BLOCKED_OWNER_DECISION**; (2) tạc đầu/tay bằng Blender → GLB; (3) ~~thêm vai~~ xong v2.1; (4) bối cảnh phủ chúa, chợ, đình, bến sông; (5) chạy thử GitHub Actions.
 Nguồn phim (không commit vì repo công khai): `films/trang-quynh`, `films/tq30` — bản .zip trên Drive.
 
 ---

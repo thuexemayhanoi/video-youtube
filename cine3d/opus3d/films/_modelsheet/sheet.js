@@ -21,6 +21,11 @@ if (view === 'human' || view === 'poses' || view === 'faces') {
   if (view === 'poses') { const P = [MO.sweep(1), MO.plead(1), MO.add(MO.idle(1), MO.lookUp(1), 1), MO.walk(.2, 1), MO.cheer(.3), MO.ride(0)];
     people.forEach((h, i) => { h.pose(P[i]); h.face(i === 4 ? FACES.joy : i === 1 ? FACES.worried : FACES.neutral); if (i === 5) h.root.position.y = .55; }); C = { pos: [0, 1.3, 9.5], target: [0, .8, 0], fov: 32, aper: 0 }; }
 }
+if (view === 'cast' || view === 'castfaces') {   // dàn vai người lớn (ROLES) đứng thành hàng; castfaces = cận mặt
+  const roles = ['vuaLe', 'chua', 'quanVan', 'quynh', 'coDiem', 'linh', 'dan'], fc = view === 'castfaces';
+  roles.forEach((r, i) => { const h = makeAdult(S, { role: r }); h.root.position.x = (i - 3) * (fc ? .36 : .78); h.pose(AP.stand(i)); h.face(ADULT_FACES[['neutral', 'impatient', 'neutral', 'sly', 'humble', 'neutral', 'humble'][i]]); scene.add(h.root); });
+  C = fc ? { pos: [0, 1.55, 3.1], target: [0, 1.5, 0], fov: 30, aper: 0 } : { pos: [0, 1.1, 7.2], target: [0, .95, 0], fov: 34, aper: 0 };
+}
 if (view === 'adult' || view === 'adultfaces') {   // nhân vật người lớn (kit/adult.js): Quỳnh đứng (3 góc) + chúa ngồi; adultfaces = cận 4 biểu cảm
   const F = ['neutral', 'sly', 'stunned', 'impatient'];
   if (view === 'adult') { [0, -.7, 3.14].forEach((ry, i) => { const h = makeAdult(S, { role: 'quynh' }); h.root.position.x = -1.6 + i * .9; h.root.rotation.y = ry; h.pose(AP.stand(1)); h.face(ADULT_FACES.neutral); scene.add(h.root); });

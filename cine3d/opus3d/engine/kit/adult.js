@@ -116,12 +116,23 @@ export const ROLES = {
            buzi: 'crane', mustache: 'thin', beard: 'tuft', age: 0, shoe: '#151210', height: 1 },
   chua:  { skin: '#cf9d76', hair: '#15100d', robe: '#7c1d16', robePattern: 'cloudsGold', patternGold: '#c9973a', inner: '#efe5cf', belt: '#c9a24a', beltPlaque: '#3f8a6a', hat: 'xungthien', hatCol: '#121010',
            buzi: 'dragon', mustache: 'full', beard: 'long', age: .35, shoe: '#151210', height: 1.02, heavy: 1.08 },
+  // vai bổ sung (v2.1) — dùng chung khung xương, đổi trang phục/mũ/tỉ lệ
+  vuaLe:  { skin: '#dcaa82', hair: '#14100c', robe: '#c9962a', robePattern: 'cloudsGold', patternGold: '#7a1a12', inner: '#f2e8d2', belt: '#d8b04a', beltPlaque: '#2f7a5a', hat: 'binhthien', hatCol: '#141110',
+           buzi: 'dragon', mustache: 'thin', beard: null, age: 0, shoe: '#2a1a10', height: 1.0 },
+  quanVan: { skin: '#d2a07a', hair: '#15100d', robe: '#5a2a5a', robePattern: null, inner: '#ece2cc', belt: '#3a2a1a', beltPlaque: '#d8d0b8', hat: 'osa', hatCol: '#121010',
+           buzi: 'crane', mustache: 'full', beard: 'long', age: .45, shoe: '#151210', height: .99, heavy: 1.04 },
+  linh:   { skin: '#c9925f', hair: '#16110e', robe: '#7a2a1c', robePattern: null, inner: '#d8c8a8', belt: 'sash', sashCol: '#2a2622', hat: 'nondau', hatCol: '#d8b880',
+           buzi: 'none', mustache: 'thin', beard: null, age: 0, shoe: '#2a2018', height: 1.0 },
+  dan:    { skin: '#c48c62', hair: '#16110e', robe: '#6a5038', robePattern: null, inner: '#cbb89a', belt: 'sash', sashCol: '#3a2c20', hat: 'khan', hatCol: '#2a2420',
+           buzi: 'none', mustache: null, beard: null, age: .2, shoe: '#3a2a1c', height: .97 },
+  coDiem: { skin: '#e8b994', hair: '#100c0a', robe: '#a86a5a', robePattern: null, inner: '#efe2c8', belt: 'sash', sashCol: '#3f6a4a', hat: 'khanvan', hatCol: '#1a1412',
+           buzi: 'none', mustache: null, beard: null, age: 0, shoe: '#2a1a12', height: .93, female: true, lip: '#c0645a' },
 };
 
 export function makeAdult(S, spec = {}) {
   const { mk, group, M, G } = S; const THREE_ = THREE;
   const R = { ...ROLES[spec.role || 'quynh'], ...(spec.colors || {}) };
-  const seated = !!spec.seated, hv = R.heavy ?? 1;
+  const seated = !!spec.seated, fem = !!R.female, hv = (R.heavy ?? 1) * (fem ? .86 : 1);
   const root = group({ name: spec.name || 'adult' }); root.scale.setScalar(R.height ?? 1);
   const skin = M('skin', R.skin), hairM = M('hair', R.hair);
   const robeTex = R.robePattern ? canvasTex(512, 512, PATTERNS[R.robePattern](R.robe, R.patternGold), [3, 2]) : canvasTex(256, 256, PATTERNS.plainWeave(R.robe), [4, 3]);
@@ -157,18 +168,25 @@ export function makeAdult(S, spec = {}) {
   mk(G.cyl(.068, .09, .08, 28, { open: true }), robe, { p: [0, .27, .004], parent: J.chest });   // cổ tròn viên lĩnh (đứng)
   mk(G.torus(.068, .01, 10, 32), inner, { p: [0, .31, .004], r: [Math.PI / 2, 0, 0], parent: J.chest, outline: false });
   // bổ tử
-  const bz = R.buzi === 'dragon' ? canvasTex(256, 256, roundDragon()) : canvasTex(256, 256, buziCrane());
-  const bzM = texMat(S, bz, { rough: .7, sheen: .3 });
-  mk(new THREE.PlaneGeometry(.2 * hv, .2 * hv), bzM, { p: [0, .06, .146 * hv], r: [-.04, 0, 0], parent: J.chest, outline: false, cast: false });
+  if (R.buzi && R.buzi !== 'none') {
+    const bz = R.buzi === 'dragon' ? canvasTex(256, 256, roundDragon()) : canvasTex(256, 256, buziCrane());
+    const bzM = texMat(S, bz, { rough: .7, sheen: .3 });
+    mk(new THREE.PlaneGeometry(.2 * hv, .2 * hv), bzM, { p: [0, .06, .146 * hv], r: [-.04, 0, 0], parent: J.chest, outline: false, cast: false });
+  }
   // đai (vòng đai lỏng, trễ xuống phía trước)
-  const belt = group({ p: [0, .0, .0], r: [.16, 0, 0], parent: J.spine });
+  const belt = group({ p: [0, .0, .0], r: [R.belt === 'sash' ? 0 : .16, 0, 0], parent: J.spine });
+  if (R.belt === 'sash') {   // thắt lưng vải buộc ngang eo, mối thắt rủ trước
+    mk(G.torus(.168 * hv, .022, 8, 40), M('cloth', R.sashCol || '#3a2c20'), { s: [1, .76, 1], r: [Math.PI / 2, 0, 0], parent: belt });
+    for (const sx of [-1, 1]) mk(G.box(.03, .2, .008, { round: .3 }), M('cloth', R.sashCol || '#3a2c20'), { p: [sx * .025, -.1, .13 * hv], r: [.08, 0, sx * .08], parent: belt, outline: false });
+  } else if (R.belt) {
   mk(G.torus(.205 * hv, .016, 8, 40), M('cloth', R.belt), { s: [1, .84, 1], r: [Math.PI / 2, 0, 0], parent: belt });
   for (let i = 0; i < 7; i++) { const a = (i / 6 - .5) * 2.1; mk(G.box(.045, .035, .012, { round: .2 }), M('ceramic', R.beltPlaque), { p: [Math.sin(a) * .205 * hv, 0, Math.cos(a) * .205 * hv * .84], r: [0, a, 0], parent: belt, outline: false }); }
+  }
   // —— cổ, đầu ——
   J.neck = group({ p: [0, .235, -.01], parent: J.chest });
   mk(G.cyl(.054, .06, .1, 16), skin, { p: [0, .035, 0], parent: J.neck });
   J.head = group({ p: [0, .07, .012], parent: J.neck });
-  const ho = { w: .078, h: .116, d: .099, jaw: R.age > .2 ? .26 : .3 };
+  const ho = fem ? { w: .072, h: .109, d: .094, jaw: .36 } : { w: .078, h: .116, d: .099, jaw: R.age > .2 ? .26 : .3 };
   const H = group({ p: [0, .1, .008], parent: J.head });
   mk(makeHeadGeo(ho, S.P.shading), skin, { parent: H });
   // tai
@@ -202,7 +220,7 @@ export function makeAdult(S, spec = {}) {
   // miệng: môi trên/dưới chia hai nửa (khóe nâng/hạ), khoang miệng tối, hàm dưới hạ khi nói
   const ms = surf(ho, 0, -.47);
   const mouth = group({ p: [0, ms[1], ms[2] - .004], parent: H });
-  const lipM = M('skin', spec.lip || '#a8604e');
+  const lipM = M('skin', spec.lip || R.lip || '#a8604e');
   const hole = mk(G.sphere(.012, 16, 10), M('beak', '#2a0c0a'), { s: [1.5, .2, .5], p: [0, -.001, -.003], parent: mouth, outline: false, cast: false });
   const half = (y, r) => { const L = []; for (const sx of [-1, 1]) { const pv = group({ p: [0, y, 0], parent: mouth }); mk(G.capsule(r, .013), lipM, { p: [sx * .0078, 0, 0], r: [0, 0, Math.PI / 2], s: [1, 1, .7], parent: pv, cast: false, outline: false }); L.push({ g: pv, sx }); } return L; };
   F.upper = half(.0028, .0026); F.lower = half(-.0032, .0034);
@@ -220,13 +238,38 @@ export function makeAdult(S, spec = {}) {
   // —— mũ ——
   const hatM = M('ceramic', R.hatCol), gold = M('gold', '#c9a24a');
   const hat = group({ p: [0, .056, -.006], r: [.04, 0, 0], parent: H });
-  mk(G.lathe([[0, -.012], [.091, -.012], [.094, 0], [.092, .045], [.08, .078], [.05, .093], [0, .095]], 32), hatM, { p: [0, 0, -.006], s: [1, 1, 1.17], parent: hat });
-  mk(G.sphere(.062, 24, 14), hatM, { p: [0, .085, -.05], s: [1.05, .95, .78], parent: hat });   // bướu sau
+  const cap = ['osa', 'xungthien', 'binhthien'].includes(R.hat);
+  if (cap) {
+    mk(G.lathe([[0, -.012], [.091, -.012], [.094, 0], [.092, .045], [.08, .078], [.05, .093], [0, .095]], 32), hatM, { p: [0, 0, -.006], s: [1, 1, 1.17], parent: hat });
+    mk(G.sphere(.062, 24, 14), hatM, { p: [0, .085, -.05], s: [1.05, .95, .78], parent: hat });   // bướu sau
+  } else {   // không mũ cứng: vòm tóc phủ đỉnh đầu + búi sau gáy (khăn, nón, khăn vấn)
+    mk(G.sphere(1, 36, 16, { thetaLength: Math.PI * .37, uv: true }), hairM, { p: [0, -.05, -.008], s: [ho.w * 1.1, ho.h * 1.06, ho.d * 1.12], r: [-.12, 0, 0], parent: hat });
+    mk(G.sphere(.04, 16, 12), hairM, { p: [0, -.01, -.105], s: [1, .9, .9], parent: hat });
+  }
+  if (R.hat === 'binhthien') {     // mũ bình thiên: tấm phẳng trên đỉnh, chuỗi ngọc rủ trước sau
+    const top = group({ p: [0, .13, -.02], r: [-.06, 0, 0], parent: hat });
+    mk(G.box(.17, .012, .3, { round: .2 }), hatM, { parent: top });
+    mk(G.box(.172, .004, .302, { round: .2 }), gold, { p: [0, .007, 0], parent: top, outline: false });
+    for (const sz of [-1, 1]) for (let i = 0; i < 9; i++) { const x = (i - 4) * .019;
+      for (let k = 0; k < 6; k++) mk(G.sphere(.0042, 8, 6), M('ceramic', k % 2 ? '#c43a2a' : '#e8e0c8'), { p: [x, -.014 - k * .011, sz * .148], parent: top, outline: false, cast: false }); }
+    mk(G.torus(.094, .007, 8, 36), gold, { p: [0, -.004, -.006], r: [Math.PI / 2, 0, 0], s: [1, 1.12, 1], parent: hat, outline: false });
+    mk(G.cyl(.004, .004, .3, 8), gold, { p: [0, .06, -.006], r: [0, 0, Math.PI / 2], parent: hat, outline: false });   // trâm ngang
+  }
+  if (R.hat === 'nondau') {        // nón dấu lính: nón chóp thấp, núm đỏ
+    const n = group({ p: [0, .055, -.01], parent: hat });
+    mk(G.cone(.2, .11, 32, { open: true }), M('thatch', R.hatCol, { rep: .6, nor: .5 }), { p: [0, .02, 0], parent: n });
+    mk(G.sphere(.014, 10, 8), M('ceramic', '#b2231a'), { p: [0, .085, 0], parent: n, outline: false });
+    mk(G.torus(.2, .005, 4, 40), M('wood', '#8a6a3a', { noTex: true }), { p: [0, -.035, 0], r: [Math.PI / 2, 0, 0], parent: n, outline: false });
+  }
+  if (R.hat === 'khan') mk(G.torus(.083, .016, 10, 32), M('cloth', R.hatCol), { p: [0, -.004, -.012], r: [Math.PI / 2 + .12, 0, 0], s: [1.02, 1.22, 1], parent: hat });
+  if (R.hat === 'khanvan') {       // khăn vấn (mấn) quấn tròn quanh đầu
+    for (let k = 0; k < 3; k++) mk(G.torus(.08 + k * .006, .018, 10, 36), M('cloth', R.hatCol), { p: [0, -.006 + k * .02, -.014 - k * .006], r: [Math.PI / 2 + .12, 0, 0], s: [1.02, 1.2, 1], parent: hat });
+  }
   if (R.hat === 'osa') {
     for (const sx of [-1, 1]) { const w = group({ p: [sx * .06, .1, -.095], parent: hat });
       mk(G.cyl(.004, .004, .08, 8), hatM, { r: [0, 0, Math.PI / 2], p: [sx * .04, 0, 0], parent: w });
       mk(G.cyl(.03, .03, .003, 28), hatM, { p: [sx * .1, .006, 0], r: [Math.PI / 2, 0, .12 * sx], s: [2.1, 1, 1], parent: w }); }
-  } else {
+  } else if (R.hat === 'xungthien') {
     mk(G.torus(.094, .007, 8, 36), gold, { p: [0, -.004, -.006], r: [Math.PI / 2, 0, 0], s: [1, 1.12, 1], parent: hat, outline: false });
     mk(G.sphere(.012, 12, 8), M('ceramic', '#b2231a'), { p: [0, .03, .104], parent: hat, outline: false });
     mk(G.cyl(.006, .012, .03, 12), gold, { p: [0, .158, -.05], parent: hat, outline: false });
