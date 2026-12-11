@@ -6,6 +6,7 @@ import { LOOKS, setupRenderer, lightRig } from './looks.js';
 import { buildSet } from './sets.js';
 import { makeCharacter, pose, EXPR, exprMix } from './rig.js';
 import { makePost } from './post.js';
+import { makePostX } from './postx.js';
 import { shotAt, evalShot, applyCam } from './cams.js';
 import { keys, clamp, noise1, ease } from './util.js';
 
@@ -15,6 +16,26 @@ const FILM = Q.get('film') || 'films/stylized/film.json';
 const base = FILM.replace(/[^/]*$/, '');
 const TAU = Math.PI * 2, D2R = Math.PI / 180;
 const angLerp = (a, b, u) => { let d = ((b - a) % TAU + TAU * 1.5) % TAU - TAU / 2; return a + d * u; };
+
+const V = (x, y, z) => [x, y, z];
+// Cinematic looks ported from cine3d/opus3d/engine/looks.js (OPUSCAR 98 #45 #60 #21 #80 + Lemo ink-wash), tuned for outdoor sets.
+const CINE = {
+  rembrandt: { tone: 'ACES', exposure: 1.0, env: .015, sky: '#2a160a', fog: ['#2a160a', 10, 34],
+    light: { sun: 0xffb060, sunI: 2.4, sunDir: V(7, 4, 2), fill: .12, sky: 0x3a2414, ground: 0x120a05, rim: 0xffb060, rimI: .5 },
+    post: { stylize: 'oil', oilR: 5, oilStep: 1.9, dof: 1, taps: 28, bloom: [.18, .45, 1.1], grade: { sat: .84, contrast: .26, warm: .55, vignette: .72, lift: [.006, .003, 0], tint: [1.02, .98, .9] } } },
+  gongbi: { tone: 'none', exposure: 1.0, env: 0, shadows: false, sky: '#d9c49a', fog: ['#d8c49a', 9, 30], step: 0,
+    light: { sun: 0xffffff, sunI: .55, sunDir: V(3, 10, 6), fill: 1.55, sky: 0xfff6e6, ground: 0xd8c8a8, rim: 0xffffff, rimI: 0 },
+    post: { stylize: 'silk', dof: .15, taps: 16, bloom: [0, 0, 1], grade: { sat: .9, contrast: .02, warm: .12, vignette: 0, lift: [.02, .015, .005] } } },
+  hamlet: { tone: 'ACES', exposure: 1.05, env: .35, sky: '#f0f0ec', fog: ['#b4b5b1', 4, 22],
+    light: { sun: 0xf2f4f6, sunI: 2.1, sunDir: V(10, 5.5, 1.5), fill: .7, sky: 0xd8dce0, ground: 0x4a4844, rim: 0xffffff, rimI: .9 },
+    post: { stylize: 'bwkey', dof: .35, taps: 20, bloom: [.32, .5, .85], grade: { sat: 1, contrast: .32, warm: 0, vignette: .45, lift: [0, 0, 0] } } },
+  deakins: { tone: 'Neutral', exposure: 1.0, env: .18, sky: '#e0aa6a', fog: ['#8a6a50', 6, 40],
+    light: { sun: 0xffa860, sunI: 5.2, sunDir: V(10, .45, 3.2), fill: .32, sky: 0x8a98a8, ground: 0x3a2a20, rim: 0xffb070, rimI: .6 },
+    post: { stylize: 'none', dof: 1, taps: 28, bloom: [.22, .5, .95], grade: { sat: .74, contrast: .16, warm: .32, vignette: .38, lift: [.006, .004, 0] } } },
+  inkwash: { tone: 'none', exposure: 1.0, env: 0, shadows: false, sky: '#ffffff', fog: ['#ffffff', 7, 22], step: 12,
+    light: { sun: 0xffffff, sunI: .9, sunDir: V(4, 9, 7), fill: 1.25, sky: 0xffffff, ground: 0xc8c8c8, rim: 0xffffff, rimI: 0 },
+    post: { stylize: 'ink', dof: 0, taps: 8, bloom: [0, 0, 1], mist: [3.2, 12], grade: { sat: 1, contrast: .05, warm: 0, vignette: 0, lift: [0, 0, 0] } } },
+};
 
 async function main() {
   const F = await (await fetch(FILM)).json();
@@ -34,7 +55,16 @@ async function main() {
   const set = await buildSet(F.set, look, F.setOptions || {}); scene.add(set.group);
   if (set.fog) scene.fog = new THREE.Fog(set.fog.color, set.fog.near, set.fog.far);
   if (set.bg) scene.background = new THREE.Color(set.bg);
-  const rig = lightRig(scene, look, { ...set.light, ...(F.light || {}) });
+  const CL = F.cine ? CINE[F.cine] : null;   // optional OPUSCAR cinematic look (stylize pass from postx.js) on top of the base look
+  if (CL && CL.step) look.fps = CL.step;
+  const rig = lightRig(scene, look, { ...set.light, ...(CL ? CL.light : {}), ...(F.light || {}) });
+  if (CL) {
+    renderer.toneMapping = { ACES: THREE.ACESFilmicToneMapping, Neutral: THREE.NeutralToneMapping, none: THREE.NoToneMapping }[CL.tone];
+    renderer.toneMappingExposure = CL.exposure; scene.environmentIntensity = CL.env;
+    if (CL.shadows === false) renderer.shadowMap.enabled = false;
+    if (CL.sky) scene.background = new THREE.Color(CL.sky);
+    if (CL.fog) scene.fog = new THREE.Fog(CL.fog[0], CL.fog[1], CL.fog[2]);
+  }
   const fx = { ...(F.fx || {}), _rig: rig, _scene: scene };
 
   // ---- cast: rigs + per-frame blocking table (position, heading, distance walked, speed)
@@ -69,11 +99,14 @@ async function main() {
 
   const { comp, sp, grade } = makePost(renderer, scene, camera, W, H, look);
   const gu = grade.uniforms, G0 = look.post.grade;
+  const PX = CL ? makePostX(renderer, scene, camera, W, H, CL.post) : null;
+  if (PX) for (const id of (F.cineKey || [])) chars[id] && chars[id].traverse(o => o.layers.enable(2));
   const titleEl = document.getElementById('title');
 
   function render(t) {
     const T = look.fps ? Math.floor(t * look.fps + 1e-6) / look.fps : t, frame = Math.round(t * fps);
     set.update && set.update(T, fx);
+    if (CL && CL.fog && scene.fog) scene.fog.color.set(CL.fog[0]);
     for (const [id, ch] of Object.entries(chars)) {
       const B = (F.blocking || {})[id] || {}, st = charState(id, T);
       const hidden = (B.hide || []).some(([a, b]) => T >= a && T < b); ch.visible = !hidden; if (hidden) continue;
@@ -102,7 +135,8 @@ async function main() {
     gu.fade.value = k.fade ? clamp(keys(k.fade, t)) : 0; gu.speed.value = k.speed ? clamp(keys(k.speed, t)) : (shot.speed || 0);
     gu.flash.value = k.flash ? clamp(keys(k.flash, t)) : 0; gu.seed.value = frame % 97;
     gu.letterbox.value = k.letterbox ? keys(k.letterbox, t) : G0.letterbox; gu.warm.value = k.warm ? keys(k.warm, t) : G0.warm;
-    comp.render();
+    if (PX) { PX.st.focus = sp.focus; PX.st.aper = sp.aper * .25; PX.st.maxCoc = look.post.dof.max; PX.grade.fade.value = 1 - gu.fade.value; PX.render(T); }
+    else comp.render();
     // title cards (DOM overlay, captured by the screenshot)
     const tc = (F.titles || []).find(x => t >= x.t0 && t < x.t1);
     if (tc) { const o = Math.min(clamp((t - tc.t0) / .6), clamp((tc.t1 - t) / .6)); titleEl.style.opacity = o; titleEl.className = 'title ' + (tc.pos || 'center');
