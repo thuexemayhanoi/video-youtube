@@ -1,9 +1,9 @@
-"""Cine3D · Blender/Cycles CPU film runner (upgrade path: MPFB2 actors + Poly Haven sets + Rhubarb lip sync).
+"""Cine3D · Blender/Cycles CPU film runner (upgrade path: MPFB2 actors + Poly Haven sets + lipsync.py/Rhubarb lip sync).
 
 usage: python render_film.py <film.json> [--stills t,t,..] [--from s --to s] [--out DIR] [--q draft|final]
 The film folder (script, voice, lips, film.json) stays private and is never committed.
 film.json keys: fps, duration, set{name,args}, actor{blend,prefix,base_pose,hip}, acting[{t,pose}], face[{t,keys}],
-lines[{t,lips}], blink{seed,every}, breath, shots[{t0,t1,from,to,from2,to2,lens,fstop,focus}], render{...}.
+lines[{t,face|lips,gain}], blink{seed,every}, breath, shots[{t0,t1,from,to,from2,to2,lens,fstop,focus}], render{...}.
 """
 import bpy, importlib, json, math, os, random, sys, time
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE); sys.path.insert(0, os.path.join(HERE, "sets"))
@@ -76,7 +76,30 @@ while t < F["duration"] - 0.3:
         key_shape(name, t2f(t - 0.06), 0.0); key_shape(name, t2f(t + 0.04), 1.0); key_shape(name, t2f(t + 0.16), 0.0)
     t += rnd.uniform(*F.get("blink", {}).get("every", [2.4, 4.6]))
 lip_names = sorted({k for m in L.RHUBARB_MAP.values() for k in m})
+
+def base_value(o, name, f):
+    """Value of a shape key already animated by the acting layer (0 if not animated)."""
+    for fc in L.fcurves(o.data.shape_keys):
+        if fc.data_path == f'key_blocks["{name}"].value': return fc.evaluate(f)
+    return 0.0
+
+def face_curves(ln):
+    """studioigor lipsync.py output (face-curves/1, 60 fps ARKit): mouth + jaw only, added over the acting layer."""
+    D = json.load(open(os.path.join(FD, ln["face"]))); g = ln.get("gain", 1.0)
+    names = [k for k in D["curves"] if k.startswith(("jaw", "mouth"))]
+    t0 = ln["t"] - D["lead_in"]; n = len(D["curves"][names[0]])
+    f0, f1 = int(t2f(t0)), int(t2f(t0 + n / D["fps"])) + 1
+    for o in face_meshes:
+        kb = o.data.shape_keys.key_blocks
+        base = {k: [base_value(o, k, f) for f in range(f0, f1 + 1)] for k in names if k in kb}
+        for k, b in base.items():
+            c = D["curves"][k]
+            for j, f in enumerate(range(f0, f1 + 1)):
+                i = min(n - 1, max(0, round(((f - 1) / fps - t0) * D["fps"])))
+                kb[k].value = min(1.0, b[j] + g * c[i]); kb[k].keyframe_insert("value", frame=f)
+
 for ln in F.get("lines", []):
+    if "face" in ln: face_curves(ln); continue
     cues = json.load(open(os.path.join(FD, ln["lips"])))["mouthCues"]
     curves = L.lipsync_curves(cues, ln["t"], fps, gain=ln.get("gain", 0.85))
     s0, s1 = ln["t"] - 0.1, ln["t"] + cues[-1]["end"] + 0.1
@@ -101,6 +124,7 @@ for i, s in enumerate(F["shots"]):
     s = dict(s); f0_, f1_ = t2f(s["t0"]), t2f(s["t1"])
     for k in ("from", "from2"):
         if k in s and isinstance(s[k], dict): s[k] = pt(s[k], f0_ if k == "from" else f1_)
+    if "to2" not in s and isinstance(s["to"], dict) and "from2" in s: s["to2"] = s["to"]   # keep tracking a bone
     s["to"] = pt(s["to"], f0_)
     if "to2" in s: s["to2"] = pt(s["to2"], f1_)
     cam = L.camera(f"shot{i+1}", s["from"], s["to"], lens=s.get("lens", 35),

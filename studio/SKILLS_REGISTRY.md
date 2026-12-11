@@ -1,6 +1,6 @@
 # Studio skills & tools registry
 
-Last verified: 2026-12-10. Single source for "what is installed, why, and is it allowed". Every row was
+Last verified: 2026-12-11 (round 2 below). Single source for "what is installed, why, and is it allowed". Every row was
 cloned at the pinned commit into an isolated scratch dir, read (README / SKILL.md / LICENSE / install code)
 and scanned for code, network calls, install hooks and paid-API dependencies before any decision.
 
@@ -28,6 +28,45 @@ installed (duplicate, paid-first or off-target) · **BLOCKED** cannot be used ·
 | `studio/qa/film_qa.py` | one-pass QA: probe, loudness/TP/LRA, black/freeze/silence, contact sheet → JSON + MD, exit 0/2/1 | RH-07 (12:02): 206 s under full load, flagged a 0.7 s dark title card (now WARN, eyeball) | PASS |
 | `studio/tools/director_lint.py` | continuity bible + director rules (coverage, shot length, jump cut, 180° axis incl. travel line, speaker in frame, VO overlap, voice consistency, cross-film character drift) | 5 Cine3D films < 1 s each; all flags confirmed on rendered stills | PASS |
 | `studio/samples/manim/sky_blue.py` | science explainer sample | see benchmarks | PASS |
+
+## Round 2 (2026-12-11): CPU 3D upgrade tools + 16 skill repos
+
+Vendored files are **not installed as skills** (no always-loaded descriptions, 0 tokens until used). Each one is loaded
+for a single step through `studio/CATALOG.md`; licences and upstream commits are in `studio/vendor/SOURCES.md`.
+
+### 3D upgrade tools (installed outside the repo by `cine3d/blender/install_upgrade.sh`)
+| Tool | Source @ pin | Licence | Test | Status |
+|---|---|---|---|---|
+| Blender as Python module | pypi bpy 5.3.1 | GPL (tool) | headless Cycles CPU; 1080p 8 spp + OIDN FAST ≈ 19–35 s/frame | PASS |
+| MPFB2 (MakeHuman for Blender) | makehumancommunity/mpfb2 @ 3dd4b202 (2.0.18) | code GPL-3.0, output yours; system assets CC0 | adult character in 6.7 s: 163-bone rig, 37 visemes + 52 ARKit face keys | PASS |
+| extra-targets (visemes, face units) | makehumancommunity/extra-targets @ 7eaba345 | CC0 | loaded into MPFB user data | PASS |
+| Rhubarb Lip Sync | DanielSWolf/rhubarb-lip-sync v1.14.0 | MIT | vi phonetic ~1 s/line; en pocketSphinx 9 s | PASS (now fallback) |
+| Poly Haven | api.polyhaven.com (`fetch_polyhaven.py`, MD5) | CC0 | 23 assets for one set | PASS |
+| espeak-ng | Ubuntu apt 1.51 | GPL-3.0 (tool) | Vietnamese IPA for lipsync.py | PASS |
+| earshot | Leonxlnx/earshot @ 7a7f7c5c, pip in `~/.cine3d/earshot-venv` | MIT; sounds free for commercial use | 5 film SFX in 17 s, seamless 20 s city loop, CPU, no network | PASS |
+
+### 16 repos vetted (cloned at commit, LICENSE/README/SKILL.md read, code scanned, nothing run)
+| Repo @ commit | Licence | Finding | Decision |
+|---|---|---|---|
+| studioigor/3d-animator-skill @ 16919e10 | MIT | `lipsync.py`: audio + script → 60 fps ARKit curves, coarticulation, jaw from loudness, p/b/m seals, 23 emotion presets, own QA | **PASS, vendored**: 4 Vietnamese lines in 2 s, PP 11/11, chatter 0; replaces Rhubarb as default |
+| EL4CTEO/blender-skills @ 6a3a46fe | MIT | 28 skills on Blender 5.3 API; asset QA, shape-key report, light values, rendering notes | **Vendored (5 skills + 5.x API note)**; game-export half skipped |
+| DisturbedMediaGroup/claude-animation-skill @ f7db48fb | MIT | timing tables good; `anim_lib.py` uses `action.fcurves` (removed in 5.0) | **Vendored notes only** |
+| MartinRapcan/blender-claude-skill @ ae55304c | MIT | lighting presets scaled to subject, 5.x gotchas | **Vendored 2 files** |
+| RobLe3/cc-blender-skill @ a2634b58 | MIT | built on blender-mcp (GUI), mascot/logo modelling | SKIP |
+| mromidev/claude-blender-skills @ 567116bf | MIT | needs OptiX GPU + GUI socket bridge (unauthenticated code exec on :9876), ElevenLabs (paid), IP-encumbered assets | SKIP (security + cost) |
+| Griff2325/cartoon-motion @ 96ea1b04 | MIT | prose for UI mascots, assumes MCP | SKIP |
+| JCaraballo113/agent-skills (blender-character) @ bb9c9dc6 | **none** | excellent face-acting ideas, needs blender-mcp | BLOCKED for copying; ideas rewritten in `studio/notes/face-acting.md` |
+| arjun988/blender-skills @ 7b6c2b1 | MIT | game-art, `uvx blender-mcp`, Meshy (paid) | SKIP |
+| MRCalderon3D/everything-ai-filmmaking @ b1901fb | MIT | strong craft notes; ships PreToolUse hooks; paid providers optional | **Vendored 4 files** (performance direction, render budget, SFX rules, foot-slide check); hooks not taken |
+| 62656456/ai-film-skills @ 5fda574 | Apache-2.0 | screenwriting core good; `semantic_review.py` posts to a paid API | **Vendored 2 notes** |
+| Leonxlnx/earshot @ 7a7f7c5c | MIT | real CPU sound design, 922 designs | **INSTALLED** (pinned venv) + 1 note vendored |
+| Evan1108-Coder/blender-cinematic-modeling-skill @ 526d4a9 | MIT | 46-line generic skill | SKIP |
+| qiyascc/ai-skills @ 828c376 | MIT | retention + rhythm analysers (local ffmpeg/cv2); `trading-desk` makes live broker calls | **Vendored 2 scripts** (patched `--max-shot`); rest skipped |
+| calesthio/generative-media-skills @ 8c85352 | MIT | mostly paid-provider docs | SKIP (reference only) |
+| UnderleveledBuilder/awesome-short-drama-skills @ 8f2168f | CC0 (list) | link list; 48 of 137 entries have no licence | SKIP (lead list only) |
+
+Gap found: no repo teaches joke timing. Written in-house: `studio/notes/comedy-timing.md`.
+retention.py on Short AN-01: score 73 (ad defaults) / 92 (`--max-shot 6`); real finding: the hook lands at 4.0 s, target ≤ 1 s.
 
 ## Existing stack re-verified (not reinstalled — no duplicates)
 
