@@ -15,6 +15,7 @@ mkdir -p "$SW/page" "$OUT"
 [ -s "$D/final.mp4" ] && [ -s "$D/hook.json" ] || { echo "no delivered episode in $D" >&2; exit 2; }
 SP="$D/screenplay.json"; [ -f "/root/toon/restyled/$ID/screenplay.json" ] && SP="/root/toon/restyled/$ID/screenplay.json"
 if [ -s "/root/toon/work/$ID/timeline.json" ] && [ -s "/root/toon/work/$ID/voices/lips.json" ]; then WD="/root/toon/work/$ID"
+elif [ -s "$SW/timeline.json" ] && [ -s "$SW/voices/lips.json" ] && [ "${FORCE:-0}" != 1 ]; then WD="$SW"; log "timeline cached"
 else WD="$SW"; log "voices"; $PY "$HERE/voices.py" "$SP" "$WD" >/dev/null; log "timeline"; $PY "$HERE/timeline.py" "$SP" "$WD" >/dev/null; fi
 FIN=$(ffprobe -v error -show_entries format=duration -of csv=p=0 "$D/final.mp4")
 python3 - "$WD/timeline.json" "$D/hook.json" "$FIN" <<'EOF'
@@ -39,7 +40,7 @@ FO=$(python3 -c "print(round($LEN-.6,3))")
 ffmpeg -v error -y -ss "$FFROM" -t "$LEN" -i "$D/final.mp4" -vn -af "afade=t=in:d=0.08,afade=t=out:st=$FO:d=0.6,loudnorm=I=-14:TP=-1.5:LRA=11" -ar 48000 -ac 2 "$SW/audio.wav"
 SLUG=$(python3 -c "import json,re,sys;t=json.load(open(sys.argv[1]))['youtube_title'].split(' | ')[0];print(re.sub(r'[^A-Za-z0-9]+','-',t).strip('-'))" "$D/metadata.json")
 MP4="$OUT/${ID}-S1_${SLUG}_Short_1080x1920.mp4"
-ffmpeg -v error -y -i "$SW/video.mp4" -i "$SW/audio.wav" -map 0:v -map 1:a -vf "scale=in_range=pc:out_range=tv:out_color_matrix=bt709,format=yuv420p" -c:v libx264 -preset medium -crf 19 -r 30 \
+ffmpeg -v error -y -i "$SW/video.mp4" -i "$SW/audio.wav" -map 0:v -map 1:a -vf "scale=in_range=pc:out_range=tv:out_color_matrix=bt709,format=yuv420p" -c:v libx264 -preset medium -crf 19 -maxrate 9M -bufsize 18M -r 30 \
   -color_range tv -colorspace bt709 -color_primaries bt709 -color_trc bt709 -c:a aac -b:a 192k -shortest -movflags +faststart "$MP4"
 ffmpeg -v error -y -ss 1.2 -i "$MP4" -frames:v 1 -q:v 2 "$OUT/${ID}-S1_cover_1080x1920.jpg"
 python3 "$HERE/shorts.py" meta "$ID" "$D" "$OUT/pick.json" "$OUT" >/dev/null
