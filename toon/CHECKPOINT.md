@@ -47,3 +47,5 @@ Rule: an episode is DONE only when final MP4 + thumbnail + SRT + metadata are on
 | AN-10 | cel-anime-80s | DELIVERED (hook+thumbnail) | QA PASS 12/12 | 13:53 | https://drive.google.com/drive/folders/1K62SLKYrizTPFrmQbd4wD6j3QMZsH72a | 2026-12-10 17:32Z |
 | AN-07 | cel-anime-80s | DELIVERED (hook+thumbnail) | QA PASS 12/12 | 14:27 | https://drive.google.com/drive/folders/1OI2kLne4H85GQGhgn6-kACmMsKYDvpd_ | 2026-12-10 17:44Z |
 | CH-01 | midcentury-toon | DELIVERED 2026-12-11 · Mid-century Cartoon (restyled from comic-history, owner decision) · code animation | QA PASS 12/12 | 13:28 | https://drive.google.com/drive/folders/1J14x6PBytpTBr4NHAzIWazir4biG1H8e | 2026-12-11 03:54Z |
+
+**2026-12-11 04:45Z — production stopped by owner:** channel total is capped at 60 videos. CH-01 delivered (Mid-century). MG-01 visual QA PASS, picture rendered, mux stopped (not delivered). CH-02..10 and MG-02..10: restyled screenplays mapped (0 unmapped), not rendered. Resume = `run_ep.sh <ID>` only on a new owner decision.
