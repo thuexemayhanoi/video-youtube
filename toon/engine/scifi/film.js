@@ -78,13 +78,14 @@ function camera(shot, sc, t) {
     cx = hx + 40 * (z > 2 ? 1 : 0) * 0; cy = headY + (540 - 440) / z;
   } else if (shot.type === 'device') { cx = 1640; cy = FLOOR - 300; z = 1.7; }
   if (shot.t1 - shot.t0 > 1.4) z *= 1 + .035 * eio(u);           // slow push-in
-  if (VERT && shot.type === 'cu' && shot.on && shot.on[0]) {          // Shorts: a close-up must still fit the character's full width (big props: cloud, donut, umbrella)
+  const cuOff = VERT && shot.type === 'cu' && shot.on && shot.on[0] && !charState(shot.on[0], sc, t, shot).present;   // Shorts: close-up on someone not on stage yet -> frame who is
+  if (VERT && !cuOff && shot.type === 'cu' && shot.on && shot.on[0]) {          // Shorts: a close-up must still fit the character's full width (big props: cloud, donut, umbrella)
     const c = CAST[shot.on[0]], cw = (c.w || c.h * .6) * CS;
     z = Math.min(z, Math.max(.75, 1080 / (cw * 1.3 * VZ)));
     if (c.kind === 'object') cy = FLOOR - c.h * CS * .5 + .1 * 1920 / (z * VZ);   // whole prop-character centred at 40 % height, above the captions
   }
-  if (VERT && shot.type !== 'cu' && shot.type !== 'device') {          // Shorts: punch in so the cast fills ~half the frame, then follow the speaker
-    const on = (shot.on && shot.on.length ? shot.on : sc.cast).filter(c => sc.block[c] != null);
+  if (VERT && (cuOff || (shot.type !== 'cu' && shot.type !== 'device'))) {          // Shorts: punch in so the cast fills ~half the frame, then follow the speaker
+    const on = (shot.on && shot.on.length && !cuOff ? shot.on : sc.cast).filter(c => sc.block[c] != null);
     const hm = Math.max(200, ...on.map(c => CAST[c].h * CS));
     z = Math.max(z, clamp(.5 * 1080 / hm, 1, 2.2)); cy = FLOOR - hm * .42;
     cx = vfocus(sc, shot, t, z);
@@ -98,13 +99,14 @@ function camera(shot, sc, t) {
 // —— Shorts (vert=1): camera follows the speaker; big word-by-word captions; hook title; end card ——
 function vfocus(sc, shot, t, z) {
   const vis = 1080 / (z * VZ);                                   // world width inside the 9:16 frame
-  const on = (shot.on && shot.on.length ? shot.on : sc.cast).filter(c => sc.block[c] != null);
-  if (on.length) { const xs = on.map(c => sc.block[c]), a = Math.min(...xs), b = Math.max(...xs); if (b - a < vis * .62) return (a + b) / 2; }
-  const ls = TL.lines.filter(l => l.t0 >= sc.t0 && l.t0 < sc.t1 && !l.off && sc.block[l.who] != null);
-  if (!ls.length) return on.length ? sc.block[on[0]] : 960;
+  const P = {}; for (const c of sc.cast) if (sc.block[c] != null) { const s = charState(c, sc, t, shot); if (s.present) P[c] = s.x; }   // only characters actually on stage now
+  const on = (shot.on && shot.on.length ? shot.on : sc.cast).filter(c => P[c] != null);
+  if (on.length) { const xs = on.map(c => P[c]), a = Math.min(...xs), b = Math.max(...xs); if (b - a < vis * .62) return (a + b) / 2; }
+  const ls = TL.lines.filter(l => l.t0 >= sc.t0 && l.t0 < sc.t1 && !l.off && P[l.who] != null);   // a voice from someone not (yet) on stage never pulls the frame onto an empty set
+  if (!ls.length) return on.length ? P[on[0]] : (Object.values(P)[0] ?? 960);
   let i = -1; for (let k = 0; k < ls.length; k++) if (ls[k].t0 - .3 <= t) i = k;
-  if (i < 0) return sc.block[ls[0].who];
-  const cur = sc.block[ls[i].who], prev = i > 0 ? sc.block[ls[i - 1].who] : cur;
+  if (i < 0) return P[ls[0].who];
+  const cur = P[ls[i].who], prev = i > 0 ? P[ls[i - 1].who] : cur;
   return lerp(prev, cur, eio(clamp((t - (ls[i].t0 - .3)) / .5)));
 }
 function vsubs(t) {
