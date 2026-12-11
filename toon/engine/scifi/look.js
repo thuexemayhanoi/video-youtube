@@ -5,6 +5,7 @@
 //   midcentury-toon  1950s flat graphic: thin warm ink, paper fibre, slight colour misregistration, vignette
 //   cel-anime-80s    80s cel on VHS: thin dark-navy ink, soft bloom, scanlines, grain, vignette
 import { hash } from '/core/lib.js';
+import { W, H } from './toon.js';
 
 export const LOOKS = {
   'scifi-toon':      { ink: '#1b1422', lws: 1.0, amp: 1.7, eyes: 'toon', post: null },
@@ -14,10 +15,9 @@ export const LOOKS = {
 };
 export const lookFor = style => LOOKS[style] || LOOKS['scifi-toon'];
 
-const W = 1920, H = 1080;
 let buf = null, bg = null, small = null, sg = null, tex = {};
 function off(w, h) { const c = document.createElement('canvas'); c.width = w; c.height = h; return c; }
-function ensure() { if (!buf) { buf = off(W, H); bg = buf.getContext('2d'); small = off(480, 270); sg = small.getContext('2d'); } }
+function ensure() { if (!buf) { buf = off(W, H); bg = buf.getContext('2d'); small = off(W / 4, H / 4); sg = small.getContext('2d'); } }
 
 function noiseTex(key, n, alpha, seed) {   // pre-made grain/fibre layers (built once, cycled per frame)
   if (tex[key]) return tex[key];

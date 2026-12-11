@@ -9,6 +9,7 @@ import { drawProp } from './props.js';
 
 const cv = document.getElementById('c');
 const QS = new URLSearchParams(location.search);
+cv.width = T.W; cv.height = T.H;
 const g = T.init(cv);
 g.wordSpacing = "5px";
 const TL = await (await fetch('timeline.json')).json();
@@ -18,7 +19,7 @@ const CAST = Object.fromEntries(TL.cast.map(c => [c.id, c]));
 const SETS = Object.fromEntries(TL.sets.map(s => [s.id, s]));
 for (const sc of TL.scenes) sc.bl = TL.beats.filter(b => b.scene === sc.id);
 const CS = 1.4;   // character scale in the world
-const W = 1920, H = 1080, q12 = t => Math.floor(t * 12 + 1e-6) / 12;
+const W = T.W, H = T.H, VERT = T.VERT, VZ = VERT ? 1920 / 1080 : 1, OX = (W - 1920) / 2, OY = (H - 1080) / 2, q12 = t => Math.floor(t * 12 + 1e-6) / 12;
 const find = (arr, t) => { let lo = 0, hi = arr.length - 1, r = arr[0]; while (lo <= hi) { const m = (lo + hi) >> 1; if (arr[m].t0 <= t) { r = arr[m]; lo = m + 1; } else hi = m - 1; } return r; };
 const colOf = c => c.pal.top || c.pal.body || '#888';
 
@@ -77,10 +78,65 @@ function camera(shot, sc, t) {
     cx = hx + 40 * (z > 2 ? 1 : 0) * 0; cy = headY + (540 - 440) / z;
   } else if (shot.type === 'device') { cx = 1640; cy = FLOOR - 300; z = 1.7; }
   if (shot.t1 - shot.t0 > 1.4) z *= 1 + .035 * eio(u);           // slow push-in
+  if (VERT && shot.type !== 'cu' && shot.type !== 'device') {          // Shorts: punch in so the cast fills ~half the frame, then follow the speaker
+    const on = (shot.on && shot.on.length ? shot.on : sc.cast).filter(c => sc.block[c] != null);
+    const hm = Math.max(200, ...on.map(c => CAST[c].h * CS));
+    z = Math.max(z, clamp(.5 * 1080 / hm, 1, 2.2)); cy = FLOOR - hm * .42;
+    cx = vfocus(sc, shot, t, z);
+  }
   // keep the view inside the set
-  const hw = 960 / z, hh = 540 / z;
+  const hw = W / 2 / (z * VZ), hh = H / 2 / (z * VZ);
   cx = clamp(cx, -640 + hw, 2560 - hw); cy = clamp(cy, -380 + hh, FLOOR + 380 - hh);
   return { cx, cy, z };
+}
+
+// —— Shorts (vert=1): camera follows the speaker; big word-by-word captions; hook title; end card ——
+function vfocus(sc, shot, t, z) {
+  const vis = 1080 / (z * VZ);                                   // world width inside the 9:16 frame
+  const on = (shot.on && shot.on.length ? shot.on : sc.cast).filter(c => sc.block[c] != null);
+  if (on.length) { const xs = on.map(c => sc.block[c]), a = Math.min(...xs), b = Math.max(...xs); if (b - a < vis * .62) return (a + b) / 2; }
+  const ls = TL.lines.filter(l => l.t0 >= sc.t0 && l.t0 < sc.t1 && !l.off && sc.block[l.who] != null);
+  if (!ls.length) return on.length ? sc.block[on[0]] : 960;
+  let i = -1; for (let k = 0; k < ls.length; k++) if (ls[k].t0 - .3 <= t) i = k;
+  if (i < 0) return sc.block[ls[0].who];
+  const cur = sc.block[ls[i].who], prev = i > 0 ? sc.block[ls[i - 1].who] : cur;
+  return lerp(prev, cur, eio(clamp((t - (ls[i].t0 - .3)) / .5)));
+}
+function vsubs(t) {
+  const L = find(TL.lines, t); if (!L || t < L.t0) return;
+  const next = TL.lines[TL.lines.indexOf(L) + 1];
+  let end = Math.max(L.t1 + .35, L.t0 + .9 + L.text.length / 17); if (next) end = Math.min(end, next.t0 - .02);
+  if (t >= end) return;
+  g.setTransform(1, 0, 0, 1, 0, 0);
+  const font = '800 70px "Baloo 2"', rows = wrap(L.text, 920, font), lh = 80, y0 = H * .70 - (rows.length - 1) * lh / 2;
+  const nW = L.text.split(' ').length, cur = Math.min(nW - 1, Math.floor(clamp((t - L.t0) / Math.max(.3, L.t1 - L.t0)) * nW));
+  let wi = 0; g.textAlign = 'left'; g.textBaseline = 'middle'; g.lineJoin = 'round';
+  rows.forEach((r, k) => {
+    g.font = font; const ws = r.split(' '); let x = W / 2 - g.measureText(r).width / 2; const y = y0 + k * lh;
+    ws.forEach((w, j) => { g.lineWidth = 16; g.strokeStyle = '#1b1422'; g.strokeText(w, x, y); g.fillStyle = (wi === cur && t < L.t1) ? '#ffd23f' : '#ffffff'; g.fillText(w, x, y); x += g.measureText(j < ws.length - 1 ? w + ' ' : w).width; wi++; });
+  });
+  const name = (L.off ? L.name + ' · off screen' : L.name).toUpperCase(); g.font = '800 34px "Baloo 2"';
+  const wN = g.measureText(name).width + 44, px = W / 2 - wN / 2, py = y0 - lh / 2 - 66;
+  T.reset(); T.shape(T.rr(px, py, wN, 54, 26), { fill: colOf(CAST[L.who]), lw: 5, boil: .6 });
+  g.setTransform(1, 0, 0, 1, 0, 0); g.textAlign = 'center'; g.lineWidth = 7; g.strokeStyle = '#1b1422'; g.strokeText(name, W / 2, py + 29); g.fillStyle = '#fff'; g.fillText(name, W / 2, py + 29);
+}
+function bigText(lines, y0, s, alpha) {
+  g.globalAlpha = alpha; g.textAlign = 'center'; g.textBaseline = 'middle'; g.lineJoin = 'round';
+  let y = y0;
+  lines.forEach((ln, i) => {
+    let px = 104; g.font = `${px}px "Titan One"`; while (g.measureText(ln).width > 960 && px > 56) { px -= 4; g.font = `${px}px "Titan One"`; }
+    g.setTransform(s, 0, 0, s, W / 2, y); g.lineWidth = 24; g.strokeStyle = '#1b1422'; g.strokeText(ln, 0, 0); g.fillStyle = i % 2 ? '#ffcf4a' : '#ffffff'; g.fillText(ln, 0, 0);
+    y += px + 24;
+  });
+  g.setTransform(1, 0, 0, 1, 0, 0); g.globalAlpha = 1;
+}
+function vhook(lt) {
+  const txt = QS.get('hook'); if (!txt || lt > 3.4) return;
+  const a = clamp(lt / .3); bigText(txt.split('|'), 250, a < 1 ? back(a, 2.2) : 1, lt > 3.0 ? clamp((3.4 - lt) / .4) : 1);
+}
+function vcta(lt) {
+  const txt = QS.get('cta'); const d = window.DUR - lt; if (!txt || d > 3.2) return;
+  const a = clamp((3.2 - d) / .3); bigText(txt.split('|'), 250, a < 1 ? back(a, 2.2) : 1, 1);
 }
 
 // —— overlays ——
@@ -114,14 +170,14 @@ function tagOverlay(t) {
 function titleCard(shot, t, kind) {
   const u = t - shot.t0, P = ['#1b1422', '#ff4f9a', '#ffcf4a', '#7fd1c2'];
   T.reset(); T.screenRect(P[0]);
-  T.push(); T.translate(960, 540); T.rotate(q12(t) * .3);
+  T.push(); T.translate(W / 2, H / 2); T.rotate(q12(t) * .3);
   for (let i = 0; i < 12; i++) T.fillOnly([[0, 0], [Math.cos(i * TAU / 12) * 2000, Math.sin(i * TAU / 12) * 2000], [Math.cos((i + .5) * TAU / 12) * 2000, Math.sin((i + .5) * TAU / 12) * 2000]], i % 2 ? '#2a1f3a' : '#221a30', { boil: .3 });
   T.pop();
   const txt = shot.text || TL.title, words = txt.split(' '), lines = []; let cur = '';
-  g.font = '110px "Titan One"'; for (const w of words) { const tst = cur ? cur + ' ' + w : w; if (g.measureText(tst).width > 1500 && cur) { lines.push(cur); cur = w; } else cur = tst; } lines.push(cur);
-  let k = 0; const per = .07, y0 = 540 - (lines.length - 1) * 66 - (kind === 'end' ? 60 : 0);
+  g.font = '110px "Titan One"'; for (const w of words) { const tst = cur ? cur + ' ' + w : w; if (g.measureText(tst).width > (VERT ? 900 : 1500) && cur) { lines.push(cur); cur = w; } else cur = tst; } lines.push(cur);
+  let k = 0; const per = .07, y0 = H / 2 - (lines.length - 1) * 66 - (kind === 'end' ? 60 : 0);
   lines.forEach((ln, li) => {
-    g.font = '110px "Titan One"'; let x = 960 - g.measureText(ln).width / 2;
+    g.font = '110px "Titan One"'; let x = W / 2 - g.measureText(ln).width / 2;
     for (const ch of ln) {
       const w = g.measureText(ch).width, a = q12(u) - k * per; k++;
       if (a > 0) { const s = a < .25 ? back(a / .25, 2.2) : 1; g.setTransform(s, 0, 0, s, x + w / 2, y0 + li * 132 + Math.sin(t * 3 + k) * 3); g.textAlign = 'center'; g.textBaseline = 'middle'; g.lineWidth = 14; g.lineJoin = 'round'; g.strokeStyle = '#1b1422'; g.strokeText(ch, 0, 0); g.fillStyle = P[1 + (k % 3)]; g.fillText(ch, 0, 0); }
@@ -138,15 +194,16 @@ function titleCard(shot, t, kind) {
 function insertShot(shot, sc, t) {
   const S = SETS[sc.set], p = S.pal, u = t - shot.t0;
   T.reset(); T.screenRect(p[2]);
-  T.push(); T.translate(960, 540); T.rotate(q12(t) * .1);
+  T.push(); T.translate(960 + OX, 540 + OY); T.rotate(q12(t) * .1);
   for (let i = 0; i < 10; i++) T.fillOnly([[0, 0], [Math.cos(i * TAU / 10) * 1800, Math.sin(i * TAU / 10) * 1800], [Math.cos((i + .5) * TAU / 10) * 1800, Math.sin((i + .5) * TAU / 10) * 1800]], p[0], { boil: .3, alpha: .35 });
   T.pop();
   const z = 2.6 * (1 + .04 * eio(clamp(u / 2.5)));
-  T.push(); T.translate(960, 640); T.scale(u < .25 ? z * back(u / .25, 1.6) : z); drawProp(shot.prop || 'box', 0, 60, q12(t), { label: '' }); T.pop();
+  T.push(); T.translate(960 + OX, 640 + OY); T.scale((VERT ? 1.25 : 1) * (u < .25 ? z * back(u / .25, 1.6) : z)); drawProp(shot.prop || 'box', 0, 60, q12(t), { label: '' }); T.pop();
   if (shot.label) {
     g.setTransform(1, 0, 0, 1, 0, 0); g.font = '800 46px "Baloo 2"'; const w = g.measureText(shot.label).width + 70;
-    T.reset(); T.shape(T.rr(960 - w / 2, 150, w, 84, 16), { fill: '#ffffff', lw: 7 });
-    g.setTransform(1, 0, 0, 1, 0, 0); g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillStyle = '#1b1422'; g.fillText(shot.label, 960, 194);
+    const ly = VERT ? 420 : 150;
+    T.reset(); T.shape(T.rr(W / 2 - w / 2, ly, w, 84, 16), { fill: '#ffffff', lw: 7 });
+    g.setTransform(1, 0, 0, 1, 0, 0); g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillStyle = '#1b1422'; g.fillText(shot.label, W / 2, ly + 44);
   }
 }
 
@@ -167,7 +224,7 @@ function scene(sc, shot, t) {
   const L = find(TL.lines, t);
   if (shot.type === 'cu' && L && L.emo === 'panic' && t >= L.t0 && t < L.t0 + .45) { shx = (hash(Math.floor(t * 24)) - .5) * 16; shy = (hash(Math.floor(t * 24) + 9) - .5) * 12; }
   T.reset(); T.screenRect(S.pal[0]);
-  T.translate(960 + shx, 540 + shy); T.scale(cam.z); T.translate(-cam.cx, -cam.cy);
+  T.translate(W / 2 + shx, H / 2 + shy); T.scale(cam.z * VZ); T.translate(-cam.cx, -cam.cy);
   T.S.lwScale = LOOK.lws;
   const stSet = { device: deviceState(sc, t) };
   const horn = sc.bl.find(b => b.sfx === 'horn'); if (horn && t >= horn.t0) stSet.bus = (t - horn.t0) / 1.6;
@@ -179,7 +236,7 @@ function scene(sc, shot, t) {
 const FROM = +(QS.get('from') || 0), LEN = +(QS.get('len') || 0);
 window.DUR = LEN > 0 ? Math.min(LEN, TL.dur - FROM) : TL.dur;
 window.render = (t) => {
-  t += FROM;
+  const lt = t; t += FROM;
   t = clamp(t, 0, TL.dur - 1e-3);
   T.frame(t, { amp: LOOK.amp }); T.S.lwScale = LOOK.lws;
   const shot = find(TL.shots, t), sc = TL.scenes.find(s => t >= s.t0 && t < s.t1) || TL.scenes[TL.scenes.length - 1];
@@ -188,7 +245,8 @@ window.render = (t) => {
   else scene(sc, shot, t);
   post(g, LOOK, t, t - shot.t0 < 1 / 24);
   T.S.lwScale = 1;
-  if (shot.type !== 'title' && shot.type !== 'end' && !QS.get('thumb')) { tagOverlay(t); subtitles(t); }
+  if (VERT) { if (shot.type !== 'title' && shot.type !== 'end') vsubs(t); vhook(lt); vcta(lt); }
+  else if (shot.type !== 'title' && shot.type !== 'end' && !QS.get('thumb')) { tagOverlay(t); subtitles(t); }
   if (QS.get('thumb')) thumbOverlay();
 };
 function thumbOverlay() {

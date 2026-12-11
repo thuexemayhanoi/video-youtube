@@ -4,7 +4,8 @@
 // 2) line boil: resample in screen space every ~7 px and displace along the normal with low-frequency noise; the BOIL state cycles through 3 drawings at 12 fps
 // 3) flat colour: fill → draw hard-edged shadow blocks inside the clip → stroke last
 import { clamp, lerp, hash, vnoise, TAU } from '/core/lib.js';
-export const W = 1920, H = 1080;
+export const VERT = typeof location !== 'undefined' && new URLSearchParams(location.search).get('vert') === '1';   // 9:16 Shorts mode
+export const W = VERT ? 1080 : 1920, H = VERT ? 1920 : 1080;
 export let INK = '#1b1422';
 export function setInk(c) { INK = c; }
 export let g = null;
