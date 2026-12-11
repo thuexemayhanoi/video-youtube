@@ -56,6 +56,7 @@ Rule: an episode is DONE only when final MP4 + thumbnail + SRT + metadata are on
 **Shorts 30/30 on Drive** (AN-07 re-rendered locally after a CI true-peak FAIL; shorts.sh now limits peaks).
 | MG-01 | cel-anime-80s | DELIVERED 2026-12-11 (owner AUTOPILOT resume; finished from the picture rendered 04:25Z, no re-render) | QA PASS 12/12 | 11:49 | https://drive.google.com/drive/folders/1V1MFeftSpEsp4Ad_-tfVwVwQavKsdHmb | 2026-12-11 09:24Z |
 | CH-10 | midcentury-toon | DELIVERED: Actions films.yml (free runner, 19 min render); hook 2.5s + YouTube thumbnail; Drive thumb/SRT/meta; MP4 370MiB via app (owner: no more Drive storage) | 12/12 | 11:27 | https://drive.google.com/drive/folders/1c-EjSJF7CG5FqGVNbjduo0EDTExit7kr | 2026-12-11 10:20Z |
+| MG-05 | cel-anime-80s | DELIVERED: Actions films.yml (free runner); hook 2.5s + YouTube thumbnail; Drive thumb/SRT/meta (Drive connector); MP4 via app | 12/12 | 12:44 | https://drive.google.com/drive/folders/1rT0E-sBMMb3JY5JPtNKkBfH_8QRscHoo | 2026-12-11 12:04Z |
 | MG-06 | cel-anime-80s | DELIVERED: Actions films.yml (free runner); hook 2.5s + YouTube thumbnail; Drive thumb/SRT/meta (Drive connector); MP4 via app | 12/12 | 13:15 | https://drive.google.com/drive/folders/1hBiIWA5h4URLvyCg0IfNUe0MNTwEM7bw | 2026-12-11 11:58Z |
 | MG-02 | cel-anime-80s | DELIVERED: Actions films.yml (free runner); hook 2.5s + YouTube thumbnail; Drive thumb/SRT/meta (Drive connector); MP4 via app | 12/12 | 11:36 | https://drive.google.com/drive/folders/1lQ7umI-Ulnq7ZXiAPU6zz2bv29gWd10j | 2026-12-11 11:50Z |
 | MG-03 | cel-anime-80s | DELIVERED: Actions films.yml (free runner); hook 2.5s + YouTube thumbnail; Drive thumb/SRT/meta (Drive connector); MP4 via app | 12/12 | 12:10 | https://drive.google.com/drive/folders/1Wj-kounoLxpWh-1cbfENjvrzMH9FwmI5 | 2026-12-11 11:50Z |
@@ -72,3 +73,6 @@ Rule: an episode is DONE only when final MP4 + thumbnail + SRT + metadata are on
 | CH-06 | midcentury-toon | DELIVERED: Actions films.yml (free runner); hook 2.5s + YouTube thumbnail; Drive thumb/SRT/meta; MP4 via app | 12/12 | 12:11 | https://drive.google.com/drive/folders/12hmXXd-B3h9OJDQnlBKkuF-htjQuHLH- | 2026-12-11 10:40Z |
 | CH-08 | midcentury-toon | DELIVERED: Actions films.yml (free runner); hook 2.5s + YouTube thumbnail; Drive thumb/SRT/meta; MP4 via app | 12/12 | 13:13 | https://drive.google.com/drive/folders/1lser1Jf26bll8zS-6X7rsTdG2iWKhOkf | 2026-12-11 10:40Z |
 | CH-09 | midcentury-toon | DELIVERED: Actions films.yml (free runner); hook 2.5s + YouTube thumbnail; Drive thumb/SRT/meta; MP4 via app | 12/12 | 12:25 | https://drive.google.com/drive/folders/1Reydh3qfj5YrBYiI1xyvRXktBEzYp2vB | 2026-12-11 10:40Z |
+
+
+## 2026-12-11 12:05Z — Long-film batch COMPLETE: 18/18 new films delivered (CH-02..10, MG-02..10), all QA PASS 12/12. MP4 via app (owner: no more Drive storage); thumb/SRT/meta on Drive; Matrix W:AD rows written. Total long films: 60/60 delivered.
