@@ -46,3 +46,4 @@ Rule: an episode is DONE only when final MP4 + thumbnail + SRT + metadata are on
 | AN-06 | cel-anime-80s | DELIVERED (hook+thumbnail) | QA PASS 12/12 | 12:51 | https://drive.google.com/drive/folders/1ZMAWHd3DC3fvuxbOTCiQTLiYGMZZiTAF | 2026-12-10 17:22Z |
 | AN-10 | cel-anime-80s | DELIVERED (hook+thumbnail) | QA PASS 12/12 | 13:53 | https://drive.google.com/drive/folders/1K62SLKYrizTPFrmQbd4wD6j3QMZsH72a | 2026-12-10 17:32Z |
 | AN-07 | cel-anime-80s | DELIVERED (hook+thumbnail) | QA PASS 12/12 | 14:27 | https://drive.google.com/drive/folders/1OI2kLne4H85GQGhgn6-kACmMsKYDvpd_ | 2026-12-10 17:44Z |
+| CH-01 | midcentury-toon | DELIVERED 2026-12-11 · Mid-century Cartoon (restyled from comic-history, owner decision) · code animation | QA PASS 12/12 | 13:28 | https://drive.google.com/drive/folders/1J14x6PBytpTBr4NHAzIWazir4biG1H8e | 2026-12-11 03:54Z |
