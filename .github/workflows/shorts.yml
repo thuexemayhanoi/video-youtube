@@ -34,9 +34,12 @@ jobs:
       - uses: actions/checkout@v4
         with: { fetch-depth: 2, persist-credentials: false }
       - id: ids
-        env: { GH_TOKEN: "${{ github.token }}" }
+        env:
+          GH_TOKEN: ${{ github.token }}
+          HAS_KEY: ${{ secrets.TOON_RUN_KEY != '' }}
         run: |
           set -eu
+          [ "$HAS_KEY" = "true" ] || { echo "::warning::repository secret TOON_RUN_KEY is not set: nothing started"; echo "ids=[]" >> "$GITHUB_OUTPUT"; exit 0; }
           f=$(git diff --name-only --diff-filter=AM HEAD~1 HEAD -- 'toon/shorts-queue/*.json' | head -1)
           [ -n "$f" ] || { echo "ids=[]" >> "$GITHUB_OUTPUT"; exit 0; }
           keyring=$(python3 -c "import json,sys,re;k=json.load(open(sys.argv[1]))['keyring'];assert re.fullmatch(r'[A-Za-z0-9_.-]+\.keyring\.enc',k);print(k)" "$f")
