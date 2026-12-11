@@ -273,5 +273,37 @@ async function desk(look, o) {
     light: { sky: '#9fb4d8', ground: '#2a2018', fill: .08, sun: '#9fb8ff', sunI: .5, sunDir: [3, 4, 3], shadowExtent: 2, sunTarget: [0, 0, 0] } };
 }
 
-export const SETS = { meadow, island, rooftops, kitchen, desk };
+// ------------------------------------------------------------------ fairy-tale forest clearing with a small cottage (v2)
+// Built on the meadow (terrain, grass, flowers, fireflies, dusk→night sky); the lantern post is removed and a deep wood,
+// a storybook cottage with seven little windows, a stone path and red-cap mushrooms are added. film.fx: night, rise, windows.
+function forest(look, o) {
+  const M0 = meadow(look, o), G = M0.group, r = rng(77), props = {};
+  M0.props.lantern.group.visible = false;
+  for (let i = 0; i < 70; i++) { const a = r() * 6.28, d = 7 + r() * 26; const x = Math.cos(a) * d, z = Math.sin(a) * d;
+    if (z > -2 && Math.abs(x) < 7) continue; if (Math.abs(x) < 3.2 && z > -9 && z < -2) continue;
+    G.add(tree(look, r, x, z, 1.3 + r() * 1.3, r() < .55 ? 'pine' : 'round', ['#2b5530', '#3c6a38', '#24472a'])); }
+  const cot = new THREE.Group(); cot.position.set(0, 0, -5.2);
+  const walls = mesh(look, new THREE.BoxGeometry(3.4, 1.7, 2.4), makeMat(look, 'stone', '#e9dcc0')); walls.position.y = .85; cot.add(walls);
+  for (let i = 0; i < 5; i++) { const b = mesh(look, new THREE.BoxGeometry(3.5, .12, .12), makeMat(look, 'wood', '#6b4a32')); b.position.set(0, .3 + i * .35, 1.22); cot.add(b); }
+  const roof = mesh(look, new THREE.CylinderGeometry(.05, 2.05, 1.5, 4, 1), makeMat(look, 'wood', '#7a3f2a')); roof.rotation.y = Math.PI / 4; roof.scale.set(1.25, 1, .95); roof.position.y = 2.45; cot.add(roof);
+  const chim = mesh(look, new THREE.BoxGeometry(.35, .9, .35), makeMat(look, 'stone', '#8a7a6a')); chim.position.set(.9, 2.7, -.3); cot.add(chim);
+  const door = mesh(look, new THREE.BoxGeometry(.6, 1.05, .06), makeMat(look, 'wood', '#5a3a26')); door.position.set(0, .53, 1.23); cot.add(door);
+  const wins = []; const wm = new THREE.MeshBasicMaterial({ color: '#ffd27a' });
+  for (let i = 0; i < 7; i++) { const w = new THREE.Mesh(new THREE.PlaneGeometry(.26, .26), wm); const k = i < 3 ? i : i < 4 ? 3 : i;
+    if (i < 3) w.position.set(-1.45 + i * .38, 1.1, 1.24); else if (i < 6) w.position.set(.65 + (i - 3) * .38, 1.1, 1.24); else w.position.set(0, 2.15, .9);
+    cot.add(w); wins.push(w); }
+  const wl = new THREE.PointLight('#ffb65c', 0, 8, 1.4); wl.position.set(0, 1.1, 2); cot.add(wl);
+  G.add(cot); props.cottage = { group: cot, at: new THREE.Vector3(0, 1, -5.2) };
+  for (let i = 0; i < 12; i++) { const u = i / 11; const s = mesh(look, new THREE.CylinderGeometry(.28, .3, .06, 7), makeMat(look, 'stone', '#b8aa90'), { outline: false });
+    s.position.set(Math.sin(u * 4) * .5, .05, lerp(4, -3.9, u)); s.rotation.y = r() * 3; G.add(s); }
+  for (let i = 0; i < 14; i++) { const m = new THREE.Group(); const a = r() * 6.28, d = 2.5 + r() * 5; m.position.set(Math.cos(a) * d, 0, Math.sin(a) * d - 1); if (Math.abs(m.position.x) < 1) continue;
+    const st = mesh(look, new THREE.CylinderGeometry(.04, .05, .18, 8), makeMat(look, 'cloth', '#f3ead8')); st.position.y = .09; m.add(st);
+    const cp = mesh(look, new THREE.SphereGeometry(.11, segs(look, 14), segs(look, 8), 0, Math.PI * 2, 0, Math.PI * .5), makeMat(look, 'plastic', '#c8342c')); cp.position.y = .17; m.add(cp);
+    m.scale.setScalar(.8 + r() * .9); G.add(m); }
+  const update = (T, film) => { M0.update(T, { ...film, glow: [[0, 0]] }); const on = clamp(keys(film.windows || [[0, .6]], T));
+    wm.color.setRGB(1, .82, .48).multiplyScalar(.3 + on * 1.4); wl.intensity = on * 6; };
+  return { ...M0, group: G, props: { ...M0.props, ...props }, update, fog: { color: '#c98f6a', near: 12, far: 60 } };
+}
+
+export const SETS = { meadow, island, rooftops, kitchen, desk, forest };
 export async function buildSet(name, look, o = {}) { if (!SETS[name]) throw new Error('unknown set ' + name); return await SETS[name](look, o); }

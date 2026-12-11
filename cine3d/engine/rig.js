@@ -95,6 +95,21 @@ export function makeKid(look, spec) {
     if (look.id !== 'lowpoly') ft.geometry = roundedBox(.1, .07, .17, .03, look);
     J[sx < 0 ? 'hipL' : 'hipR'] = hp; J[sx < 0 ? 'knL' : 'knR'] = kn; J[sx < 0 ? 'anL' : 'anR'] = an;
   }
+  // fairy-tale wardrobe (v2): long hair, hair flower, dress + cape, beard + moustache, pointed hood, big nose
+  if (S.hairStyle === 'long') { const back = part(look, sph(look, .222, 24, 16, Math.PI * 1.0, Math.PI * 1.0, Math.PI * .22, Math.PI * .5), hair); back.position.set(0, .15, -.02); J.head.add(back);
+    const fall = part(look, cap(look, .12, .24), hair); fall.position.set(0, -.06, -.13); fall.scale.set(1.15, 1, .5); J.head.add(fall); }
+  if (S.flower) { const fm = M(['cloth', S.flower]); for (let i = 0; i < 5; i++) { const pt = part(look, sph(look, .028, 10, 8), fm, { outline: false }); const a = i * 1.257;
+      pt.position.set(.15 + Math.cos(a) * .03, .3 + Math.sin(a) * .03, .06); J.head.add(pt); }
+    const ctr = part(look, sph(look, .02, 8, 6), M(['cloth', '#f7d154']), { outline: false }); ctr.position.set(.155, .3, .075); J.head.add(ctr); }
+  if (S.dress) { const dm = M(['cloth', S.dress]); const sk = part(look, new THREE.CylinderGeometry(.15, .36, .58, segs(look, 22), 1, true), dm); sk.position.y = -.25; sk.material.side = THREE.DoubleSide; J.hips.add(sk);
+    const hem = part(look, new THREE.TorusGeometry(.355, .018, 6, segs(look, 24)), M(['cloth', S.trim || '#f5efe2']), { outline: false }); hem.rotation.x = Math.PI / 2; hem.position.y = -.54; J.hips.add(hem); }
+  if (S.cape) { const cp = part(look, new THREE.CylinderGeometry(.17, .27, .5, segs(look, 18), 1, true, Math.PI * .6, Math.PI * .8), M(['cloth', S.cape])); cp.material.side = THREE.DoubleSide;
+    cp.position.set(0, -.08, -.03); J.chest.add(cp); }
+  if (S.beard) { const bm = M(['hair', S.beard]); const bd = part(look, new THREE.ConeGeometry(.15, .34, segs(look, 14)), bm); bd.rotation.x = Math.PI; bd.position.set(0, -.2, .1); bd.scale.set(1, 1, .6); face.add(bd);
+    for (const sx of [-1, 1]) { const mu = part(look, cap(look, .018, .06), bm, { outline: false }); mu.rotation.z = sx * 1.2; mu.position.set(sx * .045, -.06, .19); face.add(mu); } }
+  if (S.bigNose) { nose.scale.setScalar(2); nose.position.z = .2; }
+  if (S.hat === 'hood') { const hm = M(['cloth', S.hatColor || '#a33a2c']); const hd = part(look, new THREE.ConeGeometry(.235, .5, segs(look, 18)), hm); hd.position.set(0, .48, -.05); hd.rotation.x = -.35; J.head.add(hd);
+    const band = part(look, new THREE.TorusGeometry(.215, .03, 8, segs(look, 22)), hm); band.rotation.x = Math.PI / 2 - .3; band.position.set(0, .27, -.01); J.head.add(band); }
   if (S.scarf) { const sc = part(look, new THREE.TorusGeometry(.085, .035, segs(look, 8), segs(look, 18)), M(['cloth', S.scarf])); sc.rotation.x = Math.PI / 2; sc.position.y = .03; J.neck.add(sc);
     const tail = part(look, new THREE.BoxGeometry(.07, .2, .03), M(['cloth', S.scarf])); tail.position.set(.06, -.08, .09); tail.rotation.z = .2; J.neck.add(tail); J.scarfTail = tail; }
   if (S.backpack) { const bp = part(look, roundedBox(.24, .26, .12, .04, look), M(['cloth', S.backpack])); bp.position.set(0, .16, -.15); J.spine.add(bp); }
