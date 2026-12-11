@@ -52,6 +52,18 @@ Keep the film folder outside the repo (e.g. `~/.cine3d/work/<film>/`): script, v
 Measured: close-up ~19–35 s/frame, wide ~19 s/frame at final quality. A 46 s film is about 5–6 h on this machine,
 so split long films by shot across machines (each shot range with `--from/--to`).
 
+## Looks on one set (Thánh Gióng test, `sets/giong_field.py`)
+A set can carry several looks; `set.args.look` picks materials, lights and line art. Tests only — the 6 Master
+Matrix styles are unchanged.
+| Look | How | 720p, 4 vCPU |
+|---|---|---|
+| `cinematic` | Poly Haven PBR, misty pure-sky HDRI (warm, 0.42), low sun as rim, emission-only volume fire with absorption | ~10 s/frame |
+| `lacquer` (sơn mài) | black void, coated base colours + voronoi gold leaf, cinnabar leaves, warm area lights | ~7 s/frame |
+| `dongho` (tranh Đông Hồ) | flat emission colours on paper, Freestyle ink (leaves excluded via `no_ink` collection), Standard view, on twos (`render.step: 2`) | ~30 s/frame (Freestyle is single-threaded: run it beside another render with `threads: 1`) |
+Free-standing actors: `actor.loc` instead of a seat anchor; acting keys take `loc`/`rot` (whole actor) and `cut: true`.
+The set's `animate()` hook adds a bone-parented costume kit and makes a prop follow a hand from `grip_t`
+(location only, so a long pole stays upright).
+
 ## Licences
 MPFB2 code GPL-3.0 (a tool: what it produces is yours); MakeHuman system assets and extra-targets CC0; Rhubarb MIT;
 Poly Haven CC0; lipsync.py MIT (studioigor); earshot MIT; Dancing Script font OFL. Commercial use is allowed for all.
