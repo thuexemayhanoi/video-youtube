@@ -24,7 +24,11 @@ def ts(s):
 
 def cues(text, a, b, width=42):
     """Split a line into cues of <= 2 x width chars, time shared by character count."""
-    lines = textwrap.wrap(' '.join(text.split()), width) or ['']
+    text = ' '.join(text.split()); n = max(1, -(-len(text) // width))        # balanced wrap: no orphan words
+    w = width
+    for w in range(-(-len(text) // n), width + 1):
+        if len(textwrap.wrap(text, w)) <= n: break
+    lines = textwrap.wrap(text, w) or ['']
     groups = [lines[i:i + 2] for i in range(0, len(lines), 2)]
     tot = sum(len(' '.join(g)) for g in groups) or 1; out = []; t = a
     for g in groups:
