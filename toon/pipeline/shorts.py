@@ -55,7 +55,7 @@ def pick(tl_path, hook_path, lo=40.0, hi=55.0):
             if not best or s > best['score']:
                 best = dict(score=round(s, 2), **{'from': round(start, 3), 'len': round(d, 3)}, first=a['text'], last=b['text'],
                             speakers=sorted(sp), lines=len(w), cover=round(cover, 2), insert_s=round(ins, 1),
-                            has_hook_moment=start + 1 < hook_t < end - 1, film_from=round(start + H.get('hook_s', 2.5), 3))
+                            has_hook_moment=start + 1 < hook_t < end - 1, film_from=round(start + H.get('audio_s', H.get('hook_s', 2.5)), 3))   # audio_s: film start inside the audio source (0 = pre-hook render)
     return best
 
 

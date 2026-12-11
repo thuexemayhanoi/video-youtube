@@ -18,7 +18,7 @@ if [ -s "/root/toon/work/$ID/timeline.json" ] && [ -s "/root/toon/work/$ID/voice
 else WD="$SW"; log "voices"; $PY "$HERE/voices.py" "$SP" "$WD" >/dev/null; log "timeline"; $PY "$HERE/timeline.py" "$SP" "$WD" >/dev/null; fi
 FIN=$(ffprobe -v error -show_entries format=duration -of csv=p=0 "$D/final.mp4")
 python3 - "$WD/timeline.json" "$D/hook.json" "$FIN" <<'EOF'
-import json,sys; T=json.load(open(sys.argv[1])); H=json.load(open(sys.argv[2])); d=T['dur']+H['hook_s']-float(sys.argv[3])
+import json,sys; T=json.load(open(sys.argv[1])); H=json.load(open(sys.argv[2])); d=T['dur']+H.get('audio_s',H['hook_s'])-float(sys.argv[3])
 print(f"timing check: timeline+hook - final = {d:+.3f} s"); sys.exit(0 if abs(d) < .1 else 7)
 EOF
 STYLE=$(python3 -c "import json,sys;print(json.load(open(sys.argv[1]))['style'])" "$WD/timeline.json")
