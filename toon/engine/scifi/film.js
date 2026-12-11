@@ -78,6 +78,11 @@ function camera(shot, sc, t) {
     cx = hx + 40 * (z > 2 ? 1 : 0) * 0; cy = headY + (540 - 440) / z;
   } else if (shot.type === 'device') { cx = 1640; cy = FLOOR - 300; z = 1.7; }
   if (shot.t1 - shot.t0 > 1.4) z *= 1 + .035 * eio(u);           // slow push-in
+  if (VERT && shot.type === 'cu' && shot.on && shot.on[0]) {          // Shorts: a close-up must still fit the character's full width (big props: cloud, donut, umbrella)
+    const c = CAST[shot.on[0]], cw = (c.w || c.h * .6) * CS;
+    z = Math.min(z, Math.max(.75, 1080 / (cw * 1.3 * VZ)));
+    if (c.kind === 'object') cy = FLOOR - c.h * CS * .5 + .1 * 1920 / (z * VZ);   // whole prop-character centred at 40 % height, above the captions
+  }
   if (VERT && shot.type !== 'cu' && shot.type !== 'device') {          // Shorts: punch in so the cast fills ~half the frame, then follow the speaker
     const on = (shot.on && shot.on.length ? shot.on : sc.cast).filter(c => sc.block[c] != null);
     const hm = Math.max(200, ...on.map(c => CAST[c].h * CS));
