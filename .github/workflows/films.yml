@@ -125,6 +125,7 @@ jobs:
           sh toon/pipeline/make_episode.sh "$ID" > "$RUNNER_TEMP/build.log" 2>&1 || rc=$?
           grep -E '^\[[0-9:]+\] [A-Z]{2}-[0-9]{2} ' "$RUNNER_TEMP/build.log" | sed 's#/[^ ]*/##' || true
           python3 -c "import json,sys;q=json.load(open(sys.argv[1]));print(q['status'],sum(g['pass'] for g in q['gates']),'/',len(q['gates']));[print('FAIL',g['gate']) for g in q['gates'] if not g['pass']]" "$TOON_WORK/$ID/out/qa.json" 2>/dev/null || true
+          echo "::notice title=$ID::exit $rc · $(grep -E '^\[[0-9:]+\] [A-Z]{2}-[0-9]{2} ' "$RUNNER_TEMP/build.log" | tail -n 2 | sed 's#/[^ ]*/##' | tr '\n' ' ')"
           echo "exit $rc"; exit $rc
       - name: Seal results to the owner key and publish
         if: always()
@@ -134,9 +135,9 @@ jobs:
           cp "$TOON_EPISODES/$ID/screenplay.json" "$O/screenplay.json" 2>/dev/null || true
           tag="toon-$ID"; grep -q '"status": "PASS"' "$O/qa.json" 2>/dev/null && [ -s "$O/final.mp4" ] || tag="toon-$ID-failed-${{ github.run_id }}"
           if [ "$tag" = "toon-$ID" ]; then
-            L="final.mp4 thumbnail.jpg captions.en.srt metadata.md metadata.json qa.json screenplay.json build.log $(cd "$O" && ls qa-report.md bench.json youtube_thumbnail.jpg hook.json chapters.txt 2>/dev/null)"
+            L="final.mp4 thumbnail.jpg captions.en.srt metadata.md metadata.json qa.json screenplay.json build.log $(cd "$O" && ls qa-report.md bench.json youtube_thumbnail.jpg hook.json chapters.txt 2>/dev/null || true)"
           else
-            L="build.log $(cd "$O" && ls qa.json qa-report.md 2>/dev/null)"
+            L="build.log $(cd "$O" && ls qa.json qa-report.md 2>/dev/null || true)"
           fi
           K="$RUNNER_TEMP/k"; openssl rand -hex 32 | tr -d '\n' > "$K"
           tar -cf - -C "$O" $L | openssl enc -aes-256-cbc -pbkdf2 -iter 200000 -salt -pass "file:$K" -out "$ID.bundle.enc"
@@ -145,7 +146,7 @@ jobs:
           gh release delete "$tag" -R "$GITHUB_REPOSITORY" -y --cleanup-tag 2>/dev/null || true
           gh release create "$tag" -R "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --prerelease --title "$ID render (encrypted)" \
             --notes "Encrypted Toon Universe render of $ID. Not published anywhere." "$ID.bundle.enc" "$ID.key.enc" "$ID.bundle.sha256"
-          echo "published $tag"
+          echo "published $tag"; echo "::notice title=$ID::published $tag"
       - name: Wipe working files
         if: always()
         run: rm -rf "$GITHUB_WORKSPACE/../w" "$RUNNER_TEMP/s" "$RUNNER_TEMP/build.log" ./*.bundle.enc
