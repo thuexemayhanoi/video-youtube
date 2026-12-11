@@ -1,0 +1,151 @@
+name: Toon Films (parallel, sealed screenplays)
+
+# Renders full Toon Universe episodes (1920x1080, 10-15 min) from screenplays the owner's session already wrote,
+# on up to 10 free GitHub-hosted runners. Same pipeline, encoder settings and QA gates as the owner's machine
+# (toon/pipeline/make_episode.sh). No paid API: no screenplay writing, no runtime fit; an episode whose timeline falls
+# outside 615-885 s stops (exit 4) and is reported, never rewritten here.
+# Trigger: push toon/film-queue/<batch>.json = {"ids": [...], "keyring": "<batch>.keyring.enc"} to main.
+#
+# Security (public repository), same model as shorts.yml:
+#   * push to main only, this repository only: no pull_request / pull_request_target / workflow_run triggers, so forks
+#     and untrusted pull requests never get TOON_RUN_KEY.
+#   * TOON_RUN_KEY (repository secret, set by the owner) only decrypts the batch keyring committed next to the queue
+#     file; the keyring holds <ID>/screenplay.json per episode (AES-256-CBC, PBKDF2 200k). No private key on a runner.
+#   * screenplay, voices, mix and every intermediate file live under ../w, outside the checkout; restore-only caches
+#     of public tools, no artifacts, and only the pipeline's timestamped step lines and QA numbers reach the log.
+#   * results leave the runner only as an AES-256 bundle whose key is wrapped with toon/keys/toon-pub.pem, published as
+#     prerelease toon-<ID> (the format toon/pipeline/fetch_release.sh and deliver_prep.sh already read);
+#     a failed episode goes to toon-<ID>-failed-<run_id> (build log + QA only).
+#   * episodes that already have a toon-<ID> release are skipped, so a re-push never renders a film twice.
+on:
+  push:
+    branches: [main]
+    paths: ["toon/film-queue/*.json"]
+
+permissions:
+  contents: write   # create the encrypted result release; nothing else
+
+jobs:
+  plan:
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main' && github.repository == 'thuexemayhanoi/video-youtube'
+    runs-on: ubuntu-24.04
+    outputs:
+      ids: ${{ steps.ids.outputs.ids }}
+      keyring: ${{ steps.ids.outputs.keyring }}
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 2, persist-credentials: false }
+      - id: ids
+        env:
+          GH_TOKEN: ${{ github.token }}
+          HAS_KEY: ${{ secrets.TOON_RUN_KEY != '' }}
+        run: |
+          set -eu
+          [ "$HAS_KEY" = "true" ] || { echo "::warning::repository secret TOON_RUN_KEY is not set: nothing started"; echo "ids=[]" >> "$GITHUB_OUTPUT"; exit 0; }
+          f=$(git diff --name-only --diff-filter=AM HEAD~1 HEAD -- 'toon/film-queue/*.json' | head -1)
+          [ -n "$f" ] || { echo "ids=[]" >> "$GITHUB_OUTPUT"; exit 0; }
+          keyring=$(python3 -c "import json,sys,re;k=json.load(open(sys.argv[1]))['keyring'];assert re.fullmatch(r'[A-Za-z0-9_.-]+\.keyring\.enc',k);print(k)" "$f")
+          todo=""
+          for id in $(python3 -c "import json,sys,re;[print(i) for i in json.load(open(sys.argv[1]))['ids'] if re.fullmatch(r'[A-Z]{2}-\d{2}',i)]" "$f"); do
+            if gh release view "toon-$id" >/dev/null 2>&1; then echo "skip $id (already rendered)"; else todo="$todo $id"; fi
+          done
+          ids=$(python3 -c "import json,sys;print(json.dumps(sys.argv[1:]))" $todo)
+          echo "ids=$ids" >> "$GITHUB_OUTPUT"; echo "keyring=$keyring" >> "$GITHUB_OUTPUT"; echo "to render: $ids"
+
+  film:
+    needs: plan
+    if: needs.plan.outputs.ids != '[]' && github.repository == 'thuexemayhanoi/video-youtube'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 240
+    strategy:
+      fail-fast: false
+      max-parallel: 10
+      matrix:
+        id: ${{ fromJSON(needs.plan.outputs.ids) }}
+    env:
+      ID: ${{ matrix.id }}
+      LEMO: ${{ github.workspace }}/../lemo-opuscar
+      LEMO_REF: 439b98af
+      TOON_EPISODES: ${{ github.workspace }}/../w/episodes
+      TOON_WORK: ${{ github.workspace }}/../w/work
+      WORKERS: "3"
+      FPS: "30"
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+        with: { persist-credentials: false }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - uses: actions/setup-node@v4
+        with: { node-version: "22" }
+      - name: Restore Lemo + browser (public tools only; never saved from this workflow)
+        uses: actions/cache/restore@v4
+        with:
+          path: |
+            ${{ github.workspace }}/../lemo-opuscar
+            ~/.cache/ms-playwright
+          key: lemo-${{ env.LEMO_REF }}-v1
+      - name: Lemo-Opuscar (MIT code) + Kokoro voice pack
+        run: |
+          if [ ! -f "$LEMO/core/tts/kokoro-v1.0.onnx" ]; then
+            rm -rf "$LEMO"; git clone --filter=blob:none --no-checkout https://github.com/lemomo-ai/lemo-opuscar.git "$LEMO"
+            cd "$LEMO" && git sparse-checkout set --no-cone '/*' '!/styles/*/demo/' && git checkout -q "$LEMO_REF"
+            npm ci --omit=dev
+            curl -fsSL -o core/tts/kokoro-v1.0.onnx https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/kokoro-v1.0.onnx
+            curl -fsSL -o core/tts/voices-v1.0.bin https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/voices-v1.0.bin
+          fi
+          cd "$LEMO" && [ -d node_modules ] || npm ci --omit=dev
+          python -m venv "$LEMO/.venv" && "$LEMO/.venv/bin/pip" install -q numpy scipy soundfile soxr pillow fonttools kokoro-onnx
+          cd "$LEMO" && node node_modules/playwright-core/cli.js install --with-deps chromium >/dev/null
+      - name: Restore FFmpeg
+        uses: actions/cache/restore@v4
+        with: { path: ~/ffbin, key: ffmpeg-btbn-n8.1-v1 }
+      - name: FFmpeg 8.1 (static, BtbN builds on GitHub)
+        run: |
+          mkdir -p ~/ffbin && cd ~/ffbin
+          if [ ! -x ffmpeg ]; then
+            curl -fsSL --retry 5 --retry-all-errors -o ff.tar.xz https://github.com/BtbN/FFmpeg-Builds/releases/download/latest/ffmpeg-n8.1-latest-linux64-gpl-8.1.tar.xz || curl -fsSL --retry 5 -o ff.tar.xz https://github.com/BtbN/FFmpeg-Builds/releases/download/latest/ffmpeg-master-latest-linux64-gpl.tar.xz
+            tar -xJf ff.tar.xz --strip-components=2 --wildcards '*/bin/ffmpeg' '*/bin/ffprobe' && rm ff.tar.xz
+          fi
+          ./ffmpeg -version | head -1; echo "$HOME/ffbin" >> "$GITHUB_PATH"
+      - name: Unlock screenplay (keyring -> <ID>/screenplay.json, outside the checkout)
+        env:
+          TOON_RUN_KEY: ${{ secrets.TOON_RUN_KEY }}
+          KEYRING: ${{ needs.plan.outputs.keyring }}
+        run: |
+          set -eu; umask 077
+          [ -n "$TOON_RUN_KEY" ] || { echo "::error::repository secret TOON_RUN_KEY is not set"; exit 3; }
+          S="$RUNNER_TEMP/s"; mkdir -p "$S" "$TOON_EPISODES" "$TOON_WORK"
+          printf '%s' "$TOON_RUN_KEY" > "$S/run.key"
+          openssl enc -d -aes-256-cbc -pbkdf2 -iter 200000 -pass "file:$S/run.key" -in "toon/film-queue/$KEYRING" | tar -xf - -C "$TOON_EPISODES" "$ID/screenplay.json"
+          rm -rf "$S"; ls "$TOON_EPISODES/$ID"
+      - name: Film (make_episode.sh, no paid API)
+        run: |
+          set -u; rc=0
+          sh toon/pipeline/make_episode.sh "$ID" > "$RUNNER_TEMP/build.log" 2>&1 || rc=$?
+          grep -E '^\[[0-9:]+\] [A-Z]{2}-[0-9]{2} ' "$RUNNER_TEMP/build.log" | sed 's#/[^ ]*/##' || true
+          python3 -c "import json,sys;q=json.load(open(sys.argv[1]));print(q['status'],sum(g['pass'] for g in q['gates']),'/',len(q['gates']));[print('FAIL',g['gate']) for g in q['gates'] if not g['pass']]" "$TOON_WORK/$ID/out/qa.json" 2>/dev/null || true
+          echo "exit $rc"; exit $rc
+      - name: Seal results to the owner key and publish
+        if: always()
+        run: |
+          set -eu; umask 077
+          O="$TOON_WORK/$ID/out"; mkdir -p "$O"; cp "$RUNNER_TEMP/build.log" "$O/build.log" 2>/dev/null || true
+          cp "$TOON_EPISODES/$ID/screenplay.json" "$O/screenplay.json" 2>/dev/null || true
+          tag="toon-$ID"; grep -q '"status": "PASS"' "$O/qa.json" 2>/dev/null && [ -s "$O/final.mp4" ] || tag="toon-$ID-failed-${{ github.run_id }}"
+          if [ "$tag" = "toon-$ID" ]; then
+            L="final.mp4 thumbnail.jpg captions.en.srt metadata.md metadata.json qa.json screenplay.json build.log $(cd "$O" && ls qa-report.md bench.json youtube_thumbnail.jpg hook.json chapters.txt 2>/dev/null)"
+          else
+            L="build.log $(cd "$O" && ls qa.json qa-report.md 2>/dev/null)"
+          fi
+          K="$RUNNER_TEMP/k"; openssl rand -hex 32 | tr -d '\n' > "$K"
+          tar -cf - -C "$O" $L | openssl enc -aes-256-cbc -pbkdf2 -iter 200000 -salt -pass "file:$K" -out "$ID.bundle.enc"
+          openssl pkeyutl -encrypt -pubin -inkey toon/keys/toon-pub.pem -pkeyopt rsa_padding_mode:oaep -in "$K" -out "$ID.key.enc"
+          rm -f "$K"; sha256sum "$ID.bundle.enc" > "$ID.bundle.sha256"; ls -la "$ID.bundle.enc"
+          gh release delete "$tag" -R "$GITHUB_REPOSITORY" -y --cleanup-tag 2>/dev/null || true
+          gh release create "$tag" -R "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --prerelease --title "$ID render (encrypted)" \
+            --notes "Encrypted Toon Universe render of $ID. Not published anywhere." "$ID.bundle.enc" "$ID.key.enc" "$ID.bundle.sha256"
+          echo "published $tag"
+      - name: Wipe working files
+        if: always()
+        run: rm -rf "$GITHUB_WORKSPACE/../w" "$RUNNER_TEMP/s" "$RUNNER_TEMP/build.log" ./*.bundle.enc
