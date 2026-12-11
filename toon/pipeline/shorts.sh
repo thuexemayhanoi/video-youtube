@@ -40,6 +40,7 @@ else (cd "$LEMO" && node core/render/video.mjs "$SW/page" --fps 30 --workers "$W
 log "audio + mux"
 FO=$(python3 -c "print(round($LEN-.6,3))")
 MR=$(python3 -c "print(min(9000, int(56e6*8/1000/$LEN - 200)))")   # video kbps cap: whole file < 60 MB at any length
+FFROM=$(python3 -c "print(round($FFROM + ${AUDIO_SHIFT:-0}, 3))")   # AUDIO_SHIFT (s): constant voice/mix offset measured by drift_check.py (lag ms -> -lag/1000)
 ffmpeg -v error -y -ss "$FFROM" -t "$LEN" -i "$D/final.mp4" -vn -af "afade=t=in:d=0.08,afade=t=out:st=$FO:d=0.6,loudnorm=I=-14:TP=-1.5:LRA=11" -ar 48000 -ac 2 "$SW/audio.wav"
 SLUG=$(python3 -c "import json,re,sys;t=json.load(open(sys.argv[1]))['youtube_title'].split(' | ')[0];print(re.sub(r'[^A-Za-z0-9]+','-',t).strip('-'))" "$D/metadata.json")
 MP4="$OUT/${ID}-S1_${SLUG}_Short_1080x1920.mp4"
