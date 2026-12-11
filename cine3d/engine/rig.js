@@ -114,6 +114,7 @@ export function makeKid(look, spec) {
     const tail = part(look, new THREE.BoxGeometry(.07, .2, .03), M(['cloth', S.scarf])); tail.position.set(.06, -.08, .09); tail.rotation.z = .2; J.neck.add(tail); J.scarfTail = tail; }
   if (S.backpack) { const bp = part(look, roundedBox(.24, .26, .12, .04, look), M(['cloth', S.backpack])); bp.position.set(0, .16, -.15); J.spine.add(bp); }
   if (S.coat) { const c = part(look, new THREE.CylinderGeometry(.16, .22, .3, segs(look, 18), 1, true), top); c.position.y = -.02; c.material.side = THREE.DoubleSide; J.hips.add(c); }
+  if (S.build === 'hero') { heroBuild(look, S, J, { head, nose, neck, torso, skin, M }); root.userData = { kind: 'kid', J, S, height: 1.55 * S.scale }; return root; }
   if (S.build === 'lady') { ladyBuild(look, S, J, { head, nose, neck, torso, skin, top, hair, M }); root.userData = { kind: 'kid', J, S, height: 1.5 * S.scale }; return root; }
   root.userData = { kind: 'kid', J, S, height: 1.3 * S.scale };
   return root;
@@ -257,13 +258,14 @@ export function makeBot(look, spec) {
   return root;
 }
 
-export function makeCharacter(look, spec) { return spec.kind === 'bot' ? makeBot(look, spec) : makeKid(look, spec); }
+export function makeCharacter(look, spec) { return spec.kind === 'bot' ? makeBot(look, spec) : spec.kind === 'horse' ? makeHorse(look, spec) : makeKid(look, spec); }
 
 // ---------------------------------------------------------------------------------------------------------------- pose
 // st = { t (shot-local s), T (film s), action, speed (m/s while moving), dist (m walked), u (0..1 progress of a one-shot action),
 //        expr {face params}, talk 0..1, look {yaw, pitch} (rad, relative to body), blink seed }
 export function pose(ch, st) {
   const { kind, J } = ch.userData; const T = st.T, a = st.action || 'idle';
+  if (kind === 'horse') { horsePose(J, a, st, T); return; }
   // reset
   for (const k of ['hips', 'spine', 'chest', 'neck', 'head', 'shL', 'shR', 'elL', 'elR', 'hipL', 'hipR', 'knL', 'knR', 'anL', 'anR', 'hover', 'ant'])
     if (J[k]) J[k].rotation.set(0, 0, 0);
@@ -313,6 +315,12 @@ function kidPose(J, a, st, T, br) {
       J.hips.position.y = .55 - crouch * .16 + air * (st.height ?? .9);
       J.hipL.rotation.x = -crouch * 1 - air * .5; J.hipR.rotation.x = -crouch * 1 + air * .3; J.knL.rotation.x = crouch * 1.6 + air * 1.2; J.knR.rotation.x = crouch * 1.6 + air * .5;
       J.shL.rotation.z = -.4 - air * 2.0; J.shR.rotation.z = .4 + air * 2.0; lean(crouch * .4 - air * .1); break; }
+    case 'ride': case 'rideRaise': {   // astride a horse saddle (hips at the saddle pivot)
+      J.hips.position.y = .55; J.hipL.rotation.set(-1.25, 0, -.5); J.hipR.rotation.set(-1.25, 0, .5); J.knL.rotation.x = J.knR.rotation.x = 1.45; J.anL.rotation.x = J.anR.rotation.x = -.3;
+      lean(.22); J.shL.rotation.x = -.9; J.elL.rotation.x = -.9; J.shL.rotation.z = -.15;
+      if (a === 'rideRaise') { const sw = Math.sin(T * 5) * .25; J.shR.rotation.x = -2.2 + sw; J.shR.rotation.z = 1.0; J.elR.rotation.x = -.25; lean(-.18); J.head.rotation.x -= .15; }
+      else { J.shR.rotation.x = -.9; J.elR.rotation.x = -.9; J.shR.rotation.z = .15; }
+      break; }
     case 'reach': J.shR.rotation.x = -2.0; J.elR.rotation.x = -.2; J.shL.rotation.x = -.6; J.head.rotation.x -= .3; lean(-.08); break;
     case 'laugh': J.head.rotation.x -= .15 + Math.abs(Math.sin(T * 10)) * .08; lean(-.06 + Math.abs(Math.sin(T * 10)) * .05); J.shL.rotation.x = J.shR.rotation.x = -.5; J.elL.rotation.x = J.elR.rotation.x = -1.4; break;
   }
@@ -373,4 +381,107 @@ function face(ch, st) {
     J.mouth.visible = shape !== 'neutral' || talk > 0; J.mouth.rotation.z = E.smile >= 0 ? Math.PI : 0;
     J.mouth.scale.set(1 + talk * .3, Math.max(.3, Math.abs(E.smile)) + talk * .8, 1);
   }
+}
+
+// ------------------------------------------------------------------------------------------------- hero (v3)
+// Armoured warrior on the adult proportions of 'lady': iron cuirass + pauldrons + tassets, helmet, cape, topknot, strong brows.
+function heroBuild(look, S, J, R) {
+  const { head, nose, neck, torso, skin, M } = R;
+  const iron = makeMat(look, 'metal', S.armor || '#4a4f57', { rough: .38 }), gold = makeMat(look, 'metal', S.trimMetal || '#b8903a', { rough: .3 });
+  const cloth = (c) => withBump(M(['cloth', c]), weave(), look.id === 'celshaded' ? 0 : .5);
+  J.hips.position.y = J.hipsY = .68; J.chest.position.y = .34; J.neck.position.y = .07; neck.scale.set(1.25, 1.2, 1.25); neck.position.y = .03;
+  J.head.position.y = .1; J.head.scale.setScalar(.78);
+  torso.scale.set(1.02, 1.18, .85); torso.position.y = .16; torso.material = iron;
+  for (const k of ['knL', 'knR']) J[k].position.y = -.31; for (const k of ['anL', 'anR']) J[k].position.y = -.28;
+  for (const k of ['hipL', 'hipR']) { const th = J[k].children[0]; th.scale.set(1, 1.2, 1); th.position.y = -.14; }
+  for (const k of ['shL', 'shR']) { const sh = J[k], sx = Math.sign(sh.position.x); sh.position.x = sx * .19; sh.position.y = .04;
+    const pd = part(look, sph(look, .1, 18, 12, 0, Math.PI * 2, 0, Math.PI * .55), iron); pd.position.y = .0; pd.scale.set(1.1, .9, 1.05); sh.add(pd);
+    const el = sh.children.find(c => c.name === 'elbow'); const br = part(look, new THREE.CylinderGeometry(.052, .06, .12, segs(look, 12)), iron); br.position.y = -.1; el.add(br); }
+  // cuirass plates + belt + tassets
+  for (let i = 0; i < 4; i++) { const b = part(look, new THREE.TorusGeometry(.13 - i * .004, .012, 6, segs(look, 24)), gold, { outline: false }); b.rotation.x = Math.PI / 2; b.position.y = .05 + i * .08; b.scale.set(1.02, .82, 1); J.spine.add(b); }
+  const belt = part(look, new THREE.TorusGeometry(.14, .026, 8, segs(look, 24)), cloth(S.sash || '#a8323c'), { outline: false }); belt.rotation.x = Math.PI / 2; belt.position.y = .0; belt.scale.set(1.02, .85, 1); J.spine.add(belt);
+  const tas = part(look, new THREE.CylinderGeometry(.15, .24, .3, segs(look, 16), 1, true), iron); tas.material = iron.clone(); tas.material.side = THREE.DoubleSide; tas.position.y = -.12; J.hips.add(tas);
+  // face: strong brows, straight mouth line, no blush
+  head.scale.set(.92, 1.08, .96);
+  const jaw = part(look, sph(look, .16, 28, 20), skin); jaw.position.set(0, .08, .025); jaw.scale.set(1, .82, .9); J.head.add(jaw);
+  for (const c of [...J.face.children]) if (c.geometry && c.geometry.type === 'CircleGeometry') c.visible = false;
+  for (const e of J.eyes) { e.g.position.set(e.sx * .068, .012, .158); e.g.children[0].scale.set(.85, .7, .55); e.p.geometry = sph(look, .022, 16, 12); e.brow.scale.set(1.5, 1.25, 1); }
+  nose.scale.set(.8, 1.15, 1); nose.position.set(0, -.03, .195);
+  // hair topknot + helmet
+  const hm = M(['hair', S.hair || '#17110f']);
+  const capH = part(look, sph(look, .212, 28, 16, 0, Math.PI * 2, 0, Math.PI * .5), hm); capH.position.set(0, .16, -.01); capH.rotation.x = -.25; J.head.add(capH);
+  if (S.helmet !== false) {
+    const hel = part(look, sph(look, .235, 28, 16, 0, Math.PI * 2, 0, Math.PI * .48), iron); hel.position.set(0, .17, -.01); hel.rotation.x = -.1; J.head.add(hel);
+    const rim = part(look, new THREE.TorusGeometry(.232, .018, 8, segs(look, 32)), gold, { outline: false }); rim.rotation.x = Math.PI / 2 - .1; rim.position.set(0, .18, -.01); J.head.add(rim);
+    const spike = part(look, new THREE.ConeGeometry(.04, .2, segs(look, 10)), gold); spike.position.set(0, .48, -.03); J.head.add(spike);
+    const plume = part(look, new THREE.ConeGeometry(.05, .22, segs(look, 10)), cloth(S.sash || '#a8323c')); plume.position.set(0, .56, -.07); plume.rotation.x = -.6; J.head.add(plume);
+    for (const sx of [-1, 1]) { const fl = part(look, new THREE.BoxGeometry(.03, .16, .14), iron); fl.position.set(sx * .2, .07, -.02); fl.rotation.z = sx * .15; J.head.add(fl); }
+  } else { const knot = part(look, sph(look, .075, 14, 10), hm); knot.position.set(0, .4, -.04); J.head.add(knot); }
+  if (S.cape) { const cg = new THREE.CylinderGeometry(.2, .46, 1.0, segs(look, 28), 6, true, Math.PI * .58, Math.PI * .84); const cM = cloth(S.cape); cM.side = THREE.DoubleSide;
+    const cp = part(look, cg, cM); cp.position.set(0, -.47, -.05); J.chest.add(cp); J.cape = cp; }
+}
+
+// ------------------------------------------------------------------------------------------------- horse (v3)
+// Quadruped rig, faces +z. Joints: body, neck, head, legs (lfFL..), tail, saddle (rider mount), fire (nostril flames).
+// spec: { kind:'horse', color, mane:'fire'|color, fire:true, scale }
+export function makeHorse(look, spec) {
+  const S = Object.assign({ color: '#3d4248', scale: 1, mane: 'fire', fire: true }, spec);
+  const body = makeMat(look, S.metal === false ? 'cloth' : 'metal', S.color, { rough: .42 }), dark = makeMat(look, 'metal', '#24272b', { rough: .5 });
+  const flameM = new THREE.MeshBasicMaterial({ color: '#ff8a2a', transparent: true, opacity: .92, blending: THREE.AdditiveBlending, depthWrite: false });
+  const flameC = new THREE.MeshBasicMaterial({ color: '#ffe27a', transparent: true, opacity: .95, blending: THREE.AdditiveBlending, depthWrite: false });
+  const root = new THREE.Group(); root.name = S.id; root.scale.setScalar(S.scale); const J = { root };
+  J.body = piv(root, 0, 1.22, 0, 'body');
+  const barrel = part(look, cap(look, .3, .85), body); barrel.rotation.x = Math.PI / 2; barrel.scale.set(.95, 1, 1.05); J.body.add(barrel);
+  const chest = part(look, sph(look, .33, 22, 16), body); chest.position.set(0, .03, .5); chest.scale.set(.9, 1, .85); J.body.add(chest);
+  const rump = part(look, sph(look, .34, 22, 16), body); rump.position.set(0, .05, -.52); rump.scale.set(.95, .95, .9); J.body.add(rump);
+  for (let i = 0; i < 3; i++) { const b = part(look, new THREE.TorusGeometry(.3, .014, 6, segs(look, 24)), dark, { outline: false }); b.position.z = -.2 + i * .2; J.body.add(b); }   // iron hoops
+  J.neck = piv(J.body, 0, .22, .62, 'neck'); J.neck.rotation.x = .75;
+  const nk = part(look, cap(look, .16, .5), body); nk.position.y = .3; nk.scale.set(.85, 1, 1.05); J.neck.add(nk);
+  J.head = piv(J.neck, 0, .62, 0, 'head'); J.head.rotation.x = -1.55;
+  const hd = part(look, cap(look, .12, .38), body); hd.position.set(0, -.22, .04); J.head.add(hd);
+  const muz = part(look, sph(look, .12, 16, 12), body); muz.position.set(0, -.44, .07); muz.scale.set(1, .9, 1.05); J.head.add(muz);
+  for (const sx of [-1, 1]) { const ear = part(look, new THREE.ConeGeometry(.04, .14, segs(look, 8)), body); ear.position.set(sx * .07, .02, -.02); ear.rotation.set(-.3, 0, -sx * .2); J.head.add(ear);
+    const eye = part(look, sph(look, .028, 10, 8), makeMat(look, 'emissive', '#ffb040', { emissive: '#ff7a1a' }), { outline: false }); eye.position.set(sx * .105, -.12, .05); J.head.add(eye); }
+  // fire breath from the nostrils (points along the muzzle, -y of head)
+  J.fire = new THREE.Group(); J.fire.position.set(0, -.56, .08); J.fire.rotation.x = Math.PI; J.head.add(J.fire); J.flames = [];
+  if (S.fire) for (let i = 0; i < 5; i++) { const f = new THREE.Mesh(new THREE.ConeGeometry(.05 + i * .012, .35 + i * .07, 10, 1, true), i % 2 ? flameC : flameM);
+    f.position.set((i - 2) * .02, .18 + i * .04, 0); J.fire.add(f); J.flames.push(f); }
+  // mane: flame tongues along the neck
+  J.mane = [];
+  for (let i = 0; i < 9; i++) { const m = new THREE.Mesh(new THREE.ConeGeometry(.06, .22, 8), S.mane === 'fire' ? (i % 2 ? flameC : flameM) : makeMat(look, 'hair', S.mane));
+    m.position.set(0, .06 + i * .065, -.13); m.rotation.x = -1.3; J.neck.add(m); J.mane.push(m); }
+  // legs: hip/shoulder → knee → hoof
+  const legs = [['FL', -.17, .5], ['FR', .17, .5], ['BL', -.17, -.5], ['BR', .17, -.5]];
+  for (const [n, x, z] of legs) { const hp = piv(J.body, x, -.12, z, 'leg' + n);
+    const up = part(look, cap(look, .085, .38), body); up.position.y = -.27; hp.add(up);
+    const kn = piv(hp, 0, -.55, 0, 'knee' + n); const lo = part(look, cap(look, .055, .4), body); lo.position.y = -.24; kn.add(lo);
+    const hoof = part(look, new THREE.CylinderGeometry(.07, .085, .09, segs(look, 12)), dark); hoof.position.y = -.5; kn.add(hoof);
+    J['leg' + n] = hp; J['knee' + n] = kn; }
+  J.tail = piv(J.body, 0, .2, -.78, 'tail'); J.tailF = [];
+  for (let i = 0; i < 5; i++) { const t = new THREE.Mesh(new THREE.ConeGeometry(.07 - i * .008, .5, 8), S.mane === 'fire' ? (i % 2 ? flameC : flameM) : makeMat(look, 'hair', S.mane)); t.position.set((i - 2) * .02, -.25, -.08); t.rotation.x = Math.PI - .5; J.tail.add(t); J.tailF.push(t); }
+  J.saddle = piv(J.body, 0, .3, .02, 'saddle');
+  const sd = part(look, new THREE.CylinderGeometry(.24, .24, .08, segs(look, 18), 1, false, -Math.PI / 2, Math.PI), makeMat(look, 'cloth', S.saddle || '#8a2b2b')); sd.rotation.z = Math.PI / 2; sd.position.y = -.02; sd.scale.set(1, 1.3, 1); J.saddle.add(sd);
+  root.userData = { kind: 'horse', J, S, height: 1.7 * S.scale };
+  return root;
+}
+
+function horsePose(J, a, st, T) {
+  const leap = a === 'leap', move = a === 'gallop' || a === 'run' || a === 'walk' || (a !== 'idle' && st.sp > .5) || leap;
+  const ph = (st.dist || 0) / 2.6 * Math.PI * 2, s = Math.sin(ph), c = Math.cos(ph);
+  J.body.position.y = 1.22; J.body.rotation.set(0, 0, 0); J.neck.rotation.x = .75; J.head.rotation.x = -1.55; J.tail.rotation.set(0, 0, 0);
+  const L = (n, hip, knee) => { J['leg' + n].rotation.x = hip; J['knee' + n].rotation.x = knee; };
+  if (leap) { const u = st.u ?? 0, k = Math.sin(Math.min(1, u * 3) * Math.PI / 2);
+    J.body.rotation.x = -.38 * k; L('FL', -1.1 * k, 1.6 * k); L('FR', -.9 * k, 1.4 * k); L('BL', .9 * k, -.3 * k); L('BR', 1.0 * k, -.2 * k);
+    J.neck.rotation.x = .95; J.head.rotation.x = -1.35; J.tail.rotation.x = .6; }
+  else if (move) { // transverse gallop: hinds then fores, half-cycle apart, with body rock
+    L('BL', s * .7, Math.max(0, -c) * 1.1); L('BR', Math.sin(ph + .5) * .7, Math.max(0, -Math.cos(ph + .5)) * 1.1);
+    L('FL', Math.sin(ph + Math.PI) * .75, -Math.max(0, Math.cos(ph + Math.PI)) * -1.3); L('FR', Math.sin(ph + Math.PI + .5) * .75, -Math.max(0, Math.cos(ph + Math.PI + .5)) * -1.3);
+    J.body.position.y = 1.22 + Math.abs(Math.sin(ph)) * .1; J.body.rotation.x = Math.sin(ph) * .08;
+    J.neck.rotation.x = .75 + Math.sin(ph + 1) * .12; J.head.rotation.x = -1.55 - Math.sin(ph + 1) * .08; J.tail.rotation.x = .45 + Math.sin(ph * 2) * .1; }
+  else { L('FL', 0, 0); L('FR', 0, 0); L('BL', 0, 0); L('BR', 0, 0); J.neck.rotation.x = .75 + Math.sin(T * 1.5) * .03; J.tail.rotation.z = Math.sin(T * 2) * .15; }
+  // flames flicker (deterministic)
+  const fire = a === 'idle' ? .45 : 1;
+  J.flames.forEach((f, i) => { const k = (.7 + .5 * Math.abs(noise1(T * 9 + i, i + 3))) * fire; f.scale.set(.8 + .4 * k, k * (1 + i * .1), .8 + .4 * k); });
+  J.mane.forEach((m, i) => { const k = .75 + .45 * Math.abs(noise1(T * 7 + i * .7, i + 11)); m.scale.set(1, k, 1); m.rotation.x = -1.3 - (move ? .4 : 0) + noise1(T * 5 + i, i) * .15; });
+  J.tailF.forEach((t, i) => { t.scale.set(1, .8 + .4 * Math.abs(noise1(T * 6 + i, i + 21)), 1); });
 }

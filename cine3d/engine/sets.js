@@ -47,7 +47,7 @@ function meadow(look, o) {
   const fl = new THREE.InstancedMesh(new THREE.SphereGeometry(.035, 6, 4), makeMat(look, 'cloth', '#ffffff'), 500); const fc = ['#f7d154', '#f28fb0', '#ffffff', '#b38cf0'];
   for (let i = 0; i < 500; i++) { const a = r() * 6.28, d = 1.5 + Math.sqrt(r()) * 12; M.compose(new THREE.Vector3(Math.cos(a) * d, .2 + r() * .08, Math.sin(a) * d), q.identity(), sc.setScalar(1)); fl.setMatrixAt(i, M); fl.setColorAt(i, new THREE.Color(fc[i % 4])); }
   G.add(fl);
-  for (let i = 0; i < 26; i++) { const a = r() * 6.28, d = 9 + r() * 22; if (Math.sin(a) * d > 1.5 && Math.abs(Math.cos(a) * d + 1) < 10) continue; G.add(tree(look, r, Math.cos(a) * d, Math.sin(a) * d, .9 + r() * .9, r() < .4 ? 'pine' : 'round', ['#3f6b35', '#557f3c', '#2f5530'])); }
+  if (!o.noTrees) for (let i = 0; i < 26; i++) { const a = r() * 6.28, d = 9 + r() * 22; if (Math.sin(a) * d > 1.5 && Math.abs(Math.cos(a) * d + 1) < 10) continue; G.add(tree(look, r, Math.cos(a) * d, Math.sin(a) * d, .9 + r() * .9, r() < .4 ? 'pine' : 'round', ['#3f6b35', '#557f3c', '#2f5530'])); }
   // the old lantern post: the film's hero prop
   const post = new THREE.Group(); post.position.set(0, 0, -1.5);
   const pole = mesh(look, new THREE.CylinderGeometry(.05, .07, 2.1, segs(look, 10)), makeMat(look, 'metal', '#3a3a3e', { rough: .5 })); pole.position.y = 1.05; post.add(pole);
@@ -305,5 +305,37 @@ function forest(look, o) {
   return { ...M0, group: G, props: { ...M0.props, ...props }, update, fog: { color: '#c98f6a', near: 12, far: 60 } };
 }
 
-export const SETS = { meadow, island, rooftops, kitchen, desk, forest };
+// ------------------------------------------------------------------ bamboo plain at dawn (Vietnamese legend: Thánh Gióng)
+function bambooStalk(look, h, r0, col, leafM) {
+  const g = new THREE.Group(), n = Math.max(4, Math.round(h / .45));
+  const st = mesh(look, new THREE.CylinderGeometry(r0 * .7, r0, h, segs(look, 8)), makeMat(look, 'wood', col), { outline: false }); st.position.y = h / 2; g.add(st);
+  for (let i = 1; i < n; i++) { const k = mesh(look, new THREE.TorusGeometry(r0 * (1 - i / n * .3), r0 * .18, 4, segs(look, 10)), makeMat(look, 'wood', '#6f8a3a'), { outline: false, cast: false }); k.rotation.x = Math.PI / 2; k.position.y = i * h / n; g.add(k); }
+  for (let i = 0; i < 9; i++) { const lf = mesh(look, new THREE.ConeGeometry(.06, .42, 4), leafM, { outline: false }); const a = i * 2.4, y = h * (.55 + (i / 9) * .45);
+    lf.position.set(Math.cos(a) * .16, y, Math.sin(a) * .16); lf.rotation.set(Math.sin(a) * 1.2, 0, Math.cos(a) * 1.2 + .4); g.add(lf); }
+  return g;
+}
+function bambooClump(look, r, n, h, leafM) { const g = new THREE.Group();
+  for (let i = 0; i < n; i++) { const b = bambooStalk(look, h * (.75 + r() * .4), .045 + r() * .02, r() < .5 ? '#8fae4a' : '#a7b85a', leafM); const a = r() * 6.28, d = r() * .35;
+    b.position.set(Math.cos(a) * d, 0, Math.sin(a) * d); b.rotation.set((r() - .5) * .18, r() * 6, (r() - .5) * .18); g.add(b); }
+  return g; }
+function bamboo(look, o) {
+  const M0 = meadow(look, { ...o, noTrees: true }), G = M0.group, r = rng(91), props = {};
+  M0.props.lantern.group.visible = false;
+  const leafM = makeMat(look, 'foliage', '#5f8f3a');
+  for (let i = 0; i < 90; i++) { const a = r() * 6.28, d = 9 + r() * 34; const x = Math.cos(a) * d + 10, z = Math.sin(a) * d;
+    if (z > -6 && z < 11 && x > -22 && x < 34) continue;
+    const c = bambooClump(look, r, 5 + Math.floor(r() * 6), 4 + r() * 3, leafM); c.position.set(x, 0, z); G.add(c); }
+  // Núi Sóc: distant mountain range
+  const mm = makeMat(look, 'stone', '#6f7f8a');
+  for (let i = 0; i < 9; i++) { const m = mesh(look, new THREE.ConeGeometry(14 + r() * 10, 22 + r() * 16, segs(look, 9)), mm, { outline: false, cast: false });
+    m.position.set(-60 + i * 16 + r() * 6, 6, -85 - r() * 20); m.rotation.y = r() * 3; G.add(m); }
+  // the uprooted bamboo clump Gióng swings (attach target)
+  const club = bambooClump(look, rng(5), 5, 3.2, leafM); const roots = mesh(look, new THREE.SphereGeometry(.28, segs(look, 10), segs(look, 8)), makeMat(look, 'ground', '#5a4030'));
+  roots.scale.set(1, .6, 1); club.add(roots); club.position.set(0, -60, 0); G.add(club); props.bamboo = { group: club };
+  const update = (T, film) => { M0.update(T, { ...film, glow: [[0, 0]] }); };
+  return { ...M0, group: G, props: { ...M0.props, ...props }, update, fog: { color: '#e0a878', near: 22, far: 150 },
+    light: { ...M0.light, sun: '#ffc080', sunI: 2.6, sunDir: [10, 5, -14], shadowExtent: 24 } };
+}
+
+export const SETS = { meadow, island, rooftops, kitchen, desk, forest, bamboo };
 export async function buildSet(name, look, o = {}) { if (!SETS[name]) throw new Error('unknown set ' + name); return await SETS[name](look, o); }

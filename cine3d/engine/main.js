@@ -123,6 +123,12 @@ async function main() {
         expr: exprMix(prevName, exName, eu), exprName: exName, talk, look: lk ? { yaw: lk[0] * D2R, pitch: lk[1] * D2R } : null, seed: id.length * 7 + id.charCodeAt(0) });
       if (ch.userData.J.lamp && B.lamp) ch.userData.J.lamp.intensity = keys(B.lamp, T);
     }
+    for (const [id, ch] of Object.entries(chars)) {   // riders sit on their mount's saddle pivot
+      const B = (F.blocking || {})[id] || {}; if (!B.ride || !ch.visible || !chars[B.ride]) continue;
+      const h = chars[B.ride]; h.updateMatrixWorld(true); const sd = h.userData.J.saddle, v = new THREE.Vector3(), q = new THREE.Quaternion();
+      sd.getWorldPosition(v); sd.getWorldQuaternion(q); ch.quaternion.copy(q);
+      ch.position.copy(v).add(new THREE.Vector3(0, -(ch.userData.J.hipsY || .55) * ch.scale.y + (B.rideY || 0), B.rideZ || 0).applyQuaternion(q));
+    }
     for (const a of attach) {
       const on = T >= a.t0 && T < (a.t1 ?? 1e9);
       if (on) { const [cid, joint] = a.to.split('.'), j = chars[cid].userData.J[joint];
