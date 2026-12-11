@@ -1,5 +1,23 @@
 # Cine3D / Opus3D — checkpoint
 
+## v2 — 2026-12-11 17:00 (+07)
+| Hạng mục | Trạng thái | Bằng chứng |
+|---|---|---|
+| Lemo-Opuscar 439b98a (= upstream main), 99 style + OPUSCAR 98 (98 mục, 17 là 3D) | ✅ | `tools/opuscar98.py list`; bản sao `~/.cine3d/opuscar98_styles.json` |
+| Vá lỗi: `setup.sh` của Lemo xoá `styleboard/` khi cập nhật → OPUSCAR 98 mất | ✅ | `install.sh lemo` thêm lại + chép cache; `opuscar98.py` tự dùng cache |
+| FFmpeg 7.0.2 · Blender 5.3.1 bpy · three.js r170 · VieNeu v3 Turbo · Python venv Lemo (core + music) | ✅ | `install.sh` (idempotent), `vtts doctor` OK |
+| Nhân vật người lớn `engine/kit/adult.js` (IK tay, đi trong áo dài, 9 biểu cảm, vai quynh/chua) | ✅ | `films/_modelsheet ?view=adult|adultfaces` |
+| Bối cảnh cổ trang `engine/kit/court.js` (nhà gỗ lim, chữ Hán thật, sập, mâm, đèn lồng, khói) | ✅ | |
+| 5 look điện ảnh `engine/looks.js` + `engine/postx.js` (rembrandt, gongbi, hamlet, deakins, inkwash) | ✅ | pilot 15 s, Drive "TRẠNG QUỲNH – 5 CINEMATIC PILOTS" |
+| Phim thử 30 s × 5 preset (`films/tq30`, không commit) | ✅ QA PASS | Drive "Cine3D Opus3D v2 – test 5 phong cách 3D (Trạng Quỳnh 30s)" |
+| Báo cáo v2 | ✅ | `docs/REPORT.md` (phần v2) |
+
+Việc tiếp theo v2: (1) chọn phong cách cho phim Trạng Quỳnh dài (chủ dự án); (2) tạc đầu/tay bằng Blender → GLB; (3) thêm vai (vua Lê, quan, lính, cô Điểm, dân) vào `ROLES`; (4) bối cảnh phủ chúa, chợ, đình, bến sông; (5) chạy thử GitHub Actions.
+Nguồn phim (không commit vì repo công khai): `films/trang-quynh`, `films/tq30` — bản .zip trên Drive.
+
+---
+## v1
+
 Cập nhật: 2026-12-11 01:05 (+07). Nhánh git: `cine3d-opus3d` (PR vào main, chưa merge). Quy tắc: một phim chỉ DONE khi MP4 + poster + SRT + qa.json PASS và đã lên Drive (bản xem trước ≤ 7 MB qua connector; MP4 1080p gửi qua app).
 
 ## Đã xong

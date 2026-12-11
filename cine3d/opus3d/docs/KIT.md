@@ -45,3 +45,28 @@ Biểu cảm: `neutral happy joy sad worried surprised angry determined sleepy a
 ## Hợp đồng trang phim (Lemo-Opuscar)
 `window.DUR`, `window.render(t)`, `window.READY`, `window.EV` (cue âm thanh), `window.TEXTS` (readcheck). Tham số URL: `style`, `grade`, `q=draft`,
 `from`/`to` (cắt khúc cho render song song).
+
+## v2 — người lớn, cổ trang, look điện ảnh (2026-12-11)
+```js
+import { makeAdult, ADULT_FACES as FX, mixFace, AP, texMat, ROLES } from './_kit/engine/kit/adult.js';
+import { makeSet } from './_kit/engine/kit/court.js';
+const quynh = makeAdult(S, { role: 'quynh' });                                   // đứng
+const chua = makeAdult(S, { role: 'chua', seated: true, seatY: .507 });           // ngồi xếp bằng
+quynh.pose(AP.merge(AP.stand(t), AP.walk(ph, 1)));   chua.pose({ ...AP.seatRest, ikL: [.05, .08, .3], ikR: [-.12, .13, .3] });  // IK: đích lòng bàn tay trong hệ ngực
+quynh.face({ ...mixFace(FX.humble, FX.sly, k), talk, blink, lookX });            // 9 biểu cảm: neutral impatient hungry humble sly savor curious stunned sheepish
+chua.hold(bowlGroup, 'L', { p: [0, -.05, .035], r: [Math.PI / 2, 0, 0] });         // đạo cụ trong lòng bàn tay
+const set = makeSet(S, { railGap: true });   // set.handBowl, set.chopsticks, set.jar, set.label (key), set.lanterns, set.smoke(t, cam), set.grains
+```
+- Khớp thêm: `footL/R` (bước chân dưới gấu: `stepL/R = [tiến, nhấc, gập]`), `skirt` (vạt áo), `ikL/R` + `poleL/R`, `curlL/R`, `thumbL/R`.
+- Thêm vai: một mục trong `ROLES` (màu da, áo, hoa văn `robePattern`, đai, mũ `osa|xungthien`, bổ tử `crane|dragon`, ria/râu, `heavy`).
+- Tương thích 5 preset: `texMat` theo shading (toon/flat/clay/pbr), đầu low-poly cắt mặt, clay nắn nhẹ.
+
+### Look điện ảnh (`engine/looks.js`, `engine/postx.js`)
+```js
+import { LOOKS, applyLook } from './_kit/engine/looks.js';  import { makePostX } from './_kit/engine/postx.js';
+const S = await createStudio({ style: LOOKS.gongbi.base });  const L = applyLook(S, 'gongbi');  S.light({ ...L.rig, shadow: {...} });
+const post = makePostX(S.renderer, S.scene, S.camera, innerWidth, innerHeight, L.post);   // thay S.frame() bằng post.render(t)
+for (const m of set.key) m.traverse(o => o.layers.enable(2));   // vật giữ màu cho hamlet/inkwash
+```
+Lượt stylize: `oil` (Kuwahara + impasto + canvas), `silk` (men 30 % + vân lụa + nét sâu), `bwkey` (trắng đen, layer 2 giữ màu), `ink` (giấy dó, 5 sắc độ, nét khô, sương xa, son), `none`.
+Thủy mặc: thêm `step: 12` (nhân vật 12 hình/giây) và `paperLift` (nhấc nền cảnh về phía giấy). Phim mẫu: `films/trang-quynh` (5 look × 15 s), `films/tq30` (5 preset × 30 s) — giữ trên Drive.

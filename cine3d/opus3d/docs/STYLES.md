@@ -23,3 +23,13 @@ Ghi chú:
 1. `python3 tools/opuscar98.py show 38` — đọc mô tả, prompt, shot, hướng dẫn đạo diễn (tài liệu của LemoLab, chỉ dùng làm phim của mình).
 2. Chọn preset gần nhất + `?grade=` phù hợp, chỉnh bảng màu/ánh sáng trong `scene.js` theo prompt (màu hex, góc nắng, sương…).
 3. Học **ngữ pháp** (máy quay, màu, nhịp) — không tái tạo nhân vật/cảnh của phim gốc.
+
+## v2 — 5 look điện ảnh (OPUSCAR 98 + Lemo) phủ lên preset
+| Look | Gốc | Preset nền | Hậu kỳ | s/khung (2 vCPU) |
+|---|---|---|---|---|
+| `rembrandt` | OPUSCAR #45 Rembrandt Top-Light Oil Painting | photoreal | đèn đỉnh + Kuwahara sơn dầu + canvas + vecni | 4,8 |
+| `gongbi` | OPUSCAR #60 Gongbi Court Painting on Silk | cel | men lụa 30 %, nét dây sắt nâu, không bóng | 2,0 |
+| `hamlet` | OPUSCAR #21 Deep-Focus Fog Castle, 3D B&W | photoreal | trắng đen bạc, sương, giữ màu vật key | 3,4 |
+| `deakins` | OPUSCAR #80 3D Dusk, Deakins Light | photoreal | nắng 1–2°, giảm bão hòa | 4,4 |
+| `inkwash` | Lemo-Opuscar Chinese Ink Wash | cel | mực 5 sắc độ, giấy dó, 12 hình/giây | 1,6 |
+OPUSCAR 98 đủ 98 mục (`tools/opuscar98.py list`; bản sao cố định `~/.cine3d/opuscar98_styles.json` vì `setup.sh` của Lemo xoá `styleboard/` khi cập nhật).

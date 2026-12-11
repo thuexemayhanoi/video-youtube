@@ -10,8 +10,16 @@ Không sao chép prompt vào repo (prompt là tài liệu CC BY-NC của LemoLab
 import json, os, sys
 LIB = os.environ.get('LIB') or os.environ.get('LEMO_OPUSCAR_HOME') or os.path.expanduser('~/lemo-opuscar')
 SRC = os.path.join(LIB, 'styleboard', 'opuscar98_styles.json')
-if not os.path.exists(SRC):
-    sys.exit(f'không thấy {SRC}: cần bản clone đầy đủ (không sparse) của Lemo-Opuscar — xem install.sh (LEMO_FULL=1)')
+CACHE = os.path.join(os.environ.get('CINE3D_OPT', os.path.expanduser('~/.cine3d')), 'opuscar98_styles.json')
+# setup.sh của Lemo đặt lại sparse-checkout mỗi lần cập nhật → styleboard/ biến mất; giữ bản sao ở ~/.cine3d (install.sh tạo)
+if os.path.exists(SRC):
+    try:
+        os.makedirs(os.path.dirname(CACHE), exist_ok=True)
+        if not os.path.exists(CACHE) or os.path.getmtime(SRC) > os.path.getmtime(CACHE): open(CACHE, 'wb').write(open(SRC, 'rb').read())
+    except OSError: pass
+elif os.path.exists(CACHE): SRC = CACHE
+else:
+    sys.exit(f'không thấy {SRC} (và {CACHE}): chạy  git -C {LIB} sparse-checkout add /styleboard/  rồi chạy lại (install.sh làm việc này)')
 D = json.load(open(SRC)); F = D['films']
 # preset Opus3D gần nhất cho các phong cách 3D/2.5D (để dựng nhanh bằng bộ kit, rồi tinh chỉnh theo prompt)
 NEAR = {1: 'photoreal', 5: 'photoreal', 9: 'stylized', 19: 'photoreal', 21: 'photoreal', 32: 'photoreal', 34: 'stylized', 38: 'stylized', 41: 'cel',

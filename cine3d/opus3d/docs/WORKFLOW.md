@@ -58,3 +58,9 @@ node tools/render_queue.mjs status films/<phim>
   mỗi job một shot, ghép ở job cuối (xem `docs/CI.md`).
 - **Tái sử dụng**: nhân vật/trang phục là dữ liệu (`OUTFITS`, `FACES`), động tác là hàm, bối cảnh là hàm có seed → 60 tập dùng chung kit, chỉ viết
   `scene.js` mới (thường 200–400 dòng/tập).
+
+## 9. Phim cổ trang người lớn (v2)
+- Nhân vật `engine/kit/adult.js`, bối cảnh `engine/kit/court.js`; khung phim mẫu `films/tq30/main.js` (đi vào từ sân → chờ → đối thoại → kết; dẫn chuyện + thoại), `mix.py` (bảng nhạc theo preset), `prep_voice.py` (cắt lặng, đường bao khẩu hình).
+- Thời gian cảnh thoại tái dùng bằng độ lệch `off` trong `timeline.json` (một khối diễn 15 s ghép vào phim dài ở bất kỳ mốc nào).
+- Drive: connector giới hạn ~7 MB/tệp → bản 1080p 2 lượt: 15 s ≈ 3,2 Mb/s, 30 s ≈ 1,6 Mb/s; bản master gửi qua app.
+- Lemo cập nhật (`setup.sh`) xoá `styleboard/` → `install.sh lemo` thêm lại + chép `opuscar98_styles.json` vào `~/.cine3d/`.

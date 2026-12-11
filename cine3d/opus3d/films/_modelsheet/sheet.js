@@ -4,6 +4,7 @@ import { createStudio } from './_kit/engine/studio.js';
 import { makeHuman, FACES, blendFace } from './_kit/engine/kit/human.js';
 import * as MO from './_kit/engine/kit/motion.js';
 import { makeBird } from './_kit/engine/kit/bird.js';
+import { makeAdult, ADULT_FACES, AP } from './_kit/engine/kit/adult.js';
 const q = new URLSearchParams(location.search), view = q.get('view') || 'human';
 const S = await createStudio({ style: q.get('style') || 'stylized', kit: '_kit/' });
 const { scene, M, G, mk } = S;
@@ -19,6 +20,15 @@ if (view === 'human' || view === 'poses' || view === 'faces') {
   if (view === 'faces') { const ex = ['neutral', 'happy', 'sad', 'worried', 'surprised', 'angry']; people.forEach((h, i) => { h.pose(MO.idle(2)); h.face({ ...FACES[ex[i]], lookY: 0 }); }); C = { pos: [0, 1.38, 2.6], target: [0, 1.36, 0], fov: 30, aper: 0 }; }
   if (view === 'poses') { const P = [MO.sweep(1), MO.plead(1), MO.add(MO.idle(1), MO.lookUp(1), 1), MO.walk(.2, 1), MO.cheer(.3), MO.ride(0)];
     people.forEach((h, i) => { h.pose(P[i]); h.face(i === 4 ? FACES.joy : i === 1 ? FACES.worried : FACES.neutral); if (i === 5) h.root.position.y = .55; }); C = { pos: [0, 1.3, 9.5], target: [0, .8, 0], fov: 32, aper: 0 }; }
+}
+if (view === 'adult' || view === 'adultfaces') {   // nhân vật người lớn (kit/adult.js): Quỳnh đứng (3 góc) + chúa ngồi; adultfaces = cận 4 biểu cảm
+  const F = ['neutral', 'sly', 'stunned', 'impatient'];
+  if (view === 'adult') { [0, -.7, 3.14].forEach((ry, i) => { const h = makeAdult(S, { role: 'quynh' }); h.root.position.x = -1.6 + i * .9; h.root.rotation.y = ry; h.pose(AP.stand(1)); h.face(ADULT_FACES.neutral); scene.add(h.root); });
+    const c = makeAdult(S, { role: 'chua', seated: true, seatY: .45 }); c.root.position.x = 1.5; c.pose(AP.seatRest); c.face(ADULT_FACES.impatient); scene.add(c.root);
+    mk(G.box(1.2, .45, .9), M('wood', '#3a1a10'), { p: [1.5, .225, -.05], parent: scene });
+    C = { pos: [0, 1.15, 5.6], target: [0, .9, 0], fov: 34, aper: 0 }; }
+  else { F.forEach((f, i) => { const h = makeAdult(S, { role: i % 2 ? 'chua' : 'quynh', seated: false }); h.root.position.x = (i - 1.5) * .42; h.pose(AP.stand(0)); h.face(ADULT_FACES[f]); scene.add(h.root); });
+    C = { pos: [0, 1.6, 1.9], target: [0, 1.58, 0], fov: 32, aper: 0 }; }
 }
 if (view === 'bird') {
   const B = [];

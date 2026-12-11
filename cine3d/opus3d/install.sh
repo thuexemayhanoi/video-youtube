@@ -15,6 +15,9 @@ if has lemo; then   # thư viện Lemo-Opuscar (MIT code) — bản đầy đủ
   git -C "$LIB" sparse-checkout list >/dev/null 2>&1 && git -C "$LIB" sparse-checkout add /styleboard/ 2>/dev/null || true
   git -C "$LIB" config lemo.managed false
   (cd "$LIB" && sh plugin/skills/lemo-opuscar/scripts/setup.sh deps music)
+  # setup.sh đặt lại sparse-checkout → thêm lại styleboard (OPUSCAR 98) và giữ bản sao cố định ở $OPT
+  git -C "$LIB" sparse-checkout add /styleboard/ 2>/dev/null || true
+  [ -f "$LIB/styleboard/opuscar98_styles.json" ] && cp "$LIB/styleboard/opuscar98_styles.json" "$OPT/opuscar98_styles.json" && echo "✓ OPUSCAR 98 ($(python3 -c "import json;print(len(json.load(open('$OPT/opuscar98_styles.json'))['films']))") phong cách) → $OPT/opuscar98_styles.json"
   echo "✓ lemo $(git -C "$LIB" rev-parse --short HEAD)"
 fi
 if has ffmpeg; then   # Lemo mux.sh cần ffmpeg 7+ tên "ffmpeg" trên PATH; hệ thống 6.x giữ nguyên

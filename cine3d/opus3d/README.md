@@ -44,6 +44,9 @@ for s in stylized lowpoly cel clay photoreal; do sh tools/finish.sh films/cay-kh
 | `engine/kit/human.js` | Nhân vật người tham số: khung xương, mặt (mắt/mi/mày/miệng), 5 bộ trang phục (nông dân, nón lá, phụ nữ, quan, ông lão), 10 biểu cảm |
 | `engine/kit/motion.js` | Thư viện động tác: đứng/thở, đi, chạy, quét sân, nhìn lên, van nài, vẫy, reo, chỉ, ngạc nhiên, cúi chào, cưỡi, nhảy; chớp mắt; khẩu hình từ âm lượng |
 | `engine/kit/bird.js` | Chim thần (phượng/quạ/hạc): cánh 3 đốt gập chữ Z, mỏ nói, mào, đuôi lông |
+| `engine/kit/adult.js` | **v2** Nhân vật NGƯỜI LỚN bán hiện thực (~7,3 đầu): sọ nắn (gò má, gờ mày, hốc mắt, cằm), mắt hạnh có mí, ria/râu, áo thụng/viên lĩnh, tay áo rộng, bàn tay 5 ngón, **IK 2 đốt**, đi bộ trong áo dài, mũ ô sa / mũ chúa, bổ tử vẽ bằng code; vai `quynh`, `chua` (`ROLES`), 9 biểu cảm (`ADULT_FACES`), tư thế `AP` |
+| `engine/kit/court.js` | **v2** Bối cảnh cổ trang: nhà gỗ lim ba gian (cột chân tảng, xà, hoành phi/câu đối chữ Hán thật, sập gụ, bình phong sơn son thếp vàng, mâm cơm, lọ tương 大風, đèn lồng, đỉnh trầm có khói, hiên mở ra sân) |
+| `engine/looks.js` + `engine/postx.js` | **v2** 5 LOOK điện ảnh phủ lên preset: `rembrandt` (OPUSCAR #45, sơn dầu Kuwahara), `gongbi` (#60, lụa + nét dây sắt), `hamlet` (#21, trắng đen giữ màu 1 vật), `deakins` (#80, nắng chiều), `inkwash` (Lemo ink-wash, mực 5 sắc độ trên giấy dó) |
 | `engine/kit/sets.js` | Bối cảnh: địa hình làng, nhà tranh, cây ăn quả (khế), tre, rơm, rào, đá, cỏ, đồi núi, mây, biển sóng, đảo vàng |
 | `engine/kit/fx.js` · `camera.js` | Hạt lấp lánh/vụn lá/lông/vệt gió (không trạng thái) · ngữ pháp máy quay (dolly, orbit, crane, rung, kéo nét) |
 | `films/cay-khe/` | Phim thử 36 s (Cây Khế) — **không commit** (quy ước repo công khai: kịch bản/phim để riêng). Nguồn đầy đủ: Drive `Cine3D – test 5 phong cách 3D (Cây Khế)/cay-khe_source.zip` → `unzip -d films/ …zip && ln -s ../.. films/cay-khe/_kit` |
