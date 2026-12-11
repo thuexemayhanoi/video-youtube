@@ -1,0 +1,15 @@
+{
+ "id": "giong",
+ "note": "Thánh Gióng as a young warrior (~20): tall, athletic, Vietnamese. Iron lamellar armour is a material on the suit, helmet added per film.",
+ "macro": {"gender": 1.0, "age": 0.45, "muscle": 0.82, "weight": 0.5, "height": 0.85, "proportions": 0.75,
+           "race": {"asian": 1.0, "caucasian": 0.0, "african": 0.0}},
+ "targets": {},
+ "skin": "young_asian_male.mhmat",
+ "eyebrows": "eyebrow001.mhclo",
+ "eyelashes": "eyelashes02.mhclo",
+ "hair": "short02.mhclo",
+ "clothes": ["male_worksuit01.mhclo", "shoes05.mhclo"],
+ "rig": "default",
+ "visemes": true,
+ "faceunits": true
+}

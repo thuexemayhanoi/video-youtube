@@ -1,0 +1,5 @@
+{
+ "models": {"horse_statue_01": "2k", "rock_moss_set_01": "1k"},
+ "textures": {"forest_leaves_02": "1k", "rusty_metal_02": "1k", "bamboo_veneer": "1k", "lacquered_cherry_wood": "1k"},
+ "hdris": {"kloofendal_misty_morning_puresky": "2k"}
+}

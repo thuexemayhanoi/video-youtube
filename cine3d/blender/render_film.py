@@ -2,8 +2,11 @@
 
 usage: python render_film.py <film.json> [--stills t,t,..] [--from s --to s] [--out DIR] [--q draft|final]
 The film folder (script, voice, lips, film.json) stays private and is never committed.
-film.json keys: fps, duration, set{name,args}, actor{blend,prefix,base_pose,hip}, acting[{t,pose}], face[{t,keys}],
-lines[{t,face|lips,gain}], blink{seed,every}, breath, shots[{t0,t1,from,to,from2,to2,lens,fstop,focus}], render{...}.
+film.json keys: fps, duration, set{name,args}, actor{blend,prefix,base_pose,hip | loc,rot}, acting[{t,pose,loc,rot,cut}],
+face[{t,keys}], lines[{t,face|lips,gain}], blink{seed,every}, breath, shots[{t0,t1,from,to,from2,to2,lens,fstop,focus}],
+render{w,h,samples,threshold,bounces,exposure,threads,step,cycles{}} (+ render_<q> overrides for --q <q>).
+acting: "loc"/"rot" move the whole actor (held until changed); "cut": true jumps to the key with no blend (a camera cut).
+A set module may define animate(sc, rig, prefix, F, t2f) for film hooks (props in hand, costume per look...).
 """
 import bpy, importlib, json, math, os, random, sys, time
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE); sys.path.insert(0, os.path.join(HERE, "sets"))
@@ -22,7 +25,7 @@ bpy.ops.wm.read_factory_settings(use_empty=True)
 sc = bpy.context.scene
 R = dict(F.get("render", {})); R.update(F.get("render_" + q, {}))
 L.cycles(sc, R.get("w", 1920), R.get("h", 1080), samples=R.get("samples", 64), threshold=R.get("threshold", 0.02), fps=fps,
-         bounces=R.get("bounces", 4))
+         bounces=R.get("bounces", 4), threads=R.get("threads", 0))
 sc.frame_start, sc.frame_end = 1, int(round(F["duration"] * fps))
 sc.view_settings.exposure = R.get("exposure", 0.0)
 for _k, _v in R.get("cycles", {}).items(): setattr(sc.cycles, _k, _v)
@@ -37,8 +40,11 @@ rig, body = L.append_actor(os.path.join(FD, act["blend"]), act["prefix"])
 L.subdiv_body(body, 1)
 base = json.load(open(os.path.join(HERE, "poses", act["base_pose"] + ".json")))["pose"]
 L.rest(rig); L.apply_pose(rig, base)
-hip = rig.matrix_world @ rig.pose.bones["upperleg01.L"].head
-tgt = Vector(act.get("hip", A["seat_hip"])); rig.location.z += tgt.z - hip.z; rig.location.y += tgt.y - hip.y
+if "loc" in act:                                   # standing / free actor: place the rig itself
+    rig.location = act["loc"]; rig.rotation_euler = [math.radians(a) for a in act.get("rot", (0, 0, 0))]
+else:                                              # seated actor: put the hips on the set's seat anchor
+    hip = rig.matrix_world @ rig.pose.bones["upperleg01.L"].head
+    tgt = Vector(act.get("hip", A["seat_hip"])); rig.location.z += tgt.z - hip.z; rig.location.y += tgt.y - hip.y
 bpy.context.view_layer.update()
 face_meshes = [o for o in bpy.data.objects if o.type == "MESH" and o.name.startswith(act["prefix"]) and o.data.shape_keys]
 
@@ -49,9 +55,17 @@ def t2f(t): return 1 + t * fps
 # acting: every key = base pose + deltas, keyed on all bones (smooth Bezier between keys)
 breath = F.get("breath", 0.0)
 keys = sorted(F.get("acting", [{"t": 0, "pose": []}]), key=lambda k: k["t"])
-for k in keys:
+loc0, rot0 = tuple(rig.location), tuple(math.degrees(a) for a in rig.rotation_euler)
+def key_acting(k, frame, loc, rot):
     L.rest(rig); L.apply_pose(rig, base); L.apply_pose(rig, k.get("pose", []))
-    L.key_pose(rig, t2f(k["t"]), skip={"spine03"})
+    L.key_pose(rig, frame, skip={"spine03"})
+    rig.location = loc; rig.rotation_euler = [math.radians(a) for a in rot]
+    rig.keyframe_insert("location", frame=frame); rig.keyframe_insert("rotation_euler", frame=frame)
+prev = None
+for k in keys:                       # "loc"/"rot" move the whole actor (held until changed); "cut": jump, no blend
+    if k.get("cut") and prev: key_acting(prev[0], t2f(k["t"]) - 1, prev[1], prev[2])
+    loc0 = tuple(k.get("loc", loc0)); rot0 = tuple(k.get("rot", rot0))
+    key_acting(k, t2f(k["t"]), loc0, rot0); prev = (k, loc0, rot0)
 # breathing: spine03 is never keyed; a driver adds a slow chest rise (4.2 s cycle)
 if breath:
     pb = rig.pose.bones["spine03"]; pb.rotation_mode = "QUATERNION"
@@ -107,6 +121,8 @@ for ln in F.get("lines", []):
     for name, seq in curves.items():
         for f, v in seq: key_shape(name, f + 1, v)
     for name in lip_names: key_shape(name, t2f(s1), 0.0)
+
+if hasattr(setmod, "animate"): setmod.animate(sc, rig, act["prefix"], F, t2f)
 
 # ---------- cameras ----------
 head_empty = bpy.data.objects.new("focus_head", None); sc.collection.objects.link(head_empty)
@@ -194,7 +210,8 @@ if opt("stills"):
 else:
     a, b = float(opt("from", 0)), float(opt("to", F["duration"]))
     sc.frame_start, sc.frame_end = int(round(t2f(a))), int(round(t2f(b))) - 1
+    sc.frame_step = R.get("step", 1)                 # 2 = animation on twos (print looks); encode at fps/step
     sc.render.filepath = os.path.join(out, "f_"); t0 = time.time()
     bpy.ops.render.render(animation=True)
-    n = sc.frame_end - sc.frame_start + 1
+    n = (sc.frame_end - sc.frame_start) // sc.frame_step + 1
     print(json.dumps({"rendered": n, "wall_s": round(time.time() - t0, 1), "s_per_frame": round((time.time() - t0) / n, 2)}))

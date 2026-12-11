@@ -36,7 +36,7 @@ def pbr(name, tex_id, scale=1.0, tint=None, rough_mul=1.0, bump=0.4):
         t = n.new("ShaderNodeTexImage"); t.image = bpy.data.images.load(f[0], check_existing=True)
         if non_color: t.image.colorspace_settings.name = "Non-Color"
         l.new(mp.outputs["Vector"], t.inputs["Vector"]); return t
-    dif = img("*_diff_*"); rgh = img("*_rough_*", True); nor = img("*_nor_gl_*", True)
+    dif = img("*_diff_*") or img("*_diffuse_*"); rgh = img("*_rough_*", True); nor = img("*_nor_gl_*", True)
     if dif:
         if tint:
             mix = n.new("ShaderNodeMix"); mix.data_type = "RGBA"; mix.blend_type = "MULTIPLY"; mix.inputs[0].default_value = 1
