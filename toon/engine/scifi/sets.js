@@ -107,7 +107,7 @@ export function drawSet(S, t, st = {}) {
       for (let i = 0; i < 8; i++) { const x = -500 + i * 420; shape(spline([[x - 60, FLOOR], [x - 30, FLOOR - 300 - hash(i) * 200], [x + 10, FLOOR - 420 - hash(i) * 200], [x + 60, FLOOR]]), { fill: i % 2 ? p[1] : p[3] }); shape(ell(x + 10, FLOOR - 440 - hash(i) * 200, 50, 40, 20), { fill: p[2] }); }
       shape(rect(X0, FLOOR - 20, X1 - X0, 500), { fill: mix(p[1], p[3], .4) }); break;
     case 'classroom':
-      wall(p); shape(rr(400, 160, 1100, 400, 12), { fill: '#2f5a44', shade: () => { text('TODAY: BE NORMAL', 950, 360, { font: '800 64px "Baloo 2"', fill: '#f4f1ea' }); } });
+      wall(p); shape(rr(400, 160, 1100, 400, 12), { fill: '#2f5a44', shade: () => { text(S.board || 'TODAY: BE NORMAL', 950, 360, { font: '800 64px "Baloo 2"', fill: '#f4f1ea' }); } });
       for (let i = 0; i < 5; i++) shape(rr(-200 + i * 520, FLOOR - 200, 320, 40, 8), { fill: p[2] }); floor(p, p[1]); break;
     case 'space':
       fillOnly(rect(X0, -400, X1 - X0, 2000), '#05060f', { boil: 0 }); for (let i = 0; i < 120; i++) dot(X0 + hash(i) * (X1 - X0), -300 + hash(i + 7) * 1500, 2 + hash(i + 2) * 3, '#ffffff');

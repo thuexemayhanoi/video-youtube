@@ -5,7 +5,7 @@ import { clamp, TAU } from '/core/lib.js';
 import { INK, push, pop, translate, rotate, scale, shape, fillOnly, stroke, ell, arc, spline, rr, rect, noodle, quad, dot, text } from './toon.js';
 
 const W = '#ffffff';
-export const PROPS = ['mug', 'coffee', 'soup', 'horse', 'box', 'paper', 'stamp', 'toothbrush', 'tie', 'mint', 'phone', 'book', 'plant', 'toaster', 'lamp', 'burger', 'cake', 'gift', 'key', 'bag', 'ball', 'bottle', 'laptop', 'clock', 'sign', 'star', 'heart', 'rocket', 'gadget', 'letter', 'camera', 'umbrella', 'flower', 'pizza'];
+export const PROPS = ['peg', 'scarf', 'cap', 'crown', 'scroll', 'bread', 'pie', 'ticket', 'map', 'jar', 'bell', 'lantern', 'pillow', 'portrait', 'calendar', 'shadow', 'stone', 'coin', 'quill', 'mug', 'coffee', 'soup', 'horse', 'box', 'paper', 'stamp', 'toothbrush', 'tie', 'mint', 'phone', 'book', 'plant', 'toaster', 'lamp', 'burger', 'cake', 'gift', 'key', 'bag', 'ball', 'bottle', 'laptop', 'clock', 'sign', 'star', 'heart', 'rocket', 'gadget', 'letter', 'camera', 'umbrella', 'flower', 'pizza'];
 
 function steam(x, y, t) { for (let i = 0; i < 3; i++) { const u = (t * .8 + i / 3) % 1; stroke(spline([[x - 20 + i * 20, y - u * 50], [x - 10 + i * 20, y - 25 - u * 50], [x - 20 + i * 20, y - 50 - u * 50]], false), 5, { alpha: 1 - u }); } }
 
@@ -56,6 +56,26 @@ export function drawProp(name, x, y, t, o = {}) {
     case 'umbrella': shape(arc(0, -150, 90, 60, Math.PI, TAU, 18), { fill: '#f26b5b' }); stroke([[0, -150], [0, -10]], 7); stroke(arc(12, -10, 12, 12, 0, Math.PI, 8), 7); break;
     case 'flower': stroke([[0, 0], [0, -100]], 7); for (let i = 0; i < 6; i++) { const a = i * TAU / 6; shape(ell(Math.cos(a) * 22, -120 + Math.sin(a) * 22, 16, 16, 12), { fill: '#ff8fb1' }); } shape(ell(0, -120, 14, 14, 12), { fill: '#ffcf4a' }); break;
     case 'pizza': shape([[0, -10], [-70, -140], [70, -140]], { fill: '#ffcf4a' }); shape(rr(-74, -150, 148, 18, 8), { fill: '#e0a050' }); for (const [a, b] of [[-20, -110], [15, -80], [5, -120]]) shape(ell(a, b, 10, 10, 10), { fill: '#d23c3c' }); break;
+    case 'crown': shape([[-70, 0], [70, 0], [80, -80], [40, -40], [20, -100], [0, -44], [-20, -100], [-40, -40], [-80, -80]], { fill: '#e8b830' }); for (const x of [-40, 0, 40]) shape(ell(x, -16, 9, 9, 10), { fill: x ? '#3e7cb1' : '#d23c3c', lw: 4 }); break;
+    case 'scroll': shape(rr(-70, -150, 140, 150, 6), { fill: '#f4e8c8' }); shape(ell(0, -150, 80, 14, 16), { fill: '#e8d2a0' }); shape(ell(0, 0, 80, 14, 16), { fill: '#e8d2a0' }); for (let i = 0; i < 4; i++) stroke([[-46, -120 + i * 26], [46 - (i % 2) * 24, -120 + i * 26]], 4); shape(ell(30, -24, 16, 16, 12), { fill: '#d23c3c', lw: 4 }); break;
+    case 'bread': shape(ell(0, -40, 90, 40, 24), { fill: '#e0a050' }); for (let i = -1; i <= 1; i++) stroke([[i * 30 - 12, -66], [i * 30 + 12, -50]], 5); break;
+    case 'pie': shape([...arc(0, -40, 90, 40, 0, Math.PI, 16)], { fill: '#c98a62' }); shape(ell(0, -40, 90, 22, 24), { fill: '#e0a050' }); for (let i = -1; i <= 1; i++) stroke([[i * 30 - 10, -46], [i * 30 + 10, -36]], 4); steam(0, -60, t); break;
+    case 'ticket': shape(rr(-80, -90, 160, 90, 8), { fill: '#ffe08a' }); stroke([[30, -90], [30, 0]], 3); for (let i = 0; i < 2; i++) stroke([[-60, -60 + i * 26], [10, -60 + i * 26]], 4); if (o.label) text(o.label, -16, -30, { font: '800 20px "Baloo 2"' }); break;
+    case 'map': shape([[-90, -130], [-30, -110], [30, -130], [90, -110], [90, 0], [30, -20], [-30, 0], [-90, -20]], { fill: '#e8d2a0' }); stroke([[-30, -110], [-30, 0]], 3); stroke([[30, -130], [30, -20]], 3); stroke(spline([[-70, -40], [-20, -80], [40, -50], [70, -90]], false), 4, { line: '#d23c3c' }); break;
+    case 'jar': shape(rr(-50, -120, 100, 120, 18), { fill: '#bfe9ffcc' }); shape(rr(-40, -140, 80, 26, 6), { fill: '#a0744a' }); shape(ell(0, -12, 30, 10, 12), { fill: '#7d4a2a', lw: 4 }); break;
+    case 'bell': shape(spline([[-60, 0], [-50, -60], [-30, -110], [0, -124], [30, -110], [50, -60], [60, 0]]), { fill: '#e0b040' }); shape(ell(0, 4, 16, 16, 10), { fill: '#8a6a2a', lw: 4 }); break;
+    case 'lantern': { const k = .8 + .2 * Math.sin(t * 6); stroke(arc(0, -150, 30, 30, Math.PI, TAU, 8), 5); shape(rr(-44, -150, 88, 140, 14), { fill: '#3a3a48' }); fillOnly(rr(-32, -136, 64, 112, 10), '#ffcf4a', { alpha: k }); shape(rect(-50, -14, 100, 14), { fill: '#3a3a48', lw: 4 }); break; }
+    case 'pillow': shape(spline([[-90, -10], [-100, -70], [-80, -110], [0, -100], [80, -110], [100, -70], [90, -10], [0, -20]]), { fill: o.col || '#ff8fb1' }); stroke([[-60, -60], [60, -60]], 3, { alpha: .5 }); break;
+    case 'portrait': shape(rr(-90, -170, 180, 170, 6), { fill: '#e0b040' }); shape(rr(-70, -150, 140, 130, 4), { fill: '#e8d2a0', shade: () => { shape(ell(0, -100, 34, 38, 16), { fill: '#f2c9a0', lw: 4 }); shape([[-30, -128], [30, -128], [36, -160], [12, -140], [0, -166], [-12, -140], [-36, -160]], { fill: '#e8b830', lw: 3 }); } }); break;
+    case 'calendar': shape(rr(-80, -160, 160, 160, 8), { fill: W }); shape(rr(-80, -160, 160, 44, 8), { fill: '#d23c3c' }); for (let r = 0; r < 3; r++) for (let k = 0; k < 4; k++) shape(rect(-64 + k * 34, -100 + r * 30, 24, 20), { fill: '#f4f1ea', lw: 3 }); break;
+    case 'shadow': fillOnly(spline([[-30, 0], [-40, -90], [-24, -150], [0, -176], [24, -150], [40, -90], [30, 0]]), '#1b1422', { alpha: .55 + .2 * Math.sin(t * 3), boil: .4 }); break;
+    case 'stone': shape(spline([[-70, 0], [-80, -50], [-30, -90], [40, -80], [80, -30], [70, 0]]), { fill: '#9aa3ad' }); break;
+    case 'coin': shape(ell(0, -50, 46, 46, 24), { fill: '#e0b040' }); shape(ell(0, -50, 30, 30, 18), { fill: '#f0c860', lw: 4 }); break;
+    case 'quill': shape(spline([[0, 0], [10, -60], [40, -150], [20, -170], [0, -100]]), { fill: W }); stroke([[0, 0], [24, -150]], 3); break;
+    case 'peg': shape(rr(-18, -150, 36, 150, 10), { fill: '#c8a070' }); stroke([[0, -150], [0, -40]], 3); shape(ell(0, -110, 14, 10, 10), { fill: '#f2c9a0', lw: 3 }); stroke(arc(0, -106, 8, 5, 0, Math.PI, 6), 3); break;
+    case 'scarf': { const sw = Math.sin(t * 2) * 8; shape(spline([[-90, -120], [90, -130], [80, -100], [-80, -92]]), { fill: '#d23c3c' }); shape([[30, -110], [60, -110], [70 + sw, 0], [36 + sw, 0]], { fill: '#d23c3c' }); for (let i = 0; i < 4; i++) stroke([[38 + sw + i * 9, 0], [38 + sw + i * 9, 16]], 4); break; }
+    case 'cap': shape([[-80, 0], [-120, -110], [-40, -30], [0, -120], [40, -30], [120, -110], [80, 0]], { fill: '#d23c3c', shade: () => fillOnly([[0, -120], [40, -30], [120, -110], [80, 0], [0, 0]], '#ffcf4a', { boil: .3 }) }); shape(ell(-120, -116, 14, 14, 10), { fill: '#ffcf4a', lw: 4 }); break;
+    case 'nose': shape(spline([[-20, 0], [-10, -80], [20, -110], [40, -60], [50, -10], [20, 6]]), { fill: '#f2c9a0' }); break;
     default: shape(rr(-60, -100, 120, 100, 16), { fill: '#c0c6cf' }); if (o.label) text(o.label, 0, -50, { font: '800 26px "Baloo 2"' });
   }
   pop();

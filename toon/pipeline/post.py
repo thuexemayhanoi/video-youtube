@@ -84,7 +84,7 @@ def meta(eid, wd):
             "Original story and characters. Animation is generated in code; voices are synthetic (text-to-speech) "
             "and music was composed with an AI music model. "
             + ("The illustrations were drawn with an open image-generation model and printed in code. " if style in ("comic-history", "manga-panels") else "")
-            + ("The kingdom, people and events are invented; this is not real history. " if style == "comic-history" else "")
+            + ("The kingdom, people and events are invented; this is not real history. " if "comic-history" in (style, M.get("Restyled from")) else "")
             + "This is a work of fiction. English subtitles included.\n\n"
             + " ".join("#" + re.sub(r"[^A-Za-z0-9]", "", w.title()) for w in [prim] + STYLE_TAGS[style][:2] + ["Animation"]))
     tags = []

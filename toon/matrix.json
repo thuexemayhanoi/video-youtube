@@ -74,8 +74,8 @@
  {
   "ID": "CH-01",
   "Thứ tự SX": 5,
-  "Phong cách": "Comic History Cartoon",
-  "Preset slug": "comic-history",
+  "Phong cách": "Mid-century Cartoon",
+  "Preset slug": "midcentury-toon",
   "English title": "The Kingdom That Taxed Sneezing",
   "Primary keyword": "funny medieval kingdom",
   "Secondary keywords": "fictional history cartoon, medieval comedy",
@@ -84,16 +84,18 @@
   "Story engine": "Comedy",
   "Open logline": "A fictional kingdom creates a sneezing tax, and its citizens invent increasingly absurd ways to comply.",
   "Thumbnail concept": "King with coin jar while a knight tries not to sneeze",
-  "SEO description angle": "Original comedy animated story in the Comic History Cartoon style; lead with the specific premise, avoid misleading tags.",
+  "SEO description angle": "Original comedy animated story in the Mid-century Cartoon style; lead with the specific premise, avoid misleading tags.",
   "Phút": "10–15",
   "Độ khó SX": "High",
-  "Priority": "P1"
+  "Priority": "P1",
+  "Restyled from": "comic-history",
+  "Phong cách gốc": "Comic History Cartoon (comic-history); restyled by owner decision 2026-12-11"
  },
  {
   "ID": "MG-01",
   "Thứ tự SX": 6,
-  "Phong cách": "Manga Panels",
-  "Preset slug": "manga-panels",
+  "Phong cách": "80s Cel Anime",
+  "Preset slug": "cel-anime-80s",
   "English title": "The Student Who Woke Up With Everyone’s Memories",
   "Primary keyword": "student with everyone's memories manga",
   "Secondary keywords": "supernatural school manga, memory mystery",
@@ -102,10 +104,12 @@
   "Story engine": "Mystery / conflict",
   "Open logline": "A student wakes with other people's memories and has to identify which of them belongs to a missing classmate.",
   "Thumbnail concept": "Student surrounded by overlapping memory panels",
-  "SEO description angle": "Original mystery / conflict animated story in the Manga Panels style; lead with the specific premise, avoid misleading tags.",
+  "SEO description angle": "Original mystery / conflict animated story in the 80s Cel Anime style; lead with the specific premise, avoid misleading tags.",
   "Phút": "10–15",
   "Độ khó SX": "High",
-  "Priority": "P1"
+  "Priority": "P1",
+  "Restyled from": "manga-panels",
+  "Phong cách gốc": "Manga Panels (manga-panels); restyled by owner decision 2026-12-11"
  },
  {
   "ID": "SF-02",
@@ -182,8 +186,8 @@
  {
   "ID": "CH-02",
   "Thứ tự SX": 11,
-  "Phong cách": "Comic History Cartoon",
-  "Preset slug": "comic-history",
+  "Phong cách": "Mid-century Cartoon",
+  "Preset slug": "midcentury-toon",
   "English title": "The Knight Who Was Allergic to Dragons",
   "Primary keyword": "funny knight and dragon cartoon",
   "Secondary keywords": "medieval fantasy comedy, dragon cartoon",
@@ -192,16 +196,18 @@
   "Story engine": "Comedy / adventure",
   "Open logline": "A knight with a peculiar allergy must solve a dragon-related problem without following the usual heroic routine.",
   "Thumbnail concept": "Knight with tissue facing a puzzled dragon",
-  "SEO description angle": "Original comedy / adventure animated story in the Comic History Cartoon style; lead with the specific premise, avoid misleading tags.",
+  "SEO description angle": "Original comedy / adventure animated story in the Mid-century Cartoon style; lead with the specific premise, avoid misleading tags.",
   "Phút": "10–15",
   "Độ khó SX": "High",
-  "Priority": "P1"
+  "Priority": "P1",
+  "Restyled from": "comic-history",
+  "Phong cách gốc": "Comic History Cartoon (comic-history); restyled by owner decision 2026-12-11"
  },
  {
   "ID": "MG-02",
   "Thứ tự SX": 12,
-  "Phong cách": "Manga Panels",
-  "Preset slug": "manga-panels",
+  "Phong cách": "80s Cel Anime",
+  "Preset slug": "cel-anime-80s",
   "English title": "The Train Station That Only Appears at 2:17 AM",
   "Primary keyword": "mysterious train station manga",
   "Secondary keywords": "supernatural mystery, portal fantasy manga",
@@ -210,10 +216,12 @@
   "Story engine": "Mystery",
   "Open logline": "A late-night traveler discovers a station that appears briefly and holds a clue to an unresolved promise.",
   "Thumbnail concept": "Empty station clock reading 2:17 under dramatic shadows",
-  "SEO description angle": "Original mystery animated story in the Manga Panels style; lead with the specific premise, avoid misleading tags.",
+  "SEO description angle": "Original mystery animated story in the 80s Cel Anime style; lead with the specific premise, avoid misleading tags.",
   "Phút": "10–15",
   "Độ khó SX": "High",
-  "Priority": "P1"
+  "Priority": "P1",
+  "Restyled from": "manga-panels",
+  "Phong cách gốc": "Manga Panels (manga-panels); restyled by owner decision 2026-12-11"
  },
  {
   "ID": "SF-03",
@@ -290,8 +298,8 @@
  {
   "ID": "CH-03",
   "Thứ tự SX": 17,
-  "Phong cách": "Comic History Cartoon",
-  "Preset slug": "comic-history",
+  "Phong cách": "Mid-century Cartoon",
+  "Preset slug": "midcentury-toon",
   "English title": "The Emperor Who Banned Mondays",
   "Primary keyword": "kingdom comedy cartoon",
   "Secondary keywords": "fictional medieval satire, funny emperor",
@@ -300,16 +308,18 @@
   "Story engine": "Comedy",
   "Open logline": "A fictional emperor removes Mondays from the calendar and accidentally creates a scheduling nightmare.",
   "Thumbnail concept": "Emperor tearing MONDAY from a giant calendar",
-  "SEO description angle": "Original comedy animated story in the Comic History Cartoon style; lead with the specific premise, avoid misleading tags.",
+  "SEO description angle": "Original comedy animated story in the Mid-century Cartoon style; lead with the specific premise, avoid misleading tags.",
   "Phút": "10–15",
   "Độ khó SX": "High",
-  "Priority": "P2"
+  "Priority": "P2",
+  "Restyled from": "comic-history",
+  "Phong cách gốc": "Comic History Cartoon (comic-history); restyled by owner decision 2026-12-11"
  },
  {
   "ID": "MG-03",
   "Thứ tự SX": 18,
-  "Phong cách": "Manga Panels",
-  "Preset slug": "manga-panels",
+  "Phong cách": "80s Cel Anime",
+  "Preset slug": "cel-anime-80s",
   "English title": "The Academy Where Every Power Has a Price",
   "Primary keyword": "superpower academy manga",
   "Secondary keywords": "magic school mystery, manga adventure",
@@ -318,10 +328,12 @@
   "Story engine": "Adventure / conflict",
   "Open logline": "A new academy student learns that every ability has an unusual cost and must choose how to use a limited gift.",
   "Thumbnail concept": "Student studying a glowing power card with a warning symbol",
-  "SEO description angle": "Original adventure / conflict animated story in the Manga Panels style; lead with the specific premise, avoid misleading tags.",
+  "SEO description angle": "Original adventure / conflict animated story in the 80s Cel Anime style; lead with the specific premise, avoid misleading tags.",
   "Phút": "10–15",
   "Độ khó SX": "High",
-  "Priority": "P2"
+  "Priority": "P2",
+  "Restyled from": "manga-panels",
+  "Phong cách gốc": "Manga Panels (manga-panels); restyled by owner decision 2026-12-11"
  },
  {
   "ID": "SF-04",
@@ -398,8 +410,8 @@
  {
   "ID": "CH-04",
   "Thứ tự SX": 23,
-  "Phong cách": "Comic History Cartoon",
-  "Preset slug": "comic-history",
+  "Phong cách": "Mid-century Cartoon",
+  "Preset slug": "midcentury-toon",
   "English title": "The Village That Elected a Goat",
   "Primary keyword": "goat mayor cartoon",
   "Secondary keywords": "funny medieval village, fictional history comedy",
@@ -408,16 +420,18 @@
   "Story engine": "Comedy / conflict",
   "Open logline": "A village chooses a goat as its ceremonial leader, then discovers it is better at uniting people than expected.",
   "Thumbnail concept": "Goat wearing a crown with bewildered villagers",
-  "SEO description angle": "Original comedy / conflict animated story in the Comic History Cartoon style; lead with the specific premise, avoid misleading tags.",
+  "SEO description angle": "Original comedy / conflict animated story in the Mid-century Cartoon style; lead with the specific premise, avoid misleading tags.",
   "Phút": "10–15",
   "Độ khó SX": "High",
-  "Priority": "P2"
+  "Priority": "P2",
+  "Restyled from": "comic-history",
+  "Phong cách gốc": "Comic History Cartoon (comic-history); restyled by owner decision 2026-12-11"
  },
  {
   "ID": "MG-04",
   "Thứ tự SX": 24,
-  "Phong cách": "Manga Panels",
-  "Preset slug": "manga-panels",
+  "Phong cách": "80s Cel Anime",
+  "Preset slug": "cel-anime-80s",
   "English title": "The Girl Who Could Rewrite One Panel of Reality",
   "Primary keyword": "reality rewrite manga",
   "Secondary keywords": "supernatural manga, comic panel power",
@@ -426,10 +440,12 @@
   "Story engine": "Mystery / adventure",
   "Open logline": "An artist can alter one panel of reality each day but must live with the unexpected context around it.",
   "Thumbnail concept": "Girl drawing a panel that changes the world outside",
-  "SEO description angle": "Original mystery / adventure animated story in the Manga Panels style; lead with the specific premise, avoid misleading tags.",
+  "SEO description angle": "Original mystery / adventure animated story in the 80s Cel Anime style; lead with the specific premise, avoid misleading tags.",
   "Phút": "10–15",
   "Độ khó SX": "High",
-  "Priority": "P2"
+  "Priority": "P2",
+  "Restyled from": "manga-panels",
+  "Phong cách gốc": "Manga Panels (manga-panels); restyled by owner decision 2026-12-11"
  },
  {
   "ID": "SF-05",
@@ -506,8 +522,8 @@
  {
   "ID": "CH-05",
   "Thứ tự SX": 29,
-  "Phong cách": "Comic History Cartoon",
-  "Preset slug": "comic-history",
+  "Phong cách": "Mid-century Cartoon",
+  "Preset slug": "midcentury-toon",
   "English title": "The Royal Chef Who Invented a Dangerous Soup",
   "Primary keyword": "funny medieval chef cartoon",
   "Secondary keywords": "castle kitchen comedy, fantasy story",
@@ -516,16 +532,18 @@
   "Story engine": "Comedy",
   "Open logline": "A royal cook invents a soup whose bizarre side effects threaten an important banquet.",
   "Thumbnail concept": "Bubbling cauldron and a worried chef in a castle",
-  "SEO description angle": "Original comedy animated story in the Comic History Cartoon style; lead with the specific premise, avoid misleading tags.",
+  "SEO description angle": "Original comedy animated story in the Mid-century Cartoon style; lead with the specific premise, avoid misleading tags.",
   "Phút": "10–15",
   "Độ khó SX": "High",
-  "Priority": "P2"
+  "Priority": "P2",
+  "Restyled from": "comic-history",
+  "Phong cách gốc": "Comic History Cartoon (comic-history); restyled by owner decision 2026-12-11"
  },
  {
   "ID": "MG-05",
   "Thứ tự SX": 30,
-  "Phong cách": "Manga Panels",
-  "Preset slug": "manga-panels",
+  "Phong cách": "80s Cel Anime",
+  "Preset slug": "cel-anime-80s",
   "English title": "The Library That Lent Out Superpowers",
   "Primary keyword": "magic library manga",
   "Secondary keywords": "superpower manga, supernatural adventure",
@@ -534,10 +552,12 @@
   "Story engine": "Adventure",
   "Open logline": "An apprentice borrows a mysterious power from a library, then discovers what happens when the loan is overdue.",
   "Thumbnail concept": "Library card glowing beside floating manga panels",
-  "SEO description angle": "Original adventure animated story in the Manga Panels style; lead with the specific premise, avoid misleading tags.",
+  "SEO description angle": "Original adventure animated story in the 80s Cel Anime style; lead with the specific premise, avoid misleading tags.",
   "Phút": "10–15",
   "Độ khó SX": "High",
-  "Priority": "P2"
+  "Priority": "P2",
+  "Restyled from": "manga-panels",
+  "Phong cách gốc": "Manga Panels (manga-panels); restyled by owner decision 2026-12-11"
  },
  {
   "ID": "SF-06",
@@ -614,8 +634,8 @@
  {
   "ID": "CH-06",
   "Thứ tự SX": 35,
-  "Phong cách": "Comic History Cartoon",
-  "Preset slug": "comic-history",
+  "Phong cách": "Mid-century Cartoon",
+  "Preset slug": "midcentury-toon",
   "English title": "The Castle Built on the Wrong Hill",
   "Primary keyword": "funny castle cartoon",
   "Secondary keywords": "fictional medieval adventure, castle comedy",
@@ -624,16 +644,18 @@
   "Story engine": "Adventure / comedy",
   "Open logline": "A proud builder realizes the new castle overlooks the wrong valley and must find a clever peaceful fix.",
   "Thumbnail concept": "Castle on a tiny hill pointing away from the town",
-  "SEO description angle": "Original adventure / comedy animated story in the Comic History Cartoon style; lead with the specific premise, avoid misleading tags.",
+  "SEO description angle": "Original adventure / comedy animated story in the Mid-century Cartoon style; lead with the specific premise, avoid misleading tags.",
   "Phút": "10–15",
   "Độ khó SX": "High",
-  "Priority": "P2"
+  "Priority": "P2",
+  "Restyled from": "comic-history",
+  "Phong cách gốc": "Comic History Cartoon (comic-history); restyled by owner decision 2026-12-11"
  },
  {
   "ID": "MG-06",
   "Thứ tự SX": 36,
-  "Phong cách": "Manga Panels",
-  "Preset slug": "manga-panels",
+  "Phong cách": "80s Cel Anime",
+  "Preset slug": "cel-anime-80s",
   "English title": "The Rival Who Could See Tomorrow's Moves",
   "Primary keyword": "future sight manga",
   "Secondary keywords": "strategy battle manga, supernatural school",
@@ -642,10 +664,12 @@
   "Story engine": "Character conflict",
   "Open logline": "A competitive student faces a rival who can predict every move, forcing both to rethink what winning means.",
   "Thumbnail concept": "Two students facing a grid of future move silhouettes",
-  "SEO description angle": "Original character conflict animated story in the Manga Panels style; lead with the specific premise, avoid misleading tags.",
+  "SEO description angle": "Original character conflict animated story in the 80s Cel Anime style; lead with the specific premise, avoid misleading tags.",
   "Phút": "10–15",
   "Độ khó SX": "High",
-  "Priority": "P2"
+  "Priority": "P2",
+  "Restyled from": "manga-panels",
+  "Phong cách gốc": "Manga Panels (manga-panels); restyled by owner decision 2026-12-11"
  },
  {
   "ID": "SF-07",
@@ -722,8 +746,8 @@
  {
   "ID": "CH-07",
   "Thứ tự SX": 41,
-  "Phong cách": "Comic History Cartoon",
-  "Preset slug": "comic-history",
+  "Phong cách": "Mid-century Cartoon",
+  "Preset slug": "midcentury-toon",
   "English title": "The Court Jester Who Lost His Laugh",
   "Primary keyword": "court jester cartoon",
   "Secondary keywords": "medieval comedy, character story",
@@ -732,16 +756,18 @@
   "Story engine": "Character conflict",
   "Open logline": "A jester loses his sense of humor just before the kingdom's most important celebration.",
   "Thumbnail concept": "Sad jester surrounded by laughing royal portraits",
-  "SEO description angle": "Original character conflict animated story in the Comic History Cartoon style; lead with the specific premise, avoid misleading tags.",
+  "SEO description angle": "Original character conflict animated story in the Mid-century Cartoon style; lead with the specific premise, avoid misleading tags.",
   "Phút": "10–15",
   "Độ khó SX": "High",
-  "Priority": "P2"
+  "Priority": "P2",
+  "Restyled from": "comic-history",
+  "Phong cách gốc": "Comic History Cartoon (comic-history); restyled by owner decision 2026-12-11"
  },
  {
   "ID": "MG-07",
   "Thứ tự SX": 42,
-  "Phong cách": "Manga Panels",
-  "Preset slug": "manga-panels",
+  "Phong cách": "80s Cel Anime",
+  "Preset slug": "cel-anime-80s",
   "English title": "The Town Where Nobody Had a Shadow",
   "Primary keyword": "missing shadow manga",
   "Secondary keywords": "supernatural mystery, dark fantasy manga",
@@ -750,10 +776,12 @@
   "Story engine": "Mystery",
   "Open logline": "A traveler arrives in a shadowless town and notices that one person's shadow remains.",
   "Thumbnail concept": "Street of shadowless figures and one long shadow",
-  "SEO description angle": "Original mystery animated story in the Manga Panels style; lead with the specific premise, avoid misleading tags.",
+  "SEO description angle": "Original mystery animated story in the 80s Cel Anime style; lead with the specific premise, avoid misleading tags.",
   "Phút": "10–15",
   "Độ khó SX": "High",
-  "Priority": "P2"
+  "Priority": "P2",
+  "Restyled from": "manga-panels",
+  "Phong cách gốc": "Manga Panels (manga-panels); restyled by owner decision 2026-12-11"
  },
  {
   "ID": "SF-08",
@@ -830,8 +858,8 @@
  {
   "ID": "CH-08",
   "Thứ tự SX": 47,
-  "Phong cách": "Comic History Cartoon",
-  "Preset slug": "comic-history",
+  "Phong cách": "Mid-century Cartoon",
+  "Preset slug": "midcentury-toon",
   "English title": "The Great Royal Pillow Competition",
   "Primary keyword": "medieval tournament cartoon",
   "Secondary keywords": "funny knight tournament, fictional kingdom",
@@ -840,16 +868,18 @@
   "Story engine": "Comedy / adventure",
   "Open logline": "A harmless pillow tournament turns rival towns into unlikely allies.",
   "Thumbnail concept": "Armored knights holding oversized pillows",
-  "SEO description angle": "Original comedy / adventure animated story in the Comic History Cartoon style; lead with the specific premise, avoid misleading tags.",
+  "SEO description angle": "Original comedy / adventure animated story in the Mid-century Cartoon style; lead with the specific premise, avoid misleading tags.",
   "Phút": "10–15",
   "Độ khó SX": "High",
-  "Priority": "P3"
+  "Priority": "P3",
+  "Restyled from": "comic-history",
+  "Phong cách gốc": "Comic History Cartoon (comic-history); restyled by owner decision 2026-12-11"
  },
  {
   "ID": "MG-08",
   "Thứ tự SX": 48,
-  "Phong cách": "Manga Panels",
-  "Preset slug": "manga-panels",
+  "Phong cách": "80s Cel Anime",
+  "Preset slug": "cel-anime-80s",
   "English title": "The Door That Appeared in a Blank Notebook",
   "Primary keyword": "portal notebook manga",
   "Secondary keywords": "isekai fantasy, magical notebook story",
@@ -858,10 +888,12 @@
   "Story engine": "Adventure",
   "Open logline": "A student opens a blank notebook to find a doorway into an unfinished world that needs a new ending.",
   "Thumbnail concept": "Notebook with a glowing miniature doorway",
-  "SEO description angle": "Original adventure animated story in the Manga Panels style; lead with the specific premise, avoid misleading tags.",
+  "SEO description angle": "Original adventure animated story in the 80s Cel Anime style; lead with the specific premise, avoid misleading tags.",
   "Phút": "10–15",
   "Độ khó SX": "High",
-  "Priority": "P3"
+  "Priority": "P3",
+  "Restyled from": "manga-panels",
+  "Phong cách gốc": "Manga Panels (manga-panels); restyled by owner decision 2026-12-11"
  },
  {
   "ID": "SF-09",
@@ -938,8 +970,8 @@
  {
   "ID": "CH-09",
   "Thứ tự SX": 53,
-  "Phong cách": "Comic History Cartoon",
-  "Preset slug": "comic-history",
+  "Phong cách": "Mid-century Cartoon",
+  "Preset slug": "midcentury-toon",
   "English title": "The Messenger Who Delivered Tomorrow's News",
   "Primary keyword": "medieval messenger cartoon",
   "Secondary keywords": "fictional historical mystery, fantasy comedy",
@@ -948,16 +980,18 @@
   "Story engine": "Mystery",
   "Open logline": "A messenger receives news from tomorrow and must decide which predictions to share.",
   "Thumbnail concept": "Medieval messenger holding a glowing sealed letter",
-  "SEO description angle": "Original mystery animated story in the Comic History Cartoon style; lead with the specific premise, avoid misleading tags.",
+  "SEO description angle": "Original mystery animated story in the Mid-century Cartoon style; lead with the specific premise, avoid misleading tags.",
   "Phút": "10–15",
   "Độ khó SX": "High",
-  "Priority": "P3"
+  "Priority": "P3",
+  "Restyled from": "comic-history",
+  "Phong cách gốc": "Comic History Cartoon (comic-history); restyled by owner decision 2026-12-11"
  },
  {
   "ID": "MG-09",
   "Thứ tự SX": 54,
-  "Phong cách": "Manga Panels",
-  "Preset slug": "manga-panels",
+  "Phong cách": "80s Cel Anime",
+  "Preset slug": "cel-anime-80s",
   "English title": "The Hero Who Could Only Use Small Magic",
   "Primary keyword": "small magic manga",
   "Secondary keywords": "fantasy manga adventure, underdog hero",
@@ -966,10 +1000,12 @@
   "Story engine": "Adventure / conflict",
   "Open logline": "An apprentice with tiny spells must solve a challenge that powerful magic cannot handle.",
   "Thumbnail concept": "Small glowing spark beside a massive fantasy obstacle",
-  "SEO description angle": "Original adventure / conflict animated story in the Manga Panels style; lead with the specific premise, avoid misleading tags.",
+  "SEO description angle": "Original adventure / conflict animated story in the 80s Cel Anime style; lead with the specific premise, avoid misleading tags.",
   "Phút": "10–15",
   "Độ khó SX": "High",
-  "Priority": "P3"
+  "Priority": "P3",
+  "Restyled from": "manga-panels",
+  "Phong cách gốc": "Manga Panels (manga-panels); restyled by owner decision 2026-12-11"
  },
  {
   "ID": "SF-10",
@@ -1046,8 +1082,8 @@
  {
   "ID": "CH-10",
   "Thứ tự SX": 59,
-  "Phong cách": "Comic History Cartoon",
-  "Preset slug": "comic-history",
+  "Phong cách": "Mid-century Cartoon",
+  "Preset slug": "midcentury-toon",
   "English title": "The King Who Needed a User Manual",
   "Primary keyword": "funny king cartoon",
   "Secondary keywords": "fictional medieval comedy, royal satire",
@@ -1056,16 +1092,18 @@
   "Story engine": "Comedy",
   "Open logline": "A new king finds a confusing instruction manual for ruling and must learn to make decisions on his own.",
   "Thumbnail concept": "King peering at an enormous manual labeled RULE",
-  "SEO description angle": "Original comedy animated story in the Comic History Cartoon style; lead with the specific premise, avoid misleading tags.",
+  "SEO description angle": "Original comedy animated story in the Mid-century Cartoon style; lead with the specific premise, avoid misleading tags.",
   "Phút": "10–15",
   "Độ khó SX": "High",
-  "Priority": "P3"
+  "Priority": "P3",
+  "Restyled from": "comic-history",
+  "Phong cách gốc": "Comic History Cartoon (comic-history); restyled by owner decision 2026-12-11"
  },
  {
   "ID": "MG-10",
   "Thứ tự SX": 60,
-  "Phong cách": "Manga Panels",
-  "Preset slug": "manga-panels",
+  "Phong cách": "80s Cel Anime",
+  "Preset slug": "cel-anime-80s",
   "English title": "The Club That Solved Impossible Mysteries",
   "Primary keyword": "school mystery manga",
   "Secondary keywords": "detective club manga, supernatural mystery",
@@ -1074,9 +1112,11 @@
   "Story engine": "Mystery",
   "Open logline": "A club investigates apparently impossible events and must decide whether its latest mystery is a trick or something stranger.",
   "Thumbnail concept": "Three detectives around a board of impossible clues",
-  "SEO description angle": "Original mystery animated story in the Manga Panels style; lead with the specific premise, avoid misleading tags.",
+  "SEO description angle": "Original mystery animated story in the 80s Cel Anime style; lead with the specific premise, avoid misleading tags.",
   "Phút": "10–15",
   "Độ khó SX": "High",
-  "Priority": "P3"
+  "Priority": "P3",
+  "Restyled from": "manga-panels",
+  "Phong cách gốc": "Manga Panels (manga-panels); restyled by owner decision 2026-12-11"
  }
 ]

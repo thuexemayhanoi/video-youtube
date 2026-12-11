@@ -1,6 +1,7 @@
 // objects.js — "living object" and animal characters for the Toon Universe engine (original code).
 // cast entry: { kind: "object", body: <BODY>, h, w, pal: { body, shade, accent, limb, shoe, eye }, legs?: false }
-// BODY: donut, umbrella, shoe, sandwich, hat, cloud, clock, ghost, cat, dog, mouse, moon, fridge, tv, radio, teapot, star, blob
+// BODY: donut, umbrella, shoe, sandwich, hat, cloud, clock, ghost, cat, dog, mouse, moon, fridge, tv, radio, teapot, star, blob,
+//       dragon, pen, lock, crow, toad
 // Floating bodies (cloud, ghost, moon, star) have no legs and bob in the air. Everything else walks on noodle legs + big shoes.
 import { clamp, hash, TAU } from '/core/lib.js';
 import { INK, push, pop, translate, rotate, scale, shape, fillOnly, stroke, ell, arc, spline, rr, rect, noodle, quad, dot, text } from './toon.js';
@@ -121,6 +122,49 @@ const BODY = {
     shape(ell(0, cy + h * .08, w * .45, h * .4, 36), { fill: P.body || '#6fb0d8', lw: 7, shade: shade(P, -w * .55, cy - h, w * .2, h * 2) });
     shape(ell(0, cy - h * .3, w * .25, h * .08, 20), { fill: P.accent || '#ffffff', lw: 6 }); shape(ell(0, cy - h * .4, w * .07, h * .06, 12), { fill: P.accent || '#ffffff', lw: 5 });
     return [0, cy + h * .05, Math.min(w, h) / 240, cy + h * .05, w * .44];
+  },
+  dragon(P, w, h, cy, t) {   // big shy dragon: round belly, small wings, snout, spikes
+    const b = P.body || '#e8823a', fl = Math.sin(t * TAU * .8) * .15;
+    stroke(spline([[-w * .4, cy + h * .3], [-w * .75, cy + h * .38], [-w * .85, cy + h * .1]], false), 22, { line: b });
+    shape([[-w * .85, cy + h * .1], [-w * .95, cy - h * .02], [-w * .78, cy + h * .02]], { fill: P.accent || '#ffcf4a', lw: 5 });
+    for (const sx of [-1, 1]) shape([[-w * .1 * sx - w * .05, cy - h * .2], [-w * (.55 + fl) * (sx > 0 ? 1 : .8), cy - h * (.55 + fl)], [-w * .45, cy - h * .15]], { fill: P.wing || mixc(b, '#7a3a5a', .35), lw: 6 });
+    shape(ell(0, cy + h * .12, w * .45, h * .4, 32), { fill: b, lw: 7, shade: shade(P, -w * .55, cy - h, w * .2, h * 2) });
+    shape(ell(w * .05, cy + h * .22, w * .26, h * .26, 24), { fill: P.accent || '#ffd890', lw: 6 });
+    for (let i = 0; i < 5; i++) shape([[-w * .3 + i * w * .12, cy - h * .2 - Math.abs(2 - i) * -h * .02], [-w * .24 + i * w * .12, cy - h * .34], [-w * .18 + i * w * .12, cy - h * .21]], { fill: P.accent || '#ffcf4a', lw: 4 });
+    shape(ell(w * .18, cy - h * .38, w * .3, h * .22, 26), { fill: b, lw: 7 });
+    shape(ell(w * .42, cy - h * .3, w * .14, h * .1, 16), { fill: b, lw: 6 }); dot(w * .5, cy - h * .33, 5); dot(w * .44, cy - h * .32, 5);
+    for (const sx of [-1, 1]) shape([[w * .1 + sx * w * .1, cy - h * .56], [w * .06 + sx * w * .14, cy - h * .72], [w * .16 + sx * w * .08, cy - h * .58]], { fill: P.accent || '#ffcf4a', lw: 4 });
+    return [w * .14, cy - h * .4, Math.min(w, h) / 300, cy - h * .05, w * .42];
+  },
+  pen(P, w, h, cy, t) {   // fountain pen standing on its nib
+    const b = P.body || '#2b2b48';
+    shape([[-w * .12, cy + h * .3], [w * .12, cy + h * .3], [0, cy + h * .5]], { fill: P.accent || '#e8b830', lw: 6 }); stroke([[0, cy + h * .33], [0, cy + h * .45]], 3);
+    shape(rr(-w * .2, cy - h * .5, w * .4, h * .82, w * .18), { fill: b, lw: 7, shade: shade(P, -w * .25, cy - h, w * .12, h * 2) });
+    shape(rect(-w * .21, cy + h * .15, w * .42, h * .06), { fill: P.accent || '#e8b830', lw: 5 }); stroke([[w * .14, cy - h * .45], [w * .14, cy - h * .05]], 6, { line: P.accent || '#e8b830' });
+    return [0, cy - h * .2, Math.min(w * 2.2, h) / 300, cy - h * .02, w * .2];
+  },
+  lock(P, w, h, cy, t) {   // colossal iron padlock with a face
+    const b = P.body || '#5a5f6a';
+    stroke(arc(0, cy - h * .18, w * .32, h * .32, Math.PI, TAU, 18), w * .1, { line: P.accent || '#8a6a3a' });
+    shape(rr(-w * .48, cy - h * .2, w * .96, h * .68, w * .14), { fill: b, lw: 8, shade: shade(P, -w * .55, cy - h, w * .2, h * 2) });
+    for (let i = 0; i < 5; i++) dot(-w * .38 + i * w * .19, cy - h * .12, 7, '#2b2b38');
+    shape(spline([[-w * .06, cy + h * .26], [w * .06, cy + h * .26], [w * .04, cy + h * .4], [-w * .04, cy + h * .4]]), { fill: P.accent || '#b08a3a', lw: 5 });
+    return [0, cy + h * .02, Math.min(w, h) / 260, cy + h * .05, w * .48];
+  },
+  crow(P, w, h, cy, t) {   // plump bird body (crow, magpie), beak drawn after the face
+    const b = P.body || '#2b2b38';
+    shape([[-w * .38, cy + h * .1], [-w * .72, cy + h * .3], [-w * .5, cy + h * .38]], { fill: P.tail || b, lw: 5 });
+    shape(ell(0, cy + h * .05, w * .42, h * .45, 30), { fill: b, lw: 7, shade: shade(P, -w * .5, cy - h, w * .2, h * 2) });
+    if (P.accent) shape(ell(w * .08, cy + h * .2, w * .22, h * .22, 18), { fill: P.accent, lw: 5 });
+    shape([[w * .32, cy - h * .12], [w * .62, cy - h * .05], [w * .34, cy + h * .02]], { fill: P.beak || '#e8b830', lw: 5 });
+    return [w * .02, cy - h * .14, Math.min(w, h) / 230, cy + h * .08, w * .4];
+  },
+  toad(P, w, h, cy, t) {
+    const b = P.body || '#7a9a4a';
+    shape(ell(0, cy + h * .1, w * .5, h * .4, 30), { fill: b, lw: 7, shade: shade(P, -w * .55, cy - h, w * .2, h * 2) });
+    shape(ell(0, cy + h * .26, w * .34, h * .18, 20), { fill: P.accent || '#e8e0a0', lw: 5 });
+    for (const sx of [-1, 1]) shape(ell(sx * w * .22, cy - h * .24, w * .14, h * .14, 16), { fill: b, lw: 6 });
+    return [0, cy - h * .12, Math.min(w, h) / 230, cy + h * .1, w * .48];
   },
   blob(P, w, h, cy, t) {
     shape(spline(ell(0, cy, w * .5, h * .5, 10).map(([x, y], i) => [x * (1 + .05 * Math.sin(t * 3 + i)), y])), { fill: P.body || '#9dff8a', lw: 7, shade: shade(P, -w * .6, cy - h, w * .25, h * 2) });

@@ -117,6 +117,7 @@ export function arm(sx, sy, L, tgt, w, col, handCol, face) {
   hand(ex, ey, Math.atan2(ey - sy, ex - sx), w * (GLOVES ? 1.25 : .95), GLOVES ? WHITE : handCol, { fist: !!tgt[2] });
 }
 
+export const has = (c, x) => c.extra === x || (Array.isArray(c.extras) && c.extras.includes(x));
 export const KINDS = {};
 export const registerKind = (k, fn) => { KINDS[k] = fn; };
 // —— the main draw ——
@@ -172,27 +173,40 @@ function human(c, st, e) {
   const L = H * .3, aw = W * .15;
   // back arm
   arm(-W * .22, shoulderY + 10, L, [arms[1][0], arms[1][1], arms[1][2]], aw, P.top, P.skin, 1);
-  // torso (pear/bean)
   const tw = W * .5;
+  if (has(c, 'cape')) shape([[-tw * .7, bodyTop + 8], [tw * .2, bodyTop + 4], [-tw * .2, -20], [-tw * 1.5, -10]], { fill: P.cape || P.accent || '#b22a3a', lw: 6 });
+  if (has(c, 'robe') || has(c, 'dress')) shape(spline([[-tw * .85, hip - 30], [tw * .85, hip - 30], [W * .46, -34], [0, -26], [-W * .46, -34]]), { fill: has(c, 'dress') ? P.bottom : P.top, lw: 7, shade: () => fillOnly(rect(-W * .6, hip - 40, W * .3, H), P.shade || '#0003', { boil: .5, alpha: .3 }) });
+  if (has(c, 'skirt')) shape([[-tw * .85, hip - 24], [tw * .85, hip - 24], [tw * 1.05, hip * .45], [-tw * 1.05, hip * .45]], { fill: P.bottom, lw: 6 });
+  // torso (pear/bean)
   shape(spline([[-tw * .7, bodyTop + 10], [0, bodyTop - 6], [tw * .7, bodyTop + 10], [tw * 1.02, hip - 20], [tw * .8, hip + 8], [-tw * .8, hip + 8], [-tw * 1.02, hip - 20]]), {
     fill: P.top, lw: 7, shade: () => fillOnly(rect(-tw * 1.1, bodyTop, tw * .55, H), P.shade || '#0003', { boil: .5, alpha: .35 })
   });
   if (c.extra === 'apron' || c.extra === 'vest') stroke([[0, bodyTop + 4], [0, hip]], 5);
+  if (has(c, 'pinafore')) shape(rr(-tw * .55, bodyTop + 30, tw * 1.2, hip - bodyTop - 10, 14), { fill: P.apron || '#f4f1ea', lw: 5 });
+  if (has(c, 'armor')) { for (let i = 1; i < 4; i++) stroke([[-tw * .8, bodyTop + (hip - bodyTop) * i / 4], [tw * .85, bodyTop + (hip - bodyTop) * i / 4 + 4]], 5); shape(ell(W * .14, shoulderY + 6, W * .2, W * .13, 18), { fill: P.top, lw: 6 }); dot(W * .14, shoulderY + 6, 5); }
+  if (has(c, 'fur')) shape(rr(-tw * .75, bodyTop - 6, tw * 1.55, 34, 16), { fill: '#f4f1ea', lw: 5 });
+  if (has(c, 'scarf')) { const sw = Math.sin(t * TAU * .8) * 10; shape(rr(-tw * .55, bodyTop - 8, tw * 1.15, 30, 14), { fill: P.scarf || '#d23c3c', lw: 5 }); shape([[-tw * .4, bodyTop + 10], [-tw * .1, bodyTop + 10], [-tw * .3 + sw, bodyTop + H * .2], [-tw * .62 + sw, bodyTop + H * .19]], { fill: P.scarf || '#d23c3c', lw: 5 }); }
+  if (has(c, 'blazer')) { stroke([[0, bodyTop + 4], [-tw * .3, bodyTop + (hip - bodyTop) * .45], [0, hip]], 5); stroke([[tw * .1, bodyTop + 4], [tw * .35, bodyTop + (hip - bodyTop) * .42]], 5); }
   if (st.prop && st.act === 'wear' || st.worn === 'tie') tie(8, bodyTop + 12, H * .3);
   // head
   const hx = 6, hy = bodyTop - headR * .92 + (st.act === 'nod' ? Math.abs(Math.sin(st.u * Math.PI * 3)) * 8 : 0);
   const headPts = c.head === 'long' ? spline(ell(hx, hy - headR * .1, headR * .82, headR * 1.15, 10)) : c.head === 'square' ? rr(hx - headR, hy - headR * 1.05, headR * 2, headR * 2.05, headR * .45) : ell(hx, hy, headR * 1.02, headR, 40);
   shape(noodle([hx - 4, hy + headR * .7], [hx - 2, bodyTop + 14], 0, headR * .5, headR * .55), { fill: P.skin, lw: 6 });
   shape(headPts, { fill: P.skin, lw: 7, shade: () => fillOnly(ell(hx - headR * .9, hy + headR * .2, headR * .6, headR * 1.2, 20), P.shade, { boil: .4, alpha: .45 }) });
-  hair(c, hx, hy, headR);
+  st_t = t; hair(c, hx, hy, headR);
+  if (has(c, 'beard')) shape(spline([[hx - headR * .75, hy + headR * .05], [hx - headR * .55, hy + headR * .95], [hx + headR * .25, hy + headR * 1.45], [hx + headR * 1.0, hy + headR * .95], [hx + headR * 1.05, hy + headR * .25], [hx + headR * .7, hy + headR * .55], [hx + headR * .3, hy + headR * .62], [hx - headR * .2, hy + headR * .5]]), { fill: P.beard || P.hair, lw: 6 });
+  if (has(c, 'pointbeard')) shape([[hx - headR * .05, hy + headR * .62], [hx + headR * .75, hy + headR * .6], [hx + headR * .45, hy + headR * 1.55]], { fill: P.beard || P.hair, lw: 5 });
   face(c, st, e, hx + headR * .15, hy - headR * .05, headR / 62, P.skin);
-  if (c.extra === 'mustache') shape(spline([[hx + headR * .05, hy + headR * .42], [hx + headR * .55, hy + headR * .36], [hx + headR * .85, hy + headR * .55], [hx + headR * .3, hy + headR * .52], [hx - headR * .2, hy + headR * .55], [hx - headR * .1, hy + headR * .4]]), { fill: P.hair, lw: 5 });
-  if (c.extra === 'glasses') for (const sd of [-1, 1]) shape(ell(hx + headR * .15 + sd * headR * .36 + 6, hy - headR * .05, headR * .34, headR * .3, 24), { fill: null, lw: 5, line: '#2a2030' });
+  if (has(c, 'mustache') || has(c, 'beard')) shape(spline([[hx + headR * .05, hy + headR * .42], [hx + headR * .55, hy + headR * .36], [hx + headR * .85, hy + headR * .55], [hx + headR * .3, hy + headR * .52], [hx - headR * .2, hy + headR * .55], [hx - headR * .1, hy + headR * .4]]), { fill: P.hair, lw: 5 });
+  if (has(c, 'glasses')) for (const sd of [-1, 1]) shape(ell(hx + headR * .15 + sd * headR * .36 + 6, hy - headR * .05, headR * .34, headR * .3, 24), { fill: null, lw: 5, line: '#2a2030' });
+  if (c.hat) hat(c, hx, hy, headR, t);
+  if (has(c, 'rednose')) shape(ell(hx + headR * .95, hy + headR * .22, headR * .16, headR * .14, 14), { fill: '#e8506a', lw: 5 });
   // front arm + held prop
   arm(W * .18, shoulderY + 12, L, arms[0], aw, P.top, P.skin, 1);
   heldProp(c, st, W * .18 + arms[0][0] * L, shoulderY + 12 + arms[0][1] * L);
 }
 
+let st_t = 0;
 function hair(c, hx, hy, r) {
   const P = c.pal;
   switch (c.hair) {
@@ -207,8 +221,45 @@ function hair(c, hx, hy, r) {
     case 'bowl': shape([...arc(hx, hy - r * .1, r * 1.1, r * 1.05, Math.PI * .95, Math.PI * 2.05, 20)], { fill: P.hair, lw: 6 }); break;
     case 'long': shape(spline([[hx - r * 1.1, hy + r * 1.2], [hx - r * 1.2, hy - r * .6], [hx, hy - r * 1.15], [hx + r * 1.1, hy - r * .6], [hx + r * .9, hy - r * .1], [hx - r * .4, hy - r * .5], [hx - r * .7, hy + r * 1.2]]), { fill: P.hair, lw: 6 }); break;
     case 'cap': shape([...arc(hx, hy - r * .2, r * 1.05, r * .95, Math.PI, TAU, 18), [hx + r * 1.7, hy - r * .25], [hx - r * 1.05, hy - r * .25]], { fill: P.accent || '#d23c3c', lw: 7 }); break;
+    case 'bob': shape(spline([[hx - r * 1.12, hy + r * .62], [hx - r * 1.2, hy - r * .5], [hx - r * .2, hy - r * 1.15], [hx + r * .9, hy - r * .85], [hx + r * 1.1, hy - r * .2], [hx + r * .55, hy - r * .55], [hx - r * .35, hy - r * .35], [hx - r * .6, hy + r * .62]]), { fill: P.hair, lw: 6 }); break;
+    case 'braids': shape([...arc(hx, hy - r * .05, r * 1.06, r * 1.0, Math.PI * 1.02, Math.PI * 1.98, 18), [hx + r * .9, hy - r * .45], [hx - r * .9, hy - r * .4]], { fill: P.hair, lw: 6 });
+      for (const bx of [hx - r * .95, hx + r * .45]) for (let k = 0; k < 4; k++) shape(ell(bx, hy + r * (.1 + k * .38), r * .22, r * .22, 12), { fill: P.hair, lw: 5 }); break;
+    case 'ponytail': { const sw = Math.sin(st_t * TAU) * r * .08;
+      shape(spline([[hx - r * .9, hy - r * .5], [hx - r * 1.6 + sw, hy - r * .1], [hx - r * 1.5 + sw, hy + r * 1.1], [hx - r * 1.1, hy + r * .2]]), { fill: P.hair, lw: 6 });
+      shape([...arc(hx, hy - r * .05, r * 1.06, r * 1.0, Math.PI * 1.02, Math.PI * 1.98, 18), [hx + r * .9, hy - r * .45], [hx - r * .9, hy - r * .4]], { fill: P.hair, lw: 6 }); break; }
+    case 'spiky': { const pts = [[hx - r * 1.05, hy - r * .2]]; for (let i = 0; i <= 7; i++) { const a = Math.PI * (1.0 + i / 7), rr2 = i % 2 ? r * 1.0 : r * 1.45; pts.push([hx + Math.cos(a) * rr2, hy - r * .1 + Math.sin(a) * rr2]); } pts.push([hx + r * 1.0, hy - r * .3]); shape(pts, { fill: P.hair, lw: 6 }); break; }
+    case 'slick': shape([...arc(hx - r * .08, hy - r * .1, r * 1.08, r * 1.02, Math.PI * .9, Math.PI * 1.9, 18), [hx + r * .7, hy - r * .55], [hx - r * .6, hy - r * .2]], { fill: P.hair, lw: 6 }); break;
+    case 'cloud': for (let i = 0; i < 9; i++) { const a = Math.PI * (.85 + i * .16); shape(ell(hx + Math.cos(a) * r * 1.0, hy - r * .1 + Math.sin(a) * r * 1.0, r * .38, r * .34, 14), { fill: P.hair, lw: 5 }); } break;
     default: break;   // bald
   }
+}
+
+// —— headwear (drawn over hair) ——
+function hat(c, hx, hy, r, t) {
+  const P = c.pal, k = c.hatScale || 1, col = P.hat || P.accent || '#3a3a48';
+  push(); translate(hx, hy - r * .78);
+  if (c.hatWobble) rotate(Math.sin(t * TAU * .7) * .06 - .05);
+  scale(k);
+  switch (c.hat) {
+    case 'crown': { const g = P.hat || '#e8b830'; const pts = [[-r * .72, 0], [r * .72, 0], [r * .82, -r * .62], [r * .42, -r * .28], [r * .2, -r * .8], [0, -r * .32], [-r * .2, -r * .8], [-r * .42, -r * .28], [-r * .82, -r * .62]];
+      shape(pts, { fill: g, lw: 6 }); for (const x of [-r * .4, 0, r * .4]) shape(ell(x, -r * .12, r * .09, r * .09, 10), { fill: x ? '#3e7cb1' : '#d23c3c', lw: 3 }); break; }
+    case 'tiara': shape([[-r * .6, 0], [r * .6, 0], [r * .3, -r * .22], [0, -r * .45], [-r * .3, -r * .22]], { fill: P.hat || '#d8d8e8', lw: 5 }); break;
+    case 'wizard': shape(ell(0, 0, r * 1.35, r * .25, 20), { fill: col, lw: 6 }); shape(spline([[-r * .75, 0], [-r * .35, -r * 1.2], [-r * .55, -r * 2.2], [r * .1, -r * 1.3], [r * .75, 0]]), { fill: col, lw: 6 }); break;
+    case 'straw': shape(ell(0, r * .05, r * 1.75, r * .34, 24), { fill: P.hat || '#e8c86a', lw: 6 }); shape([...arc(0, 0, r * .85, r * .7, Math.PI, TAU, 16)], { fill: P.hat || '#e8c86a', lw: 6 }); shape(rr(-r * .85, -r * .18, r * 1.7, r * .18, 4), { fill: P.accent || '#d23c3c', lw: 4 }); break;
+    case 'chef': shape(rr(-r * .7, -r * .35, r * 1.4, r * .4, 8), { fill: '#ffffff', lw: 6 }); for (const [x, y, rr2] of [[-r * .45, -r * .9, r * .5], [r * .4, -r * .95, r * .52], [0, -r * 1.45, r * .58]]) shape(ell(x, y, rr2, rr2 * .9, 16), { fill: '#ffffff', lw: 6 }); break;
+    case 'jester': { const sw = Math.sin(t * TAU * 1.2) * r * .1; shape([[-r * .9, 0], [-r * 1.5, -r * .6 + sw], [-r * 1.1, r * .4], [0, -r * .7], [r * 1.1, r * .4], [r * 1.5, -r * .6 - sw], [r * .9, 0]], { fill: P.hat || '#d23c3c', lw: 6, shade: () => fillOnly([[0, -r * .7], [r * 1.1, r * .4], [r * 1.5, -r * .6 - sw], [r * .9, 0]], P.accent || '#ffcf4a', { boil: .3 }) });
+      for (const [x, y] of [[-r * 1.1, r * .45], [r * 1.1, r * .45]]) shape(ell(x, y, r * .14, r * .14, 10), { fill: '#ffcf4a', lw: 4 }); break; }
+    case 'helmet': shape([...arc(0, r * .3, r * 1.08, r * 1.05, Math.PI, TAU, 18)], { fill: P.hat || '#a8b0bc', lw: 6 }); shape(rr(-r * 1.1, r * .2, r * 2.2, r * .16, 4), { fill: P.hat || '#a8b0bc', lw: 5 }); if (c.plume) shape(spline([[0, -r * .7], [-r * .5, -r * 1.3], [-r * 1.1, -r * .9], [-r * .3, -r * .75]]), { fill: c.plume, lw: 5 }); break;
+    case 'tophat': shape(ell(0, 0, r * 1.15, r * .22, 20), { fill: col, lw: 6 }); shape(rr(-r * .7, -r * 1.25, r * 1.4, r * 1.25, 6), { fill: col, lw: 6 }); shape(rect(-r * .7, -r * .35, r * 1.4, r * .2), { fill: P.accent || '#d23c3c', lw: 4 }); if (c.feather) shape(spline([[-r * .5, -r * .3], [-r * 1.1, -r * 1.2], [-r * .9, -r * 1.9], [-r * .55, -r * 1.0]]), { fill: c.feather, lw: 5 }); break;
+    case 'brim': shape(ell(0, 0, r * 1.45, r * .28, 22), { fill: col, lw: 6 }); shape([...arc(0, 0, r * .8, r * .75, Math.PI, TAU, 16)], { fill: col, lw: 6 }); if (c.feather) shape(spline([[r * .3, -r * .4], [-r * .6, -r * 1.3], [-r * .9, -r * .9], [-r * .1, -r * .5]]), { fill: c.feather, lw: 5 }); break;
+    case 'nightcap': { const sw = Math.sin(t * TAU * .6) * r * .1; shape(spline([[-r * .95, r * .05], [-r * .4, -r * .75], [-r * 1.4 + sw, -r * .3], [-r * 1.6 + sw, r * .6], [-r * 1.0, -r * .25], [r * .95, r * .05]]), { fill: P.hat || '#7fa0d8', lw: 6 }); shape(ell(-r * 1.6 + sw, r * .65, r * .18, r * .18, 10), { fill: '#ffffff', lw: 4 }); break; }
+    case 'kerchief': shape([...arc(0, r * .25, r * 1.02, r * .9, Math.PI * 1.05, Math.PI * 1.95, 16), [r * .95, r * .1], [-r * .95, r * .1]], { fill: P.hat || P.accent || '#d23c3c', lw: 6 }); break;
+    case 'peaked': shape([...arc(0, r * .15, r * .95, r * .55, Math.PI, TAU, 16), [r * 1.6, r * .15], [-r * .95, r * .15]], { fill: col, lw: 6 }); shape(rect(-r * .9, -r * .05, r * 1.8, r * .14), { fill: P.accent || '#ffcf4a', lw: 4 }); break;
+    case 'goggles': shape(rr(-r * 1.05, r * .02, r * 2.1, r * .16, 6), { fill: '#5a3a2a', lw: 4 }); for (const x of [-r * .25, r * .45]) shape(ell(x, r * .1, r * .28, r * .24, 14), { fill: '#7fd1c2', lw: 5 }); break;
+    case 'earmuffs': stroke(arc(0, r * .7, r * 1.05, r * 1.15, Math.PI * 1.1, Math.PI * 1.9, 14), 7); shape(ell(-r * .9, r * .85, r * .3, r * .34, 14), { fill: P.hat || '#ff8fb1', lw: 5 }); break;
+    case 'hairpins': for (const x of [-r * .2, r * .1]) stroke([[x - r * .3, -r * .25], [x + r * .3, -r * .65]], 5, { line: P.hat || '#d23c3c' }); break;
+  }
+  pop();
 }
 
 function robot(c, st, e) {
@@ -253,7 +304,66 @@ function heldProp(c, st, x, y) {
   if (['hold', 'sip', 'brush', 'stamp'].includes(st.act)) { push(); translate(x + 10, y - 10); scale(.8); drawProp(st.act === 'sip' ? 'mug' : st.prop, 0, 0, st.t, {}); pop(); }
 }
 
+// —— small animals (kind "creature" with body goose | goat | cat | bird | toad): side view, facing right ——
+function animal(c, st) {
+  const P = c.pal, H = c.h, W = c.w, t = st.t, b = c.body, col = P.body || '#ffffff', sh = P.shade || '#0003', acc = P.accent || '#f08a24';
+  const hop = st.act === 'hop' || st.act === 'jump' ? Math.abs(Math.sin(clamp(st.u) * Math.PI * 2)) : 0, step = st.walk ? Math.sin(t * TAU * 3) : 0;
+  const talking = st.talk > .05, beak = talking ? .5 + .5 * Math.sin(t * TAU * 6) : (st.act === 'hop' ? .6 : 0);
+  push(); translate(0, -hop * 60); scale(st.face, 1 + .03 * Math.sin(t * TAU * 1.5));
+  const eyeAt = (x, y, r) => { if (st.blink) stroke([[x - r, y], [x + r, y]], 4); else { shape(ell(x, y, r, r * 1.1, 14), { fill: WHITE, lw: 4 }); dot(x + r * .3 + st.look[0] * r * .2, y + st.look[1] * r * .2, r * .45); } };
+  if (b === 'goose' || b === 'bird') {
+    const bird = b === 'bird';
+    for (const [lx, o] of [[-W * .08, step * 8], [W * .1, -step * 8]]) { stroke([[lx, -H * .3], [lx + o, -6]], 5, { line: bird ? INK : acc }); shape(ell(lx + o + 8, -4, 16, 6, 10), { fill: bird ? INK : acc, lw: 4 }); }
+    shape(spline([[-W * .55, -H * .55], [-W * .2, -H * .7], [W * .25, -H * .62], [W * .35, -H * .4], [W * .1, -H * .25], [-W * .35, -H * .28], [-W * .62, -H * .42]]), { fill: col, lw: 6, shade: () => fillOnly(rect(-W * .7, -H * .45, W * 1.2, H * .3), sh, { boil: .3, alpha: .5 }) });
+    if (bird) shape([[-W * .5, -H * .5], [-W * 1.05, -H * .62 + Math.sin(t * 3) * 6], [-W * 1.0, -H * .4]], { fill: P.accent || '#2a8a8a', lw: 5 });
+    else shape(spline([[-W * .15, -H * .52], [-W * .4, -H * .62], [-W * .1, -H * .42]]), { fill: mix2(col, '#000000', .1), lw: 4 });
+    const nx = bird ? W * .25 : W * .3, ny = bird ? -H * .72 : -H * .95;
+    if (!bird) shape(noodle([W * .2, -H * .58], [nx, ny + H * .12], -W * .05, W * .12, W * .1), { fill: col, lw: 6 });
+    shape(ell(nx, ny, W * .17, W * .16, 18), { fill: bird ? INK : col, lw: 6 });
+    shape([[nx + W * .12, ny - W * .03], [nx + W * .42, ny + W * .02], [nx + W * .14, ny + W * .04]], { fill: bird ? '#3a3a48' : acc, lw: 4 });
+    shape([[nx + W * .12, ny + W * .05], [nx + W * .38, ny + W * .07 + beak * W * .08], [nx + W * .13, ny + W * .09]], { fill: bird ? '#3a3a48' : acc, lw: 4 });
+    eyeAt(nx + W * .04, ny - W * .04, W * .055);
+    if (c.wear === 'crown') shape([[nx - W * .1, ny - W * .12], [nx + W * .1, ny - W * .12], [nx + W * .12, ny - W * .3], [nx + W * .04, ny - W * .2], [nx, ny - W * .32], [nx - W * .04, ny - W * .2], [nx - W * .12, ny - W * .3]], { fill: '#e8b830', lw: 4 });
+    if (c.wear === 'helmet') shape([...arc(nx, ny - W * .04, W * .17, W * .15, Math.PI, TAU, 12)], { fill: '#a8b0bc', lw: 4 });
+    if (c.wear === 'medal' || c.wear === 'bell') shape(ell(W * .2, -H * .5, W * .06, W * .06, 10), { fill: '#ffcf4a', lw: 4 });
+  } else if (b === 'goat') {
+    for (const [lx, o] of [[-W * .35, step * 8], [-W * .2, -step * 8], [W * .15, -step * 8], [W * .3, step * 8]]) { stroke([[lx, -H * .4], [lx + o, -8]], 9, { line: col }); stroke([[lx + o - 6, -6], [lx + o + 6, -6]], 8); }
+    shape(ell(0, -H * .52, W * .45, H * .24, 24), { fill: col, lw: 6, shade: () => fillOnly(rect(-W * .6, -H * .45, W * 1.2, H * .3), sh, { boil: .3, alpha: .5 }) });
+    shape(spline([[-W * .45, -H * .6], [-W * .58, -H * .78], [-W * .5, -H * .55]]), { fill: col, lw: 4 });
+    const nx = W * .45, ny = -H * .82;
+    shape(noodle([W * .3, -H * .6], [nx - W * .05, ny + H * .08], 0, W * .14, W * .12), { fill: col, lw: 6 });
+    shape(spline([[nx - W * .15, ny - H * .1], [nx + W * .12, ny - H * .12], [nx + W * .26, ny + H * .06], [nx + W * .14, ny + H * .14], [nx - W * .12, ny + H * .12]]), { fill: col, lw: 6 });
+    stroke(spline([[nx - W * .08, ny - H * .1], [nx - W * .2, ny - H * .32], [nx - W * .32, ny - H * .22]], false), 7, { line: P.horn || '#c8a878' });
+    shape(ell(nx - W * .16, ny - H * .02, W * .09, W * .04, 10), { fill: col, lw: 4 });
+    shape([[nx + W * .05, ny + H * .12], [nx + W * .14, ny + H * .32], [nx + W * .18, ny + H * .12]], { fill: mix2(col, '#000000', .2), lw: 4 });
+    eyeAt(nx + W * .02, ny - H * .03, W * .05);
+    stroke([[nx + W * .18, ny + H * .08], [nx + W * .24, ny + H * .08 + beak * 10]], 4);
+    if (c.wear === 'bell') { stroke([[W * .3, -H * .66], [W * .4, -H * .6]], 4, { line: P.accent || '#3e7cb1' }); shape(ell(W * .38, -H * .54, W * .05, W * .05, 10), { fill: '#e0b040', lw: 4 }); }
+  } else if (b === 'cat') {
+    stroke(spline([[-W * .45, -H * .35], [-W * .7, -H * .6 + Math.sin(t * 2) * 8], [-W * .6, -H * .95]], false), 9, { line: col });
+    for (const [lx, o] of [[-W * .3, step * 6], [W * .2, -step * 6]]) shape(rr(lx - 9 + o, -H * .3, 18, H * .3, 8), { fill: col, lw: 5 });
+    shape(ell(-W * .05, -H * .42, W * .42, H * .24, 24), { fill: col, lw: 6, shade: () => fillOnly(rect(-W * .6, -H * .35, W * 1.2, H * .3), sh, { boil: .3, alpha: .5 }) });
+    const nx = W * .32, ny = -H * .72;
+    shape(ell(nx, ny, W * .24, W * .21, 20), { fill: col, lw: 6 });
+    for (const sx of [-1, 1]) shape([[nx + sx * W * .2 - W * .05, ny - W * .1], [nx + sx * W * .17, ny - W * .32], [nx + sx * W * .05, ny - W * .16]], { fill: sx < 0 && P.ear ? P.ear : col, lw: 5 });
+    for (const ex of [nx - W * .06, nx + W * .1]) { if (st.blink || st.emo === 'smug' || c.sleepy) stroke(arc(ex, ny - W * .02, W * .045, W * .03, 0, Math.PI, 8), 4); else { shape(ell(ex, ny - W * .02, W * .045, W * .055, 12), { fill: '#ffe08a', lw: 4 }); stroke([[ex, ny - W * .06], [ex, ny + W * .02]], 4); } }
+    shape(ell(nx + W * .03, ny + W * .07, W * .025, W * .02, 8), { fill: '#e8637a', lw: 3 }); stroke(arc(nx + W * .03, ny + W * .1, W * .04, W * .03 + beak * W * .03, 0, Math.PI, 8), 4);
+    for (const sy of [-1, 1]) stroke([[nx + W * .12, ny + W * .08], [nx + W * .36, ny + W * .06 + sy * W * .05]], 3);
+    if (c.wear === 'cap') shape([...arc(nx, ny - W * .14, W * .16, W * .1, Math.PI, TAU, 10), [nx + W * .3, ny - W * .14]], { fill: P.accent || '#3a3a48', lw: 4 });
+    if (c.wear === 'bell') shape(ell(nx - W * .02, ny + W * .24, W * .05, W * .05, 10), { fill: '#ffcf4a', lw: 4 });
+  } else if (b === 'toad') {
+    for (const lx of [-W * .3, W * .25]) shape(ell(lx, -12, W * .16, 14, 12), { fill: col, lw: 5 });
+    shape(ell(0, -H * .35, W * .5, H * .35, 26), { fill: col, lw: 6, shade: () => fillOnly(ell(0, -H * .2, W * .35, H * .16, 18), P.accent || '#e8e0a0', { boil: .3 }) });
+    for (const ex of [-W * .12, W * .22]) eyeAt(ex, -H * .7, W * .09);
+    stroke(arc(W * .05, -H * .4, W * .3, H * .08 + beak * H * .08, 0, Math.PI, 12), 5);
+  }
+  pop();
+}
+const mix2 = (a, b, k) => { const p = s => [1, 3, 5].map(i => parseInt(s.slice(i, i + 2), 16)); const A = p(a), B = p(b); return '#' + A.map((v, i) => Math.round(lerp(v, B[i], k)).toString(16).padStart(2, '0')).join(''); };
+const ANIMALS = new Set(['goose', 'goat', 'cat', 'bird', 'toad']);
+
 function creature(c, st) {
+  if (ANIMALS.has(c.body)) return animal(c, st);
   const P = c.pal, H = c.h, W = c.w, t = st.t;
   push();
   const hop = st.act === 'hop' ? Math.abs(Math.sin(clamp(st.u) * Math.PI * 2)) : 0;

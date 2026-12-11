@@ -5,6 +5,7 @@
 import { clamp, lerp, hash, TAU } from '/core/lib.js';
 import { INK, shape, fillOnly, stroke, ell, arc, spline, rr, rect, dot, text, bands } from './toon.js';
 import { drawProp } from './props.js';
+import { drawSet3 } from './sets3.js';
 
 const FLOOR = 900, X0 = -700, X1 = 2620;
 const mix = (a, b, k) => { const p = s => [1, 3, 5].map(i => parseInt(s.slice(i, i + 2), 16)); const A = p(a), B = p(b); return '#' + A.map((v, i) => Math.round(lerp(v, B[i], k)).toString(16).padStart(2, '0')).join(''); };
@@ -157,7 +158,7 @@ export function drawSet2(S, t, st = {}) {
       sky(p, 'night', FLOOR); shape(ell(1400, 260, 200, 200, 40), { fill: p[2] }); stroke(ell(1400, 270, 380, 70, 40), 14, { line: mix(p[2], '#ffffff', .4) });
       hills([p[1], mix(p[1], p[3], .4)], FLOOR - 140, 120, 5); ground(mix(p[1], p[3], .5), p[3]); break;
     }
-    default: return false;
+    default: return drawSet3(S, t, st);
   }
   return true;
 }
