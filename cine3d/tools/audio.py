@@ -122,15 +122,40 @@ def cmd_vo(fp):
     json.dump(vo, open(os.path.join(b, 'vo.json'), 'w'), indent=1); print('vo.json', len(vo), 'lines')
 
 
+# ---------------------------------------------------------------- optional earshot SFX bank (opt-in per film)
+# A sfx name "es:<request>" or "es:sound=<id>" is rendered once by earshot (MIT, CPU, offline, public-domain
+# sources, output free for commercial use) into build/sfx/ and cached. film.json "sfx_map" {"step": "es:..."}
+# swaps any built-in name (incl. the automatic footsteps). Films without es:/sfx_map mix exactly as before.
+EARSHOT = os.environ.get('EARSHOT', '/root/studio/earshot-venv/bin/earshot')
+
+def earshot(spec, d, b, take=0):
+    req = spec[3:].strip(); key = f"{zlib.crc32(req.encode()):08x}_{take}"; out = os.path.join(b, 'sfx', key + '.wav')
+    if not os.path.exists(out):
+        os.makedirs(os.path.dirname(out), exist_ok=True)
+        args = [EARSHOT, 'make', '-o', out, '--seed', str(take + 1)]
+        args += ['--sound', req[6:]] if req.startswith('sound=') else [req]
+        if d: args += ['--dur', str(d)]
+        r = subprocess.run(args, capture_output=True, text=True)
+        if r.returncode or not os.path.exists(out):
+            sys.stderr.write(f'audio.py: earshot failed for "{req}" -> built-in\n{r.stderr[-300:]}\n'); return None
+    x = load(out); return x.mean(1) if x.ndim == 2 else x
+
+
 def cmd_mix(fp):
     F, d, b = paths(fp); D = F['dur']; N = int(D * SR)
     ev = json.load(open(os.path.join(b, 'events.json')))['events']
     vo = json.load(open(os.path.join(b, 'vo.json'))) if os.path.exists(os.path.join(b, 'vo.json')) else []
     fx = np.zeros((N, 2), np.float32); amb = np.zeros((N, 2), np.float32); voice = np.zeros((N, 2), np.float32)
+    smap, takes = F.get('sfx_map', {}), {}
     for e in ev:
-        name = e['name']
+        name = smap.get(e['name'], e['name'])
         if name == 'none': continue
-        x = lib(name, e.get('dur', 1.0)).astype(np.float32)
+        x = None
+        if name.startswith('es:'):   # rotate 3 takes per sound so repeats (footsteps) never sound identical
+            k = takes[name] = (takes.get(name, -1) + 1) % 3
+            x = earshot(name, e.get('dur') if e.get('dur', 0) >= 5 else None, b, k)
+        if x is None: x = lib(name if not name.startswith('es:') else 'click', e.get('dur', 1.0))
+        x = x.astype(np.float32)
         X.add(amb if e.get('dur', 0) >= 5 else fx, x, e['t'], e.get('gain', .5), e.get('pan', PAN.get(e.get('who'), 0) * 1.5))
     for v in vo:
         w = load(os.path.join(b, 'vo', f"l{v['i']:02d}.wav")).mean(1)

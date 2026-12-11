@@ -43,10 +43,16 @@ async function main() {
   const fps = F.fps || 30, DUR = F.dur;
   // optional voice timings written by tools/audio.py (vo.json: [{i, who, start, end}]) so mouths flap on the real takes
   let vo = null; try { const r = await fetch(base + 'build/vo.json'); if (r.ok) vo = await r.json(); } catch (e) {}
+  // optional measured lip-sync written by tools/face.py (build/mouth.json: {who: {fps, open[], wide[], blink[]}})
+  let MOUTH = null; try { const r = await fetch(base + 'build/mouth.json'); if (r.ok) MOUTH = await r.json(); } catch (e) {}
+  const mouthAt = (id, T) => { const m = MOUTH && MOUTH[id]; if (!m) return null; const i = Math.round(T * m.fps);
+    if (i < 0 || i >= m.open.length) return { open: 0, wide: 0, blink: 0 }; return { open: m.open[i], wide: m.wide[i], blink: m.blink[i] }; };
   const lines = (F.lines || []).map((l, i) => { const v = vo && vo.find(x => x.i === i);
     return { ...l, i, start: v ? v.start : l.t, end: v ? v.end : l.t + Math.max(1, l.text.split(/\s+/).length / 2.6) }; });
 
-  const canvas = document.createElement('canvas'); canvas.width = W; canvas.height = H; document.getElementById('stage').appendChild(canvas);
+  const stage = document.getElementById('stage'); stage.style.width = W + 'px'; stage.style.height = H + 'px';   // 9:16 Shorts (--w 1080 --h 1920)
+  if (H > W) document.body.classList.add('vertical');
+  const canvas = document.createElement('canvas'); canvas.width = W; canvas.height = H; stage.appendChild(canvas);
   const renderer = new THREE.WebGLRenderer({ canvas, antialias: false, powerPreference: 'high-performance', preserveDrawingBuffer: true });
   renderer.setPixelRatio(1); renderer.setSize(W, H, false);
   const scene = new THREE.Scene(); setupRenderer(renderer, scene, look);
@@ -120,7 +126,7 @@ async function main() {
       const lk = B.look ? keys(B.look.map(x => [x[0], [x[1], x[2]]]), T) : null;
       const talk = lines.some(l => l.who === id && T >= l.start && T < l.end) ? 1 : 0;
       pose(ch, { T, t: T, action, dist: st.dist, u: act ? clamp((T - act[0]) / Math.max(.01, act[1] - act[0])) : 0, height: act && act[4] && act[4].height,
-        expr: exprMix(prevName, exName, eu), exprName: exName, talk, look: lk ? { yaw: lk[0] * D2R, pitch: lk[1] * D2R } : null, seed: id.length * 7 + id.charCodeAt(0) });
+        expr: exprMix(prevName, exName, eu), exprName: exName, talk, mouth: mouthAt(id, T), look: lk ? { yaw: lk[0] * D2R, pitch: lk[1] * D2R } : null, seed: id.length * 7 + id.charCodeAt(0) });
       if (ch.userData.J.lamp && B.lamp) ch.userData.J.lamp.intensity = keys(B.lamp, T);
     }
     for (const [id, ch] of Object.entries(chars)) {   // riders sit on their mount's saddle pivot
@@ -152,6 +158,7 @@ async function main() {
 
   // warm-up: compile every material once so frame 0 doesn't carry shader compile time
   render(0); renderer.compile(scene, camera);
+  if (F.lang === 'vi') { document.body.classList.add('vi'); await Promise.all(['600', '700'].map(w => document.fonts.load(`${w} 60px "Baloo 2"`, 'Lợn cưới, áo mới ẮẰẲẴẶ'))); }
   Object.assign(window, { _post: { comp, sp, grade }, _chars: chars, _cam: camera, render, DUR, FPS: fps, EV, TEXTS: lines.map(l => ({ i: l.i, who: l.who, t: l.start, end: l.end, text: l.text, voice: l.voice })), FILMDATA: F, READY: true });
   if (!navigator.webdriver && !Q.has('static')) { // interactive preview: play in real time
     const t0 = performance.now(); const loop = () => { const t = ((performance.now() - t0) / 1000) % DUR; render(+(Q.get('t') ?? t)); if (!Q.has('t')) requestAnimationFrame(loop); }; loop();

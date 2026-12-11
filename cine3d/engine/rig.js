@@ -356,10 +356,12 @@ function botPose(J, a, st, T, br) {
 function face(ch, st) {
   const { kind, J } = ch.userData, T = st.T, E = st.expr || EXPR.neutral, seed = st.seed || 1;
   const period = 3.3 + (seed % 5) * .37, ph = (T + seed * .71) % period, blink = ph < .14 ? Math.sin(ph / .14 * Math.PI) : 0;
-  const talk = st.talk > 0 ? clamp(.25 + .75 * Math.abs(noise1(T * 11, seed) + noise1(T * 23, seed + 3) * .5)) * st.talk : 0;
+  // st.mouth (optional, from build/mouth.json): measured lip-sync {open 0..1, wide -1..1, blink 0..1}; else the noise flap
+  const M = st.mouth, talk = M ? clamp(M.open * 1.25) : st.talk > 0 ? clamp(.25 + .75 * Math.abs(noise1(T * 11, seed) + noise1(T * 23, seed + 3) * .5)) * st.talk : 0;
+  const bl = M && M.blink > blink ? M.blink : blink;
   if (kind === 'kid') {
     for (const e of J.eyes) {
-      const open = clamp(E.eye * (1 - blink), .05, 1.3); e.g.scale.set(1, open, 1);
+      const open = clamp(E.eye * (1 - bl), .05, 1.3); e.g.scale.set(1, open, 1);
       e.p.scale.set(E.pupil, E.pupil * 1.1, .5);
       if (st.look) { e.p.position.x = clamp(st.look.yaw * .02, -.012, .012); e.p.position.y = clamp(-st.look.pitch * .02, -.01, .01); }
       e.brow.position.y = .082 + E.brow[0] * .02 + (e.sx * 0);
@@ -367,13 +369,13 @@ function face(ch, st) {
     }
     const sm = E.smile, op = Math.max(E.open, talk);
     J.smile.rotation.z = sm >= 0 ? Math.PI : 0; J.smile.position.y = sm >= 0 ? -.078 : -.1; J.smile.scale.set(.6 + Math.abs(sm) * .5, Math.max(.15, Math.abs(sm)), 1);
-    J.smile.visible = op < .45; J.mouth.scale.set(.75 + op * .25, Math.max(.08, op * .9), .5); J.mouth.visible = op > .06;
+    J.smile.visible = op < .45; J.mouth.scale.set((.75 + op * .25) * (1 + (M ? M.wide * .35 : 0)), Math.max(.08, op * .9), .5); J.mouth.visible = op > .06;
   } else {
     const shape = st.exprName || 'neutral';
     for (const e of J.eyes) {
       const arc = shape === 'happy' || shape === 'joy';
       e.pill.visible = !arc; e.arc.visible = arc; e.arc.rotation.z = 0;
-      const open = clamp((shape === 'surprised' ? 1.4 : shape === 'sad' ? .6 : 1) * (1 - blink), .08, 1.5);
+      const open = clamp((shape === 'surprised' ? 1.4 : shape === 'sad' ? .6 : 1) * (1 - bl), .08, 1.5);
       e.g.scale.set(shape === 'surprised' ? 1.35 : 1, open, 1);
       e.g.rotation.z = shape === 'sad' ? e.sx * .5 : shape === 'angry' || shape === 'determined' ? -e.sx * .5 : 0;
       if (st.look) { e.g.position.x = e.sx * .065 + clamp(st.look.yaw * .03, -.02, .02); }

@@ -1,6 +1,7 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><title>Cine3D</title>
 <link rel="stylesheet" href="/lemo/core/fonts/fonts.css">
+<link rel="stylesheet" href="/fonts/fonts.css">
 <style>
   @font-face { font-family: 'Cine'; src: local('DejaVu Serif'), local('Georgia'); }
   html, body { margin: 0; background: #000; overflow: hidden; }
@@ -11,6 +12,11 @@
   .title.upper { justify-content: flex-start; padding-top: 110px; box-sizing: border-box; }
   .title.lower { justify-content: flex-end; padding-bottom: 150px; box-sizing: border-box; }
   .title .t { font-size: 96px; letter-spacing: .04em; font-weight: 700; }
+  .vertical .title .t { font-size: 78px; max-width: 900px; text-align: center; line-height: 1.12; letter-spacing: .01em; }
+  .vertical .title.lower { padding-bottom: 600px; }   /* above the Shorts UI (caption, buttons) */
+  .vertical .title.upper { padding-top: 260px; }
+  .title.cap .t { font-size: 60px; font-weight: 600; background: rgba(0,0,0,.38); padding: 10px 26px; border-radius: 18px; }
+  .vi .title { font-family: 'Baloo 2', 'Fredoka', sans-serif; }
   .title .s { font-size: 34px; letter-spacing: .3em; text-transform: uppercase; margin-top: 18px; opacity: .85; }
 </style>
 <script type="importmap">{ "imports": { "three": "/node_modules/three/build/three.module.js", "three/addons/": "/node_modules/three/examples/jsm/" } }</script>

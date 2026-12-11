@@ -45,6 +45,13 @@ node tools/render.mjs films/<id>/film.json --workers 2 --out films/<id>/build/<i
 /root/lemo-opuscar/.venv/bin/python tools/audio.py mix films/<id>/film.json   # SFX + music + VO -> <id>_final.mp4
 ```
 
+Shorts and Vietnamese films (2026-12-12): `--w 1080 --h 1920` renders 9:16 (stage follows the size; titles move above the
+Shorts UI; `pos: "lower cap"` = caption box). `"lang": "vi"` loads Baloo 2 (OFL, `fonts/`) for Vietnamese text. Vietnamese
+voices: VieNeu-TTS stems → `QA_PY tools/face.py films/<id>/film.json VIENEU_OUT` writes `build/vo*` and `build/mouth.json`
+(measured lip-sync + blinks from 3d-animator `lipsync.py`; delete `mouth.json` to get the old talk flap). SFX: any `sfx` name
+`"es:<words>"` or `"es:sound=<id>"` is rendered by earshot (CPU, CC0-derived, cached in `build/sfx/`); `"sfx_map": {"step": "es:..."}`
+swaps built-in names, the automatic footsteps included. Films without these keys render and mix exactly as before.
+
 Long films: render segments in parallel (`--from s --to s`) on several machines or runners and join them with the FFmpeg
 concat demuxer; frames are deterministic (`render(t)`), so segments cut cleanly.
 

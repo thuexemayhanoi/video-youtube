@@ -27,4 +27,18 @@ if [ "${WITH_REMOTION:-1}" = 1 ]; then
   else echo "warn  remotion-dev/skills not reachable; skipped"; fi
   rm -rf "$tmp"
 fi
+# On-demand packs (studio/skills-ondemand/, see CATALOG.md): never installed by default, so their descriptions do not
+# sit in every session's context. Add a pack only for the job that needs it:  PACK=shorts sh studio/install_skills.sh
+case "${PACK:-}" in
+  "") ;;
+  shorts)  P="retention-oracle rhythm-architect performance-direction" ;;
+  acting)  P="performance-direction 3d-animator" ;;
+  sound)   P="earshot" ;;
+  all)     P=$(ls "$HERE/skills-ondemand" | grep -v '\.md$') ;;
+  *) echo "unknown PACK=$PACK (shorts|acting|sound|all)"; exit 2 ;;
+esac
+for name in ${P:-}; do
+  if [ -e "$TARGET/$name" ]; then echo "skip  $name (already installed, left untouched)"; s=$((s+1)); continue; fi
+  cp -R "$HERE/skills-ondemand/$name" "$TARGET/$name"; echo "add   $name (on-demand pack $PACK)"; n=$((n+1))
+done
 echo "done: added=$n skipped=$s target=$TARGET"

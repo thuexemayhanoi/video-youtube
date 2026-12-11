@@ -1,47 +1,566 @@
 {
- "Skills": [["Skill","Source","Commit","Licence","Installed","Test","Status","Updated"],
-  ["cinematic-director 2.1.0","wuwangzhang1216/DirectorSKILL","c65ae0d14457","MIT","yes (vendored)","pilot director pass on Cine3D claymation, lint 2 WARN→0","PASS","2026-12-10"],
-  ["creator-pipeline-supervisor","ilkaydemiralay/vision_art_creator","9b93d2435b36","MIT","yes (vendored)","checklist review","PASS","2026-12-10"],
-  ["creator-character-designer","ilkaydemiralay/vision_art_creator","9b93d2435b36","MIT","yes (vendored)","mapped to continuity registry","PASS","2026-12-10"],
-  ["creator-final-cut-editor","ilkaydemiralay/vision_art_creator","9b93d2435b36","MIT","yes (vendored)","superseded by film_qa contact sheet","PASS","2026-12-10"],
-  ["video-qa","iamaanahmad/agents-video-editing-skills","46b6dc3e4f8a","MIT","yes (vendored)","caught yuvj420p on Remotion clip","PASS","2026-12-10"],
-  ["remotion-best-practices/render/captions","remotion-dev/skills","95b307d6c8b2","no licence file","yes (local, not vendored)","30 s 1080p render","PASS / CHỜ DUYỆT licence","2026-12-10"],
-  ["ai-film-director","dunkeyyfong/ai-film-director","eeb6da7bf61e","MIT","no","duplicate, paid-generator oriented","SKIP","2026-12-10"],
-  ["media-production-skills","salomonMuriel/media-production-skills","6ba42845c9d3","MIT","no","paid-API first","SKIP","2026-12-10"],
-  ["animation-skills","madhavsomani/animation-skills","d2b562dd4a0a","MIT","no","off-target (persona reels)","SKIP","2026-12-10"],
-  ["motion-video-director","MuhammadaliMS/motion-video-director","d8ce6302ae02","none","no","no licence","BLOCKED","2026-12-10"],
-  ["video-creator-skills","jdjf39/video-creator-skills","14eff9f5a5d6","MIT","no","promo motion graphics, postinstall","SKIP","2026-12-10"],
-  ["code-motion-skill","savepong/code-motion-skill","c0215dbc8c92","MIT","no","product videos","SKIP","2026-12-10"],
-  ["skills CLI","vercel-labs/skills","2e23a462e251","MIT","no","replaced by pinned installer","SKIP","2026-12-10"]],
- "Tools": [["Tool","Version / commit","Licence","Role","Status","Note"],
-  ["manim","0.19.0","MIT","science / maths explainers","PASS","venv /root/studio/manim-venv, needs libpango1.0-dev"],
-  ["Remotion","4.0.549","Remotion licence (free ≤3 people)","comic panels, captions, data titles","PASS / CHỜ DUYỆT","use --pixel-format=yuv420p"],
-  ["hyperframes","221e7ce5fe2a","Apache-2.0","HTML video","SKIP","duplicates Lemo/Remotion"],
-  ["FFmpeg","6.1.1 + 7 (video-kit)","LGPL/GPL","encode/mux/QA","EXISTING",""],
-  ["ComfyUI","9088485f9e8b","GPL-3.0","images","SKIP","GPU-first, duplicates sd.cpp"],
-  ["stable-diffusion.cpp","50caf6d45204","MIT","images (CH/MG)","EXISTING","benched on Actions"],
-  ["VieNeu-TTS","v3 Turbo 3.8.7","Apache-2.0","Vietnamese VO","EXISTING","skill vieneu-tts"],
-  ["Kokoro","Lemo venv","Apache-2.0","English VO","EXISTING",""],
-  ["ACE-Step","1.5","Apache-2.0","music","EXISTING",""],
-  ["whisper.cpp","1cffd26ecde9","MIT","ASR","SKIP","faster-whisper already installed"],
-  ["Lemo-Opuscar","v2.0.0 @ 439b98af","code MIT, docs CC BY-NC","3D/2D code films","EXISTING","films belong to the user"],
-  ["film_qa.py","studio/qa","own","automated QA","PASS",""],
-  ["director_lint.py","studio/tools","own","continuity bible + director lint","PASS",""]],
- "Pipelines": [["Format","Length","Engine","Steps","Gate","Status"],
-  ["2D toon (6 styles)","10–15 min","toon/","script→VO→music→render→hook/thumb→QA→Drive","film_qa + Matrix","PRODUCTION"],
-  ["3D (5 OPUSCAR looks)","30–60 s tested; 8–15 min by scenes","cine3d/","film.json→lint→render→audio→QA","director_lint + film_qa","PILOT"],
-  ["Science / whiteboard maths","8–30 min by scenes","manim","scene→VO→mux→QA","film_qa","SAMPLE PASS"],
-  ["Comic History / Manga","8–15 min","toon CH/MG + sd.cpp; Remotion panels","images→panels→VO→QA","film_qa","IMAGES BENCHED / Remotion CHỜ DUYỆT"],
-  ["Multi-episode series","8–30 min/ep","any above","per-series continuity registry","director_lint --registry","READY"]],
- "Benchmarks": [["Tool","Sample","Output","Wall s","RTF","Note"],
-  ["manim","sky_blue 28.3 s","720p30","24","0.85","load ≈ 9 on 4 vCPU"],
-  ["manim","sky_blue 28.3 s","1080p60","78","2.8",""],
-  ["Remotion","comic history 30 s","1080p30","114","3.8","concurrency 2"],
-  ["Cine3D","40–46 s clip","1080p","~1.35 s/frame","~40","2 pages"],
-  ["film_qa.py","RH-07 12:02","JSON/MD/sheet","206","0.29",""],
-  ["director_lint.py","film.json","bible+lint","<1","-",""]],
- "Checkpoint": [["Date","Item","State","Next"],
-  ["2026-12-10","Studio skills installed (8) + 3 tools tested","DONE","Remotion licence decision; private repo"],
-  ["2026-12-10","Pilot director pass (claymation)","DONE","apply lint gate to all Cine3D films"],
-  ["2026-12-10","Private GitHub repo","BLOCKED (403)","owner creates repo + grants Claude GitHub App"]]
+ "Skills": [
+  [
+   "Skill",
+   "Source",
+   "Commit",
+   "Licence",
+   "Installed",
+   "Test",
+   "Status",
+   "Updated"
+  ],
+  [
+   "cinematic-director 2.1.0",
+   "wuwangzhang1216/DirectorSKILL",
+   "c65ae0d14457",
+   "MIT",
+   "yes (vendored)",
+   "pilot director pass on Cine3D claymation, lint 2 WARN→0",
+   "PASS",
+   "2026-12-10"
+  ],
+  [
+   "creator-pipeline-supervisor",
+   "ilkaydemiralay/vision_art_creator",
+   "9b93d2435b36",
+   "MIT",
+   "yes (vendored)",
+   "checklist review",
+   "PASS",
+   "2026-12-10"
+  ],
+  [
+   "creator-character-designer",
+   "ilkaydemiralay/vision_art_creator",
+   "9b93d2435b36",
+   "MIT",
+   "yes (vendored)",
+   "mapped to continuity registry",
+   "PASS",
+   "2026-12-10"
+  ],
+  [
+   "creator-final-cut-editor",
+   "ilkaydemiralay/vision_art_creator",
+   "9b93d2435b36",
+   "MIT",
+   "yes (vendored)",
+   "superseded by film_qa contact sheet",
+   "PASS",
+   "2026-12-10"
+  ],
+  [
+   "video-qa",
+   "iamaanahmad/agents-video-editing-skills",
+   "46b6dc3e4f8a",
+   "MIT",
+   "yes (vendored)",
+   "caught yuvj420p on Remotion clip",
+   "PASS",
+   "2026-12-10"
+  ],
+  [
+   "remotion-best-practices/render/captions",
+   "remotion-dev/skills",
+   "95b307d6c8b2",
+   "no licence file",
+   "yes (local, not vendored)",
+   "30 s 1080p render",
+   "PASS / CHỜ DUYỆT licence",
+   "2026-12-10"
+  ],
+  [
+   "ai-film-director",
+   "dunkeyyfong/ai-film-director",
+   "eeb6da7bf61e",
+   "MIT",
+   "no",
+   "duplicate, paid-generator oriented",
+   "SKIP",
+   "2026-12-10"
+  ],
+  [
+   "media-production-skills",
+   "salomonMuriel/media-production-skills",
+   "6ba42845c9d3",
+   "MIT",
+   "no",
+   "paid-API first",
+   "SKIP",
+   "2026-12-10"
+  ],
+  [
+   "animation-skills",
+   "madhavsomani/animation-skills",
+   "d2b562dd4a0a",
+   "MIT",
+   "no",
+   "off-target (persona reels)",
+   "SKIP",
+   "2026-12-10"
+  ],
+  [
+   "motion-video-director",
+   "MuhammadaliMS/motion-video-director",
+   "d8ce6302ae02",
+   "none",
+   "no",
+   "no licence",
+   "BLOCKED",
+   "2026-12-10"
+  ],
+  [
+   "video-creator-skills",
+   "jdjf39/video-creator-skills",
+   "14eff9f5a5d6",
+   "MIT",
+   "no",
+   "promo motion graphics, postinstall",
+   "SKIP",
+   "2026-12-10"
+  ],
+  [
+   "code-motion-skill",
+   "savepong/code-motion-skill",
+   "c0215dbc8c92",
+   "MIT",
+   "no",
+   "product videos",
+   "SKIP",
+   "2026-12-10"
+  ],
+  [
+   "skills CLI",
+   "vercel-labs/skills",
+   "2e23a462e251",
+   "MIT",
+   "no",
+   "replaced by pinned installer",
+   "SKIP",
+   "2026-12-10"
+  ],
+  [
+   "earshot",
+   "Leonxlnx/earshot",
+   "7a7f7c5c70d4",
+   "MIT (renders free commercial; CC0/PD sources)",
+   "on-demand + tool venv",
+   "A/B: 4 synth SFX → 9 foley designs, 0 failures",
+   "PASS",
+   "2026-12-12"
+  ],
+  [
+   "3d-animator (lipsync.py)",
+   "studioigor/3d-animator-skill",
+   "16919e107131",
+   "MIT (mocap: commercial-safe only)",
+   "on-demand; cine3d/tools/face.py",
+   "VN lip-sync 3 lines QA PASS, 0 jaw chatter, ~1 s",
+   "PASS",
+   "2026-12-12"
+  ],
+  [
+   "retention-oracle",
+   "qiyascc/ai-skills",
+   "828c3760da31",
+   "MIT",
+   "on-demand",
+   "score 56 → 65 → 77; dead 34.1 s → 0 s",
+   "PASS",
+   "2026-12-12"
+  ],
+  [
+   "rhythm-architect",
+   "qiyascc/ai-skills",
+   "828c3760da31",
+   "MIT",
+   "on-demand",
+   "ASL 7.5 → 2.05 s, CV 0.20 → 0.42",
+   "PASS",
+   "2026-12-12"
+  ],
+  [
+   "performance-direction",
+   "MRCalderon3D/everything-ai-filmmaking",
+   "b1901fb8e9ea",
+   "MIT",
+   "on-demand (SKILL.md only, no hooks)",
+   "acting pass on A/B v1/v2",
+   "PASS",
+   "2026-12-12"
+  ],
+  [
+   "EL4CTEO/blender-skills",
+   "EL4CTEO/blender-skills",
+   "6a3a46fe136f",
+   "MIT",
+   "no",
+   "Blender path only",
+   "SKIP (first pick if Blender film approved)",
+   "2026-12-12"
+  ],
+  [
+   "blender-character",
+   "JCaraballo113/agent-skills",
+   "bb9c9dc68723",
+   "none",
+   "no",
+   "no licence",
+   "BLOCKED",
+   "2026-12-12"
+  ],
+  [
+   "10 other repos (see registry Round 2)",
+   "various",
+   "pinned",
+   "MIT/Apache/CC0",
+   "no",
+   "duplicate / off-target / paid-API-first",
+   "SKIP",
+   "2026-12-12"
+  ]
+ ],
+ "Tools": [
+  [
+   "Tool",
+   "Version / commit",
+   "Licence",
+   "Role",
+   "Status",
+   "Note"
+  ],
+  [
+   "manim",
+   "0.19.0",
+   "MIT",
+   "science / maths explainers",
+   "PASS",
+   "venv /root/studio/manim-venv, needs libpango1.0-dev"
+  ],
+  [
+   "Remotion",
+   "4.0.549",
+   "Remotion licence (free ≤3 people)",
+   "comic panels, captions, data titles",
+   "PASS / CHỜ DUYỆT",
+   "use --pixel-format=yuv420p"
+  ],
+  [
+   "hyperframes",
+   "221e7ce5fe2a",
+   "Apache-2.0",
+   "HTML video",
+   "SKIP",
+   "duplicates Lemo/Remotion"
+  ],
+  [
+   "FFmpeg",
+   "6.1.1 + 7 (video-kit)",
+   "LGPL/GPL",
+   "encode/mux/QA",
+   "EXISTING",
+   ""
+  ],
+  [
+   "ComfyUI",
+   "9088485f9e8b",
+   "GPL-3.0",
+   "images",
+   "SKIP",
+   "GPU-first, duplicates sd.cpp"
+  ],
+  [
+   "stable-diffusion.cpp",
+   "50caf6d45204",
+   "MIT",
+   "images (CH/MG)",
+   "EXISTING",
+   "benched on Actions"
+  ],
+  [
+   "VieNeu-TTS",
+   "v3 Turbo 3.8.7",
+   "Apache-2.0",
+   "Vietnamese VO",
+   "EXISTING",
+   "skill vieneu-tts"
+  ],
+  [
+   "Kokoro",
+   "Lemo venv",
+   "Apache-2.0",
+   "English VO",
+   "EXISTING",
+   ""
+  ],
+  [
+   "ACE-Step",
+   "1.5",
+   "Apache-2.0",
+   "music",
+   "EXISTING",
+   ""
+  ],
+  [
+   "whisper.cpp",
+   "1cffd26ecde9",
+   "MIT",
+   "ASR",
+   "SKIP",
+   "faster-whisper already installed"
+  ],
+  [
+   "Lemo-Opuscar",
+   "v2.0.0 @ 439b98af",
+   "code MIT, docs CC BY-NC",
+   "3D/2D code films",
+   "EXISTING",
+   "films belong to the user"
+  ],
+  [
+   "film_qa.py",
+   "studio/qa",
+   "own",
+   "automated QA",
+   "PASS",
+   ""
+  ],
+  [
+   "director_lint.py",
+   "studio/tools",
+   "own",
+   "continuity bible + director lint",
+   "PASS",
+   ""
+  ],
+  [
+   "earshot CLI",
+   "7a7f7c5c70d4",
+   "MIT",
+   "SFX bank, film.json es: names",
+   "PASS",
+   "/root/studio/earshot-venv"
+  ],
+  [
+   "qa-venv",
+   "numpy/scipy/opencv/pillow/soundfile",
+   "BSD/MIT/Apache",
+   "retention/rhythm/lipsync/face.py",
+   "PASS",
+   "/root/studio/qa-venv"
+  ],
+  [
+   "espeak-ng",
+   "apt",
+   "GPL-3.0 (tool only)",
+   "Vietnamese G2P for lipsync",
+   "PASS",
+   "system package"
+  ],
+  [
+   "Baloo 2 font",
+   "@fontsource 5.3.1",
+   "OFL-1.1",
+   "Vietnamese titles/captions",
+   "PASS",
+   "cine3d/fonts/"
+  ],
+  [
+   "cine3d tools/face.py",
+   "own",
+   "own",
+   "VieNeu stems → vo.json + mouth.json",
+   "PASS",
+   "QA via lipsync qa.md"
+  ]
+ ],
+ "Pipelines": [
+  [
+   "Format",
+   "Length",
+   "Engine",
+   "Steps",
+   "Gate",
+   "Status"
+  ],
+  [
+   "2D toon (6 styles)",
+   "10–15 min",
+   "toon/",
+   "script→VO→music→render→hook/thumb→QA→Drive",
+   "film_qa + Matrix",
+   "PRODUCTION"
+  ],
+  [
+   "3D (5 OPUSCAR looks)",
+   "30–60 s tested; 8–15 min by scenes",
+   "cine3d/",
+   "film.json→lint→render→audio→QA",
+   "director_lint + film_qa",
+   "PILOT"
+  ],
+  [
+   "Science / whiteboard maths",
+   "8–30 min by scenes",
+   "manim",
+   "scene→VO→mux→QA",
+   "film_qa",
+   "SAMPLE PASS"
+  ],
+  [
+   "Comic History / Manga",
+   "8–15 min",
+   "toon CH/MG + sd.cpp; Remotion panels",
+   "images→panels→VO→QA",
+   "film_qa",
+   "IMAGES BENCHED / Remotion CHỜ DUYỆT"
+  ],
+  [
+   "Multi-episode series",
+   "8–30 min/ep",
+   "any above",
+   "per-series continuity registry",
+   "director_lint --registry",
+   "READY"
+  ],
+  [
+   "Shorts 9:16 VN folk jokes (3D)",
+   "40–55 s",
+   "cine3d/ (--w 1080 --h 1920, lang vi)",
+   "VieNeu→face.py→render→audio mix (earshot)→film_qa+retention+rhythm",
+   "film_qa PASS + retention not HIGH",
+   "PILOT PASS (A/B), batch CHỜ DUYỆT"
+  ]
+ ],
+ "Benchmarks": [
+  [
+   "Tool",
+   "Sample",
+   "Output",
+   "Wall s",
+   "RTF",
+   "Note"
+  ],
+  [
+   "manim",
+   "sky_blue 28.3 s",
+   "720p30",
+   "24",
+   "0.85",
+   "load ≈ 9 on 4 vCPU"
+  ],
+  [
+   "manim",
+   "sky_blue 28.3 s",
+   "1080p60",
+   "78",
+   "2.8",
+   ""
+  ],
+  [
+   "Remotion",
+   "comic history 30 s",
+   "1080p30",
+   "114",
+   "3.8",
+   "concurrency 2"
+  ],
+  [
+   "Cine3D",
+   "40–46 s clip",
+   "1080p",
+   "~1.35 s/frame",
+   "~40",
+   "2 pages"
+  ],
+  [
+   "film_qa.py",
+   "RH-07 12:02",
+   "JSON/MD/sheet",
+   "206",
+   "0.29",
+   ""
+  ],
+  [
+   "director_lint.py",
+   "film.json",
+   "bible+lint",
+   "<1",
+   "-",
+   ""
+  ],
+  [
+   "cine3d v0 (old)",
+   "Lợn cưới 45 s 1080x1920",
+   "6 shots",
+   "860",
+   "19.1",
+   "RAM 1.89 GB, load 1.47/2 CPU, retention 56"
+  ],
+  [
+   "cine3d v1 (new skills)",
+   "same",
+   "19 shots",
+   "918",
+   "20.4",
+   "RAM 1.91 GB, retention 65, film_qa PASS"
+  ],
+  [
+   "cine3d v2 (new + QA fix)",
+   "same",
+   "22 shots",
+   "919",
+   "20.4",
+   "RAM 2.01 GB, retention 77, dead 0 s"
+  ],
+  [
+   "VieNeu 4 lines",
+   "11.9 s audio",
+   "WAV+stems",
+   "17.6",
+   "1.48",
+   "CER mean 0.08, PASS"
+  ],
+  [
+   "face.py",
+   "3 lines",
+   "mouth.json",
+   "~10",
+   "–",
+   "lipsync ~1 s; whisper small int8 dominates"
+  ]
+ ],
+ "Checkpoint": [
+  [
+   "Date",
+   "Item",
+   "State",
+   "Next"
+  ],
+  [
+   "2026-12-10",
+   "Studio skills installed (8) + 3 tools tested",
+   "DONE",
+   "Remotion licence decision; private repo"
+  ],
+  [
+   "2026-12-10",
+   "Pilot director pass (claymation)",
+   "DONE",
+   "apply lint gate to all Cine3D films"
+  ],
+  [
+   "2026-12-10",
+   "Private GitHub repo",
+   "BLOCKED (403)",
+   "owner creates repo + grants Claude GitHub App"
+  ],
+  [
+   "2026-12-12",
+   "Round 2: 16 repos + 3 tools; 5 skills PASS on-demand, 1 BLOCKED, 10 SKIP; A/B 45 s clip",
+   "DONE",
+   "owner reviews v2 clip → batch 60 Shorts / 211 jokes; adult rig decision"
+  ]
+ ]
 }

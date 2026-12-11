@@ -1,0 +1,1 @@
+source: https://github.com/qiyascc/ai-skills @ 828c3760da3185e5d21b177af1df1dc9bf7b8a03 (MIT; skills/retention-oracle)
