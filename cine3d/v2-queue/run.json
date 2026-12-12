@@ -1,0 +1,10 @@
+{
+ "note": "V2 first run: an original 10-min procedural film (public bench cast and set, no script) rendered in chunks on 4 free runners, then the old/new benchmark of the five looks on the same runner type.",
+ "film": { "generate": { "look": "stylized", "min": 10, "seed": 7 } },
+ "profile": "BALANCED",
+ "fps": 24,
+ "runners": 4,
+ "procs": 2,
+ "part": 150,
+ "bench": { "looks": ["stylized", "lowpoly", "celshaded", "claymation", "photoreal"], "seconds": 4 }
+}
