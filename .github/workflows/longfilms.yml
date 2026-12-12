@@ -1,0 +1,158 @@
+name: Long films 16:9 (parallel, sealed bundle)
+
+# Renders the owner's long folk films (1920x1080, 8-12 min) on up to 20 free GitHub-hosted runners, from a sealed bundle
+# the owner's session prepared (scripts + 2D engine + voice director). Same pipeline, encoder settings and QA as the owner's
+# machine (build_long.py): VieNeu-TTS v3 Turbo voices, Lemo Canvas2D render, two-pass loudnorm -14 LUFS, film_qa. No paid API.
+# Trigger: push longfilms-queue/<batch>.json = {"ids": [...], "bundle": "<batch>.bundle.enc"} to branch lf-queue.
+#
+# Security (public repository), same model as films.yml:
+#   * push to lf-queue only, this repository only; no pull_request / workflow_run triggers, so forks never get TOON_RUN_KEY.
+#   * the bundle is AES-256-CBC (PBKDF2 200k) with TOON_RUN_KEY; scripts, voices and every intermediate file live under ../w,
+#     outside the checkout; build output goes to a file and only step results and QA verdicts reach the log; no artifacts.
+#   * results leave the runner only as an AES-256 bundle whose key is wrapped with toon/keys/toon-pub.pem, published as
+#     prerelease lf-<ID>; a film without a video goes to lf-<ID>-failed (build log only).
+#   * films that already have an lf-<ID> release are skipped; a newer push cancels the run in progress.
+on:
+  push:
+    branches: [lf-queue]
+    paths: ["longfilms-queue/*.json"]
+
+permissions:
+  contents: write   # create the encrypted result release; nothing else
+
+concurrency:
+  group: longfilms
+  cancel-in-progress: true
+
+jobs:
+  plan:
+    if: github.event_name == 'push' && github.repository == 'thuexemayhanoi/video-youtube'
+    runs-on: ubuntu-24.04
+    outputs:
+      ids: ${{ steps.ids.outputs.ids }}
+      bundle: ${{ steps.ids.outputs.bundle }}
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 2, persist-credentials: false }
+      - id: ids
+        env:
+          GH_TOKEN: ${{ github.token }}
+          HAS_KEY: ${{ secrets.TOON_RUN_KEY != '' }}
+        run: |
+          set -eu
+          [ "$HAS_KEY" = "true" ] || { echo "::warning::repository secret TOON_RUN_KEY is not set: nothing started"; echo "ids=[]" >> "$GITHUB_OUTPUT"; exit 0; }
+          f=$(git diff --name-only --diff-filter=AM HEAD~1 HEAD -- 'longfilms-queue/*.json' | head -1)
+          [ -n "$f" ] || { echo "ids=[]" >> "$GITHUB_OUTPUT"; exit 0; }
+          bundle=$(python3 -c "import json,sys,re;k=json.load(open(sys.argv[1]))['bundle'];assert re.fullmatch(r'[A-Za-z0-9_.-]+\.bundle\.enc',k);print(k)" "$f")
+          todo=""
+          for id in $(python3 -c "import json,sys,re;[print(i) for i in json.load(open(sys.argv[1]))['ids'] if re.fullmatch(r'[A-Z]{2}-L\d{2}',i)]" "$f"); do
+            if gh release view "lf-$id" -R "$GITHUB_REPOSITORY" >/dev/null 2>&1; then echo "skip $id (already rendered)"; else todo="$todo $id"; fi
+          done
+          ids=$(python3 -c "import json,sys;print(json.dumps(sys.argv[1:]))" $todo)
+          echo "ids=$ids" >> "$GITHUB_OUTPUT"; echo "bundle=$bundle" >> "$GITHUB_OUTPUT"; echo "to render: $ids"
+
+  film:
+    needs: plan
+    if: needs.plan.outputs.ids != '[]' && github.repository == 'thuexemayhanoi/video-youtube'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 300
+    strategy:
+      fail-fast: false
+      max-parallel: 20
+      matrix:
+        id: ${{ fromJSON(needs.plan.outputs.ids) }}
+    env:
+      ID: ${{ matrix.id }}
+      LEMO: ${{ github.workspace }}/../lemo-opuscar
+      LEMO_REF: 439b98af
+      W: ${{ github.workspace }}/../w
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+        with: { persist-credentials: false }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - uses: actions/setup-node@v4
+        with: { node-version: "22" }
+      - name: Restore Lemo + browser (public tools only)
+        uses: actions/cache/restore@v4
+        with:
+          path: |
+            ${{ github.workspace }}/../lemo-opuscar
+            ~/.cache/ms-playwright
+          key: lemo-${{ env.LEMO_REF }}-v1
+      - name: Lemo-Opuscar (MIT code) + Chromium
+        run: |
+          if [ ! -f "$LEMO/core/render/video.mjs" ]; then
+            rm -rf "$LEMO"; git clone --filter=blob:none --no-checkout https://github.com/lemomo-ai/lemo-opuscar.git "$LEMO"
+            cd "$LEMO" && git sparse-checkout set --no-cone '/*' '!/styles/*/demo/' && git checkout -q "$LEMO_REF"
+          fi
+          cd "$LEMO" && { [ -d node_modules ] || npm ci --omit=dev; }
+          node node_modules/playwright-core/cli.js install --with-deps chromium >/dev/null
+      - name: FFmpeg 6.1.1 (Ubuntu build, as on the owner's machine)
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg unzip >/dev/null
+          ffmpeg -version | head -1; ffmpeg -hide_banner -filters | grep -q rubberband && echo "rubberband ok"
+      - name: Restore VieNeu-TTS weights (public, Apache-2.0)
+        id: hf
+        uses: actions/cache/restore@v4
+        with: { path: ~/.cache/huggingface/hub, key: vieneu-3.8.7-hf-v1 }
+      - name: Unlock bundle (scripts + engine, outside the checkout)
+        env:
+          TOON_RUN_KEY: ${{ secrets.TOON_RUN_KEY }}
+          BUNDLE: ${{ needs.plan.outputs.bundle }}
+        run: |
+          set -eu; umask 077
+          [ -n "$TOON_RUN_KEY" ] || { echo "::error::repository secret TOON_RUN_KEY is not set"; exit 3; }
+          S="$RUNNER_TEMP/s"; mkdir -p "$S" "$W"
+          printf '%s' "$TOON_RUN_KEY" > "$S/run.key"
+          openssl enc -d -aes-256-cbc -pbkdf2 -iter 200000 -pass "file:$S/run.key" -in "longfilms-queue/$BUNDLE" | tar -xzf - -C "$W"
+          rm -rf "$S"; ls "$W"
+      - name: VieNeu-TTS v3 Turbo + Rhubarb lip sync 1.14.0 (MIT)
+        run: |
+          set -eu
+          WITH_ASR=1 sh "$W/vieneu-tts/scripts/setup.sh" > "$RUNNER_TEMP/setup.log" 2>&1 || { tail -n 15 "$RUNNER_TEMP/setup.log"; exit 1; }
+          grep -E "RESULT|precision|VNNI" "$RUNNER_TEMP/setup.log" | head -n 5 || true
+          python -m pip install -q "numpy==2.2.6"
+          curl -fsSL --retry 5 --retry-all-errors -o "$RUNNER_TEMP/rh.zip" https://github.com/DanielSWolf/rhubarb-lip-sync/releases/download/v1.14.0/Rhubarb-Lip-Sync-1.14.0-Linux.zip
+          unzip -q -o "$RUNNER_TEMP/rh.zip" -d "$HOME/rh" && rm -f "$RUNNER_TEMP/rh.zip"
+          echo "VD_RHUBARB=$HOME/rh/Rhubarb-Lip-Sync-1.14.0-Linux/rhubarb" >> "$GITHUB_ENV"
+      - name: Save VieNeu-TTS weights for later runners (public weights only)
+        if: steps.hf.outputs.cache-hit != 'true'
+        continue-on-error: true
+        uses: actions/cache/save@v4
+        with: { path: ~/.cache/huggingface/hub, key: vieneu-3.8.7-hf-v1 }
+      - name: Film (build_long.py, no paid API)
+        run: |
+          set -u; rc=0; t0=$(date +%s); L="$RUNNER_TEMP/build.log"
+          export LF_ROOT="$W/longfilms" LF_VD="$W/voice_director/vd.py" LF_LEMO="$LEMO" LF_DELIVER="$W/deliver" \
+                 LF_MUSIC="$GITHUB_WORKSPACE/toon/music" LF_QA="$GITHUB_WORKSPACE/studio/qa/film_qa.py"
+          mkdir -p "$W/deliver" "$W/longfilms/logs" "$W/longfilms/out"; cd "$W/longfilms"
+          python3 validate_long.py "${ID%%-*}/$ID.json" > "$L" 2>&1 || rc=4
+          [ $rc = 0 ] && { python3 build_long.py "$ID" --steps voice >> "$L" 2>&1 || rc=5; }
+          echo "voice rc=$rc after $(( $(date +%s) - t0 )) s"
+          [ $rc = 0 ] && { python3 build_long.py "$ID" --steps page,render,thumb,mix,qa --workers 4 >> "$L" 2>&1 || rc=6; }
+          v=$(python3 -c "import json,sys;d=json.load(open(sys.argv[1]));print(d.get('dur'),d.get('qa_verdict'))" "out/$ID/build.json" 2>/dev/null || echo "- -")
+          echo "film rc=$rc after $(( $(date +%s) - t0 )) s · dur qa = $v"
+          echo "::notice title=$ID::rc $rc · $v"
+          exit $rc
+      - name: Seal results to the owner key and publish
+        if: always()
+        run: |
+          set -eu; umask 077
+          O="$RUNNER_TEMP/o"; mkdir -p "$O"; D="$W/deliver"; B="$W/longfilms/out/$ID"
+          cp "$RUNNER_TEMP/build.log" "$O/" 2>/dev/null || true
+          for f in "$D/$ID.mp4" "$D/${ID}_thumb.jpg" "$D/$ID.srt" "$B/build.json"; do [ -f "$f" ] && cp "$f" "$O/" || true; done
+          find "$B" -maxdepth 2 \( -name '*qa*.json' -o -name '*sheet*' \) -type f -exec cp {} "$O/" \; 2>/dev/null || true
+          tag="lf-$ID"; [ -s "$O/$ID.mp4" ] || tag="lf-$ID-failed"
+          K="$RUNNER_TEMP/k"; openssl rand -hex 32 | tr -d '\n' > "$K"
+          tar -cf - -C "$O" . | openssl enc -aes-256-cbc -pbkdf2 -iter 200000 -salt -pass "file:$K" -out "$ID.bundle.enc"
+          openssl pkeyutl -encrypt -pubin -inkey toon/keys/toon-pub.pem -pkeyopt rsa_padding_mode:oaep -in "$K" -out "$ID.key.enc"
+          rm -f "$K"; sha256sum "$ID.bundle.enc" > "$ID.bundle.sha256"; ls -la "$ID.bundle.enc"
+          gh release delete "$tag" -R "$GITHUB_REPOSITORY" -y --cleanup-tag 2>/dev/null || true
+          gh release create "$tag" -R "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --prerelease --title "$ID long film (encrypted)" \
+            --notes "Encrypted render of $ID. Not published anywhere." "$ID.bundle.enc" "$ID.bundle.sha256" "$ID.key.enc"
+          echo "published $tag"; echo "::notice title=$ID::published $tag"
+      - name: Wipe working files
+        if: always()
+        run: rm -rf "$W" "$RUNNER_TEMP/s" "$RUNNER_TEMP/o" "$RUNNER_TEMP/build.log" "$RUNNER_TEMP/setup.log" ./*.bundle.enc
