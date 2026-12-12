@@ -50,6 +50,13 @@ concat demuxer; frames are deterministic (`render(t)`), so segments cut cleanly.
 
 Measured speed, quality notes and the feasibility of 10–15 minute films: `docs/REPORT.md`. Progress: `CHECKPOINT.md`.
 
+## V2: distributed render (branch `v2-upgrade`)
+
+`tools/plan_v2.mjs` → `tools/render_v2.mjs` (per chunk, cached by content key) → `tools/assemble_v2.mjs` (stream copy) →
+`studio/qa/visual_qa.py`. Profiles FAST / BALANCED / HIGH (= v1 picture) / CINEMATIC in `engine/profiles.js`; workflow
+`.github/workflows/cine3d-v2.yml` reads a queue file in `v2-queue/`. `tools/render.mjs` (v1) is kept unchanged as the fallback.
+How to run it, measurements and rollback: `docs/V2.md`.
+
 ## Security
 
 - Film scripts and finished renders are not committed. Runner outputs are encrypted to the owner key (`toon/pipeline/sealed.py seal`).

@@ -8,7 +8,9 @@ One key frame drives both, so the thumbnail and the first seconds of the video s
      series' lettering (auto-fit, readable on a phone);
   3. hook (H = 2.5 s): reveal (white flash / iris-in for rubber-hose), slow push-in, title pop with overshoot, then the
      picture dissolves into the film's own first frame; audio = whoosh + hit + a slice of the series theme;
-  4. one x264 pass: hook + film, video capped so the file stays under MAX_MIB (380: the app delivery limit is 400 MiB);
+  4. join: the hook is encoded with the film's own x264 settings and the film's picture is stream-copied (V2, no second
+     generation); if that cannot be done, one x264 pass of hook + film, capped so the file stays under MAX_MIB (380: the
+     app delivery limit is 400 MiB);
   5. captions and chapters shifted by H; a light QA (format, duration, loudness, size, thumbnail) written to hook.json.
 Idempotent: a film that already has hook.json is skipped unless FORCE=1 (the hook is never stacked twice).
 
@@ -310,6 +312,23 @@ def hook_audio(path, style, music_dir, sr=48000):
         w.setnchannels(2); w.setsampwidth(2); w.setframerate(sr); w.writeframes((np.clip(out, -1, 1) * 32767).astype("<i2").tobytes())
 
 
+def fast_join(hv, ha, mp4, tmp, outp, afc, ak, max_mib):
+    """Hook encoded like the film + film picture stream-copied; audio rebuilt (hook + film, limiter) as in the full path."""
+    try:
+        sys.path.insert(0, HERE); import streamjoin as sj
+        hm = os.path.join(tmp, "hook_v.mp4")
+        ok, diff = sj.encode_like(["-i", hv], mp4, hm, f"scale=out_color_matrix=bt709:out_range=tv,format=yuv420p,fps={FPS}")
+        if not ok: return {"mode": "re-encode", "why": "headers differ: " + ",".join(diff)}
+        sj.concat_copy([hm, mp4], outp, extra_inputs=["-i", ha, "-i", mp4],
+                       extra_args=["-filter_complex", "[1:a]anull[ha];[2:a]anull[fa];" + afc, "-map", "[a]", "-c:a", "aac", "-b:a", f"{ak}k", "-ar", "48000"])
+        n_h, n_f, n_o = sj.frames(hm), sj.frames(mp4), sj.frames(outp)
+        if n_o != n_h + n_f: return {"mode": "re-encode", "why": f"frame count {n_o} != {n_h}+{n_f}"}
+        if os.path.getsize(outp) > max_mib * 1048576: return {"mode": "re-encode", "why": "over the size cap: the full path caps the bitrate"}
+        return {"mode": "stream-copy", "hook_frames": n_h, "film_frames": n_f, "film_reencoded": False}
+    except Exception as e:   # any surprise: the proven full re-encode
+        return {"mode": "re-encode", "why": f"fast path error: {e}"[:300]}
+
+
 def shift_meta(d, dt):
     mj, mm = os.path.join(d, "metadata.json"), os.path.join(d, "metadata.md")
     md = json.load(open(mj)); ch = md.get("chapters", []); was_str = isinstance(ch, str)
@@ -406,18 +425,24 @@ def main():
         enc.stdin.close(); enc.wait()
         if enc.returncode: raise SystemExit("hook encode failed")
         ha = os.path.join(tmp, "hook.wav"); hook_audio(ha, style, a.music_dir)
-        total = dur + HOOK; ak = 256
-        vk = int(min(14000, (a.max_mib * 1048576 * 8 * .97 / total) / 1000 - ak))
+        total = dur + HOOK; ak = 256; vk = None
         outp = os.path.join(tmp, "final.mp4")
-        fc = (f"[0:v]scale=out_color_matrix=bt709:out_range=tv,format=yuv420p,setsar=1,fps={FPS}[hv];[2:v]setsar=1,fps={FPS},format=yuv420p[fv];"
-              "[hv][fv]concat=n=2:v=1:a=0[v];[1:a]aformat=sample_fmts=fltp:sample_rates=48000:channel_layouts=stereo[ha];"
-              "[2:a]aformat=sample_fmts=fltp:sample_rates=48000:channel_layouts=stereo[fa];[ha][fa]concat=n=2:v=0:a=1,"
-              # true-peak guard: the AAC re-encode can push a -14 LUFS mix over -1 dBTP; a 4x-oversampled limiter at -2 dBFS only touches those peaks
-              "aresample=192000,alimiter=limit=0.79:level=disabled:attack=0.5:release=40:asc=1,aresample=48000[a]")
-        sh(["ffmpeg", "-v", "error", "-y", "-i", hv, "-i", ha, "-i", mp4, "-filter_complex", fc, "-map", "[v]", "-map", "[a]",
-            "-c:v", "libx264", "-preset", a.preset, "-crf", "18", "-maxrate", f"{vk}k", "-bufsize", f"{2 * vk}k", "-profile:v", "high",
-            "-pix_fmt", "yuv420p", "-color_range", "tv", "-colorspace", "bt709", "-color_primaries", "bt709", "-color_trc", "bt709",
-            "-c:a", "aac", "-b:a", f"{ak}k", "-ar", "48000", "-movflags", "+faststart", outp])
+        afc = ("[ha]aformat=sample_fmts=fltp:sample_rates=48000:channel_layouts=stereo[ha2];"
+               "[fa]aformat=sample_fmts=fltp:sample_rates=48000:channel_layouts=stereo[fa2];[ha2][fa2]concat=n=2:v=0:a=1,"
+               # true-peak guard: the AAC re-encode can push a -14 LUFS mix over -1 dBTP; a 4x-oversampled limiter at -2 dBFS only touches those peaks
+               "aresample=192000,alimiter=limit=0.79:level=disabled:attack=0.5:release=40:asc=1,aresample=48000[a]")
+        # V2 fast path: encode only the 2.5 s hook, with the film's own x264 settings, and join it to the film's untouched picture
+        # (stream copy). No second generation of the film, ~1/40 of the encode time. Falls back to the full re-encode below when
+        # the headers cannot be matched, the join miscounts frames or the file would exceed the size cap. HOOK_REENCODE=1 forces it.
+        join = fast_join(hv, ha, mp4, tmp, outp, afc, ak, a.max_mib) if os.environ.get("HOOK_REENCODE") != "1" else {"mode": "re-encode", "why": "HOOK_REENCODE=1"}
+        if join["mode"] != "stream-copy":
+            vk = int(min(14000, (a.max_mib * 1048576 * 8 * .97 / total) / 1000 - ak))
+            fc = (f"[0:v]scale=out_color_matrix=bt709:out_range=tv,format=yuv420p,setsar=1,fps={FPS}[hv];[2:v]setsar=1,fps={FPS},format=yuv420p[fv];"
+                  "[hv][fv]concat=n=2:v=1:a=0[v];[1:a]anull[ha];[2:a]anull[fa];" + afc)
+            sh(["ffmpeg", "-v", "error", "-y", "-i", hv, "-i", ha, "-i", mp4, "-filter_complex", fc, "-map", "[v]", "-map", "[a]",
+                "-c:v", "libx264", "-preset", a.preset, "-crf", "18", "-maxrate", f"{vk}k", "-bufsize", f"{2 * vk}k", "-profile:v", "high",
+                "-pix_fmt", "yuv420p", "-color_range", "tv", "-colorspace", "bt709", "-color_primaries", "bt709", "-color_trc", "bt709",
+                "-c:a", "aac", "-b:a", f"{ak}k", "-ar", "48000", "-movflags", "+faststart", outp])
         # QA before replacing anything
         def meter(f):
             r = subprocess.run(["ffmpeg", "-hide_banner", "-nostats", "-i", f, "-vn", "-af", "ebur128=peak=true", "-f", "null", "-"], capture_output=True, text=True)
@@ -436,7 +461,7 @@ def main():
         gates = {"format": v["codec_name"] == "h264" and v["width"] == W and v["height"] == H and v["pix_fmt"] == "yuv420p",
                  "duration": abs(nd - total) < .25, "size_under_400MiB": size < 400 * 1048576,
                  "loudness": abs(I + 14) <= 1.5 and P <= -.5, "thumbnail": os.path.getsize(thumb) < 2e6}
-        rep.update(runtime_s=round(nd, 2), size_mib=round(size / 1048576, 1), video_kbps_cap=vk, loudness_I=I, peak=P, gates=gates,
+        rep.update(runtime_s=round(nd, 2), size_mib=round(size / 1048576, 1), video_kbps_cap=vk, join=join, loudness_I=I, peak=P, gates=gates,
                    qa="PASS" if all(gates.values()) else "FAIL")
         if rep["qa"] != "PASS":
             json.dump(rep, open(os.path.join(d, "hook_failed.json"), "w"), indent=1); print(json.dumps(rep)); sys.exit(1)

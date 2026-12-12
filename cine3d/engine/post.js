@@ -29,17 +29,19 @@ const compFS = `varying vec2 vUv; uniform sampler2D tC, tB, tD, tAO; uniform flo
       vec4 b = texture2D(tB, vUv); float w = smoothstep(.6, 2.2, max(a, b.a)); c = mix(c, b.rgb, w); }
     gl_FragColor = vec4(c, 1.); }`;
 class ScenePass extends Pass {
-  constructor(scene, camera, W, H, look) {
+  constructor(scene, camera, W, H, look, prof = {}) {
     super(); this.scene = scene; this.camera = camera; this.needsSwap = true;
-    this.rt = new THREE.WebGLRenderTarget(W, H, { samples: 4, type: THREE.HalfFloatType, depthTexture: new THREE.DepthTexture(W, H, THREE.FloatType) });
-    const d = look.post.dof; this.N = d.taps || 0; this.aper = d.aper; this.maxCoc = d.max; this.focus = 5;
+    this.rt = new THREE.WebGLRenderTarget(W, H, { samples: prof.msaa ?? 4, type: THREE.HalfFloatType, depthTexture: new THREE.DepthTexture(W, H, THREE.FloatType) });
+    const d = look.post.dof; this.N = Math.round((d.taps || 0) * (prof.dofTaps ?? 1)); this.aper = d.aper; this.maxCoc = d.max; this.focus = 5;
     this.half = new THREE.WebGLRenderTarget(W >> 1, H >> 1, { type: THREE.HalfFloatType });
     const U = () => ({ tC: { value: null }, tB: { value: null }, tD: { value: null }, tAO: { value: null }, focus: { value: 5 }, aper: { value: 1 }, maxCoc: { value: 0 }, near: { value: .1 }, far: { value: 100 }, aoAmt: { value: 0 }, res: { value: new THREE.Vector2(W, H) } });
     this.g = new FullScreenQuad(new THREE.ShaderMaterial({ vertexShader: VS, fragmentShader: gatherFS(this.N).replace('gl_FragColor = vec4(acc / ws, 1.);', 'gl_FragColor = vec4(acc / ws, a0);'), uniforms: U() }));
     this.q = new FullScreenQuad(new THREE.ShaderMaterial({ vertexShader: VS, fragmentShader: compFS, uniforms: U() }));
-    if (look.post.ao) { this.ao = new GTAOPass(scene, camera, W, H); this.ao.output = GTAOPass.OUTPUT.Off;
-      this.ao.updateGtaoMaterial({ radius: .12, distanceExponent: 1.2, thickness: 1, scale: 2, distanceFallOff: .6, samples: 12 });
-      this.ao.updatePdMaterial({ lumaPhi: 10, depthPhi: 2, normalPhi: 3, radius: 6, rings: 2, samples: 12 }); }
+    // ambient occlusion is low-frequency: at half resolution it costs ~1/4 (photoreal 2.44 -> 1.76 s/frame) for SSIM 0.999
+    if (look.post.ao) { const s = prof.aoScale ?? 1, n = prof.aoSamples ?? 12;
+      this.ao = new GTAOPass(scene, camera, Math.round(W * s), Math.round(H * s)); this.ao.output = GTAOPass.OUTPUT.Off;
+      this.ao.updateGtaoMaterial({ radius: .12, distanceExponent: 1.2, thickness: 1, scale: 2, distanceFallOff: .6, samples: n });
+      this.ao.updatePdMaterial({ lumaPhi: 10, depthPhi: 2, normalPhi: 3, radius: 6, rings: 2, samples: n }); }
     this.s = W / 1920;
   }
   render(renderer, writeBuffer) {
@@ -70,12 +72,34 @@ const gradeShader = { uniforms: { tDiffuse: { value: null }, contrast: { value: 
       if (abs(d.y) > .5 - letterbox * .5) c = vec3(0.);
       gl_FragColor = vec4(max(c, 0.), 1.); }` };
 
-export function makePost(renderer, scene, camera, W, H, look) {
+// Hold (V2): looks animated on twos (claymation: 12 steps/s) repeat the same scene picture for 2-3 output frames; only the grade
+// (grain, fades, flashes) changes. On a repeated step the scene + bloom passes are skipped and their stored result is reused,
+// which is lossless (the same pixels the skipped passes would draw). store: keep the post-bloom image; restore: put it back.
+class HoldPass extends Pass {
+  constructor(W, H) {
+    super(); this.needsSwap = false; this.mode = 'store';
+    this.rt = new THREE.WebGLRenderTarget(W, H, { type: THREE.HalfFloatType, depthBuffer: false });
+    this.q = new FullScreenQuad(new THREE.ShaderMaterial({ vertexShader: VS, uniforms: { t: { value: null } }, depthTest: false, depthWrite: false,
+      // texelFetch, not a filtered lookup: the copy must be bit-exact (a filtered read was off by 1 LSB on a few pixels)
+      fragmentShader: 'varying vec2 vUv; uniform sampler2D t; void main(){ gl_FragColor = texelFetch(t, ivec2(gl_FragCoord.xy), 0); }' }));
+  }
+  render(renderer, writeBuffer, readBuffer) {
+    const u = this.q.material.uniforms.t;
+    if (this.mode === 'store') { u.value = readBuffer.texture; renderer.setRenderTarget(this.rt); }
+    else { u.value = this.rt.texture; renderer.setRenderTarget(readBuffer); }
+    this.q.render(renderer);
+  }
+}
+
+export function makePost(renderer, scene, camera, W, H, look, prof = {}, withHold = false) {
   const comp = new EffectComposer(renderer, new THREE.WebGLRenderTarget(W, H, { type: THREE.HalfFloatType }));
-  const sp = new ScenePass(scene, camera, W, H, look); comp.addPass(sp);
+  const sp = new ScenePass(scene, camera, W, H, look, prof); comp.addPass(sp);
   const b = look.post.bloom; let bloom = null; if (b && b[0] > 0) { bloom = new UnrealBloomPass(new THREE.Vector2(W / 2, H / 2), b[0], b[1], b[2]); comp.addPass(bloom); }
+  const hold = withHold ? new HoldPass(W, H) : null; if (hold) comp.addPass(hold);
   const grade = new ShaderPass(gradeShader); const g = look.post.grade, u = grade.uniforms;
   u.contrast.value = g.contrast; u.sat.value = g.sat; u.warm.value = g.warm; u.lift.value.set(...g.lift); u.vignette.value = g.vignette; u.grain.value = g.grain; u.letterbox.value = g.letterbox; u.ca.value = g.ca; u.aspect.value = W / H;
   comp.addPass(grade); comp.addPass(new OutputPass());
-  return { comp, sp, bloom, grade };
+  // fresh=true: draw the scene (and store it when holding); fresh=false: reuse the stored picture
+  const setFresh = fresh => { if (!hold) return; sp.enabled = fresh; if (bloom) bloom.enabled = fresh; hold.mode = fresh ? 'store' : 'restore'; };
+  return { comp, sp, bloom, grade, hold, setFresh };
 }

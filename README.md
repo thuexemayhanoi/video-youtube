@@ -162,3 +162,6 @@ ytstudio/render.py   clip song song, phụ đề, ghép MP4, metadata
 channels/<id>/       cấu hình + kịch bản + nhạc từng kênh
 tasks/inbox|done     hàng đợi nhiệm vụ
 ```
+
+Xưởng phim (`toon/`, `cine3d/`, `studio/`): bản nâng cấp V2 (render 3D chia đoạn trên Actions, hồ sơ FAST/BALANCED/HIGH/CINEMATIC,
+ghép không mã hoá lại, QA hình ảnh) — xem `cine3d/docs/V2.md` và `CHANGELOG.md`.

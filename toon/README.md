@@ -16,6 +16,24 @@ renders each ID on a free runner and publishes release `toon-<ID>`; status lands
 - `drive.json` — Google Drive folder IDs ("TOON UNIVERSE – 60 FILMS" + 6 style folders).
 - `CHECKPOINT.md` — per-episode status (Drive-verified = DONE).
 
+## Encodes (V2, branch `v2-upgrade`)
+
+Video generations of one episode today: Lemo render (`video.mjs`, crf 14 intermediate) → `mux.sh` (grain, BT.709, final
+quality) → `hook.py` (hook + whole film encoded again, size-capped). `loudfix.sh` touches audio only; `fitsize.sh` re-encodes
+only when the hook step failed and the file is too big.
+- `pipeline/hook.py` (V2): only the 2.5 s hook is encoded, with the film's own x264 settings read from the film
+  (`pipeline/streamjoin.py`), and joined to the untouched film picture with the concat demuxer (`-c copy`); the audio is
+  rebuilt as before (hook + film, true-peak limiter, AAC 256k). Falls back to the old full re-encode when the headers cannot
+  be matched, the frame count is off, or the file would be over 380 MiB (grainy styles; the cap needs an encode);
+  `HOOK_REENCODE=1` forces the old path. `hook.json` records `join`.
+  Measured, 15 s film: old 56.9 s wall / 117.8 CPU-s and the film picture re-encoded (PSNR 50.3 dB vs before); V2 46.7 s /
+  85.5 CPU-s, film picture bit-identical (frame md5), A/V offset 0.5 ms in both, −14.6 LUFS / −1.9 dBTP in both, hook QA PASS
+  in both. The saving grows with length (~0.07 CPU-s per film frame: ≈ 25 CPU-min for a 12-min film, linear estimate).
+- Proposed, not applied (owner decision): `pipeline/patches/lemo-x264-args.patch` lets Lemo `core/render/video.mjs` take the
+  final x264 settings from `LEMO_X264_ARGS`, so the long-film builder can skip its second full encode. A/B on the 15 s clip:
+  one encode SSIM 0.943 vs 0.922 for the crf 14 → crf 23 chain, 2 % smaller, and ~56 CPU-s less per 15 s (≈ 45 CPU-min per
+  12-min film). The builder and the live queue are outside this branch, so it is not switched on here.
+
 ## Credits / licences
 - `engine/scifi/toon.js` and adapted drawing helpers: from Lemo-Opuscar (https://github.com/lemomo-ai/lemo-opuscar), MIT licence.
   Lemo-Opuscar docs (CC BY-NC) are not copied into this repo.

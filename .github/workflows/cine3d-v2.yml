@@ -1,0 +1,239 @@
+name: Cine3D V2 (distributed per-scene render + benchmark)
+
+# Renders a Cine3D film split into chunks at shot boundaries, several free runners at once, and/or runs the paired old/new
+# benchmark of the five looks. Trigger: push a queue file cine3d/v2-queue/<name>.json to the v2-upgrade branch (or run it
+# by hand with workflow_dispatch). It never runs on main/lf-queue pushes and has its own concurrency group.
+#   queue = { "film":  { "generate": {"look": "stylized", "min": 10, "seed": 7} }      (original procedural bench film)
+#                    | { "path": "bench/<x>.json" }                                      (public bench scene)
+#                    | { "keyring": "<x>.keyring.enc", "id": "<film id>" },              (private: opened with TOON_RUN_KEY)
+#             "profile": "BALANCED", "fps": 24, "runners": 4, "part": 150, "procs": 2,
+#             "bench": { "looks": ["stylized", …], "seconds": 10 } }                    (either or both sections)
+# Checkpoints: every finished chunk is stored, content-addressed, as an asset of the prerelease cine3d-v2-cache
+# (<key>.tar, or <key>.tar.enc AES-256 with TOON_RUN_KEY for private films). The key hashes the engine, the encoder
+# contract and the scene state of every frame of the chunk, so a re-run renders only chunks that failed or changed.
+# Inside a chunk, render_v2.mjs keeps 150-frame parts and resumes after a crash. Results (film, QA) are encrypted to the
+# owner key (toon/pipeline/sealed.py) on the prerelease cine3d-v2-<run id>; only numbers (stats.json) are public.
+on:
+  push:
+    branches: [v2-upgrade]
+    paths: ['cine3d/v2-queue/*.json']
+  workflow_dispatch:
+    inputs:
+      queue: { description: 'queue file name in cine3d/v2-queue (without .json)', required: true, default: 'run' }
+
+concurrency:
+  group: cine3d-v2-${{ github.ref_name }}
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+env:
+  LEMO_SHA: 439b98af08b04400f8fd8a8dd19cd773c0c96532
+  CACHE_TAG: cine3d-v2-cache
+  LEMO_ROOT: /home/runner/c3/lemo
+  LEMO: /home/runner/c3/lemo
+  PLAYWRIGHT_BROWSERS_PATH: /home/runner/c3/pw
+
+jobs:
+  plan:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    outputs:
+      tag: ${{ steps.q.outputs.tag }}
+      queue: ${{ steps.q.outputs.queue }}
+      private: ${{ steps.q.outputs.private }}
+      film: ${{ steps.q.outputs.film }}
+      matrix: ${{ steps.m.outputs.matrix }}
+      bench: ${{ steps.m.outputs.bench }}
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 2 }
+      - id: q
+        name: Queue file
+        run: |
+          if [ "${{ github.event_name }}" = workflow_dispatch ]; then f="cine3d/v2-queue/${{ inputs.queue }}.json"
+          else f=$(git diff --name-only HEAD^ HEAD -- 'cine3d/v2-queue/*.json' | tail -1); fi
+          [[ "$f" =~ ^cine3d/v2-queue/[A-Za-z0-9_-]+\.json$ ]] && [ -f "$f" ] || { echo "::error::no queue file ($f)"; exit 1; }
+          jq -e . "$f" >/dev/null
+          echo "queue=$f" >> "$GITHUB_OUTPUT"; echo "tag=cine3d-v2-${{ github.run_id }}" >> "$GITHUB_OUTPUT"
+          echo "film=$(jq -r 'if .film then "1" else "" end' "$f")" >> "$GITHUB_OUTPUT"
+          echo "private=$(jq -r 'if .film.keyring then "1" else "0" end' "$f")" >> "$GITHUB_OUTPUT"
+          gh release view "$CACHE_TAG" >/dev/null 2>&1 || gh release create "$CACHE_TAG" --prerelease --title "Cine3D V2 chunk cache" \
+            --notes "Content-addressed render checkpoints (private films AES-256 encrypted). Pruned by the workflow." --target "$GITHUB_SHA"
+          gh release create "cine3d-v2-${{ github.run_id }}" --prerelease --title "cine3d-v2 ${{ github.run_id }} (encrypted results)" \
+            --notes "Cine3D V2 run. Films/QA are encrypted to the owner key; stats.json is public numbers only." --target "$GITHUB_SHA"
+      - name: Toolchain cache (Lemo-Opuscar pinned, three r170, Chromium)
+        if: steps.q.outputs.film == '1'
+        uses: actions/cache@v4
+        with: { path: "/home/runner/c3", key: "c3v2-${{ env.LEMO_SHA }}-${{ hashFiles('cine3d/tools/ci_v2.sh') }}" }
+      - name: Toolchain
+        if: steps.q.outputs.film == '1'
+        run: bash cine3d/tools/ci_v2.sh setup
+      - id: m
+        name: Plan chunks (shot boundaries, cost model, LPT) + fingerprints + cache lookup
+        working-directory: cine3d
+        env:
+          TOON_RUN_KEY: ${{ secrets.TOON_RUN_KEY }}
+        run: |
+          Q="$GITHUB_WORKSPACE/${{ steps.q.outputs.queue }}"; inc='[]'
+          if [ "${{ steps.q.outputs.film }}" = 1 ]; then
+            if [ "${{ steps.q.outputs.private }}" = 1 ]; then printf '%s' "$TOON_RUN_KEY" > "$RUNNER_TEMP/run.key"; export RUN_KEY_FILE="$RUNNER_TEMP/run.key"; fi
+            film=$(bash tools/ci_v2.sh film "$Q")
+            prof=$(jq -r '.profile // "BALANCED"' "$Q"); fps=$(jq -r '.fps // 24' "$Q"); run=$(jq -r '.runners // 4' "$Q"); part=$(jq -r '.part // 150' "$Q"); procs=$(jq -r '.procs // 1' "$Q")
+            node tools/plan_v2.mjs "$film" --profile "$prof" --fps "$fps" --runners "$run" --part "$part" --procs "$procs" --out plan.json
+            node tools/render_v2.mjs "$film" --fps "$fps" --profile "$prof" --fingerprint plan.json > /dev/null
+            gh release view "$CACHE_TAG" --json assets --jq '.assets[].name' > names.txt || : > names.txt
+            node tools/plan_v2.mjs --rebin plan.json --cached names.txt
+            echo "::notice title=plan::$(jq -c '{id, frames, fps, profile, chunks: (.chunks|length), cached: .cached_chunks, bins: (.bins|length), est_makespan_min, fingerprint_s}' plan.json)"
+            inc=$(jq -c '[.bins[] | {kind: "film", id: ("bin" + (.bin|tostring)), bin: .bin}]' plan.json)
+            rm -f "$RUNNER_TEMP/run.key"
+          fi
+          echo "matrix=$(jq -cn --argjson a "$inc" '{include: $a}')" >> "$GITHUB_OUTPUT"
+          echo "bench=$(jq -c '{look: [(.bench.looks // [])[] | select(test("^[a-z]+$"))]}' "$Q")" >> "$GITHUB_OUTPUT"
+          [ -f plan.json ] || echo '{}' > plan.json
+      - uses: actions/upload-artifact@v4
+        with: { name: plan, path: cine3d/plan.json, retention-days: 5 }
+
+  render:
+    needs: plan
+    if: fromJSON(needs.plan.outputs.matrix).include[0] != null
+    runs-on: ubuntu-24.04
+    timeout-minutes: 170
+    strategy:
+      fail-fast: false
+      max-parallel: 4
+      matrix: ${{ fromJSON(needs.plan.outputs.matrix) }}
+    env:
+      GH_TOKEN: ${{ github.token }}
+      PRIVATE: ${{ needs.plan.outputs.private }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/cache@v4
+        with: { path: "/home/runner/c3", key: "c3v2-${{ env.LEMO_SHA }}-${{ hashFiles('cine3d/tools/ci_v2.sh') }}" }
+      - name: Toolchain
+        run: bash cine3d/tools/ci_v2.sh setup
+      - uses: actions/download-artifact@v4
+        with: { name: plan, path: cine3d }
+      - name: Render chunks of ${{ matrix.id }}
+        working-directory: cine3d
+        env:
+          TOON_RUN_KEY: ${{ secrets.TOON_RUN_KEY }}
+        run: |
+          Q="$GITHUB_WORKSPACE/${{ needs.plan.outputs.queue }}"
+          if [ "$PRIVATE" = 1 ]; then printf '%s' "$TOON_RUN_KEY" > "$RUNNER_TEMP/run.key"; export RUN_KEY_FILE="$RUNNER_TEMP/run.key"; fi
+          bash tools/ci_v2.sh film "$Q" > /dev/null
+          procs=$(jq -r '.procs // 1' plan.json); t0=$(date +%s)
+          # chunks of this bin; PROCS separate render processes (each its own browser and SwiftShader GPU process)
+          jq -r --argjson b "${{ matrix.bin }}" '.bins[] | select(.bin == $b) | .chunks[]' plan.json \
+            | xargs -P "$procs" -I{} bash tools/ci_v2.sh chunk plan.json {}
+          echo "::notice title=${{ matrix.id }}::wall $(( $(date +%s) - t0 )) s, procs $procs, $(nproc) vCPU, $(lscpu | sed -n 's/^Model name:[[:space:]]*//p')"
+          rm -f "$RUNNER_TEMP/run.key"
+
+  # old/new benchmark of the looks; runs after the film's render jobs (with the assemble job) so at most 4 jobs run at once
+  bench:
+    needs: [plan, render]
+    if: always() && needs.plan.result == 'success' && fromJSON(needs.plan.outputs.bench).look[0] != null
+    runs-on: ubuntu-24.04
+    timeout-minutes: 170
+    strategy:
+      fail-fast: false
+      max-parallel: 3
+      matrix: ${{ fromJSON(needs.plan.outputs.bench) }}
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 0 }
+      - uses: actions/cache@v4
+        with: { path: "/home/runner/c3", key: "c3v2-${{ env.LEMO_SHA }}-${{ hashFiles('cine3d/tools/ci_v2.sh') }}" }
+      - name: Toolchain
+        run: bash cine3d/tools/ci_v2.sh setup
+      - name: Benchmark ${{ matrix.look }} (v1 vs V2 on this runner)
+        working-directory: cine3d
+        run: |
+          Q="$GITHUB_WORKSPACE/${{ needs.plan.outputs.queue }}"; sec=$(jq -r '.bench.seconds // 10' "$Q")
+          [[ "${{ matrix.look }}" =~ ^[a-z]+$ && "$sec" =~ ^[0-9]+$ ]]
+          mkdir -p "$RUNNER_TEMP/v1"; git archive "$(git rev-parse origin/main)" cine3d | tar -x -C "$RUNNER_TEMP/v1"
+          bash tools/bench_v2.sh "${{ matrix.look }}" "$sec" "$RUNNER_TEMP/b" "$RUNNER_TEMP/v1/cine3d"
+          while read -r l; do echo "::notice title=bench ${{ matrix.look }}::$l"; done < "$RUNNER_TEMP/b/${{ matrix.look }}.jsonl"
+          python3 "$GITHUB_WORKSPACE/studio/qa/visual_qa.py" "$RUNNER_TEMP/b/${{ matrix.look }}_BALANCED_24.mp4" --json "$RUNNER_TEMP/b/${{ matrix.look }}.vqa.json" > /dev/null || true
+          echo "::notice title=visual_qa ${{ matrix.look }} BALANCED 24::$(jq -c '{verdict, hard_fail, warnings, cadence: .checks.cadence.repeat_run_histogram}' "$RUNNER_TEMP/b/${{ matrix.look }}.vqa.json")"
+          cp "$RUNNER_TEMP/b/${{ matrix.look }}.jsonl" "bench-${{ matrix.look }}.jsonl"
+          gh release upload "${{ needs.plan.outputs.tag }}" "bench-${{ matrix.look }}.jsonl" --clobber
+          bash tools/ci_v2.sh seal "${{ needs.plan.outputs.tag }}" "bench-${{ matrix.look }}" "$RUNNER_TEMP"/b/*.mp4
+      - uses: actions/upload-artifact@v4
+        with: { name: "bench-${{ matrix.look }}", path: "cine3d/bench-${{ matrix.look }}.jsonl", retention-days: 14 }
+
+  assemble:
+    needs: [plan, render]
+    if: always() && needs.plan.outputs.film == '1' && needs.plan.result == 'success'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 120
+    env:
+      GH_TOKEN: ${{ github.token }}
+      PRIVATE: ${{ needs.plan.outputs.private }}
+      HEAL_MAX: 4
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/cache@v4
+        with: { path: "/home/runner/c3", key: "c3v2-${{ env.LEMO_SHA }}-${{ hashFiles('cine3d/tools/ci_v2.sh') }}" }
+      - name: Toolchain
+        run: bash cine3d/tools/ci_v2.sh setup
+      - uses: actions/download-artifact@v4
+        with: { name: plan, path: cine3d }
+      - name: Fetch chunks, re-render missing ones (bounded), join without re-encode, sound, QA, seal
+        working-directory: cine3d
+        env:
+          TOON_RUN_KEY: ${{ secrets.TOON_RUN_KEY }}
+        run: |
+          Q="$GITHUB_WORKSPACE/${{ needs.plan.outputs.queue }}"; TAG="${{ needs.plan.outputs.tag }}"
+          if [ "$PRIVATE" = 1 ]; then printf '%s' "$TOON_RUN_KEY" > "$RUNNER_TEMP/run.key"; export RUN_KEY_FILE="$RUNNER_TEMP/run.key"; fi
+          film=$(bash tools/ci_v2.sh film "$Q"); id=$(jq -r .id plan.json); C="$RUNNER_TEMP/c"
+          missing=$(bash tools/ci_v2.sh fetch plan.json "$C" | tail -1)
+          n=$(wc -w <<< "$missing")
+          if [ "$n" -gt 0 ]; then   # self-heal: a lost or failed runner's chunks, at most HEAL_MAX here, then fetch again
+            [ "$n" -le "$HEAL_MAX" ] || { echo "::error::$n chunks missing ($missing): re-run failed jobs (finished chunks are kept)"; exit 1; }
+            echo "::warning::re-rendering $n missing chunk(s): $missing"
+            echo $missing | tr ' ' '\n' | xargs -P 2 -I{} bash tools/ci_v2.sh chunk plan.json {}
+            missing=$(bash tools/ci_v2.sh fetch plan.json "$C" | tail -1); [ -z "$missing" ] || { echo "::error::still missing: $missing"; exit 1; }
+          fi
+          dirs=$(jq -r --arg c "$C" '.chunks[] | "\($c)/\(.key)"' plan.json)
+          mkdir -p "$RUNNER_TEMP/out"; out="$RUNNER_TEMP/out/$id.mp4"
+          t0=$(date +%s.%N); node tools/assemble_v2.mjs "$film" $dirs --frames "$(jq .frames plan.json)" --out "$out"; t1=$(date +%s.%N)
+          # sound: Cine3D's mix (music bed, procedural SFX from the render's events, loudness -14 LUFS); picture copied
+          mkdir -p "$(dirname "$film")/build"; cp "$out" "$(dirname "$film")/build/$id.mp4"; cp "$RUNNER_TEMP/out/events.json" "$(dirname "$film")/build/events.json"
+          python3 tools/audio.py mix "$film" > "$RUNNER_TEMP/out/audio.json" || echo "::warning::audio mix failed"
+          fin="$(dirname "$film")/build/${id}_final.mp4"; [ -f "$fin" ] && cp "$fin" "$RUNNER_TEMP/out/" || fin="$out"
+          fq=0; python3 ../studio/qa/film_qa.py "$fin" --out "$RUNNER_TEMP/out" > "$RUNNER_TEMP/out/film_qa.txt" || fq=$?
+          heads=$(for d in $dirs; do echo "$d/heads.jsonl"; done)
+          python3 ../studio/qa/visual_qa.py "$fin" --plan plan.json --heads $heads --json "$RUNNER_TEMP/out/visual_qa.json" > /dev/null || true
+          started=$(gh api "repos/${{ github.repository }}/actions/runs/${{ github.run_id }}" --jq .run_started_at)
+          total=$(( $(date +%s) - $(date -d "$started" +%s) ))   # includes time spent waiting for free runners
+          first=$(gh api "repos/${{ github.repository }}/actions/runs/${{ github.run_id }}/jobs?per_page=100" \
+            --jq '[.jobs[] | select(.name | startswith("render")) | .started_at | select(. != null)] | min // empty')
+          rwall=$(( $(date +%s) - $(date -d "${first:-$started}" +%s) ))   # first render job start -> film ready
+          jq -n --slurpfile p plan.json --slurpfile a "$(dirname "$out")/$id.assemble.json" --slurpfile v "$RUNNER_TEMP/out/visual_qa.json" \
+            --arg total "$total" --arg rwall "$rwall" --arg fq "$fq" --arg join "$(python3 -c "print(round($t1 - $t0, 2))")" \
+            '{id: $p[0].id, frames: $p[0].frames, fps: $p[0].fps, minutes: ($p[0].dur/60), profile: $p[0].profile, chunks: ($p[0].chunks|length),
+              cached_chunks: $p[0].cached_chunks, runners: ($p[0].bins|length), est_makespan_min: $p[0].est_makespan_min,
+              run_wall_s: ($total|tonumber), render_to_film_s: ($rwall|tonumber), join: $a[0].mode, join_s: ($join|tonumber), bytes: $a[0].bytes, mbps: $a[0].mbps,
+              film_qa_exit: ($fq|tonumber), visual_qa: $v[0].verdict, visual_hard: $v[0].hard_fail, visual_warn: $v[0].warnings}' > stats.json
+          echo "::notice title=film ${id}::$(jq -c . stats.json)"
+          gh release upload "$TAG" stats.json --clobber
+          bash tools/ci_v2.sh seal "$TAG" "film-$id" "$fin" "$RUNNER_TEMP/out/film_qa.txt" "$RUNNER_TEMP/out/visual_qa.json" "$RUNNER_TEMP"/out/*.qa.* 2>/dev/null || \
+            bash tools/ci_v2.sh seal "$TAG" "film-$id" "$fin" "$RUNNER_TEMP/out/visual_qa.json"
+          rm -f "$RUNNER_TEMP/run.key"
+      - name: Prune the chunk cache (keep 14 days / 4 GiB, never this plan's chunks)
+        if: always()
+        working-directory: cine3d
+        run: |
+          keep=$(jq -r '.chunks[]?.key // empty' plan.json | tr '\n' ' ')
+          gh api "repos/${{ github.repository }}/releases/tags/$CACHE_TAG" --jq '.assets[] | "\(.created_at) \(.size) \(.name)"' | sort -r > assets.txt || exit 0
+          sum=0; now=$(date +%s)
+          while read -r at size name; do
+            k=${name%%.*}; age=$(( (now - $(date -d "$at" +%s)) / 86400 )); sum=$((sum + size))
+            if ! grep -qw "$k" <<< "$keep" && { [ "$age" -gt 14 ] || [ "$sum" -gt 4294967296 ]; }; then gh release delete-asset "$CACHE_TAG" "$name" -y; fi
+          done < assets.txt

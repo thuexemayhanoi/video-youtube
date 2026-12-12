@@ -1,0 +1,94 @@
+#!/usr/bin/env node
+// Cine3D V2 planner: splits a film into render chunks at shot boundaries and packs them onto N runners.
+//   node tools/plan_v2.mjs <film.json> [--runners 4] [--profile BALANCED] [--fps 24] [--part 150] [--probe probe.json]
+//        [--per-runner 3 (6 with --procs 2)] [--runner-factor 1.6] [--procs 1] [--out plan.json] [--target-min 60]
+// Cost model (seconds per output frame on one free GitHub runner, 4 vCPU, SwiftShader):
+//   base[look] (measured, run 48596601433, HIGH 30 fps) × profile factor[look] (measured locally, docs/V2.md)
+//   × hold factor for stepped looks (only fresh steps render: claymation 12 steps/s → 1/2 of frames at 24 fps, 2/5 at 30 fps)
+//   or, with --probe (tools/render_v2.mjs --probe), the measured ms of each shot × --runner-factor.
+// Chunks: consecutive shots are merged up to ~total/(runners × per-runner) frames; a longer shot is cut into equal pieces
+// (frames are deterministic, so a cut inside a shot is seamless). Bins: longest-processing-time first onto the least loaded
+// runner, which keeps the slowest runner within 4/3 of the optimum. --target-min suggests the runner count for a deadline.
+// --procs: render processes per runner (each its own Chromium + SwiftShader GPU process). One page uses ~1.25 of 4 cores, so 2
+// processes give ~1.5x per runner (measured locally, docs/V2.md); more than 2 is not measured and is counted as 2.
+import fs from 'node:fs'; import path from 'node:path'; import crypto from 'node:crypto';
+
+const argv = process.argv.slice(2), opt = (k, d) => { const i = argv.indexOf('--' + k); return i >= 0 ? argv[i + 1] : d; };
+const SPEED = n => (n >= 2 ? 1.5 : 1);   // wall-time speed-up of N render processes on one 4-vCPU runner (measured for 2)
+// --rebin plan.json --cached names.txt: after fingerprinting, drop chunks whose key is already stored (asset <key>.tar[.enc])
+// and pack only the rest onto the runners again (LPT). Used by the workflow between fingerprint and render.
+if (argv.includes('--rebin')) {
+  const pf = opt('rebin'), P = JSON.parse(fs.readFileSync(pf, 'utf8')), have = new Set(fs.readFileSync(opt('cached'), 'utf8').split(/\s+/).filter(Boolean));
+  for (const c of P.chunks) c.cached = have.has(`${c.key}.tar`) || have.has(`${c.key}.tar.enc`);
+  const todo = P.chunks.filter(c => !c.cached), n = Math.min(+opt('runners', P.runners), todo.length);
+  P.bins = Array.from({ length: n }, (_, i) => ({ bin: i, chunks: [], est_s: 0 }));
+  for (const c of [...todo].sort((a, b) => b.est_s - a.est_s)) { const b = P.bins.reduce((m, x) => x.est_s < m.est_s ? x : m); b.chunks.push(c.id); b.est_s = +(b.est_s + c.est_s).toFixed(1); }
+  for (const b of P.bins) b.chunks.sort();
+  P.matrix = { bin: P.bins.map(b => b.bin) }; P.cached_chunks = P.chunks.length - todo.length;
+  P.est_makespan_s = Math.round(Math.max(0, ...P.bins.map(b => b.est_s)) / SPEED(P.procs || 1)); P.est_makespan_min = +(P.est_makespan_s / 60).toFixed(1);
+  fs.writeFileSync(pf, JSON.stringify(P, null, 1));
+  console.log(JSON.stringify({ cached: P.cached_chunks, to_render: todo.length, bins: P.bins.map(b => `${b.bin}:${b.chunks.length}ch/${Math.round(b.est_s)}s`) }));
+  process.exit(0);
+}
+const film = argv.find(a => a.endsWith('.json') && !a.startsWith('--') && argv[argv.indexOf(a) - 1] !== '--probe' && argv[argv.indexOf(a) - 1] !== '--out');
+if (!film) { console.error('usage: plan_v2.mjs <film.json> [--runners N] [--profile P] [--fps N] [--part N] [--probe probe.json] [--out plan.json]'); process.exit(2); }
+const F = JSON.parse(fs.readFileSync(film, 'utf8'));
+const PROFILE = String(opt('profile', 'BALANCED')).toUpperCase(), fps = +opt('fps', F.fps || 30), PART = +opt('part', 150);
+const PROCS = Math.max(1, Math.min(4, +opt('procs', 1)));
+const RUNNERS = Math.max(1, Math.min(20, +opt('runners', 4))), PER = Math.max(1, +opt('per-runner', PROCS >= 2 ? 6 : 3)), RF = +opt('runner-factor', 1.6);
+const LOOKS = { stylized: 1.67, lowpoly: 3.02, celshaded: 2.11, claymation: 1.81, photoreal: 4.34 };   // s/frame, v1 HIGH on Actions
+const PROF = {                                                                                             // V2 profile / HIGH (local)
+  FAST: { stylized: .92, lowpoly: .9, celshaded: .79, claymation: .89, photoreal: .47 },
+  BALANCED: { stylized: .97, lowpoly: .97, celshaded: .97, claymation: .97, photoreal: .64 },
+  HIGH: {}, CINEMATIC: { stylized: 1.25, lowpoly: 1.2, celshaded: 1.2, claymation: 1.25, photoreal: 1.2 } };
+const lookId = F.look in LOOKS ? F.look : 'stylized', stepFps = { claymation: 12 }[F.look] || (F.lookOverride && F.lookOverride.fps) || 0;
+const capture = .12;   // share of a frame that is not scene rendering (grade, read-back, JPEG): paid on held frames too
+const holdF = stepFps && stepFps < fps ? capture + (1 - capture) * stepFps / fps : 1;
+const perFrame = LOOKS[lookId] * (PROF[PROFILE]?.[lookId] ?? 1) * holdF;
+const probe = opt('probe') ? JSON.parse(fs.readFileSync(opt('probe'), 'utf8')) : null;
+
+const TOTAL = Math.round(F.dur * fps), shots = (F.shots && F.shots.length ? F.shots : [{ t0: 0, t1: F.dur }]);
+const segs = shots.map((s, i) => ({ shot: i, f0: Math.round(s.t0 * fps), f1: i + 1 < shots.length ? Math.round(shots[i + 1].t0 * fps) : TOTAL }))
+  .filter(s => s.f1 > s.f0);
+if (segs.length && segs[0].f0 > 0) segs[0].f0 = 0;
+const cost = s => { const pr = probe && probe.shots.find(x => x.shot === s.shot);
+  return (s.f1 - s.f0) * (pr ? pr.ms / 1000 * RF * (probe.profile === PROFILE ? 1 : (PROF[PROFILE]?.[lookId] ?? 1) / (PROF[probe.profile]?.[lookId] ?? 1)) : perFrame); };
+
+// ---- chunks
+const target = Math.max(PART, Math.ceil(TOTAL / (RUNNERS * PER)));
+const chunks = []; let cur = null;
+const close = () => { if (cur) chunks.push(cur); cur = null; };
+for (const s of segs) {
+  const len = s.f1 - s.f0;
+  if (len > target * 1.5) {   // long shot: equal pieces
+    close(); const n = Math.ceil(len / target);
+    for (let k = 0; k < n; k++) { const a = s.f0 + Math.round(len * k / n), b = s.f0 + Math.round(len * (k + 1) / n); chunks.push({ f0: a, f1: b, shots: [s.shot], est_s: cost(s) * (b - a) / len }); }
+    continue;
+  }
+  if (cur && cur.f1 - cur.f0 + len > target * 1.25) close();
+  if (!cur) cur = { f0: s.f0, f1: s.f0, shots: [], est_s: 0 };
+  cur.f1 = s.f1; cur.shots.push(s.shot); cur.est_s += cost(s);
+}
+close();
+chunks.forEach((c, i) => { c.id = `c${String(i).padStart(3, '0')}`; c.est_s = +c.est_s.toFixed(1); });
+
+// ---- bins (LPT)
+const bins = Array.from({ length: Math.min(RUNNERS, chunks.length) }, (_, i) => ({ bin: i, chunks: [], est_s: 0 }));
+for (const c of [...chunks].sort((a, b) => b.est_s - a.est_s)) { const b = bins.reduce((m, x) => x.est_s < m.est_s ? x : m); b.chunks.push(c.id); b.est_s = +(b.est_s + c.est_s).toFixed(1); }
+for (const b of bins) b.chunks.sort();
+const total = chunks.reduce((s, c) => s + c.est_s, 0), makespan = Math.max(...bins.map(b => b.est_s)) / SPEED(PROCS);
+// static fingerprint of everything that shapes every frame (engine, renderer, encoder contract, look/set/cast definitions);
+// render_v2.mjs --fingerprint adds the per-frame scene state of each chunk, so only chunks whose pictures change re-render
+const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..');
+const h = crypto.createHash('sha256');
+for (const f of ['index.html', 'tools/render_v2.mjs', ...fs.readdirSync(path.join(ROOT, 'engine')).filter(n => n.endsWith('.js')).sort().map(n => 'engine/' + n)])
+  h.update(f).update(fs.readFileSync(path.join(ROOT, f)));
+h.update(JSON.stringify([F.look, F.lookOverride, F.set, F.setOptions, F.cast, F.attach, F.cine, F.cineKey, PROFILE, fps, opt('w', 1920), opt('h', 1080), PART]));
+const plan = { film: path.basename(film), film_path: path.relative(ROOT, path.resolve(film)), id: F.id, look: F.look, profile: PROFILE, fps, frames: TOTAL, dur: F.dur, part: PART, runners: bins.length, procs: PROCS,
+  static_key: h.digest('hex').slice(0, 24), cost_model: probe ? `probe × ${RF}` : `${LOOKS[lookId]} s/f × ${PROF[PROFILE]?.[lookId] ?? 1} × hold ${holdF.toFixed(2)}`,
+  est_total_runner_s: Math.round(total), est_makespan_s: Math.round(makespan), est_makespan_min: +(makespan / 60).toFixed(1), chunks, bins,
+  matrix: { bin: bins.map(b => b.bin) } };
+const tmin = +opt('target-min', 0);
+if (tmin) plan.suggest_runners = Math.min(20, Math.ceil(total / SPEED(PROCS) / (tmin * 60) * 1.1));   // +10 % for packing / job start-up
+const out = opt('out'); if (out) fs.writeFileSync(out, JSON.stringify(plan, null, 1));
+console.log(JSON.stringify({ ...plan, chunks: plan.chunks.length, bins: plan.bins.map(b => `${b.bin}:${b.chunks.length}ch/${Math.round(b.est_s)}s`) }));

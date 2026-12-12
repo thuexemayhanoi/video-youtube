@@ -1,6 +1,6 @@
 # Cine3D checkpoint
 
-Updated 2026-12-10 20:05 UTC.
+Updated 2026-12-12 UTC (V2 rows at the end of the table; branch `v2-upgrade`, not merged).
 
 | Item | Status | Evidence |
 |---|---|---|
@@ -14,6 +14,11 @@ Updated 2026-12-10 20:05 UTC.
 | Actions benchmark | DONE: run 48596601433, 10/10 jobs success; 2 pages give no gain, parallelise by scene | `docs/REPORT.md` §2 |
 | Report | DONE: speeds, quality, CPU/RAM, 0 đ, 10–15 min feasibility (scene-parallel Actions) | `docs/REPORT.md` |
 | Director pass | DONE: claymation 36 s framing repaired; photoreal 31.7 s head crop noted (fix: wider fov), not re-rendered | `studio/tools/director_lint.py` |
+| V2 profiles + hold pass | DONE (branch `v2-upgrade`): FAST/BALANCED/HIGH/CINEMATIC; HIGH = v1 picture (claymation stills byte-identical); BALANCED −2…−33 % wall, claymation −54 % | `docs/V2.md` § Measured |
+| V2 2 processes per machine | DONE: −41…−68 % wall vs v1 (lowpoly, celshaded, claymation, photoreal; stylized not measured) | `tools/bench_v2.sh` |
+| V2 distributed render | DONE locally: plan → chunk cache → stream-copy join → mix → film_qa + visual_qa PASS (12 s e2e) | `tools/plan_v2.mjs`, `render_v2.mjs`, `assemble_v2.mjs` |
+| V2 on Actions (10-min original film + 5-look bench) | QUEUED: `v2-queue/run.json` on `v2-upgrade`, waits for free runner slots | `.github/workflows/cine3d-v2.yml`, run list of branch `v2-upgrade` |
+| V2 merge into main | WAITING for owner (CHỜ DUYỆT) | `CHANGELOG.md` |
 
 ## Not done, and why
 

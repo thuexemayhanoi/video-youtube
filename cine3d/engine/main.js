@@ -6,6 +6,7 @@ import { LOOKS, setupRenderer, lightRig } from './looks.js';
 import { buildSet } from './sets.js';
 import { makeCharacter, pose, EXPR, exprMix } from './rig.js';
 import { makePost } from './post.js';
+import { profileOf } from './profiles.js';
 import { makePostX } from './postx.js';
 import { shotAt, evalShot, applyCam } from './cams.js';
 import { keys, clamp, noise1, ease } from './util.js';
@@ -13,6 +14,8 @@ import { keys, clamp, noise1, ease } from './util.js';
 const Q = new URLSearchParams(location.search);
 const W = +(Q.get('w') || 1920), H = +(Q.get('h') || 1080);
 const FILM = Q.get('film') || 'films/stylized/film.json';
+// V2: ?profile=FAST|BALANCED|HIGH|CINEMATIC (default HIGH = v1), ?fps=24 (override film fps), ?hold=1 (reuse repeated steps)
+const PROF = profileOf(Q.get('profile'));
 const base = FILM.replace(/[^/]*$/, '');
 const TAU = Math.PI * 2, D2R = Math.PI / 180;
 const angLerp = (a, b, u) => { let d = ((b - a) % TAU + TAU * 1.5) % TAU - TAU / 2; return a + d * u; };
@@ -40,7 +43,7 @@ const CINE = {
 async function main() {
   const F = await (await fetch(FILM)).json();
   const look = { ...LOOKS[F.look] }; if (F.lookOverride) Object.assign(look, F.lookOverride);
-  const fps = F.fps || 30, DUR = F.dur;
+  const fps = +Q.get('fps') || F.fps || 30, DUR = F.dur;
   // optional voice timings written by tools/audio.py (vo.json: [{i, who, start, end}]) so mouths flap on the real takes
   let vo = null; try { const r = await fetch(base + 'build/vo.json'); if (r.ok) vo = await r.json(); } catch (e) {}
   const lines = (F.lines || []).map((l, i) => { const v = vo && vo.find(x => x.i === i);
@@ -57,6 +60,7 @@ async function main() {
   if (set.bg) scene.background = new THREE.Color(set.bg);
   const CL = F.cine ? CINE[F.cine] : null;   // optional OPUSCAR cinematic look (stylize pass from postx.js) on top of the base look
   if (CL && CL.step) look.fps = CL.step;
+  if (PROF.shadowScale !== 1) look.shadow = { ...look.shadow, size: Math.min(8192, Math.round(look.shadow.size * PROF.shadowScale)) };
   const rig = lightRig(scene, look, { ...set.light, ...(CL ? CL.light : {}), ...(F.light || {}) });
   if (CL) {
     renderer.toneMapping = { ACES: THREE.ACESFilmicToneMapping, Neutral: THREE.NeutralToneMapping, none: THREE.NoToneMapping }[CL.tone];
@@ -97,14 +101,17 @@ async function main() {
   // ---- attachments (props carried by characters): remember home transforms
   const attach = (F.attach || []).map(a => { const g = set.props[a.prop].group; return { ...a, g, home: { parent: g.parent, pos: g.position.clone(), rot: g.rotation.clone(), scale: g.scale.clone() } }; });
 
-  const { comp, sp, grade } = makePost(renderer, scene, camera, W, H, look);
+  const HOLD = Q.get('hold') === '1' && !!look.fps && !CL;   // only stepped looks repeat pictures; the CINE stylize path is not held
+  const { comp, sp, grade, setFresh } = makePost(renderer, scene, camera, W, H, look, PROF, HOLD);
+  let lastT = null, held = 0;
   const gu = grade.uniforms, G0 = look.post.grade;
   const PX = CL ? makePostX(renderer, scene, camera, W, H, CL.post) : null;
   if (PX) for (const id of (F.cineKey || [])) chars[id] && chars[id].traverse(o => o.layers.enable(2));
   const titleEl = document.getElementById('title');
 
-  function render(t) {
+  function render(t, dry = false) {   // dry: update the scene state only (V2 fingerprints), draw nothing
     const T = look.fps ? Math.floor(t * look.fps + 1e-6) / look.fps : t, frame = Math.round(t * fps);
+    if (HOLD && !dry) { const fresh = T !== lastT; setFresh(fresh); if (!fresh) held++; lastT = T; }
     set.update && set.update(T, fx);
     if (CL && CL.fog && scene.fog) scene.fog.color.set(CL.fog[0]);
     for (const [id, ch] of Object.entries(chars)) {
@@ -141,7 +148,8 @@ async function main() {
     gu.fade.value = k.fade ? clamp(keys(k.fade, t)) : 0; gu.speed.value = k.speed ? clamp(keys(k.speed, t)) : (shot.speed || 0);
     gu.flash.value = k.flash ? clamp(keys(k.flash, t)) : 0; gu.seed.value = frame % 97;
     gu.letterbox.value = k.letterbox ? keys(k.letterbox, t) : G0.letterbox; gu.warm.value = k.warm ? keys(k.warm, t) : G0.warm;
-    if (PX) { PX.st.focus = sp.focus; PX.st.aper = sp.aper * .25; PX.st.maxCoc = look.post.dof.max; PX.grade.fade.value = 1 - gu.fade.value; PX.render(T); }
+    if (dry) {}
+    else if (PX) { PX.st.focus = sp.focus; PX.st.aper = sp.aper * .25; PX.st.maxCoc = look.post.dof.max; PX.grade.fade.value = 1 - gu.fade.value; PX.render(T); }
     else comp.render();
     // title cards (DOM overlay, captured by the screenshot)
     const tc = (F.titles || []).find(x => t >= x.t0 && t < x.t1);
@@ -150,9 +158,58 @@ async function main() {
     else titleEl.style.opacity = 0;
   }
 
+  // V2 QA: projected head boxes (x0,y0,x1,y1 in 0..1 of the frame, y down) of the visible characters for the current camera
+  const _box = new THREE.Box3(), _bb = new THREE.Box3(), _v = new THREE.Vector3();
+  // the head as a viewer sees it: solid visible meshes under the head joint, without the antenna/halo/lamp subtree and
+  // without transparent glow shells (they made pip's box twice as tall as its head)
+  const headBox = h => { _box.makeEmpty();
+    h.traverse(o => { if (!o.isMesh || !o.visible || (o.material && o.material.transparent)) return;
+      for (let p = o; p && p !== h; p = p.parent) if (p.name === 'antenna' || !p.visible) return;
+      if (!o.geometry.boundingBox) o.geometry.computeBoundingBox(); _bb.copy(o.geometry.boundingBox).applyMatrix4(o.matrixWorld); _box.union(_bb); });
+    return _box; };
+  function heads() {
+    const out = {}; camera.updateMatrixWorld();
+    for (const [id, ch] of Object.entries(chars)) {
+      const h = ch.userData.J && ch.userData.J.head; if (!ch.visible || !h) continue;
+      ch.updateMatrixWorld(true); headBox(h); if (_box.isEmpty()) continue;
+      let x0 = 1e9, y0 = 1e9, x1 = -1e9, y1 = -1e9, behind = false;
+      for (let i = 0; i < 8; i++) { _v.set(i & 1 ? _box.max.x : _box.min.x, i & 2 ? _box.max.y : _box.min.y, i & 4 ? _box.max.z : _box.min.z).project(camera);
+        if (_v.z > 1) behind = true; const x = (_v.x + 1) / 2, y = (1 - _v.y) / 2; x0 = Math.min(x0, x); x1 = Math.max(x1, x); y0 = Math.min(y0, y); y1 = Math.max(y1, y); }
+      if (!behind) out[id] = [x0, y0, x1, y1].map(v => +v.toFixed(4));
+    }
+    return out;
+  }
+
+  // V2 change detection: a 32-bit FNV-1a hash of everything a frame's picture depends on after render(t, true): every visible
+  // object's world matrix, light and material parameters (incl. numeric shader uniforms), morph weights, camera projection,
+  // lens focus, grade uniforms, fog/background and the title overlay. Same hash for every frame of a chunk + same static key
+  // (engine, look, set, cast, profile) => the chunk's pictures are unchanged and its cached parts are reused.
+  const _f = new Float32Array(1), _u = new Uint32Array(_f.buffer);
+  function stateSig() {
+    let h = 2166136261 >>> 0; const mix = x => { _f[0] = +x || 0; h = Math.imul(h ^ _u[0], 16777619) >>> 0; };
+    const arr = a => { for (let i = 0; i < a.length; i++) mix(a[i]); };
+    const val = v => { if (v == null) return; if (typeof v === 'number' || typeof v === 'boolean') mix(v); else if (v.isTexture) return;
+      else if (v.isColor) { mix(v.r); mix(v.g); mix(v.b); } else if (v.elements) arr(v.elements); else if (v.isVector2 || v.isVector3 || v.isVector4) arr(v.toArray());
+      else if (Array.isArray(v)) v.forEach(val); };
+    const seen = new Set();
+    scene.updateMatrixWorld(true);
+    scene.traverse(o => { mix(o.visible ? 1 : 0); if (!o.visible) return; arr(o.matrixWorld.elements);
+      if (o.isLight) { mix(o.intensity); val(o.color); }
+      if (o.morphTargetInfluences) arr(o.morphTargetInfluences);
+      const ms = o.material ? (Array.isArray(o.material) ? o.material : [o.material]) : [];
+      for (const m of ms) { if (seen.has(m)) continue; seen.add(m); mix(m.opacity); mix(m.visible ? 1 : 0); val(m.color); val(m.emissive); mix(m.emissiveIntensity ?? 0);
+        if (m.uniforms) for (const k of Object.keys(m.uniforms).sort()) val(m.uniforms[k].value); } });
+    arr(camera.projectionMatrix.elements); arr(camera.matrixWorld.elements); mix(sp.focus); mix(sp.aper);
+    for (const k of Object.keys(gu).sort()) val(gu[k].value);
+    if (scene.fog) val(scene.fog.color); if (scene.background && scene.background.isColor) val(scene.background);
+    const tx = titleEl.style.opacity + '|' + (+titleEl.style.opacity > 0 ? titleEl.innerHTML : ''); for (let i = 0; i < tx.length; i++) mix(tx.charCodeAt(i));
+    return h;
+  }
+
   // warm-up: compile every material once so frame 0 doesn't carry shader compile time
   render(0); renderer.compile(scene, camera);
-  Object.assign(window, { _post: { comp, sp, grade }, _chars: chars, _cam: camera, render, DUR, FPS: fps, EV, TEXTS: lines.map(l => ({ i: l.i, who: l.who, t: l.start, end: l.end, text: l.text, voice: l.voice })), FILMDATA: F, READY: true });
+  if (HOLD) { lastT = null; held = 0; }   // the warm-up frame must not count as a stored step
+  Object.assign(window, { _post: { comp, sp, grade }, _chars: chars, _cam: camera, render, heads, stateSig, PROFILE: PROF.id, HOLDING: HOLD, heldFrames: () => held, DUR, FPS: fps, EV, TEXTS: lines.map(l => ({ i: l.i, who: l.who, t: l.start, end: l.end, text: l.text, voice: l.voice })), FILMDATA: F, READY: true });
   if (!navigator.webdriver && !Q.has('static')) { // interactive preview: play in real time
     const t0 = performance.now(); const loop = () => { const t = ((performance.now() - t0) / 1000) % DUR; render(+(Q.get('t') ?? t)); if (!Q.has('t')) requestAnimationFrame(loop); }; loop();
   }
