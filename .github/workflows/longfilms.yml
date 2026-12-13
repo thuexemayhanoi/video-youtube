@@ -4,6 +4,9 @@ name: Long films 16:9 (parallel, sealed bundle)
 # the owner's session prepared (scripts + 2D engine + voice director). Same pipeline, encoder settings and QA as the owner's
 # machine (build_long.py): VieNeu-TTS v3 Turbo voices, Lemo Canvas2D render, two-pass loudnorm -14 LUFS, film_qa. No paid API.
 # Trigger: push longfilms-queue/<batch>.json = {"ids": [...], "bundle": "<batch>.bundle.enc"} to branch lf-queue.
+# One encode (2026-12-13): Lemo gets toon/pipeline/patches/lemo-x264-args.patch, and build_long.py from bundle lf-02 (or later)
+# passes the delivery x264 settings to it and only muxes the sound at mix (LF_ONE_ENCODE=0 = old path). lf-01 still works:
+# its build_long.py does not set the variable, so the patched Lemo behaves exactly as before.
 #
 # Security (public repository), same model as films.yml:
 #   * push to lf-queue only, this repository only; no pull_request / workflow_run triggers, so forks never get TOON_RUN_KEY.
@@ -89,6 +92,12 @@ jobs:
           fi
           cd "$LEMO" && { [ -d node_modules ] || npm ci --omit=dev; }
           node node_modules/playwright-core/cli.js install --with-deps chromium >/dev/null
+      - name: Lemo x264 patch (LEMO_X264_ARGS, so the render is the delivery encode; unset = unchanged)
+        run: |
+          set -eu; P="$GITHUB_WORKSPACE/toon/pipeline/patches/lemo-x264-args.patch"
+          if git -C "$LEMO" apply --check "$P" 2>/dev/null; then git -C "$LEMO" apply "$P"; echo "x264 patch applied"
+          elif git -C "$LEMO" apply -R --check "$P" 2>/dev/null; then echo "x264 patch already applied"
+          else echo "::error::lemo-x264-args.patch does not apply to Lemo $LEMO_REF"; exit 1; fi
       - name: FFmpeg 6.1.1 (Ubuntu build, as on the owner's machine)
         run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg unzip >/dev/null
