@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 // Cine3D V2 chunk renderer: renders frames [f0, f1) of a film into checkpointed parts that join without re-encoding.
-//   node tools/render_v2.mjs <film.json> --f0 0 --f1 900 --dir build/chunks/c00 [--profile BALANCED] [--fps 24] [--part 150]
+//   node tools/render_v2.mjs <film.json> --f0 0 --f1 900 --dir build/chunks/c00 [--profile FAST] [--fps 24] [--part 150]
 //        [--w 1920 --h 1080] [--hold 1] [--heads 15] [--preset medium]
 //   node tools/render_v2.mjs <film.json> --probe 12 [--profile …]     cost probe: times a few frames per shot → <dir>/probe.json
 //   node tools/render_v2.mjs <film.json> --stills 2,10 [--profile …]  stills for framing review
@@ -19,7 +19,7 @@ process.env.PLAYWRIGHT_BROWSERS_PATH ||= '/opt/pw-browsers';
 const argv = process.argv.slice(2), film = argv.find(a => !a.startsWith('--') && a.endsWith('.json'));
 const opt = (k, d) => { const i = argv.indexOf('--' + k); return i >= 0 ? argv[i + 1] : d; };
 if (!film) { console.error('usage: render_v2.mjs <film.json> --f0 A --f1 B --dir DIR [--profile P] [--fps N] [--part N] | --probe N | --stills t,t'); process.exit(2); }
-const W = +opt('w', 1920), H = +opt('h', 1080), PROFILE = String(opt('profile', 'BALANCED')).toUpperCase(), FPSO = opt('fps', '');
+const W = +opt('w', 1920), H = +opt('h', 1080), PROFILE = String(opt('profile', 'FAST')).toUpperCase(), FPSO = opt('fps', '');
 const PART = Math.max(1, +opt('part', 150)), HOLD = opt('hold', '1') === '1', HEADS = +opt('heads', 15), RETRIES = +opt('retries', 2);
 const { PROFILES } = await import(pathToFileURL(path.join(ROOT, 'engine/profiles.js')).href);
 const P = PROFILES[PROFILE]; if (!P) { console.error(`unknown profile ${PROFILE} (${Object.keys(PROFILES).join(', ')})`); process.exit(2); }

@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 // Cine3D V2 planner: splits a film into render chunks at shot boundaries and packs them onto N runners.
-//   node tools/plan_v2.mjs <film.json> [--runners 4] [--profile BALANCED] [--fps 24] [--part 150] [--probe probe.json]
+//   node tools/plan_v2.mjs <film.json> [--runners 8] [--profile FAST] [--fps 24] [--part 150] [--probe probe.json]
 //        [--per-runner 6] [--runner-factor 1.6] [--procs 1] [--out plan.json] [--target-min 60] [--calibration 1.15] [--slow-factor 1.33] [--speed 1]
 // Cost model (seconds per output frame on one free GitHub runner, 4 vCPU, SwiftShader):
 //   base[look] (measured, run 48596601433, HIGH 30 fps) × profile factor[look] (Actions bench, docs/V2.md) × calibration
@@ -38,9 +38,9 @@ if (argv.includes('--rebin')) {
 const film = argv.find(a => a.endsWith('.json') && !a.startsWith('--') && argv[argv.indexOf(a) - 1] !== '--probe' && argv[argv.indexOf(a) - 1] !== '--out');
 if (!film) { console.error('usage: plan_v2.mjs <film.json> [--runners N] [--profile P] [--fps N] [--part N] [--probe probe.json] [--out plan.json]'); process.exit(2); }
 const F = JSON.parse(fs.readFileSync(film, 'utf8'));
-const PROFILE = String(opt('profile', 'BALANCED')).toUpperCase(), fps = +opt('fps', F.fps || 30), PART = +opt('part', 150);
+const PROFILE = String(opt('profile', 'FAST')).toUpperCase(), fps = +opt('fps', F.fps || 30), PART = +opt('part', 150);
 const PROCS = Math.max(1, Math.min(4, +opt('procs', 1)));
-const RUNNERS = Math.max(1, Math.min(20, +opt('runners', 4))), PER = Math.max(1, +opt('per-runner', Math.max(6, 3 * PROCS))), RF = +opt('runner-factor', 1.6);
+const RUNNERS = Math.max(1, Math.min(20, +opt('runners', 8))), PER = Math.max(1, +opt('per-runner', Math.max(6, 3 * PROCS))), RF = +opt('runner-factor', 1.6);
 const LOOKS = { stylized: 1.67, lowpoly: 3.02, celshaded: 2.11, claymation: 1.81, photoreal: 4.34 };   // s/frame, v1 HIGH on Actions
 const PROF = {                     // V2 profile / V2 HIGH, measured on Actions (bench run 49059385541, docs/bench_v2_actions)
   FAST: { stylized: .75, lowpoly: .8, celshaded: .78, claymation: .81, photoreal: .61 },

@@ -6,7 +6,7 @@ name: Cine3D V2 (distributed per-scene render + benchmark)
 #   queue = { "film":  { "generate": {"look": "stylized", "min": 10, "seed": 7} }      (original procedural bench film)
 #                    | { "path": "bench/<x>.json" }                                      (public bench scene)
 #                    | { "keyring": "<x>.keyring.enc", "id": "<film id>" },              (private: opened with TOON_RUN_KEY)
-#             "profile": "BALANCED", "fps": 24, "runners": 4, "part": 150, "procs": 1,
+#             "profile": "FAST", "fps": 24, "runners": 8, "part": 150, "procs": 1,
 #             "bench": { "looks": ["stylized", …], "seconds": 10 } }                    (either or both sections)
 # Checkpoints: every finished chunk is stored, content-addressed, as an asset of the prerelease cine3d-v2-cache
 # (<key>.tar, or <key>.tar.enc AES-256 with TOON_RUN_KEY for private films). The key hashes the engine, the encoder
@@ -82,7 +82,7 @@ jobs:
           if [ "${{ steps.q.outputs.film }}" = 1 ]; then
             if [ "${{ steps.q.outputs.private }}" = 1 ]; then printf '%s' "$TOON_RUN_KEY" > "$RUNNER_TEMP/run.key"; export RUN_KEY_FILE="$RUNNER_TEMP/run.key"; fi
             film=$(bash tools/ci_v2.sh film "$Q")
-            prof=$(jq -r '.profile // "BALANCED"' "$Q"); fps=$(jq -r '.fps // 24' "$Q"); run=$(jq -r '.runners // 4' "$Q"); part=$(jq -r '.part // 150' "$Q"); procs=$(jq -r '.procs // 1' "$Q")
+            prof=$(jq -r '.profile // "FAST"' "$Q"); fps=$(jq -r '.fps // 24' "$Q"); run=$(jq -r '.runners // 8' "$Q"); part=$(jq -r '.part // 150' "$Q"); procs=$(jq -r '.procs // 1' "$Q")
             node tools/plan_v2.mjs "$film" --profile "$prof" --fps "$fps" --runners "$run" --part "$part" --procs "$procs" --out plan.json
             node tools/render_v2.mjs "$film" --fps "$fps" --profile "$prof" --fingerprint plan.json > /dev/null
             gh release view "$CACHE_TAG" --json assets --jq '.assets[].name' > names.txt || : > names.txt
@@ -104,7 +104,7 @@ jobs:
     timeout-minutes: 170
     strategy:
       fail-fast: false
-      max-parallel: 4
+      max-parallel: 8   # plan, then <= 8 render jobs, then assemble + <= 4 bench jobs: never more than 8 jobs at once
       matrix: ${{ fromJSON(needs.plan.outputs.matrix) }}
     env:
       GH_TOKEN: ${{ github.token }}
@@ -140,7 +140,7 @@ jobs:
     timeout-minutes: 170
     strategy:
       fail-fast: false
-      max-parallel: 4   # never alongside render (needs it), so the run stays at <= 4 jobs
+      max-parallel: 4   # never alongside render (needs it); with assemble <= 5 jobs
       matrix: ${{ fromJSON(needs.plan.outputs.bench) }}
     env:
       GH_TOKEN: ${{ github.token }}
