@@ -2,7 +2,7 @@
 
 usage: python -m toon.pipeline.write_screenplay <ID> [<ID> ...]          write new screenplays (run from the repo root)
        python -m toon.pipeline.write_screenplay --fit <ID> <seconds>     lengthen/shorten an existing screenplay to ~12.5 min
-env:   ANTHROPIC_API_KEY or Workload Identity Federation (see ytstudio/writer.py), TOON_MODEL (default claude-sonnet-5-5),
+env:   ANTHROPIC_API_KEY or Workload Identity Federation (see ytstudio/writer.py), TOON_MODEL (default claude-opus-5-5, effort high),
        TOON_EPISODES (screenplay root, default toon/episodes; CI points it outside the public repo tree)
 Writes <root>/<ID>/screenplay.json and <root>/<ID>/writer.json (model, token usage per call, validation report).
 Skips IDs that already have a screenplay. One call per episode; at most one repair call when validation fails.
@@ -127,7 +127,7 @@ def extract_json(text):
 
 def call(client, model, system, messages):
     with client.messages.stream(model=model, max_tokens=48000, system=system, messages=messages,
-                                thinking={"type": "adaptive"}, output_config={"effort": "medium"}) as st:
+                                thinking={"type": "adaptive"}, output_config={"effort": "high"}) as st:
         msg = st.get_final_message()
     if msg.stop_reason == "refusal": raise RuntimeError("model refused")
     text = "".join(b.text for b in msg.content if b.type == "text")
@@ -214,7 +214,7 @@ def client_and_model():
     import anthropic
     from ytstudio.writer import prepare_credentials
     prepare_credentials()
-    return anthropic.Anthropic(), os.environ.get("TOON_MODEL") or "claude-sonnet-5-5"
+    return anthropic.Anthropic(), os.environ.get("TOON_MODEL") or "claude-opus-5-5"
 
 
 def guarded(fn, eid, *a):
