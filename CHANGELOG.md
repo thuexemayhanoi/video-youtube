@@ -1,6 +1,21 @@
 # Changelog
 
-## 2026-12-12 — V2 upgrade (branch `v2-upgrade`, not merged)
+## 2026-12-13 — V2 after the first Actions runs (branch `v2-upgrade`)
+
+- Bench job fix (`cine3d-v2.yml`): `git archive … cine3d` ran inside `cine3d/`, matched nothing and failed every bench job
+  in 0 s; it now archives from the repository root and checks that the v1 renderer is there. Re-run 49059385541: 5/5 PASS.
+- `tools/audio.py`: music cues shorter than the film are cut where the music ends and joined with a 1.5 s equal-power
+  crossfade (`loop_bed`) instead of tiled with their trailing silence (10-minute beds: 10 gaps ≥ 1 s → 0). Clips shorter
+  than one cue are unchanged.
+- `tools/make_longbench.mjs`: cameras whose line of sight passes the lantern post swing around the subject (28 of 117
+  orbit shots occluded → 0; timing and blocking unchanged).
+- `tools/plan_v2.mjs`: cost model from the Actions measurements — a second process on a 4-vCPU runner counts as 1×
+  (`--speed` to override), per-look profile factors from bench run 49059385541, 6 chunks per runner by default.
+- Workflow: bench max-parallel 4 (never alongside render), runner CPU printed per bench job; assemble runs `film_qa` and
+  `visual_qa` in parallel.
+- Measured on Actions (`cine3d/docs/V2.md` § Measured on GitHub Actions, raw lines `cine3d/docs/bench_v2_actions/`).
+
+## 2026-12-12 — V2 upgrade (branch `v2-upgrade`; in main since 2026-12-13, fast-forward to `c3cf911` after owner approval)
 
 Cine3D (full 3D):
 - Distributed per-scene render on free runners: `cine3d/tools/plan_v2.mjs` (chunks at shot cuts, cost model, longest-first

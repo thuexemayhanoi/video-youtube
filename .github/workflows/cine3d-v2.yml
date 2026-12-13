@@ -6,7 +6,7 @@ name: Cine3D V2 (distributed per-scene render + benchmark)
 #   queue = { "film":  { "generate": {"look": "stylized", "min": 10, "seed": 7} }      (original procedural bench film)
 #                    | { "path": "bench/<x>.json" }                                      (public bench scene)
 #                    | { "keyring": "<x>.keyring.enc", "id": "<film id>" },              (private: opened with TOON_RUN_KEY)
-#             "profile": "BALANCED", "fps": 24, "runners": 4, "part": 150, "procs": 2,
+#             "profile": "BALANCED", "fps": 24, "runners": 4, "part": 150, "procs": 1,
 #             "bench": { "looks": ["stylized", …], "seconds": 10 } }                    (either or both sections)
 # Checkpoints: every finished chunk is stored, content-addressed, as an asset of the prerelease cine3d-v2-cache
 # (<key>.tar, or <key>.tar.enc AES-256 with TOON_RUN_KEY for private films). The key hashes the engine, the encoder

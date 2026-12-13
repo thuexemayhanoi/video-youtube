@@ -41,9 +41,9 @@ const PROFILE = String(opt('profile', 'BALANCED')).toUpperCase(), fps = +opt('fp
 const PROCS = Math.max(1, Math.min(4, +opt('procs', 1)));
 const RUNNERS = Math.max(1, Math.min(20, +opt('runners', 4))), PER = Math.max(1, +opt('per-runner', Math.max(6, 3 * PROCS))), RF = +opt('runner-factor', 1.6);
 const LOOKS = { stylized: 1.67, lowpoly: 3.02, celshaded: 2.11, claymation: 1.81, photoreal: 4.34 };   // s/frame, v1 HIGH on Actions
-const PROF = {                     // V2 profile / HIGH: stylized, lowpoly, celshaded measured on Actions (49059385541), rest local
-  FAST: { stylized: .75, lowpoly: .8, celshaded: .78, claymation: .89, photoreal: .47 },
-  BALANCED: { stylized: .97, lowpoly: .96, celshaded: 1, claymation: .97, photoreal: .64 },
+const PROF = {                     // V2 profile / V2 HIGH, measured on Actions (bench run 49059385541, docs/bench_v2_actions)
+  FAST: { stylized: .75, lowpoly: .8, celshaded: .78, claymation: .81, photoreal: .61 },
+  BALANCED: { stylized: .97, lowpoly: .96, celshaded: 1, claymation: .96, photoreal: .75 },
   HIGH: {}, CINEMATIC: { stylized: 1.25, lowpoly: 1.2, celshaded: 1.2, claymation: 1.25, photoreal: 1.2 } };
 const lookId = F.look in LOOKS ? F.look : 'stylized', stepFps = { claymation: 12 }[F.look] || (F.lookOverride && F.lookOverride.fps) || 0;
 const capture = .12;   // share of a frame that is not scene rendering (grade, read-back, JPEG): paid on held frames too

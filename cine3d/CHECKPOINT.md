@@ -1,6 +1,6 @@
 # Cine3D checkpoint
 
-Updated 2026-12-12 UTC (V2 rows at the end of the table; branch `v2-upgrade`, not merged).
+Updated 2026-12-13 UTC (V2 rows at the end of the table; work on branch `v2-upgrade`; main fast-forwarded to it at `c3cf911` on 2026-12-13 after owner approval).
 
 | Item | Status | Evidence |
 |---|---|---|
@@ -15,10 +15,13 @@ Updated 2026-12-12 UTC (V2 rows at the end of the table; branch `v2-upgrade`, no
 | Report | DONE: speeds, quality, CPU/RAM, 0 đ, 10–15 min feasibility (scene-parallel Actions) | `docs/REPORT.md` |
 | Director pass | DONE: claymation 36 s framing repaired; photoreal 31.7 s head crop noted (fix: wider fov), not re-rendered | `studio/tools/director_lint.py` |
 | V2 profiles + hold pass | DONE (branch `v2-upgrade`): FAST/BALANCED/HIGH/CINEMATIC; HIGH = v1 picture (claymation stills byte-identical); BALANCED −2…−33 % wall, claymation −54 % | `docs/V2.md` § Measured |
-| V2 2 processes per machine | DONE: −41…−68 % wall vs v1 (lowpoly, celshaded, claymation, photoreal; stylized not measured) | `tools/bench_v2.sh` |
+| V2 2 processes per machine | DONE: locally −41…−68 % wall vs v1; on Actions runners only 0–7 % (one process already keeps 3.6 of 4 vCPUs busy), so the planner counts it as 1× | `tools/bench_v2.sh`, `docs/V2.md` § Measured on GitHub Actions |
 | V2 distributed render | DONE locally: plan → chunk cache → stream-copy join → mix → film_qa + visual_qa PASS (12 s e2e) | `tools/plan_v2.mjs`, `render_v2.mjs`, `assemble_v2.mjs` |
-| V2 on Actions (10-min original film + 5-look bench) | QUEUED: `v2-queue/run.json` on `v2-upgrade`, waits for free runner slots | `.github/workflows/cine3d-v2.yml`, run list of branch `v2-upgrade` |
-| V2 merge into main | WAITING for owner (CHỜ DUYỆT) | `CHANGELOG.md` |
+| V2 5-look old/new bench on Actions | DONE: run 49059385541, 5/5 jobs (first run 49023708265 failed in 0 s: `git archive` pathspec, fixed); BALANCED −1…−52 %, FAST −18…−60 %, BALANCED 24 fps −20…−54 % vs v1 on the same runner; visual_qa PASS | `docs/bench_v2_actions/*.jsonl`, `docs/V2.md` |
+| V2 10-min original film on Actions, BALANCED 24 fps | DONE: run 49023708265, 14,400 frames, 21 chunks, 4 runners; render jobs 81–127 min (staggered starts), first render → film 191.6 min, ≈ 139 min if all 4 start together. Target 30–90 min **not met**. film_qa WARN (music silence, fixed in `audio.py`), visual_qa PASS | release `cine3d-v2-49023708265` (sealed), `docs/V2.md` |
+| V2 10-min film on Actions, FAST 24 fps | RUN2_ROW | release `cine3d-v2-49062446118` (sealed) |
+| V2 fixes from the Actions runs | DONE: bench archive path, music loop crossfade, lantern-post occlusion in `make_longbench.mjs`, planner cost model from Actions, QA in parallel | `CHANGELOG.md` 2026-12-13 |
+| V2 merge into main | DONE 2026-12-13: owner approved, main fast-forwarded to `c3cf911` (v2-upgrade head); later commits on `v2-upgrade` reach main the same way | `git log main` |
 
 ## Not done, and why
 
