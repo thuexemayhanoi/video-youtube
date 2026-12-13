@@ -210,9 +210,10 @@ jobs:
           mkdir -p "$(dirname "$film")/build"; cp "$out" "$(dirname "$film")/build/$id.mp4"; cp "$RUNNER_TEMP/out/events.json" "$(dirname "$film")/build/events.json"
           python3 tools/audio.py mix "$film" > "$RUNNER_TEMP/out/audio.json" || echo "::warning::audio mix failed"
           fin="$(dirname "$film")/build/${id}_final.mp4"; [ -f "$fin" ] && cp "$fin" "$RUNNER_TEMP/out/" || fin="$out"
-          fq=0; python3 ../studio/qa/film_qa.py "$fin" --out "$RUNNER_TEMP/out" > "$RUNNER_TEMP/out/film_qa.txt" || fq=$?
-          heads=$(for d in $dirs; do echo "$d/heads.jsonl"; done)
+          heads=$(for d in $dirs; do echo "$d/heads.jsonl"; done)   # the two QA passes run side by side (each decodes the film once)
+          ( rc=0; python3 ../studio/qa/film_qa.py "$fin" --out "$RUNNER_TEMP/out" > "$RUNNER_TEMP/out/film_qa.txt" || rc=$?; echo "$rc" > "$RUNNER_TEMP/fq.rc" ) &
           python3 ../studio/qa/visual_qa.py "$fin" --plan plan.json --heads $heads --json "$RUNNER_TEMP/out/visual_qa.json" > /dev/null || true
+          wait; fq=$(cat "$RUNNER_TEMP/fq.rc" 2>/dev/null || echo 1)
           started=$(gh api "repos/${{ github.repository }}/actions/runs/${{ github.run_id }}" --jq .run_started_at)
           total=$(( $(date +%s) - $(date -d "$started" +%s) ))   # includes time spent waiting for free runners
           first=$(gh api "repos/${{ github.repository }}/actions/runs/${{ github.run_id }}/jobs?per_page=100" \

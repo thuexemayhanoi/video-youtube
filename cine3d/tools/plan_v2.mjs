@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 // Cine3D V2 planner: splits a film into render chunks at shot boundaries and packs them onto N runners.
 //   node tools/plan_v2.mjs <film.json> [--runners 4] [--profile BALANCED] [--fps 24] [--part 150] [--probe probe.json]
-//        [--per-runner 3 x procs] [--runner-factor 1.6] [--procs 1] [--out plan.json] [--target-min 60] [--calibration 1.45]
+//        [--per-runner 6] [--runner-factor 1.6] [--procs 1] [--out plan.json] [--target-min 60] [--calibration 1] [--speed 1]
 // Cost model (seconds per output frame on one free GitHub runner, 4 vCPU, SwiftShader):
 //   base[look] (measured, run 48596601433, HIGH 30 fps) × profile factor[look] (measured locally, docs/V2.md)
 //   × hold factor for stepped looks (only fresh steps render: claymation 12 steps/s → 1/2 of frames at 24 fps, 2/5 at 30 fps)
@@ -9,14 +9,16 @@
 // Chunks: consecutive shots are merged up to ~total/(runners × per-runner) frames; a longer shot is cut into equal pieces
 // (frames are deterministic, so a cut inside a shot is seamless). Bins: longest-processing-time first onto the least loaded
 // runner, which keeps the slowest runner within 4/3 of the optimum. --target-min suggests the runner count for a deadline.
-// --procs: render processes per runner (each its own Chromium + SwiftShader GPU process, ~1.3 GB RAM each). One page uses
-// ~1.25 of 4 cores, so more processes fill the machine (see SPEED; docs/V2.md).
+// --procs: render processes per runner (each its own Chromium + SwiftShader GPU process, ~1.5 GB RAM each). Useful only where
+// one process leaves cores idle (see SPEED; docs/V2.md); on free GitHub runners keep 1.
 import fs from 'node:fs'; import path from 'node:path'; import crypto from 'node:crypto';
 
 const argv = process.argv.slice(2), opt = (k, d) => { const i = argv.indexOf('--' + k); return i >= 0 ? argv[i + 1] : d; };
-// wall-time speed-up of N render processes on one 4-vCPU machine: measured locally (stylized BALANCED 24 fps, 96 frames) 1.65x,
-// 2.13x, 2.53x for 2, 3, 4 processes; counted 10 % lower (2 -> 1.5, as calibrated on Actions), more than 4 counted as 4
-const SPEED = n => [1, 1, 1.5, 1.95, 2.3][Math.min(4, Math.max(1, n))];
+// Wall-time speed-up of N render processes on one machine. On a free GitHub runner one Chromium/SwiftShader process already
+// keeps 3.6 of 4 vCPUs busy, and 2 processes gave 0.99-1.07x (bench run 49059385541, three looks), so it counts as 1 there.
+// On the local 4-vCPU box one process used ~1.25 cores and 2 / 3 / 4 processes gave 1.65x / 2.13x / 2.53x: pass
+// --speed 1.65 (or the matching value) when planning for such a machine.
+const SPEED = n => (n >= 2 ? +opt('speed', 1) : 1);
 // --rebin plan.json --cached names.txt: after fingerprinting, drop chunks whose key is already stored (asset <key>.tar[.enc])
 // and pack only the rest onto the runners again (LPT). Used by the workflow between fingerprint and render.
 if (argv.includes('--rebin')) {
@@ -37,19 +39,19 @@ if (!film) { console.error('usage: plan_v2.mjs <film.json> [--runners N] [--prof
 const F = JSON.parse(fs.readFileSync(film, 'utf8'));
 const PROFILE = String(opt('profile', 'BALANCED')).toUpperCase(), fps = +opt('fps', F.fps || 30), PART = +opt('part', 150);
 const PROCS = Math.max(1, Math.min(4, +opt('procs', 1)));
-const RUNNERS = Math.max(1, Math.min(20, +opt('runners', 4))), PER = Math.max(1, +opt('per-runner', 3 * PROCS)), RF = +opt('runner-factor', 1.6);
+const RUNNERS = Math.max(1, Math.min(20, +opt('runners', 4))), PER = Math.max(1, +opt('per-runner', Math.max(6, 3 * PROCS))), RF = +opt('runner-factor', 1.6);
 const LOOKS = { stylized: 1.67, lowpoly: 3.02, celshaded: 2.11, claymation: 1.81, photoreal: 4.34 };   // s/frame, v1 HIGH on Actions
-const PROF = {                                                                                             // V2 profile / HIGH (local)
-  FAST: { stylized: .92, lowpoly: .9, celshaded: .79, claymation: .89, photoreal: .47 },
-  BALANCED: { stylized: .97, lowpoly: .97, celshaded: .97, claymation: .97, photoreal: .64 },
+const PROF = {                     // V2 profile / HIGH: stylized, lowpoly, celshaded measured on Actions (49059385541), rest local
+  FAST: { stylized: .75, lowpoly: .8, celshaded: .78, claymation: .89, photoreal: .47 },
+  BALANCED: { stylized: .97, lowpoly: .96, celshaded: 1, claymation: .97, photoreal: .64 },
   HIGH: {}, CINEMATIC: { stylized: 1.25, lowpoly: 1.2, celshaded: 1.2, claymation: 1.25, photoreal: 1.2 } };
 const lookId = F.look in LOOKS ? F.look : 'stylized', stepFps = { claymation: 12 }[F.look] || (F.lookOverride && F.lookOverride.fps) || 0;
 const capture = .12;   // share of a frame that is not scene rendering (grade, read-back, JPEG): paid on held frames too
 const holdF = stepFps && stepFps < fps ? capture + (1 - capture) * stepFps / fps : 1;
-// Calibration from the first real distributed run (49023708265: 10-min stylized film, BALANCED 24 fps, 4 runners x 2 processes):
-// bins took 1.18-1.84x (mean 1.43x) the uncalibrated estimate -- longer films show more of the set per frame than the bench
-// scene, and runner CPUs differ (AMD EPYC 9V45 fastest, Intel Xeon 6975P-C +10 %, Intel Xeon Platinum 8573C +55 %).
-const CAL = +opt('calibration', 1.45);
+// Check against the first distributed run (49023708265: 10-min stylized film, BALANCED 24 fps, 4 runners): estimate 103 min
+// per runner, bins took 81-127 min (mean 98.5): runner CPUs differ (AMD EPYC 9V45 fastest, Intel Xeon 6975P-C +10 %, Intel
+// Xeon Platinum 8573C +55 %). --calibration scales the model if later runs drift.
+const CAL = +opt('calibration', 1);
 const perFrame = LOOKS[lookId] * (PROF[PROFILE]?.[lookId] ?? 1) * holdF * CAL;
 const probe = opt('probe') ? JSON.parse(fs.readFileSync(opt('probe'), 'utf8')) : null;
 
