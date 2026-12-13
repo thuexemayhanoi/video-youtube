@@ -100,6 +100,26 @@ def lib(name, d):
 
 
 # ---------------------------------------------------------------- helpers
+def loop_bed(m, n, xf_s=1.5):
+    """Repeat a music cue to n samples. The cues end with a fade and 2-9 s of silence (generator tail), which plain tiling
+    turned into a gap every minute of a long film: cut where the music last plays within 12 dB of its median level
+    (250 ms blocks) and join the repeats with an equal-power crossfade."""
+    w = SR // 4; nb = len(m) // w
+    if nb >= 8:
+        e = 10 * np.log10((m[:nb * w].mean(1) ** 2).reshape(nb, w).mean(1) + 1e-12)   # m is (samples, 2)
+        loud = np.nonzero(e > np.median(e) - 12)[0]
+        if len(loud): m = m[:max((int(loud[-1]) + 1) * w, SR)]
+    xf = int(xf_s * SR)
+    if len(m) < 4 * xf: return np.tile(m, (int(np.ceil(n / len(m))), 1))[:n]
+    k = np.linspace(0, np.pi / 2, xf, dtype=np.float32)[:, None]; fin, fout = np.sin(k), np.cos(k)
+    out = np.zeros((n + len(m), 2), np.float32); pos, step = 0, len(m) - xf
+    while pos < n:
+        s = m.copy()
+        if pos: s[:xf] *= fin
+        s[-xf:] *= fout
+        out[pos:pos + len(s)] += s; pos += step
+    return out[:n]
+
 def load(p):
     a, sr = sf.read(p, dtype='float32', always_2d=True)
     if sr != SR: a = resample_poly(a, SR, sr, axis=0).astype(np.float32)
@@ -140,6 +160,7 @@ def cmd_mix(fp):
     mp = os.path.join(HERE, 'music', 'cine3d', f"{M.get('cue', F['look'])}.ogg")
     if os.path.exists(mp):
         m = load(mp); m = m if m.shape[1] == 2 else np.repeat(m, 2, 1)
+        if len(m) < N: m = loop_bed(m, N)   # longer film than the cue: loop it without its silent tail
         reps = int(np.ceil(N / len(m))); m = np.tile(m, (reps, 1))[:N]; t = np.arange(N) / SR
         m *= np.minimum(1, np.minimum(t / 1.5, (D - t) / 2.5)).clip(0, 1)[:, None]
         g = 10 ** (M.get('gain', -18) / 20); duck = np.ones(N, np.float32); dk = 10 ** (-M.get('duck', 8) / 20)

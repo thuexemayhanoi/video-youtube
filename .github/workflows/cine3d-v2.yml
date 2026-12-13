@@ -140,7 +140,7 @@ jobs:
     timeout-minutes: 170
     strategy:
       fail-fast: false
-      max-parallel: 3
+      max-parallel: 4   # never alongside render (needs it), so the run stays at <= 4 jobs
       matrix: ${{ fromJSON(needs.plan.outputs.bench) }}
     env:
       GH_TOKEN: ${{ github.token }}
@@ -156,7 +156,10 @@ jobs:
         run: |
           Q="$GITHUB_WORKSPACE/${{ needs.plan.outputs.queue }}"; sec=$(jq -r '.bench.seconds // 10' "$Q")
           [[ "${{ matrix.look }}" =~ ^[a-z]+$ && "$sec" =~ ^[0-9]+$ ]]
-          mkdir -p "$RUNNER_TEMP/v1"; git archive "$(git rev-parse origin/main)" cine3d | tar -x -C "$RUNNER_TEMP/v1"
+          # v1 reference = cine3d/ of main; git archive pathspecs are relative to the cwd, so archive from the repo root
+          mkdir -p "$RUNNER_TEMP/v1"; git -C "$GITHUB_WORKSPACE" archive "$(git rev-parse origin/main)" cine3d | tar -x -C "$RUNNER_TEMP/v1"
+          [ -f "$RUNNER_TEMP/v1/cine3d/tools/render.mjs" ]
+          echo "::notice title=bench ${{ matrix.look }} runner::$(nproc) vCPU, $(grep -m1 'model name' /proc/cpuinfo | cut -d: -f2 | xargs)"
           bash tools/bench_v2.sh "${{ matrix.look }}" "$sec" "$RUNNER_TEMP/b" "$RUNNER_TEMP/v1/cine3d"
           while read -r l; do echo "::notice title=bench ${{ matrix.look }}::$l"; done < "$RUNNER_TEMP/b/${{ matrix.look }}.jsonl"
           python3 "$GITHUB_WORKSPACE/studio/qa/visual_qa.py" "$RUNNER_TEMP/b/${{ matrix.look }}_BALANCED_24.mp4" --json "$RUNNER_TEMP/b/${{ matrix.look }}.vqa.json" > /dev/null || true
