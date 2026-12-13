@@ -1,0 +1,3 @@
+{"note": "10-min seed-7 bench film at FAST on 8 runners (owner decision 2026-12-13); part 144 gives new chunk keys, so every frame renders again",
+ "film": {"generate": {"look": "stylized", "min": 10, "seed": 7}},
+ "profile": "FAST", "fps": 24, "runners": 8, "procs": 1, "part": 144}
