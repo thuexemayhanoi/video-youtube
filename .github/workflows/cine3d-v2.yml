@@ -87,7 +87,7 @@ jobs:
             node tools/render_v2.mjs "$film" --fps "$fps" --profile "$prof" --fingerprint plan.json > /dev/null
             gh release view "$CACHE_TAG" --json assets --jq '.assets[].name' > names.txt || : > names.txt
             node tools/plan_v2.mjs --rebin plan.json --cached names.txt
-            echo "::notice title=plan::$(jq -c '{id, frames, fps, profile, chunks: (.chunks|length), cached: .cached_chunks, bins: (.bins|length), est_makespan_min, fingerprint_s}' plan.json)"
+            echo "::notice title=plan::$(jq -c '{id, frames, fps, profile, chunks: (.chunks|length), cached: .cached_chunks, bins: (.bins|length), est_makespan_min, est_makespan_slow_min, fingerprint_s}' plan.json)"
             inc=$(jq -c '[.bins[] | {kind: "film", id: ("bin" + (.bin|tostring)), bin: .bin}]' plan.json)
             rm -f "$RUNNER_TEMP/run.key"
           fi
@@ -222,7 +222,7 @@ jobs:
           jq -n --slurpfile p plan.json --slurpfile a "$(dirname "$out")/$id.assemble.json" --slurpfile v "$RUNNER_TEMP/out/visual_qa.json" \
             --arg total "$total" --arg rwall "$rwall" --arg fq "$fq" --arg join "$(python3 -c "print(round($t1 - $t0, 2))")" \
             '{id: $p[0].id, frames: $p[0].frames, fps: $p[0].fps, minutes: ($p[0].dur/60), profile: $p[0].profile, chunks: ($p[0].chunks|length),
-              cached_chunks: $p[0].cached_chunks, runners: ($p[0].bins|length), est_makespan_min: $p[0].est_makespan_min,
+              cached_chunks: $p[0].cached_chunks, runners: ($p[0].bins|length), est_makespan_min: $p[0].est_makespan_min, est_makespan_slow_min: $p[0].est_makespan_slow_min,
               run_wall_s: ($total|tonumber), render_to_film_s: ($rwall|tonumber), join: $a[0].mode, join_s: ($join|tonumber), bytes: $a[0].bytes, mbps: $a[0].mbps,
               film_qa_exit: ($fq|tonumber), visual_qa: $v[0].verdict, visual_hard: $v[0].hard_fail, visual_warn: $v[0].warnings}' > stats.json
           echo "::notice title=film ${id}::$(jq -c . stats.json)"

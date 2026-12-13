@@ -1,9 +1,9 @@
 #!/usr/bin/env node
 // Cine3D V2 planner: splits a film into render chunks at shot boundaries and packs them onto N runners.
 //   node tools/plan_v2.mjs <film.json> [--runners 4] [--profile BALANCED] [--fps 24] [--part 150] [--probe probe.json]
-//        [--per-runner 6] [--runner-factor 1.6] [--procs 1] [--out plan.json] [--target-min 60] [--calibration 1] [--speed 1]
+//        [--per-runner 6] [--runner-factor 1.6] [--procs 1] [--out plan.json] [--target-min 60] [--calibration 1.15] [--slow-factor 1.33] [--speed 1]
 // Cost model (seconds per output frame on one free GitHub runner, 4 vCPU, SwiftShader):
-//   base[look] (measured, run 48596601433, HIGH 30 fps) × profile factor[look] (measured locally, docs/V2.md)
+//   base[look] (measured, run 48596601433, HIGH 30 fps) × profile factor[look] (Actions bench, docs/V2.md) × calibration
 //   × hold factor for stepped looks (only fresh steps render: claymation 12 steps/s → 1/2 of frames at 24 fps, 2/5 at 30 fps)
 //   or, with --probe (tools/render_v2.mjs --probe), the measured ms of each shot × --runner-factor.
 // Chunks: consecutive shots are merged up to ~total/(runners × per-runner) frames; a longer shot is cut into equal pieces
@@ -30,6 +30,7 @@ if (argv.includes('--rebin')) {
   for (const b of P.bins) b.chunks.sort();
   P.matrix = { bin: P.bins.map(b => b.bin) }; P.cached_chunks = P.chunks.length - todo.length;
   P.est_makespan_s = Math.round(Math.max(0, ...P.bins.map(b => b.est_s)) / SPEED(P.procs || 1)); P.est_makespan_min = +(P.est_makespan_s / 60).toFixed(1);
+  P.est_makespan_slow_min = +(P.est_makespan_min * (P.slow_factor || 1.33)).toFixed(1);
   fs.writeFileSync(pf, JSON.stringify(P, null, 1));
   console.log(JSON.stringify({ cached: P.cached_chunks, to_render: todo.length, bins: P.bins.map(b => `${b.bin}:${b.chunks.length}ch/${Math.round(b.est_s)}s`) }));
   process.exit(0);
@@ -48,10 +49,13 @@ const PROF = {                     // V2 profile / V2 HIGH, measured on Actions 
 const lookId = F.look in LOOKS ? F.look : 'stylized', stepFps = { claymation: 12 }[F.look] || (F.lookOverride && F.lookOverride.fps) || 0;
 const capture = .12;   // share of a frame that is not scene rendering (grade, read-back, JPEG): paid on held frames too
 const holdF = stepFps && stepFps < fps ? capture + (1 - capture) * stepFps / fps : 1;
-// Check against the first distributed run (49023708265: 10-min stylized film, BALANCED 24 fps, 4 runners): estimate 103 min
-// per runner, bins took 81-127 min (mean 98.5): runner CPUs differ (AMD EPYC 9V45 fastest, Intel Xeon 6975P-C +10 %, Intel
-// Xeon Platinum 8573C +55 %). --calibration scales the model if later runs drift.
-const CAL = +opt('calibration', 1);
+// Checked against two distributed 10-min runs of the stylized bench film at 24 fps on 4 runners:
+// 49023708265 (BALANCED, 2 processes = 1×) and 49062446118 (FAST, 1 process). Measured s/frame of the 8 runners against the uncalibrated model: 0.86-1.53,
+// mean 1.16, set by the CPU each job draws (AMD EPYC 9V45 fastest; EPYC 9V74, Intel Xeon 6975P-C ~ +5-10 %; EPYC 7763 and
+// Intel Xeon Platinum 8573C up to +55 %; same CPU: FAST/BALANCED 0.76, as the bench says). So --calibration defaults to 1.15
+// (typical runner) and est_makespan_slow_min (× --slow-factor 1.33) is the makespan when the longest bin lands on the slowest
+// CPU seen; plan deadlines on the slow figure.
+const CAL = +opt('calibration', 1.15), SLOW = +opt('slow-factor', 1.33);
 const perFrame = LOOKS[lookId] * (PROF[PROFILE]?.[lookId] ?? 1) * holdF * CAL;
 const probe = opt('probe') ? JSON.parse(fs.readFileSync(opt('probe'), 'utf8')) : null;
 
@@ -94,9 +98,9 @@ for (const f of ['index.html', 'tools/render_v2.mjs', ...fs.readdirSync(path.joi
 h.update(JSON.stringify([F.look, F.lookOverride, F.set, F.setOptions, F.cast, F.attach, F.cine, F.cineKey, PROFILE, fps, opt('w', 1920), opt('h', 1080), PART]));
 const plan = { film: path.basename(film), film_path: path.relative(ROOT, path.resolve(film)), id: F.id, look: F.look, profile: PROFILE, fps, frames: TOTAL, dur: F.dur, part: PART, runners: bins.length, procs: PROCS,
   static_key: h.digest('hex').slice(0, 24), cost_model: probe ? `probe × ${RF}` : `${LOOKS[lookId]} s/f × ${PROF[PROFILE]?.[lookId] ?? 1} × hold ${holdF.toFixed(2)}`,
-  est_total_runner_s: Math.round(total), est_makespan_s: Math.round(makespan), est_makespan_min: +(makespan / 60).toFixed(1), chunks, bins,
+  est_total_runner_s: Math.round(total), est_makespan_s: Math.round(makespan), est_makespan_min: +(makespan / 60).toFixed(1), slow_factor: SLOW, est_makespan_slow_min: +(makespan * SLOW / 60).toFixed(1), chunks, bins,
   matrix: { bin: bins.map(b => b.bin) } };
 const tmin = +opt('target-min', 0);
-if (tmin) plan.suggest_runners = Math.min(20, Math.ceil(total / SPEED(PROCS) / (tmin * 60) * 1.1));   // +10 % for packing / job start-up
+if (tmin) plan.suggest_runners = Math.min(20, Math.ceil(total * SLOW / SPEED(PROCS) / (tmin * 60) * 1.1));   // slow CPU, +10 % packing / start-up
 const out = opt('out'); if (out) fs.writeFileSync(out, JSON.stringify(plan, null, 1));
 console.log(JSON.stringify({ ...plan, chunks: plan.chunks.length, bins: plan.bins.map(b => `${b.bin}:${b.chunks.length}ch/${Math.round(b.est_s)}s`) }));

@@ -19,8 +19,9 @@ Updated 2026-12-13 UTC (V2 rows at the end of the table; work on branch `v2-upgr
 | V2 distributed render | DONE locally: plan → chunk cache → stream-copy join → mix → film_qa + visual_qa PASS (12 s e2e) | `tools/plan_v2.mjs`, `render_v2.mjs`, `assemble_v2.mjs` |
 | V2 5-look old/new bench on Actions | DONE: run 49059385541, 5/5 jobs (first run 49023708265 failed in 0 s: `git archive` pathspec, fixed); BALANCED −1…−52 %, FAST −18…−60 %, BALANCED 24 fps −20…−54 % vs v1 on the same runner; visual_qa PASS | `docs/bench_v2_actions/*.jsonl`, `docs/V2.md` |
 | V2 10-min original film on Actions, BALANCED 24 fps | DONE: run 49023708265, 14,400 frames, 21 chunks, 4 runners; render jobs 81–127 min (staggered starts), first render → film 191.6 min, ≈ 139 min if all 4 start together. Target 30–90 min **not met**. film_qa WARN (music silence, fixed in `audio.py`), visual_qa PASS | release `cine3d-v2-49023708265` (sealed), `docs/V2.md` |
-| V2 10-min film on Actions, FAST 24 fps | RUN2_ROW | release `cine3d-v2-49062446118` (sealed) |
-| V2 fixes from the Actions runs | DONE: bench archive path, music loop crossfade, lantern-post occlusion in `make_longbench.mjs`, planner cost model from Actions, QA in parallel | `CHANGELOG.md` 2026-12-13 |
+| V2 10-min film on Actions, FAST 24 fps | DONE: run 49062446118, same film with the new cameras and music loop, 4 runners × 1 process started together; render jobs 86–113 min, first render → film **128.1 min**. Target 30–90 min **not met**. film_qa PASS (all checks), visual_qa PASS (head crop 0.6 %) | release `cine3d-v2-49062446118` (sealed) |
+| V2 fixes from the Actions runs | DONE: bench archive path, music loop crossfade, lantern-post occlusion in `make_longbench.mjs`, planner cost model from Actions (calibration 1.15 + slowest-CPU bound), QA in parallel | `CHANGELOG.md` 2026-12-13 |
+| V2 10-min film in 30–90 min | WAITING for owner (CHỜ DUYỆT): needs ~8 parallel render jobs (FAST: est. 60–78 min total), above the ≤ 4-job limit; measure with one run first | `docs/V2.md` § Against the target |
 | V2 merge into main | DONE 2026-12-13: owner approved, main fast-forwarded to `c3cf911` (v2-upgrade head); later commits on `v2-upgrade` reach main the same way | `git log main` |
 
 ## Not done, and why

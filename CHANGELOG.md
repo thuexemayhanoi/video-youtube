@@ -10,10 +10,14 @@
 - `tools/make_longbench.mjs`: cameras whose line of sight passes the lantern post swing around the subject (28 of 117
   orbit shots occluded → 0; timing and blocking unchanged).
 - `tools/plan_v2.mjs`: cost model from the Actions measurements — a second process on a 4-vCPU runner counts as 1×
-  (`--speed` to override), per-look profile factors from bench run 49059385541, 6 chunks per runner by default.
+  (`--speed` to override), per-look profile factors from bench run 49059385541, 6 chunks per runner by default,
+  `--calibration` 1.15 (typical runner, from the 8 runners of the two 10-minute runs) and `est_makespan_slow_min`
+  (× `--slow-factor` 1.33, slowest CPU seen); `--target-min` suggests runners on the slow figure.
 - Workflow: bench max-parallel 4 (never alongside render), runner CPU printed per bench job; assemble runs `film_qa` and
   `visual_qa` in parallel.
-- Measured on Actions (`cine3d/docs/V2.md` § Measured on GitHub Actions, raw lines `cine3d/docs/bench_v2_actions/`).
+- Measured on Actions (`cine3d/docs/V2.md` § Measured on GitHub Actions, raw lines `cine3d/docs/bench_v2_actions/`):
+  10-minute film, 4 runners: BALANCED 191.6 min (staggered starts; ≈ 139 min together), FAST 128.1 min — the 30–90 min
+  target is not met on 4 runners; both films visual_qa PASS, the FAST one film_qa PASS.
 
 ## 2026-12-12 — V2 upgrade (branch `v2-upgrade`; in main since 2026-12-13, fast-forward to `c3cf911` after owner approval)
 
