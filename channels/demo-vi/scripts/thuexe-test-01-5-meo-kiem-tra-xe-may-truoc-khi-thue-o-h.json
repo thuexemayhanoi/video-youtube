@@ -1,0 +1,73 @@
+{
+  "id": "thuexe-test-01-5-meo-kiem-tra-xe-may-truoc-khi-thue-o-h",
+  "status": "ready",
+  "task": "thuexe-test",
+  "language": "vi",
+  "format": "short",
+  "title": "5 mẹo kiểm tra xe máy trước khi thuê ở Hà Nội",
+  "description": "Bạn sắp thuê xe máy để đi lại ở Hà Nội? Chỉ cần vài phút kiểm tra trước khi nhận xe là có thể tránh được nhiều rắc rối trên đường và khi trả xe.\n\nTrong video ngắn này, mình chia sẻ 5 điểm nên xem: phanh, lốp, đèn và xi-nhan, giấy tờ xe, và chụp ảnh tình trạng xe trước khi nhận.\n\nĐây là các mẹo chung, áp dụng được với hầu hết nơi cho thuê. Hãy lưu lại để dùng khi cần và luôn đội mũ bảo hiểm khi lái xe nhé.",
+  "tags": [
+    "thuê xe máy",
+    "thuê xe máy Hà Nội",
+    "kiểm tra xe máy",
+    "mẹo thuê xe",
+    "du lịch Hà Nội",
+    "an toàn giao thông",
+    "kinh nghiệm thuê xe",
+    "kiểm tra phanh xe máy",
+    "lốp xe máy",
+    "giấy tờ xe máy",
+    "mẹo du lịch"
+  ],
+  "source": "",
+  "scenes": [
+    {
+      "heading": "5 mẹo kiểm tra xe máy trước khi thuê",
+      "text": "",
+      "narration": "Sắp thuê xe máy ở Hà Nội? Dành ba phút kiểm tra năm điều này để đỡ rắc rối về sau.",
+      "image_query": "motorbike street Hanoi",
+      "chapter": true
+    },
+    {
+      "heading": "Thử phanh trước và sau",
+      "text": "Bóp phanh, dắt xe vài bước xem xe có dừng ngay không",
+      "narration": "Bóp thử cả phanh trước và phanh sau, dắt xe đi vài bước xem xe có dừng ngay không. Phanh quá lỏng hoặc kêu rít thì nên xin đổi xe khác.",
+      "image_query": "motorcycle brake lever hand",
+      "label": "01"
+    },
+    {
+      "heading": "Xem kỹ lốp xe",
+      "text": "Gai lốp còn rõ, không non hơi, không nứt hay phồng",
+      "narration": "Nhìn xem gai lốp còn rõ không, lốp có non hơi, nứt hay phồng không. Lốp mòn trơn rất dễ trượt khi trời mưa.",
+      "image_query": "motorcycle tire close up",
+      "label": "02"
+    },
+    {
+      "heading": "Bật thử đèn, xi-nhan và còi",
+      "text": "Đèn pha, đèn phanh, xi-nhan hai bên, còi",
+      "narration": "Bật thử đèn pha, đèn phanh, xi-nhan hai bên và bấm còi. Đường phố đông đúc, thiếu tín hiệu là rất nguy hiểm.",
+      "image_query": "scooter headlight turn signal",
+      "label": "03"
+    },
+    {
+      "heading": "Kiểm tra giấy tờ xe",
+      "text": "Đối chiếu biển số trên giấy đăng ký với biển số xe",
+      "narration": "Xin xem giấy đăng ký xe và bảo hiểm, đối chiếu biển số trên giấy với biển số thật của xe. Hỏi rõ bạn được mang theo những giấy tờ nào khi đi đường.",
+      "image_query": "motorbike license plate",
+      "label": "04"
+    },
+    {
+      "heading": "Chụp ảnh, quay video trước khi nhận",
+      "text": "Chụp cận vết xước, móp để tránh tranh cãi khi trả xe",
+      "narration": "Trước khi nhận xe, hãy chụp ảnh và quay video quanh xe, chụp cận các vết xước, móp có sẵn. Làm việc này trước mặt người cho thuê để khi trả xe không phải tranh cãi.",
+      "image_query": "phone photographing scooter",
+      "label": "05"
+    },
+    {
+      "heading": "Lưu lại cho lần thuê xe tới",
+      "text": "Và luôn đội mũ bảo hiểm, cài quai đúng cách",
+      "narration": "Lưu video này lại cho lần thuê xe tới nhé, và nhớ luôn đội mũ bảo hiểm, cài quai đúng cách.",
+      "image_query": "rider helmet motorbike city"
+    }
+  ]
+}
