@@ -1,0 +1,2 @@
+{"note": "10-min run 2: the same procedural film (seed 7; cameras now avoid the lantern post, music loops without gaps), FAST profile, one render process per runner (on Actions one process already uses ~3.6 of 4 vCPUs), 4 runners starting together. Replaces the pending film2 queue (4 processes would not help on these runners).",
+ "film": {"generate": {"look": "stylized", "min": 10, "seed": 7}}, "profile": "FAST", "fps": 24, "runners": 4, "procs": 1, "part": 150}
