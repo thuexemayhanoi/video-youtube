@@ -36,7 +36,7 @@
   ["Science / whiteboard maths","8–30 min by scenes","manim","scene→VO→mux→QA","film_qa","SAMPLE PASS"],
   ["Comic History / Manga","8–15 min","toon CH/MG + sd.cpp; Remotion panels","images→panels→VO→QA","film_qa","IMAGES BENCHED / Remotion CHỜ DUYỆT"],
   ["Multi-episode series","8–30 min/ep","any above","per-series continuity registry","director_lint --registry","READY"],
-  ["3D full (5 looks) V2","10–15 min","cine3d/ V2","plan→chunks on ≤4 runners×1 process→cache→stream-copy join→mix→film_qa+visual_qa→seal","film_qa + visual_qa","PASS on Actions; 10 min = 128 min on 4 runners (FAST)"]],
+  ["3D full (5 looks) V2","10–15 min","cine3d/ V2","plan→chunks on ≤8 runners×1 process→cache→stream-copy join→mix→film_qa+visual_qa→seal","film_qa + visual_qa","PASS on Actions; 10 min = 75 min on 8 runners (FAST, default)"]],
  "Benchmarks": [["Tool","Sample","Output","Wall s","RTF","Note"],
   ["manim","sky_blue 28.3 s","720p30","24","0.85","load ≈ 9 on 4 vCPU"],
   ["manim","sky_blue 28.3 s","1080p60","78","2.8",""],
@@ -50,11 +50,14 @@
   ["long-film 2nd encode (A/B)","15 s","1080p","–","–","1 encode vs 2: SSIM 0.9215 → 0.9426, −2 % size"],
   ["cine3d V2 vs v1 on Actions (run 49059385541)","5 looks × 4 s","1080p","v1 233.9–488.3","–","BALANCED −1…−52 %, FAST −18…−60 %, 24 fps −20…−54 %; 2 processes 0–7 %"],
   ["cine3d V2 10-min film, BALANCED 24 fps, 4 runners","600 s, 14,400 frames","1080p24","11495","19.2","jobs 81–127 min, staggered starts (≈ 139 min together); film_qa WARN silence (fixed), visual_qa PASS"],
-  ["cine3d V2 10-min film, FAST 24 fps, 4 runners","600 s, 14,400 frames","1080p24","7686","12.8","jobs 86–113 min, started together; film_qa PASS, visual_qa PASS; target 30–90 min not met"]],
+  ["cine3d V2 10-min film, FAST 24 fps, 4 runners","600 s, 14,400 frames","1080p24","7686","12.8","jobs 86–113 min, started together; film_qa PASS, visual_qa PASS; target 30–90 min not met"],
+  ["cine3d V2 10-min film, FAST 24 fps, 8 runners (run 49077337711)","600 s, 14,400 frames","1080p24","4499","7.5","jobs 27–65 min (3 × EPYC 7763 ~2 s/frame), started together; est. 60–78 min; film_qa PASS, visual_qa PASS; target 30–90 min met"],
+  ["long film one encode (LEMO_X264_ARGS) vs two, TQ-L01","451 s, 13,531 frames","1080p30","943 vs 1313","2.1 vs 2.9","render + mix −28 %; SSIM 0.9949 vs delivered; film QA PASS"]],
  "Checkpoint": [["Date","Item","State","Next"],
   ["2026-12-10","Studio skills installed (8) + 3 tools tested","DONE","Remotion licence decision; private repo"],
   ["2026-12-10","Pilot director pass (claymation)","DONE","apply lint gate to all Cine3D films"],
   ["2026-12-10","Private GitHub repo","BLOCKED (403)","owner creates repo + grants Claude GitHub App"],
   ["2026-12-12","V2 upgrade on branch v2-upgrade (Cine3D distributed + profiles, hook stream copy, visual_qa)","DONE locally; Actions run queued","owner: merge decision (CHỜ DUYỆT)"],
-  ["2026-12-13","V2 on Actions: bench 5/5, two 10-min films; main fast-forwarded to V2 after owner approval","DONE; 10 min in 30–90 min not met on 4 runners","owner: allow ~8 parallel render jobs (CHỜ DUYỆT)"]]
+  ["2026-12-13","V2 on Actions: bench 5/5, two 10-min films; main fast-forwarded to V2 after owner approval","DONE; 10 min in 30–90 min not met on 4 runners","owner: allow ~8 parallel render jobs (CHỜ DUYỆT)"],
+  ["2026-12-13","Owner decisions: 8 render jobs + FAST default; LEMO_X264_ARGS patch applied for long films (local + lf-queue bundle lf-02)","DONE; 10-min film 75 min on 8 runners, QA PASS; TQ-L01 render + mix −28 %","proposed: chunk queue instead of fixed bins; long-film music-gap fix"]]
 }

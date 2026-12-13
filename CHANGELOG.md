@@ -5,14 +5,19 @@
 - `cine3d-v2.yml`: film render `max-parallel` 4 → 8; plan, render, then assemble + bench (≤ 4) never overlap, so a run
   holds ≤ 8 jobs at once. Queue fallbacks: profile FAST (was BALANCED), runners 8.
 - `plan_v2.mjs`, `render_v2.mjs`: default profile FAST; `plan_v2.mjs` default 8 runners. Docs (`V2.md`) follow.
-- Measuring run RUN3_LINE
+- Measuring run 49077337711 (`v2-queue/film-fast8.json`: same seed-7 10-min film, FAST, 8 runners, 1 process, `part` 144 so
+  every frame was rendered again): first render start → film **75.0 min** (estimate ≈ 60–78 min), render makespan 64.7 min
+  (estimate 45.5 typical / 60.5 slowest CPU; three EPYC 7763 runners at ~2 s/frame), assemble 10.8 min, 338 render
+  runner-minutes. film_qa PASS, visual_qa PASS (no warnings). The 30–90 min target is met for the first time.
+  Film kept locally as `C3D-V2-TEST10-FAST8.mp4` (not in the repo).
 - `toon/pipeline/patches/lemo-x264-args.patch` is now applied (was proposed): Lemo `video.mjs` takes its x264 arguments from
   `LEMO_X264_ARGS`; unset, the output is byte-identical to unpatched Lemo. The private long-film builder (not in the repo)
   renders straight to the delivery encode and only muxes the audio at the mix (`LF_ONE_ENCODE=0` = old path). TQ-L01
   (7:31), scratch re-render on the same machine: render + mix 943 s vs 1313 s (−28 %), SSIM 0.9949 against the delivered
   file, film QA PASS. Details: `toon/README.md` § Encodes.
 - Branch `lf-queue`: `longfilms.yml` applies the patch after cloning Lemo; the updated builder is in the encrypted bundle
-  `longfilms-queue/lf-02.bundle.enc` (same packing and key as `lf-01`). Pushed without a queue file: no run started.
+  `longfilms-queue/lf-02.bundle.enc` (same packing and key as `lf-01`), commit `26d80fe`. Pushed without a queue file: no
+  run started. The next long-film batch uses `"bundle": "lf-02.bundle.enc"` after a fast-forward pull of `lf-queue`.
 
 ## 2026-12-13 — V2 after the first Actions runs (branch `v2-upgrade`)
 

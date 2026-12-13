@@ -132,7 +132,7 @@ jobs:
           echo "::notice title=${{ matrix.id }}::wall $(( $(date +%s) - t0 )) s, procs $procs, $(nproc) vCPU, $(lscpu | sed -n 's/^Model name:[[:space:]]*//p')"
           rm -f "$RUNNER_TEMP/run.key"
 
-  # old/new benchmark of the looks; runs after the film's render jobs (with the assemble job) so at most 4 jobs run at once
+  # old/new benchmark of the looks; runs after the film's render jobs (with the assemble job) so at most 5 jobs run at once
   bench:
     needs: [plan, render]
     if: always() && needs.plan.result == 'success' && fromJSON(needs.plan.outputs.bench).look[0] != null

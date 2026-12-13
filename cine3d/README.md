@@ -55,7 +55,8 @@ Measured speed, quality notes and the feasibility of 10–15 minute films: `docs
 `tools/plan_v2.mjs` → `tools/render_v2.mjs` (per chunk, cached by content key) → `tools/assemble_v2.mjs` (stream copy) →
 `studio/qa/visual_qa.py`. Profiles FAST / BALANCED / HIGH (= v1 picture) / CINEMATIC in `engine/profiles.js`; workflow
 `.github/workflows/cine3d-v2.yml` reads a queue file in `v2-queue/`. `tools/render.mjs` (v1) is kept unchanged as the fallback.
-Measured on 4 free runners: a 10-minute film (stylized, 24 fps) is ready in 128 min at FAST, 139–192 min at BALANCED.
+Defaults: profile FAST, 8 runners, 1 process per runner. A 10-minute film (stylized, 24 fps) was ready in 75 min at FAST on
+8 free runners (on 4 runners: 128 min at FAST, 139–192 min at BALANCED).
 How to run it, measurements and rollback: `docs/V2.md`.
 
 ## Security
