@@ -1,0 +1,89 @@
+name: API film (Claude viết phim, runner dựng)
+
+# Đặt phim: thêm/sửa file cine3d/apifilm/orders/<id>.json rồi push (bất kỳ nhánh nào),
+# hoặc Actions → API film → Run workflow (sau khi workflow có trên main).
+# Claude API viết kịch bản + code cảnh 3D (trừ credit API), runner lồng tiếng, nhạc, tiếng động, render.
+# Kết quả: nhánh renders/<mã lần chạy> (film.mp4, poster.jpg, film.srt, writer.json có chi phí ước tính).
+on:
+  push:
+    paths: ["cine3d/apifilm/orders/*.json"]
+  workflow_dispatch:
+    inputs:
+      order:
+        description: "Đường dẫn file đặt phim, ví dụ cine3d/apifilm/orders/ong-lao-ca-vang-10s.json"
+        required: true
+
+permissions:
+  contents: write
+  id-token: write   # Workload Identity Federation cho Claude API (không cần key khi đã cấu hình)
+
+concurrency:
+  group: apifilm-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  film:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 120
+    env:
+      ANTHROPIC_FEDERATION_RULE_ID: ${{ vars.ANTHROPIC_FEDERATION_RULE_ID }}
+      ANTHROPIC_ORGANIZATION_ID: ${{ vars.ANTHROPIC_ORGANIZATION_ID }}
+      ANTHROPIC_SERVICE_ACCOUNT_ID: ${{ vars.ANTHROPIC_SERVICE_ACCOUNT_ID }}
+      ANTHROPIC_WORKSPACE_ID: ${{ vars.ANTHROPIC_WORKSPACE_ID }}
+      ANTHROPIC_IDENTITY_TOKEN_FILE: ${{ github.workspace }}/../gha-oidc.jwt
+      ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+      APIFILM_MODEL: ${{ vars.APIFILM_MODEL }}
+      WORKERS: "4"
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 2 }
+      - uses: actions/setup-node@v4
+        with: { node-version: "22" }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+
+      - name: Chọn phim cần làm
+        id: orders
+        env:
+          INPUT_ORDER: ${{ github.event.inputs.order }}
+        run: |
+          if [ -n "$INPUT_ORDER" ]; then files="$INPUT_ORDER"
+          else files=$(git diff --name-only --diff-filter=AM HEAD~1 HEAD -- 'cine3d/apifilm/orders/*.json' || true); fi
+          echo "files=$(echo $files)" >> "$GITHUB_OUTPUT"; echo "Phim: $files"
+
+      - name: Cài công cụ
+        if: steps.orders.outputs.files != ''
+        run: |
+          sudo apt-get update -q && sudo apt-get install -y -q ffmpeg fonts-dejavu-core >/dev/null
+          pip install -q anthropic edge-tts numpy scipy pillow
+          cd cine3d/apifilm && npm init -y >/dev/null && npm i -q --no-audit --no-fund three@0.170.0 playwright@1.49.1
+          npx playwright install --with-deps chromium >/dev/null
+
+      - name: Claude viết phim → dựng
+        if: steps.orders.outputs.files != ''
+        run: |
+          for f in ${{ steps.orders.outputs.files }}; do python cine3d/apifilm/make.py "$f" --out output; done
+
+      - name: Dọn nhánh renders cũ (giữ 5 lần chạy gần nhất)
+        if: always()
+        continue-on-error: true
+        run: |
+          old=$(git ls-remote --heads origin 'renders/*' | awk '{print $2}' | sed 's#refs/heads/##' \
+                | sort -t/ -k2 -n | head -n -5)
+          for b in $old; do git push -q origin --delete "$b" && echo "Đã xoá $b"; done
+
+      - name: Gửi phim về nhánh renders/<run>
+        if: always() && hashFiles('output/**/film.mp4') != ''
+        run: |
+          dir="$RUNNER_TEMP/renders"; rm -rf "$dir"; mkdir -p "$dir"
+          find output -name _work -type d -prune -exec rm -rf {} +
+          cp -r output "$dir/"
+          find "$dir/output" -type f -size +95M -print -delete | sed 's/^/Bỏ qua (>95MB): /'
+          cd "$dir"
+          git init -q -b "renders/${GITHUB_RUN_ID}"
+          git config user.name "apifilm-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A && git commit -q -m "API film run ${GITHUB_RUN_ID}"
+          auth=$(git -C "$GITHUB_WORKSPACE" config --get http.https://github.com/.extraheader || true)
+          git -c http.https://github.com/.extraheader="$auth" push -q "$GITHUB_SERVER_URL/$GITHUB_REPOSITORY.git" "HEAD:refs/heads/renders/${GITHUB_RUN_ID}"
+          echo "🎬 Phim ở nhánh renders/${GITHUB_RUN_ID}" | tee -a "$GITHUB_STEP_SUMMARY"
