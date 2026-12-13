@@ -1,0 +1,2 @@
+{"note": "Bench-only re-run after the fix of the bench step (v1 archive taken from the repo root): paired old/new benchmark of the five looks, 4 s each, v1 and V2 on the same runner. Photoreal first (longest).",
+ "bench": {"looks": ["photoreal", "stylized", "lowpoly", "celshaded", "claymation"], "seconds": 4}}
