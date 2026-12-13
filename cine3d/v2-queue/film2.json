@@ -1,0 +1,2 @@
+{"note": "Second 10-min run: the same procedural film (seed 7; cameras now avoid the lantern post, music loops without gaps), 4 runners as before but 4 render processes per runner instead of 2 (local: 2.53x vs 1.65x one process). part 120 gives every chunk a new cache key, so all frames are rendered again.",
+ "film": {"generate": {"look": "stylized", "min": 10, "seed": 7}}, "profile": "BALANCED", "fps": 24, "runners": 4, "procs": 4, "part": 120}
