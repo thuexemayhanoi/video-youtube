@@ -18,6 +18,22 @@ const BOT = [['wave', 'happy'], ['nod', 'happy'], ['scan', 'curious'], ['spin', 
   ['shake', 'neutral'], ['holdup', 'happy']];
 const R = look === 'claymation' ? 1.6 : 2.6;   // stay inside the set's clear area (kitchen is small)
 const OBST = { meadow: [[0, -1.5]] };            // fixed props a character must not stand behind (x, z)
+// Orbit shots must not look through a fixed prop (the lantern post) or have it right in front of the lens: try the planned
+// angle, then swing the camera around the subject in 25-degree steps (no random draws, so the timing of the film is unchanged).
+const camAt = (sh, a) => { const r = Array.isArray(sh.r) ? Math.min(...sh.r) : sh.r, q = a * Math.PI / 180;
+  return [sh.center[0] + Math.sin(q) * r, sh.center[2] + Math.cos(q) * r]; };
+const segDist = ([px, pz], [ax, az], [bx, bz]) => { const dx = bx - ax, dz = bz - az, l = dx * dx + dz * dz || 1e-9;
+  const u = Math.max(0, Math.min(1, ((px - ax) * dx + (pz - az) * dz) / l)); return Math.hypot(ax + u * dx - px, az + u * dz - pz); };
+function blocked(sh, targets) {
+  return [sh.a0, sh.a1].some(a => { const c = camAt(sh, a);
+    return (OBST[SET] || []).some(o => Math.hypot(o[0] - c[0], o[1] - c[1]) < 1.2 || targets.some(t => segDist(o, c, [t[0], t[2]]) < .45)); });
+}
+function unblock(sh, targets) {
+  for (const s of [0, 25, -25, 50, -50, 75, -75, 100, -100]) {
+    const t = { ...sh, a0: r2(sh.a0 + s), a1: r2(sh.a1 + s) };
+    if (!blocked(t, targets)) { sh.a0 = t.a0; sh.a1 = t.a1; return; }
+  }
+}
 const DUR = Math.round(MIN * 60);
 const F = { id: `longbench-${look}-${MIN}m`, title: 'longbench', look, set: SET, fps: 30, dur: DUR,
   cast: { juno: { kind: 'kid', top: '#f2b632', bottom: '#2f4c7a', hair: '#3a2418', hairStyle: 'bob', scarf: '#c9443a', backpack: '#5a7d4a' },
@@ -59,6 +75,7 @@ while (t < DUR - 1) {
   (J.face ||= []).push([r2(t1 + .2), fJ], [r2(tE), fJ]); (P.face ||= []).push([r2(t1 + .5), fP], [r2(tE), fP]);
   const shots = [];
   shots.push({ t0: t, t1: r2(t + walk * .55), type: 'orbit', center: [mid[0], 1.0, mid[2]], r: r2(rr(5, 7)), h: r2(rr(1.2, 2.0)), a0: r2(side2 + rr(-40, 0)), a1: r2(side2 + rr(0, 30)), fov: 36, focus: 'juno' });
+  unblock(shots[0], [mid]);
   shots.push({ t0: r2(t + walk * .55), t1: r2(t1 + .5), type: 'follow', who: 'juno', off: [r2(rr(-.6, .6)), 1.5, r2(rr(4, 5))], aimOff: [0, 1.1, 0], fov: 36, focus: 'juno', lag: .3 });
   let u = r2(t1 + .5);
   while (u < tE - 1.5) {
@@ -67,7 +84,7 @@ while (t < DUR - 1) {
       : k === 'cuP' ? { type: 'orbit', center: cp, r: r2(rr(2.1, 2.6)), h: 0, a0: r2(sP + rr(-12, 12)), fov: 30, focus: 'pip' }
       : k === 'push' ? { type: 'orbit', center: mid, r: [r2(rr(4.4, 5)), r2(rr(3.2, 3.6))], h: .5, a0: r2(side2 + rr(-25, 25)), fov: 34, focus: 'juno' }
       : { type: 'orbit', center: mid, r: r2(rr(3.4, 4.2)), h: r2(rr(.3, .8)), a0: r2(side2 + rr(-25, 25)), fov: 34, focus: pick(['juno', 'pip']), ...(k === 'hand' ? { shake: .04 } : {}) };
-    sh.a1 = r2(sh.a0 + rr(-8, 8));
+    sh.a1 = r2(sh.a0 + rr(-8, 8)); unblock(sh, k === 'cuJ' ? [cj] : k === 'cuP' ? [cp] : [cj, cp]);
     shots.push({ t0: u, t1: r2(u + d), ...sh }); u = r2(u + d);
   }
   shots[shots.length - 1].t1 = tE; F.shots.push(...shots);
