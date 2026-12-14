@@ -118,6 +118,8 @@ def cmd_task(a):
         task_id = src.stem
         if task.get("rerender"):  # {"rerender": "<mã nhiệm vụ cũ>"}: dựng lại kịch bản đã có, không gọi Claude
             mode, glob_id = "render", str(task["rerender"])
+            if task.get("art"):  # {"rerender": "...", "art": true}: Claude vẽ linh thú (SVG) trước khi dựng
+                _draw_art(glob_id)
         else:
             task, mode = validate(task), "write"
     else:
@@ -172,6 +174,23 @@ def cmd_task(a):
         (done / f"{task_id}.json").write_text(Path(a.file).read_text(encoding="utf-8"), encoding="utf-8")
         Path(a.file).unlink()
     return 0
+
+
+def _draw_art(glob_id: str):
+    from concurrent.futures import ThreadPoolExecutor
+    from .art import ensure_art
+    paths = sorted(Path(ROOT / "channels").glob(f"*/scripts/{glob_id}-*.json"))
+
+    def one(p):
+        for attempt in range(2):
+            try:
+                out, u = ensure_art(p)
+                print(f"  🎨 {out.name} {u}")
+                return
+            except Exception as e:  # SVG hỏng hoặc lỗi mạng: thử lại 1 lần, sau đó dựng không có tranh
+                print(f"  ! vẽ {p.name} lần {attempt + 1}: {e}")
+    with ThreadPoolExecutor(5) as ex:
+        list(ex.map(one, paths))
 
 
 def main(argv=None):

@@ -96,7 +96,7 @@ jobs:
       - name: Cài ffmpeg, font đa ngôn ngữ, thư viện
         run: |
           sudo apt-get update -qq
-          sudo apt-get install -y -qq ffmpeg fonts-dejavu-core fonts-noto-core fonts-noto-cjk
+          sudo apt-get install -y -qq ffmpeg fonts-dejavu-core fonts-noto-core fonts-noto-cjk libcairo2
           pip install -q -r requirements.txt
 
       - name: Tạo nhiệm vụ từ Run workflow

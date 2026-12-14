@@ -2,3 +2,4 @@ Pillow>=10.0
 anthropic
 edge-tts
 numpy
+cairosvg
