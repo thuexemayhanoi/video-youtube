@@ -1,0 +1,65 @@
+{
+  "id": "linh-thu-shorts-lo1-3-05-nhai-ti-va-hinh-rong-tren-chuoi-kiem-co",
+  "status": "ready",
+  "task": "linh-thu-shorts-lo1-3",
+  "language": "vi",
+  "format": "short",
+  "title": "Nhai Tí và hình rồng trên chuôi kiếm cổ",
+  "description": "Nhai Tí 睚眥 là người con rồng tính dữ trong thần thoại Trung Hoa. Tương truyền vì ưa chém giết, hình nó thường được khắc trên chuôi và đốc kiếm, dù các dị bản về chín con của rồng không hoàn toàn giống nhau.\n\nShort này là trailer cho phim dài cùng tên. Truyền thuyết được kể theo lời truyền lại, còn câu chuyện người thợ khắc và thanh kiếm là phần sáng tác của kênh.\nPhim dài: Nhai Tí và hình rồng trên chuôi kiếm cổ",
+  "tags": [
+    "Nhai Tí",
+    "睚眥",
+    "rồng sinh chín con",
+    "kiếm cổ",
+    "thần thoại Trung Hoa",
+    "linh thú Trung Hoa",
+    "truyền thuyết rồng",
+    "truyện kỳ ảo",
+    "tranh thủy mặc",
+    "Linh Thú Thủy Mặc"
+  ],
+  "source": "",
+  "scenes": [
+    {
+      "heading": "Nhai Tí 睚眥 – Rồng trên chuôi kiếm cổ",
+      "text": "",
+      "narration": "Người gác kho nhận ra, mỗi lần thắp đèn, hình khắc trên chuôi kiếm lại quay sang một hướng khác.",
+      "image_query": "ancient chinese sword hilt lamp light",
+      "chapter": true
+    },
+    {
+      "heading": "Người con rồng ưa chém giết",
+      "text": "Tương truyền Nhai Tí tính dữ; các dị bản không hoàn toàn giống nhau",
+      "narration": "Trong truyền thuyết rồng sinh chín con, Nhai Tí được kể là con tính nóng, ưa chém giết. Vì vậy hình nó hay được khắc lên chuôi và đốc kiếm.",
+      "image_query": "carved dragon bronze sword guard",
+      "label": "01"
+    },
+    {
+      "heading": "Người thợ khắc và thanh kiếm",
+      "text": "Phần sáng tác: ai xứng đáng giữ thanh kiếm?",
+      "narration": "Phim của kênh kể về một thợ khắc. Ông phải chọn trao thanh kiếm cho ai, khi nhiều người cùng tìm đến.",
+      "image_query": "old workshop carving tools candlelight",
+      "label": "02"
+    },
+    {
+      "heading": "Vệt sáng chạy dọc lưỡi kiếm",
+      "text": "",
+      "narration": "Đêm ấy, một vệt sáng chạy dọc lưỡi kiếm. Trên vách kho, bóng Nhai Tí lướt qua.",
+      "image_query": "sword blade gleam dark storeroom",
+      "label": "03"
+    },
+    {
+      "heading": "Nó đang nhìn về phía ai?",
+      "text": "",
+      "narration": "Hình rồng kia đổi hướng để tìm ai? Và người nó chọn, có phải người nên cầm kiếm?",
+      "image_query": "chinese ink wash painting dragon shadow wall",
+      "label": "04"
+    },
+    {
+      "heading": "Phim dài sắp ra mắt",
+      "text": "Nhai Tí và hình rồng trên chuôi kiếm cổ",
+      "narration": "Phim dài cùng tên sắp ra mắt trên kênh Linh Thú Thủy Mặc.",
+      "image_query": "chinese ink wash painting misty peaks"
+    }
+  ]
+}

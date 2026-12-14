@@ -1,0 +1,65 @@
+{
+  "id": "linh-thu-shorts-lo1-1-10-luc-ngo-va-canh-cong-cuoi-duong-len-con",
+  "status": "ready",
+  "task": "linh-thu-shorts-lo1-1",
+  "language": "vi",
+  "format": "short",
+  "title": "Lục Ngô và cánh cổng cuối đường lên Côn Lôn",
+  "description": "Lục Ngô là vị thần thân hổ chín đuôi coi giữ Côn Lôn trong thần thoại Trung Hoa, theo ghi chép của Tây Sơn Kinh. Short này là trailer cho phim dài về cánh cổng cuối cùng trên đường lên núi thần.\n\nHình dáng và vai trò của Lục Ngô dựa trên Sơn Hải Kinh. Chuyến leo núi ba chặng và thử thách nơi cổng là phần dựng truyện của kênh.\n\nPhim dài: Lục Ngô và cánh cổng cuối đường lên Côn Lôn",
+  "tags": [
+    "Lục Ngô",
+    "陸吾",
+    "Côn Lôn",
+    "núi Côn Lôn",
+    "thần thoại Trung Hoa",
+    "Sơn Hải Kinh",
+    "Tây Sơn Kinh",
+    "thần hổ chín đuôi",
+    "dị thú",
+    "Linh Thú Thủy Mặc"
+  ],
+  "source": "",
+  "scenes": [
+    {
+      "heading": "Chín cái bóng phủ qua cổng núi",
+      "text": "陸吾 · Lục Ngô",
+      "narration": "Chín cái bóng phủ qua cổng núi. Vậy mà người giữ cổng vẫn đứng im.",
+      "image_query": "ancient mountain gate shadows chinese ink wash",
+      "chapter": true
+    },
+    {
+      "heading": "Côn Lôn, hạ đô của Đế",
+      "text": "Tây Sơn Kinh: Côn Lôn là hạ đô của Đế",
+      "narration": "Tây Sơn Kinh chép, Côn Lôn là hạ đô của Đế trên trời. Vị thần cai quản nơi ấy tên là Lục Ngô.",
+      "image_query": "kunlun mountains clouds ink painting",
+      "label": "01"
+    },
+    {
+      "heading": "Thân hổ, chín đuôi, mặt người",
+      "text": "Coi giữ chín bộ của trời",
+      "narration": "Lục Ngô mang thân hổ, chín đuôi, mặt người và móng hổ. Thần coi giữ chín bộ của trời.",
+      "image_query": "tiger mountain mist chinese ink wash",
+      "label": "02"
+    },
+    {
+      "heading": "Ba chặng đường lên núi",
+      "text": "Chuyến leo núi do kênh dựng lại",
+      "narration": "Trong phim, một lữ khách vượt ba chặng đường để lên Côn Lôn. Chặng cuối dừng trước một cánh cổng đá.",
+      "image_query": "stone stairs steep mountain fog",
+      "label": "03"
+    },
+    {
+      "heading": "Bóng đuôi trên bậc đá",
+      "text": "",
+      "narration": "Bóng đuôi đan chéo trên bậc đá. Khung hình hạ thấp, để lộ một thân hổ khổng lồ.",
+      "image_query": "tiger paws stone steps shadow",
+      "label": "04"
+    },
+    {
+      "heading": "Ai đủ tư cách bước qua?",
+      "text": "Phim dài cùng tên sắp ra mắt",
+      "narration": "Người gác cổng sẽ thử thách điều gì, và ai đủ tư cách bước qua? Phim dài cùng tên sắp ra mắt trên kênh.",
+      "image_query": "mountain gate clouds sunrise ink painting"
+    }
+  ]
+}

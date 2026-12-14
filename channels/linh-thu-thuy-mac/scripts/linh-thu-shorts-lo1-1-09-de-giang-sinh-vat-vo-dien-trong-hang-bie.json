@@ -1,0 +1,64 @@
+{
+  "id": "linh-thu-shorts-lo1-1-09-de-giang-sinh-vat-vo-dien-trong-hang-bie",
+  "status": "ready",
+  "task": "linh-thu-shorts-lo1-1",
+  "language": "vi",
+  "format": "short",
+  "title": "Đế Giang, sinh vật vô diện trong hang biết hát",
+  "description": "Đế Giang là vị thần không có mặt mũi trong thần thoại Trung Hoa, được Tây Sơn Kinh tả như chiếc túi vàng, đỏ như lửa, sáu chân bốn cánh và hiểu ca múa. Short này là trailer cho phim dài về tiếng hát trong khe núi.\n\nHình dáng và tài ca múa của Đế Giang dựa trên Sơn Hải Kinh. Người vẽ bản đồ và cuộc gặp trong hang là phần dựng truyện của kênh.\n\nPhim dài: Đế Giang, sinh vật vô diện trong hang biết hát",
+  "tags": [
+    "Đế Giang",
+    "帝江",
+    "Hỗn Độn",
+    "thần thoại Trung Hoa",
+    "Sơn Hải Kinh",
+    "Tây Sơn Kinh",
+    "dị thú",
+    "sinh vật không mặt",
+    "Linh Thú Thủy Mặc"
+  ],
+  "source": "",
+  "scenes": [
+    {
+      "heading": "Tiếng hát của sinh vật không mặt",
+      "text": "帝江 · Đế Giang",
+      "narration": "Từ khe núi vọng ra một điệu hát. Nhưng người nghe chỉ thấy một sinh vật không có mặt.",
+      "image_query": "mountain crevice mist chinese ink wash",
+      "chapter": true
+    },
+    {
+      "heading": "Đế Giang trong Sơn Hải Kinh",
+      "text": "Như túi vàng, đỏ như lửa, sáu chân, bốn cánh, không mặt mũi",
+      "narration": "Tây Sơn Kinh tả Đế Giang như chiếc túi vàng, đỏ như lửa, sáu chân bốn cánh. Nó hỗn độn, không có mặt mũi.",
+      "image_query": "red glowing creature cave ink painting",
+      "label": "01"
+    },
+    {
+      "heading": "Biết ca biết múa",
+      "text": "",
+      "narration": "Vậy mà sách chép rằng nó hiểu ca múa. Một sinh vật không mắt, không miệng, lại biết hát.",
+      "image_query": "ancient drum dark cave",
+      "label": "02"
+    },
+    {
+      "heading": "Lần theo âm thanh",
+      "text": "Cuộc gặp do kênh dựng lại",
+      "narration": "Trong phim, một người vẽ bản đồ lần theo tiếng hát vào hang tối. Âm thanh là ngọn đèn duy nhất của anh.",
+      "image_query": "cave entrance lantern darkness",
+      "label": "03"
+    },
+    {
+      "heading": "Bốn cánh theo nhịp trống",
+      "text": "",
+      "narration": "Bốn cánh cử động theo nhịp trống vô hình. Gió cuộn mực thành những vòng tròn trên nền hang.",
+      "image_query": "ink swirls circles stone floor",
+      "label": "04"
+    },
+    {
+      "heading": "Điệu múa hay tấm bản đồ?",
+      "text": "Phim dài cùng tên sắp ra mắt",
+      "narration": "Những vòng mực ấy là điệu múa, hay là một tấm bản đồ? Phim dài cùng tên sắp ra mắt trên kênh.",
+      "image_query": "misty mountains cave chinese ink painting"
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "id": "linh-thu-shorts-lo1-1-02-giao-long-duoi-gieng-khoa-dem-muc-nuoc-d",
+  "status": "ready",
+  "task": "linh-thu-shorts-lo1-1",
+  "language": "vi",
+  "format": "short",
+  "title": "Giao Long dưới giếng khóa, đêm mực nước dâng",
+  "description": "Giao Long là loài thuộc giống rồng gắn với vực sâu và sông nước trong thần thoại Trung Hoa. Short này mở màn cho câu chuyện về một chiếc giếng bị khóa và đêm mực nước bất ngờ dâng lên.\n\nHình tượng giao long được giới thiệu theo hướng văn bản cổ. Giai thoại về chiếc giếng và lời hẹn với người thợ đào kênh là phần sáng tác của kênh.\n\nPhim dài: Giao Long dưới giếng khóa, đêm mực nước dâng",
+  "tags": [
+    "Giao Long",
+    "蛟龍",
+    "thần thoại Trung Hoa",
+    "rồng Trung Hoa",
+    "thủy quái",
+    "truyền thuyết rồng",
+    "giếng cổ",
+    "truyện kỳ ảo",
+    "Linh Thú Thủy Mặc"
+  ],
+  "source": "",
+  "scenes": [
+    {
+      "heading": "Tiếng móng cào dưới đáy giếng",
+      "text": "蛟龍 · Giao Long",
+      "narration": "Đêm ấy, người gác giếng nghe tiếng móng cào. Âm thanh vọng lên từ bên dưới mực nước.",
+      "image_query": "ancient stone well night lantern",
+      "chapter": true
+    },
+    {
+      "heading": "Giao Long trong văn bản cổ",
+      "text": "Loài thuộc giống rồng, gắn với vực sâu và sông nước",
+      "narration": "Trong văn bản cổ, giao được xếp vào loài rồng, ẩn mình nơi vực sâu sông nước. Tương truyền khi giao động mình, nước cũng theo đó mà dâng.",
+      "image_query": "dragon deep river chinese ink wash painting",
+      "label": "01"
+    },
+    {
+      "heading": "Chiếc giếng bị khóa",
+      "text": "Giai thoại nguyên bản do kênh sáng tác",
+      "narration": "Câu chuyện của chúng tôi bắt đầu từ một chiếc giếng khóa bằng xích sắt. Và một lời hẹn năm xưa với người thợ đào kênh.",
+      "image_query": "iron chains old stone well",
+      "label": "02"
+    },
+    {
+      "heading": "Vệt vảy lách qua khe đá",
+      "text": "",
+      "narration": "Dưới ánh đèn lồng, một vệt vảy lách qua khe đá rồi biến mất. Mặt nước bắt đầu rung lên.",
+      "image_query": "dark water ripples lantern light",
+      "label": "03"
+    },
+    {
+      "heading": "Nước chạm dấu mực",
+      "text": "Dấu mực ai đó đã vạch trên thành giếng",
+      "narration": "Nước dâng dần, chạm đúng dấu mực ai đó đã vạch trên thành giếng. Dấu ấy để cảnh báo, hay để hẹn ngày?",
+      "image_query": "black ink mark stone wall water",
+      "label": "04"
+    },
+    {
+      "heading": "Lời hẹn nào bị bỏ quên?",
+      "text": "Phim dài cùng tên sắp ra mắt",
+      "narration": "Lời hẹn với người thợ đào kênh là gì? Xem phim dài cùng tên, sắp ra mắt trên kênh.",
+      "image_query": "ancient canal misty night ink painting"
+    }
+  ]
+}

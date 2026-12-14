@@ -1,0 +1,65 @@
+{
+  "id": "linh-thu-shorts-lo1-3-09-huyen-vu-rua-ran-duoi-ho-phuong-bac",
+  "status": "ready",
+  "task": "linh-thu-shorts-lo1-3",
+  "language": "vi",
+  "format": "short",
+  "title": "Huyền Vũ, rùa rắn dưới hồ phương Bắc",
+  "description": "Huyền Vũ 玄武 là thần thú trấn phương Bắc trong Tứ tượng của thần thoại Trung Hoa, ứng với mùa đông và thường được vẽ thành rùa có rắn quấn quanh.\n\nShort này là trailer cho phim dài cùng tên. Hình tượng rùa rắn được giới thiệu theo tư liệu Tứ tượng, còn chuyến vượt hồ băng lấy sao làm điểm tựa là phần sáng tác của kênh.\nPhim dài: Huyền Vũ, rùa rắn dưới hồ phương Bắc",
+  "tags": [
+    "Huyền Vũ",
+    "玄武",
+    "Tứ tượng",
+    "thần thú phương Bắc",
+    "thần thoại Trung Hoa",
+    "rùa rắn",
+    "linh thú Trung Hoa",
+    "truyện kỳ ảo",
+    "tranh thủy mặc",
+    "Linh Thú Thủy Mặc"
+  ],
+  "source": "",
+  "scenes": [
+    {
+      "heading": "Huyền Vũ 玄武 – Rùa rắn dưới hồ phương Bắc",
+      "text": "",
+      "narration": "Dưới lớp băng hồ, một chiếc mai khổng lồ đang xoay, quấn theo nó là một dải bóng như rắn.",
+      "image_query": "frozen lake dark shadow under ice",
+      "chapter": true
+    },
+    {
+      "heading": "Thần thú phương Bắc",
+      "text": "Tứ tượng: Huyền Vũ ứng với phương Bắc, mùa đông",
+      "narration": "Trong Tứ tượng, Huyền Vũ trấn phương Bắc, ứng với mùa đông. Nó thường được vẽ thành rùa có rắn quấn quanh.",
+      "image_query": "chinese ink wash painting turtle snake",
+      "label": "01"
+    },
+    {
+      "heading": "Vượt hồ theo sao",
+      "text": "Phần sáng tác: chuyến vượt hồ băng trong đêm",
+      "narration": "Phim kể về một chuyến vượt hồ băng trong đêm. Người dẫn đường chỉ dựa vào những vì sao phương Bắc.",
+      "image_query": "frozen lake night stars snow mountains",
+      "label": "02"
+    },
+    {
+      "heading": "Vết rạn chạy theo bóng rắn",
+      "text": "",
+      "narration": "Một vết rạn băng chạy vòng theo bóng rắn bên dưới. Rồi nó tắt hẳn, khi mai rùa nổi lên sát mặt băng.",
+      "image_query": "cracking ice surface close up",
+      "label": "03"
+    },
+    {
+      "heading": "Dẫn lối, hay chặn đường?",
+      "text": "",
+      "narration": "Thứ dưới hồ đang dẫn lối, hay đang chặn đường? Và lớp băng ấy còn chịu được bao lâu?",
+      "image_query": "winter lake mist lone lantern",
+      "label": "04"
+    },
+    {
+      "heading": "Phim dài sắp ra mắt",
+      "text": "Huyền Vũ, rùa rắn dưới hồ phương Bắc",
+      "narration": "Phim dài cùng tên sắp ra mắt trên kênh Linh Thú Thủy Mặc.",
+      "image_query": "chinese ink wash painting snowy mountains"
+    }
+  ]
+}

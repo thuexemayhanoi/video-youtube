@@ -1,0 +1,67 @@
+{
+  "id": "linh-thu-shorts-lo1-2-04-toan-du-va-dan-chim-den-truoc-noi-so",
+  "status": "ready",
+  "task": "linh-thu-shorts-lo1-2",
+  "language": "vi",
+  "format": "short",
+  "title": "Toan Dữ và đàn chim đến trước nỗi sợ",
+  "description": "Toan Dữ là loài chim lạ trong thần thoại Trung Hoa, được Sơn Hải Kinh mô tả hình như rắn, có bốn cánh, sáu mắt, ba chân, tiếng kêu như tự gọi tên mình, và hễ xuất hiện thì nơi đó có điều sợ hãi. Short này là trailer cho phim dài cùng tên.\n\nMô tả con chim và điềm báo dựa trên ghi chép cổ. Câu chuyện ngôi làng và lời đồn lan nhanh hơn đàn chim là phần sáng tác của kênh.\n\nPhim dài: Toan Dữ và đàn chim đến trước nỗi sợ",
+  "tags": [
+    "Toan Dữ",
+    "酸與",
+    "chim Toan Dữ",
+    "điềm báo",
+    "Sơn Hải Kinh",
+    "dị thú Sơn Hải Kinh",
+    "thần thoại Trung Hoa",
+    "linh thú",
+    "truyện kỳ ảo",
+    "tranh thủy mặc",
+    "Linh Thú Thủy Mặc"
+  ],
+  "source": "",
+  "scenes": [
+    {
+      "heading": "Toan Dữ 酸與: một tiếng kêu lạ",
+      "text": "",
+      "narration": "Một đàn chim bay ngang làng. Ai cũng nghe đúng một tiếng kêu, nhưng mỗi người lại nhớ thành một âm khác nhau.",
+      "image_query": "flock of birds over ancient village",
+      "chapter": true
+    },
+    {
+      "heading": "Toan Dữ 酸與",
+      "text": "Sơn Hải Kinh: chim hình như rắn, bốn cánh, sáu mắt, ba chân",
+      "narration": "Sơn Hải Kinh chép về loài chim Toan Dữ, hình như rắn, có bốn cánh, sáu mắt và ba chân.",
+      "image_query": "chinese ink painting strange bird",
+      "label": "01"
+    },
+    {
+      "heading": "Điềm báo",
+      "text": "Tiếng kêu như tự gọi tên; thấy nó thì nơi ấy có điều sợ hãi",
+      "narration": "Tiếng kêu của nó như tự gọi tên mình. Sách ghi rằng nó hiện ra ở đâu, nơi đó sẽ có nỗi sợ.",
+      "image_query": "dark clouds over tiled rooftops",
+      "label": "02"
+    },
+    {
+      "heading": "Lời đồn",
+      "text": "Phần truyện do kênh sáng tác",
+      "narration": "Trong phim, lời đồn lan khắp làng, còn nhanh hơn cả đàn chim.",
+      "image_query": "ancient chinese village lanterns night",
+      "label": "03"
+    },
+    {
+      "heading": "Dáng chim trong vòng trăng",
+      "text": "Bóng cánh nối nhau phủ lên mái ngói",
+      "narration": "Dáng chim lọt vào vòng trăng. Từng bóng cánh nối nhau phủ lên mái ngói.",
+      "image_query": "full moon bird silhouette ink painting",
+      "label": "04"
+    },
+    {
+      "heading": "Nỗi sợ đến từ đâu?",
+      "text": "Phim dài sắp ra mắt trên kênh",
+      "narration": "Nỗi sợ đến từ con chim, hay từ những gì người ta truyền tai nhau? Phim dài cùng tên sắp ra mắt trên Linh Thú Thủy Mặc.",
+      "image_query": "chinese ink wash moonlit roofs",
+      "label": "05"
+    }
+  ]
+}

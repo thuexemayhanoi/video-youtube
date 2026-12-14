@@ -1,0 +1,63 @@
+{
+  "id": "linh-thu-shorts-lo1-1-05-linh-xa-canh-muc-dem-muc-tren-ban-do-cha",
+  "status": "ready",
+  "task": "linh-thu-shorts-lo1-1",
+  "language": "vi",
+  "format": "short",
+  "title": "Linh xà canh mực: đêm mực trên bản đồ chảy ngược",
+  "description": "Linh xà canh mực là sinh vật trong truyện kỳ ảo nguyên bản của kênh, lấy cảm hứng từ không khí thần thoại Trung Hoa và tranh thủy mặc. Đây không phải truyền thuyết có trong văn bản cổ.\n\nShort này là trailer cho câu chuyện về một tấm bản đồ có con sông chảy ngược, một bến bỏ hoang và lối về của một đoàn thuyền.\n\nPhim dài: Đêm mực trên bản đồ chảy ngược dòng",
+  "tags": [
+    "Linh xà canh mực",
+    "truyện kỳ ảo nguyên bản",
+    "thần thoại Trung Hoa",
+    "linh xà",
+    "bản đồ cổ",
+    "truyện kỳ ảo Việt",
+    "tranh thủy mặc",
+    "Linh Thú Thủy Mặc"
+  ],
+  "source": "",
+  "scenes": [
+    {
+      "heading": "Con sông trên giấy chảy ngược",
+      "text": "Truyện kỳ ảo nguyên bản của kênh",
+      "narration": "Mỗi lần thổi tắt nến, người vẽ bản đồ lại thấy con sông trên giấy chảy ngược dòng.",
+      "image_query": "old map candle smoke ink",
+      "chapter": true
+    },
+    {
+      "heading": "Một truyện kỳ ảo nguyên bản",
+      "text": "Không có trong văn bản cổ, do kênh sáng tác",
+      "narration": "Đây là truyện kỳ ảo do kênh sáng tác, không có trong sách cổ. Linh xà canh mực là sinh vật của riêng câu chuyện này.",
+      "image_query": "ink brush rice paper river drawing",
+      "label": "01"
+    },
+    {
+      "heading": "Bến sông bị bỏ hoang",
+      "text": "",
+      "narration": "Tấm bản đồ dẫn người vẽ tới một bến sông bỏ hoang. Cọc thuyền còn đó, nhưng không một bóng người.",
+      "image_query": "abandoned wooden pier misty river",
+      "label": "02"
+    },
+    {
+      "heading": "Mực hóa thành sông thật",
+      "text": "",
+      "narration": "Rồi nét mực trên giấy loang ra, nối liền với dòng sông trước mặt. Giữa dòng, một con rắn bằng mực chậm rãi quay đầu.",
+      "image_query": "serpent river chinese ink wash painting",
+      "label": "03"
+    },
+    {
+      "heading": "Lối về của đoàn thuyền",
+      "text": "Vì sao linh xà phải đổi dòng?",
+      "narration": "Nó đang đổi dòng sông để giữ lối về cho một đoàn thuyền. Nhưng đoàn thuyền ấy đã đi từ bao giờ?",
+      "image_query": "wooden boats foggy river lanterns",
+      "label": "04"
+    },
+    {
+      "heading": "Người vẽ bản đồ là ai?",
+      "text": "Phim dài sắp ra mắt",
+      "narration": "Và người vẽ bản đồ có liên quan gì đến họ? Phim dài cùng tên sắp ra mắt trên kênh.",
+      "image_query": "river mountains night chinese ink painting"
+    }
+  ]
+}

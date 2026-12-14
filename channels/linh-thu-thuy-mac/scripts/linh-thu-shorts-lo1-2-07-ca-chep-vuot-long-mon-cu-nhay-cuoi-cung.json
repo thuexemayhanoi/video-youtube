@@ -1,0 +1,67 @@
+{
+  "id": "linh-thu-shorts-lo1-2-07-ca-chep-vuot-long-mon-cu-nhay-cuoi-cung",
+  "status": "ready",
+  "task": "linh-thu-shorts-lo1-2",
+  "language": "vi",
+  "format": "short",
+  "title": "Cá chép vượt Long Môn, cú nhảy cuối cùng",
+  "description": "Cá chép vượt Long Môn là một mô típ quen thuộc trong thần thoại Trung Hoa: tương truyền con cá nào nhảy qua được Long Môn trên sông Hoàng Hà sẽ hóa thành rồng. Short này là trailer cho phim dài cùng tên.\n\nMô típ Long Môn dựa trên truyền thuyết được lưu truyền lâu đời. Hành trình của một con cá chép qua ba chặng nước lớn là phần sáng tác của kênh.\n\nPhim dài: Cá chép vượt Long Môn, cú nhảy cuối cùng",
+  "tags": [
+    "Cá chép vượt Long Môn",
+    "cá chép hóa rồng",
+    "魚躍龍門",
+    "Long Môn",
+    "sông Hoàng Hà",
+    "thần thoại Trung Hoa",
+    "rồng Trung Hoa",
+    "truyền thuyết",
+    "linh thú",
+    "tranh thủy mặc",
+    "Linh Thú Thủy Mặc"
+  ],
+  "source": "",
+  "scenes": [
+    {
+      "heading": "Cá chép 魚躍龍門: con cá bơi ngược",
+      "text": "",
+      "narration": "Cả đàn cá đã bị dòng nước đẩy lùi. Chỉ một con vẫn bơi ngược về phía tiếng thác.",
+      "image_query": "koi carp swimming upstream river",
+      "chapter": true
+    },
+    {
+      "heading": "Long Môn",
+      "text": "Tương truyền cá nào vượt được Long Môn sẽ hóa rồng",
+      "narration": "Tương truyền trên sông Hoàng Hà có Long Môn, nơi nước dữ đổ xuống. Con cá nào vượt qua được sẽ hóa thành rồng.",
+      "image_query": "chinese ink wash painting waterfall gorge",
+      "label": "01"
+    },
+    {
+      "heading": "Biểu tượng ngàn đời",
+      "text": "Hình ảnh quen thuộc trong văn hóa Á Đông",
+      "narration": "Từ lâu, hình ảnh ấy đã thành biểu tượng của lòng kiên trì vượt khó.",
+      "image_query": "chinese ink painting carp",
+      "label": "02"
+    },
+    {
+      "heading": "Ba chặng nước lớn",
+      "text": "Hành trình do kênh sáng tác",
+      "narration": "Trong phim, ta theo chân một con cá chép qua ba chặng nước lớn, chặng sau dữ hơn chặng trước.",
+      "image_query": "river rapids misty mountains",
+      "label": "03"
+    },
+    {
+      "heading": "Xuyên qua màn nước",
+      "text": "Chiếc bóng trên vách núi kéo dài thành rồng",
+      "narration": "Cá chép xuyên qua màn nước. Chiếc bóng của nó trên vách núi bỗng kéo dài thành hình rồng.",
+      "image_query": "waterfall cliff shadow ink wash",
+      "label": "04"
+    },
+    {
+      "heading": "Điều gì đã đổi thay?",
+      "text": "Phim dài sắp ra mắt trên kênh",
+      "narration": "Thứ đổi thay là con cá, hay chỉ là chiếc bóng trong nước? Phim dài cùng tên sắp ra mắt trên Linh Thú Thủy Mặc.",
+      "image_query": "chinese ink wash dragon water",
+      "label": "05"
+    }
+  ]
+}

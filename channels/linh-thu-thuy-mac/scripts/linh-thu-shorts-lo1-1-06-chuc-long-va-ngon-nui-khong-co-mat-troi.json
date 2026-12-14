@@ -1,0 +1,64 @@
+{
+  "id": "linh-thu-shorts-lo1-1-06-chuc-long-va-ngon-nui-khong-co-mat-troi",
+  "status": "ready",
+  "task": "linh-thu-shorts-lo1-1",
+  "language": "vi",
+  "format": "short",
+  "title": "Chúc Long và ngọn núi không có mặt trời",
+  "description": "Chúc Long là thần rồng mặt người thân rắn trong thần thoại Trung Hoa, được Sơn Hải Kinh chép là nhắm mắt thì tối, mở mắt thì sáng. Short này là trailer cho hành trình đến vùng núi nơi ngày đêm đổi nhịp.\n\nCác chi tiết về Chúc Long dựa trên cổ văn. Đoàn lữ hành và đêm chờ bình minh là phần dựng truyện của kênh.\n\nPhim dài: Chúc Long và ngọn núi không có mặt trời",
+  "tags": [
+    "Chúc Long",
+    "燭龍",
+    "Chúc Âm",
+    "thần thoại Trung Hoa",
+    "Sơn Hải Kinh",
+    "rồng mặt người",
+    "dị thú",
+    "ngày và đêm",
+    "Linh Thú Thủy Mặc"
+  ],
+  "source": "",
+  "scenes": [
+    {
+      "heading": "Con mắt mở trên sườn núi",
+      "text": "燭龍 · Chúc Long",
+      "narration": "Đoàn lữ hành chờ mãi mà bình minh không đến. Rồi trên sườn núi, một con mắt chậm rãi mở ra.",
+      "image_query": "dark mountain night caravan chinese ink wash",
+      "chapter": true
+    },
+    {
+      "heading": "Chúc Long trong Sơn Hải Kinh",
+      "text": "Mặt người, thân rắn, sắc đỏ",
+      "narration": "Sơn Hải Kinh chép Chúc Long mặt người thân rắn, sắc đỏ. Nó nhắm mắt thì trời tối, mở mắt thì trời sáng.",
+      "image_query": "red dragon mountains ink painting",
+      "label": "01"
+    },
+    {
+      "heading": "Không ăn, không ngủ, không thở",
+      "text": "",
+      "narration": "Cổ văn còn ghi nó không ăn, không ngủ, không thở. Một sinh vật nắm giữ nhịp ngày đêm của cả vùng núi.",
+      "image_query": "misty cliffs northern mountains",
+      "label": "02"
+    },
+    {
+      "heading": "Đồng tử đỏ trong vách đá",
+      "text": "",
+      "narration": "Trong phim, đồng tử đỏ mở ra giữa vách đá. Bóng đêm rút dần, như một dải mực bị kéo đi.",
+      "image_query": "red glow rock cliff darkness",
+      "label": "03"
+    },
+    {
+      "heading": "Ngày đêm hay bốn mùa?",
+      "text": "Một đoạn cổ văn khác kể về Chúc Âm và hơi thở đổi mùa",
+      "narration": "Có đoạn cổ văn khác lại kể về Chúc Âm, thở ra đổi thành mùa. Vậy sinh vật ấy giữ ngày đêm, hay giữ cả năm tháng?",
+      "image_query": "ink wash sky dawn mountains",
+      "label": "04"
+    },
+    {
+      "heading": "Nếu mắt không mở lại?",
+      "text": "Phim dài cùng tên sắp ra mắt",
+      "narration": "Và nếu con mắt ấy không mở lại thì sao? Phim dài cùng tên sắp ra mắt trên kênh.",
+      "image_query": "dark mountain silhouette starless sky"
+    }
+  ]
+}

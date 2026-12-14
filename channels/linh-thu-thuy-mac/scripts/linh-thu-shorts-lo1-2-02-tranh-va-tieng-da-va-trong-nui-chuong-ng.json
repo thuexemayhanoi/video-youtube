@@ -1,0 +1,67 @@
+{
+  "id": "linh-thu-shorts-lo1-2-02-tranh-va-tieng-da-va-trong-nui-chuong-ng",
+  "status": "ready",
+  "task": "linh-thu-shorts-lo1-2",
+  "language": "vi",
+  "format": "short",
+  "title": "Tranh và tiếng đá va trong núi Chương Nga",
+  "description": "Tranh là dị thú trong thần thoại Trung Hoa, được Sơn Hải Kinh chép là sống ở núi Chương Nga, hình như báo đỏ, có năm đuôi, một sừng, tiếng kêu như tiếng gõ vào đá. Short này là trailer cho phim dài cùng tên.\n\nMô tả núi và con thú dựa trên ghi chép cổ. Câu chuyện người lên núi tìm ngọc phải chọn giữa quay về và lần theo tiếng kêu là phần sáng tác của kênh.\n\nPhim dài: Tranh và tiếng đá va trong núi Chương Nga",
+  "tags": [
+    "Tranh",
+    "猙",
+    "Tranh thú năm đuôi",
+    "núi Chương Nga",
+    "Sơn Hải Kinh",
+    "dị thú Sơn Hải Kinh",
+    "thần thoại Trung Hoa",
+    "linh thú",
+    "truyện kỳ ảo",
+    "tranh thủy mặc",
+    "Linh Thú Thủy Mặc"
+  ],
+  "source": "",
+  "scenes": [
+    {
+      "heading": "Tranh 猙: tiếng đá va trong khe núi",
+      "text": "",
+      "narration": "Ở một khe núi không bóng người, có tiếng đá va vào nhau. Đều đặn, như nhịp bước chân.",
+      "image_query": "chinese ink wash painting rocky gorge",
+      "chapter": true
+    },
+    {
+      "heading": "Núi Chương Nga",
+      "text": "Sơn Hải Kinh: núi không cây cỏ, nhiều ngọc đá quý",
+      "narration": "Sơn Hải Kinh chép núi Chương Nga không có cây cỏ, chỉ có nhiều ngọc đá quý.",
+      "image_query": "barren rocky mountain jade stones",
+      "label": "01"
+    },
+    {
+      "heading": "Tranh 猙",
+      "text": "Như báo đỏ, năm đuôi, một sừng, tiếng như gõ vào đá",
+      "narration": "Ở đó có loài thú tên Tranh, hình như báo đỏ, năm đuôi, một sừng. Tiếng kêu của nó như tiếng gõ vào đá.",
+      "image_query": "chinese ink painting red leopard",
+      "label": "02"
+    },
+    {
+      "heading": "Quay về hay đi tiếp?",
+      "text": "Câu chuyện do kênh sáng tác",
+      "narration": "Trong phim, một người lên núi tìm ngọc phải chọn: quay về, hay lần theo tiếng đá kia.",
+      "image_query": "ink wash mountain trail cliff",
+      "label": "03"
+    },
+    {
+      "heading": "Dấu chân dừng ở mép vực",
+      "text": "Năm đuôi quét qua màn bụi đá",
+      "narration": "Dấu chân dừng lại ở mép vực. Rồi trong màn bụi đá, năm chiếc đuôi cùng quét qua.",
+      "image_query": "cliff edge dust chinese ink painting",
+      "label": "04"
+    },
+    {
+      "heading": "Ai đang lần theo ai?",
+      "text": "Phim dài sắp ra mắt trên kênh",
+      "narration": "Nếu tiếng đá là tiếng của Tranh, thì từ đầu, ai mới là kẻ đang bị lần theo? Phim dài cùng tên sắp ra mắt trên Linh Thú Thủy Mặc.",
+      "image_query": "chinese ink wash misty cliffs",
+      "label": "05"
+    }
+  ]
+}

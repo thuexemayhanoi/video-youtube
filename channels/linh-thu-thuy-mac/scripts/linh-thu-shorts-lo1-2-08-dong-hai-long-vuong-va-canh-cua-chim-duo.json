@@ -1,0 +1,67 @@
+{
+  "id": "linh-thu-shorts-lo1-2-08-dong-hai-long-vuong-va-canh-cua-chim-duo",
+  "status": "ready",
+  "task": "linh-thu-shorts-lo1-2",
+  "language": "vi",
+  "format": "short",
+  "title": "Đông Hải Long Vương và cánh cửa chìm dưới biển",
+  "description": "Đông Hải Long Vương là vị vua rồng cai quản biển Đông trong thần thoại Trung Hoa, nổi tiếng qua Tây Du Ký với long cung nơi Tôn Ngộ Không đến tìm binh khí và lấy đi cây gậy Như Ý. Short này là trailer cho phim dài cùng tên.\n\nBối cảnh long cung dựa trên Tây Du Ký. Góc nhìn của người lính canh cổng long cung là phần chuyển thể và sáng tác của kênh.\n\nPhim dài: Đông Hải Long Vương và cánh cửa chìm dưới biển",
+  "tags": [
+    "Đông Hải Long Vương",
+    "東海龍王",
+    "Long Vương",
+    "long cung",
+    "Tây Du Ký",
+    "Tôn Ngộ Không",
+    "Như Ý Kim Cô Bổng",
+    "thần thoại Trung Hoa",
+    "rồng Trung Hoa",
+    "tranh thủy mặc",
+    "Linh Thú Thủy Mặc"
+  ],
+  "source": "",
+  "scenes": [
+    {
+      "heading": "Đông Hải Long Vương 東海龍王",
+      "text": "",
+      "narration": "Thủy triều rút xuống, để lộ một hàng bậc đá dẫn thẳng xuống lòng biển.",
+      "image_query": "stone steps leading into sea",
+      "chapter": true
+    },
+    {
+      "heading": "Chúa tể biển Đông",
+      "text": "Theo Tây Du Ký",
+      "narration": "Trong Tây Du Ký, Đông Hải Long Vương cai quản long cung dưới biển Đông, nơi Tôn Ngộ Không từng đến tìm binh khí.",
+      "image_query": "chinese ink wash painting sea dragon",
+      "label": "01"
+    },
+    {
+      "heading": "Báu vật dưới đáy biển",
+      "text": "Như Ý Kim Cô Bổng vốn nằm trong long cung",
+      "narration": "Cây Như Ý Kim Cô Bổng của Ngộ Không vốn là báu vật nằm dưới đáy biển ấy.",
+      "image_query": "golden pillar underwater light",
+      "label": "02"
+    },
+    {
+      "heading": "Người lính canh",
+      "text": "Góc nhìn do kênh sáng tác",
+      "narration": "Phim dài kể lại cuộc viếng thăm ấy qua đôi mắt của một lính canh cổng long cung.",
+      "image_query": "ancient stone gate underwater",
+      "label": "03"
+    },
+    {
+      "heading": "Long cung thức giấc",
+      "text": "Mái long cung sáng lên từng tầng",
+      "narration": "Ta lặn qua cổng đá. Mái long cung sáng lên, từng tầng, từng tầng một.",
+      "image_query": "underwater palace glowing roofs",
+      "label": "04"
+    },
+    {
+      "heading": "Cánh cửa đã mở",
+      "text": "Phim dài sắp ra mắt trên kênh",
+      "narration": "Cánh cửa ấy một khi đã mở, liệu còn đóng lại được không? Phim dài cùng tên sắp ra mắt trên Linh Thú Thủy Mặc.",
+      "image_query": "chinese ink wash ocean waves",
+      "label": "05"
+    }
+  ]
+}

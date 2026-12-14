@@ -1,0 +1,67 @@
+{
+  "id": "linh-thu-shorts-lo1-2-05-quy-bong-thu-mot-chan-trong-con-giong-bi",
+  "status": "ready",
+  "task": "linh-thu-shorts-lo1-2",
+  "language": "vi",
+  "format": "short",
+  "title": "Quỳ, bóng thú một chân trong cơn giông biển",
+  "description": "Quỳ là dị thú trong thần thoại Trung Hoa, được Sơn Hải Kinh chép ở núi Lưu Ba giữa biển Đông, hình như trâu, thân xanh xám, không sừng, chỉ có một chân; mỗi lần ra vào nước là có gió mưa, tiếng như sấm. Short này là trailer cho phim dài cùng tên.\n\nMô tả con thú và hình tượng trống sấm dựa trên ghi chép, truyền thuyết cổ. Hành trình ven biển trong cơn giông là phần sáng tác của kênh.\n\nPhim dài: Quỳ, bóng thú một chân trong cơn giông biển",
+  "tags": [
+    "Quỳ",
+    "夔",
+    "Quỳ ngưu",
+    "thú một chân",
+    "trống sấm",
+    "Sơn Hải Kinh",
+    "dị thú Sơn Hải Kinh",
+    "thần thoại Trung Hoa",
+    "linh thú",
+    "tranh thủy mặc",
+    "Linh Thú Thủy Mặc"
+  ],
+  "source": "",
+  "scenes": [
+    {
+      "heading": "Quỳ 夔: một dấu chân dưới vách đá",
+      "text": "",
+      "narration": "Sét lóe ba lần. Lần nào dưới vách đá cũng chỉ hiện ra một dấu chân mới.",
+      "image_query": "lightning over sea cliff",
+      "chapter": true
+    },
+    {
+      "heading": "Quỳ 夔",
+      "text": "Sơn Hải Kinh: như trâu, thân xanh xám, không sừng, một chân",
+      "narration": "Sơn Hải Kinh chép về loài thú Quỳ ở núi Lưu Ba giữa biển Đông, hình như trâu, thân xanh xám, không sừng, chỉ có một chân.",
+      "image_query": "chinese ink painting ox stormy sea",
+      "label": "01"
+    },
+    {
+      "heading": "Gió mưa theo bước chân",
+      "text": "Ra vào nước ắt có gió mưa, tiếng như sấm",
+      "narration": "Mỗi lần nó ra vào nước là có gió mưa, tiếng như sấm. Tương truyền Hoàng Đế lấy da nó làm trống.",
+      "image_query": "ancient war drum",
+      "label": "02"
+    },
+    {
+      "heading": "Hành trình ven biển",
+      "text": "Phần truyện do kênh sáng tác",
+      "narration": "Trong phim, một hành trình men theo bờ biển, lần theo tiếng sấm không đến từ trời.",
+      "image_query": "stormy coastline ink wash painting",
+      "label": "03"
+    },
+    {
+      "heading": "Tiếng trống trầm",
+      "text": "Dấu chân chìm vào cát, sóng dâng theo nhịp",
+      "narration": "Dấu chân chìm xuống bờ cát. Sóng đánh lên theo từng nhịp trống trầm.",
+      "image_query": "waves crashing sandy shore storm",
+      "label": "04"
+    },
+    {
+      "heading": "Ai đang đánh trống?",
+      "text": "Phim dài sắp ra mắt trên kênh",
+      "narration": "Nếu Quỳ đã thành mặt trống, thì tiếng trống trong cơn giông kia là của ai? Phim dài cùng tên sắp ra mắt trên Linh Thú Thủy Mặc.",
+      "image_query": "chinese ink wash rain sea",
+      "label": "05"
+    }
+  ]
+}

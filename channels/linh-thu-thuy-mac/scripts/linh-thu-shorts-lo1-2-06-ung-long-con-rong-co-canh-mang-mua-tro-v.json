@@ -1,0 +1,67 @@
+{
+  "id": "linh-thu-shorts-lo1-2-06-ung-long-con-rong-co-canh-mang-mua-tro-v",
+  "status": "ready",
+  "task": "linh-thu-shorts-lo1-2",
+  "language": "vi",
+  "format": "short",
+  "title": "Ứng Long, con rồng có cánh mang mưa trở về",
+  "description": "Ứng Long là con rồng có cánh trong thần thoại Trung Hoa. Sơn Hải Kinh chép Ứng Long từng giết Xi Vưu và Khoa Phụ, rồi không thể trở lên trời, nên hạ giới thường hạn hán; gặp hạn, người ta dựng hình Ứng Long để được mưa lớn. Short này là trailer cho phim dài cùng tên.\n\nPhần về Ứng Long và mưa dựa trên ghi chép, truyền thuyết cổ. Câu chuyện người đưa tin băng qua đồng hạn là phần sáng tác của kênh.\n\nPhim dài: Ứng Long, con rồng có cánh mang mưa trở về",
+  "tags": [
+    "Ứng Long",
+    "應龍",
+    "rồng có cánh",
+    "rồng mang mưa",
+    "Xi Vưu",
+    "Sơn Hải Kinh",
+    "thần thoại Trung Hoa",
+    "rồng Trung Hoa",
+    "linh thú",
+    "tranh thủy mặc",
+    "Linh Thú Thủy Mặc"
+  ],
+  "source": "",
+  "scenes": [
+    {
+      "heading": "Ứng Long 應龍: bóng cánh trên đồng hạn",
+      "text": "",
+      "narration": "Đất nứt suốt một mùa. Rồi một bóng cánh khổng lồ lướt qua, mà trời không một tiếng sấm.",
+      "image_query": "cracked dry earth drought field",
+      "chapter": true
+    },
+    {
+      "heading": "Ứng Long 應龍",
+      "text": "Con rồng có cánh trong thần thoại Trung Hoa",
+      "narration": "Ứng Long được truyền lại là con rồng có cánh. Sơn Hải Kinh chép nó từng giết Xi Vưu và Khoa Phụ.",
+      "image_query": "chinese ink wash painting dragon clouds",
+      "label": "01"
+    },
+    {
+      "heading": "Không thể trở về trời",
+      "text": "Sách cổ: gặp hạn, dựng hình Ứng Long thì được mưa lớn",
+      "narration": "Sau đó nó không thể lên trời nữa, nên hạ giới thường hạn hán. Gặp hạn, người ta dựng hình Ứng Long để cầu mưa lớn.",
+      "image_query": "ancient chinese altar rain ritual",
+      "label": "02"
+    },
+    {
+      "heading": "Người đưa tin",
+      "text": "Góc nhìn do kênh sáng tác",
+      "narration": "Trong phim, một người đưa tin băng qua đồng hạn, mang theo một tin chưa ai dám tin.",
+      "image_query": "lone traveler dusty road ink painting",
+      "label": "03"
+    },
+    {
+      "heading": "Vệt mưa đầu tiên",
+      "text": "Hai lớp cánh rẽ mây, mưa chạy về chân thành",
+      "narration": "Hai lớp cánh rẽ đôi tầng mây. Một vệt mưa chạy thẳng về chân thành.",
+      "image_query": "rain over ancient city wall",
+      "label": "04"
+    },
+    {
+      "heading": "Mưa về, rồng có về?",
+      "text": "Phim dài sắp ra mắt trên kênh",
+      "narration": "Nếu Ứng Long chẳng thể trở về trời, cơn mưa ấy đã phải đổi bằng gì? Phim dài cùng tên sắp ra mắt trên Linh Thú Thủy Mặc.",
+      "image_query": "chinese ink wash storm clouds mountains",
+      "label": "05"
+    }
+  ]
+}

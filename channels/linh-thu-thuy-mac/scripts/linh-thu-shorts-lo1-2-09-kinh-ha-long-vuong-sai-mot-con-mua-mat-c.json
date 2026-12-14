@@ -1,0 +1,67 @@
+{
+  "id": "linh-thu-shorts-lo1-2-09-kinh-ha-long-vuong-sai-mot-con-mua-mat-c",
+  "status": "ready",
+  "task": "linh-thu-shorts-lo1-2",
+  "language": "vi",
+  "format": "short",
+  "title": "Kính Hà Long Vương, sai một cơn mưa mất cả dòng sông",
+  "description": "Kính Hà Long Vương là vị long vương sông Kính trong thần thoại Trung Hoa, gắn với tích cá cược giờ mưa trong Tây Du Ký: đánh cược với thầy bói Viên Thủ Thành rồi tự ý đổi giờ và lượng mưa trái chiếu chỉ Thiên Đình. Short này là trailer cho phim dài cùng tên.\n\nCốt truyện dựa trên tích cổ trong Tây Du Ký. Cách dựng cảnh, thoại và nhịp kịch tính quanh quyết định trước cơn mưa là phần chuyển thể của kênh.\n\nPhim dài: Kính Hà Long Vương, sai một cơn mưa mất cả dòng sông",
+  "tags": [
+    "Kính Hà Long Vương",
+    "涇河龍王",
+    "Long Vương sông Kính",
+    "Viên Thủ Thành",
+    "Tây Du Ký",
+    "lệnh trời",
+    "thần thoại Trung Hoa",
+    "rồng Trung Hoa",
+    "tích cổ",
+    "tranh thủy mặc",
+    "Linh Thú Thủy Mặc"
+  ],
+  "source": "",
+  "scenes": [
+    {
+      "heading": "Kính Hà Long Vương 涇河龍王",
+      "text": "",
+      "narration": "Tờ ghi giờ mưa đã chốt. Vậy mà Long Vương vẫn ra lệnh cho mây đến muộn.",
+      "image_query": "dark rain clouds over river",
+      "chapter": true
+    },
+    {
+      "heading": "Lời đồn ở Trường An",
+      "text": "Theo Tây Du Ký",
+      "narration": "Trong Tây Du Ký, Kính Hà Long Vương nghe nói ở Trường An có một thầy bói đoán mưa không sai.",
+      "image_query": "ancient chinese city street lanterns",
+      "label": "01"
+    },
+    {
+      "heading": "Một ván cược",
+      "text": "Thầy bói Viên Thủ Thành đoán trước giờ mưa và lượng mưa",
+      "narration": "Long Vương đánh cược với thầy bói Viên Thủ Thành về giờ mưa và lượng mưa ngày hôm sau.",
+      "image_query": "ink brush paper scroll table",
+      "label": "02"
+    },
+    {
+      "heading": "Lệnh trời trùng khớp",
+      "text": "Chiếu chỉ giống hệt lời thầy bói",
+      "narration": "Rồi chiếu chỉ Thiên Đình truyền xuống, trùng khớp với lời đoán. Long Vương quyết định đổi giờ, bớt mưa.",
+      "image_query": "chinese imperial scroll ink",
+      "label": "03"
+    },
+    {
+      "heading": "Mực nhòe trên lệnh trời",
+      "text": "Mưa rơi qua đồng hồ nước",
+      "narration": "Mưa rơi qua đồng hồ nước. Nét mực trên lệnh trời nhòe dần.",
+      "image_query": "rain dripping ancient water clock",
+      "label": "04"
+    },
+    {
+      "heading": "Cái giá của một canh giờ",
+      "text": "Phim dài sắp ra mắt trên kênh",
+      "narration": "Thắng một ván cược, nhưng trái lệnh trời thì phải trả bằng gì? Phim dài cùng tên sắp ra mắt trên Linh Thú Thủy Mặc.",
+      "image_query": "chinese ink wash river storm",
+      "label": "05"
+    }
+  ]
+}

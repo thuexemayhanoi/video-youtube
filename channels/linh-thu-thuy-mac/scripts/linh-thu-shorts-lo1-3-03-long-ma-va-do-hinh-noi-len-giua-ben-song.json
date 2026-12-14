@@ -1,0 +1,65 @@
+{
+  "id": "linh-thu-shorts-lo1-3-03-long-ma-va-do-hinh-noi-len-giua-ben-song",
+  "status": "ready",
+  "task": "linh-thu-shorts-lo1-3",
+  "language": "vi",
+  "format": "short",
+  "title": "Long Mã và đồ hình nổi lên giữa bến sông",
+  "description": "Long Mã 龍馬 là linh thú đầu rồng mình ngựa trong thần thoại Trung Hoa. Tương truyền Long Mã hiện lên từ sông, mang trên lưng đồ hình được gọi là Hà đồ, và mỗi dị bản lại kể khác nhau.\n\nShort này là trailer cho phim dài cùng tên. Phim phân biệt các lời truyền lại với cuộc gặp hư cấu của người chép sử, phần do kênh sáng tác.\nPhim dài: Long Mã và đồ hình nổi lên giữa bến sông",
+  "tags": [
+    "Long Mã",
+    "龍馬",
+    "Hà đồ",
+    "thần thoại Trung Hoa",
+    "Phục Hy",
+    "linh thú Trung Hoa",
+    "truyền thuyết cổ",
+    "truyện kỳ ảo",
+    "tranh thủy mặc",
+    "Linh Thú Thủy Mặc"
+  ],
+  "source": "",
+  "scenes": [
+    {
+      "heading": "Long Mã 龍馬 – Đồ hình giữa bến sông",
+      "text": "",
+      "narration": "Từ màn sương bến sông, một con vật bước ra, trên lưng hiện những dấu không ai đọc được.",
+      "image_query": "misty river bank dawn ink painting",
+      "chapter": true
+    },
+    {
+      "heading": "Long Mã và Hà đồ",
+      "text": "Tương truyền Long Mã mang Hà đồ lên từ sông",
+      "narration": "Tương truyền thời Phục Hy, Long Mã hiện lên từ sông, trên lưng mang đồ hình gọi là Hà đồ. Mỗi dị bản lại kể và giải thích khác nhau.",
+      "image_query": "chinese ink wash painting dragon horse river",
+      "label": "01"
+    },
+    {
+      "heading": "Người chép sử bên bến nước",
+      "text": "Phần sáng tác: một cuộc gặp hư cấu",
+      "narration": "Phim của kênh dựng một cuộc gặp hư cấu. Một người chép sử chờ bên bến nước, tay cầm bút mà chưa dám viết.",
+      "image_query": "calligraphy brush ink stone riverside",
+      "label": "02"
+    },
+    {
+      "heading": "Các dấu nối thành đồ hình",
+      "text": "",
+      "narration": "Nước chảy khỏi bờm con vật. Những dấu trên lưng nó lần lượt nối vào nhau, thành một đồ hình.",
+      "image_query": "horse mane water splash mist",
+      "label": "03"
+    },
+    {
+      "heading": "Nên chép điều gì?",
+      "text": "",
+      "narration": "Ông nên chép điều mắt thấy, hay điều người đời muốn tin? Và đồ hình ấy thực sự nói gì?",
+      "image_query": "old paper scroll ink dots",
+      "label": "04"
+    },
+    {
+      "heading": "Phim dài sắp ra mắt",
+      "text": "Long Mã và đồ hình nổi lên giữa bến sông",
+      "narration": "Phim dài cùng tên sắp ra mắt trên kênh Linh Thú Thủy Mặc.",
+      "image_query": "chinese ink wash painting river fog"
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "linh-thu-shorts-lo1-3-04-vo-chi-ky-bong-thuy-quai-duoi-song-hoai",
+  "status": "ready",
+  "task": "linh-thu-shorts-lo1-3",
+  "language": "vi",
+  "format": "short",
+  "title": "Vô Chi Kỳ, bóng thủy quái dưới sông Hoài",
+  "description": "Vô Chi Kỳ 無支祁 là thủy quái sông Hoài trong thần thoại Trung Hoa. Tương truyền nó có hình dạng giống vượn, và bị khóa xích giam dưới chân núi trong thời Đại Vũ trị thủy.\n\nShort này là trailer cho phim dài cùng tên. Phần tích cổ được kể như lời truyền lại, còn việc những người giữ bến lần theo dấu thủy quái là phần sáng tác của kênh.\nPhim dài: Vô Chi Kỳ, bóng thủy quái dưới sông Hoài",
+  "tags": [
+    "Vô Chi Kỳ",
+    "無支祁",
+    "thủy quái sông Hoài",
+    "Đại Vũ trị thủy",
+    "thần thoại Trung Hoa",
+    "thủy quái",
+    "yêu quái Trung Hoa",
+    "truyện kỳ ảo",
+    "tranh thủy mặc",
+    "Linh Thú Thủy Mặc"
+  ],
+  "source": "",
+  "scenes": [
+    {
+      "heading": "Vô Chi Kỳ 無支祁 – Bóng dưới sông Hoài",
+      "text": "",
+      "narration": "Giữa đợt nước xoáy, dây neo trên bờ bỗng căng lên, như có thứ gì kéo từ đáy sông.",
+      "image_query": "taut mooring rope stormy river",
+      "chapter": true
+    },
+    {
+      "heading": "Thủy quái sông Hoài",
+      "text": "Tương truyền: bị khóa xích dưới chân núi thời Đại Vũ trị thủy",
+      "narration": "Tương truyền Vô Chi Kỳ là thủy quái sông Hoài, hình dạng giống vượn. Khi Đại Vũ trị thủy, nó bị khóa xích và giam dưới chân núi.",
+      "image_query": "chinese ink wash painting flood river mountain",
+      "label": "01"
+    },
+    {
+      "heading": "Theo dấu dòng sông",
+      "text": "Phần sáng tác: lần theo những biến động của nước",
+      "narration": "Trong phim, những người giữ bến lần theo dấu nó qua từng biến động lạ. Nước xoáy, rồi lặng, rồi lại xoáy.",
+      "image_query": "whirlpool river ink painting",
+      "label": "02"
+    },
+    {
+      "heading": "Xích chìm thành một đường dài",
+      "text": "",
+      "narration": "Một bóng đen trồi lên giữa xoáy nước. Phía sau nó, sợi xích chìm xuống thành một đường dài không thấy điểm cuối.",
+      "image_query": "iron chain sinking dark water",
+      "label": "03"
+    },
+    {
+      "heading": "Đầu kia sợi xích ở đâu?",
+      "text": "",
+      "narration": "Sợi xích ấy còn giữ được nó bao lâu nữa? Hay chính nó đang kéo sợi xích lên?",
+      "image_query": "misty mountain foot river ink",
+      "label": "04"
+    },
+    {
+      "heading": "Phim dài sắp ra mắt",
+      "text": "Vô Chi Kỳ, bóng thủy quái dưới sông Hoài",
+      "narration": "Phim dài cùng tên sắp ra mắt trên kênh Linh Thú Thủy Mặc.",
+      "image_query": "chinese ink wash painting river dusk"
+    }
+  ]
+}

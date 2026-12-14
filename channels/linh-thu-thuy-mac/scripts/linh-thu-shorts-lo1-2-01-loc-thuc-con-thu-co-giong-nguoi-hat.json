@@ -1,0 +1,66 @@
+{
+  "id": "linh-thu-shorts-lo1-2-01-loc-thuc-con-thu-co-giong-nguoi-hat",
+  "status": "ready",
+  "task": "linh-thu-shorts-lo1-2",
+  "language": "vi",
+  "format": "short",
+  "title": "Lộc Thục, con thú có giọng người hát",
+  "description": "Lộc Thục là một dị thú trong thần thoại Trung Hoa, được Sơn Hải Kinh mô tả với hình dáng như ngựa, đầu trắng, vằn như hổ, đuôi đỏ, và tiếng kêu giống tiếng người ca hát. Short này là trailer cho phim dài cùng tên trên kênh.\n\nPhần mô tả con thú dựa trên ghi chép cổ. Câu chuyện người đốn củi và hai người lần theo tiếng hát là phần sáng tác của kênh, kể theo phong cách tranh thủy mặc.\n\nPhim dài: Lộc Thục, con thú có giọng người hát",
+  "tags": [
+    "Lộc Thục",
+    "鹿蜀",
+    "Sơn Hải Kinh",
+    "dị thú Sơn Hải Kinh",
+    "thần thoại Trung Hoa",
+    "linh thú",
+    "thần thú cổ đại",
+    "truyện kỳ ảo",
+    "tranh thủy mặc",
+    "Linh Thú Thủy Mặc"
+  ],
+  "source": "",
+  "scenes": [
+    {
+      "heading": "Lộc Thục 鹿蜀: giọng hát trong rừng",
+      "text": "",
+      "narration": "Giữa rừng sâu, người đốn củi khựng lại. Có ai đó đang hát, bằng một giọng anh từng nghe ở đâu rồi.",
+      "image_query": "chinese ink wash painting misty forest",
+      "chapter": true
+    },
+    {
+      "heading": "Lộc Thục 鹿蜀",
+      "text": "Sơn Hải Kinh: hình như ngựa, đầu trắng, vằn như hổ, đuôi đỏ",
+      "narration": "Sơn Hải Kinh ghi về một loài thú tên Lộc Thục, hình như ngựa, đầu trắng, vằn như hổ, đuôi đỏ.",
+      "image_query": "chinese ink painting white horse",
+      "label": "01"
+    },
+    {
+      "heading": "Tiếng kêu như tiếng hát",
+      "text": "Sách cổ chép tiếng của nó giống tiếng người cất lời ca",
+      "narration": "Điều lạ nhất là tiếng kêu của nó, được chép lại giống như tiếng người cất lời ca.",
+      "image_query": "ink wash mountain valley fog",
+      "label": "02"
+    },
+    {
+      "heading": "Hai người, hai hướng",
+      "text": "Phần truyện do kênh sáng tác",
+      "narration": "Trong phim, hai người cùng nghe một tiếng hát ấy. Nhưng mỗi người lại lần theo một hướng khác nhau.",
+      "image_query": "chinese ink painting forked mountain path",
+      "label": "03"
+    },
+    {
+      "heading": "Sương tan sau lưng con thú",
+      "text": "Họa tiết trên thân nổi lên theo từng nốt hát",
+      "narration": "Sương tan sau lưng con thú. Từng vằn trên thân nó sáng dần lên, theo đúng nhịp từng nốt hát.",
+      "image_query": "ink wash tiger stripes mist",
+      "label": "04"
+    },
+    {
+      "heading": "Ai đã đi đúng đường?",
+      "text": "Phim dài sắp ra mắt trên kênh",
+      "narration": "Tiếng hát quen thuộc kia là của ai, và ai trong hai người đã đi đúng đường? Phim dài cùng tên sắp ra mắt trên Linh Thú Thủy Mặc.",
+      "image_query": "chinese ink wash painting misty mountains",
+      "label": "05"
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "linh-thu-shorts-lo1-3-06-thanh-long-bong-rong-tran-cua-dong",
+  "status": "ready",
+  "task": "linh-thu-shorts-lo1-3",
+  "language": "vi",
+  "format": "short",
+  "title": "Thanh Long, bóng rồng trấn cửa Đông",
+  "description": "Thanh Long 青龍 là thần thú phương Đông trong Tứ tượng của thần thoại Trung Hoa, ứng với mùa xuân và bảy chòm sao phía Đông bầu trời.\n\nShort này là trailer cho phim dài cùng tên. Phần Tứ tượng được giới thiệu theo quan niệm cổ, còn hành trình của người xem sao đi tìm lý do cửa Đông được vẽ rồng là phần sáng tác của kênh.\nPhim dài: Thanh Long, bóng rồng trấn cửa Đông",
+  "tags": [
+    "Thanh Long",
+    "青龍",
+    "Tứ tượng",
+    "thần thú phương Đông",
+    "thần thoại Trung Hoa",
+    "nhị thập bát tú",
+    "rồng xanh",
+    "truyện kỳ ảo",
+    "tranh thủy mặc",
+    "Linh Thú Thủy Mặc"
+  ],
+  "source": "",
+  "scenes": [
+    {
+      "heading": "Thanh Long 青龍 – Bóng rồng trấn cửa Đông",
+      "text": "",
+      "narration": "Cửa Đông đã đóng kín. Nhưng phía trên cổng, những vì sao đang nối thành sống lưng một con rồng.",
+      "image_query": "ancient city gate starry night",
+      "chapter": true
+    },
+    {
+      "heading": "Thần thú phương Đông",
+      "text": "Tứ tượng: Thanh Long ứng với phương Đông, mùa xuân",
+      "narration": "Trong Tứ tượng, Thanh Long ứng với phương Đông và mùa xuân. Bảy chòm sao phía Đông bầu trời được hình dung thành thân rồng.",
+      "image_query": "chinese ink wash painting azure dragon clouds",
+      "label": "01"
+    },
+    {
+      "heading": "Người xem sao",
+      "text": "Phần sáng tác: vì sao cửa Đông được vẽ rồng?",
+      "narration": "Phim theo chân một người xem sao. Ông muốn biết vì sao trên cổng Đông của thành, người xưa lại vẽ rồng.",
+      "image_query": "old city wall watchtower night stars",
+      "label": "02"
+    },
+    {
+      "heading": "Sao tan thành vảy",
+      "text": "",
+      "narration": "Khi trời xanh dần, đường sao tan thành từng lớp vảy. Một bóng rồng đi ngang mái thành.",
+      "image_query": "dragon over city roof dawn ink",
+      "label": "03"
+    },
+    {
+      "heading": "Rồng đang canh giữ điều gì?",
+      "text": "",
+      "narration": "Nó đi qua để canh giữ, hay để báo trước một điều sắp đến từ phương Đông?",
+      "image_query": "sunrise misty mountains east",
+      "label": "04"
+    },
+    {
+      "heading": "Phim dài sắp ra mắt",
+      "text": "Thanh Long, bóng rồng trấn cửa Đông",
+      "narration": "Phim dài cùng tên sắp ra mắt trên kênh Linh Thú Thủy Mặc.",
+      "image_query": "chinese ink wash painting dawn sky"
+    }
+  ]
+}

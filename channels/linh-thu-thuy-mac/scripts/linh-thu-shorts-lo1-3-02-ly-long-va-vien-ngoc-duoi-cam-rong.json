@@ -1,0 +1,65 @@
+{
+  "id": "linh-thu-shorts-lo1-3-02-ly-long-va-vien-ngoc-duoi-cam-rong",
+  "status": "ready",
+  "task": "linh-thu-shorts-lo1-3",
+  "language": "vi",
+  "format": "short",
+  "title": "Ly Long và viên ngọc dưới cằm rồng",
+  "description": "Ly Long 驪龍, con rồng đen giữ viên ngọc nghìn vàng nơi vực sâu, là một hình ảnh quen thuộc của thần thoại Trung Hoa. Sách Trang Tử có ngụ ngôn kể rằng người lấy được ngọc chỉ thoát vì rồng đang ngủ.\n\nShort này là trailer cho phim dài cùng tên. Ngụ ngôn được kể lại ngắn gọn, còn hành trình của người thợ lặn sau lần lặn đầu là phần sáng tác của kênh.\nPhim dài: Ly Long và viên ngọc dưới cằm rồng",
+  "tags": [
+    "Ly Long",
+    "驪龍",
+    "ngọc dưới cằm rồng",
+    "thần thoại Trung Hoa",
+    "ngụ ngôn Trang Tử",
+    "rồng đen",
+    "truyền thuyết rồng",
+    "truyện kỳ ảo",
+    "tranh thủy mặc",
+    "Linh Thú Thủy Mặc"
+  ],
+  "source": "",
+  "scenes": [
+    {
+      "heading": "Ly Long 驪龍 – Viên ngọc dưới cằm rồng",
+      "text": "",
+      "narration": "Người thợ lặn đã cầm được viên ngọc, khi thứ canh giữ nó vẫn còn đang ngủ.",
+      "image_query": "glowing pearl deep dark water",
+      "chapter": true
+    },
+    {
+      "heading": "Ngụ ngôn trong sách Trang Tử",
+      "text": "Ngọc nghìn vàng nằm dưới cằm rồng đen nơi vực sâu",
+      "narration": "Sách Trang Tử có một ngụ ngôn: viên ngọc nghìn vàng nằm dưới cằm rồng đen nơi vực sâu. Lấy được nó, chỉ là nhờ rồng đang ngủ.",
+      "image_query": "chinese ink wash painting black dragon abyss",
+      "label": "01"
+    },
+    {
+      "heading": "Lần lặn đầu tiên",
+      "text": "Phần sáng tác: người thợ lặn trở về cùng viên ngọc",
+      "narration": "Phim của kênh dựng tiếp từ đó. Người thợ lặn trở về bình an, nhưng cả làng chài đã thấy ánh ngọc.",
+      "image_query": "fishing village river mist ink painting",
+      "label": "02"
+    },
+    {
+      "heading": "Đồng tử rồng trong mặt ngọc",
+      "text": "",
+      "narration": "Rồi anh lặn xuống lần nữa. Bàn tay vừa chạm ngọc, mặt ngọc sáng lên, phản chiếu một con ngươi rồng.",
+      "image_query": "dragon eye reflection pearl dark water",
+      "label": "03"
+    },
+    {
+      "heading": "Rồng đã thức từ bao giờ?",
+      "text": "",
+      "narration": "Con ngươi ấy mở ra từ lúc nào? Và lần này, anh phải trả giá bằng gì?",
+      "image_query": "deep pool ripples moonlight ink",
+      "label": "04"
+    },
+    {
+      "heading": "Phim dài sắp ra mắt",
+      "text": "Ly Long và viên ngọc dưới cằm rồng",
+      "narration": "Xem trọn câu chuyện trong phim dài cùng tên, sắp ra mắt trên kênh Linh Thú Thủy Mặc.",
+      "image_query": "chinese ink wash painting river mountains"
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "id": "linh-thu-shorts-lo1-1-08-tat-phuong-bong-chim-mot-chan-ben-troi-d",
+  "status": "ready",
+  "task": "linh-thu-shorts-lo1-1",
+  "language": "vi",
+  "format": "short",
+  "title": "Tất Phương, bóng chim một chân bên trời đỏ",
+  "description": "Tất Phương là chim lửa một chân trong thần thoại Trung Hoa, được Tây Sơn Kinh chép là dáng như hạc, hễ xuất hiện ở đâu thì nơi đó có lửa lạ. Short này là trailer cho phim dài về điềm lửa bên trời đỏ.\n\nHình dáng và điềm báo của Tất Phương dựa trên Sơn Hải Kinh. Chặng đường qua cánh rừng khô là phần hư cấu của kênh.\n\nPhim dài: Tất Phương, bóng chim một chân bên trời đỏ",
+  "tags": [
+    "Tất Phương",
+    "畢方",
+    "chim lửa",
+    "thần thoại Trung Hoa",
+    "Sơn Hải Kinh",
+    "Tây Sơn Kinh",
+    "dị thú",
+    "điềm lửa",
+    "Linh Thú Thủy Mặc"
+  ],
+  "source": "",
+  "scenes": [
+    {
+      "heading": "Tiếng chim lạ, đèn lần lượt tắt",
+      "text": "畢方 · Tất Phương",
+      "narration": "Sau một tiếng chim lạ, những ngọn đèn trong thung lũng lần lượt tắt. Không hề có gió.",
+      "image_query": "valley lanterns night chinese ink wash",
+      "chapter": true
+    },
+    {
+      "heading": "Chim một chân trong Sơn Hải Kinh",
+      "text": "Dáng như hạc, một chân, lông xanh vằn đỏ, mỏ trắng",
+      "narration": "Tây Sơn Kinh chép chim Tất Phương dáng như hạc, chỉ có một chân. Lông xanh vằn đỏ, mỏ trắng, tiếng kêu như tự gọi tên mình.",
+      "image_query": "crane one leg ink painting",
+      "label": "01"
+    },
+    {
+      "heading": "Điềm lửa",
+      "text": "Thấy ở đâu, nơi đó có lửa lạ",
+      "narration": "Sách còn ghi, Tất Phương xuất hiện ở đâu thì nơi đó có lửa lạ. Nó báo trước tai họa, hay chính nó mang lửa đến?",
+      "image_query": "red sky dry forest smoke",
+      "label": "02"
+    },
+    {
+      "heading": "Hành trình qua rừng khô",
+      "text": "Phần hành trình do kênh hư cấu",
+      "narration": "Trong phim, một đoàn người băng qua cánh rừng khô hạn. Họ nghe tiếng kêu ấy vọng lại từ phía trời đỏ.",
+      "image_query": "withered trees forest path dusk",
+      "label": "03"
+    },
+    {
+      "heading": "Ánh đỏ trên mặt nước",
+      "text": "",
+      "narration": "Một chân chim khẽ chạm mặt nước. Ánh đỏ chạy dọc theo từng vệt gợn.",
+      "image_query": "red reflection water ripples",
+      "label": "04"
+    },
+    {
+      "heading": "Lửa sẽ đến từ đâu?",
+      "text": "Phim dài cùng tên sắp ra mắt",
+      "narration": "Ngọn lửa ấy sẽ bùng lên ở đâu? Phim dài cùng tên sắp ra mắt trên kênh.",
+      "image_query": "crimson sky mountains chinese ink painting"
+    }
+  ]
+}

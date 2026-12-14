@@ -1,0 +1,65 @@
+{
+  "id": "linh-thu-shorts-lo1-3-08-chu-tuoc-canh-chim-do-truoc-cua-nam",
+  "status": "ready",
+  "task": "linh-thu-shorts-lo1-3",
+  "language": "vi",
+  "format": "short",
+  "title": "Chu Tước, cánh chim đỏ trước cửa Nam",
+  "description": "Chu Tước 朱雀 là chim đỏ trấn phương Nam trong Tứ tượng của thần thoại Trung Hoa, ứng với mùa hạ và bảy chòm sao phía Nam bầu trời.\n\nShort này là trailer cho phim dài cùng tên. Phần Tứ tượng được kể theo quan niệm cổ, còn đêm tìm chim qua lời người gác thành và hoa văn trên ngói là phần sáng tác của kênh.\nPhim dài: Chu Tước, cánh chim đỏ trước cửa Nam",
+  "tags": [
+    "Chu Tước",
+    "朱雀",
+    "Tứ tượng",
+    "thần thú phương Nam",
+    "thần thoại Trung Hoa",
+    "chim đỏ",
+    "linh thú Trung Hoa",
+    "truyện kỳ ảo",
+    "tranh thủy mặc",
+    "Linh Thú Thủy Mặc"
+  ],
+  "source": "",
+  "scenes": [
+    {
+      "heading": "Chu Tước 朱雀 – Cánh chim đỏ cửa Nam",
+      "text": "",
+      "narration": "Khi ngọn đèn cuối phố vừa tắt, một cánh chim đỏ hiện lên trên nền trời phía Nam.",
+      "image_query": "old street lanterns night sky",
+      "chapter": true
+    },
+    {
+      "heading": "Thần điểu phương Nam",
+      "text": "Tứ tượng: Chu Tước ứng với phương Nam, mùa hạ",
+      "narration": "Trong Tứ tượng, Chu Tước là chim đỏ trấn phương Nam, ứng với mùa hạ. Bảy chòm sao phía Nam được hình dung thành dáng chim.",
+      "image_query": "chinese ink wash painting red bird",
+      "label": "01"
+    },
+    {
+      "heading": "Lời kể người gác thành",
+      "text": "Phần sáng tác: lần theo hoa văn trên ngói",
+      "narration": "Trong phim, một người đi tìm cánh chim ấy. Anh chỉ có lời kể của người gác thành và hoa văn trên những viên ngói cũ.",
+      "image_query": "ancient roof tiles pattern close",
+      "label": "02"
+    },
+    {
+      "heading": "Cánh đỏ quét qua mặt trăng",
+      "text": "",
+      "narration": "Một cánh đỏ quét ngang mặt trăng. Mái ngói cả dãy phố hắt lên ánh đỏ, rồi tắt.",
+      "image_query": "red wing full moon rooftops",
+      "label": "03"
+    },
+    {
+      "heading": "Vì sao chim chỉ đến khi đèn tắt?",
+      "text": "",
+      "narration": "Vì sao chim chỉ hiện khi đèn cuối phố tắt? Và hoa văn trên ngói đang chỉ đường đến đâu?",
+      "image_query": "dark alley extinguished lantern",
+      "label": "04"
+    },
+    {
+      "heading": "Phim dài sắp ra mắt",
+      "text": "Chu Tước, cánh chim đỏ trước cửa Nam",
+      "narration": "Phim dài cùng tên sắp ra mắt trên kênh Linh Thú Thủy Mặc.",
+      "image_query": "chinese ink wash painting moon mountains"
+    }
+  ]
+}

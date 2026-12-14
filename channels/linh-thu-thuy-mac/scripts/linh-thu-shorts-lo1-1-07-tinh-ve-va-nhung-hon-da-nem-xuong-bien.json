@@ -1,0 +1,64 @@
+{
+  "id": "linh-thu-shorts-lo1-1-07-tinh-ve-va-nhung-hon-da-nem-xuong-bien",
+  "status": "ready",
+  "task": "linh-thu-shorts-lo1-1",
+  "language": "vi",
+  "format": "short",
+  "title": "Tinh Vệ và những hòn đá ném xuống biển",
+  "description": "Tinh Vệ là loài chim lấp biển trong thần thoại Trung Hoa, được Bắc Sơn Kinh chép là con gái út của Viêm Đế hóa thành sau khi chết đuối ở biển Đông. Short này là trailer cho phim dài về lời thề với biển.\n\nNguồn gốc Tinh Vệ dựa trên Sơn Hải Kinh. Những chuyến bay và cảnh vịnh biển trong phim là phần tái hiện của kênh.\n\nPhim dài: Tinh Vệ và những hòn đá ném xuống biển",
+  "tags": [
+    "Tinh Vệ",
+    "精衛",
+    "Tinh Vệ lấp biển",
+    "thần thoại Trung Hoa",
+    "Sơn Hải Kinh",
+    "Bắc Sơn Kinh",
+    "Viêm Đế",
+    "dị thú",
+    "Linh Thú Thủy Mặc"
+  ],
+  "source": "",
+  "scenes": [
+    {
+      "heading": "Mỗi ngày một hòn đá",
+      "text": "精衛 · Tinh Vệ",
+      "narration": "Mỗi ngày, một con chim nhỏ bay về cùng một vịnh biển. Trong mỏ, lúc nào cũng có một hòn đá.",
+      "image_query": "small bird over sea waves chinese ink wash",
+      "chapter": true
+    },
+    {
+      "heading": "Con gái út của Viêm Đế",
+      "text": "Bắc Sơn Kinh: chết đuối ở biển Đông, hóa thành chim",
+      "narration": "Bắc Sơn Kinh chép rằng con gái út của Viêm Đế đi chơi biển Đông, chết đuối không trở về. Nàng hóa thành chim Tinh Vệ.",
+      "image_query": "stormy sea coast ink painting",
+      "label": "01"
+    },
+    {
+      "heading": "Ngậm gỗ đá lấp biển",
+      "text": "Tiếng kêu như tự gọi tên mình",
+      "narration": "Từ đó, chim thường ngậm gỗ đá từ núi phía tây về lấp biển Đông. Tiếng kêu của nó như tự gọi tên mình.",
+      "image_query": "pebble twig bird beak close up",
+      "label": "02"
+    },
+    {
+      "heading": "Cành khô giữa sóng",
+      "text": "",
+      "narration": "Trong phim, một cành khô rơi xuống, lập tức bị sóng nuốt mất. Biển vẫn mênh mông như chưa có gì xảy ra.",
+      "image_query": "dry branch floating ocean waves",
+      "label": "03"
+    },
+    {
+      "heading": "Đàn chim về một phía",
+      "text": "",
+      "narration": "Rồi khung hình mở rộng. Không chỉ một con chim, cả một đàn đang bay về cùng một phía.",
+      "image_query": "flock birds flying sea horizon ink",
+      "label": "04"
+    },
+    {
+      "heading": "Lời thề có hồi kết?",
+      "text": "Phim dài cùng tên sắp ra mắt",
+      "narration": "Lời thề với biển ấy rồi sẽ kết thúc ra sao? Phim dài cùng tên sắp ra mắt trên kênh.",
+      "image_query": "vast ocean sunset chinese ink painting"
+    }
+  ]
+}

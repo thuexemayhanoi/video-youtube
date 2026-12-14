@@ -1,0 +1,65 @@
+{
+  "id": "linh-thu-shorts-lo1-3-10-phuong-hoang-tieng-hot-truoc-luc-doi-tri",
+  "status": "ready",
+  "task": "linh-thu-shorts-lo1-3",
+  "language": "vi",
+  "format": "short",
+  "title": "Phượng Hoàng, tiếng hót trước lúc đổi triều",
+  "description": "Phượng Hoàng 鳳凰 là loài chim báo điềm lành trong thần thoại Trung Hoa. Tương truyền phượng hoàng xuất hiện khi thiên hạ thái bình, nên hình phượng gắn bó với cung đình và lễ nhạc.\n\nShort này là trailer cho phim dài cùng tên. Phần điềm lành được kể theo lời truyền lại, còn biến cố cung đình qua góc nhìn người giữ trống là câu chuyện kỳ ảo do kênh sáng tác.\nPhim dài: Phượng Hoàng, tiếng hót trước lúc đổi triều",
+  "tags": [
+    "Phượng Hoàng",
+    "鳳凰",
+    "chim phượng",
+    "điềm lành",
+    "thần thoại Trung Hoa",
+    "linh vật Trung Hoa",
+    "cung đình cổ trang",
+    "truyện kỳ ảo",
+    "tranh thủy mặc",
+    "Linh Thú Thủy Mặc"
+  ],
+  "source": "",
+  "scenes": [
+    {
+      "heading": "Phượng Hoàng 鳳凰 – Tiếng hót trước đổi triều",
+      "text": "",
+      "narration": "Giữa buổi lễ, cả dàn nhạc bỗng ngừng. Trên mái cung điện, vọng xuống một tiếng chim lạ.",
+      "image_query": "ancient chinese palace roof dusk",
+      "chapter": true
+    },
+    {
+      "heading": "Điềm lành trong lời xưa",
+      "text": "Tương truyền phượng hoàng xuất hiện khi thiên hạ thái bình",
+      "narration": "Tương truyền phượng hoàng là chim báo điềm lành, xuất hiện khi thiên hạ thái bình. Vì vậy hình phượng gắn với cung đình và lễ nhạc.",
+      "image_query": "chinese ink wash painting phoenix",
+      "label": "01"
+    },
+    {
+      "heading": "Người giữ trống",
+      "text": "Phần sáng tác: biến cố cung đình qua mắt người giữ trống",
+      "narration": "Câu chuyện trong phim là sáng tác của kênh. Người giữ trống là người duy nhất không dừng tay khi tiếng chim vang lên.",
+      "image_query": "large ceremonial drum palace hall",
+      "label": "02"
+    },
+    {
+      "heading": "Lông đuôi vàng trải trên mái",
+      "text": "",
+      "narration": "Lông đuôi ánh vàng trải dài trên mái ngói. Mọi tiếng nhạc chìm hẳn vào một tiếng chim.",
+      "image_query": "golden feathers palace roof tiles",
+      "label": "03"
+    },
+    {
+      "heading": "Điềm lành cho ai?",
+      "text": "",
+      "narration": "Nếu phượng chỉ đến khi thái bình, vì sao nó lại hót đúng lúc triều đình sắp đổi chủ?",
+      "image_query": "empty palace courtyard lanterns",
+      "label": "04"
+    },
+    {
+      "heading": "Phim dài sắp ra mắt",
+      "text": "Phượng Hoàng, tiếng hót trước lúc đổi triều",
+      "narration": "Phim dài cùng tên sắp ra mắt trên kênh Linh Thú Thủy Mặc.",
+      "image_query": "chinese ink wash painting clouds palace"
+    }
+  ]
+}

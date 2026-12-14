@@ -1,0 +1,65 @@
+{
+  "id": "linh-thu-shorts-lo1-3-07-bach-ho-va-bon-vet-vuot-o-cong-tay",
+  "status": "ready",
+  "task": "linh-thu-shorts-lo1-3",
+  "language": "vi",
+  "format": "short",
+  "title": "Bạch Hổ và bốn vết vuốt ở cổng Tây",
+  "description": "Bạch Hổ 白虎 là thần thú trấn phương Tây trong Tứ tượng của thần thoại Trung Hoa, ứng với mùa thu. Hình hổ trắng từng xuất hiện trên ngói và nhiều đồ vật thời xưa.\n\nShort này là trailer cho phim dài cùng tên. Phần Tứ tượng được kể theo quan niệm cổ, còn đêm gác cổng với con hổ chỉ hiện qua bóng đổ là phần sáng tác của kênh.\nPhim dài: Bạch Hổ và bốn vết vuốt ở cổng Tây",
+  "tags": [
+    "Bạch Hổ",
+    "白虎",
+    "Tứ tượng",
+    "thần thú phương Tây",
+    "thần thoại Trung Hoa",
+    "hổ trắng",
+    "linh thú Trung Hoa",
+    "truyện kỳ ảo",
+    "tranh thủy mặc",
+    "Linh Thú Thủy Mặc"
+  ],
+  "source": "",
+  "scenes": [
+    {
+      "heading": "Bạch Hổ 白虎 – Bốn vết vuốt ở cổng Tây",
+      "text": "",
+      "narration": "Đúng lúc mặt trời lặn, bốn vết vuốt mới tinh hiện ra trên cổng đá phía Tây.",
+      "image_query": "stone gate sunset claw marks",
+      "chapter": true
+    },
+    {
+      "heading": "Thần thú phương Tây",
+      "text": "Tứ tượng: Bạch Hổ ứng với phương Tây, mùa thu",
+      "narration": "Trong Tứ tượng, Bạch Hổ trấn giữ phương Tây, ứng với mùa thu. Hình hổ ấy từng được khắc lên ngói và đồ vật thời xưa.",
+      "image_query": "chinese ink wash painting white tiger",
+      "label": "01"
+    },
+    {
+      "heading": "Đêm gác cổng",
+      "text": "Phần sáng tác: con hổ chỉ hiện qua bóng đổ",
+      "narration": "Phim dựng chuyện một người gác đêm ở cổng Tây. Anh chưa từng thấy con hổ, chỉ thấy bóng của nó.",
+      "image_query": "lantern stone wall night shadows",
+      "label": "02"
+    },
+    {
+      "heading": "Bóng hổ bật khỏi vách đá",
+      "text": "",
+      "narration": "Ánh đèn lay động, bóng hổ trắng bật khỏi vách đá. Bốn nét mực dừng lại, vừa khít khung cửa.",
+      "image_query": "tiger shadow stone wall lantern",
+      "label": "03"
+    },
+    {
+      "heading": "Canh cổng, hay đánh dấu?",
+      "text": "",
+      "narration": "Bốn vết vuốt ấy là để canh cổng, hay để đánh dấu một thứ sắp bước qua?",
+      "image_query": "ancient gate dusk autumn leaves",
+      "label": "04"
+    },
+    {
+      "heading": "Phim dài sắp ra mắt",
+      "text": "Bạch Hổ và bốn vết vuốt ở cổng Tây",
+      "narration": "Phim dài cùng tên sắp ra mắt trên kênh Linh Thú Thủy Mặc.",
+      "image_query": "chinese ink wash painting mountains sunset"
+    }
+  ]
+}

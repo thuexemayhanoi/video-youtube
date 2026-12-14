@@ -1,0 +1,67 @@
+{
+  "id": "linh-thu-shorts-lo1-2-10-bo-lao-va-tieng-chuong-vong-qua-bien-dem",
+  "status": "ready",
+  "task": "linh-thu-shorts-lo1-2",
+  "language": "vi",
+  "format": "short",
+  "title": "Bồ Lao và tiếng chuông vọng qua biển đêm",
+  "description": "Bồ Lao là linh thú trong thần thoại Trung Hoa, tương truyền là một trong chín người con của rồng, tính thích kêu vang, nên hình nó thường được đúc trên quai chuông. Short này là trailer cho phim dài cùng tên.\n\nPhần về Bồ Lao dựa trên truyền thuyết lưu truyền, có nhiều dị bản. Giai thoại người thợ đúc chuông nghe tiếng kêu trong bão là phần sáng tác của kênh.\n\nPhim dài: Bồ Lao và tiếng chuông vọng qua biển đêm",
+  "tags": [
+    "Bồ Lao",
+    "蒲牢",
+    "Long sinh cửu tử",
+    "chín con của rồng",
+    "quai chuông",
+    "chuông chùa",
+    "thần thoại Trung Hoa",
+    "rồng Trung Hoa",
+    "linh thú",
+    "tranh thủy mặc",
+    "Linh Thú Thủy Mặc"
+  ],
+  "source": "",
+  "scenes": [
+    {
+      "heading": "Bồ Lao 蒲牢: tiếng đáp ngoài khơi",
+      "text": "",
+      "narration": "Ngôi chùa kéo chuông một lần. Và từ ngoài khơi, có tiếng gì đó đáp lại.",
+      "image_query": "temple bell night sea",
+      "chapter": true
+    },
+    {
+      "heading": "Bồ Lao 蒲牢",
+      "text": "Tương truyền là một trong chín người con của rồng",
+      "narration": "Tương truyền Bồ Lao là một trong chín người con của rồng, tính thích kêu vang.",
+      "image_query": "chinese ink wash painting dragon",
+      "label": "01"
+    },
+    {
+      "heading": "Trên quai chuông",
+      "text": "Hình Bồ Lao thường được đúc trên quai chuông",
+      "narration": "Vì thế người xưa đúc hình nó trên quai chuông. Có thuyết nói nó sợ cá kình, nên chày chuông được tạc hình cá.",
+      "image_query": "bronze bell dragon handle",
+      "label": "02"
+    },
+    {
+      "heading": "Người đúc chuông",
+      "text": "Giai thoại do kênh sáng tác",
+      "narration": "Trong phim, một người thợ đúc chuông nghe thấy tiếng kêu lạ giữa cơn bão biển.",
+      "image_query": "bronze casting furnace fire",
+      "label": "03"
+    },
+    {
+      "heading": "Quai chuông hóa rồng",
+      "text": "Mặt biển rung theo một tiếng ngân",
+      "narration": "Quai chuông hóa thành bóng rồng. Cả mặt biển rung lên theo một tiếng ngân.",
+      "image_query": "moonlit sea ripples night",
+      "label": "04"
+    },
+    {
+      "heading": "Ai gọi, ai đáp?",
+      "text": "Phim dài sắp ra mắt trên kênh",
+      "narration": "Tiếng chuông gọi Bồ Lao, hay chính Bồ Lao đang gọi điều gì từ biển? Phim dài cùng tên sắp ra mắt trên Linh Thú Thủy Mặc.",
+      "image_query": "chinese ink wash temple coast",
+      "label": "05"
+    }
+  ]
+}

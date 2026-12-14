@@ -1,0 +1,67 @@
+{
+  "id": "linh-thu-shorts-lo1-2-03-bac-con-ngua-mot-sung-ma-ho-cung-phai-tr",
+  "status": "ready",
+  "task": "linh-thu-shorts-lo1-2",
+  "language": "vi",
+  "format": "short",
+  "title": "Bác, con ngựa một sừng mà hổ cũng phải tránh",
+  "description": "Bác là dị thú trong thần thoại Trung Hoa, được Sơn Hải Kinh mô tả như ngựa thân trắng, đuôi đen, một sừng, có răng và móng như hổ, tiếng như tiếng trống, và ăn cả hổ báo. Short này là trailer cho phim dài cùng tên.\n\nMô tả con thú dựa trên ghi chép cổ. Hành trình người thợ săn lần theo dấu chân đến cuối đèo là phần sáng tác của kênh.\n\nPhim dài: Bác, con ngựa một sừng mà hổ cũng phải tránh",
+  "tags": [
+    "Bác",
+    "駮",
+    "con Bác Sơn Hải Kinh",
+    "ngựa một sừng",
+    "Sơn Hải Kinh",
+    "dị thú Sơn Hải Kinh",
+    "thần thoại Trung Hoa",
+    "linh thú",
+    "thần thú cổ đại",
+    "tranh thủy mặc",
+    "Linh Thú Thủy Mặc"
+  ],
+  "source": "",
+  "scenes": [
+    {
+      "heading": "Bác 駮: khi dấu hổ quay đầu",
+      "text": "",
+      "narration": "Người thợ săn cúi xuống. Dấu chân hổ đi đến lối hẹp này, rồi đột ngột quay đầu.",
+      "image_query": "tiger footprints mud forest path",
+      "chapter": true
+    },
+    {
+      "heading": "Bác 駮",
+      "text": "Sơn Hải Kinh: như ngựa, thân trắng, đuôi đen, một sừng",
+      "narration": "Sơn Hải Kinh chép về loài thú tên Bác, hình như ngựa, thân trắng, đuôi đen, trên đầu có một sừng.",
+      "image_query": "chinese ink painting white horse",
+      "label": "01"
+    },
+    {
+      "heading": "Nanh vuốt của hổ",
+      "text": "Tiếng như trống; sách cổ ghi nó ăn cả hổ báo",
+      "narration": "Nó có răng và móng như hổ, tiếng kêu như tiếng trống. Sách cổ ghi rằng nó ăn cả hổ báo.",
+      "image_query": "chinese ink wash painting tiger",
+      "label": "02"
+    },
+    {
+      "heading": "Cuộc truy tìm",
+      "text": "Mạch truyện do kênh sáng tác",
+      "narration": "Trong phim, người thợ săn lần theo dấu chân và tiếng động lạ, từng bước tiến về phía cuối đèo.",
+      "image_query": "misty mountain pass ink painting",
+      "label": "03"
+    },
+    {
+      "heading": "Chiếc sừng trắng",
+      "text": "Tiếng gầm tắt lặng giữa bụi cây",
+      "narration": "Giữa bụi cây, tiếng hổ gầm bỗng tắt. Chỉ còn một chiếc sừng trắng lướt qua.",
+      "image_query": "dense bamboo thicket fog",
+      "label": "04"
+    },
+    {
+      "heading": "Cuối đèo có gì?",
+      "text": "Phim dài sắp ra mắt trên kênh",
+      "narration": "Khi đến cuối đèo, người thợ săn sẽ đối mặt với điều gì? Phim dài cùng tên sắp ra mắt trên Linh Thú Thủy Mặc.",
+      "image_query": "chinese ink wash mountain ridge",
+      "label": "05"
+    }
+  ]
+}

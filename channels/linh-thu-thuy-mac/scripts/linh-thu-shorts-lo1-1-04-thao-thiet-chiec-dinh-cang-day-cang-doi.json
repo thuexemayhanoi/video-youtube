@@ -1,0 +1,64 @@
+{
+  "id": "linh-thu-shorts-lo1-1-04-thao-thiet-chiec-dinh-cang-day-cang-doi",
+  "status": "ready",
+  "task": "linh-thu-shorts-lo1-1",
+  "language": "vi",
+  "format": "short",
+  "title": "Thao Thiết, chiếc đỉnh càng đầy càng đói",
+  "description": "Thao Thiết là hung thú gắn với lòng tham không đáy trong thần thoại Trung Hoa, cũng là tên đời sau dùng để gọi mặt thú trên đồ đồng cổ. Short này mở ra câu chuyện về một chiếc đỉnh đồng không bao giờ no.\n\nPhim dài đối chiếu tên Thao Thiết trong sách cổ với cách gọi hoa văn đồng. Giai thoại chiếc đỉnh trong nhà bếp cung điện là phần sáng tác của kênh.\n\nPhim dài: Thao Thiết, chiếc đỉnh càng đầy càng đói",
+  "tags": [
+    "Thao Thiết",
+    "饕餮",
+    "thần thoại Trung Hoa",
+    "hung thú",
+    "tứ hung",
+    "hoa văn thao thiết",
+    "đỉnh đồng cổ",
+    "yêu quái",
+    "Linh Thú Thủy Mặc"
+  ],
+  "source": "",
+  "scenes": [
+    {
+      "heading": "Đỉnh đồng rỗng sau một đêm",
+      "text": "饕餮 · Thao Thiết",
+      "narration": "Nhà bếp cung điện dọn thêm ba mâm cỗ. Sáng hôm sau, chiếc đỉnh đồng lại rỗng không.",
+      "image_query": "ancient bronze cauldron dark palace kitchen",
+      "chapter": true
+    },
+    {
+      "heading": "Thao Thiết trong sách cổ",
+      "text": "Có đầu mà không có thân",
+      "narration": "Trong sách cổ, Thao Thiết là cái tên gắn với lòng tham không đáy. Có đoạn chép rằng đỉnh nhà Chu khắc hình Thao Thiết, có đầu mà không có thân.",
+      "image_query": "bronze ritual vessel monster mask",
+      "label": "01"
+    },
+    {
+      "heading": "Hoa văn thao thiết",
+      "text": "Cách đời sau gọi mặt thú trên đồ đồng cổ",
+      "narration": "Người đời sau gọi mặt thú trên đồ đồng cổ là hoa văn thao thiết. Nhưng cái tên ấy có thật đúng với chúng?",
+      "image_query": "ancient bronze pattern close up",
+      "label": "02"
+    },
+    {
+      "heading": "Cái miệng trong ánh lửa",
+      "text": "",
+      "narration": "Trong phim, ánh lửa bếp hắt lên thành đỉnh. Hoa văn sâu dần, sâu dần, thành một cái miệng.",
+      "image_query": "firelight bronze cauldron shadows",
+      "label": "03"
+    },
+    {
+      "heading": "Càng đầy càng đói",
+      "text": "Nó đang nuốt thứ gì?",
+      "narration": "Người ta càng đổ thêm, chiếc đỉnh càng đói. Nó đang nuốt thức ăn, hay nuốt thứ gì khác?",
+      "image_query": "empty bronze vessel candlelight",
+      "label": "04"
+    },
+    {
+      "heading": "Cơn đói nào dứt được?",
+      "text": "Phim dài cùng tên sắp ra mắt",
+      "narration": "Liệu có cách nào dứt được cơn đói ấy? Phim dài cùng tên sắp ra mắt trên kênh.",
+      "image_query": "dark palace hall lanterns ink painting"
+    }
+  ]
+}

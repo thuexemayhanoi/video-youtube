@@ -1,0 +1,65 @@
+{
+  "id": "linh-thu-shorts-lo1-1-01-cuu-vi-ho-va-tieng-khoc-tren-nui-thanh-k",
+  "status": "ready",
+  "task": "linh-thu-shorts-lo1-1",
+  "language": "vi",
+  "format": "short",
+  "title": "Cửu Vĩ Hồ và tiếng khóc trên núi Thanh Khâu",
+  "description": "Cửu Vĩ Hồ là một trong những dị thú nổi tiếng nhất của thần thoại Trung Hoa, được Nam Sơn Kinh trong Sơn Hải Kinh chép là loài thú như cáo, chín đuôi, tiếng kêu như trẻ sơ sinh. Short này là trailer cho phim dài cùng tên trên kênh.\n\nPhần mô tả núi Thanh Khâu dựa trên văn bản cổ. Hành trình của người đi núi là phần kể chuyện do kênh dựng lại.\n\nPhim dài: Cửu Vĩ Hồ và tiếng khóc trên núi Thanh Khâu",
+  "tags": [
+    "Cửu Vĩ Hồ",
+    "cáo chín đuôi",
+    "九尾狐",
+    "thần thoại Trung Hoa",
+    "Sơn Hải Kinh",
+    "núi Thanh Khâu",
+    "Nam Sơn Kinh",
+    "dị thú",
+    "truyện kỳ ảo",
+    "Linh Thú Thủy Mặc"
+  ],
+  "source": "",
+  "scenes": [
+    {
+      "heading": "Tiếng trẻ khóc giữa núi tuyết",
+      "text": "九尾狐 · Cửu Vĩ Hồ",
+      "narration": "Giữa núi tuyết không một bóng người, có tiếng trẻ khóc. Nhưng dấu chân trên tuyết lại là dấu chân cáo.",
+      "image_query": "snowy mountain fox tracks chinese ink wash painting",
+      "chapter": true
+    },
+    {
+      "heading": "Núi Thanh Khâu trong Sơn Hải Kinh",
+      "text": "Nam Sơn Kinh chép: thú như cáo, chín đuôi, tiếng như trẻ sơ sinh",
+      "narration": "Nam Sơn Kinh chép rằng núi Thanh Khâu có loài thú hình như cáo mà chín đuôi. Tiếng kêu của nó giống tiếng trẻ sơ sinh.",
+      "image_query": "misty mountain peaks chinese ink wash painting",
+      "label": "01"
+    },
+    {
+      "heading": "Người đi núi lần theo tiếng khóc",
+      "text": "Phần truyện do kênh dựng lại",
+      "narration": "Trong phim, một người đi núi lần theo tiếng khóc ấy. Càng đi sương càng dày, tiếng khóc càng gần.",
+      "image_query": "lone traveler foggy mountain path ink painting",
+      "label": "02"
+    },
+    {
+      "heading": "Chín đuôi sau vách đá",
+      "text": "",
+      "narration": "Rồi sau vách đá, từng chiếc đuôi lần lượt xòe ra. Một chiếc, rồi hai, rồi ba, cho đến chiếc thứ chín.",
+      "image_query": "white fox rocky cliff snow ink wash",
+      "label": "03"
+    },
+    {
+      "heading": "Dấu chân nhỏ bất thường",
+      "text": "Không giống dấu cáo, cũng không giống dấu người",
+      "narration": "Nhưng điều khiến anh lạnh người lại nằm dưới chân. Cạnh dấu cáo là một dấu chân rất nhỏ, không giống loài nào anh từng thấy.",
+      "image_query": "small footprints fresh snow close up",
+      "label": "04"
+    },
+    {
+      "heading": "Ai đang khóc trên Thanh Khâu?",
+      "text": "Phim dài cùng tên sắp ra mắt",
+      "narration": "Ai thật sự đã khóc giữa núi Thanh Khâu? Câu trả lời nằm trong phim dài cùng tên, sắp ra mắt trên kênh.",
+      "image_query": "moonlit snowy mountain chinese ink painting"
+    }
+  ]
+}
