@@ -35,7 +35,7 @@ KEYMAP = [  # từ khoá phong cảnh -> mảnh phông
 ]
 # vị trí trên khung thế giới: (cx, đáy, cao) theo tỷ lệ
 PLACE = {"moon": (0.70, 0.36, 0.26), "sun": (0.66, 0.36, 0.26), "clouds": (0.35, 0.40, 0.22),
-         "mountains": (0.5, 0.86, 0.42), "cliff": (0.16, 0.88, 0.55), "pine": (0.84, 0.88, 0.40),
+         "mountains": (0.5, 0.80, 0.24), "cliff": (0.16, 0.88, 0.55), "pine": (0.84, 0.88, 0.40),
          "pavilion": (0.78, 0.88, 0.30), "gate": (0.72, 0.88, 0.34), "cave": (0.30, 0.88, 0.36),
          "bell": (0.78, 0.55, 0.30), "waves": (0.5, 1.0, 0.20), "reeds": (0.5, 1.0, 0.18)}
 BACK = ("moon", "sun", "clouds", "mountains")
@@ -86,7 +86,7 @@ def lamp(intensity: float, t: float, seed=0) -> np.ndarray:
         d2 = ((xx - W * 0.52) / (W * 0.30)) ** 2 + ((yy - H * 0.40) / (H * 0.22)) ** 2
         lamp._base = (np.exp(-d1 * 1.4) * 1.0 + np.exp(-d2 * 1.8) * 0.55).astype(np.float32)
     fl = 1 + 0.035 * math.sin(t * 2 * math.pi * 7.3 + seed) + 0.02 * math.sin(t * 2 * math.pi * 13.1 + 2 * seed)
-    return lamp._base * (2.1 * intensity * fl)
+    return lamp._base * (1.45 * intensity * fl)
 
 
 def hide_tex(size, seed=3) -> Image.Image:
@@ -294,7 +294,11 @@ def render_puppet(script: dict, sb: dict, channel: dict, rigs: dict, scenery_dir
         k = (name, w, h)
         if k not in cache:
             p = scenery_dir / f"{name}.svg"
-            cache[k] = svg_raster(p.read_text(), w, h) if p.is_file() else None
+            if p.is_file():  # SVG vuông: vẽ vuông rồi kéo giãn cho dải núi/sóng
+                sq = max(w, h)
+                cache[k] = svg_raster(p.read_text(), sq, sq).resize((w, h))
+            else:
+                cache[k] = None
         return cache[k]
 
     tmp = Path(tempfile.mkdtemp())
@@ -316,6 +320,9 @@ def render_puppet(script: dict, sb: dict, channel: dict, rigs: dict, scenery_dir
                 continue
             if nm in ("mountains", "waves", "reeds"):
                 img = img.resize((CW, ph))
+            if nm in BACK:
+                img = img.copy()
+                img.putalpha(img.getchannel("A").point(lambda v: int(v * 0.7)))
             multiply_into(world, img, (cx * CW - img.width / 2, bot * CH - img.height), None)
         gd = ImageDraw.Draw(world)  # dải đất khắc
         gy = int(CH * 0.875)
@@ -350,7 +357,8 @@ def render_puppet(script: dict, sb: dict, channel: dict, rigs: dict, scenery_dir
                     im = im.resize((int(px * sc), int(px * sc))).filter(ImageFilter.GaussianBlur(16 * (1 - k)))
                     im.putalpha(im.getchannel("A").point(lambda v, k=k: int(v * (0.3 + 0.7 * k))))
                 wx = CW * 0.09 + x * CW * 0.82 - im.width / 2
-                wy = CH * 0.09 + y * CH * 0.82 - im.height * 0.9
+                gy_ = CH * (0.60 + 0.28 * y) if act not in ("fly", "leap") else CH * (0.09 + 0.82 * y)
+                wy = gy_ - im.height * 0.9
                 multiply_into(trans, im, (wx, wy), tex)
                 # que điều khiển: từ thân và đầu xuống mép dưới màn
                 rd = ImageDraw.Draw(trans)
