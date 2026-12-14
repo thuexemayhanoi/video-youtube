@@ -70,3 +70,10 @@ class TestChannel(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class ShortSecondsTest(__import__("unittest").TestCase):
+    def test_short_seconds_override(self):
+        from ytstudio.writer import _length_guide
+        self.assertIn("45-55 seconds", _length_guide("short", 1, "vi", "45-55"))
+        self.assertIn("35-55 seconds", _length_guide("short", 1, "vi", "bad"))

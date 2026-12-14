@@ -1,0 +1,24 @@
+{
+  "name": "Linh Thú Thủy Mặc",
+  "language": "vi",
+  "profile": {
+    "niche": "Thần thoại Trung Hoa kể bằng tiếng Việt: rồng, dị thú Sơn Hải Kinh, Tứ tượng, hung thú, yêu quái Tây Du Ký, Liêu Trai và truyện kỳ ảo nguyên bản. Phong cách tranh thủy mặc.",
+    "audience": "Người xem Việt Nam 16-45 tuổi thích thần thoại, cổ trang, truyện kỳ ảo",
+    "tone": "Giọng kể chuyện trầm, bí ẩn, giàu hình ảnh; không giật tít, không hù dọa rẻ tiền",
+    "notes": "Mỗi short là trailer cho một phim dài 12-20 phút cùng tên trên kênh. Tách rõ điều văn bản cổ ghi chép với phần sáng tác của kênh; không bịa trích dẫn, số liệu hay tên sách. Tên linh thú viết âm Hán Việt, có thể kèm chữ Hán trên màn hình."
+  },
+  "formats": ["short", "long"],
+  "tts": {"provider": "edge", "voice": "vi-VN-NamMinhNeural", "rate": "-5%"},
+  "subtitles": {"burn_long": false, "burn_short": true},
+  "theme": {"primary": "#1b1b1b", "accent": "#b23a2b"},
+  "fonts": {"bold": null, "regular": null, "subtitle": null},
+  "outro": {
+    "heading": "Xem phim dài trên kênh",
+    "text": "Linh Thú Thủy Mặc",
+    "narration": "Bản phim đầy đủ có trên kênh."
+  },
+  "music_volume": 0.12,
+  "default_tags": ["thần thoại trung hoa", "linh thú", "sơn hải kinh", "truyền thuyết", "thủy mặc"],
+  "hashtags": ["#thanthoaitrunghoa", "#linhthu", "#shorts"],
+  "description_footer": "Phim kể lại thần thoại theo văn bản cổ; phần tình tiết nguyên bản của kênh là hư cấu."
+}

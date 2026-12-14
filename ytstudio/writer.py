@@ -79,11 +79,12 @@ policies. The description should be 2-4 short paragraphs; tags: 5-15 relevant ph
 - Follow the channel profile (niche, audience, tone, notes) exactly."""
 
 
-def _length_guide(fmt: str, minutes: float, lang: str) -> str:
+def _length_guide(fmt: str, minutes: float, lang: str, seconds: str = "") -> str:
     cjk = (lang or "").lower().split("-")[0] in ("ja", "zh", "ko")
     if fmt == "short":
-        return ("Format: YouTube Shorts (vertical), total narration 35-55 seconds, 5-7 scenes, the first "
-                "2 seconds must hook. Keep every scene's narration to 1-2 short sentences.")
+        span = seconds if re.fullmatch(r"\d{1,2}-\d{1,2}", seconds or "") else "35-55"
+        return (f"Format: YouTube Shorts (vertical), total narration {span} seconds including the outro, 5-7 scenes, "
+                "the first 2 seconds must hook. Keep every scene's narration to 1-2 short sentences.")
     rate = "about 300 characters" if cjk else "about 140 words"
     return (f"Format: long-form landscape video, total narration about {minutes:g} minutes "
             f"(speaking rate {rate} per minute). Use 2-4 sentences of narration per scene and group scenes "
@@ -116,7 +117,7 @@ def build_prompt(task: dict, channel: dict) -> str:
         f"Channel: {channel['name']}",
         f"Channel language: {lang}",
         "Channel profile:\n" + json.dumps(profile, ensure_ascii=False, indent=2),
-        _length_guide(fmt, float(task.get("minutes", 5)), lang),
+        _length_guide(fmt, float(task.get("minutes", 5)), lang, str(task.get("seconds", ""))),
         f"Number of videos to write: {count} (each on a distinct angle of the brief).",
         f"Brief from the channel owner:\n{task['brief']}",
     ]
