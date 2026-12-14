@@ -151,9 +151,9 @@ def stage(frame: Image.Image, k: float, t: float) -> Image.Image:
     for i in range(9):  # đầu khán giả
         cx = W * (i + 0.5) / 9 + r.uniform(-30, 30)
         rr = r.uniform(70, 95)
-        cy = H - 40 + math.sin(t * 0.8 + i) * 3
+        cy = H - 140 + math.sin(t * 0.8 + i) * 3
         hd.ellipse([cx - rr, cy - rr * 1.15, cx + rr, cy + rr], fill=(10, 6, 5, 255))
-        hd.rectangle([cx - rr * 1.4, cy + rr * 0.6, cx + rr * 1.4, H], fill=(10, 6, 5, 255))
+        hd.ellipse([cx - rr * 1.5, cy + rr * 0.5, cx + rr * 1.5, cy + rr * 2.6], fill=(10, 6, 5, 255))
     return bg
 
 
