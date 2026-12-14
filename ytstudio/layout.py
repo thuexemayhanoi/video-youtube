@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import hashlib
+import re
 import urllib.request
 from pathlib import Path
 
@@ -24,6 +25,7 @@ class Typo:
         self.base = self.lang.split("-")[0]
         self.rtl = self.base in RTL
         self.nospace = self.lang in NO_SPACE or self.base in NO_SPACE
+        self.cjk_ok = self.base in ("zh", "ja", "ko")
         self._cache = {}
 
     def font(self, weight: str, size: int):
@@ -121,6 +123,16 @@ def make_bg(img, size, theme, seed=0):
     return Image.alpha_composite(bg.convert("RGBA"), shade).convert("RGB")
 
 
+_CJK = re.compile(r"[\u3000-\u303f\u3400-\u4dbf\u4e00-\u9fff\uf900-\ufaff\uff00-\uffef]+")
+
+
+def strip_cjk(t: str) -> str:
+    t = _CJK.sub("", t or "")
+    t = re.sub(r"\(\s*\)|（\s*）", "", t)
+    t = re.sub(r"\s+([:,.;!?])", r"\1", t)
+    return re.sub(r"\s{2,}", " ", t).strip(" -–—")
+
+
 def make_fg(scene: dict, kind: str, size, channel: dict, ty: Typo):
     """kind: title | content | outro"""
     W, H = size
@@ -146,6 +158,8 @@ def make_fg(scene: dict, kind: str, size, channel: dict, ty: Typo):
     d.text((bx + 28, by + 14), label, font=bf, fill=(255, 255, 255), **ty._kw())
 
     heading, text = scene.get("heading", ""), scene.get("text", "")
+    if not ty.cjk_ok:  # font chữ Latin không có chữ Hán: bỏ chữ Hán khỏi màn hình thay vì hiện ô vuông
+        heading, text = strip_cjk(heading), strip_cjk(text)
     if kind == "title":
         f, lines = ty.fit(d, heading, "bold", 92 if portrait else 96, max_w, 5 if portrait else 3)
         lh = int(f.size * 1.2)
