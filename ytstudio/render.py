@@ -95,6 +95,22 @@ def _ff(args):
     subprocess.run(["ffmpeg", "-y", "-hide_banner", "-loglevel", "error", *args], check=True)
 
 
+def place_art(bg, art, i, kind):
+    """Đặt tranh linh thú lên nền: cảnh mở to, các cảnh sau đổi cỡ/vị trí/lật để không lặp."""
+    W, H = bg.size
+    scale = 1.0 if kind == "title" else (0.92, 0.80, 1.10, 0.86)[i % 4]
+    side = int(W * scale)
+    im = art.resize((side, side))
+    if i % 2:
+        im = im.transpose(Image.FLIP_LEFT_RIGHT)
+    if kind != "title":  # cảnh sau: mờ vào sương một chút
+        im.putalpha(im.getchannel("A").point(lambda a: int(a * 0.82)))
+    x = (W - side) // 2 + int(W * (-0.06, 0.05, 0.0, 0.07)[i % 4])
+    y = int(H * (0.30 if kind == "title" else (0.38, 0.44, 0.34, 0.42)[i % 4]))
+    bg.alpha_composite(im, (x, min(y, H - side)))
+    return bg
+
+
 def render_clip(i, sc, ctx):
     size, tmp = ctx["size"], ctx["tmp"]
     W, H = size
@@ -102,7 +118,10 @@ def render_clip(i, sc, ctx):
     img = fetch_image(sc.get("image"), ctx["script_dir"])
     if img is None and ctx["channel"].get("visual") == "inkwash":
         query = sc.get("image_query") or sc.get("heading") or ctx["channel"]["name"]
-        make_ink_bg(query, size, i).save(bg, quality=92)
+        im = make_ink_bg(query, size, i).convert("RGBA")
+        if ctx.get("art") is not None and sc["_kind"] != "outro":
+            im = place_art(im, ctx["art"], i, sc["_kind"])
+        im.convert("RGB").save(bg, quality=92)
     else:
         make_bg(img, size, ctx["channel"]["theme"], i).save(bg, quality=92)
     make_fg(sc, sc["_kind"], size, ctx["channel"], ctx["typo"]).save(fg)
@@ -202,7 +221,11 @@ def render_script(script: dict, channel: dict, fmt: str, out_dir: Path, script_d
     with tempfile.TemporaryDirectory() as tmp:
         tmp = Path(tmp)
         ctx = {"size": size, "tmp": tmp, "channel": channel, "typo": typo, "fonts": fonts, "burn": burn,
-               "preset": preset, "script_dir": script_dir}
+               "preset": preset, "script_dir": script_dir, "art": None}
+        art_svg = Path(channel["dir"]) / "art" / f"{script['id']}.svg"
+        if channel.get("visual") == "inkwash" and art_svg.is_file():
+            from .art import raster
+            ctx["art"] = raster(art_svg, size[0])
         workers = max(1, min(len(scenes), (os.cpu_count() or 2) // 2))
         with ThreadPoolExecutor(workers) as ex:
             clips = list(ex.map(lambda p: render_clip(p[0], p[1], ctx), enumerate(scenes)))
