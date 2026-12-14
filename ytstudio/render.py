@@ -14,6 +14,7 @@ from pathlib import Path
 from PIL import Image
 
 from .config import FORMATS, ROOT, fonts_for
+from .inkwash import make_ink_bg
 from .layout import Typo, fetch_image, make_bg, make_fg
 from .tts import duration, synth
 
@@ -98,7 +99,12 @@ def render_clip(i, sc, ctx):
     size, tmp = ctx["size"], ctx["tmp"]
     W, H = size
     bg, fg = tmp / f"bg{i}.jpg", tmp / f"fg{i}.png"
-    make_bg(fetch_image(sc.get("image"), ctx["script_dir"]), size, ctx["channel"]["theme"], i).save(bg, quality=92)
+    img = fetch_image(sc.get("image"), ctx["script_dir"])
+    if img is None and ctx["channel"].get("visual") == "inkwash":
+        query = sc.get("image_query") or sc.get("heading") or ctx["channel"]["name"]
+        make_ink_bg(query, size, i).save(bg, quality=92)
+    else:
+        make_bg(img, size, ctx["channel"]["theme"], i).save(bg, quality=92)
     make_fg(sc, sc["_kind"], size, ctx["channel"], ctx["typo"]).save(fg)
     D, frames = sc["_dur"], int(round(sc["_dur"] * FPS))
     inc = 0.08 / frames
