@@ -116,6 +116,8 @@ def cmd_task(a):
         src = Path(a.file)
         task = json.loads(src.read_text(encoding="utf-8"))
         task_id = src.stem
+        if task.get("puppet"):  # {"puppet": "<glob id>"}: short rối bóng
+            task["cine"], task["style"] = task["puppet"], "puppet"
         if task.get("cine"):  # {"cine": ["<script id>"], "rigs": {...}}: short hoạt hình thủy mặc
             md = _cine(task, Path(a.out), a.preset)
             mode = "done"
@@ -203,15 +205,36 @@ def _cine(task: dict, out_root: Path, preset: str) -> str:
             sbp.parent.mkdir(parents=True, exist_ok=True)
             sbp.write_text(json.dumps(sb, ensure_ascii=False, indent=2), encoding="utf-8")
         sb = json.loads(sbp.read_text(encoding="utf-8"))
-        rigs = {"creature": Rig((d / "rigs" / f"{rig_name}.svg").read_text(encoding="utf-8"), kind),
-                "traveler": Rig((d / "rigs" / "traveler.svg").read_text(encoding="utf-8"), "traveler")}
+        puppet = task.get("style") == "puppet"
+        rd = d / "rigs" / ("puppet" if puppet else "ink")
+        rigs = {"creature": Rig((rd / f"{rig_name}.svg").read_text(encoding="utf-8"), kind),
+                "traveler": Rig((rd / "traveler.svg").read_text(encoding="utf-8"), "traveler")}
         t0 = time.time()
         try:
-            r = render_cine(script, sb, ch, rigs, out_root / ch["id"] / sid / "short", preset)
+            out = out_root / ch["id"] / sid / "short"
+            if puppet:
+                from .puppet import render_puppet
+                r = render_puppet(script, sb, ch, rigs, d / "scenery", out, preset)
+            else:
+                r = render_cine(script, sb, ch, rigs, out, preset)
+            _write_meta(script, ch, out, r["duration_sec"])
             lines.append(f"- ✅ `{sid}` {r['duration_sec']}s, {r['shots']} cảnh ({time.time() - t0:.0f}s dựng)")
         except Exception as e:
             lines.append(f"- ❌ `{sid}`: {str(e)[:300]}")
     return "### 🎬 Short hoạt hình thủy mặc\n\n" + "\n".join(lines)
+
+
+def _write_meta(script: dict, ch: dict, out: Path, dur: float):
+    title = script["title"]
+    if "#shorts" not in title.lower() and len(title) <= 90:
+        title += " #shorts"
+    desc = [script.get("description", "").strip(), ch.get("description_footer", "").strip(),
+            " ".join(ch.get("hashtags", []))]
+    meta = {"channel": ch["id"], "format": "short", "language": "vi", "title": title[:100],
+            "description": "\n\n".join(x for x in desc if x)[:5000],
+            "tags": list(dict.fromkeys([*script.get("tags", []), *ch.get("default_tags", [])]))[:30],
+            "duration_sec": dur, "subtitles_burned": True, "has_voiceover": True, "privacy": "private"}
+    (out / "metadata.json").write_text(json.dumps(meta, ensure_ascii=False, indent=2), encoding="utf-8")
 
 
 def _draw_art(glob_id: str):
