@@ -1,0 +1,14 @@
+{
+ "mountains": "A wide strip of three layered carved mountain ranges spanning the full width x 0..1000, flat base along y=1000, the highest peak reaching y=430.",
+ "pine": "An old gnarled pine tree on a small rock: trunk base at x 500 y 1000, crooked trunk, canopy of carved needle-clusters reaching y=120.",
+ "pavilion": "A small mountain temple pavilion with sweeping curved eaves, lattice windows and a lantern, base on y=1000, x 200..800.",
+ "waves": "A horizontal strip of stylised scrolling sea waves with foam curls spanning the full width, between y 640 and 1000.",
+ "clouds": "A cluster of auspicious ruyi cloud scrolls floating in the middle (x 120..880, y 320..680).",
+ "moon": "A full moon disc (center 500 500, radius 300) with carved cloud bands drifting across it.",
+ "sun": "A blazing red sun disc (center 500 500, radius 230) ringed by flame tongues with fat bases and hooked tips.",
+ "cliff": "A tall rocky cliff with strata lines and a few hanging plants, occupying x 0..560, base on y=1000, top at y=80.",
+ "gate": "A palace / city gate with a tiered tiled roof, carved doors and two lanterns, base on y=1000, x 150..850.",
+ "cave": "A rock face with a cave mouth in its center (dark opening), base on y=1000, x 100..900, top y=250.",
+ "bell": "A large bronze temple bell hanging from a carved wooden beam with ropes, bell bottom at y=900, x 300..700.",
+ "reeds": "A strip of river reeds and grasses with a few lotus leaves along the bottom, x 0..1000, y 650..1000."
+}

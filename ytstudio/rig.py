@@ -66,13 +66,63 @@ Hard rules:
 - Elegant, characterful, mysterious; follows the classical description. About 80-160 shapes, under 50000 characters."""
 
 
+PUPPET_SYSTEM = """You are a master carver of Chinese shadow puppets (皮影戏, Shaanxi / Huayin style) and a rigger. You carve with SVG.
+Carve ONE character as a jointed SHADOW PUPPET made of separate pieces that a program rotates around their rivets.
+It will be pressed against a back-lit cotton screen and composited with MULTIPLY: colour comes from light passing
+through dyed translucent hide, carved holes glow brightest, overlaps go darker.
+
+Hard rules:
+- Output only one <svg> element. viewBox="0 0 1000 1000", no width/height, TRANSPARENT background, no scenery, no text.
+- Strict side PROFILE facing RIGHT, feet on the ground line y=900, centered at x=500, about 600-750 units tall or long.
+  Neutral rest pose (legs down, tails trailing, wings folded) so animation can move them. Head about 1.2x natural size,
+  ornate (crest, horns, mane as carved lace).
+- {parts}
+- Every top-level part is <g id="PART" data-pivot="X Y">; X Y is its rivet (hip, shoulder, neck, tail root) in viewBox
+  coordinates; body's pivot is its center. Each piece overlaps 25-40 units past its rivet INTO the body, ending in a
+  ROUND JOINT LOBE, so nothing gaps when it rotates +-35 degrees. Draw each rivet: a small dark ring (#1a1410) with a
+  pale knot (#f3e3c0) at the pivot.
+- Material: flat pieces of translucent dyed hide. Use 3-4 saturated dyes for this character chosen from vermilion
+  #c0392b, ochre #d4a017, malachite #2e8b57, indigo #2c3e8f, jade #3aa58c, plus raw hide #e2c28a as the neutral and ink
+  #1a1410 for outlines and dark details. Flat fills (fill-opacity 0.8-1), NO gradients, no soft shading.
+- Every region has a carved dark outline (stroke #1a1410, stroke-width 3-5, round joins).
+- HEAVY OPENWORK CARVING: inside each piece cut holes so 35-55% of its area is open. Make holes as compound paths with
+  fill-rule="evenodd" (outer outline + inner hole subpaths), so holes are truly transparent. Cut vocabulary: crescent
+  rows for scales and fur, diamond lattice, coin holes (round hole with a small square of hide left inside), cloud
+  scrolls and collars, tapered slits for feathers/fur, rows of small circles along borders. Thin carved strips remain.
+- Readable silhouette in profile; sympathetic beings have an open-cut face (features as thin strips around a hole),
+  fearsome ones a solid face. About 100-200 shapes, under 55000 characters."""
+
+SCENERY_SYSTEM = """You are a master carver of Chinese shadow-puppet (皮影) scenery. You carve with SVG.
+Carve ONE scenery set piece of translucent dyed hide that will be pressed against a back-lit cotton screen and
+composited with MULTIPLY (holes glow, overlaps darken).
+Rules: one <svg> element, viewBox="0 0 1000 1000", transparent background, no text. Flat fills from: vermilion #c0392b,
+ochre #d4a017, malachite #2e8b57, indigo #2c3e8f, jade #3aa58c, raw hide #e2c28a, ink #1a1410 (2-3 dyes per piece),
+fill-opacity 0.8-1, no gradients. Dark carved outlines (stroke #1a1410, width 3-5). Heavy openwork: compound paths with
+fill-rule="evenodd" so 35-55% of the area is cut away in lace patterns (crescent rows, diamond lattice, cloud scrolls,
+strata lines along ridges, leaf holes in canopies, wave scrolls). Allowed elements: g, path, circle, ellipse, polygon,
+polyline, line, rect. Under 50000 characters."""
+
+
+def draw_scenery(brief: str, model: str | None = None) -> tuple[str, dict]:
+    import anthropic
+    prepare_credentials()
+    client = anthropic.Anthropic()
+    model = model or os.environ.get("CLAUDE_MODEL") or DEFAULT_MODEL
+    with client.messages.stream(model=model, max_tokens=64000, system=SCENERY_SYSTEM,
+                                output_config={"effort": "high"},
+                                messages=[{"role": "user", "content": brief}]) as st:
+        msg = st.get_final_message()
+    text = "".join(b.text for b in msg.content if b.type == "text")
+    return _clean_rig(text), {"input_tokens": msg.usage.input_tokens, "output_tokens": msg.usage.output_tokens}
+
+
 def _clean_rig(svg: str) -> str:
     m = re.search(r"<svg[\s\S]*</svg>", svg)
     if not m:
         raise ValueError("Claude không trả về SVG")
     ET.register_namespace("", SVG_NS)
     root = ET.fromstring(m.group(0))
-    ok = ALLOWED_ATTR | {"data-pivot"}
+    ok = ALLOWED_ATTR | {"data-pivot", "clip-rule"}
 
     def tag(e):
         return e.tag.split("}")[-1]
@@ -98,16 +148,18 @@ def _clean_rig(svg: str) -> str:
     return ET.tostring(root, encoding="unicode")
 
 
-def draw_rig(kind: str, brief: str, ref_svg: str = "", model: str | None = None) -> tuple[str, dict]:
+def draw_rig(kind: str, brief: str, ref_svg: str = "", model: str | None = None, style: str = "puppet"
+             ) -> tuple[str, dict]:
     import anthropic
     prepare_credentials()
     client = anthropic.Anthropic()
     model = model or os.environ.get("CLAUDE_MODEL") or DEFAULT_MODEL
     msg_txt = brief
     if ref_svg:
-        msg_txt += ("\n\nThis earlier painting is the canonical design of this character. Keep its look, colors and "
-                    "distinctive features, but re-paint it as a rigged puppet facing right:\n" + ref_svg[:40000])
-    with client.messages.stream(model=model, max_tokens=64000, system=RIG_SYSTEM.format(parts=PARTS[kind]),
+        msg_txt += ("\n\nThis earlier ink painting shows the character's anatomy and distinctive features. Keep them, "
+                    "but carve it in the shadow-puppet style described above:\n" + ref_svg[:30000])
+    system = (PUPPET_SYSTEM if style == "puppet" else RIG_SYSTEM).format(parts=PARTS[kind])
+    with client.messages.stream(model=model, max_tokens=64000, system=system,
                                 output_config={"effort": "high"},
                                 messages=[{"role": "user", "content": msg_txt}]) as st:
         msg = st.get_final_message()

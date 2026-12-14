@@ -266,6 +266,8 @@ def plan(sb: dict, channel: dict) -> list[dict]:
         nd = 0.0
         if s["_audio"]:
             nd = len(load_audio(s["_audio"])) / SR
+        if not s["_audio"] and s["narration"].strip():  # không có giọng (máy thử): ước lượng nhịp đọc
+            nd = 0.42 * len(s["narration"].split())
         s["_narr"] = nd
         s["_dur"] = max(float(s["seconds"]), nd + 1.2) + XF
         shots.append(s)
