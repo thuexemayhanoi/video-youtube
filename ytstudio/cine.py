@@ -323,7 +323,7 @@ def render_cine(script: dict, sb: dict, channel: dict, rigs: dict, out_dir: Path
             d = ImageDraw.Draw(fr, "RGBA")
             if s["caption"] and t < s["_dur"] - XF:
                 text_center(d, 300, s["caption"], fonts.bold(78))
-            seal(d)
+            pass  # ấn son đã có trong tranh nền
             frames_out.append(fr)
         # phụ đề
         if s["_audio"]:
