@@ -45,6 +45,14 @@ Hard rules:
 
 def _clean(svg: str) -> str:
     m = re.search(r"<svg[\s\S]*</svg>", svg)
+    if not m and "<svg" in svg:  # bị cắt giữa chừng: giữ tới phần tử trọn vẹn cuối cùng rồi đóng thẻ
+        body = svg[svg.index("<svg"):]
+        body = body[:max(body.rfind("/>") + 2, body.rfind("</g>") + 4, body.rfind("</defs>") + 7)]
+        opened = len(re.findall(r"<g[\s>]", body)) - body.count("</g>")
+        if body.count("<defs") > body.count("</defs>"):
+            body += "</defs>"
+        body += "</g>" * max(0, opened) + "</svg>"
+        m = re.search(r"<svg[\s\S]*</svg>", body)
     if not m:
         raise ValueError("Claude không trả về SVG")
     ET.register_namespace("", SVG_NS)
@@ -88,7 +96,7 @@ def draw(script: dict, client=None, model: str | None = None) -> tuple[str, dict
         prepare_credentials()
         client = anthropic.Anthropic()
     model = model or os.environ.get("CLAUDE_MODEL") or DEFAULT_MODEL
-    with client.messages.stream(model=model, max_tokens=32000, system=ART_SYSTEM,
+    with client.messages.stream(model=model, max_tokens=64000, system=ART_SYSTEM,
                                 output_config={"effort": "high"},
                                 messages=[{"role": "user", "content": art_prompt(script)}]) as st:
         msg = st.get_final_message()
