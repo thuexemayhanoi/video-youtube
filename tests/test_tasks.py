@@ -109,9 +109,23 @@ class CredentialTest(unittest.TestCase):
         env = {"ANTHROPIC_API_KEY": "", "ANTHROPIC_WORKSPACE_ID": " ", "ANTHROPIC_FEDERATION_RULE_ID": ""}
         with mock.patch.dict(os.environ, env, clear=False), \
                 mock.patch("urllib.request.urlopen", side_effect=AssertionError("no fetch")):
+            os.environ.pop("CLAUDE_API_KEY", None)
             writer.prepare_credentials()
             for k in env:
                 self.assertNotIn(k, os.environ)
+
+    def test_claude_api_key_fallback(self):
+        import os
+        from unittest import mock
+        from ytstudio import writer
+        with mock.patch.dict(os.environ, {"CLAUDE_API_KEY": " sk-test "}, clear=False), \
+                mock.patch("urllib.request.urlopen", side_effect=AssertionError("no fetch")):
+            os.environ.pop("ANTHROPIC_API_KEY", None)
+            writer.prepare_credentials()
+            self.assertEqual(os.environ["ANTHROPIC_API_KEY"], "sk-test")
+        with mock.patch.dict(os.environ, {"CLAUDE_API_KEY": "sk-b", "ANTHROPIC_API_KEY": "sk-a"}, clear=False):
+            writer.prepare_credentials()
+            self.assertEqual(os.environ["ANTHROPIC_API_KEY"], "sk-a")
 
     def test_wif_fetches_fresh_token(self):
         import io, json, os, tempfile
@@ -128,6 +142,7 @@ class CredentialTest(unittest.TestCase):
             return io.BytesIO(json.dumps({"value": "jwt-123"}).encode())
         with mock.patch.dict(os.environ, env, clear=False), mock.patch("urllib.request.urlopen", fake_open):
             os.environ.pop("ANTHROPIC_API_KEY", None)
+            os.environ.pop("CLAUDE_API_KEY", None)
             writer.prepare_credentials()
         self.assertIn("&audience=https://api.anthropic.com", seen["url"])
         self.assertEqual(open(tok).read(), "jwt-123")

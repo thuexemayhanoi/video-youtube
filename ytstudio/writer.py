@@ -137,12 +137,17 @@ def prepare_credentials():
 
     - Bỏ biến rỗng (GitHub đặt secret/variable chưa tạo thành chuỗi rỗng; ANTHROPIC_API_KEY rỗng vẫn
       được ưu tiên và làm hỏng Workload Identity Federation).
+    - Không có ANTHROPIC_API_KEY nhưng có CLAUDE_API_KEY: dùng CLAUDE_API_KEY.
     - Chạy trong GitHub Actions với WIF: lấy OIDC token MỚI (token GitHub chỉ sống ~5 phút) ghi vào
       ANTHROPIC_IDENTITY_TOKEN_FILE ngay trước khi tạo client.
     """
-    for k in CRED_VARS:
+    for k in CRED_VARS + ("CLAUDE_API_KEY",):
         if k in os.environ and not os.environ[k].strip():
             del os.environ[k]
+    # Môi trường cloud lưu key ở CLAUDE_API_KEY; SDK chỉ đọc ANTHROPIC_API_KEY. Chỉ gán trong tiến trình
+    # này (không export ra shell) để Claude Code không dùng nhầm key thay cho đăng nhập của phiên.
+    if "ANTHROPIC_API_KEY" not in os.environ and "CLAUDE_API_KEY" in os.environ:
+        os.environ["ANTHROPIC_API_KEY"] = os.environ["CLAUDE_API_KEY"].strip()
     url, bearer = os.environ.get("ACTIONS_ID_TOKEN_REQUEST_URL"), os.environ.get("ACTIONS_ID_TOKEN_REQUEST_TOKEN")
     token_file = os.environ.get("ANTHROPIC_IDENTITY_TOKEN_FILE")
     if "ANTHROPIC_API_KEY" in os.environ or not (url and bearer and token_file
