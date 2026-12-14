@@ -1,0 +1,191 @@
+"""Nhân vật có khớp (cut-out rig) do Claude vẽ bằng SVG, rồi chuyển động từng khung hình.
+
+Claude API không sinh video. Thay vào đó Opus vẽ nhân vật thành các bộ phận rời (đầu, thân, từng đuôi,
+từng chân, tay...), mỗi bộ phận là một <g id=".." data-pivot="x y"> quay quanh khớp. Bộ dựng xoay/dịch
+từng bộ phận theo hành động (đi, chạy, xòe đuôi, ngoái đầu, thở...) rồi rasterize mỗi khung bằng cairosvg.
+"""
+from __future__ import annotations
+
+import io
+import math
+import os
+import re
+import xml.etree.ElementTree as ET
+from pathlib import Path
+
+from PIL import Image, ImageFilter
+
+from .art import ALLOWED, ALLOWED_ATTR, SVG_NS
+from .writer import DEFAULT_MODEL, prepare_credentials
+
+PARTS = {
+    "creature": "Top-level groups, in this exact back-to-front order (omit ones the creature does not have): "
+                "wing_l, leg_bl, leg_fl, tail_1 ... tail_N (one group per tail, N = the classical number of tails; "
+                "a dragon or snake body uses body_1 ... body_6 segments instead of legs/tails), body, leg_br, leg_fr, "
+                "head, wing_r. leg_bl/leg_fl are the far-side legs (drawn a bit darker/smaller), leg_br/leg_fr near-side.",
+    "traveler": "A lone Chinese mountain traveler/scholar in a wide straw hat and long robe, carrying a staff. "
+                "Top-level groups back-to-front: arm_l, leg_l, body (torso + robe), leg_r, head (with hat), arm_r "
+                "(holding a long staff that reaches the ground).",
+}
+
+RIG_SYSTEM = """You are a master of Chinese ink-wash painting (水墨画) and a cut-out animation rigger. You paint with SVG.
+Paint ONE character as an animation PUPPET: separate body parts that a program will rotate around their joints.
+
+Hard rules:
+- Output only one <svg> element. viewBox="0 0 1000 1000", no width/height, TRANSPARENT background, no ground,
+  no landscape, no text.
+- The character stands in profile / three-quarter view FACING RIGHT, feet on the ground line y=900, centered at x=500,
+  about 600-750 units tall or long. Neutral rest pose (legs straight down, tails folded together trailing behind and up,
+  wings folded), so animation can move them.
+- {parts}
+- Every top-level part is <g id="PART" data-pivot="X Y"> where X Y is the joint (where the part attaches to the body:
+  hip, shoulder, neck base, tail root) in viewBox coordinates. body's pivot is its center of mass.
+- Joints must survive rotation of +-35 degrees: each limb/tail/head extends 25-40 units past its pivot INTO the body,
+  and the body has a filled area around each joint, so no gaps open when parts rotate.
+- Allowed elements only: g, path, circle, ellipse, polygon, polyline, line, rect, defs, linearGradient, radialGradient,
+  stop. No filter, mask, clipPath, pattern, text, image, use, style, script. No transform on the top-level groups.
+- Ink-wash look: layered semi-transparent brush-stroke paths (fill-opacity 0.05-0.9) in ink tones #111 #2a2725 #4a4642
+  #7a746c #b5ada2, soft washes, crisp dry-brush contours with round caps and varying widths, tapered fur/feather strokes.
+  ONE vermilion accent (#b23a2b) at most, in 1-3 small places (eye, mark).
+- Elegant, characterful, mysterious; follows the classical description. About 80-160 shapes, under 50000 characters."""
+
+
+def _clean_rig(svg: str) -> str:
+    m = re.search(r"<svg[\s\S]*</svg>", svg)
+    if not m:
+        raise ValueError("Claude không trả về SVG")
+    ET.register_namespace("", SVG_NS)
+    root = ET.fromstring(m.group(0))
+    ok = ALLOWED_ATTR | {"data-pivot"}
+
+    def tag(e):
+        return e.tag.split("}")[-1]
+
+    def walk(e):
+        for c in list(e):
+            if tag(c) not in ALLOWED:
+                e.remove(c)
+                continue
+            for k in list(c.attrib):
+                kk = k.split("}")[-1]
+                if kk not in ok or ("url(" in c.attrib[k] and not c.attrib[k].strip().startswith("url(#")):
+                    del c.attrib[k]
+            walk(c)
+    for k in list(root.attrib):
+        if k.split("}")[-1] not in ALLOWED_ATTR:
+            del root.attrib[k]
+    root.set("viewBox", "0 0 1000 1000")
+    walk(root)
+    for g in root:
+        if tag(g) == "g" and g.get("id"):
+            g.attrib.pop("transform", None)
+    return ET.tostring(root, encoding="unicode")
+
+
+def draw_rig(kind: str, brief: str, ref_svg: str = "", model: str | None = None) -> tuple[str, dict]:
+    import anthropic
+    prepare_credentials()
+    client = anthropic.Anthropic()
+    model = model or os.environ.get("CLAUDE_MODEL") or DEFAULT_MODEL
+    msg_txt = brief
+    if ref_svg:
+        msg_txt += ("\n\nThis earlier painting is the canonical design of this character. Keep its look, colors and "
+                    "distinctive features, but re-paint it as a rigged puppet facing right:\n" + ref_svg[:40000])
+    with client.messages.stream(model=model, max_tokens=64000, system=RIG_SYSTEM.format(parts=PARTS[kind]),
+                                output_config={"effort": "high"},
+                                messages=[{"role": "user", "content": msg_txt}]) as st:
+        msg = st.get_final_message()
+    text = "".join(b.text for b in msg.content if b.type == "text")
+    return _clean_rig(text), {"input_tokens": msg.usage.input_tokens, "output_tokens": msg.usage.output_tokens}
+
+
+# ---------------- chuyển động ----------------
+class Rig:
+    """SVG có các bộ phận <g id data-pivot>; pose(t) -> ảnh RGBA."""
+
+    def __init__(self, svg_text: str):
+        ET.register_namespace("", SVG_NS)
+        self.root = ET.fromstring(svg_text)
+        self.parts = {}
+        for g in self.root:
+            pid, pv = g.get("id"), g.get("data-pivot")
+            if pid and pv:
+                try:
+                    x, y = [float(v) for v in re.split(r"[ ,]+", pv.strip())[:2]]
+                except ValueError:
+                    continue
+                self.parts[pid] = (g, x, y)
+        self.tails = sorted([p for p in self.parts if p.startswith("tail_")], key=lambda s: int(s.split("_")[1]))
+        self.segs = sorted([p for p in self.parts if p.startswith("body_")], key=lambda s: int(s.split("_")[1]))
+
+    def svg(self, angles: dict, body_dy: float = 0.0, flip: bool = False) -> bytes:
+        for pid, (g, x, y) in self.parts.items():
+            a = angles.get(pid, 0.0)
+            dy = body_dy if pid != "body" else body_dy * 1.0
+            g.set("transform", f"translate(0 {dy:.2f}) rotate({a:.2f} {x:.1f} {y:.1f})")
+        root = self.root
+        if flip:
+            wrap = ET.Element(f"{{{SVG_NS}}}svg", {"viewBox": "0 0 1000 1000"})
+            gg = ET.SubElement(wrap, f"{{{SVG_NS}}}g", {"transform": "translate(1000 0) scale(-1 1)"})
+            gg.extend(list(root))
+            out = ET.tostring(wrap, encoding="unicode").encode()
+            return out
+        return ET.tostring(root, encoding="unicode").encode()
+
+    def render(self, angles: dict, px: int, body_dy=0.0, flip=False) -> Image.Image:
+        import cairosvg
+        png = cairosvg.svg2png(bytestring=self.svg(angles, body_dy, flip), output_width=px, output_height=px)
+        im = Image.open(io.BytesIO(png)).convert("RGBA")
+        wet = im.filter(ImageFilter.GaussianBlur(max(1, px / 500)))
+        return Image.blend(im, wet, 0.45)
+
+
+def pose(rig: Rig, action: str, t: float, u: float, speed: float = 1.0) -> tuple[dict, float]:
+    """Góc quay từng bộ phận (độ) + độ nhún thân, theo hành động.
+    t: giây kể từ đầu cảnh; u: tiến độ 0..1 trong cảnh."""
+    A, s = {}, math.sin
+    breathe = s(t * 2.2) * 1.2
+    sway = lambda i, amp=6, f=1.3: amp * s(t * f * 2 * math.pi / 2 + i * 0.7)  # noqa: E731
+    dy = 0.0
+    walk = action in ("walk", "enter_walk", "run", "run_off")
+    if walk:
+        f = (2.4 if action.startswith("run") else 1.4) * speed
+        amp = 30 if action.startswith("run") else 20
+        ph = t * f * 2 * math.pi
+        for leg, off in (("leg_fl", 0), ("leg_br", 0.1), ("leg_fr", math.pi), ("leg_bl", math.pi + 0.1),
+                         ("leg_l", 0), ("leg_r", math.pi), ("arm_l", math.pi), ("arm_r", 0)):
+            if leg in rig.parts:
+                A[leg] = amp * s(ph + off) * (0.6 if leg.startswith("arm") else 1)
+        dy = -abs(s(ph)) * (14 if action.startswith("run") else 7)
+        A["head"] = 3 * s(ph * 2)
+        A["body"] = 1.5 * s(ph)
+    else:
+        A["head"] = 2 * s(t * 0.9) + breathe * 0.5
+        A["body"] = breathe * 0.3
+        for leg in ("arm_l", "arm_r"):
+            A[leg] = 2 * s(t * 1.1)
+    n = len(rig.tails)
+    for i, tp in enumerate(rig.tails):
+        base = sway(i, 5 if not walk else 9, 1.0 if not walk else 2.0)
+        if action == "tails_fan" and n:
+            # từng chiếc đuôi lần lượt xòe ra theo hình quạt
+            k = max(0.0, min(1.0, (u * 1.25 * n - i) / 1.0))
+            k = k * k * (3 - 2 * k)
+            spread = (-55 + 110 * (i / max(1, n - 1))) if n > 1 else 0
+            base = base * 0.5 + spread * k
+        A[tp] = base
+    for i, sp in enumerate(rig.segs):  # rồng/rắn: sóng chạy dọc thân
+        A[sp] = 7 * s(t * 2.5 - i * 0.9)
+    if action == "look_back":
+        k = min(1.0, u * 2.5)
+        A["head"] = A.get("head", 0) - 28 * (k * k * (3 - 2 * k))
+    if action == "sit":
+        k = min(1.0, u * 3)
+        for leg in ("leg_bl", "leg_br"):
+            if leg in rig.parts:
+                A[leg] = -35 * k
+        dy += 40 * k
+    for w in ("wing_l", "wing_r"):
+        if w in rig.parts:
+            A[w] = (25 if walk else 8) * s(t * (6 if walk else 1.5))
+    return A, dy
