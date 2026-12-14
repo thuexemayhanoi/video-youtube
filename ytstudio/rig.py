@@ -118,6 +118,12 @@ def draw_scenery(brief: str, model: str | None = None) -> tuple[str, dict]:
 
 def _clean_rig(svg: str) -> str:
     m = re.search(r"<svg[\s\S]*</svg>", svg)
+    if not m and "<svg" in svg:  # bị cắt: giữ tới phần tử trọn vẹn cuối cùng rồi đóng thẻ
+        body = svg[svg.index("<svg"):]
+        body = body[:max(body.rfind("/>") + 2, body.rfind("</g>") + 4)]
+        opened = len(re.findall(r"<g[\s>]", body)) - body.count("</g>")
+        body += "</g>" * max(0, opened) + "</svg>"
+        m = re.search(r"<svg[\s\S]*</svg>", body)
     if not m:
         raise ValueError("Claude không trả về SVG")
     ET.register_namespace("", SVG_NS)
@@ -176,7 +182,18 @@ class Rig:
         ET.register_namespace("", SVG_NS)
         self.root = ET.fromstring(svg_text)
         self.parts = {}
-        for g in self.root:
+        parent = {c: p for p in self.root.iter() for c in p}
+
+        def in_part(e):
+            e = parent.get(e)
+            while e is not None:
+                if e.get("data-pivot") is not None and e.get("id"):
+                    return True
+                e = parent.get(e)
+            return False
+        cand = [g for g in self.root.iter() if g.tag.split("}")[-1] == "g" and g.get("id") and g.get("data-pivot")
+                and not in_part(g)]
+        for g in cand:
             pid, pv = g.get("id"), g.get("data-pivot")
             if pid and pv:
                 try:
