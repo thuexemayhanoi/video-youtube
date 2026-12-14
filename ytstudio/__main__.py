@@ -186,18 +186,25 @@ def _cine(task: dict, out_root: Path, preset: str) -> str:
     from .cine import render_cine, storyboard
     from .rig import Rig
     lines = []
-    for sid in task["cine"]:
+    ids = task["cine"]
+    if isinstance(ids, str):  # mẫu glob, ví dụ "linh-thu-shorts-lo1-1-*"
+        ids = sorted(p.stem for p in Path(ROOT / "channels").glob(f"*/scripts/{ids}.json"))
+    for sid in ids:
         p = next(Path(ROOT / "channels").glob(f"*/scripts/{sid}.json"))
         ch = load_channel(p.parent.parent.name)
         d = Path(ch["dir"])
         script = json.loads(p.read_text(encoding="utf-8"))
+        man = json.loads((d / "rigs" / "manifest.json").read_text(encoding="utf-8"))
+        key = next(k for k in man if sid.startswith(f"linh-thu-shorts-{k}-"))
+        rig_name, kind = man[key][0], man[key][1]
         sbp = d / "storyboards" / f"{sid}.json"
         if not sbp.is_file():
-            sb, u = storyboard(script)
+            sb, u = storyboard(script, kind)
             sbp.parent.mkdir(parents=True, exist_ok=True)
             sbp.write_text(json.dumps(sb, ensure_ascii=False, indent=2), encoding="utf-8")
         sb = json.loads(sbp.read_text(encoding="utf-8"))
-        rigs = {k: Rig((d / "rigs" / f"{v}.svg").read_text(encoding="utf-8")) for k, v in task["rigs"].items()}
+        rigs = {"creature": Rig((d / "rigs" / f"{rig_name}.svg").read_text(encoding="utf-8"), kind),
+                "traveler": Rig((d / "rigs" / "traveler.svg").read_text(encoding="utf-8"), "traveler")}
         t0 = time.time()
         try:
             r = render_cine(script, sb, ch, rigs, out_root / ch["id"] / sid / "short", preset)

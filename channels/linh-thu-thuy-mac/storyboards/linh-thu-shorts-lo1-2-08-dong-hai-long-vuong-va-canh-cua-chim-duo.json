@@ -1,0 +1,205 @@
+{
+  "end_title": "Đông Hải Long Vương và cánh cửa chìm dưới biển",
+  "end_line": "Phim dài sắp ra mắt trên Linh Thú Thủy Mặc",
+  "shots": [
+    {
+      "seconds": 5,
+      "narration": "Thủy triều rút, lộ ra bậc đá dẫn xuống lòng biển.",
+      "caption": "Bậc đá dẫn xuống biển",
+      "landscape": "sea shore stone steps receding tide moon",
+      "camera": "push_in",
+      "fx": [
+        "mist"
+      ],
+      "actors": [
+        {
+          "who": "creature",
+          "action": "leap",
+          "from_x": 0.6,
+          "from_y": 0.8,
+          "to_x": 0.6,
+          "to_y": 0.8,
+          "size": 0.5,
+          "facing": "left"
+        }
+      ]
+    },
+    {
+      "seconds": 5,
+      "narration": "",
+      "caption": "",
+      "landscape": "wet sand shore stone steps into sea",
+      "camera": "pan_right",
+      "fx": [
+        "footprints",
+        "dusk"
+      ],
+      "actors": [
+        {
+          "who": "traveler",
+          "action": "enter_walk",
+          "from_x": -0.25,
+          "from_y": 0.85,
+          "to_x": 0.4,
+          "to_y": 0.85,
+          "size": 0.35,
+          "facing": "right"
+        }
+      ]
+    },
+    {
+      "seconds": 6,
+      "narration": "Tây Du Ký chép: Long Vương cai quản long cung biển Đông.",
+      "caption": "",
+      "landscape": "stormy sea clouds waves",
+      "camera": "pan_left",
+      "fx": [
+        "mist"
+      ],
+      "actors": [
+        {
+          "who": "creature",
+          "action": "fly",
+          "from_x": 0.9,
+          "from_y": 0.3,
+          "to_x": 0.15,
+          "to_y": 0.25,
+          "size": 0.4,
+          "facing": "left"
+        },
+        {
+          "who": "traveler",
+          "action": "look_back",
+          "from_x": 0.3,
+          "from_y": 0.9,
+          "to_x": 0.3,
+          "to_y": 0.9,
+          "size": 0.18,
+          "facing": "right"
+        }
+      ]
+    },
+    {
+      "seconds": 6,
+      "narration": "Ngộ Không xuống tìm binh khí, lấy đi cây Như Ý Kim Cô Bổng.",
+      "caption": "",
+      "landscape": "underwater golden pillar light seabed",
+      "camera": "rise",
+      "fx": [
+        "mist"
+      ],
+      "actors": [
+        {
+          "who": "creature",
+          "action": "slither",
+          "from_x": 0.2,
+          "from_y": 0.85,
+          "to_x": 0.75,
+          "to_y": 0.85,
+          "size": 0.35,
+          "facing": "right"
+        }
+      ]
+    },
+    {
+      "seconds": 6,
+      "narration": "Phim dài kể qua mắt lính canh cổng long cung, do kênh sáng tác.",
+      "caption": "",
+      "landscape": "ancient stone gate underwater seaweed",
+      "camera": "push_in",
+      "fx": [
+        "mist"
+      ],
+      "actors": [
+        {
+          "who": "traveler",
+          "action": "walk",
+          "from_x": 0.3,
+          "from_y": 0.88,
+          "to_x": 0.5,
+          "to_y": 0.88,
+          "size": 0.45,
+          "facing": "right"
+        }
+      ]
+    },
+    {
+      "seconds": 6,
+      "narration": "Ta lặn qua cổng đá. Mái long cung sáng lên từng tầng.",
+      "caption": "",
+      "landscape": "underwater palace glowing roofs tiers",
+      "camera": "rise",
+      "fx": [
+        "mist"
+      ],
+      "actors": [
+        {
+          "who": "traveler",
+          "action": "walk",
+          "from_x": 0.45,
+          "from_y": 0.9,
+          "to_x": 0.55,
+          "to_y": 0.9,
+          "size": 0.2,
+          "facing": "right"
+        }
+      ]
+    },
+    {
+      "seconds": 5,
+      "narration": "",
+      "caption": "",
+      "landscape": "dark palace hall underwater pillars",
+      "camera": "push_in",
+      "fx": [
+        "mist",
+        "dusk"
+      ],
+      "actors": [
+        {
+          "who": "traveler",
+          "action": "look_back",
+          "from_x": 0.3,
+          "from_y": 0.9,
+          "to_x": 0.3,
+          "to_y": 0.9,
+          "size": 0.3,
+          "facing": "right"
+        },
+        {
+          "who": "creature",
+          "action": "appear",
+          "from_x": 0.65,
+          "from_y": 0.75,
+          "to_x": 0.65,
+          "to_y": 0.75,
+          "size": 0.65,
+          "facing": "left"
+        }
+      ]
+    },
+    {
+      "seconds": 6,
+      "narration": "Cánh cửa ấy đã mở, liệu còn đóng lại được không?",
+      "caption": "Cửa đã mở… còn đóng được?",
+      "landscape": "ink wash ocean waves open stone gate moon",
+      "camera": "pull_out",
+      "fx": [
+        "mist",
+        "dusk"
+      ],
+      "actors": [
+        {
+          "who": "creature",
+          "action": "fly",
+          "from_x": 0.2,
+          "from_y": 0.5,
+          "to_x": 0.8,
+          "to_y": 0.2,
+          "size": 0.5,
+          "facing": "right"
+        }
+      ]
+    }
+  ]
+}

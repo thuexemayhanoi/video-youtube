@@ -19,7 +19,7 @@ from PIL import Image, ImageDraw, ImageFilter, ImageFont
 from .config import fonts_for
 from .inkwash import paint
 from .render import split_caption, write_srt
-from .rig import Rig, pose
+from .rig import Rig, pose, wave_amp
 from .tts import synth
 from .writer import DEFAULT_MODEL, prepare_credentials
 
@@ -27,7 +27,14 @@ W, H, FPS = 1080, 1920, 24
 CW, CH = 1350, 2400  # khung thế giới lớn hơn để máy quay trôi
 XF = 0.6  # giây chuyển cảnh
 
-ACTIONS = ["idle", "walk", "enter_walk", "run_off", "tails_fan", "look_back", "sit", "appear"]
+ACTIONS = ["idle", "walk", "enter_walk", "run_off", "tails_fan", "look_back", "sit", "appear",
+           "fly", "slither", "swim", "leap", "crawl"]
+KIND_ACTIONS = {
+    "quadruped": "idle, walk, enter_walk, run_off, look_back, sit, appear, leap (tails_fan only if it has many tails)",
+    "serpent": "idle, slither, fly (dragons glide through cloud), appear, look_back, leap (bursts up out of water)",
+    "bird": "idle, walk (hops), fly, appear, look_back",
+    "fish": "swim, leap (jumps up in an arc), appear, idle",
+}
 CAMERAS = ["push_in", "pull_out", "pan_left", "pan_right", "rise", "sink", "static"]
 FX = ["snowfall", "footprints", "mist", "dusk"]
 
@@ -68,7 +75,7 @@ Turn the given trailer script into a STORYBOARD for a 45-55 second vertical anim
 Principles:
 - Show, don't tell. Characters MOVE in every shot (walk, run, turn, fan tails, appear from mist). Narration only
   where it adds mystery; several shots have empty narration and let picture, music and wind carry it.
-- 7 to 9 shots, 4-8 seconds each, total 45-55 s. Total narration at most 75 Vietnamese words, each line short and
+- 7 to 8 shots, 4-7 seconds each, total 44-50 s. Total narration at most 75 Vietnamese words, each line short and
   spoken (max 16 words). Keep the script's facts: what classical texts record vs. what the channel invents.
 - Shot 1 is a hook in the first 2 seconds (striking motion + a 3-6 word caption). The last shot ends on a question.
   Other captions are empty.
@@ -82,12 +89,15 @@ Principles:
 - end_title: the long film title (Vietnamese). end_line: one short line, e.g. "Phim dài sắp ra mắt"."""
 
 
-def storyboard(script: dict, model: str | None = None) -> tuple[dict, dict]:
+def storyboard(script: dict, kind: str = "quadruped", model: str | None = None) -> tuple[dict, dict]:
     import anthropic
     prepare_credentials()
     client = anthropic.Anthropic()
     model = model or os.environ.get("CLAUDE_MODEL") or DEFAULT_MODEL
     body = json.dumps({k: script.get(k) for k in ("title", "description", "scenes")}, ensure_ascii=False)
+    body += (f"\n\nThe creature puppet is a {kind}. Allowed actions for the creature: {KIND_ACTIONS[kind]}. "
+             "The traveler (a human witness: traveler, scholar, fisherman, villager) can idle, walk, enter_walk, "
+             "run_off, look_back. Flying actors may use y as low as 0.2 (sky).")
     with client.messages.stream(model=model, max_tokens=16000, system=SB_SYSTEM,
                                 output_config={"effort": "high", "format": {"type": "json_schema",
                                                                             "schema": SB_SCHEMA}},
@@ -259,6 +269,14 @@ def plan(sb: dict, channel: dict) -> list[dict]:
         s["_narr"] = nd
         s["_dur"] = max(float(s["seconds"]), nd + 1.2) + XF
         shots.append(s)
+    # giữ tổng <= 54 s: rút bớt phần lặng (không cắt lời)
+    target = 54 - 3.5 + XF * (len(shots) - 1)
+    total = sum(s["_dur"] for s in shots)
+    if total > target:
+        slack = [max(0.0, s["_dur"] - (s["_narr"] + 1.0 + XF) - 2.0 * (not s["_audio"])) for s in shots]
+        k = min(1.0, (total - target) / (sum(slack) or 1))
+        for s, sl in zip(shots, slack):
+            s["_dur"] -= sl * k
     return shots
 
 
@@ -300,12 +318,16 @@ def render_cine(script: dict, sb: dict, channel: dict, rigs: dict, out_dir: Path
                 if not rig:
                     continue
                 act = a["action"]
-                uu = _ease(u) if act in ("walk", "enter_walk", "run_off") else u
+                uu = _ease(u) if act in ("walk", "enter_walk", "run_off", "slither", "swim", "crawl", "fly") else u
                 x = a["from_x"] + (a["to_x"] - a["from_x"]) * uu
                 y = a["from_y"] + (a["to_y"] - a["from_y"]) * uu
                 px = int(min(1400, max(160, a["size"] * CH * 0.82)))
                 ang, dy = pose(rig, act, t, u)
-                im = rig.render(ang, px, dy, flip=a["facing"] == "left")
+                if act == "leap":
+                    y -= 0.28 * math.sin(math.pi * min(1.0, u * 1.1))
+                elif act == "fly":
+                    y += 0.012 * math.sin(t * 2.2)
+                im = rig.render(ang, px, dy, flip=a["facing"] == "left", t=t, wave=wave_amp(rig, act))
                 if act == "appear":
                     k = _ease(u * 1.6)
                     im = im.filter(ImageFilter.GaussianBlur(10 * (1 - k)))

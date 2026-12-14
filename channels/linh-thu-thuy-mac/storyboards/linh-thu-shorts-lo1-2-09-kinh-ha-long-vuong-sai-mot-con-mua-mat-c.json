@@ -1,0 +1,214 @@
+{
+  "end_title": "Kính Hà Long Vương, sai một cơn mưa mất cả dòng sông",
+  "end_line": "Phim dài sắp ra mắt trên Linh Thú Thủy Mặc",
+  "shots": [
+    {
+      "seconds": 5,
+      "narration": "Lệnh mưa đã chốt. Long Vương vẫn bắt mây đến muộn.",
+      "caption": "Sai một cơn mưa",
+      "landscape": "dark river storm clouds ink wash",
+      "camera": "push_in",
+      "fx": [
+        "mist"
+      ],
+      "actors": [
+        {
+          "who": "creature",
+          "action": "leap",
+          "from_x": 0.5,
+          "from_y": 0.8,
+          "to_x": 0.5,
+          "to_y": 0.8,
+          "size": 0.6,
+          "facing": "left"
+        }
+      ]
+    },
+    {
+      "seconds": 6,
+      "narration": "Tây Du Ký chép: Trường An có thầy bói đoán mưa không sai.",
+      "caption": "",
+      "landscape": "ancient chinese city street lanterns roofs",
+      "camera": "pan_right",
+      "fx": [
+        "dusk"
+      ],
+      "actors": [
+        {
+          "who": "traveler",
+          "action": "enter_walk",
+          "from_x": -0.2,
+          "from_y": 0.85,
+          "to_x": 0.45,
+          "to_y": 0.85,
+          "size": 0.4,
+          "facing": "right"
+        }
+      ]
+    },
+    {
+      "seconds": 6,
+      "narration": "Long Vương cược với thầy bói Viên Thủ Thành giờ mưa, lượng mưa.",
+      "caption": "",
+      "landscape": "fortune teller stall street scroll table",
+      "camera": "static",
+      "fx": [
+        "mist"
+      ],
+      "actors": [
+        {
+          "who": "traveler",
+          "action": "idle",
+          "from_x": 0.3,
+          "from_y": 0.88,
+          "to_x": 0.3,
+          "to_y": 0.88,
+          "size": 0.45,
+          "facing": "right"
+        },
+        {
+          "who": "creature",
+          "action": "appear",
+          "from_x": 0.7,
+          "from_y": 0.8,
+          "to_x": 0.7,
+          "to_y": 0.8,
+          "size": 0.5,
+          "facing": "left"
+        }
+      ]
+    },
+    {
+      "seconds": 6,
+      "narration": "Chiếu chỉ Thiên Đình truyền xuống, trùng khớp lời đoán.",
+      "caption": "",
+      "landscape": "heavenly palace clouds golden light",
+      "camera": "rise",
+      "fx": [
+        "mist"
+      ],
+      "actors": [
+        {
+          "who": "creature",
+          "action": "fly",
+          "from_x": 0.15,
+          "from_y": 0.45,
+          "to_x": 0.8,
+          "to_y": 0.3,
+          "size": 0.45,
+          "facing": "right"
+        }
+      ]
+    },
+    {
+      "seconds": 6,
+      "narration": "Long Vương quyết định đổi giờ, bớt mưa.",
+      "caption": "",
+      "landscape": "cloud sea above river night moon",
+      "camera": "push_in",
+      "fx": [
+        "mist",
+        "dusk"
+      ],
+      "actors": [
+        {
+          "who": "creature",
+          "action": "look_back",
+          "from_x": 0.55,
+          "from_y": 0.5,
+          "to_x": 0.55,
+          "to_y": 0.5,
+          "size": 0.6,
+          "facing": "left"
+        }
+      ]
+    },
+    {
+      "seconds": 6,
+      "narration": "",
+      "caption": "",
+      "landscape": "river bank reeds dark sky waiting clouds",
+      "camera": "pan_left",
+      "fx": [
+        "dusk"
+      ],
+      "actors": [
+        {
+          "who": "traveler",
+          "action": "look_back",
+          "from_x": 0.3,
+          "from_y": 0.9,
+          "to_x": 0.3,
+          "to_y": 0.9,
+          "size": 0.35,
+          "facing": "right"
+        },
+        {
+          "who": "creature",
+          "action": "fly",
+          "from_x": 0.95,
+          "from_y": 0.3,
+          "to_x": 0.2,
+          "to_y": 0.25,
+          "size": 0.3,
+          "facing": "left"
+        }
+      ]
+    },
+    {
+      "seconds": 6,
+      "narration": "Mưa rơi qua đồng hồ nước.",
+      "caption": "",
+      "landscape": "rain ancient water clock courtyard",
+      "camera": "sink",
+      "fx": [
+        "mist"
+      ],
+      "actors": [
+        {
+          "who": "traveler",
+          "action": "run_off",
+          "from_x": 0.5,
+          "from_y": 0.88,
+          "to_x": 1.3,
+          "to_y": 0.88,
+          "size": 0.4,
+          "facing": "right"
+        },
+        {
+          "who": "creature",
+          "action": "slither",
+          "from_x": 0.2,
+          "from_y": 0.75,
+          "to_x": 0.5,
+          "to_y": 0.75,
+          "size": 0.35,
+          "facing": "right"
+        }
+      ]
+    },
+    {
+      "seconds": 7,
+      "narration": "Thắng một ván cược, nhưng trái lệnh trời thì phải trả bằng gì?",
+      "caption": "Phải trả bằng gì?",
+      "landscape": "chinese ink wash river storm lightning",
+      "camera": "pull_out",
+      "fx": [
+        "mist",
+        "dusk"
+      ],
+      "actors": [
+        {
+          "who": "creature",
+          "action": "idle",
+          "from_x": 0.5,
+          "from_y": 0.7,
+          "to_x": 0.5,
+          "to_y": 0.7,
+          "size": 0.55,
+          "facing": "left"
+        }
+      ]
+    }
+  ]
+}

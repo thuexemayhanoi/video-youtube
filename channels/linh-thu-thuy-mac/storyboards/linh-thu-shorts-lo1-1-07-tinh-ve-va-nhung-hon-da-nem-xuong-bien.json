@@ -1,0 +1,244 @@
+{
+  "end_title": "Tinh Vệ và những hòn đá ném xuống biển",
+  "end_line": "Phim dài sắp ra mắt",
+  "shots": [
+    {
+      "seconds": 5,
+      "narration": "Mỗi ngày, một con chim nhỏ bay về cùng một vịnh biển.",
+      "caption": "Chim nhỏ muốn lấp biển",
+      "landscape": "stormy sea bay waves cliff ink wash",
+      "camera": "push_in",
+      "fx": [
+        "mist"
+      ],
+      "actors": [
+        {
+          "who": "creature",
+          "action": "fly",
+          "from_x": 1.15,
+          "from_y": 0.25,
+          "to_x": 0.45,
+          "to_y": 0.4,
+          "size": 0.22,
+          "facing": "left"
+        }
+      ]
+    },
+    {
+      "seconds": 5,
+      "narration": "Trong mỏ, luôn có một hòn đá.",
+      "caption": "",
+      "landscape": "sea rock close waves spray",
+      "camera": "push_in",
+      "fx": [
+        "mist"
+      ],
+      "actors": [
+        {
+          "who": "creature",
+          "action": "walk",
+          "from_x": 0.35,
+          "from_y": 0.72,
+          "to_x": 0.55,
+          "to_y": 0.72,
+          "size": 0.45,
+          "facing": "right"
+        }
+      ]
+    },
+    {
+      "seconds": 7,
+      "narration": "Bắc Sơn Kinh chép: con gái út Viêm Đế chết đuối biển Đông.",
+      "caption": "",
+      "landscape": "stormy east sea coast dark waves",
+      "camera": "sink",
+      "fx": [
+        "mist",
+        "dusk"
+      ],
+      "actors": [
+        {
+          "who": "creature",
+          "action": "appear",
+          "from_x": 0.5,
+          "from_y": 0.6,
+          "to_x": 0.5,
+          "to_y": 0.6,
+          "size": 0.3,
+          "facing": "left"
+        }
+      ]
+    },
+    {
+      "seconds": 6,
+      "narration": "Nàng hóa thành chim Tinh Vệ, ngậm gỗ đá núi tây về lấp biển.",
+      "caption": "",
+      "landscape": "west mountains pine sea horizon",
+      "camera": "pan_right",
+      "fx": [
+        "mist"
+      ],
+      "actors": [
+        {
+          "who": "creature",
+          "action": "fly",
+          "from_x": 0.1,
+          "from_y": 0.45,
+          "to_x": 0.9,
+          "to_y": 0.3,
+          "size": 0.25,
+          "facing": "right"
+        }
+      ]
+    },
+    {
+      "seconds": 5,
+      "narration": "Tiếng kêu như tự gọi tên mình.",
+      "caption": "",
+      "landscape": "shore rocks fishing boat sea",
+      "camera": "static",
+      "fx": [
+        "mist"
+      ],
+      "actors": [
+        {
+          "who": "creature",
+          "action": "idle",
+          "from_x": 0.7,
+          "from_y": 0.62,
+          "to_x": 0.7,
+          "to_y": 0.62,
+          "size": 0.22,
+          "facing": "left"
+        },
+        {
+          "who": "traveler",
+          "action": "look_back",
+          "from_x": 0.3,
+          "from_y": 0.88,
+          "to_x": 0.3,
+          "to_y": 0.88,
+          "size": 0.5,
+          "facing": "left"
+        }
+      ]
+    },
+    {
+      "seconds": 6,
+      "narration": "Trong phim, cành khô rơi xuống, sóng nuốt mất ngay.",
+      "caption": "",
+      "landscape": "vast ocean waves dry branch",
+      "camera": "sink",
+      "fx": [
+        "mist"
+      ],
+      "actors": [
+        {
+          "who": "creature",
+          "action": "fly",
+          "from_x": 0.2,
+          "from_y": 0.3,
+          "to_x": 0.6,
+          "to_y": 0.45,
+          "size": 0.2,
+          "facing": "right"
+        },
+        {
+          "who": "traveler",
+          "action": "idle",
+          "from_x": 0.85,
+          "from_y": 0.9,
+          "to_x": 0.85,
+          "to_y": 0.9,
+          "size": 0.25,
+          "facing": "left"
+        }
+      ]
+    },
+    {
+      "seconds": 6,
+      "narration": "",
+      "caption": "",
+      "landscape": "flock birds sea horizon wide sky",
+      "camera": "pull_out",
+      "fx": [
+        "dusk"
+      ],
+      "actors": [
+        {
+          "who": "creature",
+          "action": "fly",
+          "from_x": 0.1,
+          "from_y": 0.3,
+          "to_x": 0.7,
+          "to_y": 0.25,
+          "size": 0.15,
+          "facing": "right"
+        },
+        {
+          "who": "creature",
+          "action": "fly",
+          "from_x": -0.1,
+          "from_y": 0.4,
+          "to_x": 0.55,
+          "to_y": 0.35,
+          "size": 0.15,
+          "facing": "right"
+        },
+        {
+          "who": "creature",
+          "action": "fly",
+          "from_x": 0.25,
+          "from_y": 0.2,
+          "to_x": 0.9,
+          "to_y": 0.2,
+          "size": 0.15,
+          "facing": "right"
+        },
+        {
+          "who": "traveler",
+          "action": "look_back",
+          "from_x": 0.4,
+          "from_y": 0.92,
+          "to_x": 0.4,
+          "to_y": 0.92,
+          "size": 0.3,
+          "facing": "right"
+        }
+      ]
+    },
+    {
+      "seconds": 6,
+      "narration": "Lời thề với biển ấy sẽ kết thúc ra sao?",
+      "caption": "",
+      "landscape": "vast ocean sunset horizon ink",
+      "camera": "rise",
+      "fx": [
+        "dusk",
+        "mist"
+      ],
+      "actors": [
+        {
+          "who": "creature",
+          "action": "fly",
+          "from_x": 0.4,
+          "from_y": 0.45,
+          "to_x": 0.75,
+          "to_y": 0.2,
+          "size": 0.15,
+          "facing": "right"
+        },
+        {
+          "who": "traveler",
+          "action": "idle",
+          "from_x": 0.25,
+          "from_y": 0.9,
+          "to_x": 0.25,
+          "to_y": 0.9,
+          "size": 0.3,
+          "facing": "right"
+        }
+      ]
+    }
+  ]
+}

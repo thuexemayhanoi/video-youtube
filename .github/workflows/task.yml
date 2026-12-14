@@ -54,7 +54,7 @@ jobs:
        startsWith(github.event.issue.title, '[Video]') && startsWith(github.event.comment.body, '/render') &&
        contains(fromJSON('["OWNER","MEMBER","COLLABORATOR"]'), github.event.comment.author_association))
     runs-on: ubuntu-24.04
-    timeout-minutes: 120
+    timeout-minutes: 330
     env:
       # Cách 1 (khuyên dùng): Workload Identity Federation — điền ở Settings -> Variables
       ANTHROPIC_FEDERATION_RULE_ID: ${{ vars.ANTHROPIC_FEDERATION_RULE_ID }}

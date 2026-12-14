@@ -1,0 +1,236 @@
+{
+  "end_title": "Lộc Thục, con thú có giọng người hát",
+  "end_line": "Phim dài sắp ra mắt trên Linh Thú Thủy Mặc",
+  "shots": [
+    {
+      "seconds": 4,
+      "narration": "Giữa rừng sâu, có ai đó đang hát.",
+      "caption": "Ai đang hát trong rừng?",
+      "landscape": "deep misty forest pine ink wash",
+      "camera": "push_in",
+      "fx": [
+        "mist"
+      ],
+      "actors": [
+        {
+          "who": "creature",
+          "action": "leap",
+          "from_x": 0.15,
+          "from_y": 0.7,
+          "to_x": 0.8,
+          "to_y": 0.68,
+          "size": 0.35,
+          "facing": "right"
+        },
+        {
+          "who": "traveler",
+          "action": "idle",
+          "from_x": 0.3,
+          "from_y": 0.9,
+          "to_x": 0.3,
+          "to_y": 0.9,
+          "size": 0.45,
+          "facing": "right"
+        }
+      ]
+    },
+    {
+      "seconds": 6,
+      "narration": "",
+      "caption": "",
+      "landscape": "forest path pine fog woodcutter",
+      "camera": "pan_right",
+      "fx": [
+        "mist",
+        "footprints"
+      ],
+      "actors": [
+        {
+          "who": "traveler",
+          "action": "walk",
+          "from_x": 0.2,
+          "from_y": 0.85,
+          "to_x": 0.55,
+          "to_y": 0.85,
+          "size": 0.4,
+          "facing": "right"
+        },
+        {
+          "who": "traveler",
+          "action": "look_back",
+          "from_x": 0.55,
+          "from_y": 0.85,
+          "to_x": 0.55,
+          "to_y": 0.85,
+          "size": 0.4,
+          "facing": "left"
+        }
+      ]
+    },
+    {
+      "seconds": 7,
+      "narration": "Sơn Hải Kinh chép: Lộc Thục hình như ngựa, đầu trắng, vằn hổ, đuôi đỏ.",
+      "caption": "",
+      "landscape": "mountain ridge pine scroll ink wash",
+      "camera": "pan_left",
+      "fx": [
+        "mist"
+      ],
+      "actors": [
+        {
+          "who": "creature",
+          "action": "walk",
+          "from_x": 0.85,
+          "from_y": 0.8,
+          "to_x": 0.4,
+          "to_y": 0.8,
+          "size": 0.5,
+          "facing": "left"
+        }
+      ]
+    },
+    {
+      "seconds": 6,
+      "narration": "Sách cổ ghi tiếng kêu của nó giống tiếng người ca hát.",
+      "caption": "",
+      "landscape": "mountain valley fog moon",
+      "camera": "rise",
+      "fx": [
+        "mist"
+      ],
+      "actors": [
+        {
+          "who": "creature",
+          "action": "idle",
+          "from_x": 0.5,
+          "from_y": 0.72,
+          "to_x": 0.5,
+          "to_y": 0.72,
+          "size": 0.4,
+          "facing": "right"
+        }
+      ]
+    },
+    {
+      "seconds": 6,
+      "narration": "Trong phim, hai người nghe cùng tiếng hát, nhưng đi hai hướng.",
+      "caption": "",
+      "landscape": "forked mountain path pine mist",
+      "camera": "pull_out",
+      "fx": [
+        "footprints",
+        "mist"
+      ],
+      "actors": [
+        {
+          "who": "traveler",
+          "action": "walk",
+          "from_x": 0.5,
+          "from_y": 0.9,
+          "to_x": 0.2,
+          "to_y": 0.75,
+          "size": 0.3,
+          "facing": "left"
+        },
+        {
+          "who": "traveler",
+          "action": "walk",
+          "from_x": 0.55,
+          "from_y": 0.9,
+          "to_x": 0.82,
+          "to_y": 0.75,
+          "size": 0.3,
+          "facing": "right"
+        }
+      ]
+    },
+    {
+      "seconds": 6,
+      "narration": "",
+      "caption": "",
+      "landscape": "cliff mist pine clearing",
+      "camera": "static",
+      "fx": [
+        "mist"
+      ],
+      "actors": [
+        {
+          "who": "creature",
+          "action": "appear",
+          "from_x": 0.6,
+          "from_y": 0.75,
+          "to_x": 0.6,
+          "to_y": 0.75,
+          "size": 0.45,
+          "facing": "left"
+        },
+        {
+          "who": "traveler",
+          "action": "idle",
+          "from_x": 0.15,
+          "from_y": 0.92,
+          "to_x": 0.15,
+          "to_y": 0.92,
+          "size": 0.35,
+          "facing": "right"
+        }
+      ]
+    },
+    {
+      "seconds": 6,
+      "narration": "Sương tan, từng vằn trên thân nó sáng theo nhịp hát.",
+      "caption": "",
+      "landscape": "clearing mist fading moonlight",
+      "camera": "push_in",
+      "fx": [
+        "mist"
+      ],
+      "actors": [
+        {
+          "who": "creature",
+          "action": "look_back",
+          "from_x": 0.5,
+          "from_y": 0.85,
+          "to_x": 0.5,
+          "to_y": 0.85,
+          "size": 0.65,
+          "facing": "right"
+        }
+      ]
+    },
+    {
+      "seconds": 7,
+      "narration": "Tiếng hát ấy là của ai? Ai đã đi đúng đường?",
+      "caption": "",
+      "landscape": "misty mountains night moon",
+      "camera": "pull_out",
+      "fx": [
+        "dusk",
+        "mist",
+        "footprints"
+      ],
+      "actors": [
+        {
+          "who": "creature",
+          "action": "run_off",
+          "from_x": 0.55,
+          "from_y": 0.75,
+          "to_x": 1.3,
+          "to_y": 0.72,
+          "size": 0.3,
+          "facing": "right"
+        },
+        {
+          "who": "traveler",
+          "action": "look_back",
+          "from_x": 0.25,
+          "from_y": 0.9,
+          "to_x": 0.25,
+          "to_y": 0.9,
+          "size": 0.3,
+          "facing": "right"
+        }
+      ]
+    }
+  ]
+}

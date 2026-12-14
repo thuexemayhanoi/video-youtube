@@ -1,0 +1,239 @@
+{
+  "end_title": "Toan Dữ và đàn chim đến trước nỗi sợ",
+  "end_line": "Phim dài sắp ra mắt trên Linh Thú Thủy Mặc",
+  "shots": [
+    {
+      "seconds": 5,
+      "narration": "Một đàn chim bay ngang làng.",
+      "caption": "Tiếng kêu tự gọi tên",
+      "landscape": "ancient village tiled rooftops grey sky mountains",
+      "camera": "push_in",
+      "fx": [
+        "mist"
+      ],
+      "actors": [
+        {
+          "who": "creature",
+          "action": "fly",
+          "from_x": 1.1,
+          "from_y": 0.25,
+          "to_x": -0.1,
+          "to_y": 0.3,
+          "size": 0.32,
+          "facing": "left"
+        },
+        {
+          "who": "creature",
+          "action": "fly",
+          "from_x": 1.2,
+          "from_y": 0.35,
+          "to_x": 0.1,
+          "to_y": 0.22,
+          "size": 0.2,
+          "facing": "left"
+        }
+      ]
+    },
+    {
+      "seconds": 6,
+      "narration": "Ai cũng nghe một tiếng kêu, mà mỗi người nhớ một âm khác.",
+      "caption": "",
+      "landscape": "village street willow rooftops cloudy sky",
+      "camera": "pan_right",
+      "fx": [],
+      "actors": [
+        {
+          "who": "traveler",
+          "action": "enter_walk",
+          "from_x": -0.2,
+          "from_y": 0.88,
+          "to_x": 0.4,
+          "to_y": 0.88,
+          "size": 0.42,
+          "facing": "right"
+        },
+        {
+          "who": "creature",
+          "action": "fly",
+          "from_x": 0.85,
+          "from_y": 0.22,
+          "to_x": 0.2,
+          "to_y": 0.28,
+          "size": 0.2,
+          "facing": "left"
+        }
+      ]
+    },
+    {
+      "seconds": 7,
+      "narration": "Sơn Hải Kinh chép: Toan Dữ hình như rắn, bốn cánh, sáu mắt, ba chân.",
+      "caption": "",
+      "landscape": "cliff mist bare branches ink wash",
+      "camera": "push_in",
+      "fx": [
+        "mist"
+      ],
+      "actors": [
+        {
+          "who": "creature",
+          "action": "appear",
+          "from_x": 0.5,
+          "from_y": 0.7,
+          "to_x": 0.5,
+          "to_y": 0.7,
+          "size": 0.65,
+          "facing": "left"
+        }
+      ]
+    },
+    {
+      "seconds": 6,
+      "narration": "Sách ghi: nó hiện ra ở đâu, nơi đó có nỗi sợ.",
+      "caption": "",
+      "landscape": "dark clouds over tiled rooftops",
+      "camera": "sink",
+      "fx": [
+        "dusk"
+      ],
+      "actors": [
+        {
+          "who": "creature",
+          "action": "idle",
+          "from_x": 0.65,
+          "from_y": 0.56,
+          "to_x": 0.65,
+          "to_y": 0.56,
+          "size": 0.35,
+          "facing": "left"
+        },
+        {
+          "who": "traveler",
+          "action": "look_back",
+          "from_x": 0.25,
+          "from_y": 0.9,
+          "to_x": 0.25,
+          "to_y": 0.9,
+          "size": 0.4,
+          "facing": "right"
+        }
+      ]
+    },
+    {
+      "seconds": 6,
+      "narration": "Trong phim, lời đồn lan nhanh hơn cả đàn chim.",
+      "caption": "",
+      "landscape": "ancient chinese village lanterns night alley",
+      "camera": "pan_right",
+      "fx": [
+        "dusk"
+      ],
+      "actors": [
+        {
+          "who": "traveler",
+          "action": "walk",
+          "from_x": 0.2,
+          "from_y": 0.88,
+          "to_x": 0.7,
+          "to_y": 0.88,
+          "size": 0.45,
+          "facing": "right"
+        }
+      ]
+    },
+    {
+      "seconds": 5,
+      "narration": "",
+      "caption": "",
+      "landscape": "village lanes night lanterns wind",
+      "camera": "static",
+      "fx": [
+        "mist",
+        "footprints"
+      ],
+      "actors": [
+        {
+          "who": "traveler",
+          "action": "run_off",
+          "from_x": 0.5,
+          "from_y": 0.9,
+          "to_x": 1.3,
+          "to_y": 0.9,
+          "size": 0.42,
+          "facing": "right"
+        },
+        {
+          "who": "creature",
+          "action": "fly",
+          "from_x": 0.05,
+          "from_y": 0.25,
+          "to_x": 0.9,
+          "to_y": 0.2,
+          "size": 0.25,
+          "facing": "right"
+        }
+      ]
+    },
+    {
+      "seconds": 6,
+      "narration": "",
+      "caption": "",
+      "landscape": "full moon rooftops night ink wash",
+      "camera": "rise",
+      "fx": [],
+      "actors": [
+        {
+          "who": "creature",
+          "action": "fly",
+          "from_x": 0.2,
+          "from_y": 0.32,
+          "to_x": 0.8,
+          "to_y": 0.28,
+          "size": 0.3,
+          "facing": "right"
+        },
+        {
+          "who": "creature",
+          "action": "fly",
+          "from_x": 0.05,
+          "from_y": 0.4,
+          "to_x": 0.6,
+          "to_y": 0.36,
+          "size": 0.2,
+          "facing": "right"
+        }
+      ]
+    },
+    {
+      "seconds": 6,
+      "narration": "Nỗi sợ đến từ con chim, hay từ lời người ta truyền tai?",
+      "caption": "",
+      "landscape": "chinese ink wash moonlit roofs night moon",
+      "camera": "pull_out",
+      "fx": [
+        "mist"
+      ],
+      "actors": [
+        {
+          "who": "traveler",
+          "action": "idle",
+          "from_x": 0.3,
+          "from_y": 0.9,
+          "to_x": 0.3,
+          "to_y": 0.9,
+          "size": 0.35,
+          "facing": "right"
+        },
+        {
+          "who": "creature",
+          "action": "look_back",
+          "from_x": 0.7,
+          "from_y": 0.56,
+          "to_x": 0.7,
+          "to_y": 0.56,
+          "size": 0.3,
+          "facing": "left"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,225 @@
+{
+  "end_title": "Bồ Lao và tiếng chuông vọng qua biển đêm",
+  "end_line": "Phim dài sắp ra mắt trên Linh Thú Thủy Mặc",
+  "shots": [
+    {
+      "seconds": 5,
+      "narration": "Ngôi chùa kéo chuông một lần.",
+      "caption": "Biển đêm đáp tiếng chuông",
+      "landscape": "temple bell cliff night sea moon",
+      "camera": "push_in",
+      "fx": [
+        "mist",
+        "dusk"
+      ],
+      "actors": [
+        {
+          "who": "traveler",
+          "action": "enter_walk",
+          "from_x": -0.25,
+          "from_y": 0.88,
+          "to_x": 0.35,
+          "to_y": 0.88,
+          "size": 0.4,
+          "facing": "right"
+        }
+      ]
+    },
+    {
+      "seconds": 6,
+      "narration": "Từ ngoài khơi, có tiếng gì đáp lại.",
+      "caption": "",
+      "landscape": "night sea moon distant rocks",
+      "camera": "pan_right",
+      "fx": [
+        "mist"
+      ],
+      "actors": [
+        {
+          "who": "traveler",
+          "action": "look_back",
+          "from_x": 0.2,
+          "from_y": 0.9,
+          "to_x": 0.2,
+          "to_y": 0.9,
+          "size": 0.45,
+          "facing": "right"
+        },
+        {
+          "who": "creature",
+          "action": "appear",
+          "from_x": 0.75,
+          "from_y": 0.6,
+          "to_x": 0.75,
+          "to_y": 0.6,
+          "size": 0.16,
+          "facing": "left"
+        }
+      ]
+    },
+    {
+      "seconds": 7,
+      "narration": "Tương truyền Bồ Lao là một trong chín con của rồng, tính thích kêu vang.",
+      "caption": "",
+      "landscape": "sea cliff mist moon waves",
+      "camera": "pan_left",
+      "fx": [
+        "mist"
+      ],
+      "actors": [
+        {
+          "who": "creature",
+          "action": "walk",
+          "from_x": 0.85,
+          "from_y": 0.8,
+          "to_x": 0.4,
+          "to_y": 0.78,
+          "size": 0.4,
+          "facing": "left"
+        }
+      ]
+    },
+    {
+      "seconds": 6,
+      "narration": "Người xưa đúc hình nó trên quai chuông.",
+      "caption": "",
+      "landscape": "bronze bell temple roof night",
+      "camera": "rise",
+      "fx": [
+        "dusk"
+      ],
+      "actors": [
+        {
+          "who": "creature",
+          "action": "sit",
+          "from_x": 0.5,
+          "from_y": 0.62,
+          "to_x": 0.5,
+          "to_y": 0.62,
+          "size": 0.3,
+          "facing": "right"
+        }
+      ]
+    },
+    {
+      "seconds": 7,
+      "narration": "Trong phim, người thợ đúc chuông nghe tiếng kêu lạ giữa bão biển.",
+      "caption": "",
+      "landscape": "storm sea coast foundry fire night",
+      "camera": "static",
+      "fx": [
+        "mist",
+        "dusk"
+      ],
+      "actors": [
+        {
+          "who": "traveler",
+          "action": "walk",
+          "from_x": 0.25,
+          "from_y": 0.9,
+          "to_x": 0.45,
+          "to_y": 0.88,
+          "size": 0.45,
+          "facing": "right"
+        },
+        {
+          "who": "traveler",
+          "action": "look_back",
+          "from_x": 0.45,
+          "from_y": 0.88,
+          "to_x": 0.45,
+          "to_y": 0.88,
+          "size": 0.45,
+          "facing": "left"
+        }
+      ]
+    },
+    {
+      "seconds": 6,
+      "narration": "Quai chuông hóa bóng rồng. Cả biển rung theo tiếng ngân.",
+      "caption": "",
+      "landscape": "moonlit sea ripples night moon",
+      "camera": "pull_out",
+      "fx": [
+        "mist"
+      ],
+      "actors": [
+        {
+          "who": "creature",
+          "action": "leap",
+          "from_x": 0.3,
+          "from_y": 0.8,
+          "to_x": 0.7,
+          "to_y": 0.7,
+          "size": 0.5,
+          "facing": "right"
+        }
+      ]
+    },
+    {
+      "seconds": 5,
+      "narration": "",
+      "caption": "",
+      "landscape": "night sea rocks spray moon",
+      "camera": "pan_right",
+      "fx": [
+        "mist"
+      ],
+      "actors": [
+        {
+          "who": "creature",
+          "action": "run_off",
+          "from_x": 0.5,
+          "from_y": 0.75,
+          "to_x": 1.3,
+          "to_y": 0.72,
+          "size": 0.35,
+          "facing": "right"
+        },
+        {
+          "who": "traveler",
+          "action": "look_back",
+          "from_x": 0.18,
+          "from_y": 0.92,
+          "to_x": 0.18,
+          "to_y": 0.92,
+          "size": 0.5,
+          "facing": "right"
+        }
+      ]
+    },
+    {
+      "seconds": 7,
+      "narration": "Chuông gọi Bồ Lao, hay Bồ Lao đang gọi điều gì từ biển?",
+      "caption": "",
+      "landscape": "ink wash temple coast night sea moon",
+      "camera": "pull_out",
+      "fx": [
+        "mist",
+        "dusk"
+      ],
+      "actors": [
+        {
+          "who": "creature",
+          "action": "sit",
+          "from_x": 0.7,
+          "from_y": 0.62,
+          "to_x": 0.7,
+          "to_y": 0.62,
+          "size": 0.2,
+          "facing": "left"
+        },
+        {
+          "who": "traveler",
+          "action": "idle",
+          "from_x": 0.3,
+          "from_y": 0.9,
+          "to_x": 0.3,
+          "to_y": 0.9,
+          "size": 0.35,
+          "facing": "right"
+        }
+      ]
+    }
+  ]
+}

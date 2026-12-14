@@ -1,0 +1,201 @@
+{
+  "end_title": "Thao Thiết, chiếc đỉnh càng đầy càng đói",
+  "end_line": "Phim dài sắp ra mắt",
+  "shots": [
+    {
+      "seconds": 5,
+      "narration": "Dọn thêm ba mâm cỗ. Sáng ra, đỉnh đồng rỗng không.",
+      "caption": "Chiếc đỉnh không bao giờ no",
+      "landscape": "dark palace kitchen bronze cauldron firelight",
+      "camera": "push_in",
+      "fx": [
+        "mist"
+      ],
+      "actors": [
+        {
+          "who": "creature",
+          "action": "leap",
+          "from_x": 0.25,
+          "from_y": 0.85,
+          "to_x": 0.6,
+          "to_y": 0.8,
+          "size": 0.55,
+          "facing": "right"
+        }
+      ]
+    },
+    {
+      "seconds": 6,
+      "narration": "",
+      "caption": "",
+      "landscape": "palace kitchen dawn empty cauldron lanterns",
+      "camera": "pan_right",
+      "fx": [
+        "dusk"
+      ],
+      "actors": [
+        {
+          "who": "traveler",
+          "action": "enter_walk",
+          "from_x": -0.25,
+          "from_y": 0.88,
+          "to_x": 0.45,
+          "to_y": 0.86,
+          "size": 0.45,
+          "facing": "right"
+        }
+      ]
+    },
+    {
+      "seconds": 6,
+      "narration": "Sách cổ gắn tên Thao Thiết với lòng tham không đáy.",
+      "caption": "",
+      "landscape": "ink mountains mist ancient scroll",
+      "camera": "pan_left",
+      "fx": [
+        "mist"
+      ],
+      "actors": [
+        {
+          "who": "creature",
+          "action": "walk",
+          "from_x": 0.8,
+          "from_y": 0.75,
+          "to_x": 0.3,
+          "to_y": 0.75,
+          "size": 0.35,
+          "facing": "left"
+        }
+      ]
+    },
+    {
+      "seconds": 7,
+      "narration": "Có đoạn chép đỉnh nhà Chu khắc Thao Thiết, có đầu mà không có thân.",
+      "caption": "",
+      "landscape": "bronze ritual vessel monster mask close up",
+      "camera": "push_in",
+      "fx": [
+        "mist"
+      ],
+      "actors": [
+        {
+          "who": "creature",
+          "action": "appear",
+          "from_x": 0.5,
+          "from_y": 0.8,
+          "to_x": 0.5,
+          "to_y": 0.8,
+          "size": 0.6,
+          "facing": "left"
+        }
+      ]
+    },
+    {
+      "seconds": 6,
+      "narration": "Đời sau gọi mặt thú trên đồ đồng là hoa văn thao thiết.",
+      "caption": "",
+      "landscape": "ancient bronze pattern hall lanterns",
+      "camera": "pan_right",
+      "fx": [],
+      "actors": [
+        {
+          "who": "traveler",
+          "action": "walk",
+          "from_x": 0.2,
+          "from_y": 0.88,
+          "to_x": 0.6,
+          "to_y": 0.88,
+          "size": 0.4,
+          "facing": "right"
+        }
+      ]
+    },
+    {
+      "seconds": 6,
+      "narration": "Trong phim, ánh lửa làm hoa văn sâu dần, thành một cái miệng.",
+      "caption": "",
+      "landscape": "firelight bronze cauldron shadows kitchen",
+      "camera": "push_in",
+      "fx": [
+        "dusk",
+        "mist"
+      ],
+      "actors": [
+        {
+          "who": "creature",
+          "action": "appear",
+          "from_x": 0.55,
+          "from_y": 0.82,
+          "to_x": 0.55,
+          "to_y": 0.82,
+          "size": 0.65,
+          "facing": "left"
+        },
+        {
+          "who": "traveler",
+          "action": "look_back",
+          "from_x": 0.2,
+          "from_y": 0.9,
+          "to_x": 0.2,
+          "to_y": 0.9,
+          "size": 0.35,
+          "facing": "right"
+        }
+      ]
+    },
+    {
+      "seconds": 5,
+      "narration": "",
+      "caption": "",
+      "landscape": "dark palace kitchen fire embers",
+      "camera": "pull_out",
+      "fx": [
+        "dusk"
+      ],
+      "actors": [
+        {
+          "who": "traveler",
+          "action": "run_off",
+          "from_x": 0.4,
+          "from_y": 0.9,
+          "to_x": -0.3,
+          "to_y": 0.9,
+          "size": 0.38,
+          "facing": "left"
+        },
+        {
+          "who": "creature",
+          "action": "leap",
+          "from_x": 0.7,
+          "from_y": 0.8,
+          "to_x": 0.5,
+          "to_y": 0.78,
+          "size": 0.5,
+          "facing": "left"
+        }
+      ]
+    },
+    {
+      "seconds": 6,
+      "narration": "Càng đổ thêm, đỉnh càng đói. Nó đang nuốt thứ gì?",
+      "caption": "",
+      "landscape": "dark palace hall lanterns empty bronze vessel",
+      "camera": "rise",
+      "fx": [
+        "mist"
+      ],
+      "actors": [
+        {
+          "who": "creature",
+          "action": "sit",
+          "from_x": 0.5,
+          "from_y": 0.75,
+          "to_x": 0.5,
+          "to_y": 0.75,
+          "size": 0.3,
+          "facing": "right"
+        }
+      ]
+    }
+  ]
+}

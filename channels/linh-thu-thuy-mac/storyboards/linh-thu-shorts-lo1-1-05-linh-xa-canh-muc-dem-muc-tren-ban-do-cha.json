@@ -1,0 +1,205 @@
+{
+  "end_title": "Linh xà canh mực: Đêm mực trên bản đồ chảy ngược dòng",
+  "end_line": "Phim dài sắp ra mắt",
+  "shots": [
+    {
+      "seconds": 5,
+      "narration": "Mỗi lần tắt nến, sông trên bản đồ chảy ngược.",
+      "caption": "Con sông chảy ngược",
+      "landscape": "night river moon ink splash mountains",
+      "camera": "push_in",
+      "fx": [
+        "mist"
+      ],
+      "actors": [
+        {
+          "who": "creature",
+          "action": "leap",
+          "from_x": 0.5,
+          "from_y": 0.75,
+          "to_x": 0.5,
+          "to_y": 0.75,
+          "size": 0.6,
+          "facing": "left"
+        }
+      ]
+    },
+    {
+      "seconds": 6,
+      "narration": "Truyện do kênh sáng tác, không có trong sách cổ.",
+      "caption": "",
+      "landscape": "old map candle smoke ink brush rice paper room",
+      "camera": "pull_out",
+      "fx": [
+        "dusk"
+      ],
+      "actors": [
+        {
+          "who": "traveler",
+          "action": "look_back",
+          "from_x": 0.45,
+          "from_y": 0.85,
+          "to_x": 0.45,
+          "to_y": 0.85,
+          "size": 0.5,
+          "facing": "right"
+        }
+      ]
+    },
+    {
+      "seconds": 6,
+      "narration": "Tấm bản đồ dẫn ông tới một bến sông bỏ hoang.",
+      "caption": "",
+      "landscape": "abandoned wooden pier misty river reeds",
+      "camera": "pan_right",
+      "fx": [
+        "mist",
+        "footprints"
+      ],
+      "actors": [
+        {
+          "who": "traveler",
+          "action": "enter_walk",
+          "from_x": -0.15,
+          "from_y": 0.88,
+          "to_x": 0.4,
+          "to_y": 0.85,
+          "size": 0.35,
+          "facing": "right"
+        }
+      ]
+    },
+    {
+      "seconds": 5,
+      "narration": "",
+      "caption": "",
+      "landscape": "empty boat posts misty river dusk",
+      "camera": "static",
+      "fx": [
+        "mist",
+        "dusk"
+      ],
+      "actors": [
+        {
+          "who": "traveler",
+          "action": "walk",
+          "from_x": 0.3,
+          "from_y": 0.8,
+          "to_x": 0.6,
+          "to_y": 0.78,
+          "size": 0.25,
+          "facing": "right"
+        }
+      ]
+    },
+    {
+      "seconds": 7,
+      "narration": "Nét mực loang ra, nối liền với dòng sông thật.",
+      "caption": "",
+      "landscape": "ink bleeding paper river merging misty water",
+      "camera": "sink",
+      "fx": [
+        "mist"
+      ],
+      "actors": [
+        {
+          "who": "creature",
+          "action": "appear",
+          "from_x": 0.6,
+          "from_y": 0.72,
+          "to_x": 0.6,
+          "to_y": 0.72,
+          "size": 0.4,
+          "facing": "left"
+        },
+        {
+          "who": "traveler",
+          "action": "idle",
+          "from_x": 0.2,
+          "from_y": 0.9,
+          "to_x": 0.2,
+          "to_y": 0.9,
+          "size": 0.35,
+          "facing": "right"
+        }
+      ]
+    },
+    {
+      "seconds": 6,
+      "narration": "Giữa dòng, một con rắn bằng mực chậm rãi quay đầu.",
+      "caption": "",
+      "landscape": "serpent river chinese ink wash painting night moon",
+      "camera": "push_in",
+      "fx": [
+        "mist"
+      ],
+      "actors": [
+        {
+          "who": "creature",
+          "action": "look_back",
+          "from_x": 0.55,
+          "from_y": 0.7,
+          "to_x": 0.55,
+          "to_y": 0.7,
+          "size": 0.55,
+          "facing": "left"
+        }
+      ]
+    },
+    {
+      "seconds": 7,
+      "narration": "Nó đổi dòng, giữ lối về cho đoàn thuyền đã đi từ lâu.",
+      "caption": "",
+      "landscape": "wooden boats foggy river lanterns",
+      "camera": "pan_left",
+      "fx": [
+        "mist",
+        "dusk"
+      ],
+      "actors": [
+        {
+          "who": "creature",
+          "action": "slither",
+          "from_x": 0.85,
+          "from_y": 0.75,
+          "to_x": 0.2,
+          "to_y": 0.72,
+          "size": 0.4,
+          "facing": "left"
+        }
+      ]
+    },
+    {
+      "seconds": 6,
+      "narration": "Người vẽ bản đồ có liên quan gì đến họ?",
+      "caption": "Người vẽ bản đồ là ai?",
+      "landscape": "river mountains night chinese ink painting",
+      "camera": "rise",
+      "fx": [
+        "mist"
+      ],
+      "actors": [
+        {
+          "who": "traveler",
+          "action": "look_back",
+          "from_x": 0.35,
+          "from_y": 0.9,
+          "to_x": 0.35,
+          "to_y": 0.9,
+          "size": 0.3,
+          "facing": "left"
+        },
+        {
+          "who": "creature",
+          "action": "slither",
+          "from_x": 0.6,
+          "from_y": 0.68,
+          "to_x": 0.9,
+          "to_y": 0.62,
+          "size": 0.25,
+          "facing": "right"
+        }
+      ]
+    }
+  ]
+}

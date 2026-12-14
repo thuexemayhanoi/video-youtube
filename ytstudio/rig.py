@@ -19,6 +19,22 @@ from .art import ALLOWED, ALLOWED_ATTR, SVG_NS
 from .writer import DEFAULT_MODEL, prepare_credentials
 
 PARTS = {
+    "quadruped": "Top-level groups, in this exact back-to-front order (omit ones the creature does not have): "
+                 "wing_l, leg_bl, leg_fl, tail_1 ... tail_N (one group per tail, N = the classical number of tails, "
+                 "usually 1), body, leg_br, leg_fr, head (with horns, mane, face), wing_r. leg_bl/leg_fl are the "
+                 "far-side legs (a bit darker/smaller), leg_br/leg_fr near-side. A one-legged creature has only leg_fr. "
+                 "An ape-like creature uses leg_fl/leg_fr as its long arms.",
+    "serpent": "A long dragon or serpent shown in side view as a gentle horizontal S-curve spanning x 80..920 (head at the "
+               "RIGHT end), the whole body lying around y 450..750 (the program bends it in a travelling wave). "
+               "Top-level groups back-to-front: wing_l, leg_bl, leg_fl, body (the entire scaled body and tail in one "
+               "group), leg_br, leg_fr, head (antlers, whiskers, mane, jaw, pearl), wing_r. Omit legs/wings the "
+               "creature does not have (a snake has only body and head).",
+    "bird": "A bird in side view, wings folded at rest. Top-level groups back-to-front: wing_l (far wing), leg_bl, "
+            "tail_1 (the tail plumes as one group, pivot at the tail root), body, leg_br, head (crest, beak, eye, neck), "
+            "wing_r (near wing, pivot at the shoulder). A one-legged bird has only leg_br.",
+    "fish": "A carp in side view spanning x 120..880, head at the RIGHT, centered at y 600 (no feet; y=900 is just "
+            "below the belly). Top-level groups back-to-front: tail_1 (the tail fin, pivot at the tail root), body "
+            "(body, scales, dorsal and belly fins), head (head, whiskers, eye, gill).",
     "creature": "Top-level groups, in this exact back-to-front order (omit ones the creature does not have): "
                 "wing_l, leg_bl, leg_fl, tail_1 ... tail_N (one group per tail, N = the classical number of tails; "
                 "a dragon or snake body uses body_1 ... body_6 segments instead of legs/tails), body, leg_br, leg_fr, "
@@ -103,7 +119,8 @@ def draw_rig(kind: str, brief: str, ref_svg: str = "", model: str | None = None)
 class Rig:
     """SVG có các bộ phận <g id data-pivot>; pose(t) -> ảnh RGBA."""
 
-    def __init__(self, svg_text: str):
+    def __init__(self, svg_text: str, kind: str = "quadruped"):
+        self.kind = kind
         ET.register_namespace("", SVG_NS)
         self.root = ET.fromstring(svg_text)
         self.parts = {}
@@ -132,12 +149,34 @@ class Rig:
             return out
         return ET.tostring(root, encoding="unicode").encode()
 
-    def render(self, angles: dict, px: int, body_dy=0.0, flip=False) -> Image.Image:
+    def render(self, angles: dict, px: int, body_dy=0.0, flip=False, t: float = 0.0, wave: float = 0.0
+               ) -> Image.Image:
         import cairosvg
         png = cairosvg.svg2png(bytestring=self.svg(angles, body_dy, flip), output_width=px, output_height=px)
         im = Image.open(io.BytesIO(png)).convert("RGBA")
+        if wave > 0 and self.kind in ("serpent", "fish"):
+            im = wave_warp(im, wave, t, flip)
         wet = im.filter(ImageFilter.GaussianBlur(max(1, px / 500)))
         return Image.blend(im, wet, 0.45)
+
+
+def wave_warp(im: Image.Image, amp: float, t: float, flip: bool) -> Image.Image:
+    """Uốn thân rồng/rắn/cá theo sóng chạy dọc thân (mạnh ở đuôi, nhẹ ở đầu)."""
+    import numpy as np
+    a = np.asarray(im)
+    h, w = a.shape[:2]
+    x = np.arange(w) / w
+    head = (1 - x) if flip else x  # 1 ở phía đầu
+    env = 0.15 + 0.85 * (1 - head) ** 1.2
+    off = (amp * h * env * np.sin(2 * math.pi * (1.6 * x) + (-1 if flip else 1) * t * 3.2)).astype(int)
+    out = np.zeros_like(a)
+    for i in range(w):
+        o = off[i]
+        if o >= 0:
+            out[o:, i] = a[:h - o, i]
+        else:
+            out[:h + o, i] = a[-o:, i]
+    return Image.fromarray(out, "RGBA")
 
 
 def pose(rig: Rig, action: str, t: float, u: float, speed: float = 1.0) -> tuple[dict, float]:
@@ -147,7 +186,7 @@ def pose(rig: Rig, action: str, t: float, u: float, speed: float = 1.0) -> tuple
     breathe = s(t * 2.2) * 1.2
     sway = lambda i, amp=6, f=1.3: amp * s(t * f * 2 * math.pi / 2 + i * 0.7)  # noqa: E731
     dy = 0.0
-    walk = action in ("walk", "enter_walk", "run", "run_off")
+    walk = action in ("walk", "enter_walk", "run", "run_off", "slither", "swim", "crawl")
     if walk:
         f = (2.4 if action.startswith("run") else 1.4) * speed
         amp = 30 if action.startswith("run") else 20
@@ -185,7 +224,27 @@ def pose(rig: Rig, action: str, t: float, u: float, speed: float = 1.0) -> tuple
             if leg in rig.parts:
                 A[leg] = -35 * k
         dy += 40 * k
+    fly = action in ("fly", "leap")
     for w in ("wing_l", "wing_r"):
         if w in rig.parts:
-            A[w] = (25 if walk else 8) * s(t * (6 if walk else 1.5))
+            if fly:
+                A[w] = -38 * s(t * 2 * math.pi * 1.6) - 15  # vỗ cánh
+            else:
+                A[w] = 4 * s(t * 1.5)
+    if fly:
+        for leg in ("leg_fl", "leg_fr", "leg_bl", "leg_br"):
+            if leg in rig.parts:
+                A[leg] = 35  # co chân khi bay
+        dy = -10 * s(t * 2 * math.pi * 1.6)
+    if rig.kind == "fish":
+        A["tail_1"] = 22 * s(t * 2 * math.pi * (1.8 if walk or fly else 0.9))
+        A["head"] = 2 * s(t * 2)
+    if rig.kind == "bird" and "tail_1" in rig.parts and not fly:
+        A["tail_1"] = 6 * s(t * 1.2)
     return A, dy
+
+
+def wave_amp(rig: Rig, action: str) -> float:
+    if rig.kind not in ("serpent", "fish"):
+        return 0.0
+    return 0.05 if action in ("slither", "swim", "fly", "walk", "enter_walk", "run_off", "leap") else 0.02

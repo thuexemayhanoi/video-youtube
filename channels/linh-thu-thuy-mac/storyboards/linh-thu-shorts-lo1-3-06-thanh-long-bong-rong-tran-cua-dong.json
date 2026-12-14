@@ -1,0 +1,220 @@
+{
+  "end_title": "Thanh Long, bóng rồng trấn cửa Đông",
+  "end_line": "Phim dài sắp ra mắt",
+  "shots": [
+    {
+      "seconds": 5,
+      "narration": "Cửa Đông đóng kín. Nhưng trên cổng, sao nối thành sống lưng rồng.",
+      "caption": "Sao hóa rồng trên cổng",
+      "landscape": "ancient city gate starry night moon",
+      "camera": "push_in",
+      "fx": [
+        "mist"
+      ],
+      "actors": [
+        {
+          "who": "creature",
+          "action": "fly",
+          "from_x": 1.15,
+          "from_y": 0.22,
+          "to_x": 0.3,
+          "to_y": 0.3,
+          "size": 0.4,
+          "facing": "left"
+        }
+      ]
+    },
+    {
+      "seconds": 6,
+      "narration": "Trong Tứ tượng, Thanh Long ứng với phương Đông và mùa xuân.",
+      "caption": "",
+      "landscape": "swirling clouds night stars ink",
+      "camera": "rise",
+      "fx": [
+        "mist"
+      ],
+      "actors": [
+        {
+          "who": "creature",
+          "action": "appear",
+          "from_x": 0.5,
+          "from_y": 0.45,
+          "to_x": 0.5,
+          "to_y": 0.45,
+          "size": 0.6,
+          "facing": "right"
+        }
+      ]
+    },
+    {
+      "seconds": 6,
+      "narration": "Bảy chòm sao phía Đông được hình dung thành thân rồng.",
+      "caption": "",
+      "landscape": "night sky constellations clouds",
+      "camera": "pan_right",
+      "fx": [],
+      "actors": [
+        {
+          "who": "creature",
+          "action": "fly",
+          "from_x": 0.1,
+          "from_y": 0.35,
+          "to_x": 0.85,
+          "to_y": 0.25,
+          "size": 0.45,
+          "facing": "right"
+        }
+      ]
+    },
+    {
+      "seconds": 6,
+      "narration": "Một người xem sao muốn biết vì sao cổng Đông vẽ rồng.",
+      "caption": "",
+      "landscape": "old city wall watchtower night stars",
+      "camera": "pan_left",
+      "fx": [
+        "mist"
+      ],
+      "actors": [
+        {
+          "who": "traveler",
+          "action": "enter_walk",
+          "from_x": 1.2,
+          "from_y": 0.85,
+          "to_x": 0.55,
+          "to_y": 0.85,
+          "size": 0.35,
+          "facing": "left"
+        }
+      ]
+    },
+    {
+      "seconds": 5,
+      "narration": "",
+      "caption": "",
+      "landscape": "city gate painted dragon lanterns night",
+      "camera": "push_in",
+      "fx": [
+        "mist"
+      ],
+      "actors": [
+        {
+          "who": "traveler",
+          "action": "look_back",
+          "from_x": 0.35,
+          "from_y": 0.88,
+          "to_x": 0.35,
+          "to_y": 0.88,
+          "size": 0.4,
+          "facing": "right"
+        },
+        {
+          "who": "creature",
+          "action": "appear",
+          "from_x": 0.65,
+          "from_y": 0.3,
+          "to_x": 0.65,
+          "to_y": 0.3,
+          "size": 0.35,
+          "facing": "left"
+        }
+      ]
+    },
+    {
+      "seconds": 6,
+      "narration": "Trời xanh dần, đường sao tan thành vảy. Một bóng rồng đi ngang mái thành.",
+      "caption": "",
+      "landscape": "city roof tiles dawn blue sky",
+      "camera": "pan_right",
+      "fx": [
+        "mist"
+      ],
+      "actors": [
+        {
+          "who": "creature",
+          "action": "slither",
+          "from_x": 0.05,
+          "from_y": 0.55,
+          "to_x": 0.8,
+          "to_y": 0.55,
+          "size": 0.4,
+          "facing": "right"
+        },
+        {
+          "who": "traveler",
+          "action": "idle",
+          "from_x": 0.25,
+          "from_y": 0.92,
+          "to_x": 0.25,
+          "to_y": 0.92,
+          "size": 0.22,
+          "facing": "right"
+        }
+      ]
+    },
+    {
+      "seconds": 5,
+      "narration": "",
+      "caption": "",
+      "landscape": "city wall dawn mist",
+      "camera": "static",
+      "fx": [
+        "mist"
+      ],
+      "actors": [
+        {
+          "who": "creature",
+          "action": "look_back",
+          "from_x": 0.7,
+          "from_y": 0.4,
+          "to_x": 0.7,
+          "to_y": 0.4,
+          "size": 0.5,
+          "facing": "left"
+        },
+        {
+          "who": "traveler",
+          "action": "walk",
+          "from_x": 0.15,
+          "from_y": 0.9,
+          "to_x": 0.35,
+          "to_y": 0.88,
+          "size": 0.3,
+          "facing": "right"
+        }
+      ]
+    },
+    {
+      "seconds": 6,
+      "narration": "Nó canh giữ, hay báo trước điều sắp đến từ phương Đông?",
+      "caption": "Rồng canh giữ điều gì?",
+      "landscape": "sunrise misty mountains east",
+      "camera": "pull_out",
+      "fx": [
+        "mist"
+      ],
+      "actors": [
+        {
+          "who": "creature",
+          "action": "fly",
+          "from_x": 0.4,
+          "from_y": 0.4,
+          "to_x": 0.75,
+          "to_y": 0.2,
+          "size": 0.3,
+          "facing": "right"
+        },
+        {
+          "who": "traveler",
+          "action": "idle",
+          "from_x": 0.3,
+          "from_y": 0.92,
+          "to_x": 0.3,
+          "to_y": 0.92,
+          "size": 0.2,
+          "facing": "right"
+        }
+      ]
+    }
+  ]
+}
