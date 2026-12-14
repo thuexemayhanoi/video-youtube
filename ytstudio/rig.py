@@ -172,7 +172,7 @@ def pose(rig: Rig, action: str, t: float, u: float, speed: float = 1.0) -> tuple
             k = max(0.0, min(1.0, (u * 1.25 * n - i) / 1.0))
             k = k * k * (3 - 2 * k)
             spread = (-55 + 110 * (i / max(1, n - 1))) if n > 1 else 0
-            base = base * 0.5 + spread * k
+            base = base * 0.5 + spread * (1 - k)  # tư thế gốc đã xòe: bắt đầu từ chụm lại rồi xòe ra
         A[tp] = base
     for i, sp in enumerate(rig.segs):  # rồng/rắn: sóng chạy dọc thân
         A[sp] = 7 * s(t * 2.5 - i * 0.9)

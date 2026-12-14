@@ -116,7 +116,10 @@ def cmd_task(a):
         src = Path(a.file)
         task = json.loads(src.read_text(encoding="utf-8"))
         task_id = src.stem
-        if task.get("rerender"):  # {"rerender": "<mã nhiệm vụ cũ>"}: dựng lại kịch bản đã có, không gọi Claude
+        if task.get("cine"):  # {"cine": ["<script id>"], "rigs": {...}}: short hoạt hình thủy mặc
+            md = _cine(task, Path(a.out), a.preset)
+            mode = "done"
+        elif task.get("rerender"):  # {"rerender": "<mã nhiệm vụ cũ>"}: dựng lại kịch bản đã có, không gọi Claude
             mode, glob_id = "render", str(task["rerender"])
             if task.get("art"):  # {"rerender": "...", "art": true}: Claude vẽ linh thú (SVG) trước khi dựng
                 _draw_art(glob_id)
@@ -132,7 +135,9 @@ def cmd_task(a):
         if mode == "write":
             task = validate(task)
         glob_id = task_id
-    if mode == "write":
+    if mode == "done":
+        pass
+    elif mode == "write":
         paths, usage = write_scripts(task, task_id)
         rendered = []
         if task.get("render", True):
@@ -174,6 +179,32 @@ def cmd_task(a):
         (done / f"{task_id}.json").write_text(Path(a.file).read_text(encoding="utf-8"), encoding="utf-8")
         Path(a.file).unlink()
     return 0
+
+
+def _cine(task: dict, out_root: Path, preset: str) -> str:
+    """Dựng short hoạt hình: storyboard (Opus, lưu lại) + rig nhân vật có sẵn -> MP4."""
+    from .cine import render_cine, storyboard
+    from .rig import Rig
+    lines = []
+    for sid in task["cine"]:
+        p = next(Path(ROOT / "channels").glob(f"*/scripts/{sid}.json"))
+        ch = load_channel(p.parent.parent.name)
+        d = Path(ch["dir"])
+        script = json.loads(p.read_text(encoding="utf-8"))
+        sbp = d / "storyboards" / f"{sid}.json"
+        if not sbp.is_file():
+            sb, u = storyboard(script)
+            sbp.parent.mkdir(parents=True, exist_ok=True)
+            sbp.write_text(json.dumps(sb, ensure_ascii=False, indent=2), encoding="utf-8")
+        sb = json.loads(sbp.read_text(encoding="utf-8"))
+        rigs = {k: Rig((d / "rigs" / f"{v}.svg").read_text(encoding="utf-8")) for k, v in task["rigs"].items()}
+        t0 = time.time()
+        try:
+            r = render_cine(script, sb, ch, rigs, out_root / ch["id"] / sid / "short", preset)
+            lines.append(f"- ✅ `{sid}` {r['duration_sec']}s, {r['shots']} cảnh ({time.time() - t0:.0f}s dựng)")
+        except Exception as e:
+            lines.append(f"- ❌ `{sid}`: {str(e)[:300]}")
+    return "### 🎬 Short hoạt hình thủy mặc\n\n" + "\n".join(lines)
 
 
 def _draw_art(glob_id: str):
