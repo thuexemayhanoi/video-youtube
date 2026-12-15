@@ -13,7 +13,7 @@ apt_official() (
   key=/usr/share/keyrings/ubuntu-archive-keyring.gpg
   test -r "$key"
   tmp=$(mktemp -d)
-  trap 'rm -rf "$tmp"' EXIT
+  trap 'sudo -n rm -rf -- "$tmp"' EXIT
   chmod 755 "$tmp"
   printf 'deb [signed-by=%s] https://archive.ubuntu.com/ubuntu noble main universe restricted multiverse\n' "$key" > "$tmp/ubuntu.list"
   printf 'deb [signed-by=%s] https://archive.ubuntu.com/ubuntu noble-updates main universe restricted multiverse\n' "$key" >> "$tmp/ubuntu.list"

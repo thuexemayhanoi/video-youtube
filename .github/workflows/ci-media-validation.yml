@@ -1,0 +1,81 @@
+name: CI media reliability validation
+on:
+  push:
+    branches: [ci-reliability-v1]
+    paths:
+      - '.github/workflows/ci-media-validation.yml'
+      - 'cine3d/tools/setup-ci-media.sh'
+      - 'cine3d/tools/ci_v2.sh'
+      - 'cine3d/tools/assemble_v2.mjs'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: ci-media-validation
+  cancel-in-progress: false
+env:
+  LEMO_SHA: 439b98af08b04400f8fd8a8dd19cd773c0c96532
+jobs:
+  smoke:
+    if: github.ref_name == 'ci-reliability-v1'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      matrix:
+        mode: [assemble, render]
+    env:
+      LEMO_ROOT: /home/runner/media-${{ matrix.mode }}/lemo
+      PLAYWRIGHT_BROWSERS_PATH: /home/runner/media-${{ matrix.mode }}/pw
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            cine3d
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with: {node-version: '22'}
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.12'}
+      - uses: actions/cache@v4
+        with:
+          path: |
+            /home/runner/media-${{ matrix.mode }}
+            ~/.cache/pip
+          key: ci-media-v1-${{ runner.os }}-${{ matrix.mode }}-${{ env.LEMO_SHA }}-${{ hashFiles('cine3d/tools/setup-ci-media.sh') }}
+      - name: Validate bootstrap twice and existing renderer contract
+        env:
+          MODE: ${{ matrix.mode }}
+        run: |
+          python3 -m venv "$RUNNER_TEMP/media-venv"
+          export PATH="$RUNNER_TEMP/media-venv/bin:$PATH"
+          python3 -m pip install --disable-pip-version-check --retries 3 numpy==2.2.6 scipy==1.15.3 soundfile==0.13.1
+          bash -n cine3d/tools/setup-ci-media.sh
+          bash -n cine3d/tools/ci_v2.sh
+          node --check cine3d/tools/assemble_v2.mjs
+          bash cine3d/tools/setup-ci-media.sh "$MODE"
+          bash cine3d/tools/setup-ci-media.sh "$MODE"
+          if [ "$MODE" = assemble ]; then
+            test ! -d "$LEMO_ROOT/node_modules"
+            test ! -d "$PLAYWRIGHT_BROWSERS_PATH"
+          else
+            cd cine3d
+            node tools/render_v2.mjs bench/stylized.json --profile FAST --w 640 --h 360 --fps 24 --stills 1 --dir "$RUNNER_TEMP/media-stills"
+          fi
+      - name: Verify relative-path assembly and checkpoints
+        run: |
+          cd "$RUNNER_TEMP"
+          mkdir -p fixture/chunks/a fixture/chunks/b
+          ffmpeg -y -v error -f lavfi -i testsrc2=size=64x64:rate=24 -frames:v 12 -c:v libx264 -pix_fmt yuv420p fixture/chunks/a/part_0000000.mp4
+          cp fixture/chunks/a/part_0000000.mp4 fixture/chunks/b/part_0000012.mp4
+          python3 - <<'PY'
+          import hashlib,json,pathlib
+          root=pathlib.Path("fixture")
+          (root/"film.json").write_text(json.dumps({"id":"ci-smoke","dur":1}))
+          for sub,start in [("a",0),("b",12)]:
+              p=next((root/"chunks"/sub).glob("*.mp4"))
+              pathlib.Path(str(p)+".ok").write_text(json.dumps({"f0":start,"f1":start+12,"fps":24,"profile":"FAST","sha256":hashlib.sha256(p.read_bytes()).hexdigest()}))
+          PY
+          node "$GITHUB_WORKSPACE/cine3d/tools/assemble_v2.mjs" fixture/film.json fixture/chunks/a fixture/chunks/b
+          ffprobe -v error -count_packets -select_streams v:0 -show_entries stream=nb_read_packets -of csv=p=0 fixture/build/ci-smoke.mp4 | grep -qx 24
+          echo "PASS 24 frames; relative input paths; two checkpoints."
