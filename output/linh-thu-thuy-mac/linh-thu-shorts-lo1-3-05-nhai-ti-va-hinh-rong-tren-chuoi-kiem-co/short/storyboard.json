@@ -1,0 +1,201 @@
+{
+  "end_title": "Nhai Tí và hình rồng trên chuôi kiếm cổ",
+  "end_line": "Phim dài sắp ra mắt",
+  "shots": [
+    {
+      "seconds": 5,
+      "narration": "Mỗi lần thắp đèn, hình rồng trên chuôi kiếm lại quay hướng khác.",
+      "caption": "Hình khắc tự quay đầu?",
+      "landscape": "dark storeroom lamp light ancient sword rack ink wash",
+      "camera": "push_in",
+      "fx": [
+        "mist"
+      ],
+      "actors": [
+        {
+          "who": "creature",
+          "action": "leap",
+          "from_x": 0.2,
+          "from_y": 0.8,
+          "to_x": 0.65,
+          "to_y": 0.7,
+          "size": 0.5,
+          "facing": "right"
+        }
+      ]
+    },
+    {
+      "seconds": 6,
+      "narration": "",
+      "caption": "",
+      "landscape": "old storehouse night moon wooden doors lantern",
+      "camera": "pan_right",
+      "fx": [
+        "mist",
+        "dusk"
+      ],
+      "actors": [
+        {
+          "who": "traveler",
+          "action": "enter_walk",
+          "from_x": -0.25,
+          "from_y": 0.88,
+          "to_x": 0.35,
+          "to_y": 0.88,
+          "size": 0.45,
+          "facing": "right"
+        },
+        {
+          "who": "creature",
+          "action": "appear",
+          "from_x": 0.75,
+          "from_y": 0.7,
+          "to_x": 0.75,
+          "to_y": 0.7,
+          "size": 0.35,
+          "facing": "left"
+        }
+      ]
+    },
+    {
+      "seconds": 7,
+      "narration": "Truyền thuyết kể rồng sinh chín con. Nhai Tí tính nóng, ưa chém giết.",
+      "caption": "",
+      "landscape": "storm cliff mist dragon clouds ink wash",
+      "camera": "rise",
+      "fx": [
+        "mist"
+      ],
+      "actors": [
+        {
+          "who": "creature",
+          "action": "walk",
+          "from_x": 0.25,
+          "from_y": 0.82,
+          "to_x": 0.6,
+          "to_y": 0.8,
+          "size": 0.55,
+          "facing": "right"
+        }
+      ]
+    },
+    {
+      "seconds": 7,
+      "narration": "Vì vậy hình nó hay được khắc trên chuôi kiếm, dù dị bản khác nhau.",
+      "caption": "",
+      "landscape": "bronze sword guard carved dragon ink wash closeup",
+      "camera": "pull_out",
+      "fx": [],
+      "actors": [
+        {
+          "who": "creature",
+          "action": "sit",
+          "from_x": 0.5,
+          "from_y": 0.75,
+          "to_x": 0.5,
+          "to_y": 0.75,
+          "size": 0.45,
+          "facing": "left"
+        }
+      ]
+    },
+    {
+      "seconds": 7,
+      "narration": "Phim của kênh kể về một thợ khắc phải chọn người giữ kiếm.",
+      "caption": "",
+      "landscape": "old workshop carving tools candlelight courtyard",
+      "camera": "pan_left",
+      "fx": [
+        "dusk"
+      ],
+      "actors": [
+        {
+          "who": "traveler",
+          "action": "walk",
+          "from_x": 0.7,
+          "from_y": 0.88,
+          "to_x": 0.4,
+          "to_y": 0.88,
+          "size": 0.5,
+          "facing": "left"
+        },
+        {
+          "who": "creature",
+          "action": "look_back",
+          "from_x": 0.15,
+          "from_y": 0.72,
+          "to_x": 0.15,
+          "to_y": 0.72,
+          "size": 0.3,
+          "facing": "right"
+        }
+      ]
+    },
+    {
+      "seconds": 6,
+      "narration": "Đêm ấy, bóng Nhai Tí lướt qua vách kho.",
+      "caption": "",
+      "landscape": "sword blade gleam dark storeroom wall shadow",
+      "camera": "static",
+      "fx": [
+        "mist",
+        "dusk"
+      ],
+      "actors": [
+        {
+          "who": "creature",
+          "action": "run_off",
+          "from_x": 0.2,
+          "from_y": 0.7,
+          "to_x": 1.3,
+          "to_y": 0.7,
+          "size": 0.5,
+          "facing": "right"
+        },
+        {
+          "who": "traveler",
+          "action": "look_back",
+          "from_x": 0.3,
+          "from_y": 0.9,
+          "to_x": 0.3,
+          "to_y": 0.9,
+          "size": 0.4,
+          "facing": "right"
+        }
+      ]
+    },
+    {
+      "seconds": 7,
+      "narration": "Nó đang tìm ai? Người nó chọn, có nên cầm kiếm?",
+      "caption": "",
+      "landscape": "misty peaks night moon ink wash",
+      "camera": "sink",
+      "fx": [
+        "mist",
+        "snowfall"
+      ],
+      "actors": [
+        {
+          "who": "creature",
+          "action": "appear",
+          "from_x": 0.6,
+          "from_y": 0.65,
+          "to_x": 0.6,
+          "to_y": 0.65,
+          "size": 0.6,
+          "facing": "left"
+        },
+        {
+          "who": "traveler",
+          "action": "idle",
+          "from_x": 0.25,
+          "from_y": 0.92,
+          "to_x": 0.25,
+          "to_y": 0.92,
+          "size": 0.25,
+          "facing": "right"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,206 @@
+{
+  "end_title": "Long Mã và đồ hình nổi lên giữa bến sông",
+  "end_line": "Phim dài sắp ra mắt trên kênh Linh Thú Thủy Mặc",
+  "shots": [
+    {
+      "seconds": 5,
+      "narration": "Từ sương bến sông, một con vật bước ra.",
+      "caption": "Con vật bước ra từ sông",
+      "landscape": "misty river bank dawn reeds",
+      "camera": "push_in",
+      "fx": [
+        "mist"
+      ],
+      "actors": [
+        {
+          "who": "creature",
+          "action": "appear",
+          "from_x": 0.5,
+          "from_y": 0.8,
+          "to_x": 0.5,
+          "to_y": 0.8,
+          "size": 0.45,
+          "facing": "left"
+        }
+      ]
+    },
+    {
+      "seconds": 6,
+      "narration": "Tương truyền thời Phục Hy, Long Mã hiện lên từ sông, lưng mang Hà đồ.",
+      "caption": "",
+      "landscape": "wide river mountains mist ink wash",
+      "camera": "pan_left",
+      "fx": [
+        "mist"
+      ],
+      "actors": [
+        {
+          "who": "creature",
+          "action": "walk",
+          "from_x": 0.8,
+          "from_y": 0.82,
+          "to_x": 0.35,
+          "to_y": 0.8,
+          "size": 0.35,
+          "facing": "left"
+        }
+      ]
+    },
+    {
+      "seconds": 5,
+      "narration": "Mỗi dị bản kể khác nhau.",
+      "caption": "",
+      "landscape": "river shallows rocks fog",
+      "camera": "static",
+      "fx": [
+        "mist"
+      ],
+      "actors": [
+        {
+          "who": "creature",
+          "action": "look_back",
+          "from_x": 0.45,
+          "from_y": 0.8,
+          "to_x": 0.45,
+          "to_y": 0.8,
+          "size": 0.4,
+          "facing": "left"
+        }
+      ]
+    },
+    {
+      "seconds": 6,
+      "narration": "Phần hư cấu: người chép sử chờ bên bến nước.",
+      "caption": "",
+      "landscape": "riverside pier willow ink stone",
+      "camera": "pan_right",
+      "fx": [
+        "mist",
+        "footprints"
+      ],
+      "actors": [
+        {
+          "who": "traveler",
+          "action": "enter_walk",
+          "from_x": -0.15,
+          "from_y": 0.85,
+          "to_x": 0.35,
+          "to_y": 0.85,
+          "size": 0.4,
+          "facing": "right"
+        }
+      ]
+    },
+    {
+      "seconds": 6,
+      "narration": "",
+      "caption": "",
+      "landscape": "river bank mist reeds dawn",
+      "camera": "pull_out",
+      "fx": [
+        "mist",
+        "footprints"
+      ],
+      "actors": [
+        {
+          "who": "traveler",
+          "action": "idle",
+          "from_x": 0.25,
+          "from_y": 0.85,
+          "to_x": 0.25,
+          "to_y": 0.85,
+          "size": 0.35,
+          "facing": "right"
+        },
+        {
+          "who": "creature",
+          "action": "walk",
+          "from_x": 0.9,
+          "from_y": 0.75,
+          "to_x": 0.65,
+          "to_y": 0.8,
+          "size": 0.38,
+          "facing": "left"
+        }
+      ]
+    },
+    {
+      "seconds": 6,
+      "narration": "Nước chảy khỏi bờm. Dấu trên lưng nối thành đồ hình.",
+      "caption": "",
+      "landscape": "water splash river mist close",
+      "camera": "push_in",
+      "fx": [
+        "mist"
+      ],
+      "actors": [
+        {
+          "who": "creature",
+          "action": "idle",
+          "from_x": 0.5,
+          "from_y": 0.9,
+          "to_x": 0.5,
+          "to_y": 0.9,
+          "size": 0.65,
+          "facing": "left"
+        }
+      ]
+    },
+    {
+      "seconds": 5,
+      "narration": "Ông nên chép điều mắt thấy, hay điều người đời muốn tin?",
+      "caption": "",
+      "landscape": "river bank fog willow",
+      "camera": "static",
+      "fx": [
+        "mist"
+      ],
+      "actors": [
+        {
+          "who": "traveler",
+          "action": "look_back",
+          "from_x": 0.3,
+          "from_y": 0.85,
+          "to_x": 0.3,
+          "to_y": 0.85,
+          "size": 0.4,
+          "facing": "right"
+        },
+        {
+          "who": "creature",
+          "action": "run_off",
+          "from_x": 0.65,
+          "from_y": 0.8,
+          "to_x": 1.3,
+          "to_y": 0.75,
+          "size": 0.38,
+          "facing": "right"
+        }
+      ]
+    },
+    {
+      "seconds": 6,
+      "narration": "Và đồ hình ấy thực sự nói gì?",
+      "caption": "",
+      "landscape": "empty river fog dusk distant mountains",
+      "camera": "rise",
+      "fx": [
+        "mist",
+        "dusk",
+        "footprints"
+      ],
+      "actors": [
+        {
+          "who": "traveler",
+          "action": "idle",
+          "from_x": 0.4,
+          "from_y": 0.88,
+          "to_x": 0.4,
+          "to_y": 0.88,
+          "size": 0.25,
+          "facing": "right"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,207 @@
+{
+  "end_title": "Quỳ, bóng thú một chân trong cơn giông biển",
+  "end_line": "Phim dài sắp ra mắt",
+  "shots": [
+    {
+      "seconds": 5,
+      "narration": "Sét lóe ba lần. Chỉ một dấu chân mới.",
+      "caption": "Chỉ một dấu chân",
+      "landscape": "sea cliff lightning storm night waves",
+      "camera": "push_in",
+      "fx": [
+        "mist",
+        "footprints"
+      ],
+      "actors": [
+        {
+          "who": "creature",
+          "action": "appear",
+          "from_x": 0.6,
+          "from_y": 0.72,
+          "to_x": 0.6,
+          "to_y": 0.72,
+          "size": 0.3,
+          "facing": "left"
+        }
+      ]
+    },
+    {
+      "seconds": 5,
+      "narration": "",
+      "caption": "",
+      "landscape": "stormy coastline sand rain dark clouds",
+      "camera": "pan_right",
+      "fx": [
+        "footprints",
+        "dusk"
+      ],
+      "actors": [
+        {
+          "who": "traveler",
+          "action": "enter_walk",
+          "from_x": -0.25,
+          "from_y": 0.85,
+          "to_x": 0.45,
+          "to_y": 0.85,
+          "size": 0.4,
+          "facing": "right"
+        }
+      ]
+    },
+    {
+      "seconds": 6,
+      "narration": "Sơn Hải Kinh chép: thú Quỳ ở núi Lưu Ba, biển Đông.",
+      "caption": "",
+      "landscape": "lone island mountain in sea mist waves",
+      "camera": "pull_out",
+      "fx": [
+        "mist"
+      ],
+      "actors": [
+        {
+          "who": "creature",
+          "action": "walk",
+          "from_x": 0.3,
+          "from_y": 0.7,
+          "to_x": 0.6,
+          "to_y": 0.7,
+          "size": 0.22,
+          "facing": "right"
+        }
+      ]
+    },
+    {
+      "seconds": 6,
+      "narration": "Như trâu, thân xanh xám, không sừng, một chân.",
+      "caption": "",
+      "landscape": "wet rocks shore rain close",
+      "camera": "push_in",
+      "fx": [
+        "mist"
+      ],
+      "actors": [
+        {
+          "who": "creature",
+          "action": "look_back",
+          "from_x": 0.5,
+          "from_y": 0.88,
+          "to_x": 0.5,
+          "to_y": 0.88,
+          "size": 0.6,
+          "facing": "left"
+        }
+      ]
+    },
+    {
+      "seconds": 6,
+      "narration": "Ra vào nước là gió mưa, tiếng như sấm.",
+      "caption": "",
+      "landscape": "crashing waves storm sea lightning",
+      "camera": "rise",
+      "fx": [
+        "mist",
+        "dusk"
+      ],
+      "actors": [
+        {
+          "who": "creature",
+          "action": "leap",
+          "from_x": 0.4,
+          "from_y": 0.75,
+          "to_x": 0.4,
+          "to_y": 0.75,
+          "size": 0.35,
+          "facing": "right"
+        }
+      ]
+    },
+    {
+      "seconds": 6,
+      "narration": "Tương truyền, Hoàng Đế lấy da nó làm trống trận.",
+      "caption": "",
+      "landscape": "ancient war drum ink battlefield clouds",
+      "camera": "sink",
+      "fx": [
+        "dusk"
+      ],
+      "actors": [
+        {
+          "who": "creature",
+          "action": "run_off",
+          "from_x": 0.5,
+          "from_y": 0.8,
+          "to_x": 1.3,
+          "to_y": 0.8,
+          "size": 0.3,
+          "facing": "right"
+        }
+      ]
+    },
+    {
+      "seconds": 6,
+      "narration": "Trong phim, lữ khách lần theo tiếng sấm không đến từ trời.",
+      "caption": "",
+      "landscape": "stormy beach sand waves rain cliffs",
+      "camera": "pan_left",
+      "fx": [
+        "footprints",
+        "mist"
+      ],
+      "actors": [
+        {
+          "who": "traveler",
+          "action": "walk",
+          "from_x": 0.75,
+          "from_y": 0.86,
+          "to_x": 0.35,
+          "to_y": 0.86,
+          "size": 0.38,
+          "facing": "left"
+        },
+        {
+          "who": "creature",
+          "action": "idle",
+          "from_x": 0.15,
+          "from_y": 0.62,
+          "to_x": 0.15,
+          "to_y": 0.62,
+          "size": 0.16,
+          "facing": "right"
+        }
+      ]
+    },
+    {
+      "seconds": 7,
+      "narration": "Quỳ đã thành mặt trống, vậy ai đánh trống trong giông?",
+      "caption": "Ai đang đánh trống?",
+      "landscape": "night sea storm mist moon cliff",
+      "camera": "static",
+      "fx": [
+        "mist",
+        "dusk"
+      ],
+      "actors": [
+        {
+          "who": "traveler",
+          "action": "look_back",
+          "from_x": 0.3,
+          "from_y": 0.9,
+          "to_x": 0.3,
+          "to_y": 0.9,
+          "size": 0.45,
+          "facing": "right"
+        },
+        {
+          "who": "creature",
+          "action": "appear",
+          "from_x": 0.72,
+          "from_y": 0.68,
+          "to_x": 0.72,
+          "to_y": 0.68,
+          "size": 0.28,
+          "facing": "left"
+        }
+      ]
+    }
+  ]
+}

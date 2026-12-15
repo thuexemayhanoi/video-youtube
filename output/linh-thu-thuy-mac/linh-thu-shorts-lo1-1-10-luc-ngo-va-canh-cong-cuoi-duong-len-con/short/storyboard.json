@@ -1,0 +1,215 @@
+{
+  "end_title": "Lục Ngô và cánh cổng cuối đường lên Côn Lôn",
+  "end_line": "Phim dài sắp ra mắt",
+  "shots": [
+    {
+      "seconds": 5,
+      "narration": "Chín cái bóng phủ qua cổng núi.",
+      "caption": "Chín đuôi phủ cổng núi",
+      "landscape": "ancient stone mountain gate cliff mist moon",
+      "camera": "push_in",
+      "fx": [
+        "mist"
+      ],
+      "actors": [
+        {
+          "who": "creature",
+          "action": "tails_fan",
+          "from_x": 0.5,
+          "from_y": 0.82,
+          "to_x": 0.5,
+          "to_y": 0.82,
+          "size": 0.55,
+          "facing": "left"
+        }
+      ]
+    },
+    {
+      "seconds": 6,
+      "narration": "Tây Sơn Kinh chép, Côn Lôn là hạ đô của Đế trên trời.",
+      "caption": "",
+      "landscape": "kunlun mountains clouds peaks pine",
+      "camera": "pan_right",
+      "fx": [
+        "mist"
+      ],
+      "actors": [
+        {
+          "who": "traveler",
+          "action": "enter_walk",
+          "from_x": -0.25,
+          "from_y": 0.9,
+          "to_x": 0.3,
+          "to_y": 0.88,
+          "size": 0.18,
+          "facing": "right"
+        }
+      ]
+    },
+    {
+      "seconds": 6,
+      "narration": "Thần cai quản nơi ấy tên Lục Ngô: thân hổ, mặt người, chín đuôi.",
+      "caption": "",
+      "landscape": "cliff mist clouds peak",
+      "camera": "static",
+      "fx": [
+        "mist"
+      ],
+      "actors": [
+        {
+          "who": "creature",
+          "action": "appear",
+          "from_x": 0.55,
+          "from_y": 0.78,
+          "to_x": 0.55,
+          "to_y": 0.78,
+          "size": 0.45,
+          "facing": "left"
+        }
+      ]
+    },
+    {
+      "seconds": 6,
+      "narration": "Thần coi giữ chín bộ của trời.",
+      "caption": "",
+      "landscape": "mountain ridge clouds sky palace silhouette",
+      "camera": "pan_left",
+      "fx": [
+        "mist"
+      ],
+      "actors": [
+        {
+          "who": "creature",
+          "action": "walk",
+          "from_x": 0.8,
+          "from_y": 0.72,
+          "to_x": 0.35,
+          "to_y": 0.72,
+          "size": 0.3,
+          "facing": "left"
+        }
+      ]
+    },
+    {
+      "seconds": 7,
+      "narration": "Trong phim, một lữ khách vượt ba chặng đường lên Côn Lôn.",
+      "caption": "",
+      "landscape": "stone stairs steep mountain fog snow pine",
+      "camera": "rise",
+      "fx": [
+        "snowfall",
+        "footprints"
+      ],
+      "actors": [
+        {
+          "who": "traveler",
+          "action": "walk",
+          "from_x": 0.25,
+          "from_y": 0.92,
+          "to_x": 0.6,
+          "to_y": 0.7,
+          "size": 0.25,
+          "facing": "right"
+        }
+      ]
+    },
+    {
+      "seconds": 6,
+      "narration": "Chặng cuối dừng trước một cánh cổng đá.",
+      "caption": "",
+      "landscape": "stone gate mountain top fog dusk",
+      "camera": "push_in",
+      "fx": [
+        "mist",
+        "dusk"
+      ],
+      "actors": [
+        {
+          "who": "traveler",
+          "action": "walk",
+          "from_x": 0.35,
+          "from_y": 0.9,
+          "to_x": 0.5,
+          "to_y": 0.86,
+          "size": 0.28,
+          "facing": "right"
+        },
+        {
+          "who": "traveler",
+          "action": "look_back",
+          "from_x": 0.5,
+          "from_y": 0.86,
+          "to_x": 0.5,
+          "to_y": 0.86,
+          "size": 0.28,
+          "facing": "left"
+        }
+      ]
+    },
+    {
+      "seconds": 6,
+      "narration": "",
+      "caption": "",
+      "landscape": "stone steps gate shadow moon mist",
+      "camera": "sink",
+      "fx": [
+        "mist",
+        "dusk"
+      ],
+      "actors": [
+        {
+          "who": "creature",
+          "action": "tails_fan",
+          "from_x": 0.6,
+          "from_y": 0.8,
+          "to_x": 0.6,
+          "to_y": 0.8,
+          "size": 0.68,
+          "facing": "left"
+        },
+        {
+          "who": "traveler",
+          "action": "idle",
+          "from_x": 0.2,
+          "from_y": 0.92,
+          "to_x": 0.2,
+          "to_y": 0.92,
+          "size": 0.2,
+          "facing": "right"
+        }
+      ]
+    },
+    {
+      "seconds": 6,
+      "narration": "Người gác cổng sẽ thử thách điều gì? Ai đủ tư cách bước qua?",
+      "caption": "Ai đủ tư cách bước qua?",
+      "landscape": "mountain gate clouds sunrise",
+      "camera": "pull_out",
+      "fx": [
+        "mist"
+      ],
+      "actors": [
+        {
+          "who": "creature",
+          "action": "sit",
+          "from_x": 0.62,
+          "from_y": 0.76,
+          "to_x": 0.62,
+          "to_y": 0.76,
+          "size": 0.4,
+          "facing": "left"
+        },
+        {
+          "who": "traveler",
+          "action": "idle",
+          "from_x": 0.3,
+          "from_y": 0.88,
+          "to_x": 0.3,
+          "to_y": 0.88,
+          "size": 0.2,
+          "facing": "right"
+        }
+      ]
+    }
+  ]
+}

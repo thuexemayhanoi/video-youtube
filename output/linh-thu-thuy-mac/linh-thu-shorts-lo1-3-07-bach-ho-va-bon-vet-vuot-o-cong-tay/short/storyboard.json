@@ -1,0 +1,212 @@
+{
+  "end_title": "Bạch Hổ và bốn vết vuốt ở cổng Tây",
+  "end_line": "Phim dài sắp ra mắt",
+  "shots": [
+    {
+      "seconds": 5,
+      "narration": "Mặt trời vừa lặn, bốn vết vuốt mới tinh hiện trên cổng Tây.",
+      "caption": "Bốn vết vuốt lúc hoàng hôn",
+      "landscape": "ancient stone gate sunset autumn leaves",
+      "camera": "push_in",
+      "fx": [
+        "dusk"
+      ],
+      "actors": [
+        {
+          "who": "creature",
+          "action": "leap",
+          "from_x": 0.85,
+          "from_y": 0.8,
+          "to_x": 0.85,
+          "to_y": 0.8,
+          "size": 0.45,
+          "facing": "left"
+        }
+      ]
+    },
+    {
+      "seconds": 6,
+      "narration": "Trong Tứ tượng, Bạch Hổ trấn phương Tây, ứng với mùa thu.",
+      "caption": "",
+      "landscape": "west mountains autumn maple mist sunset",
+      "camera": "pan_left",
+      "fx": [
+        "mist"
+      ],
+      "actors": [
+        {
+          "who": "creature",
+          "action": "walk",
+          "from_x": 0.8,
+          "from_y": 0.78,
+          "to_x": 0.3,
+          "to_y": 0.78,
+          "size": 0.35,
+          "facing": "left"
+        }
+      ]
+    },
+    {
+      "seconds": 5,
+      "narration": "Hình hổ trắng từng được khắc lên ngói và đồ vật xưa.",
+      "caption": "",
+      "landscape": "ancient roof tiles carved stone temple",
+      "camera": "rise",
+      "fx": [],
+      "actors": [
+        {
+          "who": "creature",
+          "action": "sit",
+          "from_x": 0.5,
+          "from_y": 0.7,
+          "to_x": 0.5,
+          "to_y": 0.7,
+          "size": 0.3,
+          "facing": "right"
+        }
+      ]
+    },
+    {
+      "seconds": 6,
+      "narration": "Phần phim kể: một người gác đêm chưa từng thấy hổ, chỉ thấy bóng.",
+      "caption": "",
+      "landscape": "stone wall gate night lantern",
+      "camera": "pan_right",
+      "fx": [
+        "dusk"
+      ],
+      "actors": [
+        {
+          "who": "traveler",
+          "action": "enter_walk",
+          "from_x": -0.25,
+          "from_y": 0.85,
+          "to_x": 0.4,
+          "to_y": 0.85,
+          "size": 0.4,
+          "facing": "right"
+        }
+      ]
+    },
+    {
+      "seconds": 6,
+      "narration": "",
+      "caption": "",
+      "landscape": "stone wall night lantern shadows mist",
+      "camera": "static",
+      "fx": [
+        "mist"
+      ],
+      "actors": [
+        {
+          "who": "creature",
+          "action": "appear",
+          "from_x": 0.75,
+          "from_y": 0.72,
+          "to_x": 0.75,
+          "to_y": 0.72,
+          "size": 0.5,
+          "facing": "left"
+        },
+        {
+          "who": "traveler",
+          "action": "look_back",
+          "from_x": 0.3,
+          "from_y": 0.88,
+          "to_x": 0.3,
+          "to_y": 0.88,
+          "size": 0.38,
+          "facing": "right"
+        }
+      ]
+    },
+    {
+      "seconds": 6,
+      "narration": "Đèn lay động, bóng hổ bật khỏi vách. Bốn nét mực vừa khít khung cửa.",
+      "caption": "",
+      "landscape": "tiger shadow stone wall lantern night gate",
+      "camera": "push_in",
+      "fx": [
+        "mist"
+      ],
+      "actors": [
+        {
+          "who": "creature",
+          "action": "leap",
+          "from_x": 0.6,
+          "from_y": 0.75,
+          "to_x": 0.6,
+          "to_y": 0.75,
+          "size": 0.55,
+          "facing": "left"
+        },
+        {
+          "who": "traveler",
+          "action": "idle",
+          "from_x": 0.2,
+          "from_y": 0.9,
+          "to_x": 0.2,
+          "to_y": 0.9,
+          "size": 0.35,
+          "facing": "right"
+        }
+      ]
+    },
+    {
+      "seconds": 5,
+      "narration": "",
+      "caption": "",
+      "landscape": "night gate stone claw marks moon",
+      "camera": "pull_out",
+      "fx": [
+        "footprints",
+        "mist"
+      ],
+      "actors": [
+        {
+          "who": "creature",
+          "action": "run_off",
+          "from_x": 0.6,
+          "from_y": 0.78,
+          "to_x": 1.3,
+          "to_y": 0.78,
+          "size": 0.4,
+          "facing": "right"
+        },
+        {
+          "who": "traveler",
+          "action": "walk",
+          "from_x": 0.2,
+          "from_y": 0.88,
+          "to_x": 0.45,
+          "to_y": 0.88,
+          "size": 0.35,
+          "facing": "right"
+        }
+      ]
+    },
+    {
+      "seconds": 6,
+      "narration": "Canh cổng, hay đánh dấu thứ sắp bước qua?",
+      "caption": "",
+      "landscape": "ancient gate dusk autumn leaves mist",
+      "camera": "sink",
+      "fx": [
+        "dusk",
+        "mist"
+      ],
+      "actors": [
+        {
+          "who": "traveler",
+          "action": "look_back",
+          "from_x": 0.5,
+          "from_y": 0.9,
+          "to_x": 0.5,
+          "to_y": 0.9,
+          "size": 0.3,
+          "facing": "left"
+        }
+      ]
+    }
+  ]
+}
