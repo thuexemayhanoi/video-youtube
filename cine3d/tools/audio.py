@@ -142,15 +142,55 @@ def cmd_vo(fp):
     json.dump(vo, open(os.path.join(b, 'vo.json'), 'w'), indent=1); print('vo.json', len(vo), 'lines')
 
 
+# Optional local foley, no auto-install or provider calls.
+def earshot_cue(spec, duration, build, take):
+    import hashlib, pathlib
+    request=spec[3:].strip()
+    if not request or len(request)>140 or request.startswith('-') or any(ord(c)<32 for c in request):
+        raise ValueError('invalid Earshot cue')
+    exe=os.environ.get('EARSHOT')
+    if not exe or not os.path.isabs(exe) or not os.access(exe,os.X_OK):
+        raise RuntimeError('Set EARSHOT to a reviewed local executable')
+    if not np.isfinite(duration) or not 0<duration<=120:
+        raise ValueError('invalid Earshot duration')
+    key=hashlib.sha256(json.dumps([request,duration,take,exe]).encode()).hexdigest()[:24]
+    folder=pathlib.Path(build)/'sfx';folder.mkdir(parents=True,exist_ok=True)
+    out=folder/(key+'.wav')
+    if not out.exists():
+        tmp=folder/(key+'.tmp.wav')
+        args=[exe,'make','-o',str(tmp),'--seed',str(take+1),'--dur',str(duration)]
+        if request.startswith('sound='):
+            sound=request[6:]
+            if not re.fullmatch(r'[A-Za-z0-9_.:-]{1,100}',sound) or sound.startswith('-'):
+                raise ValueError('invalid sound id')
+            args+=['--sound',sound]
+        else: args+=[request]
+        env={k:v for k,v in os.environ.items() if not re.search(r'API_KEY|TOKEN|SECRET|PASSWORD|CREDENTIAL|ANTHROPIC|OPENAI|GEMINI',k,re.I)}
+        try:
+            subprocess.run(args,check=True,timeout=180,env=env,capture_output=True,text=True)
+            info=sf.info(str(tmp))
+            if not 0<info.duration<=120.5:raise ValueError('invalid WAV')
+            tmp.replace(out)
+        finally:tmp.unlink(missing_ok=True)
+    x=load(str(out)).mean(1).astype(np.float32)
+    if not len(x) or not np.isfinite(x).all():raise ValueError('invalid samples')
+    return x
+
+
 def cmd_mix(fp):
     F, d, b = paths(fp); D = F['dur']; N = int(D * SR)
     ev = json.load(open(os.path.join(b, 'events.json')))['events']
     vo = json.load(open(os.path.join(b, 'vo.json'))) if os.path.exists(os.path.join(b, 'vo.json')) else []
     fx = np.zeros((N, 2), np.float32); amb = np.zeros((N, 2), np.float32); voice = np.zeros((N, 2), np.float32)
+    smap,takes=F.get('sfx_map',{}),{}
     for e in ev:
-        name = e['name']
+        name=smap.get(e['name'],e['name'])
         if name == 'none': continue
-        x = lib(name, e.get('dur', 1.0)).astype(np.float32)
+        if name.startswith('es:'):
+            take=takes[name]=(takes.get(name,-1)+1)%3
+            x=earshot_cue(name,float(e.get('dur',1.0)),b,take)
+        else:
+            x=lib(name,e.get('dur',1.0)).astype(np.float32)
         X.add(amb if e.get('dur', 0) >= 5 else fx, x, e['t'], e.get('gain', .5), e.get('pan', PAN.get(e.get('who'), 0) * 1.5))
     for v in vo:
         w = load(os.path.join(b, 'vo', f"l{v['i']:02d}.wav")).mean(1)
