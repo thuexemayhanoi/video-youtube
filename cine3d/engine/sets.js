@@ -1,6 +1,7 @@
 // Reusable procedural sets. Each set is built once per film from code (no image generation) and reused by every shot;
 // the look decides its materials. A set returns { group, light, fog, props, anchors, update(T) }.
 import * as THREE from 'three';
+import { OCEAN_SETS } from './ocean-sets.js';
 import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
 import { makeMat, segs, addOutline } from './looks.js';
 import { rng, noise1, lerp, clamp, keys } from './util.js';
@@ -337,5 +338,5 @@ function bamboo(look, o) {
     light: { ...M0.light, sun: '#ffc080', sunI: 2.6, sunDir: [10, 5, -14], shadowExtent: 24 } };
 }
 
-export const SETS = { meadow, island, rooftops, kitchen, desk, forest, bamboo };
+export const SETS = { meadow, island, rooftops, kitchen, desk, forest, bamboo, ...OCEAN_SETS };
 export async function buildSet(name, look, o = {}) { if (!SETS[name]) throw new Error('unknown set ' + name); return await SETS[name](look, o); }
