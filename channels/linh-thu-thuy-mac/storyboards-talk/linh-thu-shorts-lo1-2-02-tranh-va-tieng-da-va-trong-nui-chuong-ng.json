@@ -1,0 +1,282 @@
+{
+ "end_title": "Tranh và tiếng đá va trong núi Chương Nga",
+ "end_line": "Phim dài sắp ra mắt",
+ "shots": [
+  {
+   "seconds": 5,
+   "caption": "Tiếng đá gõ trong núi",
+   "landscape": "rocky gorge narrow cliffs ink wash",
+   "camera": "pan_right",
+   "fx": [
+    "mist"
+   ],
+   "actors": [
+    {
+     "who": "creature",
+     "action": "leap",
+     "from_x": 0.1,
+     "from_y": 0.8,
+     "to_x": 0.75,
+     "to_y": 0.75,
+     "size": 0.35,
+     "facing": "right"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "narrator",
+     "text": "Khe núi không bóng người, tiếng đá va nhau, đều như bước chân."
+    }
+   ]
+  },
+  {
+   "seconds": 6,
+   "caption": "",
+   "landscape": "barren rocky mountain jade stones no trees",
+   "camera": "push_in",
+   "fx": [
+    "footprints"
+   ],
+   "actors": [
+    {
+     "who": "traveler",
+     "action": "walk",
+     "from_x": 0.35,
+     "from_y": 0.85,
+     "to_x": 0.55,
+     "to_y": 0.85,
+     "size": 0.45,
+     "facing": "right"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "traveler",
+     "text": "Sách chép núi Chương Nga không cây cỏ, chỉ toàn ngọc đá."
+    }
+   ]
+  },
+  {
+   "seconds": 7,
+   "caption": "",
+   "landscape": "barren rock slope mist jade boulders",
+   "camera": "static",
+   "fx": [
+    "mist"
+   ],
+   "actors": [
+    {
+     "who": "creature",
+     "action": "appear",
+     "from_x": 0.3,
+     "from_y": 0.85,
+     "to_x": 0.3,
+     "to_y": 0.85,
+     "size": 0.5,
+     "facing": "right"
+    },
+    {
+     "who": "traveler",
+     "action": "idle",
+     "from_x": 0.7,
+     "from_y": 0.87,
+     "to_x": 0.7,
+     "to_y": 0.87,
+     "size": 0.48,
+     "facing": "left"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "traveler",
+     "text": "Báo đỏ, năm đuôi, một sừng... ngươi là Tranh?"
+    },
+    {
+     "speaker": "creature",
+     "text": "Tiếng đá ngươi nghe... là tiếng ta."
+    }
+   ]
+  },
+  {
+   "seconds": 5,
+   "caption": "",
+   "landscape": "mountain trail fork cliff ink wash",
+   "camera": "pan_left",
+   "fx": [
+    "mist"
+   ],
+   "actors": [
+    {
+     "who": "creature",
+     "action": "walk",
+     "from_x": 0.6,
+     "from_y": 0.7,
+     "to_x": 0.85,
+     "to_y": 0.68,
+     "size": 0.25,
+     "facing": "right"
+    },
+    {
+     "who": "traveler",
+     "action": "look_back",
+     "from_x": 0.35,
+     "from_y": 0.85,
+     "to_x": 0.35,
+     "to_y": 0.85,
+     "size": 0.3,
+     "facing": "left"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "narrator",
+     "text": "Phần chuyện sau đây là sáng tác của kênh."
+    }
+   ]
+  },
+  {
+   "seconds": 6,
+   "caption": "",
+   "landscape": "rocky ledge jade stones mountain path",
+   "camera": "push_in",
+   "fx": [
+    "mist"
+   ],
+   "actors": [
+    {
+     "who": "creature",
+     "action": "sit",
+     "from_x": 0.3,
+     "from_y": 0.85,
+     "to_x": 0.3,
+     "to_y": 0.85,
+     "size": 0.5,
+     "facing": "right"
+    },
+    {
+     "who": "traveler",
+     "action": "idle",
+     "from_x": 0.7,
+     "from_y": 0.87,
+     "to_x": 0.7,
+     "to_y": 0.87,
+     "size": 0.48,
+     "facing": "left"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "creature",
+     "text": "Quay về... hay theo tiếng đá?"
+    },
+    {
+     "speaker": "traveler",
+     "text": "Tôi sợ. Nhưng tôi sẽ đi tiếp."
+    }
+   ]
+  },
+  {
+   "seconds": 7,
+   "caption": "",
+   "landscape": "cliff edge rock dust abyss",
+   "camera": "static",
+   "fx": [
+    "footprints",
+    "mist"
+   ],
+   "actors": [
+    {
+     "who": "traveler",
+     "action": "walk",
+     "from_x": 0.6,
+     "from_y": 0.87,
+     "to_x": 0.7,
+     "to_y": 0.87,
+     "size": 0.46,
+     "facing": "left"
+    },
+    {
+     "who": "creature",
+     "action": "idle",
+     "from_x": 0.3,
+     "from_y": 0.85,
+     "to_x": 0.3,
+     "to_y": 0.85,
+     "size": 0.5,
+     "facing": "right"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "creature",
+     "text": "Dấu chân ngươi dừng ở mép vực."
+    },
+    {
+     "speaker": "traveler",
+     "text": "Vậy sao tiếng đá... lại ở sau lưng tôi?"
+    }
+   ]
+  },
+  {
+   "seconds": 5,
+   "caption": "",
+   "landscape": "cliff edge stone dust cloud ink wash",
+   "camera": "pan_left",
+   "fx": [
+    "mist"
+   ],
+   "actors": [
+    {
+     "who": "creature",
+     "action": "tails_fan",
+     "from_x": 0.5,
+     "from_y": 0.8,
+     "to_x": 0.5,
+     "to_y": 0.8,
+     "size": 0.55,
+     "facing": "left"
+    }
+   ],
+   "lines": []
+  },
+  {
+   "seconds": 7,
+   "caption": "Ai đang lần theo ai?",
+   "landscape": "misty cliffs dusk moon",
+   "camera": "pull_out",
+   "fx": [
+    "dusk",
+    "mist"
+   ],
+   "actors": [
+    {
+     "who": "traveler",
+     "action": "look_back",
+     "from_x": 0.35,
+     "from_y": 0.88,
+     "to_x": 0.35,
+     "to_y": 0.88,
+     "size": 0.25,
+     "facing": "right"
+    },
+    {
+     "who": "creature",
+     "action": "idle",
+     "from_x": 0.7,
+     "from_y": 0.65,
+     "to_x": 0.7,
+     "to_y": 0.65,
+     "size": 0.2,
+     "facing": "left"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "narrator",
+     "text": "Nếu tiếng đá là của Tranh, ai mới là kẻ bị lần theo?"
+    }
+   ]
+  }
+ ],
+ "creature_voice": "Thái Sơn"
+}

@@ -1,0 +1,283 @@
+{
+ "end_title": "Tù Ngưu và khúc đàn giữa nhà hoang",
+ "end_line": "Phim dài sắp ra mắt",
+ "shots": [
+  {
+   "seconds": 6,
+   "caption": "Cây đàn tự vang",
+   "landscape": "abandoned house moonlight ruined courtyard",
+   "camera": "push_in",
+   "fx": [
+    "mist"
+   ],
+   "actors": [
+    {
+     "who": "creature",
+     "action": "appear",
+     "from_x": 0.5,
+     "from_y": 0.8,
+     "to_x": 0.5,
+     "to_y": 0.8,
+     "size": 0.32,
+     "facing": "left"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "narrator",
+     "text": "Nhà hoang này, đêm nào đàn cũng tự vang ba nốt."
+    }
+   ]
+  },
+  {
+   "seconds": 6,
+   "caption": "",
+   "landscape": "mountain path moon pine abandoned house",
+   "camera": "pan_right",
+   "fx": [
+    "footprints",
+    "mist"
+   ],
+   "actors": [
+    {
+     "who": "traveler",
+     "action": "enter_walk",
+     "from_x": 0.1,
+     "from_y": 0.85,
+     "to_x": 0.6,
+     "to_y": 0.82,
+     "size": 0.3,
+     "facing": "right"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "narrator",
+     "text": "Tương truyền Tù Ngưu, con rồng mê nhạc, được khắc trên cần đàn."
+    },
+    {
+     "speaker": "narrator",
+     "text": "Còn chàng nhạc công là phần kênh sáng tác."
+    }
+   ]
+  },
+  {
+   "seconds": 6,
+   "caption": "",
+   "landscape": "dusty room old zither lantern",
+   "camera": "push_in",
+   "fx": [],
+   "actors": [
+    {
+     "who": "traveler",
+     "action": "walk",
+     "from_x": 0.32,
+     "from_y": 0.86,
+     "to_x": 0.42,
+     "to_y": 0.86,
+     "size": 0.5,
+     "facing": "right"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "traveler",
+     "text": "Ba nốt rồi dừng. Giai điệu chưa ai đàn trọn."
+    }
+   ]
+  },
+  {
+   "seconds": 6,
+   "caption": "",
+   "landscape": "dusty room zither carved dragon head lantern",
+   "camera": "static",
+   "fx": [
+    "mist"
+   ],
+   "actors": [
+    {
+     "who": "traveler",
+     "action": "idle",
+     "from_x": 0.32,
+     "from_y": 0.86,
+     "to_x": 0.32,
+     "to_y": 0.86,
+     "size": 0.5,
+     "facing": "right"
+    },
+    {
+     "who": "creature",
+     "action": "appear",
+     "from_x": 0.7,
+     "from_y": 0.86,
+     "to_x": 0.7,
+     "to_y": 0.86,
+     "size": 0.42,
+     "facing": "left"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "traveler",
+     "text": "Để ta nối thêm nốt thứ tư."
+    }
+   ]
+  },
+  {
+   "seconds": 7,
+   "caption": "",
+   "landscape": "dusty room zither ink shadow lantern",
+   "camera": "static",
+   "fx": [
+    "mist"
+   ],
+   "actors": [
+    {
+     "who": "creature",
+     "action": "idle",
+     "from_x": 0.68,
+     "from_y": 0.86,
+     "to_x": 0.68,
+     "to_y": 0.86,
+     "size": 0.48,
+     "facing": "left"
+    },
+    {
+     "who": "traveler",
+     "action": "look_back",
+     "from_x": 0.32,
+     "from_y": 0.86,
+     "to_x": 0.32,
+     "to_y": 0.86,
+     "size": 0.5,
+     "facing": "right"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "creature",
+     "text": "Ta đã nằm nghe ba nốt ấy rất lâu."
+    },
+    {
+     "speaker": "traveler",
+     "text": "Ngươi là con rồng khắc trên cần đàn?"
+    }
+   ]
+  },
+  {
+   "seconds": 7,
+   "caption": "",
+   "landscape": "dusty room zither moonlight window",
+   "camera": "push_in",
+   "fx": [],
+   "actors": [
+    {
+     "who": "creature",
+     "action": "walk",
+     "from_x": 0.72,
+     "from_y": 0.86,
+     "to_x": 0.64,
+     "to_y": 0.86,
+     "size": 0.5,
+     "facing": "left"
+    },
+    {
+     "who": "traveler",
+     "action": "idle",
+     "from_x": 0.33,
+     "from_y": 0.86,
+     "to_x": 0.33,
+     "to_y": 0.86,
+     "size": 0.52,
+     "facing": "right"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "creature",
+     "text": "Đàn tiếp đi. Ta muốn nghe đoạn sau."
+    },
+    {
+     "speaker": "traveler",
+     "text": "Nếu đàn hết, ngươi sẽ đi đâu?"
+    }
+   ]
+  },
+  {
+   "seconds": 6,
+   "caption": "",
+   "landscape": "abandoned house moonlight ink mist",
+   "camera": "pull_out",
+   "fx": [
+    "mist"
+   ],
+   "actors": [
+    {
+     "who": "creature",
+     "action": "look_back",
+     "from_x": 0.64,
+     "from_y": 0.86,
+     "to_x": 0.64,
+     "to_y": 0.86,
+     "size": 0.48,
+     "facing": "left"
+    },
+    {
+     "who": "traveler",
+     "action": "idle",
+     "from_x": 0.34,
+     "from_y": 0.86,
+     "to_x": 0.34,
+     "to_y": 0.86,
+     "size": 0.48,
+     "facing": "right"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "creature",
+     "text": "Hoặc dừng lại, trước nốt cuối cùng."
+    }
+   ]
+  },
+  {
+   "seconds": 7,
+   "caption": "",
+   "landscape": "ink spreading dark water misty mountains moon",
+   "camera": "pan_left",
+   "fx": [
+    "mist",
+    "snowfall"
+   ],
+   "actors": [
+    {
+     "who": "creature",
+     "action": "walk",
+     "from_x": 0.6,
+     "from_y": 0.75,
+     "to_x": 0.85,
+     "to_y": 0.72,
+     "size": 0.25,
+     "facing": "right"
+    },
+    {
+     "who": "traveler",
+     "action": "look_back",
+     "from_x": 0.3,
+     "from_y": 0.85,
+     "to_x": 0.3,
+     "to_y": 0.85,
+     "size": 0.3,
+     "facing": "right"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "narrator",
+     "text": "Nó đợi người đàn tiếp, hay đợi người dừng lại?"
+    }
+   ]
+  }
+ ],
+ "creature_voice": "Thái Sơn"
+}

@@ -1,0 +1,294 @@
+{
+ "end_title": "Bạch Hổ và bốn vết vuốt ở cổng Tây",
+ "end_line": "Phim dài sắp ra mắt trên kênh Linh Thú Thủy Mặc",
+ "shots": [
+  {
+   "seconds": 5,
+   "caption": "Bốn vết vuốt ở cổng Tây",
+   "landscape": "ancient stone gate sunset mountain claw marks",
+   "camera": "push_in",
+   "fx": [
+    "dusk",
+    "mist"
+   ],
+   "actors": [
+    {
+     "who": "creature",
+     "action": "leap",
+     "from_x": 0.1,
+     "from_y": 0.8,
+     "to_x": 0.85,
+     "to_y": 0.75,
+     "size": 0.4,
+     "facing": "right"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "narrator",
+     "text": "Mặt trời vừa lặn, bốn vết vuốt mới hiện trên cổng Tây."
+    }
+   ]
+  },
+  {
+   "seconds": 6,
+   "caption": "",
+   "landscape": "autumn mountains west gate maple pine",
+   "camera": "pan_right",
+   "fx": [
+    "mist"
+   ],
+   "actors": [
+    {
+     "who": "creature",
+     "action": "appear",
+     "from_x": 0.7,
+     "from_y": 0.6,
+     "to_x": 0.7,
+     "to_y": 0.6,
+     "size": 0.2,
+     "facing": "left"
+    },
+    {
+     "who": "traveler",
+     "action": "enter_walk",
+     "from_x": 0.05,
+     "from_y": 0.88,
+     "to_x": 0.4,
+     "to_y": 0.85,
+     "size": 0.3,
+     "facing": "right"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "narrator",
+     "text": "Tứ tượng xưa: Bạch Hổ trấn phương Tây, ứng với mùa thu."
+    }
+   ]
+  },
+  {
+   "seconds": 6,
+   "caption": "",
+   "landscape": "night stone wall lantern gate shadows",
+   "camera": "pan_left",
+   "fx": [
+    "dusk",
+    "footprints"
+   ],
+   "actors": [
+    {
+     "who": "traveler",
+     "action": "walk",
+     "from_x": 0.8,
+     "from_y": 0.85,
+     "to_x": 0.45,
+     "to_y": 0.85,
+     "size": 0.32,
+     "facing": "left"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "narrator",
+     "text": "Còn đêm gác cổng dưới đây là chuyện kênh sáng tác."
+    }
+   ]
+  },
+  {
+   "seconds": 6,
+   "caption": "",
+   "landscape": "lantern stone wall night tiger shadow",
+   "camera": "static",
+   "fx": [
+    "mist"
+   ],
+   "actors": [
+    {
+     "who": "creature",
+     "action": "appear",
+     "from_x": 0.3,
+     "from_y": 0.85,
+     "to_x": 0.3,
+     "to_y": 0.85,
+     "size": 0.45,
+     "facing": "right"
+    },
+    {
+     "who": "traveler",
+     "action": "look_back",
+     "from_x": 0.7,
+     "from_y": 0.87,
+     "to_x": 0.7,
+     "to_y": 0.87,
+     "size": 0.45,
+     "facing": "left"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "traveler",
+     "text": "Ai đó? Sao chỉ thấy bóng, không thấy hình?"
+    },
+    {
+     "speaker": "creature",
+     "text": "Đừng tìm ta. Hãy nhìn bóng."
+    }
+   ]
+  },
+  {
+   "seconds": 7,
+   "caption": "",
+   "landscape": "stone gate lantern night claw marks",
+   "camera": "push_in",
+   "fx": [
+    "mist"
+   ],
+   "actors": [
+    {
+     "who": "creature",
+     "action": "idle",
+     "from_x": 0.3,
+     "from_y": 0.86,
+     "to_x": 0.3,
+     "to_y": 0.86,
+     "size": 0.5,
+     "facing": "right"
+    },
+    {
+     "who": "traveler",
+     "action": "idle",
+     "from_x": 0.7,
+     "from_y": 0.88,
+     "to_x": 0.7,
+     "to_y": 0.88,
+     "size": 0.48,
+     "facing": "left"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "traveler",
+     "text": "Bốn vết vuốt kia là của ngài sao?"
+    },
+    {
+     "speaker": "creature",
+     "text": "Ngươi gác cổng. Ta gác cả phương Tây."
+    }
+   ]
+  },
+  {
+   "seconds": 7,
+   "caption": "",
+   "landscape": "stone gate autumn leaves lantern night",
+   "camera": "static",
+   "fx": [
+    "mist",
+    "dusk"
+   ],
+   "actors": [
+    {
+     "who": "creature",
+     "action": "sit",
+     "from_x": 0.32,
+     "from_y": 0.86,
+     "to_x": 0.32,
+     "to_y": 0.86,
+     "size": 0.5,
+     "facing": "right"
+    },
+    {
+     "who": "traveler",
+     "action": "look_back",
+     "from_x": 0.68,
+     "from_y": 0.88,
+     "to_x": 0.68,
+     "to_y": 0.88,
+     "size": 0.5,
+     "facing": "left"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "creature",
+     "text": "Thu đã về. Có kẻ muốn bước qua."
+    },
+    {
+     "speaker": "traveler",
+     "text": "Vậy tôi mở cổng, hay giữ chặt?"
+    }
+   ]
+  },
+  {
+   "seconds": 5,
+   "caption": "",
+   "landscape": "cliff stone wall lantern shadow mist",
+   "camera": "rise",
+   "fx": [
+    "mist"
+   ],
+   "actors": [
+    {
+     "who": "creature",
+     "action": "leap",
+     "from_x": 0.2,
+     "from_y": 0.85,
+     "to_x": 0.8,
+     "to_y": 0.65,
+     "size": 0.42,
+     "facing": "right"
+    },
+    {
+     "who": "traveler",
+     "action": "look_back",
+     "from_x": 0.45,
+     "from_y": 0.9,
+     "to_x": 0.45,
+     "to_y": 0.9,
+     "size": 0.25,
+     "facing": "right"
+    }
+   ],
+   "lines": []
+  },
+  {
+   "seconds": 7,
+   "caption": "",
+   "landscape": "ancient gate dusk autumn leaves mountain",
+   "camera": "pull_out",
+   "fx": [
+    "dusk",
+    "footprints"
+   ],
+   "actors": [
+    {
+     "who": "traveler",
+     "action": "idle",
+     "from_x": 0.4,
+     "from_y": 0.88,
+     "to_x": 0.4,
+     "to_y": 0.88,
+     "size": 0.3,
+     "facing": "right"
+    },
+    {
+     "who": "creature",
+     "action": "walk",
+     "from_x": 0.6,
+     "from_y": 0.7,
+     "to_x": 0.85,
+     "to_y": 0.65,
+     "size": 0.22,
+     "facing": "right"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "narrator",
+     "text": "Bốn vết vuốt để canh cổng, hay đánh dấu thứ sắp bước qua?"
+    }
+   ]
+  }
+ ],
+ "creature_voice": "Thái Sơn"
+}

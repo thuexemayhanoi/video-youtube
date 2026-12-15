@@ -1,0 +1,308 @@
+{
+ "end_title": "Kính Hà Long Vương, sai một cơn mưa mất cả dòng sông",
+ "end_line": "Phim dài sắp ra mắt trên Linh Thú Thủy Mặc",
+ "shots": [
+  {
+   "seconds": 5,
+   "caption": "Long Vương trái lệnh trời",
+   "landscape": "dark rain clouds over river storm",
+   "camera": "push_in",
+   "fx": [
+    "mist"
+   ],
+   "actors": [
+    {
+     "who": "creature",
+     "action": "leap",
+     "from_x": 0.5,
+     "from_y": 0.85,
+     "to_x": 0.5,
+     "to_y": 0.85,
+     "size": 0.55,
+     "facing": "left"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "narrator",
+     "text": "Giờ mưa đã chốt. Vậy mà Long Vương bắt mây đến muộn."
+    }
+   ]
+  },
+  {
+   "seconds": 6,
+   "caption": "",
+   "landscape": "wide river bank reeds mountain rain",
+   "camera": "pan_right",
+   "fx": [
+    "mist"
+   ],
+   "actors": [
+    {
+     "who": "traveler",
+     "action": "enter_walk",
+     "from_x": -0.1,
+     "from_y": 0.88,
+     "to_x": 0.4,
+     "to_y": 0.88,
+     "size": 0.3,
+     "facing": "right"
+    },
+    {
+     "who": "creature",
+     "action": "slither",
+     "from_x": 0.88,
+     "from_y": 0.75,
+     "to_x": 0.72,
+     "to_y": 0.75,
+     "size": 0.2,
+     "facing": "left"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "narrator",
+     "text": "Ván cược có trong Tây Du Ký; cuộc gặp này do kênh hư cấu."
+    }
+   ]
+  },
+  {
+   "seconds": 7,
+   "caption": "",
+   "landscape": "river bank mist willow dark water",
+   "camera": "static",
+   "fx": [
+    "mist"
+   ],
+   "actors": [
+    {
+     "who": "traveler",
+     "action": "idle",
+     "from_x": 0.3,
+     "from_y": 0.88,
+     "to_x": 0.3,
+     "to_y": 0.88,
+     "size": 0.45,
+     "facing": "right"
+    },
+    {
+     "who": "creature",
+     "action": "idle",
+     "from_x": 0.68,
+     "from_y": 0.8,
+     "to_x": 0.68,
+     "to_y": 0.8,
+     "size": 0.5,
+     "facing": "left"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "traveler",
+     "text": "Ngài là Long Vương sông Kính?"
+    },
+    {
+     "speaker": "creature",
+     "text": "Ta vừa cược với thầy bói Viên Thủ Thành."
+    }
+   ]
+  },
+  {
+   "seconds": 7,
+   "caption": "",
+   "landscape": "river bank mist willow dark water",
+   "camera": "push_in",
+   "fx": [
+    "mist"
+   ],
+   "actors": [
+    {
+     "who": "traveler",
+     "action": "walk",
+     "from_x": 0.28,
+     "from_y": 0.88,
+     "to_x": 0.33,
+     "to_y": 0.88,
+     "size": 0.46,
+     "facing": "right"
+    },
+    {
+     "who": "creature",
+     "action": "idle",
+     "from_x": 0.68,
+     "from_y": 0.8,
+     "to_x": 0.68,
+     "to_y": 0.8,
+     "size": 0.52,
+     "facing": "left"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "traveler",
+     "text": "Cược điều gì, thưa ngài?"
+    },
+    {
+     "speaker": "creature",
+     "text": "Giờ mưa, lượng mưa ngày mai. Mưa là của ta."
+    }
+   ]
+  },
+  {
+   "seconds": 7,
+   "caption": "",
+   "landscape": "river storm clouds imperial scroll ink",
+   "camera": "static",
+   "fx": [
+    "mist",
+    "dusk"
+   ],
+   "actors": [
+    {
+     "who": "traveler",
+     "action": "idle",
+     "from_x": 0.32,
+     "from_y": 0.88,
+     "to_x": 0.32,
+     "to_y": 0.88,
+     "size": 0.46,
+     "facing": "right"
+    },
+    {
+     "who": "creature",
+     "action": "look_back",
+     "from_x": 0.68,
+     "from_y": 0.8,
+     "to_x": 0.68,
+     "to_y": 0.8,
+     "size": 0.54,
+     "facing": "left"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "creature",
+     "text": "Chiếu chỉ Thiên Đình xuống, trùng khớp lời hắn."
+    },
+    {
+     "speaker": "traveler",
+     "text": "Vậy ngài thua rồi!"
+    },
+    {
+     "speaker": "creature",
+     "text": "Chưa. Ta sẽ đổi giờ, bớt mưa."
+    }
+   ]
+  },
+  {
+   "seconds": 6,
+   "caption": "",
+   "landscape": "river storm clouds rain dark water",
+   "camera": "push_in",
+   "fx": [
+    "mist",
+    "dusk"
+   ],
+   "actors": [
+    {
+     "who": "traveler",
+     "action": "idle",
+     "from_x": 0.32,
+     "from_y": 0.88,
+     "to_x": 0.32,
+     "to_y": 0.88,
+     "size": 0.5,
+     "facing": "right"
+    },
+    {
+     "who": "creature",
+     "action": "look_back",
+     "from_x": 0.7,
+     "from_y": 0.8,
+     "to_x": 0.7,
+     "to_y": 0.8,
+     "size": 0.5,
+     "facing": "left"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "traveler",
+     "text": "Trái lệnh trời ư? Xin ngài nghĩ lại!"
+    }
+   ]
+  },
+  {
+   "seconds": 6,
+   "caption": "",
+   "landscape": "storm clouds over river mountain rain",
+   "camera": "rise",
+   "fx": [
+    "mist",
+    "dusk"
+   ],
+   "actors": [
+    {
+     "who": "creature",
+     "action": "fly",
+     "from_x": 0.5,
+     "from_y": 0.55,
+     "to_x": 0.82,
+     "to_y": 0.2,
+     "size": 0.4,
+     "facing": "right"
+    },
+    {
+     "who": "traveler",
+     "action": "look_back",
+     "from_x": 0.3,
+     "from_y": 0.9,
+     "to_x": 0.3,
+     "to_y": 0.9,
+     "size": 0.25,
+     "facing": "right"
+    }
+   ],
+   "lines": []
+  },
+  {
+   "seconds": 6,
+   "caption": "Trái lệnh trời, trả bằng gì?",
+   "landscape": "ink wash river storm ancient water clock rain",
+   "camera": "pull_out",
+   "fx": [
+    "mist",
+    "dusk"
+   ],
+   "actors": [
+    {
+     "who": "creature",
+     "action": "appear",
+     "from_x": 0.55,
+     "from_y": 0.6,
+     "to_x": 0.55,
+     "to_y": 0.6,
+     "size": 0.45,
+     "facing": "left"
+    },
+    {
+     "who": "traveler",
+     "action": "walk",
+     "from_x": 0.3,
+     "from_y": 0.9,
+     "to_x": 0.22,
+     "to_y": 0.9,
+     "size": 0.22,
+     "facing": "right"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "narrator",
+     "text": "Thắng ván cược, nhưng trái lệnh trời thì trả bằng gì?"
+    }
+   ]
+  }
+ ],
+ "creature_voice": "Thanh Bình"
+}

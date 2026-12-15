@@ -1,0 +1,304 @@
+{
+ "end_title": "Cá chép vượt Long Môn, cú nhảy cuối cùng",
+ "end_line": "Phim dài sắp ra mắt",
+ "shots": [
+  {
+   "seconds": 5,
+   "caption": "Cá chép vượt Long Môn",
+   "landscape": "yellow river waterfall gorge mist ink wash",
+   "camera": "push_in",
+   "fx": [
+    "mist"
+   ],
+   "actors": [
+    {
+     "who": "creature",
+     "action": "leap",
+     "from_x": 0.3,
+     "from_y": 0.88,
+     "to_x": 0.6,
+     "to_y": 0.3,
+     "size": 0.32,
+     "facing": "right"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "narrator",
+     "text": "Tương truyền cá vượt được Long Môn sẽ hóa thành rồng."
+    }
+   ]
+  },
+  {
+   "seconds": 6,
+   "caption": "",
+   "landscape": "river bank rapids pine mist",
+   "camera": "static",
+   "fx": [
+    "mist"
+   ],
+   "actors": [
+    {
+     "who": "creature",
+     "action": "swim",
+     "from_x": 0.26,
+     "from_y": 0.85,
+     "to_x": 0.34,
+     "to_y": 0.85,
+     "size": 0.4,
+     "facing": "right"
+    },
+    {
+     "who": "traveler",
+     "action": "walk",
+     "from_x": 0.75,
+     "from_y": 0.82,
+     "to_x": 0.64,
+     "to_y": 0.82,
+     "size": 0.48,
+     "facing": "left"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "traveler",
+     "text": "Cả đàn bị cuốn lùi rồi, sao ngươi còn bơi ngược?"
+    }
+   ]
+  },
+  {
+   "seconds": 7,
+   "caption": "",
+   "landscape": "river rocks waterfall distant mist",
+   "camera": "push_in",
+   "fx": [
+    "mist"
+   ],
+   "actors": [
+    {
+     "who": "creature",
+     "action": "idle",
+     "from_x": 0.32,
+     "from_y": 0.84,
+     "to_x": 0.32,
+     "to_y": 0.84,
+     "size": 0.44,
+     "facing": "right"
+    },
+    {
+     "who": "traveler",
+     "action": "idle",
+     "from_x": 0.66,
+     "from_y": 0.82,
+     "to_x": 0.66,
+     "to_y": 0.82,
+     "size": 0.5,
+     "facing": "left"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "creature",
+     "text": "Vì tiếng thác đang gọi tên ta."
+    },
+    {
+     "speaker": "traveler",
+     "text": "Đó là Long Môn! Nước dữ lắm, ngươi sẽ chết."
+    }
+   ]
+  },
+  {
+   "seconds": 6,
+   "caption": "",
+   "landscape": "river stones roaring waterfall cliff",
+   "camera": "pull_out",
+   "fx": [
+    "mist"
+   ],
+   "actors": [
+    {
+     "who": "creature",
+     "action": "idle",
+     "from_x": 0.34,
+     "from_y": 0.84,
+     "to_x": 0.34,
+     "to_y": 0.84,
+     "size": 0.48,
+     "facing": "right"
+    },
+    {
+     "who": "traveler",
+     "action": "idle",
+     "from_x": 0.67,
+     "from_y": 0.82,
+     "to_x": 0.67,
+     "to_y": 0.82,
+     "size": 0.46,
+     "facing": "left"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "creature",
+     "text": "Chết trong nước, hay sống trên mây."
+    }
+   ]
+  },
+  {
+   "seconds": 6,
+   "caption": "",
+   "landscape": "river rapids misty mountains three waterfalls",
+   "camera": "pan_right",
+   "fx": [
+    "mist"
+   ],
+   "actors": [
+    {
+     "who": "creature",
+     "action": "swim",
+     "from_x": 0.15,
+     "from_y": 0.88,
+     "to_x": 0.6,
+     "to_y": 0.86,
+     "size": 0.18,
+     "facing": "right"
+    },
+    {
+     "who": "traveler",
+     "action": "walk",
+     "from_x": 0.1,
+     "from_y": 0.72,
+     "to_x": 0.45,
+     "to_y": 0.72,
+     "size": 0.2,
+     "facing": "right"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "narrator",
+     "text": "Hành trình qua ba chặng nước lớn là phần sáng tác của kênh."
+    }
+   ]
+  },
+  {
+   "seconds": 7,
+   "caption": "",
+   "landscape": "foaming gorge cliff waterfall dusk",
+   "camera": "static",
+   "fx": [
+    "dusk",
+    "mist"
+   ],
+   "actors": [
+    {
+     "who": "creature",
+     "action": "idle",
+     "from_x": 0.33,
+     "from_y": 0.85,
+     "to_x": 0.33,
+     "to_y": 0.85,
+     "size": 0.42,
+     "facing": "right"
+    },
+    {
+     "who": "traveler",
+     "action": "idle",
+     "from_x": 0.67,
+     "from_y": 0.82,
+     "to_x": 0.67,
+     "to_y": 0.82,
+     "size": 0.5,
+     "facing": "left"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "traveler",
+     "text": "Chặng sau dữ hơn chặng trước... ngươi còn sức không?"
+    },
+    {
+     "speaker": "creature",
+     "text": "Hãy nhìn vách núi, đừng nhìn ta."
+    }
+   ]
+  },
+  {
+   "seconds": 6,
+   "caption": "",
+   "landscape": "waterfall cliff shadow ink wash",
+   "camera": "push_in",
+   "fx": [
+    "mist",
+    "dusk"
+   ],
+   "actors": [
+    {
+     "who": "creature",
+     "action": "leap",
+     "from_x": 0.3,
+     "from_y": 0.88,
+     "to_x": 0.45,
+     "to_y": 0.25,
+     "size": 0.3,
+     "facing": "right"
+    },
+    {
+     "who": "traveler",
+     "action": "look_back",
+     "from_x": 0.68,
+     "from_y": 0.84,
+     "to_x": 0.68,
+     "to_y": 0.84,
+     "size": 0.46,
+     "facing": "left"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "traveler",
+     "text": "Bóng của nó... kéo dài thành rồng!"
+    }
+   ]
+  },
+  {
+   "seconds": 7,
+   "caption": "",
+   "landscape": "ink wash dragon water clouds waterfall",
+   "camera": "pull_out",
+   "fx": [
+    "mist",
+    "dusk"
+   ],
+   "actors": [
+    {
+     "who": "creature",
+     "action": "appear",
+     "from_x": 0.5,
+     "from_y": 0.35,
+     "to_x": 0.5,
+     "to_y": 0.35,
+     "size": 0.36,
+     "facing": "left"
+    },
+    {
+     "who": "traveler",
+     "action": "idle",
+     "from_x": 0.7,
+     "from_y": 0.88,
+     "to_x": 0.7,
+     "to_y": 0.88,
+     "size": 0.22,
+     "facing": "left"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "narrator",
+     "text": "Thứ đổi thay là con cá, hay chỉ là chiếc bóng trong nước?"
+    }
+   ]
+  }
+ ],
+ "creature_voice": "Thái Sơn"
+}

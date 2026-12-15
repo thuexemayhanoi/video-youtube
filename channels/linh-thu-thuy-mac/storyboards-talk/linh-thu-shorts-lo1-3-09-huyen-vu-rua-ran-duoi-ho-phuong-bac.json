@@ -1,0 +1,287 @@
+{
+ "end_title": "Huyền Vũ, rùa rắn dưới hồ phương Bắc",
+ "end_line": "Phim dài sắp ra mắt",
+ "shots": [
+  {
+   "seconds": 6,
+   "caption": "Thứ gì dưới lớp băng?",
+   "landscape": "frozen lake night dark ice mist snow mountain",
+   "camera": "push_in",
+   "fx": [
+    "mist",
+    "snowfall"
+   ],
+   "actors": [
+    {
+     "who": "creature",
+     "action": "appear",
+     "from_x": 0.5,
+     "from_y": 0.82,
+     "to_x": 0.5,
+     "to_y": 0.82,
+     "size": 0.55,
+     "facing": "left"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "narrator",
+     "text": "Tứ tượng chép: Huyền Vũ trấn phương Bắc, rùa có rắn quấn quanh."
+    }
+   ]
+  },
+  {
+   "seconds": 6,
+   "caption": "",
+   "landscape": "frozen lake night stars snow mountains pine",
+   "camera": "pan_right",
+   "fx": [
+    "snowfall",
+    "footprints"
+   ],
+   "actors": [
+    {
+     "who": "traveler",
+     "action": "enter_walk",
+     "from_x": -0.1,
+     "from_y": 0.88,
+     "to_x": 0.55,
+     "to_y": 0.86,
+     "size": 0.25,
+     "facing": "right"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "narrator",
+     "text": "Chuyến vượt hồ đêm theo sao dưới đây là phần kênh sáng tác."
+    }
+   ]
+  },
+  {
+   "seconds": 6,
+   "caption": "",
+   "landscape": "frozen lake north star night sky",
+   "camera": "push_in",
+   "fx": [
+    "snowfall",
+    "footprints"
+   ],
+   "actors": [
+    {
+     "who": "traveler",
+     "action": "walk",
+     "from_x": 0.38,
+     "from_y": 0.86,
+     "to_x": 0.52,
+     "to_y": 0.86,
+     "size": 0.46,
+     "facing": "right"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "traveler",
+     "text": "Cứ theo sao Bắc, sáng mai sẽ tới bờ."
+    }
+   ]
+  },
+  {
+   "seconds": 7,
+   "caption": "",
+   "landscape": "cracking ice frozen lake mist moon",
+   "camera": "static",
+   "fx": [
+    "mist",
+    "snowfall"
+   ],
+   "actors": [
+    {
+     "who": "traveler",
+     "action": "look_back",
+     "from_x": 0.32,
+     "from_y": 0.86,
+     "to_x": 0.32,
+     "to_y": 0.86,
+     "size": 0.45,
+     "facing": "right"
+    },
+    {
+     "who": "creature",
+     "action": "appear",
+     "from_x": 0.68,
+     "from_y": 0.86,
+     "to_x": 0.68,
+     "to_y": 0.86,
+     "size": 0.5,
+     "facing": "left"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "traveler",
+     "text": "Băng đang nứt... chạy vòng theo một cái bóng?"
+    },
+    {
+     "speaker": "creature",
+     "text": "Đừng bước nữa, kẻ đi đêm."
+    }
+   ]
+  },
+  {
+   "seconds": 7,
+   "caption": "",
+   "landscape": "frozen lake mist moon pine shore",
+   "camera": "push_in",
+   "fx": [
+    "mist"
+   ],
+   "actors": [
+    {
+     "who": "traveler",
+     "action": "idle",
+     "from_x": 0.3,
+     "from_y": 0.87,
+     "to_x": 0.3,
+     "to_y": 0.87,
+     "size": 0.48,
+     "facing": "right"
+    },
+    {
+     "who": "creature",
+     "action": "sit",
+     "from_x": 0.7,
+     "from_y": 0.87,
+     "to_x": 0.7,
+     "to_y": 0.87,
+     "size": 0.55,
+     "facing": "left"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "traveler",
+     "text": "Ngươi là ai? Sao lại chặn đường ta?"
+    },
+    {
+     "speaker": "creature",
+     "text": "Ta không chặn. Ta giữ mùa đông."
+    }
+   ]
+  },
+  {
+   "seconds": 7,
+   "caption": "",
+   "landscape": "frozen lake stars snow mountain moon",
+   "camera": "pull_out",
+   "fx": [
+    "snowfall",
+    "mist"
+   ],
+   "actors": [
+    {
+     "who": "traveler",
+     "action": "walk",
+     "from_x": 0.28,
+     "from_y": 0.87,
+     "to_x": 0.34,
+     "to_y": 0.87,
+     "size": 0.46,
+     "facing": "right"
+    },
+    {
+     "who": "creature",
+     "action": "walk",
+     "from_x": 0.72,
+     "from_y": 0.87,
+     "to_x": 0.66,
+     "to_y": 0.87,
+     "size": 0.52,
+     "facing": "left"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "traveler",
+     "text": "Vậy xin chỉ ta lối sang bờ bên kia."
+    },
+    {
+     "speaker": "creature",
+     "text": "Theo bóng rắn, đừng theo sao."
+    }
+   ]
+  },
+  {
+   "seconds": 5,
+   "caption": "",
+   "landscape": "vast frozen lake night stars snow mountains",
+   "camera": "pan_left",
+   "fx": [
+    "footprints",
+    "snowfall"
+   ],
+   "actors": [
+    {
+     "who": "creature",
+     "action": "walk",
+     "from_x": 0.75,
+     "from_y": 0.8,
+     "to_x": 0.3,
+     "to_y": 0.78,
+     "size": 0.28,
+     "facing": "left"
+    },
+    {
+     "who": "traveler",
+     "action": "walk",
+     "from_x": 0.95,
+     "from_y": 0.84,
+     "to_x": 0.55,
+     "to_y": 0.82,
+     "size": 0.2,
+     "facing": "left"
+    }
+   ],
+   "lines": []
+  },
+  {
+   "seconds": 7,
+   "caption": "",
+   "landscape": "winter lake mist lone lantern dawn",
+   "camera": "pull_out",
+   "fx": [
+    "mist",
+    "dusk"
+   ],
+   "actors": [
+    {
+     "who": "traveler",
+     "action": "look_back",
+     "from_x": 0.4,
+     "from_y": 0.8,
+     "to_x": 0.4,
+     "to_y": 0.8,
+     "size": 0.22,
+     "facing": "right"
+    },
+    {
+     "who": "creature",
+     "action": "leap",
+     "from_x": 0.6,
+     "from_y": 0.85,
+     "to_x": 0.85,
+     "to_y": 0.85,
+     "size": 0.3,
+     "facing": "right"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "narrator",
+     "text": "Nó đang dẫn lối, hay chặn đường? Và băng còn chịu bao lâu?"
+    }
+   ]
+  }
+ ],
+ "creature_voice": "Thái Sơn"
+}

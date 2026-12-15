@@ -1,0 +1,269 @@
+{
+ "end_title": "Chu Tước, cánh chim đỏ trước cửa Nam",
+ "end_line": "Phim dài sắp ra mắt trên kênh Linh Thú Thủy Mặc",
+ "shots": [
+  {
+   "seconds": 5,
+   "caption": "Cánh đỏ quét ngang trăng",
+   "landscape": "night sky full moon old rooftops lanterns",
+   "camera": "pan_right",
+   "fx": [
+    "dusk"
+   ],
+   "actors": [
+    {
+     "who": "creature",
+     "action": "fly",
+     "from_x": 0.05,
+     "from_y": 0.35,
+     "to_x": 0.9,
+     "to_y": 0.25,
+     "size": 0.32,
+     "facing": "right"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "narrator",
+     "text": "Đèn cuối phố vừa tắt, cánh chim đỏ hiện trên trời Nam."
+    }
+   ]
+  },
+  {
+   "seconds": 6,
+   "caption": "",
+   "landscape": "old street dark lanterns roof tiles night",
+   "camera": "pan_left",
+   "fx": [
+    "mist"
+   ],
+   "actors": [
+    {
+     "who": "traveler",
+     "action": "enter_walk",
+     "from_x": 0.95,
+     "from_y": 0.88,
+     "to_x": 0.45,
+     "to_y": 0.85,
+     "size": 0.3,
+     "facing": "left"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "narrator",
+     "text": "Chu Tước trấn phương Nam theo sách cổ; tìm chim là kênh sáng tác."
+    }
+   ]
+  },
+  {
+   "seconds": 6,
+   "caption": "",
+   "landscape": "ancient roof tiles pattern close lantern",
+   "camera": "push_in",
+   "fx": [],
+   "actors": [
+    {
+     "who": "traveler",
+     "action": "walk",
+     "from_x": 0.4,
+     "from_y": 0.88,
+     "to_x": 0.55,
+     "to_y": 0.88,
+     "size": 0.5,
+     "facing": "right"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "traveler",
+     "text": "Người gác thành nói hoa văn ngói vẽ đường chim bay."
+    }
+   ]
+  },
+  {
+   "seconds": 7,
+   "caption": "",
+   "landscape": "rooftop ridge moon mist old city",
+   "camera": "static",
+   "fx": [
+    "mist"
+   ],
+   "actors": [
+    {
+     "who": "creature",
+     "action": "appear",
+     "from_x": 0.3,
+     "from_y": 0.62,
+     "to_x": 0.3,
+     "to_y": 0.62,
+     "size": 0.45,
+     "facing": "right"
+    },
+    {
+     "who": "traveler",
+     "action": "look_back",
+     "from_x": 0.7,
+     "from_y": 0.88,
+     "to_x": 0.7,
+     "to_y": 0.88,
+     "size": 0.5,
+     "facing": "left"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "creature",
+     "text": "Ngươi lần theo ngói... để tìm ta?"
+    },
+    {
+     "speaker": "traveler",
+     "text": "Ngài là Chu Tước sao?"
+    }
+   ]
+  },
+  {
+   "seconds": 7,
+   "caption": "",
+   "landscape": "rooftop ridge moon extinguished lantern",
+   "camera": "push_in",
+   "fx": [
+    "mist"
+   ],
+   "actors": [
+    {
+     "who": "creature",
+     "action": "idle",
+     "from_x": 0.3,
+     "from_y": 0.62,
+     "to_x": 0.3,
+     "to_y": 0.62,
+     "size": 0.48,
+     "facing": "right"
+    },
+    {
+     "who": "traveler",
+     "action": "idle",
+     "from_x": 0.7,
+     "from_y": 0.88,
+     "to_x": 0.7,
+     "to_y": 0.88,
+     "size": 0.52,
+     "facing": "left"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "creature",
+     "text": "Ta chỉ đến khi ngọn đèn cuối cùng tắt."
+    },
+    {
+     "speaker": "traveler",
+     "text": "Vì sao phải đợi bóng tối?"
+    }
+   ]
+  },
+  {
+   "seconds": 7,
+   "caption": "",
+   "landscape": "rooftop ridge red glow moon night",
+   "camera": "pull_out",
+   "fx": [
+    "dusk"
+   ],
+   "actors": [
+    {
+     "who": "creature",
+     "action": "look_back",
+     "from_x": 0.32,
+     "from_y": 0.6,
+     "to_x": 0.32,
+     "to_y": 0.6,
+     "size": 0.46,
+     "facing": "right"
+    },
+    {
+     "who": "traveler",
+     "action": "walk",
+     "from_x": 0.72,
+     "from_y": 0.88,
+     "to_x": 0.64,
+     "to_y": 0.88,
+     "size": 0.5,
+     "facing": "left"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "creature",
+     "text": "Lửa của người che mất lửa của ta."
+    },
+    {
+     "speaker": "traveler",
+     "text": "Vậy cho tôi theo ngài đến cửa Nam!"
+    }
+   ]
+  },
+  {
+   "seconds": 6,
+   "caption": "",
+   "landscape": "red wing full moon rooftops city south gate",
+   "camera": "pan_right",
+   "fx": [
+    "dusk"
+   ],
+   "actors": [
+    {
+     "who": "creature",
+     "action": "fly",
+     "from_x": 0.2,
+     "from_y": 0.4,
+     "to_x": 1.1,
+     "to_y": 0.2,
+     "size": 0.35,
+     "facing": "right"
+    },
+    {
+     "who": "traveler",
+     "action": "walk",
+     "from_x": 0.35,
+     "from_y": 0.9,
+     "to_x": 0.65,
+     "to_y": 0.9,
+     "size": 0.2,
+     "facing": "right"
+    }
+   ],
+   "lines": []
+  },
+  {
+   "seconds": 7,
+   "caption": "",
+   "landscape": "dark alley extinguished lantern roof tiles moon",
+   "camera": "push_in",
+   "fx": [
+    "mist",
+    "footprints"
+   ],
+   "actors": [
+    {
+     "who": "traveler",
+     "action": "look_back",
+     "from_x": 0.5,
+     "from_y": 0.88,
+     "to_x": 0.5,
+     "to_y": 0.88,
+     "size": 0.45,
+     "facing": "left"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "narrator",
+     "text": "Vì sao chim chỉ đến khi đèn tắt? Hoa văn ngói chỉ về đâu?"
+    }
+   ]
+  }
+ ],
+ "creature_voice": "Đoan Trang"
+}

@@ -27,6 +27,7 @@ from .rig import pose, wave_amp
 from .writer import DEFAULT_MODEL, prepare_credentials
 
 SPEAKERS = ["narrator", "creature", "traveler"]
+END_DUR, MAX_SEC = 3.0, 54.5
 # Người kể và người đi núi cố định cả series; mỗi linh thú chọn một giọng hợp tính cách.
 CAST_FIXED = {"narrator": {"voice": "Thiền Tâm Đức", "speed": 0.95}, "traveler": {"voice": "Xuân Vĩnh", "speed": 1.0}}
 CREATURE_VOICES = {
@@ -156,18 +157,34 @@ def plan(sb: dict, cast: dict, tmp: Path, have_voice: bool = True) -> list[dict]
             t += dur
             prev = L["speaker"]
         s["_lines"] = timed
+        s["_end"] = t
         s["_dur"] = max(float(s["seconds"]), t + 0.9) + XF
+    # Master Matrix: short 45-55 s, kể cả khung kết. Rút phần lặng, không cắt lời.
+    total = sum(s["_dur"] for s in shots) - XF * (len(shots) - 1) + END_DUR
+    if total > MAX_SEC:
+        slack = [max(0.0, s["_dur"] - (s["_end"] + 0.5 + XF)) for s in shots]
+        k = min(1.0, (total - MAX_SEC) / (sum(slack) or 1))
+        for s, sl in zip(shots, slack):
+            s["_dur"] -= sl * k
     return shots
 
 
-def _speaking(s: dict, who: str, t: float) -> float:
+def _speaking(s: dict, who: str, t: float) -> tuple[float, str]:
+    """(độ mở miệng 0..1, kiểu câu: '?' hỏi, '!' kêu, '.' thường, '' không nói)."""
     for L in s["_lines"]:
         if L["speaker"] == who and L["start"] <= t < L["start"] + L["dur"]:
+            txt = L["text"].strip()
+            kind = "?" if txt.endswith("?") else ("!" if "!" in txt else ".")
             if L["mouth"] is None:  # máy thử không có giọng: nhép theo nhịp âm tiết
-                return 0.5 + 0.5 * math.sin((t - L["start"]) * 2 * math.pi * 3.2)
+                return 0.5 + 0.5 * math.sin((t - L["start"]) * 2 * math.pi * 3.2), kind
             k = int((t - L["start"]) * FPS)
-            return float(L["mouth"][min(k, len(L["mouth"]) - 1)])
-    return 0.0
+            return float(L["mouth"][min(k, len(L["mouth"]) - 1)]), kind
+    return 0.0, ""
+
+
+def _listening(s: dict, who: str, t: float) -> bool:
+    return any(L["speaker"] not in (who, "narrator") and L["start"] <= t < L["start"] + L["dur"] + 0.4
+               for L in s["_lines"])
 
 
 # ---------------- dựng ----------------
@@ -178,7 +195,7 @@ def render_talk(script: dict, sb: dict, channel: dict, rigs: dict, out_dir: Path
     fonts = Fonts(channel)
     tmp = Path(tempfile.mkdtemp())
     shots = plan(sb, cast, tmp, have_voice)
-    end_dur = 3.5
+    end_dur = END_DUR
     snow, mist = _snow(), mist_layer()
     video = tmp / "v.mp4"
     ff = subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}",
@@ -210,10 +227,18 @@ def render_talk(script: dict, sb: dict, channel: dict, rigs: dict, out_dir: Path
                 y = a["from_y"] + (a["to_y"] - a["from_y"]) * uu
                 px = int(min(1500, max(160, a["size"] * CH * 0.82)))
                 ang, dy = pose(rig, act, t, u)
-                m = _speaking(s, a["who"], t)
+                m, kind = _speaking(s, a["who"], t)
                 if "jaw" in rig.parts:
-                    ang["jaw"] = 24 * m
-                ang["head"] = ang.get("head", 0) + 2.5 * m * math.sin(t * 7)  # gật nhẹ theo câu nói
+                    ang["jaw"] = (28 if kind == "!" else 24) * m
+                # biểu cảm: gật theo nhịp nói, ngẩng đầu khi hỏi, hất mạnh khi kêu, nghiêng đầu khi nghe
+                head = ang.get("head", 0) + 2.5 * m * math.sin(t * 7)
+                if kind == "?":
+                    head -= 5
+                elif kind == "!":
+                    head += 3 * m * math.sin(t * 11)
+                elif not kind and _listening(s, a["who"], t):
+                    head += 4
+                ang["head"] = head
                 if act == "leap":
                     y -= 0.28 * math.sin(math.pi * min(1.0, u * 1.1))
                 im = rig.render(ang, px, dy, flip=a["facing"] == "left", t=t, wave=wave_amp(rig, act))
@@ -230,6 +255,8 @@ def render_talk(script: dict, sb: dict, channel: dict, rigs: dict, out_dir: Path
                 off = int((t * 30 + si * 200) % W)
                 fr.alpha_composite(mist.crop((off, 0, off + W, H)))
             draw_fx(fr, s["fx"], t + si * 3, snow)
+            if "rain" in s["landscape"] and "no rain" not in s["landscape"]:
+                _rain(fr, t + si * 3)
             if s["caption"] and t < s["_dur"] - XF:
                 text_center(ImageDraw.Draw(fr, "RGBA"), 300, s["caption"], fonts.bold(78))
             frames_out.append(fr)
@@ -275,14 +302,9 @@ def render_talk(script: dict, sb: dict, channel: dict, rigs: dict, out_dir: Path
     wav = tmp / "a.f32"
     wav.write_bytes((mix * fade).astype(np.float32).tobytes())
     out = out_dir / "video.mp4"
-    # 2 lượt loudnorm: đo rồi chỉnh tuyến tính về −14 LUFS
-    meas = subprocess.run(["ffmpeg", "-hide_banner", "-f", "f32le", "-ar", str(SR), "-ac", "1", "-i", str(wav),
-                           "-af", "loudnorm=I=-14:TP=-1.5:LRA=11:print_format=json", "-f", "null", "-"],
-                          capture_output=True, text=True).stderr
-    j = json.loads(meas[meas.rindex("{"):meas.rindex("}") + 1])
-    ln = f"volume={-14 - float(j['input_i']):.2f}dB,alimiter=limit=0.84:attack=3:release=60:level=false"
-    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(video), "-f", "f32le", "-ar", str(SR), "-ac", "1",
-                    "-i", str(wav), "-map", "0:v", "-map", "1:a", "-c:v", "copy", "-af", ln,
+    master = _master(wav, tmp)
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(video), "-i", str(master),
+                    "-map", "0:v", "-map", "1:a", "-c:v", "copy",
                     "-c:a", "aac", "-b:a", "192k", "-ar", "48000",
                     "-color_primaries", "bt709", "-color_trc", "bt709", "-colorspace", "bt709",
                     "-shortest", "-movflags", "+faststart", str(out)], check=True)
@@ -295,13 +317,48 @@ def render_talk(script: dict, sb: dict, channel: dict, rigs: dict, out_dir: Path
             "lines": sum(len(s["_lines"]) for s in shots)}
 
 
+def _rain(fr: Image.Image, t: float, n: int = 160):
+    """Mưa nét bút mảnh, xiên, rơi theo thời gian."""
+    d = ImageDraw.Draw(fr, "RGBA")
+    rng = np.random.default_rng(5)
+    xs, ys, sp = rng.uniform(0, W, n), rng.uniform(0, H, n), rng.uniform(900, 1500, n)
+    for x, y, v in zip(xs, ys, sp):
+        yy = (y + v * t) % (H + 120) - 60
+        xx = (x - 0.18 * v * t) % W
+        d.line([(xx, yy), (xx - 9, yy + 46)], fill=(70, 66, 62, 90), width=2)
+
+
+def _lufs(p: Path, raw: bool = False) -> float:
+    inp = ["-f", "f32le", "-ar", str(SR), "-ac", "1", "-i", str(p)] if raw else ["-i", str(p)]
+    e = subprocess.run(["ffmpeg", "-hide_banner", "-nostats", *inp, "-af", "ebur128", "-f", "null", "-"],
+                       capture_output=True, text=True).stderr
+    return float([ln for ln in e.splitlines() if ln.strip().startswith("I:")][-1].split()[1])
+
+
+def _master(raw: Path, tmp: Path, target: float = -14.0) -> Path:
+    """Đưa về −14 LUFS: tăng/giảm tuyến tính + limiter đỉnh −1,5 dBTP, đo lại và bù tối đa 3 lượt."""
+    out, gain = tmp / "master.wav", target - _lufs(raw, raw=True)
+    for _ in range(3):
+        subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "f32le", "-ar", str(SR), "-ac", "1", "-i", str(raw),
+                        "-af", f"volume={gain:.2f}dB,alimiter=limit=0.84:attack=3:release=60:level=false",
+                        "-ar", "48000", "-c:a", "pcm_s24le", str(out)], check=True)
+        err = target - _lufs(out)
+        if abs(err) < 0.4:
+            break
+        gain += err
+    return out
+
+
 def _stage(actors: list) -> list:
     """Giữ nhân vật trong khung: không cắt chân, hai người đối thoại đứng tách nhau, cỡ vừa để thấy miệng."""
     out = [dict(a) for a in actors]
     for a in out:
+        if a["action"] in ("fly", "leap"):
+            a["size"] = min(a["size"], 0.42)
         for k in ("from_y", "to_y"):
             if a["action"] not in ("fly", "leap"):
                 a[k] = min(a[k], 0.86 if a["size"] < 0.4 else 0.83)
+            a[k] = max(a[k], 0.9 * a["size"] + 0.1)  # đầu/cánh không ra khỏi mép trên
     still = [a for a in out if a["from_x"] == a["to_x"] and a["action"] not in ("run_off", "enter_walk")]
     if len(out) >= 2 and len(still) >= 2:
         still.sort(key=lambda a: a["from_x"])

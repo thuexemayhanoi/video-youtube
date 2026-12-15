@@ -1,0 +1,297 @@
+{
+ "end_title": "Đông Hải Long Vương và cánh cửa chìm dưới biển",
+ "end_line": "Phim dài sắp ra mắt",
+ "shots": [
+  {
+   "seconds": 5,
+   "caption": "Rồng trồi lên từ biển",
+   "landscape": "stone steps sea tide moon waves",
+   "camera": "push_in",
+   "fx": [
+    "mist"
+   ],
+   "actors": [
+    {
+     "who": "creature",
+     "action": "leap",
+     "from_x": 0.5,
+     "from_y": 0.7,
+     "to_x": 0.5,
+     "to_y": 0.7,
+     "size": 0.55,
+     "facing": "left"
+    },
+    {
+     "who": "traveler",
+     "action": "idle",
+     "from_x": 0.82,
+     "from_y": 0.9,
+     "to_x": 0.82,
+     "to_y": 0.9,
+     "size": 0.18,
+     "facing": "left"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "narrator",
+     "text": "Thủy triều rút xuống, lộ ra hàng bậc đá dẫn xuống lòng biển."
+    }
+   ]
+  },
+  {
+   "seconds": 5,
+   "caption": "",
+   "landscape": "stone steps leading into sea cliff mist",
+   "camera": "pan_left",
+   "fx": [
+    "mist",
+    "footprints"
+   ],
+   "actors": [
+    {
+     "who": "traveler",
+     "action": "enter_walk",
+     "from_x": 1.1,
+     "from_y": 0.8,
+     "to_x": 0.45,
+     "to_y": 0.9,
+     "size": 0.25,
+     "facing": "left"
+    }
+   ],
+   "lines": []
+  },
+  {
+   "seconds": 7,
+   "caption": "",
+   "landscape": "sea stone steps mist moon",
+   "camera": "static",
+   "fx": [
+    "mist"
+   ],
+   "actors": [
+    {
+     "who": "creature",
+     "action": "appear",
+     "from_x": 0.3,
+     "from_y": 0.85,
+     "to_x": 0.3,
+     "to_y": 0.85,
+     "size": 0.55,
+     "facing": "right"
+    },
+    {
+     "who": "traveler",
+     "action": "look_back",
+     "from_x": 0.7,
+     "from_y": 0.88,
+     "to_x": 0.7,
+     "to_y": 0.88,
+     "size": 0.45,
+     "facing": "left"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "creature",
+     "text": "Kẻ phàm trần, sao dám bước xuống biển của ta?"
+    },
+    {
+     "speaker": "traveler",
+     "text": "Ngài... là Đông Hải Long Vương sao?"
+    }
+   ]
+  },
+  {
+   "seconds": 7,
+   "caption": "",
+   "landscape": "chinese ink wash ocean waves clouds",
+   "camera": "pan_right",
+   "fx": [
+    "mist"
+   ],
+   "actors": [
+    {
+     "who": "creature",
+     "action": "fly",
+     "from_x": 0.1,
+     "from_y": 0.3,
+     "to_x": 0.9,
+     "to_y": 0.25,
+     "size": 0.3,
+     "facing": "right"
+    },
+    {
+     "who": "traveler",
+     "action": "idle",
+     "from_x": 0.5,
+     "from_y": 0.9,
+     "to_x": 0.5,
+     "to_y": 0.9,
+     "size": 0.18,
+     "facing": "right"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "narrator",
+     "text": "Long cung có thật trong Tây Du Ký. Cuộc gặp này, kênh sáng tác."
+    }
+   ]
+  },
+  {
+   "seconds": 7,
+   "caption": "",
+   "landscape": "underwater golden pillar light ancient gate",
+   "camera": "push_in",
+   "fx": [
+    "mist"
+   ],
+   "actors": [
+    {
+     "who": "creature",
+     "action": "idle",
+     "from_x": 0.3,
+     "from_y": 0.85,
+     "to_x": 0.3,
+     "to_y": 0.85,
+     "size": 0.5,
+     "facing": "right"
+    },
+    {
+     "who": "traveler",
+     "action": "idle",
+     "from_x": 0.7,
+     "from_y": 0.88,
+     "to_x": 0.7,
+     "to_y": 0.88,
+     "size": 0.45,
+     "facing": "left"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "traveler",
+     "text": "Cây gậy Như Ý thật từng nằm dưới đáy biển này?"
+    },
+    {
+     "speaker": "creature",
+     "text": "Nó từng trấn biển của ta. Con khỉ đã lấy đi."
+    }
+   ]
+  },
+  {
+   "seconds": 6,
+   "caption": "",
+   "landscape": "ancient stone gate underwater mist",
+   "camera": "pull_out",
+   "fx": [
+    "mist"
+   ],
+   "actors": [
+    {
+     "who": "creature",
+     "action": "look_back",
+     "from_x": 0.3,
+     "from_y": 0.85,
+     "to_x": 0.3,
+     "to_y": 0.85,
+     "size": 0.5,
+     "facing": "right"
+    },
+    {
+     "who": "traveler",
+     "action": "walk",
+     "from_x": 0.72,
+     "from_y": 0.88,
+     "to_x": 0.65,
+     "to_y": 0.88,
+     "size": 0.45,
+     "facing": "left"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "creature",
+     "text": "Muốn thấy long cung, hãy theo ta."
+    },
+    {
+     "speaker": "traveler",
+     "text": "Tôi sợ lắm... nhưng tôi sẽ đi."
+    }
+   ]
+  },
+  {
+   "seconds": 6,
+   "caption": "",
+   "landscape": "underwater palace glowing roofs",
+   "camera": "sink",
+   "fx": [
+    "mist"
+   ],
+   "actors": [
+    {
+     "who": "creature",
+     "action": "slither",
+     "from_x": 0.15,
+     "from_y": 0.75,
+     "to_x": 0.8,
+     "to_y": 0.7,
+     "size": 0.35,
+     "facing": "right"
+    },
+    {
+     "who": "traveler",
+     "action": "walk",
+     "from_x": 0.1,
+     "from_y": 0.9,
+     "to_x": 0.55,
+     "to_y": 0.88,
+     "size": 0.2,
+     "facing": "right"
+    }
+   ],
+   "lines": []
+  },
+  {
+   "seconds": 7,
+   "caption": "",
+   "landscape": "underwater stone gate glowing palace ink wash waves",
+   "camera": "pull_out",
+   "fx": [
+    "mist",
+    "dusk"
+   ],
+   "actors": [
+    {
+     "who": "traveler",
+     "action": "look_back",
+     "from_x": 0.62,
+     "from_y": 0.88,
+     "to_x": 0.62,
+     "to_y": 0.88,
+     "size": 0.4,
+     "facing": "left"
+    },
+    {
+     "who": "creature",
+     "action": "idle",
+     "from_x": 0.32,
+     "from_y": 0.8,
+     "to_x": 0.32,
+     "to_y": 0.8,
+     "size": 0.45,
+     "facing": "right"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "narrator",
+     "text": "Cánh cửa ấy một khi đã mở, liệu còn đóng lại được không?"
+    }
+   ]
+  }
+ ],
+ "creature_voice": "Thanh Bình"
+}

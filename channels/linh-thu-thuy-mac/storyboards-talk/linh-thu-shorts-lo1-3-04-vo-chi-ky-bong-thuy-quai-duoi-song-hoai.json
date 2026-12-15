@@ -1,0 +1,275 @@
+{
+ "end_title": "Vô Chi Kỳ, bóng thủy quái dưới sông Hoài",
+ "end_line": "Phim dài sắp ra mắt",
+ "shots": [
+  {
+   "seconds": 5,
+   "caption": "Thứ gì kéo dưới đáy sông?",
+   "landscape": "stormy river whirlpool taut mooring rope bank",
+   "camera": "push_in",
+   "fx": [
+    "mist"
+   ],
+   "actors": [
+    {
+     "who": "creature",
+     "action": "leap",
+     "from_x": 0.35,
+     "from_y": 0.9,
+     "to_x": 0.62,
+     "to_y": 0.78,
+     "size": 0.4,
+     "facing": "right"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "narrator",
+     "text": "Giữa nước xoáy, dây neo trên bờ bỗng căng lên."
+    }
+   ]
+  },
+  {
+   "seconds": 7,
+   "caption": "",
+   "landscape": "river ferry bank mountain foot mist",
+   "camera": "static",
+   "fx": [
+    "mist",
+    "footprints"
+   ],
+   "actors": [
+    {
+     "who": "traveler",
+     "action": "walk",
+     "from_x": 0.4,
+     "from_y": 0.86,
+     "to_x": 0.55,
+     "to_y": 0.86,
+     "size": 0.48,
+     "facing": "right"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "traveler",
+     "text": "Sách xưa chép: Đại Vũ xích thủy quái hình vượn dưới chân núi."
+    }
+   ]
+  },
+  {
+   "seconds": 7,
+   "caption": "",
+   "landscape": "river shore mist dark water",
+   "camera": "push_in",
+   "fx": [
+    "mist"
+   ],
+   "actors": [
+    {
+     "who": "creature",
+     "action": "appear",
+     "from_x": 0.7,
+     "from_y": 0.85,
+     "to_x": 0.7,
+     "to_y": 0.85,
+     "size": 0.52,
+     "facing": "left"
+    },
+    {
+     "who": "traveler",
+     "action": "idle",
+     "from_x": 0.3,
+     "from_y": 0.86,
+     "to_x": 0.3,
+     "to_y": 0.86,
+     "size": 0.46,
+     "facing": "right"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "creature",
+     "text": "Sợi xích ấy, ta vẫn đếm từng mắt."
+    },
+    {
+     "speaker": "traveler",
+     "text": "Ngươi... là Vô Chi Kỳ?"
+    }
+   ]
+  },
+  {
+   "seconds": 6,
+   "caption": "",
+   "landscape": "long river bank whirlpool ferry posts ink",
+   "camera": "pan_right",
+   "fx": [
+    "footprints",
+    "mist"
+   ],
+   "actors": [
+    {
+     "who": "traveler",
+     "action": "walk",
+     "from_x": 0.15,
+     "from_y": 0.82,
+     "to_x": 0.6,
+     "to_y": 0.82,
+     "size": 0.25,
+     "facing": "right"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "narrator",
+     "text": "Phần sau là sáng tác của kênh: người giữ bến lần theo dấu nó."
+    }
+   ]
+  },
+  {
+   "seconds": 7,
+   "caption": "",
+   "landscape": "calm river surface whirlpool reeds",
+   "camera": "static",
+   "fx": [
+    "mist"
+   ],
+   "actors": [
+    {
+     "who": "traveler",
+     "action": "look_back",
+     "from_x": 0.3,
+     "from_y": 0.86,
+     "to_x": 0.3,
+     "to_y": 0.86,
+     "size": 0.47,
+     "facing": "right"
+    },
+    {
+     "who": "creature",
+     "action": "sit",
+     "from_x": 0.7,
+     "from_y": 0.86,
+     "to_x": 0.7,
+     "to_y": 0.86,
+     "size": 0.5,
+     "facing": "left"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "traveler",
+     "text": "Nước xoáy, rồi lặng, rồi lại xoáy. Là ngươi sao?"
+    },
+    {
+     "speaker": "creature",
+     "text": "Ta chỉ đang thở thôi."
+    }
+   ]
+  },
+  {
+   "seconds": 7,
+   "caption": "",
+   "landscape": "iron chain sinking into dark river water",
+   "camera": "push_in",
+   "fx": [
+    "mist",
+    "dusk"
+   ],
+   "actors": [
+    {
+     "who": "creature",
+     "action": "look_back",
+     "from_x": 0.68,
+     "from_y": 0.85,
+     "to_x": 0.68,
+     "to_y": 0.85,
+     "size": 0.55,
+     "facing": "left"
+    },
+    {
+     "who": "traveler",
+     "action": "idle",
+     "from_x": 0.32,
+     "from_y": 0.86,
+     "to_x": 0.32,
+     "to_y": 0.86,
+     "size": 0.47,
+     "facing": "right"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "creature",
+     "text": "Xích chìm dài lắm. Đầu kia, chưa ai thấy."
+    },
+    {
+     "speaker": "traveler",
+     "text": "Ta sẽ lần đến tận đầu kia."
+    }
+   ]
+  },
+  {
+   "seconds": 6,
+   "caption": "",
+   "landscape": "whirlpool dark river long chain mountain foot",
+   "camera": "sink",
+   "fx": [
+    "mist",
+    "dusk"
+   ],
+   "actors": [
+    {
+     "who": "creature",
+     "action": "run_off",
+     "from_x": 0.5,
+     "from_y": 0.8,
+     "to_x": 1.2,
+     "to_y": 0.9,
+     "size": 0.3,
+     "facing": "right"
+    },
+    {
+     "who": "traveler",
+     "action": "idle",
+     "from_x": 0.2,
+     "from_y": 0.85,
+     "to_x": 0.2,
+     "to_y": 0.85,
+     "size": 0.22,
+     "facing": "right"
+    }
+   ],
+   "lines": []
+  },
+  {
+   "seconds": 6,
+   "caption": "Ai đang kéo sợi xích?",
+   "landscape": "misty mountain foot river dusk ink",
+   "camera": "pull_out",
+   "fx": [
+    "mist",
+    "dusk"
+   ],
+   "actors": [
+    {
+     "who": "traveler",
+     "action": "look_back",
+     "from_x": 0.4,
+     "from_y": 0.84,
+     "to_x": 0.4,
+     "to_y": 0.84,
+     "size": 0.2,
+     "facing": "left"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "narrator",
+     "text": "Sợi xích còn giữ nó bao lâu? Hay nó đang kéo xích lên?"
+    }
+   ]
+  }
+ ],
+ "creature_voice": "Thái Sơn"
+}

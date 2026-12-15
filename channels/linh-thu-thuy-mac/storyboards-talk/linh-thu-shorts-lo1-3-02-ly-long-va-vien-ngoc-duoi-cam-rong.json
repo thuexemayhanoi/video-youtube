@@ -1,0 +1,282 @@
+{
+ "end_title": "Ly Long và viên ngọc dưới cằm rồng",
+ "end_line": "Phim dài sắp ra mắt",
+ "shots": [
+  {
+   "seconds": 6,
+   "caption": "Ngọc nằm dưới cằm rồng",
+   "landscape": "deep abyss dark water glowing pearl ripples",
+   "camera": "push_in",
+   "fx": [
+    "mist"
+   ],
+   "actors": [
+    {
+     "who": "creature",
+     "action": "leap",
+     "from_x": 0.5,
+     "from_y": 0.9,
+     "to_x": 0.55,
+     "to_y": 0.45,
+     "size": 0.6,
+     "facing": "left"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "narrator",
+     "text": "Trang Tử chép: lấy được ngọc dưới cằm rồng đen, chỉ nhờ rồng ngủ."
+    }
+   ]
+  },
+  {
+   "seconds": 6,
+   "caption": "",
+   "landscape": "fishing village river mist reeds boats",
+   "camera": "pan_left",
+   "fx": [
+    "mist",
+    "dusk"
+   ],
+   "actors": [
+    {
+     "who": "traveler",
+     "action": "enter_walk",
+     "from_x": 1.1,
+     "from_y": 0.85,
+     "to_x": 0.4,
+     "to_y": 0.85,
+     "size": 0.3,
+     "facing": "left"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "narrator",
+     "text": "Phần tiếp theo là sáng tác của kênh: anh lặn xuống lần nữa."
+    }
+   ]
+  },
+  {
+   "seconds": 6,
+   "caption": "",
+   "landscape": "underwater abyss dark rocks faint glow",
+   "camera": "static",
+   "fx": [
+    "mist"
+   ],
+   "actors": [
+    {
+     "who": "traveler",
+     "action": "idle",
+     "from_x": 0.3,
+     "from_y": 0.85,
+     "to_x": 0.3,
+     "to_y": 0.85,
+     "size": 0.5,
+     "facing": "right"
+    },
+    {
+     "who": "creature",
+     "action": "idle",
+     "from_x": 0.7,
+     "from_y": 0.85,
+     "to_x": 0.7,
+     "to_y": 0.85,
+     "size": 0.55,
+     "facing": "left"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "traveler",
+     "text": "Lần trước ngươi ngủ. Lần này... ngươi vẫn ngủ chứ?"
+    }
+   ]
+  },
+  {
+   "seconds": 7,
+   "caption": "",
+   "landscape": "underwater abyss glowing pearl dragon eye reflection",
+   "camera": "push_in",
+   "fx": [
+    "mist"
+   ],
+   "actors": [
+    {
+     "who": "creature",
+     "action": "appear",
+     "from_x": 0.7,
+     "from_y": 0.82,
+     "to_x": 0.7,
+     "to_y": 0.82,
+     "size": 0.6,
+     "facing": "left"
+    },
+    {
+     "who": "traveler",
+     "action": "look_back",
+     "from_x": 0.3,
+     "from_y": 0.85,
+     "to_x": 0.3,
+     "to_y": 0.85,
+     "size": 0.5,
+     "facing": "right"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "creature",
+     "text": "Ta chưa từng ngủ."
+    },
+    {
+     "speaker": "traveler",
+     "text": "Vậy... lần trước, sao ngươi để ta đi?"
+    }
+   ]
+  },
+  {
+   "seconds": 7,
+   "caption": "",
+   "landscape": "underwater abyss pearl light dark water",
+   "camera": "static",
+   "fx": [
+    "mist"
+   ],
+   "actors": [
+    {
+     "who": "creature",
+     "action": "look_back",
+     "from_x": 0.68,
+     "from_y": 0.82,
+     "to_x": 0.68,
+     "to_y": 0.82,
+     "size": 0.58,
+     "facing": "left"
+    },
+    {
+     "who": "traveler",
+     "action": "idle",
+     "from_x": 0.32,
+     "from_y": 0.85,
+     "to_x": 0.32,
+     "to_y": 0.85,
+     "size": 0.5,
+     "facing": "right"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "creature",
+     "text": "Ngọc cần một người mang nó lên bờ."
+    },
+    {
+     "speaker": "traveler",
+     "text": "Cả làng đã thấy ánh ngọc. Ta phải làm sao?"
+    }
+   ]
+  },
+  {
+   "seconds": 7,
+   "caption": "",
+   "landscape": "underwater abyss dragon scales pearl glow",
+   "camera": "pull_out",
+   "fx": [
+    "mist"
+   ],
+   "actors": [
+    {
+     "who": "creature",
+     "action": "idle",
+     "from_x": 0.7,
+     "from_y": 0.8,
+     "to_x": 0.7,
+     "to_y": 0.8,
+     "size": 0.6,
+     "facing": "left"
+    },
+    {
+     "who": "traveler",
+     "action": "idle",
+     "from_x": 0.3,
+     "from_y": 0.85,
+     "to_x": 0.3,
+     "to_y": 0.85,
+     "size": 0.48,
+     "facing": "right"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "creature",
+     "text": "Lần này, trả lại bằng thứ ngươi quý nhất."
+    },
+    {
+     "speaker": "traveler",
+     "text": "Ta... không sợ."
+    }
+   ]
+  },
+  {
+   "seconds": 5,
+   "caption": "",
+   "landscape": "deep pool cliff mist moon clouds",
+   "camera": "rise",
+   "fx": [
+    "mist"
+   ],
+   "actors": [
+    {
+     "who": "creature",
+     "action": "fly",
+     "from_x": 0.3,
+     "from_y": 0.7,
+     "to_x": 0.8,
+     "to_y": 0.2,
+     "size": 0.45,
+     "facing": "right"
+    },
+    {
+     "who": "traveler",
+     "action": "look_back",
+     "from_x": 0.4,
+     "from_y": 0.92,
+     "to_x": 0.4,
+     "to_y": 0.92,
+     "size": 0.2,
+     "facing": "right"
+    }
+   ],
+   "lines": []
+  },
+  {
+   "seconds": 6,
+   "caption": "",
+   "landscape": "deep pool ripples moonlight ink mountains",
+   "camera": "push_in",
+   "fx": [
+    "mist",
+    "dusk"
+   ],
+   "actors": [
+    {
+     "who": "creature",
+     "action": "slither",
+     "from_x": 0.2,
+     "from_y": 0.85,
+     "to_x": 0.7,
+     "to_y": 0.82,
+     "size": 0.35,
+     "facing": "right"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "narrator",
+     "text": "Rồng đã thức từ bao giờ? Và anh phải trả giá bằng gì?"
+    }
+   ]
+  }
+ ],
+ "creature_voice": "Thái Sơn"
+}

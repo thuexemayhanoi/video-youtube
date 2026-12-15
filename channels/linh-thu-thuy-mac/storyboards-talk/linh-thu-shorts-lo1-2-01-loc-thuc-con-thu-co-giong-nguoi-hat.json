@@ -1,0 +1,291 @@
+{
+ "end_title": "Lộc Thục, con thú có giọng người hát",
+ "end_line": "Phim dài sắp ra mắt trên Linh Thú Thủy Mặc",
+ "shots": [
+  {
+   "seconds": 5,
+   "caption": "Con thú hát giọng người",
+   "landscape": "misty deep forest pine ink wash",
+   "camera": "pan_right",
+   "fx": [
+    "mist"
+   ],
+   "actors": [
+    {
+     "who": "creature",
+     "action": "leap",
+     "from_x": 0.1,
+     "from_y": 0.8,
+     "to_x": 0.85,
+     "to_y": 0.78,
+     "size": 0.3,
+     "facing": "right"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "narrator",
+     "text": "Giữa rừng sâu, có ai đó đang hát."
+    }
+   ]
+  },
+  {
+   "seconds": 6,
+   "caption": "",
+   "landscape": "forest path pine mist",
+   "camera": "push_in",
+   "fx": [
+    "mist",
+    "footprints"
+   ],
+   "actors": [
+    {
+     "who": "traveler",
+     "action": "walk",
+     "from_x": 0.35,
+     "from_y": 0.88,
+     "to_x": 0.5,
+     "to_y": 0.88,
+     "size": 0.5,
+     "facing": "right"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "traveler",
+     "text": "Giọng này... sao quen đến thế? Ai đang hát vậy?"
+    }
+   ]
+  },
+  {
+   "seconds": 6,
+   "caption": "",
+   "landscape": "forest clearing thick mist pine",
+   "camera": "static",
+   "fx": [
+    "mist"
+   ],
+   "actors": [
+    {
+     "who": "traveler",
+     "action": "idle",
+     "from_x": 0.3,
+     "from_y": 0.88,
+     "to_x": 0.3,
+     "to_y": 0.88,
+     "size": 0.48,
+     "facing": "right"
+    },
+    {
+     "who": "creature",
+     "action": "appear",
+     "from_x": 0.7,
+     "from_y": 0.85,
+     "to_x": 0.7,
+     "to_y": 0.85,
+     "size": 0.45,
+     "facing": "left"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "creature",
+     "text": "Ngươi nhận ra giọng ta sao, người lữ khách?"
+    }
+   ]
+  },
+  {
+   "seconds": 7,
+   "caption": "",
+   "landscape": "forest clearing mist pine rocks",
+   "camera": "push_in",
+   "fx": [
+    "mist"
+   ],
+   "actors": [
+    {
+     "who": "traveler",
+     "action": "idle",
+     "from_x": 0.3,
+     "from_y": 0.88,
+     "to_x": 0.3,
+     "to_y": 0.88,
+     "size": 0.5,
+     "facing": "right"
+    },
+    {
+     "who": "creature",
+     "action": "look_back",
+     "from_x": 0.7,
+     "from_y": 0.86,
+     "to_x": 0.7,
+     "to_y": 0.86,
+     "size": 0.48,
+     "facing": "left"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "traveler",
+     "text": "Đầu trắng, vằn hổ, đuôi đỏ... ngươi là Lộc Thục!"
+    },
+    {
+     "speaker": "traveler",
+     "text": "Sách chép tiếng ngươi giống tiếng người ca hát."
+    }
+   ]
+  },
+  {
+   "seconds": 6,
+   "caption": "",
+   "landscape": "mountain valley fog forked path",
+   "camera": "pan_right",
+   "fx": [
+    "mist"
+   ],
+   "actors": [
+    {
+     "who": "creature",
+     "action": "walk",
+     "from_x": 0.35,
+     "from_y": 0.8,
+     "to_x": 0.7,
+     "to_y": 0.8,
+     "size": 0.3,
+     "facing": "right"
+    },
+    {
+     "who": "traveler",
+     "action": "idle",
+     "from_x": 0.2,
+     "from_y": 0.86,
+     "to_x": 0.2,
+     "to_y": 0.86,
+     "size": 0.25,
+     "facing": "right"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "narrator",
+     "text": "Phần truyện hai người theo tiếng hát là do kênh sáng tác."
+    }
+   ]
+  },
+  {
+   "seconds": 6,
+   "caption": "",
+   "landscape": "forked mountain path mist pine",
+   "camera": "static",
+   "fx": [
+    "mist"
+   ],
+   "actors": [
+    {
+     "who": "traveler",
+     "action": "look_back",
+     "from_x": 0.3,
+     "from_y": 0.88,
+     "to_x": 0.3,
+     "to_y": 0.88,
+     "size": 0.48,
+     "facing": "right"
+    },
+    {
+     "who": "creature",
+     "action": "sit",
+     "from_x": 0.7,
+     "from_y": 0.86,
+     "to_x": 0.7,
+     "to_y": 0.86,
+     "size": 0.46,
+     "facing": "left"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "creature",
+     "text": "Còn một kẻ nữa đang theo tiếng ta, ở hướng kia."
+    }
+   ]
+  },
+  {
+   "seconds": 6,
+   "caption": "",
+   "landscape": "forked mountain path dusk mist",
+   "camera": "pull_out",
+   "fx": [
+    "dusk",
+    "mist"
+   ],
+   "actors": [
+    {
+     "who": "traveler",
+     "action": "idle",
+     "from_x": 0.3,
+     "from_y": 0.88,
+     "to_x": 0.3,
+     "to_y": 0.88,
+     "size": 0.46,
+     "facing": "right"
+    },
+    {
+     "who": "creature",
+     "action": "idle",
+     "from_x": 0.7,
+     "from_y": 0.86,
+     "to_x": 0.7,
+     "to_y": 0.86,
+     "size": 0.44,
+     "facing": "left"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "traveler",
+     "text": "Vậy ai trong chúng tôi đi đúng đường?"
+    }
+   ]
+  },
+  {
+   "seconds": 7,
+   "caption": "Ai đã đi đúng đường?",
+   "landscape": "misty mountains dusk forked path",
+   "camera": "pull_out",
+   "fx": [
+    "mist",
+    "dusk",
+    "footprints"
+   ],
+   "actors": [
+    {
+     "who": "creature",
+     "action": "walk",
+     "from_x": 0.55,
+     "from_y": 0.8,
+     "to_x": 1.15,
+     "to_y": 0.78,
+     "size": 0.3,
+     "facing": "right"
+    },
+    {
+     "who": "traveler",
+     "action": "idle",
+     "from_x": 0.3,
+     "from_y": 0.86,
+     "to_x": 0.3,
+     "to_y": 0.86,
+     "size": 0.25,
+     "facing": "right"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "narrator",
+     "text": "Giọng hát quen kia là của ai, và ai đã đi đúng đường?"
+    }
+   ]
+  }
+ ],
+ "creature_voice": "Ngọc Linh"
+}

@@ -1,0 +1,280 @@
+{
+ "end_title": "Lục Ngô và cánh cổng cuối đường lên Côn Lôn",
+ "end_line": "Phim dài sắp ra mắt",
+ "shots": [
+  {
+   "seconds": 5,
+   "caption": "Chín bóng đuôi phủ cổng",
+   "landscape": "kunlun mountain stone gate mist moon",
+   "camera": "push_in",
+   "fx": [
+    "mist"
+   ],
+   "actors": [
+    {
+     "who": "creature",
+     "action": "tails_fan",
+     "from_x": 0.5,
+     "from_y": 0.85,
+     "to_x": 0.5,
+     "to_y": 0.85,
+     "size": 0.55,
+     "facing": "left"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "narrator",
+     "text": "Tây Sơn Kinh chép: Lục Ngô thân hổ, chín đuôi, giữ Côn Lôn."
+    }
+   ]
+  },
+  {
+   "seconds": 6,
+   "caption": "",
+   "landscape": "steep stone stairs snow mountain fog pine",
+   "camera": "pan_left",
+   "fx": [
+    "snowfall",
+    "footprints"
+   ],
+   "actors": [
+    {
+     "who": "traveler",
+     "action": "walk",
+     "from_x": 0.2,
+     "from_y": 0.88,
+     "to_x": 0.6,
+     "to_y": 0.8,
+     "size": 0.25,
+     "facing": "right"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "narrator",
+     "text": "Chuyến leo ba chặng và cánh cổng thử thách là phần kênh dựng thêm."
+    }
+   ]
+  },
+  {
+   "seconds": 5,
+   "caption": "",
+   "landscape": "ancient stone gate clouds stairs",
+   "camera": "static",
+   "fx": [
+    "snowfall"
+   ],
+   "actors": [
+    {
+     "who": "traveler",
+     "action": "walk",
+     "from_x": 0.35,
+     "from_y": 0.88,
+     "to_x": 0.45,
+     "to_y": 0.88,
+     "size": 0.45,
+     "facing": "right"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "traveler",
+     "text": "Ba chặng đường... cuối cùng cũng tới cổng đá."
+    }
+   ]
+  },
+  {
+   "seconds": 6,
+   "caption": "",
+   "landscape": "stone gate mist cliff",
+   "camera": "static",
+   "fx": [
+    "mist"
+   ],
+   "actors": [
+    {
+     "who": "creature",
+     "action": "appear",
+     "from_x": 0.68,
+     "from_y": 0.86,
+     "to_x": 0.68,
+     "to_y": 0.86,
+     "size": 0.52,
+     "facing": "left"
+    },
+    {
+     "who": "traveler",
+     "action": "look_back",
+     "from_x": 0.32,
+     "from_y": 0.88,
+     "to_x": 0.32,
+     "to_y": 0.88,
+     "size": 0.42,
+     "facing": "right"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "creature",
+     "text": "Kẻ phàm, ngươi leo lên hạ đô của Đế làm gì?"
+    }
+   ]
+  },
+  {
+   "seconds": 6,
+   "caption": "",
+   "landscape": "stone gate mist cliff",
+   "camera": "push_in",
+   "fx": [
+    "mist"
+   ],
+   "actors": [
+    {
+     "who": "creature",
+     "action": "idle",
+     "from_x": 0.68,
+     "from_y": 0.86,
+     "to_x": 0.68,
+     "to_y": 0.86,
+     "size": 0.52,
+     "facing": "left"
+    },
+    {
+     "who": "traveler",
+     "action": "idle",
+     "from_x": 0.32,
+     "from_y": 0.88,
+     "to_x": 0.32,
+     "to_y": 0.88,
+     "size": 0.44,
+     "facing": "right"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "traveler",
+     "text": "Ngài... là Lục Ngô, người giữ chín bộ của trời?"
+    }
+   ]
+  },
+  {
+   "seconds": 7,
+   "caption": "",
+   "landscape": "stone gate clouds moon",
+   "camera": "pull_out",
+   "fx": [
+    "mist",
+    "snowfall"
+   ],
+   "actors": [
+    {
+     "who": "creature",
+     "action": "tails_fan",
+     "from_x": 0.67,
+     "from_y": 0.86,
+     "to_x": 0.67,
+     "to_y": 0.86,
+     "size": 0.55,
+     "facing": "left"
+    },
+    {
+     "who": "traveler",
+     "action": "idle",
+     "from_x": 0.3,
+     "from_y": 0.88,
+     "to_x": 0.3,
+     "to_y": 0.88,
+     "size": 0.42,
+     "facing": "right"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "creature",
+     "text": "Chín đuôi ta, mỗi đuôi một câu hỏi."
+    }
+   ]
+  },
+  {
+   "seconds": 7,
+   "caption": "",
+   "landscape": "stone gate snow stairs clouds",
+   "camera": "static",
+   "fx": [
+    "snowfall"
+   ],
+   "actors": [
+    {
+     "who": "traveler",
+     "action": "walk",
+     "from_x": 0.3,
+     "from_y": 0.88,
+     "to_x": 0.38,
+     "to_y": 0.88,
+     "size": 0.45,
+     "facing": "right"
+    },
+    {
+     "who": "creature",
+     "action": "sit",
+     "from_x": 0.68,
+     "from_y": 0.86,
+     "to_x": 0.68,
+     "to_y": 0.86,
+     "size": 0.5,
+     "facing": "left"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "traveler",
+     "text": "Tôi sợ, nhưng tôi không quay đầu."
+    },
+    {
+     "speaker": "creature",
+     "text": "Vậy hãy trả lời câu đầu tiên."
+    }
+   ]
+  },
+  {
+   "seconds": 7,
+   "caption": "",
+   "landscape": "kunlun mountain gate clouds sunrise",
+   "camera": "rise",
+   "fx": [
+    "dusk",
+    "mist"
+   ],
+   "actors": [
+    {
+     "who": "creature",
+     "action": "tails_fan",
+     "from_x": 0.6,
+     "from_y": 0.72,
+     "to_x": 0.6,
+     "to_y": 0.72,
+     "size": 0.24,
+     "facing": "left"
+    },
+    {
+     "who": "traveler",
+     "action": "idle",
+     "from_x": 0.42,
+     "from_y": 0.75,
+     "to_x": 0.42,
+     "to_y": 0.75,
+     "size": 0.16,
+     "facing": "right"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "narrator",
+     "text": "Lục Ngô sẽ thử điều gì, và ai đủ tư cách bước qua?"
+    }
+   ]
+  }
+ ],
+ "creature_voice": "Thái Sơn"
+}

@@ -1,0 +1,303 @@
+{
+ "end_title": "Toan Dữ và đàn chim đến trước nỗi sợ",
+ "end_line": "Phim dài sắp ra mắt",
+ "shots": [
+  {
+   "seconds": 5,
+   "caption": "Tiếng kêu ai nghe cũng khác",
+   "landscape": "ancient village tiled roofs dusk sky mountains",
+   "camera": "push_in",
+   "fx": [
+    "dusk",
+    "mist"
+   ],
+   "actors": [
+    {
+     "who": "creature",
+     "action": "fly",
+     "from_x": -0.1,
+     "from_y": 0.3,
+     "to_x": 1.1,
+     "to_y": 0.24,
+     "size": 0.3,
+     "facing": "right"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "narrator",
+     "text": "Đàn chim bay ngang làng, mỗi người nghe một tiếng khác."
+    }
+   ]
+  },
+  {
+   "seconds": 5,
+   "caption": "",
+   "landscape": "mountain path village gate pine mist",
+   "camera": "pan_left",
+   "fx": [
+    "mist",
+    "footprints"
+   ],
+   "actors": [
+    {
+     "who": "traveler",
+     "action": "enter_walk",
+     "from_x": 1.1,
+     "from_y": 0.88,
+     "to_x": 0.6,
+     "to_y": 0.86,
+     "size": 0.3,
+     "facing": "left"
+    },
+    {
+     "who": "creature",
+     "action": "fly",
+     "from_x": 0.8,
+     "from_y": 0.25,
+     "to_x": 0.2,
+     "to_y": 0.2,
+     "size": 0.15,
+     "facing": "left"
+    }
+   ],
+   "lines": []
+  },
+  {
+   "seconds": 7,
+   "caption": "",
+   "landscape": "old tree branch village rooftops mist",
+   "camera": "push_in",
+   "fx": [
+    "mist"
+   ],
+   "actors": [
+    {
+     "who": "creature",
+     "action": "appear",
+     "from_x": 0.32,
+     "from_y": 0.62,
+     "to_x": 0.32,
+     "to_y": 0.62,
+     "size": 0.44,
+     "facing": "right"
+    },
+    {
+     "who": "traveler",
+     "action": "idle",
+     "from_x": 0.68,
+     "from_y": 0.9,
+     "to_x": 0.68,
+     "to_y": 0.9,
+     "size": 0.5,
+     "facing": "left"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "traveler",
+     "text": "Bốn cánh, sáu mắt, ba chân... như Sơn Hải Kinh chép!"
+    },
+    {
+     "speaker": "creature",
+     "text": "Toan Dữ... Toan Dữ..."
+    }
+   ]
+  },
+  {
+   "seconds": 6,
+   "caption": "",
+   "landscape": "old tree branch rooftops dark clouds",
+   "camera": "static",
+   "fx": [
+    "dusk"
+   ],
+   "actors": [
+    {
+     "who": "creature",
+     "action": "look_back",
+     "from_x": 0.32,
+     "from_y": 0.62,
+     "to_x": 0.32,
+     "to_y": 0.62,
+     "size": 0.46,
+     "facing": "right"
+    },
+    {
+     "who": "traveler",
+     "action": "idle",
+     "from_x": 0.68,
+     "from_y": 0.9,
+     "to_x": 0.68,
+     "to_y": 0.9,
+     "size": 0.52,
+     "facing": "left"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "traveler",
+     "text": "Ngươi tự gọi tên mình sao?"
+    },
+    {
+     "speaker": "creature",
+     "text": "Ta hiện ra nơi nào, nơi ấy có nỗi sợ."
+    }
+   ]
+  },
+  {
+   "seconds": 6,
+   "caption": "",
+   "landscape": "ancient chinese village lanterns night street",
+   "camera": "pan_right",
+   "fx": [
+    "dusk",
+    "mist"
+   ],
+   "actors": [
+    {
+     "who": "traveler",
+     "action": "walk",
+     "from_x": 0.3,
+     "from_y": 0.88,
+     "to_x": 0.6,
+     "to_y": 0.88,
+     "size": 0.3,
+     "facing": "right"
+    },
+    {
+     "who": "creature",
+     "action": "fly",
+     "from_x": 0.1,
+     "from_y": 0.28,
+     "to_x": 0.9,
+     "to_y": 0.22,
+     "size": 0.2,
+     "facing": "right"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "narrator",
+     "text": "Đó là sách cổ. Còn ngôi làng và lời đồn do kênh sáng tác."
+    }
+   ]
+  },
+  {
+   "seconds": 8,
+   "caption": "",
+   "landscape": "village courtyard lanterns tiled roof night",
+   "camera": "static",
+   "fx": [
+    "mist"
+   ],
+   "actors": [
+    {
+     "who": "creature",
+     "action": "idle",
+     "from_x": 0.32,
+     "from_y": 0.62,
+     "to_x": 0.32,
+     "to_y": 0.62,
+     "size": 0.44,
+     "facing": "right"
+    },
+    {
+     "who": "traveler",
+     "action": "walk",
+     "from_x": 0.72,
+     "from_y": 0.9,
+     "to_x": 0.66,
+     "to_y": 0.9,
+     "size": 0.5,
+     "facing": "left"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "traveler",
+     "text": "Cả làng đã đồn ầm trước khi ngươi đến!"
+    },
+    {
+     "speaker": "creature",
+     "text": "Lời đồn bay nhanh hơn cánh ta."
+    },
+    {
+     "speaker": "traveler",
+     "text": "Vậy nỗi sợ... là do người gieo?"
+    }
+   ]
+  },
+  {
+   "seconds": 6,
+   "caption": "",
+   "landscape": "full moon tiled rooftops ink night sky",
+   "camera": "rise",
+   "fx": [
+    "dusk"
+   ],
+   "actors": [
+    {
+     "who": "creature",
+     "action": "fly",
+     "from_x": 0.2,
+     "from_y": 0.4,
+     "to_x": 0.55,
+     "to_y": 0.25,
+     "size": 0.3,
+     "facing": "right"
+    },
+    {
+     "who": "traveler",
+     "action": "look_back",
+     "from_x": 0.7,
+     "from_y": 0.92,
+     "to_x": 0.7,
+     "to_y": 0.92,
+     "size": 0.2,
+     "facing": "left"
+    }
+   ],
+   "lines": []
+  },
+  {
+   "seconds": 7,
+   "caption": "",
+   "landscape": "chinese ink wash moonlit roofs mountains",
+   "camera": "pull_out",
+   "fx": [
+    "mist",
+    "dusk"
+   ],
+   "actors": [
+    {
+     "who": "traveler",
+     "action": "idle",
+     "from_x": 0.5,
+     "from_y": 0.9,
+     "to_x": 0.5,
+     "to_y": 0.9,
+     "size": 0.22,
+     "facing": "right"
+    },
+    {
+     "who": "creature",
+     "action": "fly",
+     "from_x": 0.5,
+     "from_y": 0.3,
+     "to_x": 1.1,
+     "to_y": 0.2,
+     "size": 0.18,
+     "facing": "right"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "narrator",
+     "text": "Nỗi sợ đến từ con chim, hay từ lời người ta truyền tai?"
+    }
+   ]
+  }
+ ],
+ "creature_voice": "Ngọc Linh"
+}

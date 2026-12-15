@@ -1,0 +1,282 @@
+{
+ "end_title": "Bác, con ngựa một sừng mà hổ cũng phải tránh",
+ "end_line": "Phim dài sắp ra mắt",
+ "shots": [
+  {
+   "seconds": 5,
+   "caption": "Dấu hổ bỗng quay đầu",
+   "landscape": "narrow mountain pass mud path tiger footprints pine mist",
+   "camera": "push_in",
+   "fx": [
+    "footprints",
+    "mist"
+   ],
+   "actors": [
+    {
+     "who": "traveler",
+     "action": "enter_walk",
+     "from_x": 0.1,
+     "from_y": 0.85,
+     "to_x": 0.4,
+     "to_y": 0.82,
+     "size": 0.3,
+     "facing": "right"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "narrator",
+     "text": "Dấu chân hổ đến lối hẹp này, rồi đột ngột quay đầu."
+    }
+   ]
+  },
+  {
+   "seconds": 5,
+   "caption": "",
+   "landscape": "narrow mountain path pine snow rocks",
+   "camera": "static",
+   "fx": [
+    "footprints",
+    "snowfall"
+   ],
+   "actors": [
+    {
+     "who": "traveler",
+     "action": "look_back",
+     "from_x": 0.5,
+     "from_y": 0.88,
+     "to_x": 0.5,
+     "to_y": 0.88,
+     "size": 0.5,
+     "facing": "right"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "traveler",
+     "text": "Hổ cũng quay đầu... phía trước có gì?"
+    }
+   ]
+  },
+  {
+   "seconds": 6,
+   "caption": "",
+   "landscape": "misty bamboo thicket mountain pass moon",
+   "camera": "pan_left",
+   "fx": [
+    "mist"
+   ],
+   "actors": [
+    {
+     "who": "creature",
+     "action": "appear",
+     "from_x": 0.6,
+     "from_y": 0.8,
+     "to_x": 0.6,
+     "to_y": 0.8,
+     "size": 0.32,
+     "facing": "left"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "narrator",
+     "text": "Sơn Hải Kinh chép loài Bác: như ngựa, thân trắng, đuôi đen, một sừng."
+    }
+   ]
+  },
+  {
+   "seconds": 7,
+   "caption": "",
+   "landscape": "bamboo thicket fog snow mountain",
+   "camera": "static",
+   "fx": [
+    "mist",
+    "snowfall"
+   ],
+   "actors": [
+    {
+     "who": "creature",
+     "action": "idle",
+     "from_x": 0.3,
+     "from_y": 0.88,
+     "to_x": 0.3,
+     "to_y": 0.88,
+     "size": 0.52,
+     "facing": "right"
+    },
+    {
+     "who": "traveler",
+     "action": "look_back",
+     "from_x": 0.7,
+     "from_y": 0.9,
+     "to_x": 0.7,
+     "to_y": 0.9,
+     "size": 0.46,
+     "facing": "left"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "creature",
+     "text": "Ngươi theo dấu hổ, hay dấu ta?"
+    },
+    {
+     "speaker": "traveler",
+     "text": "Răng vuốt như hổ... ngươi là Bác sao?"
+    }
+   ]
+  },
+  {
+   "seconds": 7,
+   "caption": "",
+   "landscape": "bamboo thicket fog snow mountain",
+   "camera": "push_in",
+   "fx": [
+    "mist"
+   ],
+   "actors": [
+    {
+     "who": "creature",
+     "action": "idle",
+     "from_x": 0.32,
+     "from_y": 0.88,
+     "to_x": 0.32,
+     "to_y": 0.88,
+     "size": 0.55,
+     "facing": "right"
+    },
+    {
+     "who": "traveler",
+     "action": "walk",
+     "from_x": 0.72,
+     "from_y": 0.9,
+     "to_x": 0.66,
+     "to_y": 0.9,
+     "size": 0.48,
+     "facing": "left"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "creature",
+     "text": "Tiếng ta như trống. Hổ báo đều tránh."
+    },
+    {
+     "speaker": "traveler",
+     "text": "Sách cổ nói ngươi ăn cả hổ báo."
+    }
+   ]
+  },
+  {
+   "seconds": 6,
+   "caption": "",
+   "landscape": "mountain pass cliff pine mist dusk",
+   "camera": "pull_out",
+   "fx": [
+    "mist",
+    "dusk"
+   ],
+   "actors": [
+    {
+     "who": "creature",
+     "action": "walk",
+     "from_x": 0.34,
+     "from_y": 0.87,
+     "to_x": 0.28,
+     "to_y": 0.87,
+     "size": 0.5,
+     "facing": "right"
+    },
+    {
+     "who": "traveler",
+     "action": "idle",
+     "from_x": 0.68,
+     "from_y": 0.9,
+     "to_x": 0.68,
+     "to_y": 0.9,
+     "size": 0.46,
+     "facing": "left"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "creature",
+     "text": "Đến cuối đèo, ngươi sẽ biết."
+    },
+    {
+     "speaker": "traveler",
+     "text": "Ta không sợ. Ta sẽ đi tiếp."
+    }
+   ]
+  },
+  {
+   "seconds": 6,
+   "caption": "",
+   "landscape": "long mountain pass ridge mist pine dusk",
+   "camera": "pan_right",
+   "fx": [
+    "mist",
+    "dusk",
+    "footprints"
+   ],
+   "actors": [
+    {
+     "who": "creature",
+     "action": "run_off",
+     "from_x": 0.55,
+     "from_y": 0.75,
+     "to_x": 1.25,
+     "to_y": 0.72,
+     "size": 0.3,
+     "facing": "right"
+    },
+    {
+     "who": "traveler",
+     "action": "walk",
+     "from_x": 0.1,
+     "from_y": 0.88,
+     "to_x": 0.38,
+     "to_y": 0.86,
+     "size": 0.32,
+     "facing": "right"
+    }
+   ],
+   "lines": []
+  },
+  {
+   "seconds": 7,
+   "caption": "",
+   "landscape": "snow mountain ridge end of pass moon mist",
+   "camera": "rise",
+   "fx": [
+    "snowfall",
+    "dusk",
+    "mist"
+   ],
+   "actors": [
+    {
+     "who": "traveler",
+     "action": "walk",
+     "from_x": 0.35,
+     "from_y": 0.8,
+     "to_x": 0.6,
+     "to_y": 0.7,
+     "size": 0.2,
+     "facing": "right"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "narrator",
+     "text": "Hành trình truy tìm này là phần kênh sáng tác."
+    },
+    {
+     "speaker": "narrator",
+     "text": "Cuối đèo, chàng sẽ gặp điều gì?"
+    }
+   ]
+  }
+ ],
+ "creature_voice": "Thái Sơn"
+}

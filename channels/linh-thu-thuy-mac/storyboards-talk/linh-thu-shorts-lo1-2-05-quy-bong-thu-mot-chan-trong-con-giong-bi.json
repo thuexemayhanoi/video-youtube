@@ -1,0 +1,288 @@
+{
+ "end_title": "Quỳ, bóng thú một chân trong cơn giông biển",
+ "end_line": "Phim dài sắp ra mắt trên Linh Thú Thủy Mặc",
+ "shots": [
+  {
+   "seconds": 5,
+   "caption": "Sét lóe, một dấu chân",
+   "landscape": "sea cliff lightning storm dark waves",
+   "camera": "push_in",
+   "fx": [
+    "mist",
+    "footprints"
+   ],
+   "actors": [
+    {
+     "who": "creature",
+     "action": "leap",
+     "from_x": 0.3,
+     "from_y": 0.8,
+     "to_x": 0.72,
+     "to_y": 0.74,
+     "size": 0.35,
+     "facing": "right"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "narrator",
+     "text": "Sơn Hải Kinh chép: núi Lưu Ba giữa biển Đông có thú Quỳ."
+    }
+   ]
+  },
+  {
+   "seconds": 6,
+   "caption": "",
+   "landscape": "stormy coastline sand rocks ink wash",
+   "camera": "pan_right",
+   "fx": [
+    "mist",
+    "footprints"
+   ],
+   "actors": [
+    {
+     "who": "traveler",
+     "action": "enter_walk",
+     "from_x": 0.05,
+     "from_y": 0.86,
+     "to_x": 0.6,
+     "to_y": 0.84,
+     "size": 0.3,
+     "facing": "right"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "narrator",
+     "text": "Còn chuyến đi ven biển này là phần kênh sáng tác."
+    }
+   ]
+  },
+  {
+   "seconds": 6,
+   "caption": "",
+   "landscape": "sea cliff base wet sand single footprint",
+   "camera": "static",
+   "fx": [
+    "footprints",
+    "dusk"
+   ],
+   "actors": [
+    {
+     "who": "traveler",
+     "action": "look_back",
+     "from_x": 0.5,
+     "from_y": 0.86,
+     "to_x": 0.5,
+     "to_y": 0.86,
+     "size": 0.5,
+     "facing": "left"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "traveler",
+     "text": "Chỉ một dấu chân... sinh vật nào đi bằng một chân?"
+    }
+   ]
+  },
+  {
+   "seconds": 7,
+   "caption": "",
+   "landscape": "misty shore storm clouds sea",
+   "camera": "push_in",
+   "fx": [
+    "mist"
+   ],
+   "actors": [
+    {
+     "who": "creature",
+     "action": "appear",
+     "from_x": 0.32,
+     "from_y": 0.84,
+     "to_x": 0.32,
+     "to_y": 0.84,
+     "size": 0.5,
+     "facing": "right"
+    },
+    {
+     "who": "traveler",
+     "action": "idle",
+     "from_x": 0.7,
+     "from_y": 0.86,
+     "to_x": 0.7,
+     "to_y": 0.86,
+     "size": 0.45,
+     "facing": "left"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "creature",
+     "text": "Ta ra vào nước, gió mưa theo sau."
+    },
+    {
+     "speaker": "traveler",
+     "text": "Thân xanh xám, không sừng... ngươi là Quỳ?"
+    }
+   ]
+  },
+  {
+   "seconds": 7,
+   "caption": "",
+   "landscape": "stormy shore lightning distant sea",
+   "camera": "static",
+   "fx": [
+    "dusk",
+    "mist"
+   ],
+   "actors": [
+    {
+     "who": "creature",
+     "action": "walk",
+     "from_x": 0.28,
+     "from_y": 0.84,
+     "to_x": 0.36,
+     "to_y": 0.84,
+     "size": 0.52,
+     "facing": "right"
+    },
+    {
+     "who": "traveler",
+     "action": "idle",
+     "from_x": 0.7,
+     "from_y": 0.86,
+     "to_x": 0.7,
+     "to_y": 0.86,
+     "size": 0.45,
+     "facing": "left"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "creature",
+     "text": "Tiếng ta là sấm. Hoàng Đế lấy da ta làm trống."
+    },
+    {
+     "speaker": "traveler",
+     "text": "Vậy sao ngươi vẫn còn đứng đây?"
+    }
+   ]
+  },
+  {
+   "seconds": 7,
+   "caption": "",
+   "landscape": "shore rising waves storm clouds",
+   "camera": "pull_out",
+   "fx": [
+    "mist",
+    "dusk"
+   ],
+   "actors": [
+    {
+     "who": "creature",
+     "action": "look_back",
+     "from_x": 0.35,
+     "from_y": 0.84,
+     "to_x": 0.35,
+     "to_y": 0.84,
+     "size": 0.5,
+     "facing": "right"
+    },
+    {
+     "who": "traveler",
+     "action": "idle",
+     "from_x": 0.68,
+     "from_y": 0.86,
+     "to_x": 0.68,
+     "to_y": 0.86,
+     "size": 0.44,
+     "facing": "left"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "creature",
+     "text": "Nghe đi. Trống đang gọi ta về biển."
+    }
+   ]
+  },
+  {
+   "seconds": 6,
+   "caption": "",
+   "landscape": "waves crashing sandy shore storm",
+   "camera": "static",
+   "fx": [
+    "footprints",
+    "mist"
+   ],
+   "actors": [
+    {
+     "who": "traveler",
+     "action": "idle",
+     "from_x": 0.4,
+     "from_y": 0.86,
+     "to_x": 0.4,
+     "to_y": 0.86,
+     "size": 0.46,
+     "facing": "right"
+    },
+    {
+     "who": "creature",
+     "action": "run_off",
+     "from_x": 0.62,
+     "from_y": 0.82,
+     "to_x": 1.3,
+     "to_y": 0.8,
+     "size": 0.4,
+     "facing": "right"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "traveler",
+     "text": "Khoan đã! Ai đang đánh trống?"
+    }
+   ]
+  },
+  {
+   "seconds": 7,
+   "caption": "",
+   "landscape": "wide stormy sea lightning rain ink wash",
+   "camera": "rise",
+   "fx": [
+    "mist",
+    "dusk"
+   ],
+   "actors": [
+    {
+     "who": "traveler",
+     "action": "idle",
+     "from_x": 0.3,
+     "from_y": 0.9,
+     "to_x": 0.3,
+     "to_y": 0.9,
+     "size": 0.25,
+     "facing": "right"
+    },
+    {
+     "who": "creature",
+     "action": "leap",
+     "from_x": 0.6,
+     "from_y": 0.72,
+     "to_x": 0.82,
+     "to_y": 0.66,
+     "size": 0.2,
+     "facing": "right"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "narrator",
+     "text": "Nếu Quỳ đã thành mặt trống, tiếng trống trong giông là của ai?"
+    }
+   ]
+  }
+ ],
+ "creature_voice": "Thái Sơn"
+}

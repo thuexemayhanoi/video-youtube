@@ -1,0 +1,294 @@
+{
+ "end_title": "Long Mã và đồ hình nổi lên giữa bến sông",
+ "end_line": "Phim dài sắp ra mắt trên kênh Linh Thú Thủy Mặc",
+ "shots": [
+  {
+   "seconds": 5,
+   "caption": "Linh thú bước ra từ sông",
+   "landscape": "misty river bank dawn reeds",
+   "camera": "push_in",
+   "fx": [
+    "mist"
+   ],
+   "actors": [
+    {
+     "who": "creature",
+     "action": "leap",
+     "from_x": 0.3,
+     "from_y": 0.88,
+     "to_x": 0.6,
+     "to_y": 0.78,
+     "size": 0.45,
+     "facing": "right"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "narrator",
+     "text": "Tương truyền thời Phục Hy, Long Mã mang Hà đồ lên từ sông."
+    }
+   ]
+  },
+  {
+   "seconds": 5,
+   "caption": "",
+   "landscape": "wide river valley fog distant mountains",
+   "camera": "pan_right",
+   "fx": [
+    "mist",
+    "footprints"
+   ],
+   "actors": [
+    {
+     "who": "creature",
+     "action": "walk",
+     "from_x": 0.2,
+     "from_y": 0.8,
+     "to_x": 0.7,
+     "to_y": 0.8,
+     "size": 0.3,
+     "facing": "right"
+    }
+   ],
+   "lines": []
+  },
+  {
+   "seconds": 6,
+   "caption": "",
+   "landscape": "riverside ink stone willow mist",
+   "camera": "pan_left",
+   "fx": [
+    "mist"
+   ],
+   "actors": [
+    {
+     "who": "traveler",
+     "action": "enter_walk",
+     "from_x": 0.05,
+     "from_y": 0.88,
+     "to_x": 0.4,
+     "to_y": 0.88,
+     "size": 0.42,
+     "facing": "right"
+    },
+    {
+     "who": "creature",
+     "action": "idle",
+     "from_x": 0.78,
+     "from_y": 0.72,
+     "to_x": 0.78,
+     "to_y": 0.72,
+     "size": 0.2,
+     "facing": "left"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "narrator",
+     "text": "Cuộc gặp sau đây là phần kênh sáng tác."
+    }
+   ]
+  },
+  {
+   "seconds": 7,
+   "caption": "",
+   "landscape": "river bank reeds mist water",
+   "camera": "static",
+   "fx": [
+    "mist"
+   ],
+   "actors": [
+    {
+     "who": "traveler",
+     "action": "idle",
+     "from_x": 0.3,
+     "from_y": 0.88,
+     "to_x": 0.3,
+     "to_y": 0.88,
+     "size": 0.5,
+     "facing": "right"
+    },
+    {
+     "who": "creature",
+     "action": "idle",
+     "from_x": 0.7,
+     "from_y": 0.88,
+     "to_x": 0.7,
+     "to_y": 0.88,
+     "size": 0.55,
+     "facing": "left"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "traveler",
+     "text": "Ngươi là Long Mã trong sách cổ sao?"
+    },
+    {
+     "speaker": "creature",
+     "text": "Sách cổ chép về ta, mỗi bản một khác."
+    }
+   ]
+  },
+  {
+   "seconds": 7,
+   "caption": "",
+   "landscape": "river bank mist water ripples",
+   "camera": "push_in",
+   "fx": [
+    "mist"
+   ],
+   "actors": [
+    {
+     "who": "traveler",
+     "action": "walk",
+     "from_x": 0.27,
+     "from_y": 0.88,
+     "to_x": 0.33,
+     "to_y": 0.88,
+     "size": 0.52,
+     "facing": "right"
+    },
+    {
+     "who": "creature",
+     "action": "look_back",
+     "from_x": 0.7,
+     "from_y": 0.88,
+     "to_x": 0.7,
+     "to_y": 0.88,
+     "size": 0.58,
+     "facing": "left"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "traveler",
+     "text": "Những dấu trên lưng ngươi là gì?"
+    },
+    {
+     "speaker": "creature",
+     "text": "Hãy nhìn. Đừng vội viết."
+    }
+   ]
+  },
+  {
+   "seconds": 6,
+   "caption": "",
+   "landscape": "river water splash mist glowing dots",
+   "camera": "static",
+   "fx": [
+    "mist"
+   ],
+   "actors": [
+    {
+     "who": "traveler",
+     "action": "idle",
+     "from_x": 0.3,
+     "from_y": 0.88,
+     "to_x": 0.3,
+     "to_y": 0.88,
+     "size": 0.5,
+     "facing": "right"
+    },
+    {
+     "who": "creature",
+     "action": "walk",
+     "from_x": 0.72,
+     "from_y": 0.86,
+     "to_x": 0.66,
+     "to_y": 0.86,
+     "size": 0.55,
+     "facing": "left"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "traveler",
+     "text": "Các dấu đang nối vào nhau thành đồ hình!"
+    }
+   ]
+  },
+  {
+   "seconds": 7,
+   "caption": "",
+   "landscape": "river bank dusk mist scroll",
+   "camera": "pull_out",
+   "fx": [
+    "mist",
+    "dusk"
+   ],
+   "actors": [
+    {
+     "who": "traveler",
+     "action": "idle",
+     "from_x": 0.3,
+     "from_y": 0.88,
+     "to_x": 0.3,
+     "to_y": 0.88,
+     "size": 0.48,
+     "facing": "right"
+    },
+    {
+     "who": "creature",
+     "action": "sit",
+     "from_x": 0.7,
+     "from_y": 0.88,
+     "to_x": 0.7,
+     "to_y": 0.88,
+     "size": 0.52,
+     "facing": "left"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "traveler",
+     "text": "Ta nên chép điều mắt thấy, hay điều người đời muốn tin?"
+    },
+    {
+     "speaker": "creature",
+     "text": "Điều đó, ngươi phải tự chọn."
+    }
+   ]
+  },
+  {
+   "seconds": 6,
+   "caption": "Đồ hình ấy nói gì?",
+   "landscape": "chinese ink river fog dusk",
+   "camera": "pull_out",
+   "fx": [
+    "mist",
+    "dusk",
+    "footprints"
+   ],
+   "actors": [
+    {
+     "who": "creature",
+     "action": "run_off",
+     "from_x": 0.6,
+     "from_y": 0.82,
+     "to_x": 1.2,
+     "to_y": 0.78,
+     "size": 0.4,
+     "facing": "right"
+    },
+    {
+     "who": "traveler",
+     "action": "look_back",
+     "from_x": 0.35,
+     "from_y": 0.88,
+     "to_x": 0.35,
+     "to_y": 0.88,
+     "size": 0.4,
+     "facing": "right"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "narrator",
+     "text": "Vậy đồ hình ấy thực sự nói gì?"
+    }
+   ]
+  }
+ ],
+ "creature_voice": "Thái Sơn"
+}

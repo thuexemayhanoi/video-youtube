@@ -1,0 +1,299 @@
+{
+ "end_title": "Phượng Hoàng, tiếng hót trước lúc đổi triều",
+ "end_line": "Phim dài sắp ra mắt",
+ "shots": [
+  {
+   "seconds": 6,
+   "caption": "Tiếng chim lạ trên mái cung",
+   "landscape": "ancient chinese palace roof dusk ink wash",
+   "camera": "rise",
+   "fx": [
+    "dusk",
+    "mist"
+   ],
+   "actors": [
+    {
+     "who": "creature",
+     "action": "fly",
+     "from_x": 1.1,
+     "from_y": 0.25,
+     "to_x": 0.5,
+     "to_y": 0.35,
+     "size": 0.35,
+     "facing": "left"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "narrator",
+     "text": "Giữa buổi lễ, dàn nhạc bỗng ngừng."
+    }
+   ]
+  },
+  {
+   "seconds": 8,
+   "caption": "",
+   "landscape": "palace courtyard ceremonial drum lanterns mist",
+   "camera": "pan_right",
+   "fx": [
+    "mist",
+    "dusk"
+   ],
+   "actors": [
+    {
+     "who": "creature",
+     "action": "appear",
+     "from_x": 0.7,
+     "from_y": 0.4,
+     "to_x": 0.7,
+     "to_y": 0.4,
+     "size": 0.3,
+     "facing": "left"
+    },
+    {
+     "who": "traveler",
+     "action": "enter_walk",
+     "from_x": -0.1,
+     "from_y": 0.9,
+     "to_x": 0.3,
+     "to_y": 0.9,
+     "size": 0.25,
+     "facing": "right"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "narrator",
+     "text": "Tương truyền phượng hoàng chỉ đến khi thiên hạ thái bình."
+    },
+    {
+     "speaker": "narrator",
+     "text": "Chuyện người giữ trống là sáng tác của kênh."
+    }
+   ]
+  },
+  {
+   "seconds": 7,
+   "caption": "",
+   "landscape": "palace hall large drum roof eaves",
+   "camera": "static",
+   "fx": [
+    "dusk"
+   ],
+   "actors": [
+    {
+     "who": "creature",
+     "action": "idle",
+     "from_x": 0.3,
+     "from_y": 0.62,
+     "to_x": 0.3,
+     "to_y": 0.62,
+     "size": 0.42,
+     "facing": "right"
+    },
+    {
+     "who": "traveler",
+     "action": "walk",
+     "from_x": 0.75,
+     "from_y": 0.9,
+     "to_x": 0.68,
+     "to_y": 0.9,
+     "size": 0.5,
+     "facing": "left"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "traveler",
+     "text": "Nhạc đã ngừng. Sao tay ta không dừng được?"
+    },
+    {
+     "speaker": "creature",
+     "text": "Vì ta chờ tiếng trống của ngươi."
+    }
+   ]
+  },
+  {
+   "seconds": 7,
+   "caption": "",
+   "landscape": "palace roof tiles golden light drum",
+   "camera": "push_in",
+   "fx": [
+    "mist"
+   ],
+   "actors": [
+    {
+     "who": "creature",
+     "action": "look_back",
+     "from_x": 0.32,
+     "from_y": 0.62,
+     "to_x": 0.32,
+     "to_y": 0.62,
+     "size": 0.46,
+     "facing": "right"
+    },
+    {
+     "who": "traveler",
+     "action": "idle",
+     "from_x": 0.68,
+     "from_y": 0.9,
+     "to_x": 0.68,
+     "to_y": 0.9,
+     "size": 0.52,
+     "facing": "left"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "traveler",
+     "text": "Ngươi đến báo thái bình sao?"
+    },
+    {
+     "speaker": "creature",
+     "text": "Ta báo điều không ai dám nghe."
+    }
+   ]
+  },
+  {
+   "seconds": 5,
+   "caption": "",
+   "landscape": "golden feathers palace roof tiles sunset clouds",
+   "camera": "pan_left",
+   "fx": [
+    "dusk",
+    "mist"
+   ],
+   "actors": [
+    {
+     "who": "creature",
+     "action": "fly",
+     "from_x": 0.9,
+     "from_y": 0.3,
+     "to_x": 0.1,
+     "to_y": 0.25,
+     "size": 0.45,
+     "facing": "left"
+    }
+   ],
+   "lines": []
+  },
+  {
+   "seconds": 7,
+   "caption": "",
+   "landscape": "palace gate courtyard lanterns distant smoke",
+   "camera": "pull_out",
+   "fx": [
+    "dusk"
+   ],
+   "actors": [
+    {
+     "who": "creature",
+     "action": "idle",
+     "from_x": 0.3,
+     "from_y": 0.6,
+     "to_x": 0.3,
+     "to_y": 0.6,
+     "size": 0.42,
+     "facing": "right"
+    },
+    {
+     "who": "traveler",
+     "action": "look_back",
+     "from_x": 0.7,
+     "from_y": 0.9,
+     "to_x": 0.7,
+     "to_y": 0.9,
+     "size": 0.5,
+     "facing": "left"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "traveler",
+     "text": "Ngoài cổng thành có tiếng ngựa..."
+    },
+    {
+     "speaker": "creature",
+     "text": "Một triều đại sắp khép. Hãy đánh trống tiễn nó."
+    }
+   ]
+  },
+  {
+   "seconds": 6,
+   "caption": "",
+   "landscape": "large ceremonial drum palace hall dusk",
+   "camera": "push_in",
+   "fx": [
+    "dusk",
+    "mist"
+   ],
+   "actors": [
+    {
+     "who": "creature",
+     "action": "idle",
+     "from_x": 0.3,
+     "from_y": 0.6,
+     "to_x": 0.3,
+     "to_y": 0.6,
+     "size": 0.4,
+     "facing": "right"
+    },
+    {
+     "who": "traveler",
+     "action": "walk",
+     "from_x": 0.72,
+     "from_y": 0.9,
+     "to_x": 0.62,
+     "to_y": 0.9,
+     "size": 0.55,
+     "facing": "left"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "traveler",
+     "text": "Được. Ta sẽ đánh, dù chẳng ai còn nghe."
+    }
+   ]
+  },
+  {
+   "seconds": 7,
+   "caption": "Điềm lành cho ai?",
+   "landscape": "empty palace courtyard lanterns moon clouds",
+   "camera": "pull_out",
+   "fx": [
+    "mist",
+    "dusk"
+   ],
+   "actors": [
+    {
+     "who": "creature",
+     "action": "fly",
+     "from_x": 0.4,
+     "from_y": 0.45,
+     "to_x": 0.8,
+     "to_y": 0.2,
+     "size": 0.3,
+     "facing": "right"
+    },
+    {
+     "who": "traveler",
+     "action": "idle",
+     "from_x": 0.45,
+     "from_y": 0.9,
+     "to_x": 0.45,
+     "to_y": 0.9,
+     "size": 0.22,
+     "facing": "right"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "narrator",
+     "text": "Phượng chỉ đến khi thái bình, sao lại hót lúc triều sắp đổi chủ?"
+    }
+   ]
+  }
+ ],
+ "creature_voice": "Đoan Trang"
+}

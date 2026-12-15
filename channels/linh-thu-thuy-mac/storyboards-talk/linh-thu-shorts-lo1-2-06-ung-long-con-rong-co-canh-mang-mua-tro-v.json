@@ -1,0 +1,306 @@
+{
+ "end_title": "Ứng Long, con rồng có cánh mang mưa trở về",
+ "end_line": "Phim dài sắp ra mắt",
+ "shots": [
+  {
+   "seconds": 5,
+   "caption": "Bóng cánh trên đồng hạn",
+   "landscape": "cracked dry earth drought field ink wash",
+   "camera": "pan_right",
+   "fx": [
+    "dusk"
+   ],
+   "actors": [
+    {
+     "who": "creature",
+     "action": "fly",
+     "from_x": -0.2,
+     "from_y": 0.25,
+     "to_x": 1.2,
+     "to_y": 0.3,
+     "size": 0.5,
+     "facing": "right"
+    },
+    {
+     "who": "traveler",
+     "action": "walk",
+     "from_x": 0.45,
+     "from_y": 0.9,
+     "to_x": 0.55,
+     "to_y": 0.9,
+     "size": 0.16,
+     "facing": "right"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "narrator",
+     "text": "Đất nứt cả mùa. Một bóng cánh lướt qua, không tiếng sấm."
+    }
+   ]
+  },
+  {
+   "seconds": 5,
+   "caption": "",
+   "landscape": "dry cracked field dusty road dead tree",
+   "camera": "push_in",
+   "fx": [
+    "footprints"
+   ],
+   "actors": [
+    {
+     "who": "traveler",
+     "action": "walk",
+     "from_x": 0.66,
+     "from_y": 0.86,
+     "to_x": 0.56,
+     "to_y": 0.86,
+     "size": 0.46,
+     "facing": "left"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "traveler",
+     "text": "Cái bóng gì vậy?"
+    }
+   ]
+  },
+  {
+   "seconds": 7,
+   "caption": "",
+   "landscape": "drought field mist distant mountains",
+   "camera": "static",
+   "fx": [
+    "mist"
+   ],
+   "actors": [
+    {
+     "who": "creature",
+     "action": "appear",
+     "from_x": 0.32,
+     "from_y": 0.7,
+     "to_x": 0.32,
+     "to_y": 0.7,
+     "size": 0.52,
+     "facing": "right"
+    },
+    {
+     "who": "traveler",
+     "action": "idle",
+     "from_x": 0.68,
+     "from_y": 0.86,
+     "to_x": 0.68,
+     "to_y": 0.86,
+     "size": 0.46,
+     "facing": "left"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "creature",
+     "text": "Ngươi mang tin gì qua đồng hạn?"
+    },
+    {
+     "speaker": "traveler",
+     "text": "Tin mưa sẽ về. Ngài là Ứng Long?"
+    }
+   ]
+  },
+  {
+   "seconds": 6,
+   "caption": "",
+   "landscape": "dry field dark storm clouds no rain",
+   "camera": "push_in",
+   "fx": [
+    "mist"
+   ],
+   "actors": [
+    {
+     "who": "creature",
+     "action": "idle",
+     "from_x": 0.32,
+     "from_y": 0.7,
+     "to_x": 0.32,
+     "to_y": 0.7,
+     "size": 0.55,
+     "facing": "right"
+    },
+    {
+     "who": "traveler",
+     "action": "idle",
+     "from_x": 0.68,
+     "from_y": 0.86,
+     "to_x": 0.68,
+     "to_y": 0.86,
+     "size": 0.46,
+     "facing": "left"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "creature",
+     "text": "Ta từng giết Xi Vưu, Khoa Phụ. Rồi trời khép lại."
+    }
+   ]
+  },
+  {
+   "seconds": 7,
+   "caption": "",
+   "landscape": "ancient altar dragon effigy drought village",
+   "camera": "pull_out",
+   "fx": [
+    "dusk"
+   ],
+   "actors": [
+    {
+     "who": "creature",
+     "action": "look_back",
+     "from_x": 0.32,
+     "from_y": 0.7,
+     "to_x": 0.32,
+     "to_y": 0.7,
+     "size": 0.5,
+     "facing": "right"
+    },
+    {
+     "who": "traveler",
+     "action": "idle",
+     "from_x": 0.68,
+     "from_y": 0.86,
+     "to_x": 0.68,
+     "to_y": 0.86,
+     "size": 0.44,
+     "facing": "left"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "traveler",
+     "text": "Vì thế đất hạn. Làng tôi dựng hình ngài cầu mưa."
+    },
+    {
+     "speaker": "creature",
+     "text": "Hãy đứng xa ra."
+    }
+   ]
+  },
+  {
+   "seconds": 7,
+   "caption": "",
+   "landscape": "storm clouds parting rain ancient city wall",
+   "camera": "pan_left",
+   "fx": [
+    "mist"
+   ],
+   "actors": [
+    {
+     "who": "creature",
+     "action": "fly",
+     "from_x": 1.2,
+     "from_y": 0.22,
+     "to_x": -0.2,
+     "to_y": 0.2,
+     "size": 0.6,
+     "facing": "left"
+    },
+    {
+     "who": "traveler",
+     "action": "look_back",
+     "from_x": 0.5,
+     "from_y": 0.9,
+     "to_x": 0.5,
+     "to_y": 0.9,
+     "size": 0.2,
+     "facing": "left"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "narrator",
+     "text": "Sách cổ chép về Ứng Long. Người đưa tin là kênh sáng tác."
+    }
+   ]
+  },
+  {
+   "seconds": 6,
+   "caption": "",
+   "landscape": "rain falling ancient city wall wet field",
+   "camera": "static",
+   "fx": [
+    "mist"
+   ],
+   "actors": [
+    {
+     "who": "creature",
+     "action": "idle",
+     "from_x": 0.3,
+     "from_y": 0.62,
+     "to_x": 0.3,
+     "to_y": 0.62,
+     "size": 0.46,
+     "facing": "right"
+    },
+    {
+     "who": "traveler",
+     "action": "look_back",
+     "from_x": 0.68,
+     "from_y": 0.88,
+     "to_x": 0.68,
+     "to_y": 0.88,
+     "size": 0.45,
+     "facing": "left"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "traveler",
+     "text": "Mưa về chân thành rồi!"
+    },
+    {
+     "speaker": "creature",
+     "text": "Mưa về. Ta thì không."
+    }
+   ]
+  },
+  {
+   "seconds": 7,
+   "caption": "Mưa về, rồng có về?",
+   "landscape": "chinese ink wash storm clouds mountains rain",
+   "camera": "pull_out",
+   "fx": [
+    "mist",
+    "dusk"
+   ],
+   "actors": [
+    {
+     "who": "creature",
+     "action": "fly",
+     "from_x": 0.5,
+     "from_y": 0.5,
+     "to_x": 0.62,
+     "to_y": 0.2,
+     "size": 0.35,
+     "facing": "right"
+    },
+    {
+     "who": "traveler",
+     "action": "idle",
+     "from_x": 0.5,
+     "from_y": 0.9,
+     "to_x": 0.5,
+     "to_y": 0.9,
+     "size": 0.18,
+     "facing": "right"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "narrator",
+     "text": "Nếu Ứng Long chẳng thể về trời, cơn mưa ấy đổi bằng gì?"
+    }
+   ]
+  }
+ ],
+ "creature_voice": "Thái Sơn"
+}

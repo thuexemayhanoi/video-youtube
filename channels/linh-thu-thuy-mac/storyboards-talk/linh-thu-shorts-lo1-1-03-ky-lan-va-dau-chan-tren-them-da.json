@@ -1,0 +1,281 @@
+{
+ "end_title": "Kỳ Lân và dấu chân trên thềm đá",
+ "end_line": "Phim dài sắp ra mắt",
+ "shots": [
+  {
+   "seconds": 5,
+   "caption": "Dấu chân không của ngựa",
+   "landscape": "stone steps ancient courtyard dawn mist",
+   "camera": "push_in",
+   "fx": [
+    "mist",
+    "footprints"
+   ],
+   "actors": [
+    {
+     "who": "creature",
+     "action": "appear",
+     "from_x": 0.5,
+     "from_y": 0.8,
+     "to_x": 0.5,
+     "to_y": 0.8,
+     "size": 0.5,
+     "facing": "left"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "narrator",
+     "text": "Trước bình minh, dấu chân lạ hiện trên thềm nhà chép sử."
+    }
+   ]
+  },
+  {
+   "seconds": 6,
+   "caption": "",
+   "landscape": "ancient courtyard stone steps pine dawn",
+   "camera": "pan_right",
+   "fx": [
+    "footprints",
+    "mist"
+   ],
+   "actors": [
+    {
+     "who": "traveler",
+     "action": "enter_walk",
+     "from_x": -0.1,
+     "from_y": 0.85,
+     "to_x": 0.45,
+     "to_y": 0.85,
+     "size": 0.35,
+     "facing": "right"
+    },
+    {
+     "who": "creature",
+     "action": "walk",
+     "from_x": 0.7,
+     "from_y": 0.7,
+     "to_x": 0.85,
+     "to_y": 0.7,
+     "size": 0.22,
+     "facing": "right"
+    }
+   ],
+   "lines": []
+  },
+  {
+   "seconds": 7,
+   "caption": "",
+   "landscape": "courtyard stone steps pine dawn mist",
+   "camera": "static",
+   "fx": [
+    "mist"
+   ],
+   "actors": [
+    {
+     "who": "traveler",
+     "action": "look_back",
+     "from_x": 0.3,
+     "from_y": 0.88,
+     "to_x": 0.3,
+     "to_y": 0.88,
+     "size": 0.48,
+     "facing": "right"
+    },
+    {
+     "who": "creature",
+     "action": "idle",
+     "from_x": 0.7,
+     "from_y": 0.86,
+     "to_x": 0.7,
+     "to_y": 0.86,
+     "size": 0.52,
+     "facing": "left"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "traveler",
+     "text": "Không phải ngựa, chẳng phải hươu. Ngươi là ai?"
+    },
+    {
+     "speaker": "creature",
+     "text": "Ta không giẫm lên cỏ tươi."
+    }
+   ]
+  },
+  {
+   "seconds": 7,
+   "caption": "",
+   "landscape": "ancient temple gate grass field mist",
+   "camera": "pan_left",
+   "fx": [
+    "mist"
+   ],
+   "actors": [
+    {
+     "who": "creature",
+     "action": "walk",
+     "from_x": 0.85,
+     "from_y": 0.78,
+     "to_x": 0.35,
+     "to_y": 0.78,
+     "size": 0.3,
+     "facing": "left"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "narrator",
+     "text": "Tương truyền, Kinh Xuân Thu khép lại ở chuyện bắt được lân."
+    },
+    {
+     "speaker": "narrator",
+     "text": "Còn đêm gặp gỡ này là phần kênh dựng truyện."
+    }
+   ]
+  },
+  {
+   "seconds": 7,
+   "caption": "",
+   "landscape": "courtyard veranda candle bamboo scrolls ink",
+   "camera": "push_in",
+   "fx": [],
+   "actors": [
+    {
+     "who": "creature",
+     "action": "idle",
+     "from_x": 0.32,
+     "from_y": 0.87,
+     "to_x": 0.32,
+     "to_y": 0.87,
+     "size": 0.5,
+     "facing": "right"
+    },
+    {
+     "who": "traveler",
+     "action": "idle",
+     "from_x": 0.68,
+     "from_y": 0.88,
+     "to_x": 0.68,
+     "to_y": 0.88,
+     "size": 0.48,
+     "facing": "left"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "creature",
+     "text": "Ngươi sẽ ghi ta vào sử chăng?"
+    },
+    {
+     "speaker": "traveler",
+     "text": "Ghi điềm này... là phúc, hay là họa?"
+    }
+   ]
+  },
+  {
+   "seconds": 7,
+   "caption": "",
+   "landscape": "courtyard veranda candle ink brush scrolls",
+   "camera": "static",
+   "fx": [
+    "mist"
+   ],
+   "actors": [
+    {
+     "who": "traveler",
+     "action": "look_back",
+     "from_x": 0.32,
+     "from_y": 0.88,
+     "to_x": 0.32,
+     "to_y": 0.88,
+     "size": 0.5,
+     "facing": "right"
+    },
+    {
+     "who": "creature",
+     "action": "walk",
+     "from_x": 0.72,
+     "from_y": 0.86,
+     "to_x": 0.66,
+     "to_y": 0.86,
+     "size": 0.52,
+     "facing": "left"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "traveler",
+     "text": "Tay ta run, nhưng không dám buông bút."
+    },
+    {
+     "speaker": "creature",
+     "text": "Cỏ vẫn đứng. Hãy viết điều ngươi thấy."
+    }
+   ]
+  },
+  {
+   "seconds": 5,
+   "caption": "",
+   "landscape": "misty grass field dawn temple gate",
+   "camera": "pan_right",
+   "fx": [
+    "mist",
+    "footprints"
+   ],
+   "actors": [
+    {
+     "who": "creature",
+     "action": "leap",
+     "from_x": 0.4,
+     "from_y": 0.75,
+     "to_x": 1.2,
+     "to_y": 0.7,
+     "size": 0.3,
+     "facing": "right"
+    },
+    {
+     "who": "traveler",
+     "action": "look_back",
+     "from_x": 0.2,
+     "from_y": 0.9,
+     "to_x": 0.2,
+     "to_y": 0.9,
+     "size": 0.36,
+     "facing": "right"
+    }
+   ],
+   "lines": []
+  },
+  {
+   "seconds": 6,
+   "caption": "Điều gì đến sau điềm lành?",
+   "landscape": "misty grass field dawn ink painting",
+   "camera": "pull_out",
+   "fx": [
+    "mist",
+    "footprints"
+   ],
+   "actors": [
+    {
+     "who": "traveler",
+     "action": "idle",
+     "from_x": 0.5,
+     "from_y": 0.88,
+     "to_x": 0.5,
+     "to_y": 0.88,
+     "size": 0.4,
+     "facing": "right"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "narrator",
+     "text": "Ông sẽ viết gì, và điều gì đến sau dấu chân ấy?"
+    }
+   ]
+  }
+ ],
+ "creature_voice": "Thái Sơn"
+}

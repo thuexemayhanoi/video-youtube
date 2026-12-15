@@ -1,0 +1,282 @@
+{
+ "end_title": "Nhai Tí và hình rồng trên chuôi kiếm cổ",
+ "end_line": "Phim dài sắp ra mắt",
+ "shots": [
+  {
+   "seconds": 5,
+   "caption": "Rồng trên chuôi kiếm sống dậy",
+   "landscape": "dark storeroom lamp ancient sword hilt",
+   "camera": "push_in",
+   "fx": [
+    "mist"
+   ],
+   "actors": [
+    {
+     "who": "creature",
+     "action": "leap",
+     "from_x": 0.1,
+     "from_y": 0.8,
+     "to_x": 0.85,
+     "to_y": 0.75,
+     "size": 0.5,
+     "facing": "right"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "narrator",
+     "text": "Tương truyền Nhai Tí ưa chém giết, hình nó khắc trên chuôi kiếm."
+    }
+   ]
+  },
+  {
+   "seconds": 6,
+   "caption": "",
+   "landscape": "old storeroom lamp light sword rack",
+   "camera": "push_in",
+   "fx": [
+    "dusk"
+   ],
+   "actors": [
+    {
+     "who": "traveler",
+     "action": "walk",
+     "from_x": 0.4,
+     "from_y": 0.85,
+     "to_x": 0.55,
+     "to_y": 0.85,
+     "size": 0.5,
+     "facing": "right"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "traveler",
+     "text": "Lạ thật… mỗi lần thắp đèn, rồng lại quay hướng khác."
+    }
+   ]
+  },
+  {
+   "seconds": 6,
+   "caption": "",
+   "landscape": "sword blade gleam dark wall shadow",
+   "camera": "pan_right",
+   "fx": [
+    "mist"
+   ],
+   "actors": [
+    {
+     "who": "creature",
+     "action": "walk",
+     "from_x": 0.1,
+     "from_y": 0.7,
+     "to_x": 0.9,
+     "to_y": 0.7,
+     "size": 0.3,
+     "facing": "right"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "narrator",
+     "text": "Phần tiếp theo do kênh sáng tác: thanh kiếm sẽ thuộc về ai?"
+    }
+   ]
+  },
+  {
+   "seconds": 7,
+   "caption": "",
+   "landscape": "storeroom mist lamp carved sword",
+   "camera": "static",
+   "fx": [
+    "mist"
+   ],
+   "actors": [
+    {
+     "who": "creature",
+     "action": "appear",
+     "from_x": 0.3,
+     "from_y": 0.85,
+     "to_x": 0.3,
+     "to_y": 0.85,
+     "size": 0.52,
+     "facing": "right"
+    },
+    {
+     "who": "traveler",
+     "action": "idle",
+     "from_x": 0.7,
+     "from_y": 0.85,
+     "to_x": 0.7,
+     "to_y": 0.85,
+     "size": 0.5,
+     "facing": "left"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "creature",
+     "text": "Ngươi thắp đèn… là để tìm ta?"
+    },
+    {
+     "speaker": "traveler",
+     "text": "Ngươi là Nhai Tí trên chuôi kiếm?"
+    }
+   ]
+  },
+  {
+   "seconds": 7,
+   "caption": "",
+   "landscape": "storeroom lamp sword hilt dragon carving",
+   "camera": "push_in",
+   "fx": [
+    "dusk"
+   ],
+   "actors": [
+    {
+     "who": "creature",
+     "action": "walk",
+     "from_x": 0.28,
+     "from_y": 0.85,
+     "to_x": 0.35,
+     "to_y": 0.85,
+     "size": 0.54,
+     "facing": "right"
+    },
+    {
+     "who": "traveler",
+     "action": "look_back",
+     "from_x": 0.7,
+     "from_y": 0.85,
+     "to_x": 0.7,
+     "to_y": 0.85,
+     "size": 0.5,
+     "facing": "left"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "creature",
+     "text": "Nhiều kẻ đã đến, đòi thanh kiếm này."
+    },
+    {
+     "speaker": "traveler",
+     "text": "Ta không cần kiếm, chỉ trú đêm qua núi."
+    }
+   ]
+  },
+  {
+   "seconds": 7,
+   "caption": "",
+   "landscape": "storeroom candlelight sword blade glow",
+   "camera": "pull_out",
+   "fx": [
+    "mist"
+   ],
+   "actors": [
+    {
+     "who": "creature",
+     "action": "sit",
+     "from_x": 0.32,
+     "from_y": 0.85,
+     "to_x": 0.32,
+     "to_y": 0.85,
+     "size": 0.55,
+     "facing": "right"
+    },
+    {
+     "who": "traveler",
+     "action": "idle",
+     "from_x": 0.68,
+     "from_y": 0.85,
+     "to_x": 0.68,
+     "to_y": 0.85,
+     "size": 0.5,
+     "facing": "left"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "creature",
+     "text": "Vì thế… ta mới quay về phía ngươi."
+    },
+    {
+     "speaker": "traveler",
+     "text": "Nhưng ta chưa từng cầm kiếm bao giờ!"
+    }
+   ]
+  },
+  {
+   "seconds": 5,
+   "caption": "",
+   "landscape": "storeroom door snow mountain night",
+   "camera": "rise",
+   "fx": [
+    "snowfall",
+    "footprints"
+   ],
+   "actors": [
+    {
+     "who": "creature",
+     "action": "run_off",
+     "from_x": 0.45,
+     "from_y": 0.8,
+     "to_x": 1.2,
+     "to_y": 0.75,
+     "size": 0.4,
+     "facing": "right"
+    },
+    {
+     "who": "traveler",
+     "action": "look_back",
+     "from_x": 0.3,
+     "from_y": 0.88,
+     "to_x": 0.3,
+     "to_y": 0.88,
+     "size": 0.4,
+     "facing": "right"
+    }
+   ],
+   "lines": []
+  },
+  {
+   "seconds": 7,
+   "caption": "Nó đang nhìn về phía ai?",
+   "landscape": "chinese ink wash misty peaks moon",
+   "camera": "pull_out",
+   "fx": [
+    "mist",
+    "snowfall"
+   ],
+   "actors": [
+    {
+     "who": "creature",
+     "action": "look_back",
+     "from_x": 0.65,
+     "from_y": 0.62,
+     "to_x": 0.65,
+     "to_y": 0.62,
+     "size": 0.22,
+     "facing": "left"
+    },
+    {
+     "who": "traveler",
+     "action": "idle",
+     "from_x": 0.3,
+     "from_y": 0.9,
+     "to_x": 0.3,
+     "to_y": 0.9,
+     "size": 0.25,
+     "facing": "right"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "narrator",
+     "text": "Hình rồng đổi hướng để tìm ai? Người nó chọn, có nên cầm kiếm?"
+    }
+   ]
+  }
+ ],
+ "creature_voice": "Quốc Tuấn"
+}

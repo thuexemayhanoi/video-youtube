@@ -149,7 +149,7 @@ def paint(query: str, size: tuple[int, int], seed: int = 0) -> Image.Image:
             d.line([(bx - s, by - s * 0.4), (bx, by), (bx + s, by - s * 0.5)], fill=(25, 24, 23, 220), width=4)
 
     # thác nước: dải trắng dọc
-    if _has(q, "waterfall", "fall", "cascade", "dragon gate"):
+    if _has(q, "waterfall", "cascade", "dragon gate"):
         fx = W * rng.uniform(0.35, 0.65)
         d.rectangle([fx - W * 0.03, H * 0.25, fx + W * 0.03, H * 0.75], fill=(245, 240, 228, 210))
 
