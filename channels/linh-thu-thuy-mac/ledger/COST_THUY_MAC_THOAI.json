@@ -1,0 +1,35 @@
+{
+ "model": "claude-opus-5-5",
+ "price_per_mtok": {
+  "input": 4,
+  "output": 20
+ },
+ "by_step": {
+  "rig": {
+   "calls": 31,
+   "input_tokens": 346732,
+   "output_tokens": 453521,
+   "usd": 10.46
+  },
+  "storyboard": {
+   "calls": 30,
+   "input_tokens": 105211,
+   "output_tokens": 125431,
+   "usd": 2.93
+  },
+  "seo": {
+   "calls": 3,
+   "input_tokens": 26328,
+   "output_tokens": 30867,
+   "usd": 0.72
+  }
+ },
+ "total": {
+  "calls": 64,
+  "input_tokens": 478271,
+  "output_tokens": 609819,
+  "usd": 14.11
+ },
+ "estimated_part_usd": 0.68,
+ "note": "Token lấy từ response.usage; 7 storyboard bị ngắt giữa chừng không lưu usage nên ước tính. Giọng VieNeu, nhạc, dựng hình và GitHub Actions: 0 USD API."
+}
