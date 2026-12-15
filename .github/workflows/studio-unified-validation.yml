@@ -1,0 +1,65 @@
+name: Studio unified validation
+on:
+  push:
+    branches: [studio-unified-v1]
+    paths:
+      - '.github/workflows/studio-unified-validation.yml'
+      - 'cine3d/**'
+      - 'studio/**'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: studio-unified-validation
+  cancel-in-progress: false
+env:
+  LEMO_SHA: 439b98af08b04400f8fd8a8dd19cd773c0c96532
+  LEMO_ROOT: /home/runner/studio-unified/lemo
+  LEMO: /home/runner/studio-unified/lemo
+  PLAYWRIGHT_BROWSERS_PATH: /home/runner/studio-unified/pw
+jobs:
+  validate:
+    if: github.ref_name == 'studio-unified-v1'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 55
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            cine3d
+            studio/qa
+            studio/skills-ondemand
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with: {node-version: '22'}
+      - name: Setup isolated CPU toolchain
+        run: |
+          python3 -m venv "$RUNNER_TEMP/studio-python"
+          "$RUNNER_TEMP/studio-python/bin/pip" install numpy scipy soundfile pillow opencv-python-headless
+          export PATH="$RUNNER_TEMP/studio-python/bin:$PATH"
+          bash cine3d/tools/ci_v2.sh setup
+          ln -s "$LEMO_ROOT/node_modules" cine3d/node_modules
+      - name: Syntax and contract tests
+        run: |
+          export PATH="$RUNNER_TEMP/studio-python/bin:$PATH"
+          for f in cine3d/engine/*.js cine3d/unified/*.mjs cine3d/tools/render_v2.mjs cine3d/tools/plan_v2.mjs; do node --check "$f"; done
+          bash -n cine3d/unified/run-validation.sh
+          python3 -m py_compile cine3d/tools/face.py cine3d/tools/audio.py studio/skills-ondemand/3d-animator/scripts/lipsync.py studio/skills-ondemand/retention-oracle/scripts/retention.py studio/skills-ondemand/rhythm-architect/scripts/rhythm.py
+          node cine3d/unified/test-unified.mjs
+          python3 cine3d/unified/test_foley.py
+      - name: Render adult roster, legacy still, vertical pilot and QA
+        run: |
+          export PATH="$RUNNER_TEMP/studio-python/bin:$PATH"
+          bash cine3d/unified/run-validation.sh
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: studio-unified-pilot
+          path: |
+            cine3d/unified/roster-preview/
+            cine3d/unified/legacy-preview/
+            cine3d/unified/unified-court-test/build/*_final.mp4
+            cine3d/unified/unified-court-test/build/qa/
+            cine3d/unified/unified-court-test/build/stills/
+          if-no-files-found: warn
+          retention-days: 7
