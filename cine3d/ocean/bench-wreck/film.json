@@ -1,0 +1,106 @@
+{
+  "id": "bench-wreck",
+  "title": "Tàu đắm",
+  "set": "shipwreck_site",
+  "dur": 10,
+  "look": "photoreal",
+  "fps": 24,
+  "setOptions": {
+    "seed": 741,
+    "waterFX": "basic"
+  },
+  "cast": {
+    "shark": {
+      "kind": "shark",
+      "scale": 1.15,
+      "seed": 42
+    }
+  },
+  "blocking": {
+    "shark": {
+      "path": [
+        [
+          0,
+          4.2074,
+          2.9819,
+          1.7015
+        ],
+        [
+          2,
+          4.9884,
+          2.8272,
+          -0.6596
+        ],
+        [
+          4,
+          4.5354,
+          2.6473,
+          -3.1048
+        ],
+        [
+          6,
+          2.9604,
+          2.6091,
+          -5.0294
+        ],
+        [
+          8,
+          0.653,
+          2.7482,
+          -5.9572
+        ],
+        [
+          10,
+          -1.8159,
+          2.9354,
+          -5.6586
+        ]
+      ],
+      "ease": "linear",
+      "idle": "idle_swim",
+      "acts": [
+        [
+          0,
+          10,
+          "cruise"
+        ]
+      ]
+    }
+  },
+  "shots": [
+    {
+      "t0": 0,
+      "t1": 10,
+      "oceanCamera": "follow_predator",
+      "who": "shark",
+      "focus": "shark",
+      "off": [
+        6,
+        2,
+        -6
+      ],
+      "fov": 56
+    }
+  ],
+  "lines": [],
+  "sfx": [
+    {
+      "t": 0,
+      "name": "underwater_rumble",
+      "dur": 10,
+      "gain": 0.65
+    },
+    {
+      "t": 0,
+      "name": "suspense_drone",
+      "dur": 10,
+      "gain": 0.25
+    }
+  ],
+  "music": {
+    "cue": "photoreal",
+    "gain": -45,
+    "duck": 8
+  },
+  "titles": []
+}
