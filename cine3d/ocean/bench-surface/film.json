@@ -1,0 +1,43 @@
+{
+  "id": "bench-surface",
+  "title": "Ocean storm study",
+  "look": "photoreal",
+  "set": "surface_weather",
+  "fps": 24,
+  "dur": 10,
+  "setOptions": {
+    "seed": 741,
+    "waterFX": "basic",
+    "seaState": "storm",
+    "surfaceY": 7
+  },
+  "cast": {},
+  "blocking": {},
+  "shots": [
+    {
+      "t0": 0,
+      "t1": 10,
+      "oceanCamera": "surface_skimming"
+    }
+  ],
+  "lines": [],
+  "sfx": [
+    {
+      "t": 0,
+      "name": "waves",
+      "dur": 10,
+      "gain": 0.6
+    },
+    {
+      "t": 0,
+      "name": "wind",
+      "dur": 10,
+      "gain": 0.38
+    }
+  ],
+  "music": {
+    "cue": "photoreal",
+    "gain": -40
+  },
+  "titles": []
+}

@@ -1,6 +1,7 @@
 // Lightweight, deterministic ocean environments for Cine3D V2. Original procedural geometry.
 import * as THREE from 'three';
 import { rng } from './util.js';
+import { oceanMaterial, surfaceLayer } from './ocean-optics.js';
 
 const CONFIG = {
   reef_shallows: ['#146d87', '#719b8e', 4, 34, 2.6, true],
@@ -10,6 +11,9 @@ const CONFIG = {
   abyss_plain: ['#071725', '#344253', 2, 25, .85, false],
   hydrothermal_vents: ['#0c2029', '#41484b', 2, 25, 1.25, false],
   shipwreck_site: ['#123b48', '#59645d', 3, 32, 1.65, false],
+  ocean_trench: ['#081824', '#35444c', 2, 29, .95, false],
+  sunken_city: ['#17414d', '#666e63', 3, 35, 1.7, false],
+  surface_weather: ['#536e84', '#36576b', 9, 75, 2.0, true],
 };
 const mat = (color, roughness=.82) => new THREE.MeshStandardMaterial({color, roughness});
 function mesh(g, geo, m, p, s) {
@@ -21,14 +25,18 @@ export function oceanSet(name, look, options={}) {
   const G=new THREE.Group(), r=rng(Number(options.seed??741)>>>0), props={};
   const mode=options.waterFX??'basic';
   if(!['off','basic','full'].includes(mode))throw new Error('invalid waterFX');
-  const movers=[], beams=[], drifting=[];
+  const movers=[], beams=[], drifting=[], optics=[];
+  let surface=null;
+  const improved=options.oceanV2!==false;
   const rock=new THREE.IcosahedronGeometry(1,1);
   const floor=new THREE.PlaneGeometry(90,90,24,24);
   floor.rotateX(-Math.PI/2);
   const v=floor.attributes.position;
   for(let i=0;i<v.count;i++)v.setY(i,-.22+.19*Math.sin(v.getX(i)*.23)*Math.cos(v.getZ(i)*.29));
   floor.computeVertexNormals();
-  mesh(G,floor,mat(ground),[0,-.4,0]);
+  const floorMat=mat(ground);
+  if(improved&&mode!=='off')optics.push(oceanMaterial(floorMat,{caustic:shallow?(mode==='full'?.55:.28):.02,absorption:shallow?.018:.045,waterColor:bg}));
+  mesh(G,floor,floorMat,[0,-.4,0]);
   const stone=mat(name==='hydrothermal_vents'?'#41484b':'#46585e');
   if(name!=='open_ocean')for(let i=0;i<34;i++){
     const x=(r()-.5)*45,z=(r()-.5)*45;
@@ -95,6 +103,26 @@ export function oceanSet(name, look, options={}) {
       }
     }
   }
+  if(name==='ocean_trench'){
+    for(const side of [-1,1])for(let i=0;i<12;i++){
+      const z=-15+i*2.9,h=3+r()*5;
+      mesh(G,rock,stone,[side*(6+r()*1.5),h*.4-1,z],[2.5,h,2.3+r()]);
+    }
+  }
+  if(name==='sunken_city'){
+    const masonry=mat('#777b70');
+    for(let j=0;j<5;j++){
+      const x=(j-2)*2.6;
+      mesh(G,new THREE.CylinderGeometry(.28,.42,3.1,12),masonry,[x,1.12,-6]);
+      mesh(G,new THREE.BoxGeometry(.9,.25,.9),masonry,[x,2.8,-6]);
+      mesh(G,new THREE.BoxGeometry(2.6,.25,1.2),masonry,[x,.05,-6]);
+    }
+    mesh(G,new THREE.BoxGeometry(12,.48,1.25),masonry,[0,3.13,-6]);
+    for(let j=0;j<8;j++){const b=mesh(G,new THREE.BoxGeometry(.7,.45,1.1),masonry,[(r()-.5)*14,.05,-3+r()*3]);b.rotation.y=r()*Math.PI;}
+  }
+  if(name==='surface_weather'||options.surface===true){
+    surface=surfaceLayer(G,{seaState:options.seaState??'azure',seed:options.seed??741,waterFX:mode,surfaceY:options.surfaceY??7});
+  }
   // Haze uses the engine's distance fog; low-cost rays and caustics are visual approximations, not fluid simulation.
   if(shallow && mode!=='off'){
     const rayMat=new THREE.MeshBasicMaterial({color:'#a5f5ef',transparent:true,opacity:.037,depthWrite:false,side:THREE.DoubleSide,blending:THREE.AdditiveBlending});
@@ -120,6 +148,8 @@ export function oceanSet(name, look, options={}) {
     G.add(dust);
   }
   const update=T=>{
+    for(const fn of optics)fn(T);
+    if(surface)surface.update(T);
     if(dust)dust.position.set(.55*Math.sin(T*.13),.25*Math.sin(T*.2),.45*Math.cos(T*.11));
     for(const {o,phase,caustic} of movers){
       if(caustic){o.scale.x=1.6+.18*Math.sin(T*.9+phase);o.scale.y=.7+.11*Math.cos(T*.7+phase);}
@@ -128,6 +158,6 @@ export function oceanSet(name, look, options={}) {
     for(const {o,x,phase} of beams)o.position.x=x+.45*Math.sin(T*.25+phase);
     for(const {o,y,phase} of drifting){o.position.y=y+.15*Math.sin(T*.6+phase);o.position.x=.14*Math.sin(T*.8+phase);}
   };
-  return {group:G,props,anchors:{},update,bg,fog:{color:bg,near,far},light:{sky:'#a6dbe7',ground:'#344d5b',fill:.7,sun:'#b7edfa',sunI,sunDir:[5,9,8],rim:'#61bce1',rimI:.7,shadowExtent:15}};
+  return {group:G,props,anchors:{},update,bg:surface?surface.sky:bg,fog:{color:bg,near,far},light:{sky:'#a6dbe7',ground:'#344d5b',fill:.7,sun:'#b7edfa',sunI,sunDir:[5,9,8],rim:'#61bce1',rimI:.7,shadowExtent:15}};
 }
 export const OCEAN_SETS=Object.fromEntries(Object.keys(CONFIG).map(name=>[name,(look,o)=>oceanSet(name,look,o)]));
