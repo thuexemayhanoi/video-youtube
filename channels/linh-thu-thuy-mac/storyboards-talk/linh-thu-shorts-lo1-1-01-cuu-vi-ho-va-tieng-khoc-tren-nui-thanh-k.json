@@ -1,0 +1,277 @@
+{
+ "end_title": "Cửu Vĩ Hồ và tiếng khóc trên núi Thanh Khâu",
+ "end_line": "Phim dài sắp ra mắt",
+ "shots": [
+  {
+   "seconds": 5,
+   "caption": "Tiếng trẻ khóc giữa núi tuyết",
+   "landscape": "snow mountain pine night",
+   "camera": "pan_right",
+   "fx": [
+    "snowfall",
+    "footprints"
+   ],
+   "actors": [
+    {
+     "who": "creature",
+     "action": "leap",
+     "from_x": 0.15,
+     "from_y": 0.82,
+     "to_x": 0.8,
+     "to_y": 0.8,
+     "size": 0.35,
+     "facing": "right"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "narrator",
+     "text": "Sơn Hải Kinh chép: Thanh Khâu có thú chín đuôi, tiếng như trẻ khóc."
+    }
+   ]
+  },
+  {
+   "seconds": 6,
+   "caption": "",
+   "landscape": "misty mountain peaks path",
+   "camera": "pan_right",
+   "fx": [
+    "mist",
+    "snowfall"
+   ],
+   "actors": [
+    {
+     "who": "traveler",
+     "action": "enter_walk",
+     "from_x": -0.1,
+     "from_y": 0.85,
+     "to_x": 0.45,
+     "to_y": 0.82,
+     "size": 0.22,
+     "facing": "right"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "narrator",
+     "text": "Còn người đi núi này là truyện do kênh dựng lại."
+    }
+   ]
+  },
+  {
+   "seconds": 6,
+   "caption": "",
+   "landscape": "foggy mountain path pine",
+   "camera": "push_in",
+   "fx": [
+    "mist",
+    "footprints"
+   ],
+   "actors": [
+    {
+     "who": "traveler",
+     "action": "walk",
+     "from_x": 0.4,
+     "from_y": 0.88,
+     "to_x": 0.55,
+     "to_y": 0.88,
+     "size": 0.5,
+     "facing": "right"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "traveler",
+     "text": "Tiếng trẻ con? Giữa núi tuyết thế này sao?"
+    },
+    {
+     "speaker": "traveler",
+     "text": "Có ai không? Ta đến giúp đây!"
+    }
+   ]
+  },
+  {
+   "seconds": 6,
+   "caption": "",
+   "landscape": "rocky cliff snow mist",
+   "camera": "rise",
+   "fx": [
+    "mist",
+    "snowfall"
+   ],
+   "actors": [
+    {
+     "who": "creature",
+     "action": "tails_fan",
+     "from_x": 0.4,
+     "from_y": 0.75,
+     "to_x": 0.4,
+     "to_y": 0.75,
+     "size": 0.45,
+     "facing": "right"
+    },
+    {
+     "who": "traveler",
+     "action": "look_back",
+     "from_x": 0.8,
+     "from_y": 0.9,
+     "to_x": 0.8,
+     "to_y": 0.9,
+     "size": 0.3,
+     "facing": "left"
+    }
+   ],
+   "lines": []
+  },
+  {
+   "seconds": 7,
+   "caption": "",
+   "landscape": "cliff snow mist moon",
+   "camera": "static",
+   "fx": [
+    "mist"
+   ],
+   "actors": [
+    {
+     "who": "creature",
+     "action": "idle",
+     "from_x": 0.3,
+     "from_y": 0.85,
+     "to_x": 0.3,
+     "to_y": 0.85,
+     "size": 0.45,
+     "facing": "right"
+    },
+    {
+     "who": "traveler",
+     "action": "idle",
+     "from_x": 0.7,
+     "from_y": 0.88,
+     "to_x": 0.7,
+     "to_y": 0.88,
+     "size": 0.5,
+     "facing": "left"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "traveler",
+     "text": "Ngươi... là cáo chín đuôi trong sách cổ?"
+    },
+    {
+     "speaker": "creature",
+     "text": "Ngươi nghe tiếng khóc... nhưng đã nhìn kỹ chưa?"
+    }
+   ]
+  },
+  {
+   "seconds": 7,
+   "caption": "",
+   "landscape": "fresh snow ground cliff",
+   "camera": "push_in",
+   "fx": [
+    "footprints",
+    "snowfall"
+   ],
+   "actors": [
+    {
+     "who": "creature",
+     "action": "sit",
+     "from_x": 0.3,
+     "from_y": 0.85,
+     "to_x": 0.3,
+     "to_y": 0.85,
+     "size": 0.42,
+     "facing": "right"
+    },
+    {
+     "who": "traveler",
+     "action": "look_back",
+     "from_x": 0.68,
+     "from_y": 0.88,
+     "to_x": 0.68,
+     "to_y": 0.88,
+     "size": 0.52,
+     "facing": "left"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "traveler",
+     "text": "Dấu chân nhỏ này... không phải cáo, cũng không phải người."
+    },
+    {
+     "speaker": "creature",
+     "text": "Không phải ta khóc."
+    }
+   ]
+  },
+  {
+   "seconds": 6,
+   "caption": "",
+   "landscape": "snow mountain mist pine",
+   "camera": "static",
+   "fx": [
+    "mist",
+    "snowfall"
+   ],
+   "actors": [
+    {
+     "who": "creature",
+     "action": "run_off",
+     "from_x": 0.3,
+     "from_y": 0.85,
+     "to_x": -0.2,
+     "to_y": 0.8,
+     "size": 0.4,
+     "facing": "left"
+    },
+    {
+     "who": "traveler",
+     "action": "idle",
+     "from_x": 0.6,
+     "from_y": 0.88,
+     "to_x": 0.6,
+     "to_y": 0.88,
+     "size": 0.5,
+     "facing": "left"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "traveler",
+     "text": "Khoan đã! Vậy ai đang khóc?"
+    }
+   ]
+  },
+  {
+   "seconds": 6,
+   "caption": "",
+   "landscape": "moonlit snowy mountain pine",
+   "camera": "pull_out",
+   "fx": [
+    "dusk",
+    "snowfall",
+    "footprints"
+   ],
+   "actors": [
+    {
+     "who": "traveler",
+     "action": "walk",
+     "from_x": 0.45,
+     "from_y": 0.8,
+     "to_x": 0.6,
+     "to_y": 0.78,
+     "size": 0.18,
+     "facing": "right"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "narrator",
+     "text": "Ai thật sự đã khóc giữa núi Thanh Khâu?"
+    }
+   ]
+  }
+ ]
+}

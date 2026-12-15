@@ -44,6 +44,15 @@ PARTS = {
                 "(holding a long staff that reaches the ground).",
 }
 
+JAW = {
+    "traveler": " For speech, put the lower face (chin, lower lip and beard) in its own top-level group jaw, drawn "
+                "right after head, pivot at the cheek hinge just below the ear; closed at rest. The head keeps the "
+                "upper lip, nose, eyes and hat.",
+}
+JAW_DEFAULT = (" For speech, the lower jaw / lower beak is its own top-level group jaw, drawn right after head, "
+               "pivot at the jaw hinge (back of the mouth); closed at rest, so rotating it by +10..25 degrees opens "
+               "the mouth. The head keeps the upper jaw, eyes, ears, horns and mane.")
+
 RIG_SYSTEM = """You are a master of Chinese ink-wash painting (水墨画) and a cut-out animation rigger. You paint with SVG.
 Paint ONE character as an animation PUPPET: separate body parts that a program will rotate around their joints.
 
@@ -154,17 +163,19 @@ def _clean_rig(svg: str) -> str:
     return ET.tostring(root, encoding="unicode")
 
 
-def draw_rig(kind: str, brief: str, ref_svg: str = "", model: str | None = None, style: str = "puppet"
-             ) -> tuple[str, dict]:
+def draw_rig(kind: str, brief: str, ref_svg: str = "", model: str | None = None, style: str = "puppet",
+             talk: bool = False) -> tuple[str, dict]:
     import anthropic
     prepare_credentials()
     client = anthropic.Anthropic()
     model = model or os.environ.get("CLAUDE_MODEL") or DEFAULT_MODEL
     msg_txt = brief
     if ref_svg:
-        msg_txt += ("\n\nThis earlier ink painting shows the character's anatomy and distinctive features. Keep them, "
-                    "but carve it in the shadow-puppet style described above:\n" + ref_svg[:30000])
-    system = (PUPPET_SYSTEM if style == "puppet" else RIG_SYSTEM).format(parts=PARTS[kind])
+        how = "carve it in the shadow-puppet style" if style == "puppet" else "paint it as the ink-wash puppet"
+        msg_txt += ("\n\nThis earlier painting shows the character's anatomy and distinctive features. Keep them, "
+                    f"but {how} described above:\n" + ref_svg[:30000])
+    parts = PARTS[kind] + ((JAW.get(kind, JAW_DEFAULT)) if talk else "")
+    system = (PUPPET_SYSTEM if style == "puppet" else RIG_SYSTEM).format(parts=parts)
     with client.messages.stream(model=model, max_tokens=64000, system=system,
                                 output_config={"effort": "high"},
                                 messages=[{"role": "user", "content": msg_txt}]) as st:
@@ -207,8 +218,12 @@ class Rig:
     def svg(self, angles: dict, body_dy: float = 0.0, flip: bool = False) -> bytes:
         for pid, (g, x, y) in self.parts.items():
             a = angles.get(pid, 0.0)
-            dy = body_dy if pid != "body" else body_dy * 1.0
-            g.set("transform", f"translate(0 {dy:.2f}) rotate({a:.2f} {x:.1f} {y:.1f})")
+            tr = f"translate(0 {body_dy:.2f}) rotate({a:.2f} {x:.1f} {y:.1f})"
+            if pid == "jaw" and "head" in self.parts:  # hàm đi theo đầu, rồi mở quanh khớp hàm
+                _, hx, hy = self.parts["head"]
+                tr = (f"translate(0 {body_dy:.2f}) rotate({angles.get('head', 0.0):.2f} {hx:.1f} {hy:.1f}) "
+                      f"rotate({a:.2f} {x:.1f} {y:.1f})")
+            g.set("transform", tr)
         root = self.root
         if flip:
             wrap = ET.Element(f"{{{SVG_NS}}}svg", {"viewBox": "0 0 1000 1000"})
