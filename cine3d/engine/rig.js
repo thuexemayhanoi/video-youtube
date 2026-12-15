@@ -2,6 +2,7 @@
 // (colours, hair, outfit, accessories). Every film, look and shot reuses the same rigs, so a 10–15 min film never needs
 // per-shot drawings: poses, expressions and walk cycles are code. Pivots are Groups; meshes hang under them.
 import * as THREE from 'three';
+import { isMarineKind, makeMarine, poseMarine } from './marine-rigs.js';
 import { makeMat, segs, addOutline } from './looks.js';
 import { clamp, noise1, lerp } from './util.js';
 
@@ -258,13 +259,14 @@ export function makeBot(look, spec) {
   return root;
 }
 
-export function makeCharacter(look, spec) { return spec.kind === 'bot' ? makeBot(look, spec) : spec.kind === 'horse' ? makeHorse(look, spec) : makeKid(look, spec); }
+export function makeCharacter(look, spec) { return isMarineKind(spec.kind) ? makeMarine(look, spec) : spec.kind === 'bot' ? makeBot(look, spec) : spec.kind === 'horse' ? makeHorse(look, spec) : makeKid(look, spec); }
 
 // ---------------------------------------------------------------------------------------------------------------- pose
 // st = { t (shot-local s), T (film s), action, speed (m/s while moving), dist (m walked), u (0..1 progress of a one-shot action),
 //        expr {face params}, talk 0..1, look {yaw, pitch} (rad, relative to body), blink seed }
 export function pose(ch, st) {
   const { kind, J } = ch.userData; const T = st.T, a = st.action || 'idle';
+  if (isMarineKind(kind)) { poseMarine(ch, st); return; }
   if (kind === 'horse') { horsePose(J, a, st, T); return; }
   // reset
   for (const k of ['hips', 'spine', 'chest', 'neck', 'head', 'shL', 'shR', 'elL', 'elR', 'hipL', 'hipR', 'knL', 'knR', 'anL', 'anR', 'hover', 'ant'])
