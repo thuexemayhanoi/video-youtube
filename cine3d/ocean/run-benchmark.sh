@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 set -euo pipefail
 id=$1; profile=$2
-case "$id" in ocean-demo-001|ocean-demo-002|ocean-demo-003|bench-reef|bench-wreck|bench-abyss) ;; *) exit 2;; esac
+case "$id" in ocean-demo-001|ocean-demo-002|ocean-demo-003|bench-reef|bench-wreck|bench-abyss|bench-surface|bench-species) ;; *) exit 2;; esac
 case "$profile" in FAST|BALANCED) ;; *) exit 2;; esac
 cd cine3d
 film="ocean/$id/film.json"

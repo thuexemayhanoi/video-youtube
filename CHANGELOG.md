@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-15 — Ocean Documentary V2 (isolated branch)
+- Audited 8 pinned upstream references; original deterministic steering, water optics/weather and expanded procedural rig catalog, ROV.
+- Fixed ocean-specific concat input paths; added validation fixtures. Runtime and visual acceptance pending.
+- Details: `cine3d/docs/OCEAN_V2.md`.
+
+
 ## 2026-12-15 — Ocean Documentary V1 (isolated branch)
 
 - Added seven underwater sets, six articulated marine rigs, deterministic motion, camera presets and synthetic audio cues.

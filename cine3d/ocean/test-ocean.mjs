@@ -31,7 +31,7 @@ assert.equal(orbitPath({duration:10}).at(-1)[0],10);assert.throws(()=>school({co
 for(const k of Object.keys(OCEAN_CAMERAS))assert(expandOceanShot({oceanCamera:k,who:'fish'}).type);
 const legacy={type:'static',from:[1,2,3],aim:[0,0,0]};assert.equal(expandOceanShot(legacy),legacy);
 for(const k of ['meadow','island','rooftops','kitchen','desk','forest','bamboo'])assert.equal(typeof SETS[k],'function');
-for(const id of ['ocean-demo-001','ocean-demo-002','ocean-demo-003','bench-reef','bench-wreck','bench-abyss']){
+for(const id of ['ocean-demo-001','ocean-demo-002','ocean-demo-003','bench-reef','bench-wreck','bench-abyss','bench-surface','bench-species']){
   const f=JSON.parse(fs.readFileSync(new URL(id+'/film.json',import.meta.url)));
   assert(SETS[f.set]);assert.equal(f.shots[0].t0,0);assert.equal(f.shots.at(-1).t1,f.dur);
   f.shots.forEach((s,i)=>{if(i)assert.equal(f.shots[i-1].t1,s.t0);const q=expandOceanShot(s);if(q.type==='follow')assert(f.cast[q.who]);});
@@ -40,4 +40,4 @@ for(const id of ['ocean-demo-001','ocean-demo-002','ocean-demo-003','bench-reef'
     assert.equal(b.path[0][0],0);assert.equal(b.path.at(-1)[0],f.dur);
   }
 }
-console.log('PASS: 21 environment configurations, six marine rigs, deterministic pose, school, camera and six manifests; not visual QA.');
+console.log('PASS: all environment/FX configurations, all registered rigs, deterministic pose, school, camera and eight manifests; not visual QA.');

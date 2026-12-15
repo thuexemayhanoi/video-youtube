@@ -20,6 +20,12 @@
       "scale": 0.85,
       "seed": 31,
       "color": "#bc8b80"
+    },
+    "rov": {
+      "kind": "rov",
+      "scale": 0.7,
+      "seed": 19,
+      "color": "#c49a36"
     }
   },
   "blocking": {
@@ -240,6 +246,43 @@
           "tentacle_drift"
         ]
       ]
+    },
+    "rov": {
+      "path": [
+        [
+          0,
+          0,
+          3,
+          5
+        ],
+        [
+          10,
+          -2,
+          2.6,
+          3
+        ],
+        [
+          20,
+          -2,
+          2.5,
+          1
+        ],
+        [
+          30,
+          2,
+          2.8,
+          2
+        ]
+      ],
+      "ease": "smooth",
+      "idle": "glide",
+      "acts": [
+        [
+          0,
+          30,
+          "glide"
+        ]
+      ]
     }
   },
   "shots": [
@@ -310,6 +353,12 @@
       "name": "bubble_drift",
       "dur": 5,
       "gain": 0.24
+    },
+    {
+      "t": 4,
+      "name": "sonar_ping",
+      "dur": 1.8,
+      "gain": 0.22
     }
   ],
   "music": {

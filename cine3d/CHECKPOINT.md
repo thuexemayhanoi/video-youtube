@@ -42,3 +42,7 @@ Updated 2026-12-13 UTC (V2 rows at the end of the table; work on branch `v2-upgr
 ## Ocean V2 – source review / V1 regression (2026-12-15)
 - V1 run 49580426722: unit PASS; reef and wreck FAST/BALANCED rendered frames, then concat failed. Relative chunk paths were written into a concat list in a different directory. V2 passes absolute chunk directory and preserves timing/chunk metrics before assembly. Runtime fix still needs retest.
 - Reviewed 8 pinned upstream READMEs and license files, documented in docs/OCEAN_SOURCES.md; no vendor code or assets copied.
+
+## Ocean V2 — 2026-12-15
+- Implemented source audit, concat fix, flocking/avoidance, water optics/weather, three new sets, four animal rig types plus ROV, 32 illustrative presets, 9 camera presets total. See docs/OCEAN_V2.md.
+- V1 run 49580426722: unit PASS; 9/9 render jobs failed at concat. Three demos had 720/720 frames each; no finished QA. V2 validation pending; do not publish or merge.

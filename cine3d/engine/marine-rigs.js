@@ -5,7 +5,7 @@ import { rng, clamp } from './util.js';
 import {resolveMarine} from './marine-catalog.js';
 import {smoothMarineBody} from './marine-body.js';
 
-export const MARINE_KINDS=Object.freeze(['fish','shark','jellyfish','squid','whale','eel','ray','octopus','turtle','mosasaur']);
+export const MARINE_KINDS=Object.freeze(['fish','shark','jellyfish','squid','whale','eel','ray','octopus','turtle','mosasaur','rov']);
 export const isMarineKind=k=>MARINE_KINDS.includes(k);
 const TAU=Math.PI*2;
 const group=(p,x=0,y=0,z=0)=>{const g=new THREE.Group();g.position.set(x,y,z);p.add(g);return g;};
@@ -48,7 +48,7 @@ export function makeMarine(look,spec){
   const k=spec.kind, s=Number(spec.scale??1);
   if(!Number.isFinite(s)||s<=0||s>100)throw new Error('marine scale must be >0 and <=100');
   const seed=Number(spec.seed??1)>>>0,r=rng(seed);
-  const base={fish:'#6caaa7',shark:'#60788b',whale:'#506c80',eel:'#70845f',jellyfish:'#65c6e3',squid:'#a46873',ray:'#536c7b',octopus:'#ad7768',turtle:'#6c805c',mosasaur:'#5d7d77'}[k];
+  const base={fish:'#6caaa7',shark:'#60788b',whale:'#506c80',eel:'#70845f',jellyfish:'#65c6e3',squid:'#a46873',ray:'#536c7b',octopus:'#ad7768',turtle:'#6c805c',mosasaur:'#5d7d77',rov:'#e3b542'}[k];
   const color=spec.color??spec.colour??base, skin=material(color), pale=material('#c3d0cb');
   const root=new THREE.Group();root.scale.setScalar(s);
   const body=group(root),head=group(body),J={body,head,tail:[],fins:[],tentacles:[]};
@@ -80,6 +80,21 @@ export function makeMarine(look,spec){
       p.rotation.set(-Math.PI/2,0,a);
       J.tentacles.push(chain(p,skin,i<2?8:5,i<2?.22:.16,.062,'y').links);
     }
+  }else if(k==='rov'){
+    height=.9;
+    const metal=material('#343e46',{metalness:.5,roughness:.46}),lampMat=material('#ebf8ff',{emissive:'#c6ecff',emissiveIntensity:1.5});
+    obj(body,new THREE.BoxGeometry(.84,.45,1.05),skin,[0,.1,0]);
+    for(const x of [-.52,.52])for(const y of [-.17,.42])obj(body,new THREE.BoxGeometry(.055,.055,1.25),metal,[x,y,0]);
+    for(const x of [-.49,.49]){
+      obj(body,new THREE.CylinderGeometry(.16,.16,.4,16),metal,[x,.12,-.41]).rotation.x=Math.PI/2;
+      const motor=group(body,x,.12,-.63);obj(motor,new THREE.BoxGeometry(.23,.034,.04),skin);obj(motor,new THREE.BoxGeometry(.034,.23,.04),skin);(J.motors??=[]).push(motor);
+      ball(head,lampMat,[x*.72,.19,.57],[.08,.08,.055]);
+    }
+    ball(head,metal,[0,.13,.59],[.18,.16,.1]);
+    ball(head,material('#37596b',{roughness:.12,metalness:.28}),[0,.13,.67],[.11,.11,.045]);
+    const light=new THREE.SpotLight('#ccefff',16,14,Math.PI*.19,.7,2);
+    light.position.set(0,.18,.6);light.target.position.set(0,-.55,5);body.add(light,light.target);J.lamp=light;
+    obj(body,new THREE.BoxGeometry(.07,.34,.07),metal,[0,.57,-.28]);
   }else if(k==='ray'){
     height=.65;
     ball(head,skin,[0,.04,.28],[.42,.18,.65]);eyes(head,.12,.48,.27,.052);
@@ -160,6 +175,7 @@ export function poseMarine(ch,st){
   const pitch=a==='dive'?.25:a==='rise'?-.25:0;
   J.body.rotation.set(pitch+.045*Math.sin(phase*.6),turn,.045*Math.cos(phase));
   J.body.position.y=.045*Math.sin(phase*.66);
+  if(k==='rov'){J.body.rotation.set(.025*Math.sin(T*.8),0,.02*Math.sin(T*.65));J.motors.forEach((m,i)=>m.rotation.z=(i?1:-1)*T*16);}
   J.head.rotation.set(clamp(st.look?.pitch??0,-.22,.22),clamp(st.look?.yaw??0,-.3,.3),0);
   for(let i=0;i<J.tail.length;i++){
     const j=J.tail[i],wave=Math.sin(phase-i*.65)*amp*(.65+.4*i/Math.max(1,J.tail.length-1));
