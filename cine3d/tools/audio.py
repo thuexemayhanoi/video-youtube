@@ -9,6 +9,8 @@ LEMO env var points at the pinned Lemo-Opuscar checkout (default /root/lemo-opus
 """
 import sys, os, json, subprocess, re, zlib
 import numpy as np, soundfile as sf
+from ocean_audio import NAMES as OCEAN_CUES, cue as ocean_cue
+from scipy.signal import fftconvolve
 from scipy.signal import resample_poly
 
 LEMO = os.environ.get('LEMO', '/root/lemo-opuscar')
@@ -44,6 +46,7 @@ def bed(d, lo, hi, swell=0, v=1.):
     return X.norm(x * loop_env(d), v)
 
 def lib(name, d):
+    if name in OCEAN_CUES: return ocean_cue(name, d, SR)
     r = np.random.default_rng(zlib.crc32(name.encode()))
     if name in ('step', 'step_wood', 'none'): return X.step(.8) if name == 'step' else mixs(X.thump(.7, 140), X.click(.7, .35))
     if name == 'tap': return X.click(1.4, .6)
@@ -144,6 +147,7 @@ def cmd_vo(fp):
 
 def cmd_mix(fp):
     F, d, b = paths(fp); D = F['dur']; N = int(D * SR)
+    ocean = F.get('set') in ('reef_shallows', 'kelp_forest', 'open_ocean', 'twilight_zone', 'abyss_plain', 'hydrothermal_vents', 'shipwreck_site')
     ev = json.load(open(os.path.join(b, 'events.json')))['events']
     vo = json.load(open(os.path.join(b, 'vo.json'))) if os.path.exists(os.path.join(b, 'vo.json')) else []
     fx = np.zeros((N, 2), np.float32); amb = np.zeros((N, 2), np.float32); voice = np.zeros((N, 2), np.float32)
@@ -165,13 +169,13 @@ def cmd_mix(fp):
         m *= np.minimum(1, np.minimum(t / 1.5, (D - t) / 2.5)).clip(0, 1)[:, None]
         g = 10 ** (M.get('gain', -18) / 20); duck = np.ones(N, np.float32); dk = 10 ** (-M.get('duck', 8) / 20)
         for v in vo: s, e = int((v['start'] - .15) * SR), int((v['end'] + .25) * SR); duck[max(0, s):min(N, e)] = dk
-        k = int(.25 * SR); duck = np.convolve(duck, np.ones(k) / k, 'same').astype(np.float32)
+        k = int(.25 * SR); duck = (fftconvolve(duck, np.ones(k) / k, 'same') if ocean else np.convolve(duck, np.ones(k) / k, 'same')).astype(np.float32)
         mus = m * g * duck[:, None]
     else: sys.stderr.write(f'warning: no music at {mp}\n')
     # ambience beds (events with dur >= 5 s) duck 6 dB under the voice as well
     ad = np.ones(N, np.float32)
     for v in vo: s_, e_ = int((v['start'] - .15) * SR), int((v['end'] + .25) * SR); ad[max(0, s_):min(N, e_)] = .5
-    k = int(.25 * SR); ad = np.convolve(ad, np.ones(k) / k, 'same').astype(np.float32); fx += amb * ad[:, None]
+    k = int(.25 * SR); ad = (fftconvolve(ad, np.ones(k) / k, 'same') if ocean else np.convolve(ad, np.ones(k) / k, 'same')).astype(np.float32); fx += amb * ad[:, None]
     mix = fx * 10 ** (-12 / 20) * 2.2 + voice * 10 ** (-6 / 20) * 2.2 + mus * 4
     mix = np.stack([X.limit(mix[:, 0], .95), X.limit(mix[:, 1], .95)], 1)
     raw = os.path.join(b, 'mix_raw.wav'); sf.write(raw, mix, SR, subtype='FLOAT')

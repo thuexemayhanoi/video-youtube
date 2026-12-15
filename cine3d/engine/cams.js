@@ -5,6 +5,7 @@
 //   follow : who 'juno', off [x,y,z] (in the character's frame or world with world:true), aimOff [x,y,z], lag (s)
 //   static : from, aim
 import * as THREE from 'three';
+import { expandOceanShot } from './ocean-cams.js';
 import { ease as E, lerp, noise1, clamp } from './util.js';
 
 const V = a => new THREE.Vector3(a[0], a[1], a[2]);
@@ -17,6 +18,7 @@ export function shotAt(shots, T) {
 
 // returns { pos: Vector3, aim: Vector3, fov, focusDist, roll }
 export function evalShot(shot, T, ctx) {
+  shot = expandOceanShot(shot);
   const d = Math.max(1e-3, shot.t1 - shot.t0), u = (E[shot.ease || 'inout'] || E.inout)((T - shot.t0) / d);
   let p, a;
   const type = shot.type || (shot.center ? 'orbit' : shot.who ? 'follow' : 'move');

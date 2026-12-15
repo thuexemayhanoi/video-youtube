@@ -106,7 +106,7 @@ export function oceanSet(name, look, options={}) {
     const causticMat=new THREE.MeshBasicMaterial({color:'#9af5da',transparent:true,opacity:.11,depthWrite:false,side:THREE.DoubleSide,blending:THREE.AdditiveBlending});
     const ring=new THREE.RingGeometry(.85,1,16);
     for(let i=0;i<(mode==='full'?36:16);i++){
-      const o=mesh(G,ring,causticMat,[(r()-.5)*25,.06,(r()-.5)*25],[1.6,.7,1]);o.rotation.x=-Math.PI/2;
+      const o=mesh(G,ring,causticMat,[(r()-.5)*25,-.39,(r()-.5)*25],[1.6,.7,1]);o.rotation.x=-Math.PI/2;
       movers.push({o,phase:r()*6.28,caustic:true});
     }
   }

@@ -74,7 +74,7 @@ export function makeMarine(look,spec){
     }
     for(let i=0;i<10;i++){
       const a=i*TAU/10,p=group(head,.21*Math.cos(a),.21*Math.sin(a),.58);
-      p.rotation.set(Math.PI/2,0,a);
+      p.rotation.set(-Math.PI/2,0,a);
       J.tentacles.push(chain(p,skin,i<2?8:5,i<2?.22:.16,.062,'y').links);
     }
   }else if(k==='eel'){
@@ -105,8 +105,8 @@ export function makeMarine(look,spec){
     const t=group(body,0,0,-L*.83),c=chain(t,skin,3,L*.32,rad*.62);J.tail=c.links;
     // Tail plane: fish and sharks swing laterally; cetacean flukes sweep vertically.
     const tail=fin(c.end,skin,[[0,0],[-.35,.48],[-.52,.14],[-.16,0],[-.52,-.13],[-.35,-.43]],.05);
-    tail.rotation.y=Math.PI/2;
-    if(whale)tail.rotation.x=Math.PI/2;
+    tail.rotation.y=-Math.PI/2;
+    if(whale){tail.geometry.dispose(); const fluke=new THREE.Shape();fluke.moveTo(0,0);fluke.lineTo(-.74,.16);fluke.lineTo(-.38,-.35);fluke.lineTo(0,-.18);fluke.lineTo(.38,-.35);fluke.lineTo(.74,.16);fluke.closePath();tail.geometry=new THREE.ExtrudeGeometry(fluke,{depth:.045,bevelEnabled:false});tail.rotation.set(Math.PI/2,0,0);}
   }
   root.userData={kind:k,J,S:{...spec,scale:s,seed},height:height*s,marine:true};
   return root;
