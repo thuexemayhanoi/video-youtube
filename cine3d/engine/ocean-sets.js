@@ -2,6 +2,7 @@
 import * as THREE from 'three';
 import { rng } from './util.js';
 import { oceanMaterial, surfaceLayer } from './ocean-optics.js';
+import {buildCinematicWreck,sedimentMaterial} from './ocean-wreck-v3.js';
 
 const CONFIG = {
   reef_shallows: ['#146d87', '#719b8e', 4, 34, 2.6, true],
@@ -26,15 +27,16 @@ export function oceanSet(name, look, options={}) {
   const mode=options.waterFX??'basic';
   if(!['off','basic','full'].includes(mode))throw new Error('invalid waterFX');
   const movers=[], beams=[], drifting=[], optics=[];
-  let surface=null;
+  let surface=null,cinematicWreck=null;
+  const cinema=name==='shipwreck_site'&&options.cinematicWreck===true;
   const improved=options.oceanV2!==false;
   const rock=new THREE.IcosahedronGeometry(1,1);
-  const floor=new THREE.PlaneGeometry(90,90,24,24);
+  const floor=new THREE.PlaneGeometry(90,90,cinema?90:24,cinema?90:24);
   floor.rotateX(-Math.PI/2);
   const v=floor.attributes.position;
-  for(let i=0;i<v.count;i++)v.setY(i,-.22+.19*Math.sin(v.getX(i)*.23)*Math.cos(v.getZ(i)*.29));
+  for(let i=0;i<v.count;i++)v.setY(i,-.22+.19*Math.sin(v.getX(i)*.23)*Math.cos(v.getZ(i)*.29)+(cinema?.024*Math.sin(v.getX(i)*1.9+v.getZ(i)*2.3):0));
   floor.computeVertexNormals();
-  const floorMat=mat(ground);
+  const floorMat=cinema?sedimentMaterial(options.seed??741):mat(ground);
   if(improved&&mode!=='off')optics.push(oceanMaterial(floorMat,{caustic:shallow?(mode==='full'?.55:.28):.02,absorption:shallow?.018:.045,waterColor:bg}));
   mesh(G,floor,floorMat,[0,-.4,0]);
   const stone=mat(name==='hydrothermal_vents'?'#41484b':'#46585e');
@@ -71,7 +73,8 @@ export function oceanSet(name, look, options={}) {
       movers.push({o:k,phase:r()*6.28});
     }
   }
-  if(name==='shipwreck_site'){
+  if(cinema)cinematicWreck=buildCinematicWreck(G,options.seed??741);
+  else if(name==='shipwreck_site'){
     const hull=new THREE.Group(); G.add(hull); hull.position.set(0,.4,-5); hull.rotation.z=.12;
     const rust=mat('#665747'), iron=mat('#394747');
     const bottom=mesh(hull,new THREE.CylinderGeometry(1.3,1.0,8,16,1,true,0,Math.PI),rust,[0,.1,0]);
@@ -150,6 +153,7 @@ export function oceanSet(name, look, options={}) {
   const update=T=>{
     for(const fn of optics)fn(T);
     if(surface)surface.update(T);
+    if(cinematicWreck)cinematicWreck.update(T);
     if(dust)dust.position.set(.55*Math.sin(T*.13),.25*Math.sin(T*.2),.45*Math.cos(T*.11));
     for(const {o,phase,caustic} of movers){
       if(caustic){o.scale.x=1.6+.18*Math.sin(T*.9+phase);o.scale.y=.7+.11*Math.cos(T*.7+phase);}
@@ -158,6 +162,6 @@ export function oceanSet(name, look, options={}) {
     for(const {o,x,phase} of beams)o.position.x=x+.45*Math.sin(T*.25+phase);
     for(const {o,y,phase} of drifting){o.position.y=y+.15*Math.sin(T*.6+phase);o.position.x=.14*Math.sin(T*.8+phase);}
   };
-  return {group:G,props,anchors:{},update,bg:surface?surface.sky:bg,fog:{color:bg,near,far},light:{sky:'#a6dbe7',ground:'#344d5b',fill:.7,sun:'#b7edfa',sunI,sunDir:[5,9,8],rim:'#61bce1',rimI:.7,shadowExtent:15}};
+  return {group:G,props,anchors:{},update,bg:surface?surface.sky:cinema?'#0d3345':bg,fog:cinema?{color:'#143f51',near:3,far:32}:{color:bg,near,far},light:cinema?{sky:'#7797b0',ground:'#273c42',fill:.42,sun:'#a2d5e9',sunI:1.9,sunDir:[-4,10,3],rim:'#87bed5',rimI:1.25,rimDir:[5,7,-8],shadowExtent:16}:{sky:'#a6dbe7',ground:'#344d5b',fill:.7,sun:'#b7edfa',sunI,sunDir:[5,9,8],rim:'#61bce1',rimI:.7,shadowExtent:15}};
 }
 export const OCEAN_SETS=Object.fromEntries(Object.keys(CONFIG).map(name=>[name,(look,o)=>oceanSet(name,look,o)]));
