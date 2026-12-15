@@ -17,18 +17,11 @@ enc() { openssl enc -aes-256-cbc -pbkdf2 -iter 200000 -salt -pass "file:$RUN_KEY
 dec() { openssl enc -d -aes-256-cbc -pbkdf2 -iter 200000 -pass "file:$RUN_KEY_FILE" "$@"; }
 
 case "$cmd" in
-setup)   # pinned Lemo-Opuscar (three r170, playwright-core, fonts, Poly Haven assets, SFX) + Chromium; restored from actions/cache
-  if [ ! -d "$LEMO_ROOT/node_modules/three" ]; then
-    git init -q "$LEMO_ROOT" && cd "$LEMO_ROOT"
-    git remote add origin https://github.com/lemomo-ai/lemo-opuscar.git
-    git sparse-checkout set --no-cone /core/assets/polyhaven/ /core/fonts/ /core/audio/ /package.json /package-lock.json
-    git fetch -q --depth 1 --filter=blob:none origin "$LEMO_SHA" && git checkout -q FETCH_HEAD
-    npm ci --no-audit --no-fund --silent && npx playwright-core install chromium
-  fi
-  pk=(); for x in ffmpeg jq; do command -v $x >/dev/null || pk+=($x); done
-  python3 -c "import numpy, scipy, soundfile" 2>/dev/null || pk+=(python3-numpy python3-scipy python3-soundfile)
-  [ ${#pk[@]} = 0 ] || { sudo apt-get -qq update && sudo apt-get -qq install -y "${pk[@]}" >/dev/null; }
-  nproc; free -g | head -2 ;;
+setup)
+  bash "$(dirname "${BASH_SOURCE[0]}")/setup-ci-media.sh" render ;;
+
+setup-media)
+  bash "$(dirname "${BASH_SOURCE[0]}")/setup-ci-media.sh" assemble ;;
 
 film)
   q=$1
