@@ -114,7 +114,7 @@ export function makeMarine(look,spec){
 export function poseMarine(ch,st){
   const {kind:k,J,S}=ch.userData,T=Number(st.T)||0,a=st.action||'idle_swim';
   const phase=T*TAU*(a==='attack_surge'?1.6:a==='glide'?.38:k==='whale'?.55:1.0)+(S.seed%997)*.061;
-  const amp=a==='attack_surge'?.36:a==='glide'?.09:a==='idle_swim'||a==='idle'?.15:.24;
+  const amp=a==='attack_surge'?.36:a==='coil'&&k==='eel'?.48:a==='sway'&&k==='eel'?.31:a==='glide'?.09:a==='idle_swim'||a==='idle'?.15:.24;
   const turn=a==='turn_left'?-.19:a==='turn_right'?.19:0;
   const pitch=a==='dive'?.25:a==='rise'?-.25:0;
   J.body.rotation.set(pitch+.045*Math.sin(phase*.6),turn,.045*Math.cos(phase));

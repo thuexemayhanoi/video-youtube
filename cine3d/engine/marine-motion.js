@@ -19,3 +19,12 @@ export function orbitPath({duration=30,radius=5,center=[0,2,0],turns=.75,phase=0
   const n=Math.max(6,Math.ceil(duration/2));
   return Array.from({length:n+1},(_,i)=>{const t=duration*i/n,a=phase+2*Math.PI*turns*i/n;return [t,center[0]+Math.sin(a)*radius,Math.max(.8,center[1]+vertical*Math.sin(2*a)),center[2]+Math.cos(a)*radius];});
 }
+
+// Author-time target/evade path utility; not real-time collision avoidance.
+export function directedPath({start=[0,2,0],target=[0,2,5],duration=10,distance=3,evade=false}={}){
+  if(!Number.isFinite(duration)||duration<=0||!Number.isFinite(distance)||distance<0)throw new Error('invalid directed path');
+  const delta=start.map((x,i)=>target[i]-x),n=Math.hypot(...delta),sign=evade?-1:1;
+  const travel=evade?distance:Math.min(distance,n);
+  const end=start.map((x,i)=>x+sign*travel*delta[i]/Math.max(n,1e-6));end[1]=Math.max(.8,end[1]);
+  return [[0,...start],[duration,...end]];
+}

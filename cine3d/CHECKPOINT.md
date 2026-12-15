@@ -33,3 +33,8 @@ Updated 2026-12-13 UTC (V2 rows at the end of the table; work on branch `v2-upgr
   option (TOON_RUN_KEY) is still awaiting the owner's decision. Until then: film renders run locally; Actions renders only the
   public benchmark scenes.
 - Toon Universe was not touched (separate folder, separate workflows, Toon worker keeps CPU priority).
+
+## Ocean Documentary V1 (2026-12-15)
+- Isolated branch: ocean-documentary-v1. Seven sets, six rigs, seven camera presets, eight synthetic audio cues, three 30-second demo manifests, three 10-second paired benchmark fixtures.
+- Status: code and fixtures committed; runtime render, visual review, CPU/RAM metrics and legacy regression HOLD until evidence is available. See docs/OCEAN_UPGRADE.md.
+- No merge, no production workflow or Toon Universe changes, no paid API.

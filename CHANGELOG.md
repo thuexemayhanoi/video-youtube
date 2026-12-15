@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-12-15 — Ocean Documentary V1 (isolated branch)
+
+- Added seven underwater sets, six articulated marine rigs, deterministic motion, camera presets and synthetic audio cues.
+- Added demo and benchmark manifests and a dedicated QA runner. Runtime/visual acceptance pending; no merge or publication.
+- Details: `cine3d/docs/OCEAN_UPGRADE.md`.
+
+
 ## 2026-12-13 (later) — FAST default, 8 render runners, one encode for long films (owner decisions)
 
 - `cine3d-v2.yml`: film render `max-parallel` 4 → 8; plan, render, then assemble + bench (≤ 4) never overlap, so a run

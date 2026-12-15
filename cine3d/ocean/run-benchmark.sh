@@ -19,6 +19,8 @@ python3 ../studio/qa/film_qa.py "$dir/$id"_final.mp4 --out "$dir/qa-$profile" --
 a=$?
 python3 ../studio/qa/visual_qa.py "$dir/$id"_final.mp4 --heads "$chunk/heads.jsonl" --events "$dir/events.json" --json "$dir/qa-$profile/visual.json"
 b=$?
+python3 ocean/ocean_qa.py "$dir/$id"_final.mp4 --manifest "$film" --out "$dir/qa-$profile/ocean_qa.json"
+c=$?
 set -e
-printf '{"film_qa_exit":%s,"visual_qa_exit":%s,"api_usd":0,"human_visual_review":"PENDING"}\n' "$a" "$b" > "$dir/qa-$profile/result.json"
-if [ "$a" -ne 0 ] || [ "$b" -ne 0 ]; then exit 1; fi
+printf '{"film_qa_exit":%s,"visual_qa_exit":%s,"ocean_qa_exit":%s,"api_usd":0,"human_visual_review":"PENDING"}\n' "$a" "$b" "$c" > "$dir/qa-$profile/result.json"
+if [ "$a" -ne 0 ] || [ "$b" -ne 0 ] || [ "$c" -ne 0 ]; then exit 1; fi
