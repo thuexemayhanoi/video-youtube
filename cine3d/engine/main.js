@@ -73,9 +73,10 @@ async function main() {
   const fx = { ...(F.fx || {}), _rig: rig, _scene: scene };
 
   // ---- cast: rigs + per-frame blocking table (position, heading, distance walked, speed)
+  const hero = Object.values(F.cast || {}).some(s=>s.asset) ? await import('./hero-assets.js') : null;
   const chars = {}, table = {}, N = Math.ceil(DUR * fps) + 2;
   for (const [id, spec] of Object.entries(F.cast || {})) {
-    const ch = makeCharacter(look, { id, ...spec }); chars[id] = ch; scene.add(ch);
+    const ch = spec.asset ? await hero.loadHeroAsset({id,...spec}) : makeCharacter(look, { id, ...spec }); chars[id] = ch; scene.add(ch);
     const B = (F.blocking || {})[id] || {}, path = B.path || [[0, 0, 0, 0]];
     const keyPath = path.map(p => [p[0], [p[1], p[2], p[3]]]);
     const P = t => keys(keyPath, t, ease[B.ease || 'smooth']);
@@ -128,7 +129,7 @@ async function main() {
       const eu = act ? clamp((T - act[0]) / .3) : 1;
       const lk = B.look ? keys(B.look.map(x => [x[0], [x[1], x[2]]]), T) : null;
       const talk = lines.some(l => l.who === id && T >= l.start && T < l.end) ? 1 : 0;
-      pose(ch, { T, t: T, action, dist: st.dist, u: act ? clamp((T - act[0]) / Math.max(.01, act[1] - act[0])) : 0, height: act && act[4] && act[4].height,
+      (ch.userData.heroAsset ? hero.poseHeroAsset : pose)(ch, { T, t: T, action, dist: st.dist, u: act ? clamp((T - act[0]) / Math.max(.01, act[1] - act[0])) : 0, height: act && act[4] && act[4].height,
         expr: exprMix(prevName, exName, eu), exprName: exName, talk, look: lk ? { yaw: lk[0] * D2R, pitch: lk[1] * D2R } : null, seed: id.length * 7 + id.charCodeAt(0) });
       if (ch.userData.J.lamp && B.lamp) ch.userData.J.lamp.intensity = keys(B.lamp, T);
     }
