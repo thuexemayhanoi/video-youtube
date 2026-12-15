@@ -17,3 +17,7 @@
 3. Owner decisions (CHỜ DUYỆT): Remotion licence; create private repo `film-studio-private` and grant the Claude GitHub App.
 4. V2: done — 8 render jobs, FAST default; 10-min film in 75 min (measured once; depends on the CPUs drawn). Proposed next:
    chunks pulled from a shared queue instead of fixed bins (fast runners idle after 27–38 min); music-gap fix for long films.
+
+## 2026-12-16 — Unified studio V1
+- Selective integration of Studio/Opus3D onto latest main in studio-unified-v1; measured facial curves, optional foley, 7 adult roles/court, retention/rhythm tools with source licenses.
+- Runtime validation queued separately. Synthetic curve test is not real speech QA. No production merge. See docs/UNIFIED_V1.md.

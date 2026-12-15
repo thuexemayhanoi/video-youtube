@@ -1,0 +1,212 @@
+{
+  "id": "unified-court-test",
+  "title": "Thu nghiem nhan vat co trang",
+  "dur": 12,
+  "fps": 24,
+  "look": "stylized",
+  "set": "historical_court",
+  "measuredMouth": true,
+  "cast": {
+    "quynh": {
+      "kind": "adult",
+      "role": "quynh",
+      "scale": 1
+    },
+    "coDiem": {
+      "kind": "adult",
+      "role": "coDiem",
+      "scale": 1
+    }
+  },
+  "blocking": {
+    "quynh": {
+      "path": [
+        [
+          0,
+          -0.53,
+          0,
+          1.45
+        ],
+        [
+          3,
+          -0.42,
+          0,
+          1.77
+        ],
+        [
+          12,
+          -0.42,
+          0,
+          1.77
+        ]
+      ],
+      "ease": "smooth",
+      "face": [
+        [
+          0,
+          0
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          12,
+          0
+        ]
+      ],
+      "acts": [
+        [
+          0,
+          3,
+          "walk"
+        ],
+        [
+          3,
+          7,
+          "offer",
+          "curious"
+        ],
+        [
+          7,
+          12,
+          "clasp",
+          "happy"
+        ]
+      ]
+    },
+    "coDiem": {
+      "path": [
+        [
+          0,
+          0.5,
+          0,
+          1.75
+        ],
+        [
+          12,
+          0.5,
+          0,
+          1.75
+        ]
+      ],
+      "ry": 0,
+      "acts": [
+        [
+          0,
+          3,
+          "idle"
+        ],
+        [
+          3,
+          7,
+          "clasp",
+          "neutral"
+        ],
+        [
+          7,
+          12,
+          "offer",
+          "curious"
+        ]
+      ]
+    }
+  },
+  "shots": [
+    {
+      "t0": 0,
+      "t1": 4,
+      "type": "move",
+      "from": [
+        0,
+        1.65,
+        4.1
+      ],
+      "to": [
+        0,
+        1.55,
+        3.65
+      ],
+      "aim": [
+        0,
+        1.05,
+        1.7
+      ],
+      "fov": 53
+    },
+    {
+      "t0": 4,
+      "t1": 8,
+      "type": "move",
+      "from": [
+        -0.4,
+        1.55,
+        3.1
+      ],
+      "to": [
+        -0.45,
+        1.51,
+        2.95
+      ],
+      "aim": [
+        -0.42,
+        1.38,
+        1.77
+      ],
+      "fov": 45,
+      "focus": "quynh"
+    },
+    {
+      "t0": 8,
+      "t1": 12,
+      "type": "move",
+      "from": [
+        0.52,
+        1.5,
+        3.1
+      ],
+      "to": [
+        0.5,
+        1.47,
+        2.95
+      ],
+      "aim": [
+        0.5,
+        1.32,
+        1.75
+      ],
+      "fov": 45,
+      "focus": "coDiem"
+    }
+  ],
+  "lines": [],
+  "sfx": [
+    {
+      "t": 0,
+      "name": "wind",
+      "dur": 12,
+      "gain": 0.5
+    },
+    {
+      "t": 3,
+      "name": "clink",
+      "dur": 1,
+      "gain": 0.27
+    },
+    {
+      "t": 7.6,
+      "name": "tap",
+      "dur": 1,
+      "gain": 0.2
+    }
+  ],
+  "titles": [
+    {
+      "t0": 0,
+      "t1": 2.5,
+      "text": "Cổ trang Việt",
+      "sub": "Thử nghiệm kỹ thuật • CGI",
+      "pos": "upper"
+    }
+  ]
+}

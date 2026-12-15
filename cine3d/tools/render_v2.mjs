@@ -37,13 +37,14 @@ const server = http.createServer((req, res) => {
   fs.readFile(f, (e, b) => { if (e) { res.writeHead(404); res.end(); return; } res.writeHead(200, { 'content-type': MIME[path.extname(f)] || 'application/octet-stream' }); res.end(b); });
 });
 await new Promise(r => server.listen(0, '127.0.0.1', r)); const port = server.address().port;
+let shaderError=null;
 const { chromium } = await import(pathToFileURL(path.join(LEMO, 'node_modules/playwright-core/index.mjs')).href);
 const gpuArgs = process.env.CINE3D_GPU ? ['--ignore-gpu-blocklist', '--enable-gpu-rasterization'] : ['--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist'];
 let browser = null;
 async function openPage() {
   if (!browser || !browser.isConnected()) browser = await chromium.launch({ args: [...gpuArgs, '--disable-dev-shm-usage', '--force-device-scale-factor=1'] });
   const page = await browser.newPage({ viewport: { width: W, height: H }, deviceScaleFactor: 1 });
-  page.on('console', m => { if (m.type() === 'error') console.error('[console]', m.text()); });
+  page.on('console', m=>{if(m.type()==='error'){const msg=m.text();console.error('[console]',msg);if(argv.includes('--strict-shaders')&&/Shader Error|VALIDATE_STATUS|COMPILE_STATUS|WebGLProgram.*error|shader.*compil.*error/i.test(msg))shaderError=msg;}});
   const q = new URLSearchParams({ film: filmRel, w: W, h: H, static: 1, profile: PROFILE, hold: HOLD ? 1 : 0 }); if (FPSO) q.set('fps', FPSO);
   await page.goto(`http://127.0.0.1:${port}/index.html?${q}`);
   await page.waitForFunction(() => window.READY || window.ERROR, null, { timeout: 240000 });
@@ -68,7 +69,7 @@ fs.writeFileSync(path.join(DIR, 'events.json'), JSON.stringify({ dur: meta.DUR, 
 
 // ---- stills
 if (opt('stills')) {
-  for (const t of opt('stills').split(',').map(Number)) { const f = path.join(DIR, `still_${PROFILE}_${String(t).padStart(6, '0')}.jpg`); fs.writeFileSync(f, (await frameAt(page, t, false)).jpg); console.log(f); }
+  for (const t of opt('stills').split(',').map(Number)) { const f = path.join(DIR, `still_${PROFILE}_${String(t).padStart(6, '0')}.jpg`); fs.writeFileSync(f, (await frameAt(page, t, false)).jpg); if(shaderError)throw Error('shader compilation failed: '+shaderError); console.log(f); }
   await done(0);
 }
 // ---- fingerprint: per-chunk key = static key (plan) + range + scene-state hash of every frame (no drawing; ~ms per frame)
@@ -127,6 +128,7 @@ async function renderPart([a, b]) {
     for (let f = a; f < b; f++) {
       if (ffErr) throw ffErr;
       const { jpg, heads } = await frameAt(page, f / fps, HEADS > 0 && f % HEADS === 0);
+      if(shaderError)throw Error('shader compilation failed: '+shaderError);
       if (heads) { const t = f / fps, sh = meta.shots.reduce((m, x) => (t >= x.t0 ? x : m), meta.shots[0] || {});   // subject of the shot
         headsLog.write(JSON.stringify({ f, t: +t.toFixed(3), heads, focus: typeof sh.focus === 'string' ? sh.focus : null }) + '\n'); }
       if (DUMP) fs.writeFileSync(path.join(DUMP, `f${String(f).padStart(7, '0')}.jpg`), jpg);   // debug: keep the exact frames sent to the encoder

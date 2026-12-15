@@ -1,0 +1,194 @@
+{
+  "id": "unified-roster",
+  "title": "Character roster smoke",
+  "dur": 2,
+  "fps": 24,
+  "look": "stylized",
+  "set": "meadow",
+  "cast": {
+    "quynh": {
+      "kind": "adult",
+      "role": "quynh",
+      "scale": 1
+    },
+    "chua": {
+      "kind": "adult",
+      "role": "chua",
+      "scale": 1
+    },
+    "vuaLe": {
+      "kind": "adult",
+      "role": "vuaLe",
+      "scale": 1
+    },
+    "quanVan": {
+      "kind": "adult",
+      "role": "quanVan",
+      "scale": 1
+    },
+    "coDiem": {
+      "kind": "adult",
+      "role": "coDiem",
+      "scale": 1
+    },
+    "linh": {
+      "kind": "adult",
+      "role": "linh",
+      "scale": 1
+    },
+    "dan": {
+      "kind": "adult",
+      "role": "dan",
+      "scale": 1
+    }
+  },
+  "blocking": {
+    "quynh": {
+      "path": [
+        [
+          0,
+          -3.4499999999999997,
+          0,
+          0
+        ],
+        [
+          2,
+          -3.4499999999999997,
+          0,
+          0
+        ]
+      ],
+      "idle": "idle",
+      "ry": 0
+    },
+    "chua": {
+      "path": [
+        [
+          0,
+          -2.3,
+          0,
+          0
+        ],
+        [
+          2,
+          -2.3,
+          0,
+          0
+        ]
+      ],
+      "idle": "idle",
+      "ry": 0
+    },
+    "vuaLe": {
+      "path": [
+        [
+          0,
+          -1.15,
+          0,
+          0
+        ],
+        [
+          2,
+          -1.15,
+          0,
+          0
+        ]
+      ],
+      "idle": "idle",
+      "ry": 0
+    },
+    "quanVan": {
+      "path": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          0,
+          0,
+          0
+        ]
+      ],
+      "idle": "idle",
+      "ry": 0
+    },
+    "coDiem": {
+      "path": [
+        [
+          0,
+          1.15,
+          0,
+          0
+        ],
+        [
+          2,
+          1.15,
+          0,
+          0
+        ]
+      ],
+      "idle": "idle",
+      "ry": 0
+    },
+    "linh": {
+      "path": [
+        [
+          0,
+          2.3,
+          0,
+          0
+        ],
+        [
+          2,
+          2.3,
+          0,
+          0
+        ]
+      ],
+      "idle": "idle",
+      "ry": 0
+    },
+    "dan": {
+      "path": [
+        [
+          0,
+          3.4499999999999997,
+          0,
+          0
+        ],
+        [
+          2,
+          3.4499999999999997,
+          0,
+          0
+        ]
+      ],
+      "idle": "idle",
+      "ry": 0
+    }
+  },
+  "shots": [
+    {
+      "t0": 0,
+      "t1": 2,
+      "type": "static",
+      "from": [
+        0,
+        2,
+        10.8
+      ],
+      "aim": [
+        0,
+        1,
+        0
+      ],
+      "fov": 48
+    }
+  ],
+  "lines": [],
+  "sfx": [],
+  "titles": []
+}
