@@ -9,6 +9,7 @@ import { makePost } from './post.js';
 import { profileOf } from './profiles.js';
 import { makePostX } from './postx.js';
 import { shotAt, evalShot, applyCam } from './cams.js';
+import {autoFrame} from './auto-frame.js';
 import { keys, clamp, noise1, ease } from './util.js';
 
 const Q = new URLSearchParams(location.search);
@@ -142,7 +143,7 @@ async function main() {
         if (a.g.parent !== j) j.add(a.g); a.g.position.set(...(a.off || [0, 0, 0])); a.g.rotation.set(...(a.rot || [0, 0, 0]).map(x => x * D2R)); a.g.scale.setScalar(a.scale ?? 1); }
       else if (a.g.parent !== a.home.parent) { a.home.parent.add(a.g); a.g.position.copy(a.home.pos); a.g.rotation.copy(a.home.rot); a.g.scale.copy(a.home.scale); }
     }
-    const shot = shotAt(F.shots, T), c = evalShot(shot, T, ctx); applyCam(camera, c);
+    const shot = shotAt(F.shots, T), c = autoFrame(evalShot(shot, T, ctx), shot, chars, camera.aspect); applyCam(camera, c);
     sp.focus = c.focusDist; if (shot.aper != null) sp.aper = shot.aper; else sp.aper = look.post.dof.aper;
     const k = F.grade || {};
     gu.fade.value = k.fade ? clamp(keys(k.fade, t)) : 0; gu.speed.value = k.speed ? clamp(keys(k.speed, t)) : (shot.speed || 0);
