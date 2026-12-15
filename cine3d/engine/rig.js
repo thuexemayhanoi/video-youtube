@@ -4,6 +4,7 @@
 import * as THREE from 'three';
 import { makeMat, segs, addOutline } from './looks.js';
 import { clamp, noise1, lerp } from './util.js';
+import {makeAdultCharacter,poseAdultCharacter} from './opus-adapter.js';
 
 function part(look, geo, mat, { shadow = true, outline = true } = {}) {
   const m = new THREE.Mesh(geo, mat); m.castShadow = shadow; m.receiveShadow = true;
@@ -258,13 +259,14 @@ export function makeBot(look, spec) {
   return root;
 }
 
-export function makeCharacter(look, spec) { return spec.kind === 'bot' ? makeBot(look, spec) : spec.kind === 'horse' ? makeHorse(look, spec) : makeKid(look, spec); }
+export function makeCharacter(look, spec) { if(spec.kind==='adult')return makeAdultCharacter(look,spec);return spec.kind === 'bot' ? makeBot(look, spec) : spec.kind === 'horse' ? makeHorse(look, spec) : makeKid(look, spec); }
 
 // ---------------------------------------------------------------------------------------------------------------- pose
 // st = { t (shot-local s), T (film s), action, speed (m/s while moving), dist (m walked), u (0..1 progress of a one-shot action),
 //        expr {face params}, talk 0..1, look {yaw, pitch} (rad, relative to body), blink seed }
 export function pose(ch, st) {
   const { kind, J } = ch.userData; const T = st.T, a = st.action || 'idle';
+  if(kind==='adult'){poseAdultCharacter(ch,st);return;}
   if (kind === 'horse') { horsePose(J, a, st, T); return; }
   // reset
   for (const k of ['hips', 'spine', 'chest', 'neck', 'head', 'shL', 'shR', 'elL', 'elR', 'hipL', 'hipR', 'knL', 'knR', 'anL', 'anR', 'hover', 'ant'])

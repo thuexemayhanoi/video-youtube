@@ -1,3 +1,4 @@
+import {makeCourtSet} from './opus-adapter.js';
 // Reusable procedural sets. Each set is built once per film from code (no image generation) and reused by every shot;
 // the look decides its materials. A set returns { group, light, fog, props, anchors, update(T) }.
 import * as THREE from 'three';
@@ -337,5 +338,5 @@ function bamboo(look, o) {
     light: { ...M0.light, sun: '#ffc080', sunI: 2.6, sunDir: [10, 5, -14], shadowExtent: 24 } };
 }
 
-export const SETS = { meadow, island, rooftops, kitchen, desk, forest, bamboo };
+export const SETS = { meadow, island, rooftops, kitchen, desk, forest, bamboo, historical_court:makeCourtSet };
 export async function buildSet(name, look, o = {}) { if (!SETS[name]) throw new Error('unknown set ' + name); return await SETS[name](look, o); }

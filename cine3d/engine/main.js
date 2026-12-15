@@ -97,7 +97,7 @@ async function main() {
   // ---- sound events: authored sfx + automatic footsteps from the blocking table
   const EV = (F.sfx || []).map(e => ({ ...e }));
   for (const [id, rows] of Object.entries(table)) {
-    if (chars[id].userData.kind !== 'kid') continue; let last = 0;
+    if (!['kid','adult'].includes(chars[id].userData.kind)) continue; let last = 0;
     for (let i = 1; i < rows.length; i++) { const r = rows[i]; if (r.sp < .3) { last = r.dist; continue; }
       const stride = r.sp > 2.2 ? 1.1 : .62; if (r.dist - last >= stride) { last = r.dist; EV.push({ t: i / fps, name: F.stepSound || 'step', who: id, gain: r.sp > 2.2 ? .5 : .3 }); } }
   }
