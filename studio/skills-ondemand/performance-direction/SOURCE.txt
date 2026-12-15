@@ -1,0 +1,1 @@
+source: https://github.com/MRCalderon3D/everything-ai-filmmaking @ b1901fb8e9ea79640bb47bdd00fb0eda35e14a31 (MIT; skills/performance-direction only — the scaffold's hooks/agents/providers are NOT installed)
