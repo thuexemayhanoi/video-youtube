@@ -42,6 +42,16 @@ def _has(q: str, *words) -> bool:
     return any(w in q for w in words)
 
 
+def _soft(img: Image.Image, polys: list, blur: float) -> Image.Image:
+    """Vẽ các mảng mực (pts, fill RGBA) lên lớp riêng, làm nhòe mép như mực loang rồi phủ lên tranh."""
+    layer = Image.new("RGBA", img.size, (0, 0, 0, 0))
+    ld = ImageDraw.Draw(layer)
+    for pts, fill in polys:
+        ld.polygon(pts, fill=fill)
+    layer = layer.filter(ImageFilter.GaussianBlur(blur))
+    return Image.alpha_composite(img.convert("RGBA"), layer).convert(img.mode)
+
+
 def paint(query: str, size: tuple[int, int], seed: int = 0) -> Image.Image:
     """Vẽ một bức thủy mặc cỡ `size` (lớn hơn khung để máy quay trôi)."""
     W, H = size
@@ -123,17 +133,34 @@ def paint(query: str, size: tuple[int, int], seed: int = 0) -> Image.Image:
                 a = rng.uniform(-math.pi, 0)
                 L = W * rng.uniform(0.02, 0.05)
                 d.line([(bx, by), (bx + math.cos(a) * L * 1.6, by + math.sin(a) * L * 0.6)], fill=(28, 26, 24, 170), width=2)
-    # đền / cổng / chùa: bóng mái cong trên sườn núi
+    # đền / cổng / chùa: chùa nhỏ ở xa, đứng trên mỏm đá (không lơ lửng), tông nhạt, cao hơn đầu nhân vật
     if _has(q, "temple", "gate", "pagoda", "palace", "shrine", "tower", "city", "village", "house", "court"):
-        cx, cy, s = W * rng.uniform(0.3, 0.7), H * rng.uniform(0.50, 0.62), W * rng.uniform(0.10, 0.16)
-        for lvl in range(int(rng.integers(1, 4))):
+        cx, cy, s = W * rng.uniform(0.40, 0.60), H * rng.uniform(0.36, 0.42), W * rng.uniform(0.09, 0.12)
+        ink, ink2 = (78, 72, 66, 190), (60, 55, 50, 205)
+        # mỏm núi đỡ chùa: sườn lởm chởm, loe dần xuống và tan vào dải sương
+        yb0, yb1 = cy + s * 0.02, H * 0.62
+        pts = [(cx - s * 0.75, yb0), (cx + s * 0.75, yb0)]
+        n = 9
+        for i in range(1, n + 1):
+            u = i / n
+            pts.append((cx + s * (0.75 + 2.2 * u) + W * rng.uniform(-0.012, 0.012), yb0 + (yb1 - yb0) * u))
+        for i in range(n, 0, -1):
+            u = i / n
+            pts.append((cx - s * (0.75 + 2.0 * u) + W * rng.uniform(-0.012, 0.012), yb0 + (yb1 - yb0) * u))
+        img = _soft(img, [(pts, (112, 105, 97, 135))], max(3, W / 260))
+        d = ImageDraw.Draw(img, "RGBA")
+        lv = int(rng.integers(1, 4))
+        for lvl in range(lv):
             yb = cy - lvl * s * 0.42
             wd = s * (1 - lvl * 0.2)
-            d.rectangle([cx - wd * 0.35, yb - s * 0.28, cx + wd * 0.35, yb], fill=(40, 36, 34, 230))
-            d.polygon([(cx - wd * 0.62, yb - s * 0.22), (cx + wd * 0.62, yb - s * 0.22), (cx + wd * 0.35, yb - s * 0.42),
-                       (cx - wd * 0.35, yb - s * 0.42)], fill=(28, 25, 24, 240))
+            for px in (cx - wd * 0.3, cx + wd * 0.3):  # cột
+                d.line([(px, yb), (px, yb - s * 0.26)], fill=ink, width=max(2, int(s * 0.04)))
+            d.rectangle([cx - wd * 0.24, yb - s * 0.24, cx + wd * 0.24, yb - s * 0.02], fill=(95, 88, 80, 150))
+            d.polygon([(cx - wd * 0.66, yb - s * 0.20), (cx - wd * 0.5, yb - s * 0.25), (cx + wd * 0.5, yb - s * 0.25),
+                       (cx + wd * 0.66, yb - s * 0.20), (cx + wd * 0.33, yb - s * 0.40), (cx - wd * 0.33, yb - s * 0.40)],
+                      fill=ink2)
         if _has(q, "lantern", "red", "temple", "gate"):
-            d.ellipse([cx - 9, cy - s * 0.2, cx + 9, cy - s * 0.2 + 22], fill=(*SEAL, 235))
+            d.ellipse([cx - 6, cy - s * 0.18, cx + 6, cy - s * 0.18 + 15], fill=(*SEAL, 220))
 
     # đèn lồng đỏ treo
     if _has(q, "lantern", "festival", "new year"):
@@ -148,10 +175,29 @@ def paint(query: str, size: tuple[int, int], seed: int = 0) -> Image.Image:
             bx, by, s = W * rng.uniform(0.15, 0.85), H * rng.uniform(0.12, 0.35), rng.uniform(10, 26)
             d.line([(bx - s, by - s * 0.4), (bx, by), (bx + s, by - s * 0.5)], fill=(25, 24, 23, 220), width=4)
 
-    # thác nước: dải trắng dọc
+    # thác nước: nhiều nét nước mảnh, đậm nhạt khác nhau, tan vào sương ở chân thác
     if _has(q, "waterfall", "cascade", "dragon gate"):
-        fx = W * rng.uniform(0.35, 0.65)
-        d.rectangle([fx - W * 0.03, H * 0.25, fx + W * 0.03, H * 0.75], fill=(245, 240, 228, 210))
+        fx = W * rng.uniform(0.38, 0.62)
+        top, bot = H * 0.24, H * 0.72
+        cliffs = []
+        for side in (-1, 1):  # vách đá hai bên thác: mép lởm chởm, nhạt dần xuống
+            pts = [(fx + side * W * 0.03, top)]
+            for i in range(1, 10):
+                pts.append((fx + side * W * (0.03 + rng.uniform(0.0, 0.012)), top + (bot - top) * i / 9))
+            for i in range(9, -1, -1):
+                pts.append((fx + side * W * (0.10 + 0.05 * i / 9 + rng.uniform(-0.015, 0.015)), top + (bot - top) * i / 9))
+            cliffs.append((pts, (80, 75, 69, 115)))
+        img = _soft(img, cliffs, max(3, W / 220))
+        d = ImageDraw.Draw(img, "RGBA")
+        for _ in range(26):
+            x0 = fx + W * rng.uniform(-0.03, 0.03)
+            y0 = top + H * rng.uniform(0, 0.05)
+            y1 = bot - H * rng.uniform(0, 0.08)
+            d.line([(x0, y0), (x0 + W * rng.uniform(-0.006, 0.006), y1)],
+                   fill=(250, 247, 240, int(rng.uniform(70, 170))), width=int(rng.uniform(2, 7)))
+        for k in range(6):  # bọt nước / sương chân thác
+            r = W * (0.05 + 0.025 * k)
+            d.ellipse([fx - r, bot - r * 0.35, fx + r, bot + r * 0.35], fill=(248, 245, 238, 40))
 
     img = img.filter(ImageFilter.GaussianBlur(1.1))
     # tuyết

@@ -340,7 +340,7 @@ def _master(raw: Path, tmp: Path, target: float = -14.0) -> Path:
     out, gain = tmp / "master.wav", target - _lufs(raw, raw=True)
     for _ in range(3):
         subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "f32le", "-ar", str(SR), "-ac", "1", "-i", str(raw),
-                        "-af", f"volume={gain:.2f}dB,alimiter=limit=0.84:attack=3:release=60:level=false",
+                        "-af", f"volume={gain:.2f}dB,alimiter=limit=0.79:attack=3:release=60:level=false",
                         "-ar", "48000", "-c:a", "pcm_s24le", str(out)], check=True)
         err = target - _lufs(out)
         if abs(err) < 0.4:
