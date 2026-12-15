@@ -20,3 +20,6 @@
 {"step": "storyboard", "id": "linh-thu-shorts-lo1-3-07-bach-ho-va-bon-vet-vuot-o-cong-tay", "model": "claude-opus-5-5", "input_tokens": 3538, "output_tokens": 4055, "t": 1797328998.7964084}
 {"step": "storyboard", "id": "linh-thu-shorts-lo1-3-10-phuong-hoang-tieng-hot-truoc-luc-doi-tri", "model": "claude-opus-5-5", "input_tokens": 3523, "output_tokens": 4228, "t": 1797328999.9903684}
 {"step": "storyboard", "id": "linh-thu-shorts-lo1-3-08-chu-tuoc-canh-chim-do-truoc-cua-nam", "model": "claude-opus-5-5", "input_tokens": 3492, "output_tokens": 4229, "t": 1797329000.489179}
+{"step": "seo", "n": 10, "model": "claude-opus-5-5", "input_tokens": 8562, "output_tokens": 9758, "t": 1797329544.0345087}
+{"step": "seo", "n": 10, "model": "claude-opus-5-5", "input_tokens": 8989, "output_tokens": 9832, "t": 1797329545.4074063}
+{"step": "seo", "n": 10, "model": "claude-opus-5-5", "input_tokens": 8777, "output_tokens": 11277, "t": 1797329553.9008646}

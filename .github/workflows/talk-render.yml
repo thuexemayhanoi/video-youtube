@@ -1,0 +1,57 @@
+name: Dựng short thủy mặc có thoại (VieNeu, song song)
+
+on:
+  workflow_dispatch:
+    inputs:
+      keys:
+        description: "Danh sách mã clip, cách nhau bởi dấu cách, nhóm cách nhau bởi dấu | (mỗi nhóm một máy)"
+        required: true
+
+permissions:
+  contents: read
+
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      groups: ${{ steps.p.outputs.groups }}
+    steps:
+      - id: p
+        run: |
+          python3 -c "import json,os;g=[x.strip() for x in os.environ['K'].split('|') if x.strip()];print('groups='+json.dumps(g))" >> "$GITHUB_OUTPUT"
+        env:
+          K: ${{ inputs.keys }}
+
+  render:
+    needs: plan
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      matrix:
+        group: ${{ fromJson(needs.plan.outputs.groups) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Cài ffmpeg, font, thư viện
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg fonts-dejavu-core fonts-noto-core fonts-noto-cjk libcairo2
+          pip install -q -r requirements.txt
+      - name: Cài VieNeu-TTS (offline, CPU, model khóa commit)
+        run: |
+          sh vendor/vieneu-tts/scripts/install.sh
+          echo "VIENEU_PY=$HOME/.vieneu-tts/venv/bin/python" >> "$GITHUB_ENV"
+          echo "VIENEU_SCRIPT=$GITHUB_WORKSPACE/vendor/vieneu-tts/scripts/vieneu_tts.py" >> "$GITHUB_ENV"
+      - name: Dựng
+        run: python3 scripts_render_talk.py ${{ matrix.group }}
+      - name: Tên artifact
+        id: n
+        run: echo "name=talk-$(echo '${{ matrix.group }}' | tr ' ' '_')" >> "$GITHUB_OUTPUT"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ${{ steps.n.outputs.name }}
+          path: output/linh-thu-thuy-mac-talk/
+          retention-days: 7

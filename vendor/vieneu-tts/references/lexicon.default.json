@@ -1,0 +1,100 @@
+{
+ "_doc": "Từ điển phát âm mặc định của skill vieneu-tts, áp dụng TRƯỚC bộ chuẩn hóa của VieNeu (sea-g2p). 'words': khớp nguyên từ; key có chữ IN HOA thì khớp đúng hoa/thường (để 'AI' không đè lên chữ 'ai' tiếng Việt), key viết thường thì không phân biệt. 'regex': chạy theo thứ tự sau 'words'. 'phoneme': đè âm vị IPA từng từ (phoneme_dict của VieNeu). File dự án truyền bằng --lexicon được gộp lên trên: trùng key thì dự án thắng, regex dự án chạy trước.",
+ "words": {
+  "TP.HCM": "Thành phố Hồ Chí Minh",
+  "TP. HCM": "Thành phố Hồ Chí Minh",
+  "TPHCM": "Thành phố Hồ Chí Minh",
+  "Tp.HCM": "Thành phố Hồ Chí Minh",
+  "HCM": "Hồ Chí Minh",
+  "SĐT": "số điện thoại",
+  "ĐT": "điện thoại",
+  "CCCD": "căn cước công dân",
+  "VNĐ": "đồng",
+  "VND": "đồng",
+  "USD": "đô la Mỹ",
+  "AI": "ây ai",
+  "SEO": "xê ô",
+  "AEO": "a e o",
+  "GEO": "gê e o",
+  "FFmpeg": "ép ép em péc",
+  "Remotion": "ri mô sần",
+  "Lemo-Opuscar": "lê mô ô pớt ca",
+  "VieNeu": "vi neo",
+  "VieNeu-TTS": "vi neo tê tê ét",
+  "TTS": "tê tê ét",
+  "YouTube": "diu túp",
+  "Youtube": "diu túp",
+  "TikTok": "tíc tốc",
+  "OK": "ô kê",
+  "ok": "ô kê",
+  "&": "và",
+  "vs": "so với",
+  "Wi-Fi": "oai phai",
+  "wifi": "oai phai",
+  "GPS": "gi pi ét",
+  "km/h": "ki lô mét trên giờ"
+ },
+ "regex": [
+  [
+   "(?<![\\w.])TP\\.\\s*(?=\\w)",
+   "thành phố "
+  ],
+  [
+   "(?<![\\w.])Tp\\.\\s*(?=\\w)",
+   "thành phố "
+  ],
+  [
+   "(?<![\\w.])Q\\.\\s*(?=[\\dA-ZĐÂĂÊÔƠƯ])",
+   "quận "
+  ],
+  [
+   "(?<![\\w.])P\\.\\s*(?=[\\dA-ZĐÂĂÊÔƠƯ])",
+   "phường "
+  ],
+  [
+   "(\\d)\\s*cc\\b",
+   "\\1 xê xê"
+  ],
+  [
+   "(?<![\\w.])H\\.\\s*(?=[A-ZĐÂĂÊÔƠƯ])",
+   "huyện "
+  ],
+  [
+   "(\\d)\\s*(?:-|–|—)\\s*(\\d+(?:[.,]\\d+)?)\\s*(?=(?:k|tr|triệu|nghìn|ngàn|đ|đồng|%|km|m|phút|giờ|ngày|tuần|tháng|năm|người|tuổi|xe|chiếc|lượt|lần)\\b)",
+   "\\1 đến \\2 "
+  ],
+  [
+   "(\\d+)[.,](\\d)\\s*(?:tr|triệu)\\b",
+   "\\1 triệu \\2"
+  ],
+  [
+   "(\\d+(?:[.,]\\d+)?)\\s*tr\\b",
+   "\\1 triệu"
+  ],
+  [
+   "(\\d+(?:[.,]\\d+)?)\\s*[kK]\\b(?!m)",
+   "\\1 nghìn"
+  ],
+  [
+   "(\\d+(?:[.,]\\d+)?)\\s*\\$",
+   "\\1 đô la"
+  ],
+  [
+   "\\$\\s*(\\d+(?:[.,]\\d+)?)",
+   "\\1 đô la"
+  ],
+  [
+   "(?<=[\\w\\d])\\s*/\\s*(ngày|tuần|tháng|năm|người|lượt|chiếc|xe|lần|giờ|km)\\b",
+   " một \\1"
+  ],
+  [
+   "\\b([a-z0-9-]+)\\.(com\\.vn|com|vn|net|org|io)\\b",
+   "\\1 chấm \\2"
+  ],
+  [
+   "\\.\\.\\.|…",
+   ", "
+  ]
+ ],
+ "phoneme": {}
+}

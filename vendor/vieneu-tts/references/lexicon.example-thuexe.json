@@ -1,0 +1,14 @@
+{
+ "_doc": "Ví dụ lexicon dự án cho các website của Tổng Thống. Dùng: --lexicon references/lexicon.example-thuexe.json",
+ "words": {
+  "thuexemaynguyentu": "thuê xe máy nguyễn tú",
+  "thuexemaynguyentu.com": "thuê xe máy nguyễn tú chấm com",
+  "rentbikehanoi": "ren bai Hà Nội",
+  "rentbikehanoi.com": "ren bai Hà Nội chấm com",
+  "ceovanta": "xi i ô van ta",
+  "ceovanta.com": "xi i ô van ta chấm com",
+  "VinFast": "vin phát"
+ },
+ "regex": [],
+ "phoneme": {}
+}
