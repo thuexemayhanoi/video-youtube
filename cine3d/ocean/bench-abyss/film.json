@@ -13,12 +13,14 @@
     "whale": {
       "kind": "whale",
       "scale": 1.4,
-      "seed": 4
+      "seed": 4,
+      "species": "blue_whale"
     },
     "jelly": {
       "kind": "jellyfish",
       "scale": 0.9,
-      "seed": 9
+      "seed": 9,
+      "species": "crystal_jelly"
     }
   },
   "blocking": {

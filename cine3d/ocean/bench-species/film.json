@@ -1,0 +1,170 @@
+{
+  "id": "bench-species",
+  "title": "Marine shape study",
+  "look": "photoreal",
+  "set": "reef_shallows",
+  "fps": 24,
+  "dur": 12,
+  "setOptions": {
+    "seed": 741,
+    "waterFX": "basic"
+  },
+  "cast": {
+    "ray": {
+      "kind": "ray",
+      "species": "manta_ray",
+      "scale": 1.15
+    },
+    "octopus": {
+      "kind": "octopus",
+      "species": "reef_octopus",
+      "scale": 1
+    },
+    "turtle": {
+      "kind": "turtle",
+      "species": "green_turtle",
+      "scale": 1.4
+    },
+    "angler": {
+      "kind": "fish",
+      "species": "anglerfish",
+      "scale": 1
+    }
+  },
+  "blocking": {
+    "ray": {
+      "path": [
+        [
+          0,
+          -4,
+          3,
+          1
+        ],
+        [
+          12,
+          4,
+          3,
+          0
+        ]
+      ],
+      "acts": [
+        [
+          0,
+          12,
+          "cruise"
+        ]
+      ]
+    },
+    "octopus": {
+      "path": [
+        [
+          0,
+          -1,
+          1.4,
+          -2
+        ],
+        [
+          12,
+          1,
+          1.8,
+          -1
+        ]
+      ],
+      "acts": [
+        [
+          0,
+          12,
+          "cruise"
+        ]
+      ]
+    },
+    "turtle": {
+      "path": [
+        [
+          0,
+          3,
+          2,
+          2
+        ],
+        [
+          12,
+          -2,
+          2,
+          1
+        ]
+      ],
+      "acts": [
+        [
+          0,
+          12,
+          "cruise"
+        ]
+      ]
+    },
+    "angler": {
+      "path": [
+        [
+          0,
+          0,
+          2,
+          2
+        ],
+        [
+          12,
+          2,
+          3,
+          -3
+        ]
+      ],
+      "acts": [
+        [
+          0,
+          12,
+          "cruise"
+        ]
+      ]
+    }
+  },
+  "shots": [
+    {
+      "t0": 0,
+      "t1": 6,
+      "oceanCamera": "wide_abyss_establish",
+      "center": [
+        0,
+        2,
+        0
+      ],
+      "r": 10,
+      "h": 2,
+      "fov": 53
+    },
+    {
+      "t0": 6,
+      "t1": 12,
+      "oceanCamera": "circling_monster",
+      "center": [
+        0,
+        2,
+        0
+      ],
+      "r": 9,
+      "h": 1.5,
+      "fov": 54
+    }
+  ],
+  "lines": [],
+  "sfx": [
+    {
+      "t": 0,
+      "name": "underwater_rumble",
+      "dur": 12,
+      "gain": 0.7
+    }
+  ],
+  "music": {
+    "cue": "photoreal",
+    "gain": -40
+  },
+  "titles": []
+}

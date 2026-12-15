@@ -2,8 +2,10 @@
 // Body points toward +Z, matching Cine3D's path heading. All deformation is in joint transforms.
 import * as THREE from 'three';
 import { rng, clamp } from './util.js';
+import {resolveMarine} from './marine-catalog.js';
+import {smoothMarineBody} from './marine-body.js';
 
-export const MARINE_KINDS=Object.freeze(['fish','shark','jellyfish','squid','whale','eel']);
+export const MARINE_KINDS=Object.freeze(['fish','shark','jellyfish','squid','whale','eel','ray','octopus','turtle','mosasaur']);
 export const isMarineKind=k=>MARINE_KINDS.includes(k);
 const TAU=Math.PI*2;
 const group=(p,x=0,y=0,z=0)=>{const g=new THREE.Group();g.position.set(x,y,z);p.add(g);return g;};
@@ -41,11 +43,12 @@ function eyes(head,y,z,x,r){
   }
 }
 export function makeMarine(look,spec){
+  spec=resolveMarine(spec);
   if(!isMarineKind(spec.kind))throw new Error('unknown marine kind');
   const k=spec.kind, s=Number(spec.scale??1);
   if(!Number.isFinite(s)||s<=0||s>100)throw new Error('marine scale must be >0 and <=100');
   const seed=Number(spec.seed??1)>>>0,r=rng(seed);
-  const base={fish:'#6caaa7',shark:'#60788b',whale:'#506c80',eel:'#70845f',jellyfish:'#65c6e3',squid:'#a46873'}[k];
+  const base={fish:'#6caaa7',shark:'#60788b',whale:'#506c80',eel:'#70845f',jellyfish:'#65c6e3',squid:'#a46873',ray:'#536c7b',octopus:'#ad7768',turtle:'#6c805c',mosasaur:'#5d7d77'}[k];
   const color=spec.color??spec.colour??base, skin=material(color), pale=material('#c3d0cb');
   const root=new THREE.Group();root.scale.setScalar(s);
   const body=group(root),head=group(body),J={body,head,tail:[],fins:[],tentacles:[]};
@@ -77,6 +80,37 @@ export function makeMarine(look,spec){
       p.rotation.set(-Math.PI/2,0,a);
       J.tentacles.push(chain(p,skin,i<2?8:5,i<2?.22:.16,.062,'y').links);
     }
+  }else if(k==='ray'){
+    height=.65;
+    ball(head,skin,[0,.04,.28],[.42,.18,.65]);eyes(head,.12,.48,.27,.052);
+    ball(body,skin,[0,0,-.08],[.52,.12,.8]);ball(body,pale,[0,-.095,-.08],[.39,.045,.66]);
+    for(const sign of [-1,1]){
+      const f=group(body,sign*.29,0,.05);
+      fin(f,skin,[[0,.52],[sign*.65,.35],[sign*1.55,-.14],[sign*.63,-.6],[0,-.66]],.055).rotation.x=-Math.PI/2;
+      J.fins.push(f);
+    }
+    J.tail=chain(group(body,0,0,-.63),skin,7,.24,.062,'z').links;
+  }else if(k==='octopus'){
+    height=.9;
+    ball(head,skin,[0,.44,-.18],[.42,.63,.46]);ball(head,skin,[0,.03,.19],[.36,.28,.32]);eyes(head,.14,.27,.29,.075);
+    if(spec.ears)for(const sign of [-1,1]){const f=group(head,sign*.32,.59,-.06);ball(f,skin,[sign*.18,0,0],[.25,.14,.12]);J.fins.push(f);}
+    for(let i=0;i<8;i++){const a=i*TAU/8,p=group(body,.23*Math.cos(a),-.08,.23*Math.sin(a));p.rotation.y=a;
+      const c=chain(p,skin,7,.19,.075,'y');J.tentacles.push(c.links);}
+  }else if(k==='turtle'){
+    height=.72;
+    const shell=material('#556b4a',{roughness:.76});
+    ball(body,shell,[0,.13,-.07],[.65,.35,.84]);ball(body,pale,[0,-.1,-.07],[.57,.14,.7]);
+    for(let i=0;i<7;i++){const a=i*TAU/7;ball(body,skin,[.33*Math.cos(a),.36,-.06+.47*Math.sin(a)],[.16,.047,.19]);}
+    ball(head,skin,[0,.025,.73],[.2,.19,.32]);eyes(head,.08,.83,.17,.044);
+    for(const sign of [-1,1])for(const z of [.38,-.6]){const f=group(body,sign*.46,-.02,z);ball(f,skin,[sign*.26,0,-.13],[.39,.08,z>0?.29:.19]);J.fins.push(f);}
+  }else if(k==='mosasaur'){
+    height=.9;
+    J.smooth=smoothMarineBody({length:1.5,radius:.39,kind:'shark',color,seed,shape:spec.shape});body.add(J.smooth);
+    ball(head,skin,[0,.03,1.12],[.24,.21,.68]);eyes(head,.11,1.12,.21,.06);
+    J.jaw=group(head,0,-.16,1);ball(J.jaw,pale,[0,-.035,.3],[.19,.07,.55]);
+    for(const sign of [-1,1])for(const z of [.56,-.65]){const f=group(body,sign*.29,-.12,z);ball(f,skin,[sign*.34,0,-.14],[.43,.07,.21]);J.fins.push(f);}
+    const c=chain(group(body,0,0,-1.15),skin,5,.27,.21,'z');J.tail=c.links;
+    fin(c.end,skin,[[0,0],[-.28,.35],[-.48,.05],[-.2,-.4]],.045).rotation.y=-Math.PI/2;
   }else if(k==='eel'){
     height=.45;
     ball(head,skin,[0,0,.17],[.18,.20,.35]);eyes(head,.06,.32,.15,.045);
@@ -85,10 +119,15 @@ export function makeMarine(look,spec){
   }else{
     const whale=k==='whale',shark=k==='shark',L=whale?1.8:shark?1.34:.7,rad=whale?.57:shark?.38:.27;
     height=rad*2+.55;
-    ball(body,skin,[0,0,-.15],[rad,rad*.9,L]);
-    ball(body,pale,[0,-rad*.45,-.04],[rad*.79,rad*.47,L*.85]);
-    ball(head,skin,[0,-.02,L*.69],[rad*.83,rad*.72,L*.47]);
-    eyes(head,rad*.12,L*.8,rad*.71,Math.max(.035,rad*.13));
+    J.smooth=smoothMarineBody({length:L,radius:rad,kind:k,color,pattern:spec.pattern,seed,shape:[spec.shape[0],spec.shape[1],1],squareHead:spec.squareHead});body.add(J.smooth);
+    // Small overlapping snout at the front supports eye positioning and head-box QA.
+    ball(head,skin,[0,-.02,L*.79],[rad*.52,rad*.48,L*.26]);
+    eyes(head,rad*.12,L*.79,rad*.46,Math.max(.025,rad*.10));
+    if(spec.hammer){ball(head,skin,[0,.03,L*.84],[rad*1.7,rad*.28,L*.18]);eyes(head,.04,L*.84,rad*1.53,rad*.12);}
+    if(spec.lure){taper(head,skin,[0,rad*.3,L*.76],[0,rad*1.3,L*.98],.025,.013);ball(head,material('#d5f8b7',{emissive:'#a8ed8b',emissiveIntensity:1.7}),[0,rad*1.3,L*.98],[.048,.048,.048]);}
+    if(spec.lights)for(let j=0;j<6;j++)for(const side of [-1,1])ball(body,material('#8ad3f3',{emissive:'#9bdcfa',emissiveIntensity:.85}),[side*rad*.75,-rad*.27,(j-2.5)*L*.24],[.024,.024,.024]);
+    if(spec.spines)for(let j=0;j<7;j++)taper(body,skin,[0,rad*.5,L*(.55-j*.15)],[0,rad*(1.5-j*.06),L*(.42-j*.17)],.019,.004);
+
     if(shark){
       const mouth=ball(head,material('#18282c'),[0,-rad*.42,L*.93],[rad*.55,.045,.14]);
       J.jaw=group(head,0,-rad*.4,L*.78);
@@ -108,6 +147,8 @@ export function makeMarine(look,spec){
     tail.rotation.y=-Math.PI/2;
     if(whale){tail.geometry.dispose(); const fluke=new THREE.Shape();fluke.moveTo(0,0);fluke.lineTo(-.74,.16);fluke.lineTo(-.38,-.35);fluke.lineTo(0,-.18);fluke.lineTo(.38,-.35);fluke.lineTo(.74,.16);fluke.closePath();tail.geometry=new THREE.ExtrudeGeometry(fluke,{depth:.045,bevelEnabled:false});tail.rotation.set(Math.PI/2,0,0);}
   }
+  if(k!=='fish'&&k!=='shark'&&k!=='whale'&&k!=='mosasaur')body.scale.set(...spec.shape);
+  else body.scale.z=spec.shape[2];
   root.userData={kind:k,J,S:{...spec,scale:s,seed},height:height*s,marine:true};
   return root;
 }
@@ -124,7 +165,8 @@ export function poseMarine(ch,st){
     const j=J.tail[i],wave=Math.sin(phase-i*.65)*amp*(.65+.4*i/Math.max(1,J.tail.length-1));
     j.rotation.set(k==='whale'?wave:0,k==='whale'?0:wave+turn*.35,0);
   }
-  J.fins.forEach((f,i)=>{f.rotation.x=.15*Math.sin(phase+i*Math.PI);f.rotation.z=.09*Math.cos(phase+i*Math.PI);});
+  if(J.smooth){J.smooth.morphTargetInfluences[0]=Math.sin(phase)*amp*2;J.smooth.morphTargetInfluences[1]=Math.cos(phase)*amp*2;}
+  J.fins.forEach((f,i)=>{f.rotation.x=.15*Math.sin(phase+i*Math.PI);f.rotation.z=(k==='ray'?.32:k==='turtle'?.24:.09)*Math.cos(phase+i*Math.PI);});
   if(J.jaw)J.jaw.rotation.x=a==='attack_surge'?-.25*Math.sin(Math.PI*clamp(st.u??.5)):0;
   if(J.bell){
     const p=1+.11*Math.sin(phase);J.bell.scale.set(.65*p,.46/p,.65*p);J.rim.scale.set(p,p,1);
