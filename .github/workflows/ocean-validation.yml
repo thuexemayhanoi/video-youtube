@@ -1,0 +1,90 @@
+name: Ocean V1 validation
+on:
+  push:
+    branches: [ocean-documentary-v1]
+    paths: ['.github/workflows/ocean-validation.yml', 'cine3d/engine/**', 'cine3d/ocean/**', 'cine3d/tools/ocean_audio.py', 'cine3d/tools/audio.py']
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: ocean-validation
+  cancel-in-progress: false
+env:
+  LEMO_SHA: 439b98af08b04400f8fd8a8dd19cd773c0c96532
+  LEMO_ROOT: /home/runner/c3-ocean/lemo
+  LEMO: /home/runner/c3-ocean/lemo
+  PLAYWRIGHT_BROWSERS_PATH: /home/runner/c3-ocean/pw
+jobs:
+  unit:
+    if: github.ref_name == 'ocean-documentary-v1'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            cine3d
+            studio/qa
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with: {node-version: '22'}
+      - name: Isolated dependencies and tests
+        run: |
+          npm install --prefix "$RUNNER_TEMP/ocean-unit" --no-save --ignore-scripts --no-audit --no-fund three@0.170.0
+          ln -s "$RUNNER_TEMP/ocean-unit/node_modules" cine3d/node_modules
+          python3 -m venv "$RUNNER_TEMP/ocean-python"
+          "$RUNNER_TEMP/ocean-python/bin/pip" install numpy scipy soundfile
+          for f in cine3d/engine/*.js cine3d/ocean/*.mjs; do node --check "$f"; done
+          bash -n cine3d/ocean/run-benchmark.sh
+          node cine3d/ocean/test-ocean.mjs
+          "$RUNNER_TEMP/ocean-python/bin/python" cine3d/ocean/test_audio.py
+  render:
+    needs: unit
+    runs-on: ubuntu-24.04
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      max-parallel: 4
+      matrix:
+        include:
+          - {id: bench-reef, profile: FAST}
+          - {id: bench-reef, profile: BALANCED}
+          - {id: bench-wreck, profile: FAST}
+          - {id: bench-wreck, profile: BALANCED}
+          - {id: bench-abyss, profile: FAST}
+          - {id: bench-abyss, profile: BALANCED}
+          - {id: ocean-demo-001, profile: FAST}
+          - {id: ocean-demo-002, profile: FAST}
+          - {id: ocean-demo-003, profile: FAST}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            cine3d
+            studio/qa
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with: {node-version: '22'}
+      - name: Existing pinned CPU toolchain
+        run: |
+          python3 -m venv "$RUNNER_TEMP/ocean-python"
+          "$RUNNER_TEMP/ocean-python/bin/pip" install numpy scipy soundfile
+          export PATH="$RUNNER_TEMP/ocean-python/bin:$PATH"
+          bash cine3d/tools/ci_v2.sh setup
+      - name: Render, mix, measure and QA
+        env:
+          FILM_ID: ${{ matrix.id }}
+          PROFILE: ${{ matrix.profile }}
+        run: |
+          export PATH="$RUNNER_TEMP/ocean-python/bin:$PATH"
+          bash cine3d/ocean/run-benchmark.sh "$FILM_ID" "$PROFILE"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: ocean-${{ matrix.id }}-${{ matrix.profile }}
+          path: |
+            cine3d/ocean/${{ matrix.id }}/build/*_final.mp4
+            cine3d/ocean/${{ matrix.id }}/build/qa-${{ matrix.profile }}/
+            cine3d/ocean/${{ matrix.id }}/build/stills-${{ matrix.profile }}/
+          if-no-files-found: warn
+          retention-days: 7
