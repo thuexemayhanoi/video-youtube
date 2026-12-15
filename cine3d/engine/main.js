@@ -10,6 +10,7 @@ import { profileOf } from './profiles.js';
 import { makePostX } from './postx.js';
 import { shotAt, evalShot, applyCam } from './cams.js';
 import {autoFrame} from './auto-frame.js';
+import {createBakedProps} from './baked-props.js';
 import { keys, clamp, noise1, ease } from './util.js';
 
 const Q = new URLSearchParams(location.search);
@@ -57,6 +58,7 @@ async function main() {
   const camera = new THREE.PerspectiveCamera(35, W / H, .05, 600); scene.add(camera);
 
   const set = await buildSet(F.set, look, F.setOptions || {}); scene.add(set.group);
+  const updatePhysics=createBakedProps(F.physicsProps,scene,look,DUR);
   if (set.fog) scene.fog = new THREE.Fog(set.fog.color, set.fog.near, set.fog.far);
   if (set.bg) scene.background = new THREE.Color(set.bg);
   const CL = F.cine ? CINE[F.cine] : null;   // optional OPUSCAR cinematic look (stylize pass from postx.js) on top of the base look
@@ -114,6 +116,7 @@ async function main() {
     const T = look.fps ? Math.floor(t * look.fps + 1e-6) / look.fps : t, frame = Math.round(t * fps);
     if (HOLD && !dry) { const fresh = T !== lastT; setFresh(fresh); if (!fresh) held++; lastT = T; }
     set.update && set.update(T, fx);
+    updatePhysics(T);
     if (CL && CL.fog && scene.fog) scene.fog.color.set(CL.fog[0]);
     for (const [id, ch] of Object.entries(chars)) {
       const B = (F.blocking || {})[id] || {}, st = charState(id, T);
