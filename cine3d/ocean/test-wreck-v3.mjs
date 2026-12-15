@@ -1,0 +1,10 @@
+import assert from 'node:assert/strict';
+import {OCEAN_SETS} from '../engine/ocean-sets.js';
+import {LOOKS} from '../engine/looks.js';
+const s=OCEAN_SETS.shipwreck_site(LOOKS.photoreal,{seed:741,waterFX:'full',cinematicWreck:true});
+const snap=t=>{s.update(t);s.group.updateMatrixWorld(true);let a=[];s.group.traverse(o=>a.push(...o.matrixWorld.elements));return a;};
+const a=snap(3);assert(a.every(Number.isFinite));snap(19);assert.deepEqual(snap(3),a);
+let textures=0,meshes=0,shafts=0;
+s.group.traverse(o=>{if(o.isMesh){meshes++;if(o.material?.bumpMap)textures++;if(o.material?.uniforms?.oceanTime)shafts++;}});
+assert(textures>10&&meshes>100&&shafts===4);
+console.log('PASS cinematic wreck geometry, procedural textures, soft shafts, deterministic transforms (not visual acceptance).');

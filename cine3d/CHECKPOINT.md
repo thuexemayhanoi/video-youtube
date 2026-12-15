@@ -46,3 +46,7 @@ Updated 2026-12-13 UTC (V2 rows at the end of the table; work on branch `v2-upgr
 ## Ocean V2 — 2026-12-15
 - Implemented source audit, concat fix, flocking/avoidance, water optics/weather, three new sets, four animal rig types plus ROV, 32 illustrative presets, 9 camera presets total. See docs/OCEAN_V2.md.
 - V1 run 49580426722: unit PASS; 9/9 render jobs failed at concat. Three demos had 720/720 frames each; no finished QA. V2 validation pending; do not publish or merge.
+
+## Ocean V3 — 2026-12-15
+- V2 validation run 49589365954: all 11 render jobs success; demo 002 visual review found simplified shark and wreck. V3 isolated branch; original GLB generation, PBR textures, swimming morphs, detailed wreck and cinematic lighting committed.
+- Validation: full-HD 30 fps, six CPU render shards, 900 frames, original soundtrack; preflight and visual review required. No generated final film, runtime result or external licensed model claimed until verified. See docs/OCEAN_V3.md.

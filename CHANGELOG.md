@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-15 — Ocean Documentary V3 (isolated branch)
+- Original generated GLB shark and embedded PBR maps, deterministic swimming morphs, cinematic wreck and sediment, soft light shafts and Full HD comparison pipeline. Technical and visual validation pending.
+
+
 ## 2026-12-15 — Ocean Documentary V2 (isolated branch)
 - Audited 8 pinned upstream references; original deterministic steering, water optics/weather and expanded procedural rig catalog, ROV.
 - Fixed ocean-specific concat input paths; added validation fixtures. Runtime and visual acceptance pending.
