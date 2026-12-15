@@ -4,6 +4,7 @@
 import * as THREE from 'three';
 import { LOOKS, setupRenderer, lightRig } from './looks.js';
 import { buildSet } from './sets.js';
+import { applyOceanSchool } from './ocean-steering.js';
 import { makeCharacter, pose, EXPR, exprMix } from './rig.js';
 import { makePost } from './post.js';
 import { profileOf } from './profiles.js';
@@ -41,7 +42,7 @@ const CINE = {
 };
 
 async function main() {
-  const F = await (await fetch(FILM)).json();
+  const F = applyOceanSchool(await (await fetch(FILM)).json());
   const look = { ...LOOKS[F.look] }; if (F.lookOverride) Object.assign(look, F.lookOverride);
   const fps = +Q.get('fps') || F.fps || 30, DUR = F.dur;
   // optional voice timings written by tools/audio.py (vo.json: [{i, who, start, end}]) so mouths flap on the real takes
@@ -76,7 +77,8 @@ async function main() {
   for (const [id, spec] of Object.entries(F.cast || {})) {
     const ch = makeCharacter(look, { id, ...spec }); chars[id] = ch; scene.add(ch);
     const B = (F.blocking || {})[id] || {}, path = B.path || [[0, 0, 0, 0]];
-    const P = t => { const k = keys(path.map(p => [p[0], [p[1], p[2], p[3]]]), t, ease[B.ease || 'smooth']); return k; };
+    const keyPath = path.map(p => [p[0], [p[1], p[2], p[3]]]);
+    const P = t => keys(keyPath, t, ease[B.ease || 'smooth']);
     const rows = []; let dist = 0, ry = (B.face ? keys(B.face, 0) : (B.ry ?? 0)) * D2R, prev = P(0);
     for (let i = 0; i < N; i++) {
       const t = i / fps, p = P(t), dx = p[0] - prev[0], dz = p[2] - prev[2], step = Math.hypot(dx, dz), sp = step * fps;
