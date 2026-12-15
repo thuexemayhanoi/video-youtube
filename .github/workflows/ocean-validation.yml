@@ -1,13 +1,13 @@
-name: Ocean V1 validation
+name: Ocean V2 validation
 on:
   push:
-    branches: [ocean-documentary-v1]
+    branches: [ocean-documentary-v2]
     paths: ['.github/workflows/ocean-validation.yml', 'cine3d/engine/**', 'cine3d/ocean/**', 'cine3d/tools/ocean_audio.py', 'cine3d/tools/audio.py']
   workflow_dispatch:
 permissions:
   contents: read
 concurrency:
-  group: ocean-validation
+  group: ocean-v2-validation
   cancel-in-progress: false
 env:
   LEMO_SHA: 439b98af08b04400f8fd8a8dd19cd773c0c96532
@@ -16,7 +16,7 @@ env:
   PLAYWRIGHT_BROWSERS_PATH: /home/runner/c3-ocean/pw
 jobs:
   unit:
-    if: github.ref_name == 'ocean-documentary-v1'
+    if: github.ref_name == 'ocean-documentary-v2'
     runs-on: ubuntu-24.04
     timeout-minutes: 15
     steps:
@@ -37,6 +37,8 @@ jobs:
           for f in cine3d/engine/*.js cine3d/ocean/*.mjs; do node --check "$f"; done
           bash -n cine3d/ocean/run-benchmark.sh
           node cine3d/ocean/test-ocean.mjs
+          node cine3d/ocean/test-steering.mjs
+          node cine3d/ocean/test-catalog.mjs
           "$RUNNER_TEMP/ocean-python/bin/python" cine3d/ocean/test_audio.py
   render:
     needs: unit
@@ -56,6 +58,8 @@ jobs:
           - {id: ocean-demo-001, profile: FAST}
           - {id: ocean-demo-002, profile: FAST}
           - {id: ocean-demo-003, profile: FAST}
+          - {id: bench-surface, profile: BALANCED}
+          - {id: bench-species, profile: FAST}
     steps:
       - uses: actions/checkout@v4
         with:
