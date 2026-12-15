@@ -95,6 +95,7 @@ const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..')
 const h = crypto.createHash('sha256');
 for (const f of ['index.html', 'tools/render_v2.mjs', ...fs.readdirSync(path.join(ROOT, 'engine')).filter(n => n.endsWith('.js')).sort().map(n => 'engine/' + n)])
   h.update(f).update(fs.readFileSync(path.join(ROOT, f)));
+if(F.measuredMouth===true){const mf=path.join(path.dirname(path.resolve(film)),'build','mouth.json');h.update('mouth.json').update(fs.readFileSync(mf));}
 h.update(JSON.stringify([F.look, F.lookOverride, F.set, F.setOptions, F.cast, F.attach, F.cine, F.cineKey, PROFILE, fps, opt('w', 1920), opt('h', 1080), PART]));
 const plan = { film: path.basename(film), film_path: path.relative(ROOT, path.resolve(film)), id: F.id, look: F.look, profile: PROFILE, fps, frames: TOTAL, dur: F.dur, part: PART, runners: bins.length, procs: PROCS,
   static_key: h.digest('hex').slice(0, 24), cost_model: probe ? `probe × ${RF}` : `${LOOKS[lookId]} s/f × ${PROF[PROFILE]?.[lookId] ?? 1} × hold ${holdF.toFixed(2)}`,
