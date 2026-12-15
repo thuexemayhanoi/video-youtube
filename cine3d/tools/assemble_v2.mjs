@@ -24,7 +24,7 @@ const probe = (f, extra = []) => JSON.parse(execFileSync('ffprobe', ['-v', 'erro
 const parts = [];
 for (const d of dirs) for (const n of fs.readdirSync(d)) {
   if (!/^part_\d+\.mp4$/.test(n)) continue;
-  const f = path.join(d, n); let ok; try { ok = JSON.parse(fs.readFileSync(f + '.ok', 'utf8')); } catch { fail(`${f}: no checkpoint marker (.ok) - part unfinished, re-run its chunk`); }
+  const f = path.resolve(d, n); let ok; try { ok = JSON.parse(fs.readFileSync(f + '.ok', 'utf8')); } catch { fail(`${f}: no checkpoint marker (.ok) - part unfinished, re-run its chunk`); }
   if (sha(f) !== ok.sha256) fail(`${f}: sha256 mismatch - damaged part, delete it and re-run its chunk`);
   parts.push({ f, ...ok });
 }

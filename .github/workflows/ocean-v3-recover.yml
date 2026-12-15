@@ -1,0 +1,130 @@
+name: Ocean V3 recover existing render
+on:
+  push:
+    branches: [ocean-v3-recovery]
+    paths:
+      - '.github/workflows/ocean-v3-recover.yml'
+      - 'cine3d/tools/setup-ci-media.sh'
+      - 'cine3d/tools/ci_v2.sh'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: ocean-v3-recovery
+  cancel-in-progress: false
+env:
+  LEMO_SHA: 439b98af08b04400f8fd8a8dd19cd773c0c96532
+  LEMO_ROOT: /home/runner/c3-recovery/lemo
+  LEMO: /home/runner/c3-recovery/lemo
+  FILM: ocean/ocean-demo-002-v3/film.json
+jobs:
+  recover:
+    if: github.ref_name == 'ocean-v3-recovery'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            cine3d
+            studio/qa
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with: {node-version: '22'}
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.12'}
+      - name: Verify original render source
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api repos/${{ github.repository }}/actions/runs/49614158897 | jq -e '.head_sha == "8e4f88b28b08c2310b8e767843843c397d61cd19" and .head_branch == "ocean-documentary-v3"'
+          gh api repos/${{ github.repository }}/actions/runs/49614158897/artifacts | jq -e '[.artifacts[] | select(.name|test("^ocean-v3-chunk-[0-5]$")) | select(.expired == false)] | length == 6'
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: ocean-v3-chunk-*
+          path: cine3d/ocean/v3-chunks
+          run-id: 49614158897
+          github-token: ${{ github.token }}
+      - name: Verify all 6 original checkpoint segments
+        run: |
+          python3 - <<'PY'
+          import hashlib,json,pathlib
+          root=pathlib.Path("cine3d/ocean/v3-chunks")
+          for i in range(6):
+              d=root/f"ocean-v3-chunk-{i}"
+              files=list(d.glob("part_*.mp4"))
+              assert len(files)==1,(i,files)
+              p=files[0]
+              m=json.loads(pathlib.Path(str(p)+".ok").read_text())
+              assert m["f0"]==i*150 and m["f1"]==(i+1)*150 and m["fps"]==30
+              assert hashlib.sha256(p.read_bytes()).hexdigest()==m["sha256"]
+              assert (d/"events.json").is_file() and (d/"heads.jsonl").is_file()
+          print("PASS original 900 frames, six validated checkpoints; no rerender")
+          PY
+      - name: Cache pinned audio and Python wheels
+        uses: actions/cache@v4
+        with:
+          path: |
+            /home/runner/c3-recovery/lemo
+            ~/.cache/pip
+          key: recovery-media-v1-${{ runner.os }}-${{ env.LEMO_SHA }}-${{ hashFiles('cine3d/tools/setup-ci-media.sh') }}
+      - name: Prepare assembly-only dependencies
+        run: |
+          python3 -m venv "$RUNNER_TEMP/ocean-python"
+          export PATH="$RUNNER_TEMP/ocean-python/bin:$PATH"
+          python3 -m pip install --disable-pip-version-check --retries 3 --timeout 30 numpy==2.2.6 scipy==1.15.3 soundfile==0.13.1
+          bash -n cine3d/tools/setup-ci-media.sh cine3d/tools/ci_v2.sh
+          bash cine3d/tools/ci_v2.sh setup-media
+          test ! -d "$LEMO_ROOT/node_modules"
+          echo "PASS assembly-only environment, no browser"
+      - name: Assemble 900 frames and mix existing soundtrack
+        working-directory: cine3d
+        run: |
+          export PATH="$RUNNER_TEMP/ocean-python/bin:$PATH"
+          node tools/assemble_v2.mjs "$FILM" "$PWD"/ocean/v3-chunks/ocean-v3-chunk-* --allow-reencode
+          python3 tools/audio.py mix "$FILM"
+          python3 - <<'PY'
+          import json,pathlib,subprocess
+          b=pathlib.Path("ocean/ocean-demo-002-v3/build")
+          video=b/"ocean-demo-002-v3_final.mp4"
+          p=json.loads(subprocess.check_output(["ffprobe","-v","error","-count_packets","-show_streams","-show_format","-of","json",str(video)]))
+          v=next(x for x in p["streams"] if x["codec_type"]=="video")
+          assert v["width"]==1920 and v["height"]==1080 and v["r_frame_rate"]=="30/1" and int(v["nb_read_packets"])==900
+          assert any(x["codec_type"]=="audio" for x in p["streams"])
+          assert abs(float(p["format"]["duration"])-30)<.15
+          (b/"exact-format.json").write_text(json.dumps({"status":"PASS","width":1920,"height":1080,"fps":30,"frames":900,"duration":p["format"]["duration"]},indent=2))
+          plan={"fps":30,"look":"photoreal","chunks":[{"f0":i*150,"f1":(i+1)*150,"shots":[i//2]} for i in range(6)]}
+          (b/"qa-plan.json").write_text(json.dumps(plan))
+          chunks=sorted(pathlib.Path("ocean/v3-chunks").glob("*/chunk.json"))
+          assert len(chunks)==6
+          (b/"render-metrics.json").write_text(json.dumps([json.loads(x.read_text()) for x in chunks],indent=2))
+          PY
+      - name: Technical and visual QA
+        working-directory: cine3d
+        run: |
+          export PATH="$RUNNER_TEMP/ocean-python/bin:$PATH"
+          b=ocean/ocean-demo-002-v3/build
+          v="$b/ocean-demo-002-v3_final.mp4"
+          mkdir -p "$b/qa"
+          set +e
+          python3 ../studio/qa/film_qa.py "$v" --out "$b/qa" --min-height 1080 --sheet 12
+          a=$?
+          python3 ../studio/qa/visual_qa.py "$v" --heads ocean/v3-chunks/*/heads.jsonl --plan "$b/qa-plan.json" --events "$b/events.json" --json "$b/qa/visual.json"
+          c=$?
+          python3 ocean/ocean_qa.py "$v" --manifest "$FILM" --out "$b/qa/ocean_qa.json"
+          d=$?
+          set -e
+          printf '{"film_qa_exit":%s,"visual_qa_exit":%s,"ocean_qa_exit":%s,"manual_visual_review":"PENDING"}\n' "$a" "$c" "$d" > "$b/qa/result.json"
+          if [ "$a" -ne 0 ] || [ "$c" -ne 0 ] || [ "$d" -ne 0 ]; then exit 1; fi
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: ocean-v3-recovered-1080p30
+          path: |
+            cine3d/ocean/ocean-demo-002-v3/build/*_final.mp4
+            cine3d/ocean/ocean-demo-002-v3/build/*.json
+            cine3d/ocean/ocean-demo-002-v3/build/qa/
+            cine3d/ocean/v3-chunks/*/time.txt
+          if-no-files-found: warn
+          retention-days: 7
