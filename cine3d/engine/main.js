@@ -51,7 +51,8 @@ async function main() {
   const lines = (F.lines || []).map((l, i) => { const v = vo && vo.find(x => x.i === i);
     return { ...l, i, start: v ? v.start : l.t, end: v ? v.end : l.t + Math.max(1, l.text.split(/\s+/).length / 2.6) }; });
 
-  const canvas = document.createElement('canvas'); canvas.width = W; canvas.height = H; document.getElementById('stage').appendChild(canvas);
+  const stage=document.getElementById('stage'); stage.style.width=W+'px'; stage.style.height=H+'px'; if(H>W)document.body.classList.add('vertical');
+  const canvas = document.createElement('canvas'); canvas.width = W; canvas.height = H; stage.appendChild(canvas);
   const renderer = new THREE.WebGLRenderer({ canvas, antialias: false, powerPreference: 'high-performance', preserveDrawingBuffer: true });
   renderer.setPixelRatio(1); renderer.setSize(W, H, false);
   const scene = new THREE.Scene(); setupRenderer(renderer, scene, look);

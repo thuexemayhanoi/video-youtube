@@ -1,0 +1,96 @@
+name: Universal Film V4 validation
+on:
+  push:
+    branches: [universal-film-v4]
+    paths:
+      - '.github/workflows/universal-v4-validation.yml'
+      - 'studio/universal/**'
+      - 'cine3d/engine/**'
+      - 'cine3d/index.html'
+      - 'cine3d/tools/**'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: universal-v4-validation
+  cancel-in-progress: false
+env:
+  LEMO_SHA: 439b98af08b04400f8fd8a8dd19cd773c0c96532
+  LEMO_ROOT: /home/runner/universal-v4/lemo
+  LEMO: /home/runner/universal-v4/lemo
+  PLAYWRIGHT_BROWSERS_PATH: /home/runner/universal-v4/pw
+jobs:
+  pilot:
+    if: github.ref_name == 'universal-film-v4'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            cine3d
+            studio/universal
+            studio/qa
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with: {node-version: '22'}
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.12'}
+      - uses: actions/cache@v4
+        with:
+          path: |
+            /home/runner/universal-v4
+            ~/.npm
+            ~/.cache/pip
+          key: universal-v4-${{ runner.os }}-${{ env.LEMO_SHA }}-${{ hashFiles('studio/universal/package.json','studio/universal/requirements.txt','cine3d/tools/setup-ci-media.sh') }}
+      - name: Install isolated V4 libraries and validated media toolchain
+        run: |
+          python3 -m venv "$RUNNER_TEMP/v4"
+          export PATH="$RUNNER_TEMP/v4/bin:$PATH"
+          python3 -m pip install --disable-pip-version-check --retries 3 -r studio/universal/requirements.txt scipy==1.15.3 soundfile==0.13.1
+          npm --prefix studio/universal install --ignore-scripts --no-audit --no-fund
+          bash cine3d/tools/ci_v2.sh setup
+          ln -s "$LEMO_ROOT/node_modules" cine3d/node_modules
+      - name: Test GLB, deterministic rigid-body bake, auto-frame and editorial
+        run: |
+          export PATH="$RUNNER_TEMP/v4/bin:$PATH"
+          npm --prefix studio/universal test
+          node cine3d/tools/test-auto-frame.mjs
+          mkdir -p "$RUNNER_TEMP/editorial"
+          ffmpeg -y -v error -f lavfi -i color=red:s=320x240:r=24:d=1 -f lavfi -i color=cyan:s=320x240:r=24:d=1 -filter_complex '[0:v][1:v]concat=n=2:v=1:a=0' -c:v libx264 -pix_fmt yuv420p "$RUNNER_TEMP/editorial/input.mp4"
+          python3 studio/universal/editorial.py "$RUNNER_TEMP/editorial/input.mp4" "$RUNNER_TEMP/editorial/result"
+          python3 - <<'PY'
+          import json,os,pathlib
+          r=json.loads((pathlib.Path(os.environ['RUNNER_TEMP'])/'editorial/result/report.json').read_text())
+          assert r['frames']==48 and len(r['shots'])==2,r
+          print('PASS two-scene editorial timeline')
+          PY
+          node studio/universal/make-pilot.mjs
+      - name: Render and validate original portrait pilot
+        working-directory: cine3d
+        run: |
+          export PATH="$RUNNER_TEMP/v4/bin:$PATH"
+          f=universal-v4-pilot/film.json
+          b=universal-v4-pilot/build
+          node tools/render_v2.mjs "$f" --profile FAST --fps 24 --w 540 --h 960 --part 72 --dir "$PWD/$b/chunks"
+          node tools/assemble_v2.mjs "$f" "$PWD/$b/chunks"
+          python3 tools/audio.py mix "$f"
+          v="$b/universal-v4-pilot_final.mp4"
+          mkdir -p "$b/qa"
+          ffprobe -v error -count_packets -select_streams v:0 -show_entries stream=width,height,nb_read_packets -of json "$v" | jq -e '.streams[0] | .width==540 and .height==960 and .nb_read_packets=="72"'
+          python3 ../studio/qa/film_qa.py "$v" --out "$b/qa" --min-height 720 --sheet 6
+          python3 ../studio/qa/visual_qa.py "$v" --heads "$b/chunks/heads.jsonl" --events "$b/events.json" --json "$b/qa/visual.json"
+          python3 ../studio/universal/editorial.py "$v" "$b/editorial"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: universal-v4-pilot
+          path: |
+            studio/universal/package-lock.json
+            cine3d/universal-v4-pilot/film.json
+            cine3d/universal-v4-pilot/build/*_final.mp4
+            cine3d/universal-v4-pilot/build/qa/
+            cine3d/universal-v4-pilot/build/editorial/
+            ${{ runner.temp }}/editorial/result/
+          if-no-files-found: warn
+          retention-days: 7

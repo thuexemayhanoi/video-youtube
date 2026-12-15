@@ -12,6 +12,10 @@
   .title.lower { justify-content: flex-end; padding-bottom: 150px; box-sizing: border-box; }
   .title .t { font-size: 96px; letter-spacing: .04em; font-weight: 700; }
   .title .s { font-size: 34px; letter-spacing: .3em; text-transform: uppercase; margin-top: 18px; opacity: .85; }
+  body.vertical .title.upper { padding-top:9%; }
+  body.vertical .title.lower { padding-bottom:23%; }
+  body.vertical .title .t {font-size:clamp(24px,6vw,70px);max-width:82%;text-align:center;}
+  body.vertical .title .s {font-size:clamp(16px,3vw,32px);max-width:78%;text-align:center;}
 </style>
 <script type="importmap">{ "imports": { "three": "/node_modules/three/build/three.module.js", "three/addons/": "/node_modules/three/examples/jsm/" } }</script>
 </head><body><div id="stage"><div id="title" class="title"></div></div>
