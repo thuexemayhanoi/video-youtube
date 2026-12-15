@@ -1,0 +1,286 @@
+{
+ "end_title": "Tinh Vệ và những hòn đá ném xuống biển",
+ "end_line": "Phim dài sắp ra mắt",
+ "shots": [
+  {
+   "seconds": 5,
+   "caption": "Chim nhỏ thề lấp biển",
+   "landscape": "stormy sea waves cliff rock ink wash",
+   "camera": "pan_right",
+   "fx": [
+    "mist"
+   ],
+   "actors": [
+    {
+     "who": "creature",
+     "action": "fly",
+     "from_x": 0.1,
+     "from_y": 0.3,
+     "to_x": 0.8,
+     "to_y": 0.25,
+     "size": 0.22,
+     "facing": "right"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "narrator",
+     "text": "Mỗi ngày, một con chim nhỏ ngậm đá bay về đây."
+    }
+   ]
+  },
+  {
+   "seconds": 6,
+   "caption": "",
+   "landscape": "rocky bay shore sea waves ink",
+   "camera": "static",
+   "fx": [
+    "mist"
+   ],
+   "actors": [
+    {
+     "who": "creature",
+     "action": "idle",
+     "from_x": 0.3,
+     "from_y": 0.72,
+     "to_x": 0.3,
+     "to_y": 0.72,
+     "size": 0.4,
+     "facing": "right"
+    },
+    {
+     "who": "traveler",
+     "action": "walk",
+     "from_x": 0.76,
+     "from_y": 0.88,
+     "to_x": 0.68,
+     "to_y": 0.88,
+     "size": 0.55,
+     "facing": "left"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "traveler",
+     "text": "Chim nhỏ, sao ngày nào ngươi cũng ném đá xuống biển?"
+    }
+   ]
+  },
+  {
+   "seconds": 7,
+   "caption": "",
+   "landscape": "rocky bay shore sea waves ink",
+   "camera": "push_in",
+   "fx": [
+    "mist"
+   ],
+   "actors": [
+    {
+     "who": "creature",
+     "action": "look_back",
+     "from_x": 0.32,
+     "from_y": 0.72,
+     "to_x": 0.32,
+     "to_y": 0.72,
+     "size": 0.45,
+     "facing": "right"
+    },
+    {
+     "who": "traveler",
+     "action": "idle",
+     "from_x": 0.68,
+     "from_y": 0.88,
+     "to_x": 0.68,
+     "to_y": 0.88,
+     "size": 0.55,
+     "facing": "left"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "creature",
+     "text": "Ta là con gái út Viêm Đế. Biển Đông đã nuốt ta."
+    }
+   ]
+  },
+  {
+   "seconds": 6,
+   "caption": "",
+   "landscape": "rocky bay shore distant western mountains ink",
+   "camera": "pull_out",
+   "fx": [],
+   "actors": [
+    {
+     "who": "creature",
+     "action": "walk",
+     "from_x": 0.3,
+     "from_y": 0.74,
+     "to_x": 0.36,
+     "to_y": 0.74,
+     "size": 0.42,
+     "facing": "right"
+    },
+    {
+     "who": "traveler",
+     "action": "idle",
+     "from_x": 0.7,
+     "from_y": 0.88,
+     "to_x": 0.7,
+     "to_y": 0.88,
+     "size": 0.52,
+     "facing": "left"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "creature",
+     "text": "Ta hóa thành chim. Đá núi tây sẽ lấp biển này."
+    }
+   ]
+  },
+  {
+   "seconds": 6,
+   "caption": "",
+   "landscape": "western mountains vast sea horizon ink wash",
+   "camera": "pan_left",
+   "fx": [
+    "mist"
+   ],
+   "actors": [
+    {
+     "who": "creature",
+     "action": "fly",
+     "from_x": 0.85,
+     "from_y": 0.3,
+     "to_x": 0.15,
+     "to_y": 0.35,
+     "size": 0.2,
+     "facing": "left"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "narrator",
+     "text": "Sơn Hải Kinh chép vậy; còn vịnh biển này là phần kênh tái hiện."
+    }
+   ]
+  },
+  {
+   "seconds": 7,
+   "caption": "",
+   "landscape": "dry branch floating waves rocky shore ink",
+   "camera": "static",
+   "fx": [
+    "mist"
+   ],
+   "actors": [
+    {
+     "who": "creature",
+     "action": "idle",
+     "from_x": 0.3,
+     "from_y": 0.72,
+     "to_x": 0.3,
+     "to_y": 0.72,
+     "size": 0.4,
+     "facing": "right"
+    },
+    {
+     "who": "traveler",
+     "action": "look_back",
+     "from_x": 0.7,
+     "from_y": 0.88,
+     "to_x": 0.7,
+     "to_y": 0.88,
+     "size": 0.55,
+     "facing": "left"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "traveler",
+     "text": "Biển rộng thế, một cành khô cũng bị sóng nuốt mất!"
+    },
+    {
+     "speaker": "creature",
+     "text": "Tinh Vệ... Tinh Vệ..."
+    }
+   ]
+  },
+  {
+   "seconds": 6,
+   "caption": "",
+   "landscape": "flock birds over sea horizon ink wash",
+   "camera": "pull_out",
+   "fx": [
+    "dusk"
+   ],
+   "actors": [
+    {
+     "who": "traveler",
+     "action": "look_back",
+     "from_x": 0.4,
+     "from_y": 0.88,
+     "to_x": 0.4,
+     "to_y": 0.88,
+     "size": 0.45,
+     "facing": "right"
+    },
+    {
+     "who": "creature",
+     "action": "fly",
+     "from_x": 0.25,
+     "from_y": 0.3,
+     "to_x": 0.85,
+     "to_y": 0.2,
+     "size": 0.15,
+     "facing": "right"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "traveler",
+     "text": "Nhìn kìa, cả một đàn!"
+    }
+   ]
+  },
+  {
+   "seconds": 6,
+   "caption": "Lời thề có hồi kết?",
+   "landscape": "vast ocean sunset chinese ink painting",
+   "camera": "rise",
+   "fx": [
+    "dusk",
+    "mist"
+   ],
+   "actors": [
+    {
+     "who": "traveler",
+     "action": "idle",
+     "from_x": 0.5,
+     "from_y": 0.92,
+     "to_x": 0.5,
+     "to_y": 0.92,
+     "size": 0.25,
+     "facing": "right"
+    },
+    {
+     "who": "creature",
+     "action": "fly",
+     "from_x": 0.4,
+     "from_y": 0.4,
+     "to_x": 0.75,
+     "to_y": 0.2,
+     "size": 0.15,
+     "facing": "right"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "narrator",
+     "text": "Lời thề với biển ấy rồi sẽ kết thúc ra sao?"
+    }
+   ]
+  }
+ ],
+ "creature_voice": "Quỳnh Anh"
+}

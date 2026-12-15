@@ -1,0 +1,316 @@
+{
+ "end_title": "Chúc Long và ngọn núi không có mặt trời",
+ "end_line": "Phim dài sắp ra mắt",
+ "shots": [
+  {
+   "seconds": 5,
+   "caption": "Con mắt mở trên núi",
+   "landscape": "dark mountain night cliff caravan",
+   "camera": "push_in",
+   "fx": [
+    "mist",
+    "dusk"
+   ],
+   "actors": [
+    {
+     "who": "creature",
+     "action": "appear",
+     "from_x": 0.6,
+     "from_y": 0.62,
+     "to_x": 0.6,
+     "to_y": 0.62,
+     "size": 0.55,
+     "facing": "left"
+    },
+    {
+     "who": "traveler",
+     "action": "walk",
+     "from_x": 0.15,
+     "from_y": 0.92,
+     "to_x": 0.3,
+     "to_y": 0.92,
+     "size": 0.2,
+     "facing": "right"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "narrator",
+     "text": "Đoàn lữ hành chờ mãi, bình minh không đến."
+    }
+   ]
+  },
+  {
+   "seconds": 7,
+   "caption": "",
+   "landscape": "dark mountain cliff mist pine",
+   "camera": "static",
+   "fx": [
+    "mist",
+    "dusk"
+   ],
+   "actors": [
+    {
+     "who": "traveler",
+     "action": "look_back",
+     "from_x": 0.3,
+     "from_y": 0.9,
+     "to_x": 0.3,
+     "to_y": 0.9,
+     "size": 0.45,
+     "facing": "right"
+    },
+    {
+     "who": "creature",
+     "action": "idle",
+     "from_x": 0.68,
+     "from_y": 0.85,
+     "to_x": 0.68,
+     "to_y": 0.85,
+     "size": 0.5,
+     "facing": "left"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "traveler",
+     "text": "Ai đó? Sao trời không sáng?"
+    },
+    {
+     "speaker": "creature",
+     "text": "Vì ta còn nhắm mắt."
+    }
+   ]
+  },
+  {
+   "seconds": 6,
+   "caption": "",
+   "landscape": "red dragon northern mountains cloud",
+   "camera": "pan_right",
+   "fx": [
+    "mist"
+   ],
+   "actors": [
+    {
+     "who": "creature",
+     "action": "fly",
+     "from_x": 0.1,
+     "from_y": 0.3,
+     "to_x": 0.85,
+     "to_y": 0.25,
+     "size": 0.4,
+     "facing": "right"
+    },
+    {
+     "who": "traveler",
+     "action": "idle",
+     "from_x": 0.4,
+     "from_y": 0.93,
+     "to_x": 0.4,
+     "to_y": 0.93,
+     "size": 0.16,
+     "facing": "right"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "narrator",
+     "text": "Cổ văn chép Chúc Long mặt người thân rắn; đêm chờ này do kênh dựng."
+    }
+   ]
+  },
+  {
+   "seconds": 6,
+   "caption": "",
+   "landscape": "misty cliffs night rock",
+   "camera": "push_in",
+   "fx": [
+    "mist",
+    "dusk"
+   ],
+   "actors": [
+    {
+     "who": "traveler",
+     "action": "idle",
+     "from_x": 0.3,
+     "from_y": 0.9,
+     "to_x": 0.3,
+     "to_y": 0.9,
+     "size": 0.48,
+     "facing": "right"
+    },
+    {
+     "who": "creature",
+     "action": "look_back",
+     "from_x": 0.7,
+     "from_y": 0.86,
+     "to_x": 0.7,
+     "to_y": 0.86,
+     "size": 0.55,
+     "facing": "left"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "traveler",
+     "text": "Thân rắn đỏ... người là Chúc Long?"
+    },
+    {
+     "speaker": "creature",
+     "text": "Ta không ăn, không ngủ, không thở."
+    }
+   ]
+  },
+  {
+   "seconds": 6,
+   "caption": "",
+   "landscape": "red glow rock cliff darkness",
+   "camera": "pan_left",
+   "fx": [
+    "mist"
+   ],
+   "actors": [
+    {
+     "who": "creature",
+     "action": "slither",
+     "from_x": 0.85,
+     "from_y": 0.7,
+     "to_x": 0.2,
+     "to_y": 0.72,
+     "size": 0.45,
+     "facing": "left"
+    },
+    {
+     "who": "traveler",
+     "action": "walk",
+     "from_x": 0.6,
+     "from_y": 0.93,
+     "to_x": 0.45,
+     "to_y": 0.93,
+     "size": 0.18,
+     "facing": "left"
+    }
+   ],
+   "lines": []
+  },
+  {
+   "seconds": 7,
+   "caption": "",
+   "landscape": "snow mountain cliff mist dark sky",
+   "camera": "static",
+   "fx": [
+    "snowfall",
+    "footprints"
+   ],
+   "actors": [
+    {
+     "who": "traveler",
+     "action": "walk",
+     "from_x": 0.25,
+     "from_y": 0.9,
+     "to_x": 0.32,
+     "to_y": 0.9,
+     "size": 0.46,
+     "facing": "right"
+    },
+    {
+     "who": "creature",
+     "action": "idle",
+     "from_x": 0.7,
+     "from_y": 0.86,
+     "to_x": 0.7,
+     "to_y": 0.86,
+     "size": 0.56,
+     "facing": "left"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "traveler",
+     "text": "Xin người mở mắt, chúng tôi sắp chết rét."
+    },
+    {
+     "speaker": "creature",
+     "text": "Ta còn tên Chúc Âm. Ta thở, mùa đổi."
+    }
+   ]
+  },
+  {
+   "seconds": 6,
+   "caption": "",
+   "landscape": "ink wash sky dawn mountains",
+   "camera": "pull_out",
+   "fx": [
+    "mist",
+    "dusk"
+   ],
+   "actors": [
+    {
+     "who": "traveler",
+     "action": "look_back",
+     "from_x": 0.35,
+     "from_y": 0.9,
+     "to_x": 0.35,
+     "to_y": 0.9,
+     "size": 0.42,
+     "facing": "right"
+    },
+    {
+     "who": "creature",
+     "action": "look_back",
+     "from_x": 0.68,
+     "from_y": 0.84,
+     "to_x": 0.68,
+     "to_y": 0.84,
+     "size": 0.5,
+     "facing": "left"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "traveler",
+     "text": "Vậy người giữ ngày đêm, hay giữ cả năm tháng?"
+    }
+   ]
+  },
+  {
+   "seconds": 7,
+   "caption": "",
+   "landscape": "dark mountain silhouette starless sky",
+   "camera": "rise",
+   "fx": [
+    "mist",
+    "dusk"
+   ],
+   "actors": [
+    {
+     "who": "creature",
+     "action": "fly",
+     "from_x": 0.5,
+     "from_y": 0.6,
+     "to_x": 0.7,
+     "to_y": 0.2,
+     "size": 0.4,
+     "facing": "right"
+    },
+    {
+     "who": "traveler",
+     "action": "idle",
+     "from_x": 0.4,
+     "from_y": 0.94,
+     "to_x": 0.4,
+     "to_y": 0.94,
+     "size": 0.18,
+     "facing": "right"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "narrator",
+     "text": "Và nếu con mắt ấy không mở lại thì sao?"
+    }
+   ]
+  }
+ ],
+ "creature_voice": "Thái Sơn"
+}

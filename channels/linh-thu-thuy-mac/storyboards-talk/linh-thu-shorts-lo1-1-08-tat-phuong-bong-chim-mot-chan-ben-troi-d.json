@@ -1,0 +1,300 @@
+{
+ "end_title": "Tất Phương, bóng chim một chân bên trời đỏ",
+ "end_line": "Phim dài sắp ra mắt",
+ "shots": [
+  {
+   "seconds": 5,
+   "caption": "Đèn tắt, không hề có gió",
+   "landscape": "valley lanterns night village mountain",
+   "camera": "push_in",
+   "fx": [
+    "dusk",
+    "mist"
+   ],
+   "actors": [
+    {
+     "who": "creature",
+     "action": "fly",
+     "from_x": 0.05,
+     "from_y": 0.35,
+     "to_x": 0.9,
+     "to_y": 0.2,
+     "size": 0.25,
+     "facing": "right"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "narrator",
+     "text": "Một tiếng chim lạ. Đèn trong thung lũng lần lượt tắt."
+    }
+   ]
+  },
+  {
+   "seconds": 7,
+   "caption": "",
+   "landscape": "withered trees dry forest path dusk",
+   "camera": "pan_right",
+   "fx": [
+    "dusk",
+    "footprints"
+   ],
+   "actors": [
+    {
+     "who": "traveler",
+     "action": "enter_walk",
+     "from_x": 0.05,
+     "from_y": 0.88,
+     "to_x": 0.5,
+     "to_y": 0.85,
+     "size": 0.35,
+     "facing": "right"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "narrator",
+     "text": "Chuyến đi qua rừng khô là phần kênh hư cấu."
+    }
+   ]
+  },
+  {
+   "seconds": 7,
+   "caption": "",
+   "landscape": "dry forest clearing mist red sky",
+   "camera": "static",
+   "fx": [
+    "mist",
+    "dusk"
+   ],
+   "actors": [
+    {
+     "who": "creature",
+     "action": "appear",
+     "from_x": 0.32,
+     "from_y": 0.82,
+     "to_x": 0.32,
+     "to_y": 0.82,
+     "size": 0.5,
+     "facing": "right"
+    },
+    {
+     "who": "traveler",
+     "action": "idle",
+     "from_x": 0.68,
+     "from_y": 0.85,
+     "to_x": 0.68,
+     "to_y": 0.85,
+     "size": 0.5,
+     "facing": "left"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "traveler",
+     "text": "Dáng như hạc, chỉ một chân... Ngươi là Tất Phương?"
+    },
+    {
+     "speaker": "creature",
+     "text": "Tất Phương. Tất Phương."
+    }
+   ]
+  },
+  {
+   "seconds": 7,
+   "caption": "",
+   "landscape": "withered trees smoke red sky",
+   "camera": "push_in",
+   "fx": [
+    "dusk"
+   ],
+   "actors": [
+    {
+     "who": "creature",
+     "action": "idle",
+     "from_x": 0.33,
+     "from_y": 0.82,
+     "to_x": 0.33,
+     "to_y": 0.82,
+     "size": 0.55,
+     "facing": "right"
+    },
+    {
+     "who": "traveler",
+     "action": "look_back",
+     "from_x": 0.67,
+     "from_y": 0.85,
+     "to_x": 0.67,
+     "to_y": 0.85,
+     "size": 0.52,
+     "facing": "left"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "traveler",
+     "text": "Sách chép: ngươi đến đâu, nơi đó có lửa lạ."
+    },
+    {
+     "speaker": "creature",
+     "text": "Sách chép điều họ sợ, không chép điều ta thấy."
+    }
+   ]
+  },
+  {
+   "seconds": 6,
+   "caption": "",
+   "landscape": "red sky dry forest smoke ridge",
+   "camera": "pan_left",
+   "fx": [
+    "dusk",
+    "mist"
+   ],
+   "actors": [
+    {
+     "who": "creature",
+     "action": "fly",
+     "from_x": 0.85,
+     "from_y": 0.3,
+     "to_x": 0.2,
+     "to_y": 0.25,
+     "size": 0.28,
+     "facing": "left"
+    },
+    {
+     "who": "traveler",
+     "action": "look_back",
+     "from_x": 0.55,
+     "from_y": 0.9,
+     "to_x": 0.55,
+     "to_y": 0.9,
+     "size": 0.25,
+     "facing": "left"
+    }
+   ],
+   "lines": []
+  },
+  {
+   "seconds": 7,
+   "caption": "",
+   "landscape": "red reflection water ripples reeds",
+   "camera": "static",
+   "fx": [
+    "mist",
+    "dusk"
+   ],
+   "actors": [
+    {
+     "who": "creature",
+     "action": "walk",
+     "from_x": 0.3,
+     "from_y": 0.8,
+     "to_x": 0.37,
+     "to_y": 0.8,
+     "size": 0.5,
+     "facing": "right"
+    },
+    {
+     "who": "traveler",
+     "action": "idle",
+     "from_x": 0.68,
+     "from_y": 0.86,
+     "to_x": 0.68,
+     "to_y": 0.86,
+     "size": 0.5,
+     "facing": "left"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "traveler",
+     "text": "Ngươi báo trước tai họa, hay chính ngươi mang lửa đến?"
+    },
+    {
+     "speaker": "creature",
+     "text": "Hãy nhìn mặt nước, lữ khách."
+    }
+   ]
+  },
+  {
+   "seconds": 6,
+   "caption": "",
+   "landscape": "red water ripples dry riverbank",
+   "camera": "push_in",
+   "fx": [
+    "dusk"
+   ],
+   "actors": [
+    {
+     "who": "creature",
+     "action": "look_back",
+     "from_x": 0.35,
+     "from_y": 0.8,
+     "to_x": 0.35,
+     "to_y": 0.8,
+     "size": 0.55,
+     "facing": "right"
+    },
+    {
+     "who": "traveler",
+     "action": "look_back",
+     "from_x": 0.65,
+     "from_y": 0.85,
+     "to_x": 0.65,
+     "to_y": 0.85,
+     "size": 0.55,
+     "facing": "left"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "traveler",
+     "text": "Ánh đỏ... nó đang chạy về phía làng ta!"
+    },
+    {
+     "speaker": "creature",
+     "text": "Lửa không chờ ai cả."
+    }
+   ]
+  },
+  {
+   "seconds": 6,
+   "caption": "Lửa sẽ bùng lên ở đâu?",
+   "landscape": "crimson sky mountains chinese ink",
+   "camera": "rise",
+   "fx": [
+    "dusk",
+    "mist"
+   ],
+   "actors": [
+    {
+     "who": "creature",
+     "action": "fly",
+     "from_x": 0.4,
+     "from_y": 0.45,
+     "to_x": 1.1,
+     "to_y": 0.2,
+     "size": 0.3,
+     "facing": "right"
+    },
+    {
+     "who": "traveler",
+     "action": "look_back",
+     "from_x": 0.45,
+     "from_y": 0.9,
+     "to_x": 0.45,
+     "to_y": 0.9,
+     "size": 0.3,
+     "facing": "right"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "narrator",
+     "text": "Ngọn lửa ấy sẽ bùng lên ở đâu?"
+    }
+   ]
+  }
+ ],
+ "creature_voice": "Đoan Trang"
+}

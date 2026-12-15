@@ -1,0 +1,275 @@
+{
+ "end_title": "Thao Thiết, chiếc đỉnh càng đầy càng đói",
+ "end_line": "Phim dài sắp ra mắt",
+ "shots": [
+  {
+   "seconds": 5,
+   "caption": "Chiếc đỉnh không bao giờ no",
+   "landscape": "dark palace kitchen bronze cauldron night embers",
+   "camera": "push_in",
+   "fx": [
+    "mist",
+    "dusk"
+   ],
+   "actors": [
+    {
+     "who": "creature",
+     "action": "appear",
+     "from_x": 0.5,
+     "from_y": 0.8,
+     "to_x": 0.5,
+     "to_y": 0.8,
+     "size": 0.45,
+     "facing": "right"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "narrator",
+     "text": "Bếp cung điện dọn thêm ba mâm. Sáng ra, đỉnh lại rỗng."
+    }
+   ]
+  },
+  {
+   "seconds": 6,
+   "caption": "",
+   "landscape": "palace kitchen bronze cauldron lantern",
+   "camera": "static",
+   "fx": [
+    "dusk"
+   ],
+   "actors": [
+    {
+     "who": "traveler",
+     "action": "walk",
+     "from_x": 0.3,
+     "from_y": 0.85,
+     "to_x": 0.42,
+     "to_y": 0.85,
+     "size": 0.48,
+     "facing": "right"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "traveler",
+     "text": "Đỉnh nhà Chu khắc Thao Thiết, có đầu không thân."
+    }
+   ]
+  },
+  {
+   "seconds": 7,
+   "caption": "",
+   "landscape": "bronze vessel monster mask pattern firelight",
+   "camera": "push_in",
+   "fx": [
+    "dusk"
+   ],
+   "actors": [
+    {
+     "who": "traveler",
+     "action": "look_back",
+     "from_x": 0.6,
+     "from_y": 0.88,
+     "to_x": 0.6,
+     "to_y": 0.88,
+     "size": 0.5,
+     "facing": "left"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "traveler",
+     "text": "Đời sau gọi mặt thú này là hoa văn thao thiết."
+    },
+    {
+     "speaker": "narrator",
+     "text": "Chuyện chiếc đỉnh trong bếp cung điện là phần kênh sáng tác."
+    }
+   ]
+  },
+  {
+   "seconds": 7,
+   "caption": "",
+   "landscape": "firelight bronze cauldron shadows palace kitchen",
+   "camera": "push_in",
+   "fx": [
+    "mist",
+    "dusk"
+   ],
+   "actors": [
+    {
+     "who": "creature",
+     "action": "appear",
+     "from_x": 0.3,
+     "from_y": 0.85,
+     "to_x": 0.3,
+     "to_y": 0.85,
+     "size": 0.5,
+     "facing": "right"
+    },
+    {
+     "who": "traveler",
+     "action": "idle",
+     "from_x": 0.7,
+     "from_y": 0.87,
+     "to_x": 0.7,
+     "to_y": 0.87,
+     "size": 0.45,
+     "facing": "left"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "creature",
+     "text": "Ngươi còn mang gì cho ta ăn?"
+    },
+    {
+     "speaker": "traveler",
+     "text": "Ngươi là ai? Sao ăn mãi không no?"
+    }
+   ]
+  },
+  {
+   "seconds": 6,
+   "caption": "",
+   "landscape": "bronze cauldron firelight dark hall",
+   "camera": "static",
+   "fx": [
+    "dusk"
+   ],
+   "actors": [
+    {
+     "who": "creature",
+     "action": "idle",
+     "from_x": 0.3,
+     "from_y": 0.85,
+     "to_x": 0.3,
+     "to_y": 0.85,
+     "size": 0.52,
+     "facing": "right"
+    },
+    {
+     "who": "traveler",
+     "action": "look_back",
+     "from_x": 0.7,
+     "from_y": 0.87,
+     "to_x": 0.7,
+     "to_y": 0.87,
+     "size": 0.45,
+     "facing": "left"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "creature",
+     "text": "Ta có đầu, mà không có thân."
+    }
+   ]
+  },
+  {
+   "seconds": 7,
+   "caption": "",
+   "landscape": "empty bronze vessel candlelight shadows",
+   "camera": "pull_out",
+   "fx": [
+    "mist",
+    "dusk"
+   ],
+   "actors": [
+    {
+     "who": "creature",
+     "action": "walk",
+     "from_x": 0.27,
+     "from_y": 0.85,
+     "to_x": 0.36,
+     "to_y": 0.85,
+     "size": 0.55,
+     "facing": "right"
+    },
+    {
+     "who": "traveler",
+     "action": "idle",
+     "from_x": 0.72,
+     "from_y": 0.87,
+     "to_x": 0.72,
+     "to_y": 0.87,
+     "size": 0.45,
+     "facing": "left"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "creature",
+     "text": "Càng đổ vào, ta càng đói."
+    },
+    {
+     "speaker": "traveler",
+     "text": "Ngươi đang nuốt cơm, hay nuốt thứ gì khác?"
+    }
+   ]
+  },
+  {
+   "seconds": 5,
+   "caption": "",
+   "landscape": "dark palace hall lanterns corridor",
+   "camera": "pan_right",
+   "fx": [
+    "mist",
+    "dusk"
+   ],
+   "actors": [
+    {
+     "who": "creature",
+     "action": "leap",
+     "from_x": 0.25,
+     "from_y": 0.82,
+     "to_x": 0.6,
+     "to_y": 0.82,
+     "size": 0.35,
+     "facing": "right"
+    },
+    {
+     "who": "traveler",
+     "action": "run_off",
+     "from_x": 0.65,
+     "from_y": 0.85,
+     "to_x": 1.2,
+     "to_y": 0.85,
+     "size": 0.3,
+     "facing": "right"
+    }
+   ],
+   "lines": []
+  },
+  {
+   "seconds": 6,
+   "caption": "",
+   "landscape": "dark palace hall lanterns ink painting",
+   "camera": "pull_out",
+   "fx": [
+    "mist",
+    "dusk"
+   ],
+   "actors": [
+    {
+     "who": "creature",
+     "action": "sit",
+     "from_x": 0.5,
+     "from_y": 0.85,
+     "to_x": 0.5,
+     "to_y": 0.85,
+     "size": 0.55,
+     "facing": "left"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "narrator",
+     "text": "Liệu có cách nào dứt được cơn đói ấy?"
+    }
+   ]
+  }
+ ],
+ "creature_voice": "Thái Sơn"
+}

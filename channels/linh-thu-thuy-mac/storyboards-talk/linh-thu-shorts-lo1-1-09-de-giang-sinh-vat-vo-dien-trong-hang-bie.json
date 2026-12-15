@@ -1,0 +1,281 @@
+{
+ "end_title": "Đế Giang, sinh vật vô diện trong hang biết hát",
+ "end_line": "Phim dài cùng tên sắp ra mắt",
+ "shots": [
+  {
+   "seconds": 5,
+   "caption": "Sinh vật không mặt biết hát",
+   "landscape": "mountain crevice mist cliff moon",
+   "camera": "push_in",
+   "fx": [
+    "mist"
+   ],
+   "actors": [
+    {
+     "who": "creature",
+     "action": "appear",
+     "from_x": 0.5,
+     "from_y": 0.75,
+     "to_x": 0.5,
+     "to_y": 0.75,
+     "size": 0.4,
+     "facing": "right"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "narrator",
+     "text": "Từ khe núi vọng ra tiếng hát, của kẻ không mặt."
+    }
+   ]
+  },
+  {
+   "seconds": 6,
+   "caption": "",
+   "landscape": "cave entrance lantern darkness pine cliff",
+   "camera": "pan_right",
+   "fx": [
+    "mist",
+    "footprints"
+   ],
+   "actors": [
+    {
+     "who": "traveler",
+     "action": "enter_walk",
+     "from_x": -0.1,
+     "from_y": 0.85,
+     "to_x": 0.55,
+     "to_y": 0.85,
+     "size": 0.3,
+     "facing": "right"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "narrator",
+     "text": "Sơn Hải Kinh chép nó hiểu ca múa; cuộc gặp này do kênh dựng."
+    }
+   ]
+  },
+  {
+   "seconds": 7,
+   "caption": "",
+   "landscape": "dark cave stone wall lantern glow",
+   "camera": "static",
+   "fx": [
+    "mist"
+   ],
+   "actors": [
+    {
+     "who": "traveler",
+     "action": "look_back",
+     "from_x": 0.7,
+     "from_y": 0.88,
+     "to_x": 0.7,
+     "to_y": 0.88,
+     "size": 0.46,
+     "facing": "left"
+    },
+    {
+     "who": "creature",
+     "action": "appear",
+     "from_x": 0.3,
+     "from_y": 0.86,
+     "to_x": 0.3,
+     "to_y": 0.86,
+     "size": 0.44,
+     "facing": "right"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "traveler",
+     "text": "Ai hát đó? Tôi chỉ là người vẽ bản đồ."
+    },
+    {
+     "speaker": "creature",
+     "text": "Ta không có miệng... nhưng ta vẫn hát."
+    }
+   ]
+  },
+  {
+   "seconds": 7,
+   "caption": "",
+   "landscape": "red glowing cave ink painting stone",
+   "camera": "push_in",
+   "fx": [],
+   "actors": [
+    {
+     "who": "creature",
+     "action": "idle",
+     "from_x": 0.3,
+     "from_y": 0.88,
+     "to_x": 0.3,
+     "to_y": 0.88,
+     "size": 0.5,
+     "facing": "right"
+    },
+    {
+     "who": "traveler",
+     "action": "walk",
+     "from_x": 0.75,
+     "from_y": 0.9,
+     "to_x": 0.68,
+     "to_y": 0.9,
+     "size": 0.5,
+     "facing": "left"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "traveler",
+     "text": "Đỏ như lửa, sáu chân bốn cánh... đúng như sách chép!"
+    },
+    {
+     "speaker": "creature",
+     "text": "Sách chép hình ta, không chép được tiếng ta."
+    }
+   ]
+  },
+  {
+   "seconds": 6,
+   "caption": "",
+   "landscape": "ink swirls circles stone floor cave",
+   "camera": "rise",
+   "fx": [
+    "footprints",
+    "mist"
+   ],
+   "actors": [
+    {
+     "who": "creature",
+     "action": "leap",
+     "from_x": 0.25,
+     "from_y": 0.82,
+     "to_x": 0.7,
+     "to_y": 0.78,
+     "size": 0.3,
+     "facing": "right"
+    },
+    {
+     "who": "traveler",
+     "action": "idle",
+     "from_x": 0.85,
+     "from_y": 0.9,
+     "to_x": 0.85,
+     "to_y": 0.9,
+     "size": 0.25,
+     "facing": "left"
+    }
+   ],
+   "lines": []
+  },
+  {
+   "seconds": 7,
+   "caption": "",
+   "landscape": "cave floor ink circles drum shadow",
+   "camera": "static",
+   "fx": [
+    "footprints"
+   ],
+   "actors": [
+    {
+     "who": "creature",
+     "action": "sit",
+     "from_x": 0.32,
+     "from_y": 0.87,
+     "to_x": 0.32,
+     "to_y": 0.87,
+     "size": 0.45,
+     "facing": "right"
+    },
+    {
+     "who": "traveler",
+     "action": "look_back",
+     "from_x": 0.68,
+     "from_y": 0.88,
+     "to_x": 0.68,
+     "to_y": 0.88,
+     "size": 0.47,
+     "facing": "left"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "traveler",
+     "text": "Những vòng mực này... là điệu múa sao?"
+    },
+    {
+     "speaker": "creature",
+     "text": "Vẽ theo nó. Ngươi sẽ thấy đường ra."
+    }
+   ]
+  },
+  {
+   "seconds": 6,
+   "caption": "",
+   "landscape": "deep cave tunnel mist lantern",
+   "camera": "pull_out",
+   "fx": [
+    "mist"
+   ],
+   "actors": [
+    {
+     "who": "creature",
+     "action": "run_off",
+     "from_x": 0.35,
+     "from_y": 0.86,
+     "to_x": -0.2,
+     "to_y": 0.84,
+     "size": 0.42,
+     "facing": "left"
+    },
+    {
+     "who": "traveler",
+     "action": "idle",
+     "from_x": 0.65,
+     "from_y": 0.88,
+     "to_x": 0.65,
+     "to_y": 0.88,
+     "size": 0.48,
+     "facing": "left"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "traveler",
+     "text": "Khoan! Đường ra, hay đường vào sâu hơn?"
+    }
+   ]
+  },
+  {
+   "seconds": 6,
+   "caption": "",
+   "landscape": "misty mountains cave chinese ink painting moon",
+   "camera": "pull_out",
+   "fx": [
+    "dusk",
+    "mist"
+   ],
+   "actors": [
+    {
+     "who": "traveler",
+     "action": "walk",
+     "from_x": 0.45,
+     "from_y": 0.9,
+     "to_x": 0.55,
+     "to_y": 0.88,
+     "size": 0.2,
+     "facing": "right"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "narrator",
+     "text": "Vòng mực ấy là điệu múa, hay tấm bản đồ?"
+    }
+   ]
+  }
+ ],
+ "creature_voice": "Ngọc Linh"
+}

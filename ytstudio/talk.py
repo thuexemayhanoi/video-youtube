@@ -27,17 +27,32 @@ from .rig import pose, wave_amp
 from .writer import DEFAULT_MODEL, prepare_credentials
 
 SPEAKERS = ["narrator", "creature", "traveler"]
+# Người kể và người đi núi cố định cả series; mỗi linh thú chọn một giọng hợp tính cách.
+CAST_FIXED = {"narrator": {"voice": "Thiền Tâm Đức", "speed": 0.95}, "traveler": {"voice": "Xuân Vĩnh", "speed": 1.0}}
+CREATURE_VOICES = {
+    "Ngọc Linh": ("nữ, trầm, huyền bí", 0.88), "Đoan Trang": ("nữ, trong, cao ngạo", 0.92),
+    "Quỳnh Anh": ("nữ, trẻ, trong trẻo", 0.95), "Thanh Bình": ("nam, già, uy nghiêm", 0.88),
+    "Thái Sơn": ("nam, trầm, cổ xưa", 0.86), "Quốc Tuấn": ("nam, mạnh, dữ dội", 0.92),
+    "Quang Sơn": ("nam, miền Trung, hoang dã", 0.9),
+}
+
+
+def cast_for(sb: dict) -> dict:
+    v = sb.get("creature_voice") or "Ngọc Linh"
+    return {**CAST_FIXED, "creature": {"voice": v, "speed": CREATURE_VOICES.get(v, ("", 0.9))[1]}}
 SUB_COLOR = {"narrator": (255, 255, 255, 255), "creature": (246, 196, 182, 255), "traveler": (240, 226, 176, 255)}
 
 TALK_SCHEMA = json.loads(json.dumps(cine.SB_SCHEMA))
 _shot = TALK_SCHEMA["properties"]["shots"]["items"]
 _shot["properties"].pop("narration")
 _shot["required"] = [r if r != "narration" else "lines" for r in _shot["required"]]
+TALK_SCHEMA["required"].append("creature_voice")
+TALK_SCHEMA["properties"]["creature_voice"] = {"type": "string", "enum": list(CREATURE_VOICES)}
 _shot["properties"]["lines"] = {"type": "array", "items": {
     "type": "object", "additionalProperties": False, "required": ["speaker", "text"],
     "properties": {"speaker": {"type": "string", "enum": SPEAKERS}, "text": {"type": "string"}}}}
 
-TALK_SYSTEM = """You are the director of a Vietnamese YouTube Shorts channel of animated Chinese ink-wash (水墨) myth films.
+TALK_SYSTEM_HEAD = """You are the director of a Vietnamese YouTube Shorts channel of animated Chinese ink-wash (水墨) myth films.
 Turn the given trailer script into a STORYBOARD for a 45-55 second vertical animated short with SPOKEN DIALOGUE.
 
 Principles:
@@ -61,7 +76,11 @@ Principles:
 - Actions: idle, walk, enter_walk, run_off, tails_fan, look_back, sit, appear. Cameras: push_in, pull_out, pan_left,
   pan_right, rise, sink, static. fx: snowfall, footprints, mist, dusk.
 - landscape: English keywords for the painted background (e.g. "snow mountain moon pine", "cliff mist").
-- end_title: the long film title (Vietnamese). end_line: one short line, e.g. "Phim dài sắp ra mắt"."""
+- end_title: the long film title (Vietnamese). end_line: one short line, e.g. "Phim dài sắp ra mắt".
+- creature_voice: the voice that fits the creature (VOICES below)."""
+
+
+TALK_SYSTEM = TALK_SYSTEM_HEAD + "\nVOICES: " + "; ".join(f"{k} = {v[0]}" for k, v in CREATURE_VOICES.items())
 
 
 def storyboard(script: dict, kind: str = "quadruped", model: str | None = None) -> tuple[dict, dict]:
@@ -155,7 +174,7 @@ def _speaking(s: dict, who: str, t: float) -> float:
 def render_talk(script: dict, sb: dict, channel: dict, rigs: dict, out_dir: Path, preset="medium",
                 cast: dict | None = None, have_voice: bool = True) -> dict:
     out_dir.mkdir(parents=True, exist_ok=True)
-    cast = cast or channel.get("cast") or {}
+    cast = cast or cast_for(sb)
     fonts = Fonts(channel)
     tmp = Path(tempfile.mkdtemp())
     shots = plan(sb, cast, tmp, have_voice)
