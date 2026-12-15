@@ -88,5 +88,16 @@ export function buildCinematicWreck(G,seed=741){
  for(let i=0;i<28;i++){const a=r()*TAU,x=(r()>.5?1:-1)*(2.3+r()*2.8),z=-5+(r()-.5)*11;
   const o=put(leaves,leaf,algae,x,-.17,z);o.rotation.set(.21*Math.sin(a),a,.24*Math.cos(a));o.scale.y=.45+r()*.65;
  }
- return {update(T){leaves.children.forEach((o,i)=>{o.rotation.z=.19*Math.sin(.8*T+i*.71);});}};
+ // Low-opacity, soft-edged underwater shafts. Visual approximation, not raymarched volume.
+ const shaftMat=new THREE.ShaderMaterial({
+  uniforms:{oceanTime:{value:0},strength:{value:.075}},
+  vertexShader:'varying vec2 p; void main(){p=uv;gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.);}',
+  fragmentShader:'varying vec2 p; uniform float oceanTime,strength; void main(){float edge=abs(p.x-.5)*2.;float fade=pow(max(0.,1.-edge),2.)*sin(p.y*3.14159265);float shimmer=.84+.16*sin(p.y*14.+p.x*8.+oceanTime*.6);gl_FragColor=vec4(.26,.63,.78,fade*strength*shimmer);}',
+  transparent:true,depthWrite:false,side:THREE.DoubleSide,blending:THREE.AdditiveBlending
+ });
+ for(let i=0;i<4;i++){
+  const beam=new THREE.Mesh(new THREE.PlaneGeometry(1.4+i*.32,11),shaftMat);
+  beam.position.set(-6+i*3,5.6,-4.6+i*.4);beam.rotation.set(.22,i*.69,-.29);G.add(beam);
+ }
+ return {update(T){shaftMat.uniforms.oceanTime.value=T;leaves.children.forEach((o,i)=>{o.rotation.z=.19*Math.sin(.8*T+i*.71);});}};
 }
