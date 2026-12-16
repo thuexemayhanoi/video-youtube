@@ -3,6 +3,7 @@ import * as THREE from 'three';
 import { rng } from './util.js';
 import { oceanMaterial, surfaceLayer } from './ocean-optics.js';
 import {buildCinematicWreck,sedimentMaterial} from './ocean-wreck-v3.js';
+import {buildDetailedReef} from './ocean-reef-v3.js';
 
 const CONFIG = {
   reef_shallows: ['#146d87', '#719b8e', 4, 34, 2.6, true],
@@ -29,14 +30,15 @@ export function oceanSet(name, look, options={}) {
   const movers=[], beams=[], drifting=[], optics=[];
   let surface=null,cinematicWreck=null;
   const cinema=name==='shipwreck_site'&&options.cinematicWreck===true;
+  const reef=name==='reef_shallows'&&options.cinematicReef===true;
   const improved=options.oceanV2!==false;
   const rock=new THREE.IcosahedronGeometry(1,1);
-  const floor=new THREE.PlaneGeometry(90,90,cinema?90:24,cinema?90:24);
+  const floor=new THREE.PlaneGeometry(90,90,(cinema||reef)?90:24,(cinema||reef)?90:24);
   floor.rotateX(-Math.PI/2);
   const v=floor.attributes.position;
   for(let i=0;i<v.count;i++)v.setY(i,-.22+.19*Math.sin(v.getX(i)*.23)*Math.cos(v.getZ(i)*.29)+(cinema?.024*Math.sin(v.getX(i)*1.9+v.getZ(i)*2.3):0));
   floor.computeVertexNormals();
-  const floorMat=cinema?sedimentMaterial(options.seed??741):mat(ground);
+  const floorMat=(cinema||reef)?sedimentMaterial(options.seed??741):mat(ground);
   if(improved&&mode!=='off')optics.push(oceanMaterial(floorMat,{caustic:shallow?(mode==='full'?.55:.28):.02,absorption:shallow?.018:.045,waterColor:bg}));
   mesh(G,floor,floorMat,[0,-.4,0]);
   const stone=mat(name==='hydrothermal_vents'?'#41484b':'#46585e');
@@ -47,7 +49,8 @@ export function oceanSet(name, look, options={}) {
     const o=mesh(G,rock,stone,[x,-.3,z],[a,a*(.35+r()*.6),a]);
     o.rotation.y=r()*6.28;
   }
-  if(name==='reef_shallows'){
+  if(reef)buildDetailedReef(G,options.seed??741);
+  else if(name==='reef_shallows'){
     const colors=['#d76e57','#c49353','#a86ca5','#d1b18d'].map(c=>mat(c));
     const twig=new THREE.CylinderGeometry(.06,.12,1,7);
     for(let i=0;i<18;i++){

@@ -1,0 +1,247 @@
+{
+  "id": "ocean-fish-pilot-10s",
+  "title": "Đàn cá dưới rạn san hô — Ocean V3",
+  "set": "reef_shallows",
+  "dur": 10,
+  "look": "photoreal",
+  "fps": 24,
+  "setOptions": {
+    "seed": 741,
+    "waterFX": "full",
+    "cinematicReef": true
+  },
+  "cast": {
+    "hero": {
+      "kind": "fish",
+      "species": "reef_fish",
+      "color": "#bb7932",
+      "pattern": "bars",
+      "shape": [
+        0.72,
+        1.35,
+        1.02
+      ],
+      "scale": 1,
+      "seed": 45
+    },
+    "companion": {
+      "kind": "fish",
+      "species": "tuna",
+      "color": "#3b677b",
+      "scale": 0.8,
+      "seed": 63
+    }
+  },
+  "blocking": {
+    "hero": {
+      "path": [
+        [
+          0,
+          -2.4,
+          2.2,
+          0.1
+        ],
+        [
+          2,
+          -1.6,
+          2.25,
+          0
+        ],
+        [
+          4,
+          -0.65,
+          2.3,
+          -0.15
+        ],
+        [
+          6,
+          0.35,
+          2.28,
+          -0.22
+        ],
+        [
+          8,
+          1.35,
+          2.4,
+          -0.4
+        ],
+        [
+          10,
+          2.45,
+          2.4,
+          -0.5
+        ]
+      ],
+      "ease": "linear",
+      "idle": "cruise",
+      "acts": [
+        [
+          0,
+          10,
+          "cruise"
+        ]
+      ]
+    },
+    "companion": {
+      "path": [
+        [
+          0,
+          -3.2,
+          2.7,
+          -1.3
+        ],
+        [
+          5,
+          -0.65,
+          2.75,
+          -1.6
+        ],
+        [
+          10,
+          2.2,
+          2.8,
+          -1.9
+        ]
+      ],
+      "ease": "linear",
+      "idle": "cruise",
+      "acts": [
+        [
+          0,
+          10,
+          "cruise"
+        ]
+      ]
+    }
+  },
+  "shots": [
+    {
+      "t0": 0,
+      "t1": 10,
+      "type": "follow",
+      "who": "hero",
+      "world": true,
+      "off": [
+        0.85,
+        0.65,
+        4.1
+      ],
+      "off2": [
+        1.5,
+        0.85,
+        4.7
+      ],
+      "aimOff": [
+        0,
+        -0.15,
+        0
+      ],
+      "focus": "hero",
+      "lag": 0.08,
+      "ease": "inout",
+      "fov": [
+        45,
+        48
+      ],
+      "aper": 9
+    }
+  ],
+  "lines": [],
+  "sfx": [
+    {
+      "t": 0,
+      "name": "underwater_rumble",
+      "dur": 10,
+      "gain": 0.55
+    },
+    {
+      "t": 0,
+      "name": "bubble_drift",
+      "dur": 10,
+      "gain": 0.28
+    }
+  ],
+  "music": {
+    "cue": "photoreal",
+    "gain": -40,
+    "duck": 8
+  },
+  "titles": [],
+  "oceanSchool": {
+    "count": 12,
+    "seed": 177,
+    "origin": [
+      0,
+      2.9,
+      -3.8
+    ],
+    "bounds": [
+      4,
+      1.4,
+      2.2
+    ],
+    "radius": 2,
+    "spacing": 0.65,
+    "scale": 0.46,
+    "species": "sardine",
+    "speed": 0.75,
+    "goal": [
+      2,
+      2.9,
+      -4
+    ],
+    "obstacles": [],
+    "prefix": "shoal"
+  },
+  "light": {
+    "sky": "#82b0c6",
+    "ground": "#233b47",
+    "fill": 0.4,
+    "sun": "#bee6ee",
+    "sunI": 1.7,
+    "sunDir": [
+      -4,
+      9,
+      5
+    ],
+    "rim": "#72a8bb",
+    "rimI": 0.8,
+    "rimDir": [
+      6,
+      7,
+      -6
+    ],
+    "shadowExtent": 14
+  },
+  "lookOverride": {
+    "env": 0.18,
+    "exposure": 0.82,
+    "post": {
+      "dof": {
+        "aper": 9,
+        "taps": 24,
+        "max": 10
+      },
+      "bloom": [
+        0.035,
+        0.4,
+        0.97
+      ],
+      "ao": true,
+      "grade": {
+        "contrast": 0.11,
+        "sat": 0.89,
+        "warm": -0.015,
+        "lift": [
+          0,
+          0.008,
+          0.018
+        ],
+        "vignette": 0.18,
+        "grain": 0.005,
+        "letterbox": 0,
+        "ca": 0.05
+      }
+    }
+  }
+}
