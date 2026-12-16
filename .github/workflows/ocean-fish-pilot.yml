@@ -1,0 +1,127 @@
+name: Ocean fish 10-second pilot
+on:
+  push:
+    branches: [ocean-fish-pilot-10s]
+    paths:
+      - '.github/workflows/ocean-fish-pilot.yml'
+      - 'cine3d/engine/**'
+      - 'cine3d/ocean/ocean-fish-pilot-10s/**'
+  workflow_dispatch:
+permissions:
+  contents: read
+env:
+  LEMO_SHA: 439b98af08b04400f8fd8a8dd19cd773c0c96532
+  LEMO_ROOT: /home/runner/ocean-fish/lemo
+  LEMO: /home/runner/ocean-fish/lemo
+  PLAYWRIGHT_BROWSERS_PATH: /home/runner/ocean-fish/pw
+  FILM: ocean/ocean-fish-pilot-10s/film.json
+jobs:
+  render:
+    if: github.ref_name == 'ocean-fish-pilot-10s'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 35
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [0,1,2,3]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            cine3d
+            studio/qa
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with: {node-version: '22'}
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.12'}
+      - uses: actions/cache@v4
+        with:
+          path: |
+            /home/runner/ocean-fish
+            ~/.cache/pip
+          key: ocean-fish-v1-${{ runner.os }}-${{ env.LEMO_SHA }}-${{ hashFiles('cine3d/tools/setup-ci-media.sh') }}
+      - name: Prepare CPU render environment
+        run: |
+          python3 -m venv "$RUNNER_TEMP/venv"
+          export PATH="$RUNNER_TEMP/venv/bin:$PATH"
+          python3 -m pip install --disable-pip-version-check --retries 3 numpy==2.2.6 scipy==1.15.3 soundfile==0.13.1
+          bash cine3d/tools/ci_v2.sh setup
+          ln -s "$LEMO_ROOT/node_modules" cine3d/node_modules
+      - name: Render 60 frames
+        working-directory: cine3d
+        env:
+          SHARD: ${{ matrix.shard }}
+        run: |
+          export PATH="$RUNNER_TEMP/venv/bin:$PATH"
+          node tools/render_v2.mjs "$FILM" --profile BALANCED --fps 24 --w 1280 --h 720 --f0 "$((SHARD*60))" --f1 "$(((SHARD+1)*60))" --part 60 --strict-shaders --dir "$PWD/ocean/fish-chunk-$SHARD"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: fish-chunk-${{ matrix.shard }}
+          path: cine3d/ocean/fish-chunk-${{ matrix.shard }}/
+          if-no-files-found: error
+          retention-days: 7
+  assemble:
+    needs: render
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            cine3d
+            studio/qa
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with: {node-version: '22'}
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.12'}
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: fish-chunk-*
+          path: cine3d/ocean/fish-chunks
+      - name: Prepare media-only environment
+        run: |
+          python3 -m venv "$RUNNER_TEMP/venv"
+          export PATH="$RUNNER_TEMP/venv/bin:$PATH"
+          python3 -m pip install --disable-pip-version-check --retries 3 numpy==2.2.6 scipy==1.15.3 soundfile==0.13.1
+          bash cine3d/tools/ci_v2.sh setup-media
+      - name: Assemble and QA
+        working-directory: cine3d
+        run: |
+          export PATH="$RUNNER_TEMP/venv/bin:$PATH"
+          b=ocean/ocean-fish-pilot-10s/build
+          node tools/assemble_v2.mjs "$FILM" "$PWD"/ocean/fish-chunks/fish-chunk-* --allow-reencode
+          python3 tools/audio.py mix "$FILM"
+          v="$b/ocean-fish-pilot-10s_final.mp4"
+          mkdir -p "$b/qa"
+          python3 - <<'PY'
+          import json,pathlib,subprocess
+          b=pathlib.Path("ocean/ocean-fish-pilot-10s/build")
+          p=json.loads(subprocess.check_output(["ffprobe","-v","error","-count_packets","-show_streams","-show_format","-of","json",str(b/"ocean-fish-pilot-10s_final.mp4")]))
+          v=next(s for s in p["streams"] if s["codec_type"]=="video")
+          assert v["width"]==1280 and v["height"]==720 and v["r_frame_rate"]=="24/1" and int(v["nb_read_packets"])==240
+          assert any(s["codec_type"]=="audio" for s in p["streams"])
+          assert abs(float(p["format"]["duration"])-10)<.1
+          (b/"qa/format.json").write_text(json.dumps({"status":"PASS","frames":240,"duration":10,"width":1280,"height":720,"fps":24}))
+          (b/"qa/plan.json").write_text(json.dumps({"fps":24,"look":"photoreal","chunks":[{"f0":i*60,"f1":(i+1)*60,"shots":[0]} for i in range(4)]}))
+          PY
+          set +e
+          python3 ../studio/qa/film_qa.py "$v" --out "$b/qa" --min-height 720 --sheet 6
+          a=$?
+          python3 ../studio/qa/visual_qa.py "$v" --heads ocean/fish-chunks/*/heads.jsonl --plan "$b/qa/plan.json" --events "$b/events.json" --json "$b/qa/visual.json"
+          c=$?
+          python3 ocean/ocean_qa.py "$v" --manifest "$FILM" --out "$b/qa/ocean.json"
+          d=$?
+          set -e
+          printf '{"film_qa":%s,"visual_qa":%s,"ocean_qa":%s,"human_review":"PENDING"}\n' "$a" "$c" "$d" > "$b/qa/result.json"
+          test "$a" -eq 0 && test "$c" -eq 0 && test "$d" -eq 0
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: ocean-fish-v3-10s
+          path: |
+            cine3d/ocean/ocean-fish-pilot-10s/build/*_final.mp4
+            cine3d/ocean/ocean-fish-pilot-10s/build/qa/
+          if-no-files-found: warn
+          retention-days: 7
