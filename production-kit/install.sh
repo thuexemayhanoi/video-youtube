@@ -13,7 +13,11 @@ KIT="$(cd "$(dirname "$0")" && pwd)"
 VK="${VIDEO_KIT:-$HOME/video-kit}"; mkdir -p "$VK/bin" "$VK/src" "$VK/logs"
 PARTS="${*:-whiteboard lemo vieneu ffmpeg whisper chatterbox acestep imagegen}"
 has() { case " $PARTS " in *" $1 "*) return 0;; *) return 1;; esac; }
-command -v uv >/dev/null || { curl -LsSf https://astral.sh/uv/install.sh | sh; export PATH="$HOME/.local/bin:$PATH"; }
+# The VieNeu installer has its own pip fallback.
+if [ "$PARTS" != "vieneu" ] && ! command -v uv >/dev/null; then
+  curl -LsSf https://astral.sh/uv/install.sh | sh
+  export PATH="$HOME/.local/bin:$PATH"
+fi
 hf() {  # hf <venv-python> <repo> [allow-pattern ...] -> snapshot into the HF cache (or --local-dir via HF_LOCAL_DIR)
   local py=$1 repo=$2; shift 2
   "$py" - "$repo" "$@" <<'PY'
@@ -42,9 +46,29 @@ if has lemo || has voice || has music; then  # Lemo-Opuscar pinned (99 styles) +
   echo "✓ lemo $(git -C "$L" rev-parse --short HEAD) ($(ls "$L/styles" | grep -vc '^_') style dirs)"
 fi
 
-if has vieneu; then  # Vietnamese TTS (Apache-2.0), via the vieneu-tts skill if present, else pinned pip install
-  VS=$(ls -d "$HOME"/.claude/skills/*/vieneu-tts "$HOME"/.claude/skills/synced/*/vieneu-tts 2>/dev/null | head -1 || true)
-  if [ -n "$VS" ]; then sh "$VS/scripts/setup.sh"; else echo "! vieneu-tts skill not found: enable it in claude.ai Skills"; fi
+if has vieneu; then  # VieNeu v3 Turbo, pinned dependencies and models
+  # Prefer the matching copy shipped with this repo. Standalone kits may
+  # still have a synced skill, including older releases with setup.sh.
+  vieneu_dirs=(
+    "$KIT/../vendor/vieneu-tts"
+    "$HOME/.claude/skills/vieneu-tts"
+    "$HOME"/.claude/skills/*/vieneu-tts
+    "$HOME"/.claude/skills/synced/*/vieneu-tts
+  )
+  installer=
+  for entry in install.sh setup.sh; do
+    for dir in "${vieneu_dirs[@]}"; do
+      if [ -f "$dir/scripts/$entry" ]; then
+        installer="$dir/scripts/$entry"
+        break 2
+      fi
+    done
+  done
+  if [ -z "$installer" ]; then
+    echo "VieNeu installer missing. Restore vendor/vieneu-tts or install the vieneu-tts skill." >&2
+    exit 1
+  fi
+  sh "$installer"
 fi
 
 if has ffmpeg; then  # FFmpeg 7+ (static, from PyPI imageio-ffmpeg) beside the system 6.x — never replaces it

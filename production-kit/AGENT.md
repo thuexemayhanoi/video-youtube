@@ -9,13 +9,18 @@ cd video-youtube && bash production-kit/install.sh      # ~30–60 phút lần �
 ```
 - Mạng của environment phải cho phép các host HuggingFace/PyTorch liệt kê ở đầu `install.sh` (environment "Mặc định" đã được thêm 2026-12-10).
 - Chỉ cài phần cần: `bash production-kit/install.sh vieneu ffmpeg whisper` (các phần: `whiteboard lemo vieneu ffmpeg whisper chatterbox acestep voice music`).
-- Sau khi cài: `vtts doctor` phải in `RESULT: OK`; `$FFMPEG9 -version` phải là 9.x.
+- Kiểm tra FFmpeg bằng `$FFMPEG9 -version` nếu đã cài phần `ffmpeg`. Bản VieNeu trong repo cần có sẵn `ffmpeg` và `ffprobe` trên PATH. Từ gốc repo, kiểm tra bằng Bash như sau.
+
+```bash
+TTS=("${VIENEU_TTS_HOME:-$HOME/.vieneu-tts}/venv/bin/python" -I vendor/vieneu-tts/scripts/vieneu_tts.py)
+"${TTS[@]}" doctor --smoke --verify
+```
 - Danh sách skill + model + giấy phép: `SKILLS.md`. Kết quả kiểm thử mới nhất: `CHECKPOINT.md`.
 
 ## 1. Chọn công cụ theo việc
 | Việc | Công cụ | Lệnh / ghi chú |
 |---|---|---|
-| Giọng Việt (mặc định) | VieNeu-TTS v3 Turbo (skill `vieneu-tts`), offline | `vtts synth script.json -o vo --name vo --lexicon lexicon.json` — luôn `--dry-run` trước; chỉ giọng v3 Turbo (bản v2 là CC BY-NC). Ghi công: "Giọng đọc: VieNeu-TTS (Phạm Nguyễn Ngọc Bảo), Apache-2.0" |
+| Giọng Việt (mặc định) | VieNeu-TTS v3 Turbo (skill `vieneu-tts`), offline | `"${TTS[@]}" script kichban.txt -o vo --lexicon lexicon.json` (bỏ `--lexicon lexicon.json` nếu chưa có từ điển). Chỉ dùng v3 Turbo vì v2 là CC BY-NC. Ghi công: "Giọng đọc: VieNeu-TTS (Phạm Nguyễn Ngọc Bảo), Apache-2.0" |
 | Giọng Việt online (dự phòng) | edge-tts `vi-VN-HoaiMyNeural` / `vi-VN-NamMinhNeural` | `SSL_CERT_FILE=/root/.ccr/ca-bundle.crt edge-tts --proxy "$HTTPS_PROXY" --voice vi-VN-HoaiMyNeural -f script.txt --write-media vo.mp3` (aiohttp bỏ qua biến proxy → phải truyền `--proxy`) |
 | Giọng Anh dẫn chuyện | Kokoro (Lemo) | `$LEMO_PY $LEMO/core/tts/tts.py lines.json out` (mẫu `qa/test60-v2/kokoro_lines.json`) — **không** cho Kokoro đọc tiếng Việt |
 | Giọng nhân vật biểu cảm (Anh) | Chatterbox 0.1.7 | `$CHATTERBOX_PY qa/test60-v2/chatterbox_run.py`; `exaggeration` 0.3–0.9, `cfg_weight` 0.3–0.5. **Chậm**: RTF 12–25 trên CPU (5 s audio ≈ 1–2 phút). Có watermark Perth. Không hỗ trợ tiếng Việt. Clone giọng chỉ khi có đồng ý bằng văn bản |
@@ -30,7 +35,7 @@ cd video-youtube && bash production-kit/install.sh      # ~30–60 phút lần �
 `$KIT` = `video-youtube/production-kit`.
 
 ## 2. Quy trình chuẩn 60 s (ví dụ chạy được: `tools/build_test60.sh`)
-1. Kịch bản → `vtts --dry-run` → sửa lexicon → `vtts synth` (QA PASS).
+1. Thử một câu bằng `"${TTS[@]}" say "Kiểm tra giọng đọc." -o thu.wav`, sửa từ điển rồi chạy `script` và kiểm tra báo cáo QA.
 2. Đặt từng câu (stem) vào slot hình (`slots.json`); không cần atempo nếu stem vừa slot.
 3. Nhạc ACE-Step (hoặc Lemo sampler) → khoảng −9 dB dưới giọng, `sidechaincompress threshold=0.04 ratio=6`.
 4. Foley tại các điểm chuyển cảnh.
