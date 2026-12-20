@@ -378,5 +378,49 @@
    "Khung hình rõ ràng, có bóng đổ và phản chiếu nhẹ trên sàn",
    "Không có vấn đề an toàn hay sai thời kỳ"
   ]
+ },
+ "DC013:c9f74576b69d16c1:v1": {
+  "score": 5.8,
+  "recognizable": true,
+  "safety_ok": true,
+  "period_ok": true,
+  "issues": [
+   "Tờ báo không gấp đôi như mô tả, chỉ có một nếp gấp rất mờ",
+   "Giấy chưa ngả vàng đủ rõ, màu hơi nhạt và sạch",
+   "Tên báo bị cắt ở hai mép (E GREYHAVEN COUR...)",
+   "Tít lớn vẫn rõ nét, chưa mờ như yêu cầu",
+   "Cột chữ là các vạch giả, không có độ chi tiết khi nhìn gần",
+   "Ánh sáng phẳng, chưa có không khí điện ảnh tối, thiếu vignette",
+   "Bàn gỗ lặp họa tiết, giấy thiếu nếp nhăn và vết ố",
+   "Ảnh minh họa nhà quá đơn giản"
+  ],
+  "strengths": [
+   "Nhận ra ngay là tờ báo cũ với tên báo, tít và bố cục cột",
+   "Kiểu chữ serif phù hợp báo thời kỳ đầu",
+   "Ảnh nhà tạo gợi ý bí ẩn",
+   "Không có nội dung vi phạm an toàn",
+   "Mặt bàn gỗ tối tạo tương phản tốt với giấy"
+  ]
+ },
+ "DC017:b0f69d1eea549f9e:v1": {
+  "score": 3.8,
+  "recognizable": false,
+  "safety_ok": true,
+  "period_ok": true,
+  "issues": [
+   "Không nhận ra ủng valenki: chỉ thấy một ống trụ cao, các khối đá tròn và một vật giống quai chuông, không có hình dáng ủng",
+   "Các khối xám giống đá cuội hơn là ủng nỉ, thiếu cổ ủng, mũi ủng và đế",
+   "Tất len chỉ là hai mảnh trắng nhỏ, cong, rời rạc, giống sừng hoặc băng vải, không giống đôi tất",
+   "Không có yếu tố lều như vải lều hoặc đồ đạc, bối cảnh là nền sỏi trống",
+   "Chất liệu nỉ thiếu sợi và bề mặt mờ, ảnh nhiễu hạt nhiều",
+   "Bố cục lộn xộn, vật thể nhỏ ở giữa khung, tỷ lệ các vật không hợp lý",
+   "Ánh sáng phẳng, thiếu điểm nhấn điện ảnh"
+  ],
+  "strengths": [
+   "Tông màu xám lạnh tạo không khí u ám",
+   "Không có nội dung vi phạm an toàn",
+   "Tất có họa tiết đan và viền đỏ gợi chất len",
+   "Có bóng đổ dưới vật thể giúp vật nằm trên nền"
+  ]
  }
 }

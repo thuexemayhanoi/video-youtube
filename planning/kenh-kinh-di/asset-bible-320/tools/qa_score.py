@@ -54,7 +54,10 @@ Với nhân vật/trang phục/hoạt cảnh: xét tỷ lệ cơ thể tự nhi�
 Chỉ trả về JSON một dòng: {{"score": số 0-10 (1 chữ số thập phân), "recognizable": true/false, "safety_ok": true/false, "period_ok": true/false, "issues": ["lỗi cần sửa ngắn gọn", ...], "strengths": ["..."]}}"""
     content = [{'type': 'image', 'source': {'type': 'base64', 'media_type': 'image/jpeg', 'data': base64.b64encode(buf.getvalue()).decode()}},
                {'type': 'text', 'text': rubric}]
-    txt = ask(content, model=VIS_MODEL, max_tokens=1500, output_config={'effort': 'low'})
+    schema = {'type': 'object', 'additionalProperties': False, 'required': ['score', 'recognizable', 'safety_ok', 'period_ok', 'issues', 'strengths'],
+              'properties': {'score': {'type': 'number'}, 'recognizable': {'type': 'boolean'}, 'safety_ok': {'type': 'boolean'}, 'period_ok': {'type': 'boolean'},
+                             'issues': {'type': 'array', 'items': {'type': 'string'}}, 'strengths': {'type': 'array', 'items': {'type': 'string'}}}}
+    txt = ask(content, model=VIS_MODEL, max_tokens=1500, output_config={'effort': 'low', 'format': {'type': 'json_schema', 'schema': schema}})
     m = re.search(r'\{.*\}', txt, re.S)
     return json.loads(m.group(0))
 

@@ -1,6 +1,6 @@
 # QA REPORT · Asset Bible 320
 
-Cập nhật: 2026-12-20 15:47 UTC. Sinh tự động bởi `tools/build_bible.py` từ `qa_results.json` (chấm bởi `tools/qa_score.py`).
+Cập nhật: 2026-12-20 15:48 UTC. Sinh tự động bởi `tools/build_bible.py` từ `qa_results.json` (chấm bởi `tools/qa_score.py`).
 
 Thang điểm: <5 FAIL (bắt buộc sửa) · 5–5,9 PASS BASIC · 6–6,9 PASS STANDARD · 7–7,9 PASS PRODUCTION · 8–10 PASS PREMIUM.
 
@@ -11,16 +11,16 @@ Bằng chứng: tài sản hình được render preview thật (`cine3d/kinhdi/
 | Hạng mục | Kế hoạch | Đã dựng | Đạt ≥5 | Điểm TB | Mới | Tái sử dụng | Điều chỉnh | Phân bố |
 |---|---|---|---|---|---|---|---|---|
 | NV Nhân vật 3D | 40 | 0 | 0 | — | 0 | 0 | 0 | —: 40 |
-| BC Bối cảnh 3D | 45 | 0 | 0 | — | 0 | 0 | 0 | —: 45 |
+| BC Bối cảnh 3D | 45 | 20 | 0 | — | 19 | 0 | 1 | —: 45 |
 | TP Trang phục | 30 | 0 | 0 | — | 0 | 0 | 0 | —: 30 |
-| DC Đạo cụ, đồ vật | 75 | 20 | 17 | 6.08 | 20 | 0 | 0 | FAIL: 1, PASS BASIC: 4, PASS STANDARD: 13, —: 57 |
+| DC Đạo cụ, đồ vật | 75 | 20 | 18 | 5.96 | 20 | 0 | 0 | FAIL: 2, PASS BASIC: 5, PASS STANDARD: 13, —: 55 |
 | PT Phương tiện | 15 | 0 | 0 | — | 0 | 0 | 0 | —: 15 |
 | HC Hoạt cảnh nhân vật | 30 | 0 | 0 | — | 0 | 0 | 0 | —: 30 |
 | FX Hiệu ứng hình ảnh | 25 | 0 | 0 | — | 0 | 0 | 0 | —: 25 |
-| AT Hiệu ứng âm thanh | 35 | 35 | 0 | — | 14 | 0 | 21 | —: 35 |
+| AT Hiệu ứng âm thanh | 35 | 35 | 35 | 7.99 | 14 | 0 | 21 | PASS PREMIUM: 34, PASS PRODUCTION: 1 |
 | NH Nhạc nền | 10 | 0 | 0 | — | 0 | 0 | 0 | —: 10 |
 | DH Đồ họa, bản đồ, hồ sơ | 15 | 0 | 0 | — | 0 | 0 | 0 | —: 15 |
-| **Tổng** | **320** | **55** | **17** | | 34 | 0 | 21 | |
+| **Tổng** | **320** | **75** | **53** | | 53 | 0 | 22 | |
 
 Video có danh sách tài sản: 30/30 · ID trùng: 0 · tài sản thiếu file: 0
 
@@ -66,26 +66,26 @@ Video có danh sách tài sản: 30/30 · ID trùng: 0 · tài sản thiếu fil
 - NV038 Gia đình Mỹ chuyển nhà — Chưa dựng: 
 - NV039 Nhà khoa học phả hệ ADN 2022 — Chưa dựng: 
 - NV040 Cảnh sát Ý 1970s–80s — Chưa dựng: 
-- BC001 Bàn điều tra hồ sơ — Chưa dựng: 
-- BC002 Phòng lưu trữ hồ sơ — Chưa dựng: 
-- BC003 Phòng thẩm vấn — Chưa dựng: 
-- BC004 Tòa soạn báo — Chưa dựng: 
-- BC005 Sườn đèo tuyết Ural đêm — Chưa dựng: 
-- BC006 Bìa rừng tuyết tùng & lửa trại tàn — Chưa dựng: 
-- BC007 Rừng núi Mỹ đêm mưa/tuyết — Chưa dựng: 
-- BC008 Bãi biển Somerton 1948 — Chưa dựng: 
-- BC009 Đồi Tuscany đêm — Chưa dựng: 
-- BC010 Thung lũng Isdal — Chưa dựng: 
-- BC011 Phòng khách sạn châu Âu — Chưa dựng: 
-- BC012 Phòng gửi hành lý ga tàu — Chưa dựng: 
-- BC013 Trang trại Bavaria 1920s — Chưa dựng: 
-- BC014 Gác mái gỗ — Chưa dựng: 
-- BC015 Rừng ven hồ Phần Lan — Chưa dựng: 
-- BC016 Con đường đất vắng có xe đậu — Chưa dựng: 
-- BC017 Phố San Francisco đêm 1969 — Chưa dựng: 
-- BC018 Phố French Quarter 1919 — Chưa dựng: 
-- BC019 Phòng khách nhà gỗ cổ — Chưa dựng: 
-- BC020 Đồi Vintém đêm — Chưa dựng: 
+- BC001 Bàn điều tra hồ sơ — Đã dựng, chờ QA: 
+- BC002 Phòng lưu trữ hồ sơ — Đã dựng, chờ QA: 
+- BC003 Phòng thẩm vấn — Đã dựng, chờ QA: hơi tối, chi tiết tường ít
+- BC004 Tòa soạn báo — Đã dựng, chờ QA: 
+- BC005 Sườn đèo tuyết Ural đêm — Đã dựng, chờ QA: thông dạng tầng cách điệu
+- BC006 Bìa rừng tuyết tùng & lửa trại tàn — Đã dựng, chờ QA: cây dạng tầng cách điệu
+- BC007 Rừng núi Mỹ đêm mưa/tuyết — Đã dựng, chờ QA: tối, mặt đường đơn giản
+- BC008 Bãi biển Somerton 1948 — Đã dựng, chờ QA: khoảng cát tiền cảnh trống
+- BC009 Đồi Tuscany đêm — Đã dựng, chờ QA: 
+- BC010 Thung lũng Isdal — Đã dựng, chờ QA: màu hơi nhạt
+- BC011 Phòng khách sạn châu Âu — Đã dựng, chờ QA: 
+- BC012 Phòng gửi hành lý ga tàu — Đã dựng, chờ QA: 
+- BC013 Trang trại Bavaria 1920s — Đã dựng, chờ QA: mặt chuồng tối, ít chi tiết gỗ
+- BC014 Gác mái gỗ — Đã dựng, chờ QA: tối, rơm sàn đơn giản
+- BC015 Rừng ven hồ Phần Lan — Đã dựng, chờ QA: rừng xa đồng nhất
+- BC016 Con đường đất vắng có xe đậu — Đã dựng, chờ QA: 
+- BC017 Phố San Francisco đêm 1969 — Đã dựng, chờ QA: nhà Victorian còn khối, chưa rõ độ dốc, sương phẳng — cần nâng cấp
+- BC018 Phố French Quarter 1919 — Đã dựng, chờ QA: tối, đá lát ướt chưa nổi
+- BC019 Phòng khách nhà gỗ cổ — Đã dựng, chờ QA: ghế bành dạng khối
+- BC020 Đồi Vintém đêm — Đã dựng, chờ QA: vịnh nước bị đất che, đèn thành phố nhỏ
 - BC021 Phố đô thị Mỹ 1930s–40s — Chưa dựng: 
 - BC022 Boong tàu buồm giữa biển sương — Chưa dựng: 
 - BC023 Khoang thuyền trưởng — Chưa dựng: 
@@ -141,9 +141,8 @@ Video có danh sách tài sản: 30/30 · ID trùng: 0 · tài sản thiếu fil
 - TP028 Đồ cắm trại Phần Lan 1960 — Chưa dựng: 
 - TP029 Áo khoác tối & mũ lưỡi trai 2009 — Chưa dựng: 
 - TP030 Đồng phục carabinieri 1970s — Chưa dựng: 
-- DC013 Tờ báo cũ — Đã dựng, chờ QA: kiểu chữ chưa đổi theo thời kỳ
 - DC015 Lều bạt rách — Cần sửa (FAIL) · 4.5: Lều trông như tấm bạt mỏng gập lại, trôi nổi trên mặt tuyết, không có điểm tiếp xúc hay bóng đổ nên không chạm đất; Chỉ có hai cọc mảnh, cấu trúc không đủ để đỡ tấm bạt; Không thấy tuyết phủ lên lều; 
-- DC017 Ủng nỉ & tất len — Đã dựng, chờ QA: hình ủng còn đơn giản (ống + bàn chân ghép khối)
+- DC017 Ủng nỉ & tất len — Cần sửa (FAIL) · 3.8: Không nhận ra ủng valenki: chỉ thấy một ống trụ cao, các khối đá tròn và một vật giống quai chuông, không có hình dáng ủng; Các khối xám giống đá cuội hơn là ủng nỉ, thiếu cổ ủng, mũi ủng và đế; Tất l
 - DC021 Sách thơ & mẩu giấy 'Tamám Shud' — Chưa dựng: 
 - DC022 Bao thuốc & hộp diêm 1940s — Chưa dựng: 
 - DC023 Quần áo cắt nhãn & kéo — Chưa dựng: 
@@ -269,41 +268,6 @@ Video có danh sách tài sản: 30/30 · ID trùng: 0 · tài sản thiếu fil
 - FX023 Chuyển cảnh giấy cũ cháy viền — Chưa dựng: 
 - FX024 Băng giá trên kính — Chưa dựng: 
 - FX025 Hoàng hôn chuyển đêm — Chưa dựng: 
-- AT001 Gió núi gào — Đã dựng, chờ QA: 
-- AT002 Bão tuyết rít — Đã dựng, chờ QA: 
-- AT003 Bước chân trên tuyết — Đã dựng, chờ QA: 
-- AT004 Sàn gỗ kẽo kẹt — Đã dựng, chờ QA: 
-- AT005 Sóng vỗ bờ — Đã dựng, chờ QA: 
-- AT006 Thân tàu gỗ & sóng mạn — Đã dựng, chờ QA: 
-- AT007 Buồm phần phật — Đã dựng, chờ QA: 
-- AT008 Đồng hồ tích tắc — Đã dựng, chờ QA: 
-- AT009 Máy đánh chữ — Đã dựng, chờ QA: 
-- AT010 Giấy sột soạt — Đã dựng, chờ QA: 
-- AT011 Ù trầm sub-bass — Đã dựng, chờ QA: 
-- AT012 Mưa trên mái — Đã dựng, chờ QA: 
-- AT013 Gió rừng xào xạc — Đã dựng, chờ QA: 
-- AT014 Côn trùng đêm — Đã dựng, chờ QA: 
-- AT015 Tàu hơi nước & ray — Đã dựng, chờ QA: 
-- AT016 Cabin phản lực — Đã dựng, chờ QA: 
-- AT017 Gió rít cửa máy bay — Đã dựng, chờ QA: 
-- AT018 Chuông điện thoại quay số — Đã dựng, chờ QA: 
-- AT019 Siêu thị & máy tính tiền — Đã dựng, chờ QA: 
-- AT020 Còi cảnh sát hiện đại — Đã dựng, chờ QA: 
-- AT021 Còi thổi cảnh sát 1888 — Đã dựng, chờ QA: 
-- AT022 Vó ngựa & bánh xe gỗ — Đã dựng, chờ QA: 
-- AT023 Cửa kẽo kẹt mở — Đã dựng, chờ QA: 
-- AT024 Còi sương mù & chuông phao — Đã dựng, chờ QA: 
-- AT025 Gió cát đồi cát — Đã dựng, chờ QA: 
-- AT026 Cú & quạ — Đã dựng, chờ QA: 
-- AT027 Lửa trại lách tách — Đã dựng, chờ QA: 
-- AT028 Nước sông chảy — Đã dựng, chờ QA: 
-- AT029 Máy quay quay tay — Đã dựng, chờ QA: 
-- AT030 Khóa cửa & then cài — Đã dựng, chờ QA: 
-- AT031 Động cơ ô tô xa — Đã dựng, chờ QA: 
-- AT032 Đám đông phố đêm — Đã dựng, chờ QA: 
-- AT033 Máy tính CRT — Đã dựng, chờ QA: 
-- AT034 Xé phong bì — Đã dựng, chờ QA: 
-- AT035 Búa thẩm phán & phòng xử — Đã dựng, chờ QA: 
 - NH001 Drone chủ đề kênh — Chưa dựng: 
 - NH002 Piano thưa u buồn — Chưa dựng: 
 - NH003 Jazz 1919 tự sáng tác — Chưa dựng: 
@@ -335,39 +299,40 @@ Video có danh sách tài sản: 30/30 · ID trùng: 0 · tài sản thiếu fil
 - DC003 Kính lúp (5.6): Văn bản trên giấy bị lặp và chồng lên nhau, nhiều dòng đè lên nhau gây rối và trông như lỗi dựng; Kính lúp không có hiệu ứng phóng đại thật, vùng trong kính chỉ bị mờ/sáng trắng; Vành đồng không đủ xỉ
 - DC005 Đèn pin (5.8): Chùm sáng thể tích gần như không thấy, chỉ có một vệt sáng mờ trên sàn và không có tia sáng trong không khí; Hình khối đơn giản, ít chi tiết: thiếu kính/phản xạ ở đầu đèn, ít vít, đường nối và vân kim
 - DC008 Điện thoại quay số (5.8): Đĩa quay số phẳng và sáng trắng, thiếu lỗ ngón tay rõ ràng và không có số; Tổ hợp ống nghe và thân máy chưa thuyết phục: tay cầm mỏng, đế nhỏ, thân hình nêm, không có giá đỡ ống nghe; Dây xoắn ngắn, r
+- DC013 Tờ báo cũ (5.8): Tờ báo không gấp đôi như mô tả, chỉ có một nếp gấp rất mờ; Giấy chưa ngả vàng đủ rõ, màu hơi nhạt và sạch; Tên báo bị cắt ở hai mép (E GREYHAVEN COUR...); Tít lớn vẫn rõ nét, chưa mờ như yêu cầu; Cột 
 - DC016 Ván trượt tuyết gỗ (5.6): Ván trượt quá mảnh và mỏng, giống que hoặc cành cây hơn là ván trượt; Dây da và chỗ đặt chân gần như không thấy, chỉ có một móc nhỏ; Phần đầu ván cong chưa rõ, thiếu độ dày và vân gỗ; Tuyết phẳng, đơn
 
 ## Sẵn sàng theo video
 
 | Video | Vụ án | Tài sản | Đạt QA | Dùng chung | Đặc thù |
 |---|---|---|---|---|---|
-| KA01 | Thảm kịch đèo Dyatlov | 49 | 9 | 35 | 14 |
-| KA02 | Người đàn ông Somerton (Tamám Shud) | 54 | 8 | 47 | 7 |
-| KA03 | Người phụ nữ Isdal | 40 | 7 | 35 | 5 |
-| KA04 | Thảm án Hinterkaifeck | 52 | 9 | 46 | 6 |
-| KA05 | Kẻ sát nhân Zodiac | 51 | 9 | 49 | 2 |
-| KA06 | Kẻ cầm rìu New Orleans | 53 | 9 | 43 | 10 |
-| KA07 | Hai xác chết đeo mặt nạ chì | 39 | 6 | 31 | 8 |
-| KA08 | Tàu ma Mary Celeste | 43 | 6 | 33 | 10 |
-| KA09 | Ba người gác hải đăng Flannan | 53 | 8 | 43 | 10 |
-| KA10 | Quái nhân 21 khuôn mặt (Glico-Morinaga) | 50 | 8 | 44 | 6 |
-| KA11 | D.B. Cooper | 47 | 7 | 32 | 15 |
-| KA12 | Năm người hạt Yuba | 50 | 9 | 45 | 5 |
-| KA13 | Ai đã đặt Bella vào cây du? | 46 | 7 | 39 | 7 |
-| KA14 | Thuốc Tylenol tẩm độc Chicago | 46 | 8 | 39 | 7 |
-| KA15 | Sự biến mất của Louis Le Prince | 43 | 8 | 37 | 6 |
-| KA16 | Án rìu Villisca | 48 | 10 | 47 | 1 |
-| KA17 | Jack the Ripper | 49 | 8 | 44 | 5 |
-| KA18 | Thảm án Setagaya | 40 | 7 | 37 | 3 |
-| KA19 | Bóng ma Texarkana | 57 | 9 | 56 | 1 |
-| KA20 | Thảm án hồ Bodom | 45 | 8 | 40 | 5 |
-| KA21 | Peter Bergmann | 42 | 6 | 36 | 6 |
-| KA22 | Người canh chừng (The Watcher) | 40 | 7 | 38 | 2 |
-| KA23 | Ngôi nhà Amityville | 46 | 8 | 45 | 1 |
-| KA24 | Vụ Lizzie Borden | 45 | 8 | 44 | 1 |
-| KA25 | Người phụ nữ ở đồi cát (Lady of the Dunes) | 40 | 8 | 39 | 1 |
-| KA26 | Thược Dược Đen (Black Dahlia) | 49 | 9 | 48 | 1 |
-| KA27 | Đồ tể Cleveland | 40 | 8 | 39 | 1 |
-| KA28 | Quái vật Florence | 43 | 8 | 39 | 4 |
-| KA29 | Kẻ giết người hầu ở Austin | 38 | 7 | 38 | 0 |
-| KA30 | Cái chết của Mary Rogers | 46 | 6 | 43 | 3 |
+| KA01 | Thảm kịch đèo Dyatlov | 49 | 16 | 35 | 14 |
+| KA02 | Người đàn ông Somerton (Tamám Shud) | 54 | 16 | 47 | 7 |
+| KA03 | Người phụ nữ Isdal | 40 | 12 | 35 | 5 |
+| KA04 | Thảm án Hinterkaifeck | 52 | 18 | 46 | 6 |
+| KA05 | Kẻ sát nhân Zodiac | 51 | 19 | 49 | 2 |
+| KA06 | Kẻ cầm rìu New Orleans | 53 | 18 | 43 | 10 |
+| KA07 | Hai xác chết đeo mặt nạ chì | 39 | 11 | 31 | 8 |
+| KA08 | Tàu ma Mary Celeste | 43 | 12 | 33 | 10 |
+| KA09 | Ba người gác hải đăng Flannan | 53 | 16 | 43 | 10 |
+| KA10 | Quái nhân 21 khuôn mặt (Glico-Morinaga) | 50 | 17 | 44 | 6 |
+| KA11 | D.B. Cooper | 47 | 14 | 32 | 15 |
+| KA12 | Năm người hạt Yuba | 50 | 17 | 45 | 5 |
+| KA13 | Ai đã đặt Bella vào cây du? | 46 | 14 | 39 | 7 |
+| KA14 | Thuốc Tylenol tẩm độc Chicago | 46 | 16 | 39 | 7 |
+| KA15 | Sự biến mất của Louis Le Prince | 43 | 14 | 37 | 6 |
+| KA16 | Án rìu Villisca | 48 | 18 | 47 | 1 |
+| KA17 | Jack the Ripper | 49 | 16 | 44 | 5 |
+| KA18 | Thảm án Setagaya | 40 | 13 | 37 | 3 |
+| KA19 | Bóng ma Texarkana | 57 | 20 | 56 | 1 |
+| KA20 | Thảm án hồ Bodom | 45 | 16 | 40 | 5 |
+| KA21 | Peter Bergmann | 42 | 10 | 36 | 6 |
+| KA22 | Người canh chừng (The Watcher) | 40 | 16 | 38 | 2 |
+| KA23 | Ngôi nhà Amityville | 46 | 16 | 45 | 1 |
+| KA24 | Vụ Lizzie Borden | 45 | 16 | 44 | 1 |
+| KA25 | Người phụ nữ ở đồi cát (Lady of the Dunes) | 40 | 13 | 39 | 1 |
+| KA26 | Thược Dược Đen (Black Dahlia) | 49 | 18 | 48 | 1 |
+| KA27 | Đồ tể Cleveland | 40 | 13 | 39 | 1 |
+| KA28 | Quái vật Florence | 43 | 16 | 39 | 4 |
+| KA29 | Kẻ giết người hầu ở Austin | 38 | 14 | 38 | 0 |
+| KA30 | Cái chết của Mary Rogers | 46 | 13 | 43 | 3 |

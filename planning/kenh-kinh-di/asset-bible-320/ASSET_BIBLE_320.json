@@ -1,6 +1,6 @@
 {
  "title": "Asset Bible 320 · Kênh kinh dị (30 vụ án bí ẩn)",
- "updated": "2026-12-20 15:47 UTC",
+ "updated": "2026-12-20 15:48 UTC",
  "categories": {
   "NV": {
    "ten": "Nhân vật 3D",
@@ -977,12 +977,12 @@
    "hang_muc": "Bối cảnh 3D",
    "ten": "Bàn điều tra hồ sơ",
    "mo_ta": "Bàn gỗ tối màu với đèn bàn, giấy tờ và hộp hồ sơ, ánh sáng ấm, đặt trong phòng tối.",
-   "duong_dan": "",
-   "preview": "",
-   "nguon": "",
-   "giay_phep": "",
-   "nguon_goc": "",
-   "tai_su_dung_tu": "desk",
+   "duong_dan": "cine3d/kinhdi/bc.js#BC001",
+   "preview": "cine3d/kinhdi/previews/BC001.jpg",
+   "nguon": "engine/sets.js desk (Poly Haven CC0: tea_set_01, desk_lamp_arm_01, vân gỗ walnut) + thêm hồ sơ/bảng ghim/ghế procedural",
+   "giay_phep": "CC0 (Poly Haven) + MIT (mã dự án)",
+   "nguon_goc": "Điều chỉnh từ có sẵn",
+   "tai_su_dung_tu": "cine3d/engine/sets.js#desk",
    "video_su_dung": [
     "KA01",
     "KA02",
@@ -1016,23 +1016,23 @@
     "KA30"
    ],
    "dung_chung": true,
-   "trang_thai": "Chưa dựng",
+   "trang_thai": "Đã dựng, chờ QA",
    "diem_qa": null,
    "xep_loai": "",
    "loi_can_sua": [],
    "bang_chung_qa": "",
-   "tu_kiem_tra": ""
+   "tu_kiem_tra": "đã xem preview (64922 tam giác, build 190 ms): bàn gỗ, đèn bàn ấm, hồ sơ, bảng ghim; đã bỏ quả cầu bokeh trôi nổi, sửa màu gáy sách"
   },
   {
    "id": "BC002",
    "hang_muc": "Bối cảnh 3D",
    "ten": "Phòng lưu trữ hồ sơ",
    "mo_ta": "Dãy kệ kim loại xếp hộp các-tông đánh số, đèn huỳnh quang nhấp nháy, bụi lơ lửng.",
-   "duong_dan": "",
-   "preview": "",
-   "nguon": "",
-   "giay_phep": "",
-   "nguon_goc": "",
+   "duong_dan": "cine3d/kinhdi/bc.js#BC002",
+   "preview": "cine3d/kinhdi/previews/BC002.jpg",
+   "nguon": "procedural three.js (cine3d/kinhdi/lib/setkit.js; skyDome từ cine3d/engine/sets.js)",
+   "giay_phep": "MIT (mã dự án)",
+   "nguon_goc": "Mới",
    "tai_su_dung_tu": "",
    "video_su_dung": [
     "KA01",
@@ -1067,23 +1067,23 @@
     "KA30"
    ],
    "dung_chung": true,
-   "trang_thai": "Chưa dựng",
+   "trang_thai": "Đã dựng, chờ QA",
    "diem_qa": null,
    "xep_loai": "",
    "loi_can_sua": [],
    "bang_chung_qa": "",
-   "tu_kiem_tra": ""
+   "tu_kiem_tra": "đã xem preview (1164 tam giác, build 122 ms): dãy kệ hộp hồ sơ, đèn huỳnh quang (1 bóng nhấp nháy theo times), bụi; bố cục sâu tốt"
   },
   {
    "id": "BC003",
    "hang_muc": "Bối cảnh 3D",
    "ten": "Phòng thẩm vấn",
    "mo_ta": "Phòng tường xám có bàn kim loại, hai ghế và một bóng đèn treo; nội thất thay theo thời kỳ.",
-   "duong_dan": "",
-   "preview": "",
-   "nguon": "",
-   "giay_phep": "",
-   "nguon_goc": "",
+   "duong_dan": "cine3d/kinhdi/bc.js#BC003",
+   "preview": "cine3d/kinhdi/previews/BC003.jpg",
+   "nguon": "procedural three.js (cine3d/kinhdi/lib/setkit.js; skyDome từ cine3d/engine/sets.js)",
+   "giay_phep": "MIT (mã dự án)",
+   "nguon_goc": "Mới",
    "tai_su_dung_tu": "",
    "video_su_dung": [
     "KA05",
@@ -1097,23 +1097,25 @@
     "KA28"
    ],
    "dung_chung": true,
-   "trang_thai": "Chưa dựng",
+   "trang_thai": "Đã dựng, chờ QA",
    "diem_qa": null,
    "xep_loai": "",
-   "loi_can_sua": [],
+   "loi_can_sua": [
+    "hơi tối, chi tiết tường ít"
+   ],
    "bang_chung_qa": "",
-   "tu_kiem_tra": ""
+   "tu_kiem_tra": "đã xem preview (712 tam giác, build 74 ms): phòng xám, bàn ghế kim loại, gương một chiều, cửa thép, đèn treo; đã giảm quầng sáng, tăng đèn"
   },
   {
    "id": "BC004",
    "hang_muc": "Bối cảnh 3D",
    "ten": "Tòa soạn báo",
    "mo_ta": "Phòng lớn đặt nhiều bàn, máy đánh chữ, chồng báo và đèn treo; trang trí đổi theo các giai đoạn 1841–1984.",
-   "duong_dan": "",
-   "preview": "",
-   "nguon": "",
-   "giay_phep": "",
-   "nguon_goc": "",
+   "duong_dan": "cine3d/kinhdi/bc.js#BC004",
+   "preview": "cine3d/kinhdi/previews/BC004.jpg",
+   "nguon": "procedural three.js (cine3d/kinhdi/lib/setkit.js; skyDome từ cine3d/engine/sets.js)",
+   "giay_phep": "MIT (mã dự án)",
+   "nguon_goc": "Mới",
    "tai_su_dung_tu": "desk",
    "video_su_dung": [
     "KA05",
@@ -1127,179 +1129,189 @@
     "KA30"
    ],
    "dung_chung": true,
-   "trang_thai": "Chưa dựng",
+   "trang_thai": "Đã dựng, chờ QA",
    "diem_qa": null,
    "xep_loai": "",
    "loi_can_sua": [],
    "bang_chung_qa": "",
-   "tu_kiem_tra": ""
+   "tu_kiem_tra": "đã xem preview (2186 tam giác, build 89 ms): 12 bàn tòa soạn, máy chữ, chồng báo, đèn chụp xanh, cửa sổ cao; tốt"
   },
   {
    "id": "BC005",
    "hang_muc": "Bối cảnh 3D",
    "ten": "Sườn đèo tuyết Ural đêm",
    "mo_ta": "Sườn núi trọc phủ tuyết, gió thổi bụi tuyết, trời đêm xanh đen, phía xa là rặng tuyết tùng.",
-   "duong_dan": "",
-   "preview": "",
-   "nguon": "",
-   "giay_phep": "",
-   "nguon_goc": "",
+   "duong_dan": "cine3d/kinhdi/bc.js#BC005",
+   "preview": "cine3d/kinhdi/previews/BC005.jpg",
+   "nguon": "procedural three.js (cine3d/kinhdi/lib/setkit.js; skyDome từ cine3d/engine/sets.js)",
+   "giay_phep": "MIT (mã dự án)",
+   "nguon_goc": "Mới",
    "tai_su_dung_tu": "",
    "video_su_dung": [
     "KA01"
    ],
    "dung_chung": false,
-   "trang_thai": "Chưa dựng",
+   "trang_thai": "Đã dựng, chờ QA",
    "diem_qa": null,
    "xep_loai": "",
-   "loi_can_sua": [],
+   "loi_can_sua": [
+    "thông dạng tầng cách điệu"
+   ],
    "bang_chung_qa": "",
-   "tu_kiem_tra": ""
+   "tu_kiem_tra": "đã xem preview (59468 tam giác, build 223 ms): sườn dốc tuyết Ural, đá kurumnik phủ tuyết, thông lùn, tuyết bay, sương; góc máy từ trên dốc nhìn xuống"
   },
   {
    "id": "BC006",
    "hang_muc": "Bối cảnh 3D",
    "ten": "Bìa rừng tuyết tùng & lửa trại tàn",
    "mo_ta": "Rừng tuyết tùng phủ tuyết dày, dưới gốc cây lớn còn đống lửa đã tàn.",
-   "duong_dan": "",
-   "preview": "",
-   "nguon": "",
-   "giay_phep": "",
-   "nguon_goc": "",
+   "duong_dan": "cine3d/kinhdi/bc.js#BC006",
+   "preview": "cine3d/kinhdi/previews/BC006.jpg",
+   "nguon": "procedural three.js (cine3d/kinhdi/lib/setkit.js; skyDome từ cine3d/engine/sets.js)",
+   "giay_phep": "MIT (mã dự án)",
+   "nguon_goc": "Mới",
    "tai_su_dung_tu": "forest",
    "video_su_dung": [
     "KA01"
    ],
    "dung_chung": false,
-   "trang_thai": "Chưa dựng",
+   "trang_thai": "Đã dựng, chờ QA",
    "diem_qa": null,
    "xep_loai": "",
-   "loi_can_sua": [],
+   "loi_can_sua": [
+    "cây dạng tầng cách điệu"
+   ],
    "bang_chung_qa": "",
-   "tu_kiem_tra": ""
+   "tu_kiem_tra": "đã xem preview (25958 tam giác, build 178 ms): bìa rừng tuyết, bếp lửa tàn (vòng đá, củi cháy, than đỏ nhấp nháy, khói), cây tuyết tùng; không người"
   },
   {
    "id": "BC007",
    "hang_muc": "Bối cảnh 3D",
    "ten": "Rừng núi Mỹ đêm mưa/tuyết",
    "mo_ta": "Rừng thông Tây Bắc Mỹ, có thể đổi giữa mưa và tuyết, kèm con đường đất ngoằn ngoèo.",
-   "duong_dan": "",
-   "preview": "",
-   "nguon": "",
-   "giay_phep": "",
-   "nguon_goc": "",
+   "duong_dan": "cine3d/kinhdi/bc.js#BC007",
+   "preview": "cine3d/kinhdi/previews/BC007.jpg",
+   "nguon": "procedural three.js (cine3d/kinhdi/lib/setkit.js; skyDome từ cine3d/engine/sets.js)",
+   "giay_phep": "MIT (mã dự án)",
+   "nguon_goc": "Mới",
    "tai_su_dung_tu": "forest",
    "video_su_dung": [
     "KA11",
     "KA12"
    ],
    "dung_chung": true,
-   "trang_thai": "Chưa dựng",
+   "trang_thai": "Đã dựng, chờ QA",
    "diem_qa": null,
    "xep_loai": "",
-   "loi_can_sua": [],
+   "loi_can_sua": [
+    "tối, mặt đường đơn giản"
+   ],
    "bang_chung_qa": "",
-   "tu_kiem_tra": ""
+   "tu_kiem_tra": "đã xem preview (40472 tam giác, build 128 ms): rừng núi Mỹ đêm mưa (opts.weather='snow' cho tuyết), đường quanh co, mưa động; đã sửa ánh trăng lọt khe cây gây vệt trắng"
   },
   {
    "id": "BC008",
    "hang_muc": "Bối cảnh 3D",
    "ten": "Bãi biển Somerton 1948",
    "mo_ta": "Bãi cát dài có bờ kè đá, nước biển xám, buổi sớm âm u.",
-   "duong_dan": "",
-   "preview": "",
-   "nguon": "",
-   "giay_phep": "",
-   "nguon_goc": "",
+   "duong_dan": "cine3d/kinhdi/bc.js#BC008",
+   "preview": "cine3d/kinhdi/previews/BC008.jpg",
+   "nguon": "procedural three.js (cine3d/kinhdi/lib/setkit.js; skyDome từ cine3d/engine/sets.js)",
+   "giay_phep": "MIT (mã dự án)",
+   "nguon_goc": "Mới",
    "tai_su_dung_tu": "island",
    "video_su_dung": [
     "KA02"
    ],
    "dung_chung": false,
-   "trang_thai": "Chưa dựng",
+   "trang_thai": "Đã dựng, chờ QA",
    "diem_qa": null,
    "xep_loai": "",
-   "loi_can_sua": [],
+   "loi_can_sua": [
+    "khoảng cát tiền cảnh trống"
+   ],
    "bang_chung_qa": "",
-   "tu_kiem_tra": ""
+   "tu_kiem_tra": "đã xem preview (70824 tam giác, build 162 ms): bãi cát Somerton có gợn, tường kè bậc thang, lan can, đèn gas, nhà phố 1940s, biển xám xa; sương nhẹ"
   },
   {
    "id": "BC009",
    "hang_muc": "Bối cảnh 3D",
    "ten": "Đồi Tuscany đêm",
    "mo_ta": "Đồi nho và hàng bách thẳng tắp dưới ánh trăng, có lối đất nhỏ chạy qua.",
-   "duong_dan": "",
-   "preview": "",
-   "nguon": "",
-   "giay_phep": "",
-   "nguon_goc": "",
+   "duong_dan": "cine3d/kinhdi/bc.js#BC009",
+   "preview": "cine3d/kinhdi/previews/BC009.jpg",
+   "nguon": "procedural three.js (cine3d/kinhdi/lib/setkit.js; skyDome từ cine3d/engine/sets.js)",
+   "giay_phep": "MIT (mã dự án)",
+   "nguon_goc": "Mới",
    "tai_su_dung_tu": "meadow",
    "video_su_dung": [
     "KA28"
    ],
    "dung_chung": false,
-   "trang_thai": "Chưa dựng",
+   "trang_thai": "Đã dựng, chờ QA",
    "diem_qa": null,
    "xep_loai": "",
    "loi_can_sua": [],
    "bang_chung_qa": "",
-   "tu_kiem_tra": ""
+   "tu_kiem_tra": "đã xem preview (52922 tam giác, build 126 ms): đồi Tuscany đêm: hàng nho, bách thẳng, lối đất, trang trại có cửa sổ sáng, trăng sao; đã đổi địa hình dốc xuống để thấy chiều sâu"
   },
   {
    "id": "BC010",
    "hang_muc": "Bối cảnh 3D",
    "ten": "Thung lũng Isdal",
    "mo_ta": "Thung lũng đá dốc với bạch dương và rêu xám, sương lạnh phủ thấp.",
-   "duong_dan": "",
-   "preview": "",
-   "nguon": "",
-   "giay_phep": "",
-   "nguon_goc": "",
+   "duong_dan": "cine3d/kinhdi/bc.js#BC010",
+   "preview": "cine3d/kinhdi/previews/BC010.jpg",
+   "nguon": "procedural three.js (cine3d/kinhdi/lib/setkit.js; skyDome từ cine3d/engine/sets.js)",
+   "giay_phep": "MIT (mã dự án)",
+   "nguon_goc": "Mới",
    "tai_su_dung_tu": "forest",
    "video_su_dung": [
     "KA03"
    ],
    "dung_chung": false,
-   "trang_thai": "Chưa dựng",
+   "trang_thai": "Đã dựng, chờ QA",
    "diem_qa": null,
    "xep_loai": "",
-   "loi_can_sua": [],
+   "loi_can_sua": [
+    "màu hơi nhạt"
+   ],
    "bang_chung_qa": "",
-   "tu_kiem_tra": ""
+   "tu_kiem_tra": "đã xem preview (47594 tam giác, build 137 ms): thung lũng Isdal: sườn chữ V, cỏ, đá tảng, vách đá, bạch dương trụi, sương lớp"
   },
   {
    "id": "BC011",
    "hang_muc": "Bối cảnh 3D",
    "ten": "Phòng khách sạn châu Âu",
    "mo_ta": "Phòng khách sạn nhỏ có giường đơn, đèn ngủ, rèm dày; nội thất đổi theo năm 1970 hoặc 2009.",
-   "duong_dan": "",
-   "preview": "",
-   "nguon": "",
-   "giay_phep": "",
-   "nguon_goc": "",
+   "duong_dan": "cine3d/kinhdi/bc.js#BC011",
+   "preview": "cine3d/kinhdi/previews/BC011.jpg",
+   "nguon": "procedural three.js (cine3d/kinhdi/lib/setkit.js; skyDome từ cine3d/engine/sets.js)",
+   "giay_phep": "MIT (mã dự án)",
+   "nguon_goc": "Mới",
    "tai_su_dung_tu": "apartment_night",
    "video_su_dung": [
     "KA03",
     "KA21"
    ],
    "dung_chung": true,
-   "trang_thai": "Chưa dựng",
+   "trang_thai": "Đã dựng, chờ QA",
    "diem_qa": null,
    "xep_loai": "",
    "loi_can_sua": [],
    "bang_chung_qa": "",
-   "tu_kiem_tra": ""
+   "tu_kiem_tra": "đã xem preview (864 tam giác, build 132 ms): phòng khách sạn 1970 (opts.era 2009): giấy dán tường hoa, giường, đèn ngủ đổ bóng, rèm, cửa sổ đêm, bàn ghế"
   },
   {
    "id": "BC012",
    "hang_muc": "Bối cảnh 3D",
    "ten": "Phòng gửi hành lý ga tàu",
    "mo_ta": "Quầy gỗ phía trước, kệ xếp vali gắn thẻ số, ánh đèn vàng.",
-   "duong_dan": "",
-   "preview": "",
-   "nguon": "",
-   "giay_phep": "",
-   "nguon_goc": "",
+   "duong_dan": "cine3d/kinhdi/bc.js#BC012",
+   "preview": "cine3d/kinhdi/previews/BC012.jpg",
+   "nguon": "procedural three.js (cine3d/kinhdi/lib/setkit.js; skyDome từ cine3d/engine/sets.js)",
+   "giay_phep": "MIT (mã dự án)",
+   "nguon_goc": "Mới",
    "tai_su_dung_tu": "",
    "video_su_dung": [
     "KA02",
@@ -1307,90 +1319,96 @@
     "KA21"
    ],
    "dung_chung": true,
-   "trang_thai": "Chưa dựng",
+   "trang_thai": "Đã dựng, chờ QA",
    "diem_qa": null,
    "xep_loai": "",
    "loi_can_sua": [],
    "bang_chung_qa": "",
-   "tu_kiem_tra": ""
+   "tu_kiem_tra": "đã xem preview (824 tam giác, build 98 ms): phòng gửi hành lý: quầy gỗ, chuông, kệ vali có thẻ, biển LEFT LUGGAGE, đèn treo, bụi; đã sửa biển bị cắt chữ và tường caro"
   },
   {
    "id": "BC013",
    "hang_muc": "Bối cảnh 3D",
    "ten": "Trang trại Bavaria 1920s",
    "mo_ta": "Nhà ở và chuồng gia súc nối liền, mái dốc, sân phủ tuyết, nằm sát rừng.",
-   "duong_dan": "",
-   "preview": "",
-   "nguon": "",
-   "giay_phep": "",
-   "nguon_goc": "",
+   "duong_dan": "cine3d/kinhdi/bc.js#BC013",
+   "preview": "cine3d/kinhdi/previews/BC013.jpg",
+   "nguon": "procedural three.js (cine3d/kinhdi/lib/setkit.js; skyDome từ cine3d/engine/sets.js)",
+   "giay_phep": "MIT (mã dự án)",
+   "nguon_goc": "Mới",
    "tai_su_dung_tu": "",
    "video_su_dung": [
     "KA04"
    ],
    "dung_chung": false,
-   "trang_thai": "Chưa dựng",
+   "trang_thai": "Đã dựng, chờ QA",
    "diem_qa": null,
    "xep_loai": "",
-   "loi_can_sua": [],
+   "loi_can_sua": [
+    "mặt chuồng tối, ít chi tiết gỗ"
+   ],
    "bang_chung_qa": "",
-   "tu_kiem_tra": ""
+   "tu_kiem_tra": "đã xem preview (31764 tam giác, build 115 ms): trang trại Bavaria 1920s nhà+chuồng liền mái phủ tuyết, 1 cửa sổ sáng, hàng rào, rừng thông tuyết, tuyết rơi"
   },
   {
    "id": "BC014",
    "hang_muc": "Bối cảnh 3D",
    "ten": "Gác mái gỗ",
    "mo_ta": "Gác mái có xà gỗ thô, rơm khô, tia sáng lọt qua khe ván.",
-   "duong_dan": "",
-   "preview": "",
-   "nguon": "",
-   "giay_phep": "",
-   "nguon_goc": "",
+   "duong_dan": "cine3d/kinhdi/bc.js#BC014",
+   "preview": "cine3d/kinhdi/previews/BC014.jpg",
+   "nguon": "procedural three.js (cine3d/kinhdi/lib/setkit.js; skyDome từ cine3d/engine/sets.js)",
+   "giay_phep": "MIT (mã dự án)",
+   "nguon_goc": "Mới",
    "tai_su_dung_tu": "",
    "video_su_dung": [
     "KA04",
     "KA16"
    ],
    "dung_chung": true,
-   "trang_thai": "Chưa dựng",
+   "trang_thai": "Đã dựng, chờ QA",
    "diem_qa": null,
    "xep_loai": "",
-   "loi_can_sua": [],
+   "loi_can_sua": [
+    "tối, rơm sàn đơn giản"
+   ],
    "bang_chung_qa": "",
-   "tu_kiem_tra": ""
+   "tu_kiem_tra": "đã xem preview (987 tam giác, build 168 ms): gác mái: mái ván có khe, vì kèo, tia sáng gradient, kiện rơm, rương, ghế, bóng đèn trần, cửa sổ hồi; đã sửa tia sáng đặc, thay bụi rơm"
   },
   {
    "id": "BC015",
    "hang_muc": "Bối cảnh 3D",
    "ten": "Rừng ven hồ Phần Lan",
    "mo_ta": "Rừng thông bên bờ hồ phẳng lặng, trời đêm hè trắng mờ.",
-   "duong_dan": "",
-   "preview": "",
-   "nguon": "",
-   "giay_phep": "",
-   "nguon_goc": "",
+   "duong_dan": "cine3d/kinhdi/bc.js#BC015",
+   "preview": "cine3d/kinhdi/previews/BC015.jpg",
+   "nguon": "procedural three.js (cine3d/kinhdi/lib/setkit.js; skyDome từ cine3d/engine/sets.js)",
+   "giay_phep": "MIT (mã dự án)",
+   "nguon_goc": "Mới",
    "tai_su_dung_tu": "forest",
    "video_su_dung": [
     "KA20"
    ],
    "dung_chung": false,
-   "trang_thai": "Chưa dựng",
+   "trang_thai": "Đã dựng, chờ QA",
    "diem_qa": null,
    "xep_loai": "",
-   "loi_can_sua": [],
+   "loi_can_sua": [
+    "rừng xa đồng nhất"
+   ],
    "bang_chung_qa": "",
-   "tu_kiem_tra": ""
+   "tu_kiem_tra": "đã xem preview (25948 tam giác, build 124 ms): bờ hồ Phần Lan đêm trắng: thông Scots, cỏ, đá, mặt hồ sương, rừng bờ bên kia; đã sửa lỗi NaN (vật liệu clearcoat) gây vùng đen và loá"
   },
   {
    "id": "BC016",
    "hang_muc": "Bối cảnh 3D",
    "ten": "Con đường đất vắng có xe đậu",
    "mo_ta": "Con đường đất ven đồi, một chiếc xe đậu, đèn pha mờ chiếu ra; xe đổi theo thời kỳ.",
-   "duong_dan": "",
-   "preview": "",
-   "nguon": "",
-   "giay_phep": "",
-   "nguon_goc": "",
+   "duong_dan": "cine3d/kinhdi/bc.js#BC016",
+   "preview": "cine3d/kinhdi/previews/BC016.jpg",
+   "nguon": "procedural three.js (cine3d/kinhdi/lib/setkit.js; skyDome từ cine3d/engine/sets.js)",
+   "giay_phep": "MIT (mã dự án)",
+   "nguon_goc": "Mới",
    "tai_su_dung_tu": "meadow",
    "video_su_dung": [
     "KA05",
@@ -1398,67 +1416,71 @@
     "KA28"
    ],
    "dung_chung": true,
-   "trang_thai": "Chưa dựng",
+   "trang_thai": "Đã dựng, chờ QA",
    "diem_qa": null,
    "xep_loai": "",
    "loi_can_sua": [],
    "bang_chung_qa": "",
-   "tu_kiem_tra": ""
+   "tu_kiem_tra": "đã xem preview (47090 tam giác, build 140 ms): đường đất vắng đêm có xe đậu (đèn hậu đỏ, đèn pha), cỏ, cây, cọc rào"
   },
   {
    "id": "BC017",
    "hang_muc": "Bối cảnh 3D",
    "ten": "Phố San Francisco đêm 1969",
    "mo_ta": "Phố dốc với nhà Victorian, đèn đường cam và sương biển.",
-   "duong_dan": "",
-   "preview": "",
-   "nguon": "",
-   "giay_phep": "",
-   "nguon_goc": "",
+   "duong_dan": "cine3d/kinhdi/bc.js#BC017",
+   "preview": "cine3d/kinhdi/previews/BC017.jpg",
+   "nguon": "procedural three.js (cine3d/kinhdi/lib/setkit.js; skyDome từ cine3d/engine/sets.js)",
+   "giay_phep": "MIT (mã dự án)",
+   "nguon_goc": "Mới",
    "tai_su_dung_tu": "rooftops",
    "video_su_dung": [
     "KA05"
    ],
    "dung_chung": false,
-   "trang_thai": "Chưa dựng",
+   "trang_thai": "Đã dựng, chờ QA",
    "diem_qa": null,
    "xep_loai": "",
-   "loi_can_sua": [],
+   "loi_can_sua": [
+    "nhà Victorian còn khối, chưa rõ độ dốc, sương phẳng — cần nâng cấp"
+   ],
    "bang_chung_qa": "",
-   "tu_kiem_tra": ""
+   "tu_kiem_tra": "đã xem preview (7542 tam giác, build 130 ms): phố dốc San Francisco 1969 đêm sương: nhà Victorian bay window, đèn natri, xe"
   },
   {
    "id": "BC018",
    "hang_muc": "Bối cảnh 3D",
    "ten": "Phố French Quarter 1919",
    "mo_ta": "Phố có ban công sắt uốn, đèn khí đốt, mặt đường đá ướt.",
-   "duong_dan": "",
-   "preview": "",
-   "nguon": "",
-   "giay_phep": "",
-   "nguon_goc": "",
+   "duong_dan": "cine3d/kinhdi/bc.js#BC018",
+   "preview": "cine3d/kinhdi/previews/BC018.jpg",
+   "nguon": "procedural three.js (cine3d/kinhdi/lib/setkit.js; skyDome từ cine3d/engine/sets.js)",
+   "giay_phep": "MIT (mã dự án)",
+   "nguon_goc": "Mới",
    "tai_su_dung_tu": "rooftops",
    "video_su_dung": [
     "KA06"
    ],
    "dung_chung": false,
-   "trang_thai": "Chưa dựng",
+   "trang_thai": "Đã dựng, chờ QA",
    "diem_qa": null,
    "xep_loai": "",
-   "loi_can_sua": [],
+   "loi_can_sua": [
+    "tối, đá lát ướt chưa nổi"
+   ],
    "bang_chung_qa": "",
-   "tu_kiem_tra": ""
+   "tu_kiem_tra": "đã xem preview (7634 tam giác, build 148 ms): French Quarter 1919: nhà 2 tầng ban công sắt, đèn gas, đá lát ướt, đêm sương"
   },
   {
    "id": "BC019",
    "hang_muc": "Bối cảnh 3D",
    "ten": "Phòng khách nhà gỗ cổ",
    "mo_ta": "Phòng khách cuối thế kỷ 19 đến đầu thế kỷ 20 với ghế bọc nhung, giấy dán tường hoa và đèn dầu.",
-   "duong_dan": "",
-   "preview": "",
-   "nguon": "",
-   "giay_phep": "",
-   "nguon_goc": "",
+   "duong_dan": "cine3d/kinhdi/bc.js#BC019",
+   "preview": "cine3d/kinhdi/previews/BC019.jpg",
+   "nguon": "procedural three.js (cine3d/kinhdi/lib/setkit.js; skyDome từ cine3d/engine/sets.js)",
+   "giay_phep": "MIT (mã dự án)",
+   "nguon_goc": "Mới",
    "tai_su_dung_tu": "",
    "video_su_dung": [
     "KA06",
@@ -1467,34 +1489,38 @@
     "KA29"
    ],
    "dung_chung": true,
-   "trang_thai": "Chưa dựng",
+   "trang_thai": "Đã dựng, chờ QA",
    "diem_qa": null,
    "xep_loai": "",
-   "loi_can_sua": [],
+   "loi_can_sua": [
+    "ghế bành dạng khối"
+   ],
    "bang_chung_qa": "",
-   "tu_kiem_tra": ""
+   "tu_kiem_tra": "đã xem preview (1210 tam giác, build 76 ms): phòng khách Victorian: giấy dán tường, lò sưởi, gương, ghế bành nhung, bàn tròn đèn dầu đổ bóng"
   },
   {
    "id": "BC020",
    "hang_muc": "Bối cảnh 3D",
    "ten": "Đồi Vintém đêm",
    "mo_ta": "Đồi cỏ bụi nhiệt đới, xa xa là ánh đèn thành phố Niterói và vịnh.",
-   "duong_dan": "",
-   "preview": "",
-   "nguon": "",
-   "giay_phep": "",
-   "nguon_goc": "",
+   "duong_dan": "cine3d/kinhdi/bc.js#BC020",
+   "preview": "cine3d/kinhdi/previews/BC020.jpg",
+   "nguon": "procedural three.js (cine3d/kinhdi/lib/setkit.js; skyDome từ cine3d/engine/sets.js)",
+   "giay_phep": "MIT (mã dự án)",
+   "nguon_goc": "Mới",
    "tai_su_dung_tu": "meadow",
    "video_su_dung": [
     "KA07"
    ],
    "dung_chung": false,
-   "trang_thai": "Chưa dựng",
+   "trang_thai": "Đã dựng, chờ QA",
    "diem_qa": null,
    "xep_loai": "",
-   "loi_can_sua": [],
+   "loi_can_sua": [
+    "vịnh nước bị đất che, đèn thành phố nhỏ"
+   ],
    "bang_chung_qa": "",
-   "tu_kiem_tra": ""
+   "tu_kiem_tra": "đã xem preview (50392 tam giác, build 118 ms): đồi Vintém Niterói đêm: cỏ cao, bụi, cây nhiệt đới, đèn thành phố xa, dãy núi; đã sửa mảnh đen trôi và loá mặt nước"
   },
   {
    "id": "BC021",
@@ -3303,10 +3329,18 @@
     "KA30"
    ],
    "dung_chung": true,
-   "trang_thai": "Đã dựng, chờ QA",
-   "diem_qa": null,
-   "xep_loai": "",
+   "trang_thai": "Đạt QA",
+   "diem_qa": 5.8,
+   "xep_loai": "PASS BASIC",
    "loi_can_sua": [
+    "Tờ báo không gấp đôi như mô tả, chỉ có một nếp gấp rất mờ",
+    "Giấy chưa ngả vàng đủ rõ, màu hơi nhạt và sạch",
+    "Tên báo bị cắt ở hai mép (E GREYHAVEN COUR...)",
+    "Tít lớn vẫn rõ nét, chưa mờ như yêu cầu",
+    "Cột chữ là các vạch giả, không có độ chi tiết khi nhìn gần",
+    "Ánh sáng phẳng, chưa có không khí điện ảnh tối, thiếu vignette",
+    "Bàn gỗ lặp họa tiết, giấy thiếu nếp nhăn và vết ố",
+    "Ảnh minh họa nhà quá đơn giản",
     "kiểu chữ chưa đổi theo thời kỳ"
    ],
    "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
@@ -3447,10 +3481,17 @@
     "KA01"
    ],
    "dung_chung": false,
-   "trang_thai": "Đã dựng, chờ QA",
-   "diem_qa": null,
-   "xep_loai": "",
+   "trang_thai": "Cần sửa (FAIL)",
+   "diem_qa": 3.8,
+   "xep_loai": "FAIL",
    "loi_can_sua": [
+    "Không nhận ra ủng valenki: chỉ thấy một ống trụ cao, các khối đá tròn và một vật giống quai chuông, không có hình dáng ủng",
+    "Các khối xám giống đá cuội hơn là ủng nỉ, thiếu cổ ủng, mũi ủng và đế",
+    "Tất len chỉ là hai mảnh trắng nhỏ, cong, rời rạc, giống sừng hoặc băng vải, không giống đôi tất",
+    "Không có yếu tố lều như vải lều hoặc đồ đạc, bối cảnh là nền sỏi trống",
+    "Chất liệu nỉ thiếu sợi và bề mặt mờ, ảnh nhiễu hạt nhiều",
+    "Bố cục lộn xộn, vật thể nhỏ ở giữa khung, tỷ lệ các vật không hợp lý",
+    "Ánh sáng phẳng, thiếu điểm nhấn điện ảnh",
     "hình ủng còn đơn giản (ống + bàn chân ghép khối)"
    ],
    "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
@@ -6616,11 +6657,11 @@
     "KA12"
    ],
    "dung_chung": true,
-   "trang_thai": "Đã dựng, chờ QA",
-   "diem_qa": null,
-   "xep_loai": "",
+   "trang_thai": "Đạt QA",
+   "diem_qa": 8.0,
+   "xep_loai": "PASS PREMIUM",
    "loi_can_sua": [],
-   "bang_chung_qa": "",
+   "bang_chung_qa": "đo file âm thanh (soundfile + ffmpeg ebur128)",
    "tu_kiem_tra": "đo: -18.1 LUFS, TP -4.9 dBTP, 20.0 s, im lặng 0%, chênh mức đầu/cuối 0.06 dB (50 ms); đã xem ảnh phổ: năng lượng 80–900 Hz đổi theo cơn giật, vệt hú 230–520 Hz trượt rõ, không clip, không im lặng"
   },
   {
@@ -6640,11 +6681,11 @@
     "KA12"
    ],
    "dung_chung": true,
-   "trang_thai": "Đã dựng, chờ QA",
-   "diem_qa": null,
-   "xep_loai": "",
+   "trang_thai": "Đạt QA",
+   "diem_qa": 8.0,
+   "xep_loai": "PASS PREMIUM",
    "loi_can_sua": [],
-   "bang_chung_qa": "",
+   "bang_chung_qa": "đo file âm thanh (soundfile + ffmpeg ebur128)",
    "tu_kiem_tra": "đo: -18.1 LUFS, TP -4.7 dBTP, 20.0 s, im lặng 0%, chênh mức đầu/cuối 0.5 dB (50 ms); đã xem ảnh phổ: dải 400–3500 Hz dày, vệt rít ~1–1,8 kHz uốn theo cơn, lớp hạt cao tần, nền trầm"
   },
   {
@@ -6664,11 +6705,11 @@
     "KA12"
    ],
    "dung_chung": true,
-   "trang_thai": "Đã dựng, chờ QA",
-   "diem_qa": null,
-   "xep_loai": "",
+   "trang_thai": "Đạt QA",
+   "diem_qa": 8.0,
+   "xep_loai": "PASS PREMIUM",
    "loi_can_sua": [],
-   "bang_chung_qa": "",
+   "bang_chung_qa": "đo file âm thanh (soundfile + ffmpeg ebur128)",
    "tu_kiem_tra": "đo: -18.4 LUFS, TP -1.9 dBTP, 12.0 s, im lặng 0%, chênh mức đầu/cuối 0.07 dB (50 ms); đã xem ảnh phổ: 20 bước đều, mỗi bước là chùm hạt 0,6–8 kHz + thịch <150 Hz, trái/phải xen kẽ"
   },
   {
@@ -6693,11 +6734,11 @@
     "KA29"
    ],
    "dung_chung": true,
-   "trang_thai": "Đã dựng, chờ QA",
-   "diem_qa": null,
-   "xep_loai": "",
+   "trang_thai": "Đạt QA",
+   "diem_qa": 8.0,
+   "xep_loai": "PASS PREMIUM",
    "loi_can_sua": [],
-   "bang_chung_qa": "",
+   "bang_chung_qa": "đo file âm thanh (soundfile + ffmpeg ebur128)",
    "tu_kiem_tra": "đo: -18.0 LUFS, TP -2.3 dBTP, 14.0 s, im lặng 0%, chênh mức đầu/cuối 0.05 dB (50 ms); đã xem ảnh phổ: thịch bước 90–130 Hz, creak có chuỗi hài + formant 380/820/1650/2900 Hz (đã sửa từ noise thành creak có cao độ)"
   },
   {
@@ -6718,11 +6759,11 @@
     "KA25"
    ],
    "dung_chung": true,
-   "trang_thai": "Đã dựng, chờ QA",
-   "diem_qa": null,
-   "xep_loai": "",
+   "trang_thai": "Đạt QA",
+   "diem_qa": 8.0,
+   "xep_loai": "PASS PREMIUM",
    "loi_can_sua": [],
-   "bang_chung_qa": "",
+   "bang_chung_qa": "đo file âm thanh (soundfile + ffmpeg ebur128)",
    "tu_kiem_tra": "đo: -18.5 LUFS, TP -2.6 dBTP, 18.0 s, im lặng 0%, chênh mức đầu/cuối 1.65 dB (50 ms); đã xem ảnh phổ: 2 chu kỳ dâng–đổ–rút, đổ vỡ băng rộng rồi bọt cao tần tắt dần mượt (đã sửa lỗi cắt cụt bọt và vệt răng lược)"
   },
   {
@@ -6740,11 +6781,11 @@
     "KA08"
    ],
    "dung_chung": false,
-   "trang_thai": "Đã dựng, chờ QA",
-   "diem_qa": null,
-   "xep_loai": "",
+   "trang_thai": "Đạt QA",
+   "diem_qa": 8.0,
+   "xep_loai": "PASS PREMIUM",
    "loi_can_sua": [],
-   "bang_chung_qa": "",
+   "bang_chung_qa": "đo file âm thanh (soundfile + ffmpeg ebur128)",
    "tu_kiem_tra": "đo: -18.1 LUFS, TP -3.5 dBTP, 18.0 s, im lặng 0%, chênh mức đầu/cuối 0.64 dB (50 ms); đã xem ảnh phổ: nước vỗ mạn trầm từng nhịp, rên gỗ 160–1100 Hz, dây thừng 900–3200 Hz thưa"
   },
   {
@@ -6762,11 +6803,11 @@
     "KA08"
    ],
    "dung_chung": false,
-   "trang_thai": "Đã dựng, chờ QA",
-   "diem_qa": null,
-   "xep_loai": "",
+   "trang_thai": "Đạt QA",
+   "diem_qa": 8.0,
+   "xep_loai": "PASS PREMIUM",
    "loi_can_sua": [],
-   "bang_chung_qa": "",
+   "bang_chung_qa": "đo file âm thanh (soundfile + ffmpeg ebur128)",
    "tu_kiem_tra": "đo: -18.2 LUFS, TP -4.0 dBTP, 16.0 s, im lặng 0%, chênh mức đầu/cuối 0.45 dB (50 ms); đã xem ảnh phổ: vải buồm đập theo cơn (đã tăng tương phản phần phật), 3 tiếng phựt trầm, gió nền"
   },
   {
@@ -6813,11 +6854,11 @@
     "KA30"
    ],
    "dung_chung": true,
-   "trang_thai": "Đã dựng, chờ QA",
-   "diem_qa": null,
-   "xep_loai": "",
+   "trang_thai": "Đạt QA",
+   "diem_qa": 8.0,
+   "xep_loai": "PASS PREMIUM",
    "loi_can_sua": [],
-   "bang_chung_qa": "",
+   "bang_chung_qa": "đo file âm thanh (soundfile + ffmpeg ebur128)",
    "tu_kiem_tra": "đo: -18.1 LUFS, TP -2.8 dBTP, 12.0 s, im lặng 0%, chênh mức đầu/cuối 1.3 dB (50 ms); đã xem ảnh phổ: 12 nhịp đều, tích/tắc khác cao độ, cộng hưởng 2–7 kHz và hộp gỗ 400–900 Hz, đuôi vang ngắn"
   },
   {
@@ -6844,11 +6885,11 @@
     "KA27"
    ],
    "dung_chung": true,
-   "trang_thai": "Đã dựng, chờ QA",
-   "diem_qa": null,
-   "xep_loai": "",
+   "trang_thai": "Đạt QA",
+   "diem_qa": 8.0,
+   "xep_loai": "PASS PREMIUM",
    "loi_can_sua": [],
-   "bang_chung_qa": "",
+   "bang_chung_qa": "đo file âm thanh (soundfile + ffmpeg ebur128)",
    "tu_kiem_tra": "đo: -18.1 LUFS, TP -3.5 dBTP, 15.0 s, im lặng 0%, one-shot; đã xem ảnh phổ: cụm phím có nhịp người gõ, chuông cuối dòng ~2,35 kHz, bánh cóc + cạch về dòng"
   },
   {
@@ -6895,11 +6936,11 @@
     "KA30"
    ],
    "dung_chung": true,
-   "trang_thai": "Đã dựng, chờ QA",
-   "diem_qa": null,
-   "xep_loai": "",
+   "trang_thai": "Đạt QA",
+   "diem_qa": 8.0,
+   "xep_loai": "PASS PREMIUM",
    "loi_can_sua": [],
-   "bang_chung_qa": "",
+   "bang_chung_qa": "đo file âm thanh (soundfile + ffmpeg ebur128)",
    "tu_kiem_tra": "đo: -18.4 LUFS, TP -2.6 dBTP, 10.0 s, im lặng 0%, one-shot; đã xem ảnh phổ: 4 vệt lật trang 0,8–9 kHz có gai nhăn (đã tăng lớp nhăn), 3 lần cọ nhẹ, nền phòng"
   },
   {
@@ -6946,11 +6987,11 @@
     "KA30"
    ],
    "dung_chung": true,
-   "trang_thai": "Đã dựng, chờ QA",
-   "diem_qa": null,
-   "xep_loai": "",
+   "trang_thai": "Đạt QA",
+   "diem_qa": 7.5,
+   "xep_loai": "PASS PRODUCTION",
    "loi_can_sua": [],
-   "bang_chung_qa": "",
+   "bang_chung_qa": "đo file âm thanh (soundfile + ffmpeg ebur128)",
    "tu_kiem_tra": "đo: -18.0 LUFS, TP -4.3 dBTP, 20.0 s, im lặng 0%, chênh mức đầu/cuối 0.05 dB (50 ms); đã xem ảnh phổ: năng lượng tập trung 41–58 Hz + bội 82–123 Hz, phồng–lắng chu kỳ 10 s, không có gì >300 Hz"
   },
   {
@@ -6973,11 +7014,11 @@
     "KA26"
    ],
    "dung_chung": true,
-   "trang_thai": "Đã dựng, chờ QA",
-   "diem_qa": null,
-   "xep_loai": "",
+   "trang_thai": "Đạt QA",
+   "diem_qa": 8.0,
+   "xep_loai": "PASS PREMIUM",
    "loi_can_sua": [],
-   "bang_chung_qa": "",
+   "bang_chung_qa": "đo file âm thanh (soundfile + ffmpeg ebur128)",
    "tu_kiem_tra": "đo: -18.4 LUFS, TP -7.0 dBTP, 20.0 s, im lặng 0%, chênh mức đầu/cuối 0.17 dB (50 ms); đã xem ảnh phổ: mưa băng rộng 400 Hz–12 kHz đều, đã bỏ vệt tần cố định (28+20 kernel ngẫu nhiên), giọt máng thưa"
   },
   {
@@ -6999,11 +7040,11 @@
     "KA28"
    ],
    "dung_chung": true,
-   "trang_thai": "Đã dựng, chờ QA",
-   "diem_qa": null,
-   "xep_loai": "",
+   "trang_thai": "Đạt QA",
+   "diem_qa": 8.0,
+   "xep_loai": "PASS PREMIUM",
    "loi_can_sua": [],
-   "bang_chung_qa": "",
+   "bang_chung_qa": "đo file âm thanh (soundfile + ffmpeg ebur128)",
    "tu_kiem_tra": "đo: -18.4 LUFS, TP -3.4 dBTP, 18.0 s, im lặng 0%, chênh mức đầu/cuối 0.11 dB (50 ms); đã xem ảnh phổ: lá 1,5–8 kHz dày theo cơn (đã nâng mức đáy cơn lặng), cành kẽo kẹt thưa, gió trầm"
   },
   {
@@ -7025,11 +7066,11 @@
     "KA29"
    ],
    "dung_chung": true,
-   "trang_thai": "Đã dựng, chờ QA",
-   "diem_qa": null,
-   "xep_loai": "",
+   "trang_thai": "Đạt QA",
+   "diem_qa": 8.0,
+   "xep_loai": "PASS PREMIUM",
    "loi_can_sua": [],
-   "bang_chung_qa": "",
+   "bang_chung_qa": "đo file âm thanh (soundfile + ffmpeg ebur128)",
    "tu_kiem_tra": "đo: -18.0 LUFS, TP -3.5 dBTP, 20.0 s, im lặng 0%, chênh mức đầu/cuối 0.06 dB (50 ms); đã xem ảnh phổ: dế 3,9–5 kHz nhiều cá thể, ve rè 6–8 kHz từng đợt (đã giảm mức và thu hẹp dải)"
   },
   {
@@ -7048,11 +7089,11 @@
     "KA15"
    ],
    "dung_chung": true,
-   "trang_thai": "Đã dựng, chờ QA",
-   "diem_qa": null,
-   "xep_loai": "",
+   "trang_thai": "Đạt QA",
+   "diem_qa": 8.0,
+   "xep_loai": "PASS PREMIUM",
    "loi_can_sua": [],
-   "bang_chung_qa": "",
+   "bang_chung_qa": "đo file âm thanh (soundfile + ffmpeg ebur128)",
    "tu_kiem_tra": "đo: -18.0 LUFS, TP -2.3 dBTP, 18.0 s, im lặng 0%, chênh mức đầu/cuối 0.3 dB (50 ms); đã xem ảnh phổ: nhát hơi đều, cặp tiếng ray kim loại, ầm trầm, còi hơi 560/700 Hz nằm giữa file (điểm nối chọn chỗ yên)"
   },
   {
@@ -7070,11 +7111,11 @@
     "KA11"
    ],
    "dung_chung": false,
-   "trang_thai": "Đã dựng, chờ QA",
-   "diem_qa": null,
-   "xep_loai": "",
+   "trang_thai": "Đạt QA",
+   "diem_qa": 8.0,
+   "xep_loai": "PASS PREMIUM",
    "loi_can_sua": [],
-   "bang_chung_qa": "",
+   "bang_chung_qa": "đo file âm thanh (soundfile + ffmpeg ebur128)",
    "tu_kiem_tra": "đo: -18.3 LUFS, TP -5.9 dBTP, 20.0 s, im lặng 0%, chênh mức đầu/cuối 0.09 dB (50 ms); đã xem ảnh phổ: ù cabin băng rộng thiên trầm, vệt rít 3,2 kHz mảnh, không dao động bất thường"
   },
   {
@@ -7092,11 +7133,11 @@
     "KA11"
    ],
    "dung_chung": false,
-   "trang_thai": "Đã dựng, chờ QA",
-   "diem_qa": null,
-   "xep_loai": "",
+   "trang_thai": "Đạt QA",
+   "diem_qa": 8.0,
+   "xep_loai": "PASS PREMIUM",
    "loi_can_sua": [],
-   "bang_chung_qa": "",
+   "bang_chung_qa": "đo file âm thanh (soundfile + ffmpeg ebur128)",
    "tu_kiem_tra": "đo: -18.2 LUFS, TP -3.4 dBTP, 15.0 s, im lặng 0%, chênh mức đầu/cuối 0.09 dB (50 ms); đã xem ảnh phổ: gió gầm băng rộng, buffeting áp suất, vệt hú khe cửa 0,7–1,6 kHz trượt"
   },
   {
@@ -7120,11 +7161,11 @@
     "KA26"
    ],
    "dung_chung": true,
-   "trang_thai": "Đã dựng, chờ QA",
-   "diem_qa": null,
-   "xep_loai": "",
+   "trang_thai": "Đạt QA",
+   "diem_qa": 8.0,
+   "xep_loai": "PASS PREMIUM",
    "loi_can_sua": [],
-   "bang_chung_qa": "",
+   "bang_chung_qa": "đo file âm thanh (soundfile + ffmpeg ebur128)",
    "tu_kiem_tra": "đo: -18.0 LUFS, TP -7.4 dBTP, 12.0 s, im lặng 0%, chênh mức đầu/cuối 0.19 dB (50 ms); đã xem ảnh phổ: 4 chu kỳ reng đôi, hài chuông 1,02/1,29 kHz và bội không điều hòa, đuôi vang phòng"
   },
   {
@@ -7143,11 +7184,11 @@
     "KA14"
    ],
    "dung_chung": true,
-   "trang_thai": "Đã dựng, chờ QA",
-   "diem_qa": null,
-   "xep_loai": "",
+   "trang_thai": "Đạt QA",
+   "diem_qa": 8.0,
+   "xep_loai": "PASS PREMIUM",
    "loi_can_sua": [],
-   "bang_chung_qa": "",
+   "bang_chung_qa": "đo file âm thanh (soundfile + ffmpeg ebur128)",
    "tu_kiem_tra": "đo: -18.1 LUFS, TP -6.1 dBTP, 20.0 s, im lặng 0%, chênh mức đầu/cuối 0.36 dB (50 ms); đã xem ảnh phổ: rì rầm đám đông 150–1500 Hz không rõ lời, 3 tiếng ting 2,64 kHz, xe đẩy lạch cạch, ù điện 100/200 Hz"
   },
   {
@@ -7171,11 +7212,11 @@
     "KA28"
    ],
    "dung_chung": true,
-   "trang_thai": "Đã dựng, chờ QA",
-   "diem_qa": null,
-   "xep_loai": "",
+   "trang_thai": "Đạt QA",
+   "diem_qa": 8.0,
+   "xep_loai": "PASS PREMIUM",
    "loi_can_sua": [],
-   "bang_chung_qa": "",
+   "bang_chung_qa": "đo file âm thanh (soundfile + ffmpeg ebur128)",
    "tu_kiem_tra": "đo: -18.2 LUFS, TP -2.2 dBTP, 16.0 s, im lặng 0%, one-shot; đã xem ảnh phổ: wail 650–1500 Hz + đoạn yelp (đã làm mượt chỗ chuyển), cao độ tụt rõ sau khi xe qua (Doppler), trái→phải"
   },
   {
@@ -7193,11 +7234,11 @@
     "KA17"
    ],
    "dung_chung": false,
-   "trang_thai": "Đã dựng, chờ QA",
-   "diem_qa": null,
-   "xep_loai": "",
+   "trang_thai": "Đạt QA",
+   "diem_qa": 8.0,
+   "xep_loai": "PASS PREMIUM",
    "loi_can_sua": [],
-   "bang_chung_qa": "",
+   "bang_chung_qa": "đo file âm thanh (soundfile + ffmpeg ebur128)",
    "tu_kiem_tra": "đo: -18.0 LUFS, TP -11.7 dBTP, 8.0 s, im lặng 0%, one-shot; đã xem ảnh phổ: 3 hồi còi 2,35/2,52 kHz có phách, vang ngõ hẹp; nền phố nhẹ để không có đoạn im lặng tuyệt đối"
   },
   {
@@ -7219,11 +7260,11 @@
     "KA30"
    ],
    "dung_chung": true,
-   "trang_thai": "Đã dựng, chờ QA",
-   "diem_qa": null,
-   "xep_loai": "",
+   "trang_thai": "Đạt QA",
+   "diem_qa": 8.0,
+   "xep_loai": "PASS PREMIUM",
    "loi_can_sua": [],
-   "bang_chung_qa": "",
+   "bang_chung_qa": "đo file âm thanh (soundfile + ffmpeg ebur128)",
    "tu_kiem_tra": "đo: -18.0 LUFS, TP -2.2 dBTP, 16.0 s, im lặng 0%, chênh mức đầu/cuối 0.52 dB (50 ms); đã xem ảnh phổ: vó ngựa cặp nhịp đều với mode 0,6–3 kHz, bánh xe lọc cọc trầm, leng keng dây cương"
   },
   {
@@ -7246,11 +7287,11 @@
     "KA24"
    ],
    "dung_chung": true,
-   "trang_thai": "Đã dựng, chờ QA",
-   "diem_qa": null,
-   "xep_loai": "",
+   "trang_thai": "Đạt QA",
+   "diem_qa": 8.0,
+   "xep_loai": "PASS PREMIUM",
    "loi_can_sua": [],
-   "bang_chung_qa": "",
+   "bang_chung_qa": "đo file âm thanh (soundfile + ffmpeg ebur128)",
    "tu_kiem_tra": "đo: -18.2 LUFS, TP -4.1 dBTP, 7.0 s, im lặng 0%, one-shot; đã xem ảnh phổ: creak bản lề 3,6 s có chuỗi hài trượt và formant tấm cửa, kết thúc tiếng gỗ chạm 95–980 Hz"
   },
   {
@@ -7270,11 +7311,11 @@
     "KA30"
    ],
    "dung_chung": true,
-   "trang_thai": "Đã dựng, chờ QA",
-   "diem_qa": null,
-   "xep_loai": "",
+   "trang_thai": "Đạt QA",
+   "diem_qa": 8.0,
+   "xep_loai": "PASS PREMIUM",
    "loi_can_sua": [],
-   "bang_chung_qa": "",
+   "bang_chung_qa": "đo file âm thanh (soundfile + ffmpeg ebur128)",
    "tu_kiem_tra": "đo: -18.0 LUFS, TP -3.8 dBTP, 20.0 s, im lặng 0%, chênh mức đầu/cuối 0.47 dB (50 ms); đã xem ảnh phổ: hai hồi còi ~150 Hz giàu hài có vang biển, chuông phao 560–600 Hz thưa, nước vỗ nhẹ"
   },
   {
@@ -7293,11 +7334,11 @@
     "KA25"
    ],
    "dung_chung": true,
-   "trang_thai": "Đã dựng, chờ QA",
-   "diem_qa": null,
-   "xep_loai": "",
+   "trang_thai": "Đạt QA",
+   "diem_qa": 8.0,
+   "xep_loai": "PASS PREMIUM",
    "loi_can_sua": [],
-   "bang_chung_qa": "",
+   "bang_chung_qa": "đo file âm thanh (soundfile + ffmpeg ebur128)",
    "tu_kiem_tra": "đo: -18.1 LUFS, TP -3.2 dBTP, 18.0 s, im lặng 0%, chênh mức đầu/cuối 0.09 dB (50 ms); đã xem ảnh phổ: hạt cát 2,5–13 kHz dày theo cơn, gió biển trầm, không vệt tần cố định"
   },
   {
@@ -7317,11 +7358,11 @@
     "KA16"
    ],
    "dung_chung": true,
-   "trang_thai": "Đã dựng, chờ QA",
-   "diem_qa": null,
-   "xep_loai": "",
+   "trang_thai": "Đạt QA",
+   "diem_qa": 8.0,
+   "xep_loai": "PASS PREMIUM",
    "loi_can_sua": [],
-   "bang_chung_qa": "",
+   "bang_chung_qa": "đo file âm thanh (soundfile + ffmpeg ebur128)",
    "tu_kiem_tra": "đo: -18.1 LUFS, TP -4.7 dBTP, 16.0 s, im lặng 0%, chênh mức đầu/cuối 0.03 dB (50 ms); đã xem ảnh phổ: quạ khàn formant 1,2/2,1/3,3 kHz, cú ~390 Hz xa (đã giảm mức cú cho đúng khoảng cách)"
   },
   {
@@ -7340,11 +7381,11 @@
     "KA20"
    ],
    "dung_chung": true,
-   "trang_thai": "Đã dựng, chờ QA",
-   "diem_qa": null,
-   "xep_loai": "",
+   "trang_thai": "Đạt QA",
+   "diem_qa": 8.0,
+   "xep_loai": "PASS PREMIUM",
    "loi_can_sua": [],
-   "bang_chung_qa": "",
+   "bang_chung_qa": "đo file âm thanh (soundfile + ffmpeg ebur128)",
    "tu_kiem_tra": "đo: -18.3 LUFS, TP -3.0 dBTP, 16.0 s, im lặng 0%, chênh mức đầu/cuối 2.01 dB (50 ms); đã xem ảnh phổ: ầm lửa trầm chập chờn, xì xào 2–6 kHz, tiếng nổ nhọn rải rác + 3 nổ lớn"
   },
   {
@@ -7363,11 +7404,11 @@
     "KA30"
    ],
    "dung_chung": true,
-   "trang_thai": "Đã dựng, chờ QA",
-   "diem_qa": null,
-   "xep_loai": "",
+   "trang_thai": "Đạt QA",
+   "diem_qa": 8.0,
+   "xep_loai": "PASS PREMIUM",
    "loi_can_sua": [],
-   "bang_chung_qa": "",
+   "bang_chung_qa": "đo file âm thanh (soundfile + ffmpeg ebur128)",
    "tu_kiem_tra": "đo: -18.3 LUFS, TP -4.5 dBTP, 18.0 s, im lặng 0%, chênh mức đầu/cuối 0.49 dB (50 ms); đã xem ảnh phổ: bọt nước dày 300–3000 Hz dạng vệt ngắn, dòng chảy đều, sóng nhỏ trầm"
   },
   {
@@ -7385,11 +7426,11 @@
     "KA15"
    ],
    "dung_chung": false,
-   "trang_thai": "Đã dựng, chờ QA",
-   "diem_qa": null,
-   "xep_loai": "",
+   "trang_thai": "Đạt QA",
+   "diem_qa": 8.0,
+   "xep_loai": "PASS PREMIUM",
    "loi_can_sua": [],
-   "bang_chung_qa": "",
+   "bang_chung_qa": "đo file âm thanh (soundfile + ffmpeg ebur128)",
    "tu_kiem_tra": "đo: -18.3 LUFS, TP -4.6 dBTP, 12.0 s, im lặng 0%, chênh mức đầu/cuối 0.01 dB (50 ms); đã xem ảnh phổ: cóc 16 răng/vòng + cạch kéo phim nhấn đầu vòng (đã giảm thịch 160 Hz), rì rì 1–4 kHz theo nhịp tay"
   },
   {
@@ -7410,11 +7451,11 @@
     "KA22"
    ],
    "dung_chung": true,
-   "trang_thai": "Đã dựng, chờ QA",
-   "diem_qa": null,
-   "xep_loai": "",
+   "trang_thai": "Đạt QA",
+   "diem_qa": 8.0,
+   "xep_loai": "PASS PREMIUM",
    "loi_can_sua": [],
-   "bang_chung_qa": "",
+   "bang_chung_qa": "đo file âm thanh (soundfile + ffmpeg ebur128)",
    "tu_kiem_tra": "đo: -18.1 LUFS, TP -3.2 dBTP, 6.0 s, im lặng 0%, one-shot; đã xem ảnh phổ: chốt bi lạch cạch, cạch xoay chìa, ma sát then 1,5–5,5 kHz, cộp đóng then trầm"
   },
   {
@@ -7436,11 +7477,11 @@
     "KA28"
    ],
    "dung_chung": true,
-   "trang_thai": "Đã dựng, chờ QA",
-   "diem_qa": null,
-   "xep_loai": "",
+   "trang_thai": "Đạt QA",
+   "diem_qa": 8.0,
+   "xep_loai": "PASS PREMIUM",
    "loi_can_sua": [],
-   "bang_chung_qa": "",
+   "bang_chung_qa": "đo file âm thanh (soundfile + ffmpeg ebur128)",
    "tu_kiem_tra": "đo: -18.2 LUFS, TP -2.4 dBTP, 16.0 s, im lặng 0%, one-shot; đã xem ảnh phổ: hài máy nổ 95–900 Hz, lốp nghiến sỏi mạnh nhất lúc xe qua (~8 s), cao độ tụt sau đó (Doppler), trái→phải"
   },
   {
@@ -7461,11 +7502,11 @@
     "KA26"
    ],
    "dung_chung": true,
-   "trang_thai": "Đã dựng, chờ QA",
-   "diem_qa": null,
-   "xep_loai": "",
+   "trang_thai": "Đạt QA",
+   "diem_qa": 8.0,
+   "xep_loai": "PASS PREMIUM",
    "loi_can_sua": [],
-   "bang_chung_qa": "",
+   "bang_chung_qa": "đo file âm thanh (soundfile + ffmpeg ebur128)",
    "tu_kiem_tra": "đo: -18.1 LUFS, TP -5.2 dBTP, 20.0 s, im lặng 0%, chênh mức đầu/cuối 0.03 dB (50 ms); đã xem ảnh phổ: rì rầm 150–1500 Hz, tiếng cười xa ngắn, bước chân vỉa hè thưa (vệt dọc), nền phố trầm"
   },
   {
@@ -7483,11 +7524,11 @@
     "KA18"
    ],
    "dung_chung": false,
-   "trang_thai": "Đã dựng, chờ QA",
-   "diem_qa": null,
-   "xep_loai": "",
+   "trang_thai": "Đạt QA",
+   "diem_qa": 8.0,
+   "xep_loai": "PASS PREMIUM",
    "loi_can_sua": [],
-   "bang_chung_qa": "",
+   "bang_chung_qa": "đo file âm thanh (soundfile + ffmpeg ebur128)",
    "tu_kiem_tra": "đo: -18.0 LUFS, TP -4.7 dBTP, 16.0 s, im lặng 0%, chênh mức đầu/cuối 0.01 dB (50 ms); đã xem ảnh phổ: vệt 15,7 kHz mảnh, ù 60 Hz và hài (đã giảm), chuỗi đầu đọc ổ cứng, phím gõ"
   },
   {
@@ -7510,11 +7551,11 @@
     "KA26"
    ],
    "dung_chung": true,
-   "trang_thai": "Đã dựng, chờ QA",
-   "diem_qa": null,
-   "xep_loai": "",
+   "trang_thai": "Đạt QA",
+   "diem_qa": 8.0,
+   "xep_loai": "PASS PREMIUM",
    "loi_can_sua": [],
-   "bang_chung_qa": "",
+   "bang_chung_qa": "đo file âm thanh (soundfile + ffmpeg ebur128)",
    "tu_kiem_tra": "đo: -18.4 LUFS, TP -3.0 dBTP, 5.0 s, im lặng 0%, one-shot; đã xem ảnh phổ: cầm phong bì, xé roạt 1–7 kHz tăng dần, rút thư mềm, tờ thư bật nhẹ"
   },
   {
@@ -7535,11 +7576,11 @@
     "KA28"
    ],
    "dung_chung": true,
-   "trang_thai": "Đã dựng, chờ QA",
-   "diem_qa": null,
-   "xep_loai": "",
+   "trang_thai": "Đạt QA",
+   "diem_qa": 8.0,
+   "xep_loai": "PASS PREMIUM",
    "loi_can_sua": [],
-   "bang_chung_qa": "",
+   "bang_chung_qa": "đo file âm thanh (soundfile + ffmpeg ebur128)",
    "tu_kiem_tra": "đo: -18.0 LUFS, TP -2.8 dBTP, 8.0 s, im lặng 0%, one-shot; đã xem ảnh phổ: hai nhát búa có mode gỗ 0,8/1,7/2,9 kHz + thịch 120 Hz, vang hội trường tắt dần ~3 s, nền phòng xử"
   },
   {

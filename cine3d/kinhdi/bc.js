@@ -313,7 +313,7 @@ const BC015 = { name: 'Rừng ven hồ Phần Lan (đêm hè trắng)', build(K,
   const G = new THREE.Group(); G.add(skyDome('#5a6a8a', '#d8c8b0', '#3a4250', [.9, .02, -1], '#ffd8a8', .06));
   const shore = (x, z) => -z * .08 + fbm2(x * .06, z * .06, 3) * .8; const H = (x, z) => shore(x, z) - shore(0, 0);
   G.add(terrain(K, { size: 80, seg: 110, h: (x, z) => Math.max(H(x, z), -1.2), cz: 22, mat: K.mat('ground', '#ffffff'), col: (x, z, y) => { const n = vnoise(x, z, 2) * .03; return y < -.6 ? [.32, .28, .22] : [.22 + n, .24 + n, .14]; } }));
-  const lake = new THREE.Mesh(new THREE.PlaneGeometry(300, 300), new THREE.MeshStandardMaterial({ color: '#2a3442', roughness: .4, metalness: 0 })); lake.rotation.x = -Math.PI / 2; lake.position.set(0, -.75, 155); lake.receiveShadow = true; G.add(lake);
+  const lake = new THREE.Mesh(new THREE.PlaneGeometry(300, 300), new THREE.MeshStandardMaterial({ color: '#2a3442', roughness: .85, metalness: 0 })); lake.rotation.x = -Math.PI / 2; lake.position.set(0, -.75, 155); lake.receiveShadow = true; G.add(lake);
   // bờ bên kia: dải rừng thấp đen
   const far = scatter(260, 8, r => [(r() - .5) * 260, -.75, 120 + r() * 15, 3 + r() * 2.5, r() * 6]); G.add(pines(K, far, { color: '#141a18' }));
   // rừng thông Scots quanh chỗ đứng
@@ -415,7 +415,7 @@ const BC020 = { name: 'Đồi Vintém đêm', build(K, o = {}) {
   // cây bụi nhiệt đới (thân mảnh, tán dẹt)
   G.add(roundTrees(K, scatter(16, 5, r => { const x = (r() - .5) * 40, z = -2 - r() * 18; return [x, H(x, z), z, .7 + r() * .4, r() * 6]; }, v => Math.abs(v[0]) > 3), { color: '#1a2616', seed: 8 }));
   // vịnh + thành phố Niterói xa xa: mặt nước + đèn thành phố (points)
-  const bay = new THREE.Mesh(new THREE.PlaneGeometry(600, 400), new THREE.MeshStandardMaterial({ color: '#0c141e', roughness: .3, metalness: .2 })); bay.rotation.x = -Math.PI / 2; bay.position.set(0, -26, -260); G.add(bay);
+  const bay = new THREE.Mesh(new THREE.PlaneGeometry(600, 400), new THREE.MeshStandardMaterial({ color: '#0c141e', roughness: .9, metalness: 0 })); bay.rotation.x = -Math.PI / 2; bay.position.set(0, -26, -260); G.add(bay);
   const cityG = new THREE.BufferGeometry(), r = K.rng(4), N = 2600, pp = new Float32Array(N * 3), cc = new Float32Array(N * 3);
   for (let i = 0; i < N; i++) { const x = (r() - .5) * 340, z = -70 - Math.pow(r(), .7) * 150; const shore = -150 + Math.sin(x * .02) * 30; if (z < shore) { i--; continue; } pp.set([x, -25.5 + r() * 2, z], i * 3); const c = col(r() < .7 ? '#ffb060' : r() < .5 ? '#fff0d0' : '#c8e0ff'); cc.set([c.r, c.g, c.b], i * 3); }
   cityG.setAttribute('position', new THREE.BufferAttribute(pp, 3)); cityG.setAttribute('color', new THREE.BufferAttribute(cc, 3));

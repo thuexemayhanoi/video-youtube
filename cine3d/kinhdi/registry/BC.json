@@ -1,0 +1,472 @@
+[
+ {
+  "id": "BC001",
+  "name": "Bàn điều tra hồ sơ",
+  "desc": "Bàn gỗ tối màu với đèn bàn, giấy tờ và hộp hồ sơ, ánh sáng ấm, đặt trong phòng tối.",
+  "path": "cine3d/kinhdi/bc.js#BC001",
+  "preview": "cine3d/kinhdi/previews/BC001.jpg",
+  "source": "engine/sets.js desk (Poly Haven CC0: tea_set_01, desk_lamp_arm_01, vân gỗ walnut) + thêm hồ sơ/bảng ghim/ghế procedural",
+  "license": "CC0 (Poly Haven) + MIT (mã dự án)",
+  "origin": "adapted",
+  "reuse_of": "cine3d/engine/sets.js#desk",
+  "videos": [
+   "KA01",
+   "KA02",
+   "KA03",
+   "KA04",
+   "KA05",
+   "KA06",
+   "KA07",
+   "KA08",
+   "KA09",
+   "KA10",
+   "KA11",
+   "KA12",
+   "KA13",
+   "KA14",
+   "KA15",
+   "KA16",
+   "KA17",
+   "KA18",
+   "KA19",
+   "KA20",
+   "KA21",
+   "KA22",
+   "KA23",
+   "KA24",
+   "KA25",
+   "KA26",
+   "KA27",
+   "KA28",
+   "KA29",
+   "KA30"
+  ],
+  "shared": true,
+  "status": "built",
+  "self_check": "đã xem preview (64922 tam giác, build 190 ms): bàn gỗ, đèn bàn ấm, hồ sơ, bảng ghim; đã bỏ quả cầu bokeh trôi nổi, sửa màu gáy sách",
+  "issues": []
+ },
+ {
+  "id": "BC002",
+  "name": "Phòng lưu trữ hồ sơ",
+  "desc": "Dãy kệ kim loại xếp hộp các-tông đánh số, đèn huỳnh quang nhấp nháy, bụi lơ lửng.",
+  "path": "cine3d/kinhdi/bc.js#BC002",
+  "preview": "cine3d/kinhdi/previews/BC002.jpg",
+  "source": "procedural three.js (cine3d/kinhdi/lib/setkit.js; skyDome từ cine3d/engine/sets.js)",
+  "license": "MIT (mã dự án)",
+  "origin": "new",
+  "reuse_of": null,
+  "videos": [
+   "KA01",
+   "KA02",
+   "KA03",
+   "KA04",
+   "KA05",
+   "KA06",
+   "KA07",
+   "KA08",
+   "KA09",
+   "KA10",
+   "KA11",
+   "KA12",
+   "KA13",
+   "KA14",
+   "KA15",
+   "KA16",
+   "KA17",
+   "KA18",
+   "KA19",
+   "KA20",
+   "KA21",
+   "KA22",
+   "KA23",
+   "KA24",
+   "KA25",
+   "KA26",
+   "KA27",
+   "KA28",
+   "KA29",
+   "KA30"
+  ],
+  "shared": true,
+  "status": "built",
+  "self_check": "đã xem preview (1164 tam giác, build 122 ms): dãy kệ hộp hồ sơ, đèn huỳnh quang (1 bóng nhấp nháy theo times), bụi; bố cục sâu tốt",
+  "issues": []
+ },
+ {
+  "id": "BC003",
+  "name": "Phòng thẩm vấn",
+  "desc": "Phòng tường xám có bàn kim loại, hai ghế và một bóng đèn treo; nội thất thay theo thời kỳ.",
+  "path": "cine3d/kinhdi/bc.js#BC003",
+  "preview": "cine3d/kinhdi/previews/BC003.jpg",
+  "source": "procedural three.js (cine3d/kinhdi/lib/setkit.js; skyDome từ cine3d/engine/sets.js)",
+  "license": "MIT (mã dự án)",
+  "origin": "new",
+  "reuse_of": null,
+  "videos": [
+   "KA05",
+   "KA10",
+   "KA14",
+   "KA20",
+   "KA23",
+   "KA24",
+   "KA26",
+   "KA27",
+   "KA28"
+  ],
+  "shared": true,
+  "status": "built",
+  "self_check": "đã xem preview (712 tam giác, build 74 ms): phòng xám, bàn ghế kim loại, gương một chiều, cửa thép, đèn treo; đã giảm quầng sáng, tăng đèn",
+  "issues": [
+   "hơi tối, chi tiết tường ít"
+  ]
+ },
+ {
+  "id": "BC004",
+  "name": "Tòa soạn báo",
+  "desc": "Phòng lớn đặt nhiều bàn, máy đánh chữ, chồng báo và đèn treo; trang trí đổi theo các giai đoạn 1841–1984.",
+  "path": "cine3d/kinhdi/bc.js#BC004",
+  "preview": "cine3d/kinhdi/previews/BC004.jpg",
+  "source": "procedural three.js (cine3d/kinhdi/lib/setkit.js; skyDome từ cine3d/engine/sets.js)",
+  "license": "MIT (mã dự án)",
+  "origin": "new",
+  "reuse_of": null,
+  "videos": [
+   "KA05",
+   "KA06",
+   "KA10",
+   "KA11",
+   "KA14",
+   "KA17",
+   "KA19",
+   "KA26",
+   "KA30"
+  ],
+  "shared": true,
+  "status": "built",
+  "self_check": "đã xem preview (2186 tam giác, build 89 ms): 12 bàn tòa soạn, máy chữ, chồng báo, đèn chụp xanh, cửa sổ cao; tốt",
+  "issues": []
+ },
+ {
+  "id": "BC005",
+  "name": "Sườn đèo tuyết Ural đêm",
+  "desc": "Sườn núi trọc phủ tuyết, gió thổi bụi tuyết, trời đêm xanh đen, phía xa là rặng tuyết tùng.",
+  "path": "cine3d/kinhdi/bc.js#BC005",
+  "preview": "cine3d/kinhdi/previews/BC005.jpg",
+  "source": "procedural three.js (cine3d/kinhdi/lib/setkit.js; skyDome từ cine3d/engine/sets.js)",
+  "license": "MIT (mã dự án)",
+  "origin": "new",
+  "reuse_of": null,
+  "videos": [
+   "KA01"
+  ],
+  "shared": false,
+  "status": "built",
+  "self_check": "đã xem preview (59468 tam giác, build 223 ms): sườn dốc tuyết Ural, đá kurumnik phủ tuyết, thông lùn, tuyết bay, sương; góc máy từ trên dốc nhìn xuống",
+  "issues": [
+   "thông dạng tầng cách điệu"
+  ]
+ },
+ {
+  "id": "BC006",
+  "name": "Bìa rừng tuyết tùng & lửa trại tàn",
+  "desc": "Rừng tuyết tùng phủ tuyết dày, dưới gốc cây lớn còn đống lửa đã tàn.",
+  "path": "cine3d/kinhdi/bc.js#BC006",
+  "preview": "cine3d/kinhdi/previews/BC006.jpg",
+  "source": "procedural three.js (cine3d/kinhdi/lib/setkit.js; skyDome từ cine3d/engine/sets.js)",
+  "license": "MIT (mã dự án)",
+  "origin": "new",
+  "reuse_of": null,
+  "videos": [
+   "KA01"
+  ],
+  "shared": false,
+  "status": "built",
+  "self_check": "đã xem preview (25958 tam giác, build 178 ms): bìa rừng tuyết, bếp lửa tàn (vòng đá, củi cháy, than đỏ nhấp nháy, khói), cây tuyết tùng; không người",
+  "issues": [
+   "cây dạng tầng cách điệu"
+  ]
+ },
+ {
+  "id": "BC007",
+  "name": "Rừng núi Mỹ đêm mưa/tuyết",
+  "desc": "Rừng thông Tây Bắc Mỹ, có thể đổi giữa mưa và tuyết, kèm con đường đất ngoằn ngoèo.",
+  "path": "cine3d/kinhdi/bc.js#BC007",
+  "preview": "cine3d/kinhdi/previews/BC007.jpg",
+  "source": "procedural three.js (cine3d/kinhdi/lib/setkit.js; skyDome từ cine3d/engine/sets.js)",
+  "license": "MIT (mã dự án)",
+  "origin": "new",
+  "reuse_of": null,
+  "videos": [
+   "KA11",
+   "KA12"
+  ],
+  "shared": true,
+  "status": "built",
+  "self_check": "đã xem preview (40472 tam giác, build 128 ms): rừng núi Mỹ đêm mưa (opts.weather='snow' cho tuyết), đường quanh co, mưa động; đã sửa ánh trăng lọt khe cây gây vệt trắng",
+  "issues": [
+   "tối, mặt đường đơn giản"
+  ]
+ },
+ {
+  "id": "BC008",
+  "name": "Bãi biển Somerton 1948",
+  "desc": "Bãi cát dài có bờ kè đá, nước biển xám, buổi sớm âm u.",
+  "path": "cine3d/kinhdi/bc.js#BC008",
+  "preview": "cine3d/kinhdi/previews/BC008.jpg",
+  "source": "procedural three.js (cine3d/kinhdi/lib/setkit.js; skyDome từ cine3d/engine/sets.js)",
+  "license": "MIT (mã dự án)",
+  "origin": "new",
+  "reuse_of": null,
+  "videos": [
+   "KA02"
+  ],
+  "shared": false,
+  "status": "built",
+  "self_check": "đã xem preview (70824 tam giác, build 162 ms): bãi cát Somerton có gợn, tường kè bậc thang, lan can, đèn gas, nhà phố 1940s, biển xám xa; sương nhẹ",
+  "issues": [
+   "khoảng cát tiền cảnh trống"
+  ]
+ },
+ {
+  "id": "BC009",
+  "name": "Đồi Tuscany đêm",
+  "desc": "Đồi nho và hàng bách thẳng tắp dưới ánh trăng, có lối đất nhỏ chạy qua.",
+  "path": "cine3d/kinhdi/bc.js#BC009",
+  "preview": "cine3d/kinhdi/previews/BC009.jpg",
+  "source": "procedural three.js (cine3d/kinhdi/lib/setkit.js; skyDome từ cine3d/engine/sets.js)",
+  "license": "MIT (mã dự án)",
+  "origin": "new",
+  "reuse_of": null,
+  "videos": [
+   "KA28"
+  ],
+  "shared": false,
+  "status": "built",
+  "self_check": "đã xem preview (52922 tam giác, build 126 ms): đồi Tuscany đêm: hàng nho, bách thẳng, lối đất, trang trại có cửa sổ sáng, trăng sao; đã đổi địa hình dốc xuống để thấy chiều sâu",
+  "issues": []
+ },
+ {
+  "id": "BC010",
+  "name": "Thung lũng Isdal",
+  "desc": "Thung lũng đá dốc với bạch dương và rêu xám, sương lạnh phủ thấp.",
+  "path": "cine3d/kinhdi/bc.js#BC010",
+  "preview": "cine3d/kinhdi/previews/BC010.jpg",
+  "source": "procedural three.js (cine3d/kinhdi/lib/setkit.js; skyDome từ cine3d/engine/sets.js)",
+  "license": "MIT (mã dự án)",
+  "origin": "new",
+  "reuse_of": null,
+  "videos": [
+   "KA03"
+  ],
+  "shared": false,
+  "status": "built",
+  "self_check": "đã xem preview (47594 tam giác, build 137 ms): thung lũng Isdal: sườn chữ V, cỏ, đá tảng, vách đá, bạch dương trụi, sương lớp",
+  "issues": [
+   "màu hơi nhạt"
+  ]
+ },
+ {
+  "id": "BC011",
+  "name": "Phòng khách sạn châu Âu",
+  "desc": "Phòng khách sạn nhỏ có giường đơn, đèn ngủ, rèm dày; nội thất đổi theo năm 1970 hoặc 2009.",
+  "path": "cine3d/kinhdi/bc.js#BC011",
+  "preview": "cine3d/kinhdi/previews/BC011.jpg",
+  "source": "procedural three.js (cine3d/kinhdi/lib/setkit.js; skyDome từ cine3d/engine/sets.js)",
+  "license": "MIT (mã dự án)",
+  "origin": "new",
+  "reuse_of": null,
+  "videos": [
+   "KA03",
+   "KA21"
+  ],
+  "shared": true,
+  "status": "built",
+  "self_check": "đã xem preview (864 tam giác, build 132 ms): phòng khách sạn 1970 (opts.era 2009): giấy dán tường hoa, giường, đèn ngủ đổ bóng, rèm, cửa sổ đêm, bàn ghế",
+  "issues": []
+ },
+ {
+  "id": "BC012",
+  "name": "Phòng gửi hành lý ga tàu",
+  "desc": "Quầy gỗ phía trước, kệ xếp vali gắn thẻ số, ánh đèn vàng.",
+  "path": "cine3d/kinhdi/bc.js#BC012",
+  "preview": "cine3d/kinhdi/previews/BC012.jpg",
+  "source": "procedural three.js (cine3d/kinhdi/lib/setkit.js; skyDome từ cine3d/engine/sets.js)",
+  "license": "MIT (mã dự án)",
+  "origin": "new",
+  "reuse_of": null,
+  "videos": [
+   "KA02",
+   "KA03",
+   "KA21"
+  ],
+  "shared": true,
+  "status": "built",
+  "self_check": "đã xem preview (824 tam giác, build 98 ms): phòng gửi hành lý: quầy gỗ, chuông, kệ vali có thẻ, biển LEFT LUGGAGE, đèn treo, bụi; đã sửa biển bị cắt chữ và tường caro",
+  "issues": []
+ },
+ {
+  "id": "BC013",
+  "name": "Trang trại Bavaria 1920s",
+  "desc": "Nhà ở và chuồng gia súc nối liền, mái dốc, sân phủ tuyết, nằm sát rừng.",
+  "path": "cine3d/kinhdi/bc.js#BC013",
+  "preview": "cine3d/kinhdi/previews/BC013.jpg",
+  "source": "procedural three.js (cine3d/kinhdi/lib/setkit.js; skyDome từ cine3d/engine/sets.js)",
+  "license": "MIT (mã dự án)",
+  "origin": "new",
+  "reuse_of": null,
+  "videos": [
+   "KA04"
+  ],
+  "shared": false,
+  "status": "built",
+  "self_check": "đã xem preview (31764 tam giác, build 115 ms): trang trại Bavaria 1920s nhà+chuồng liền mái phủ tuyết, 1 cửa sổ sáng, hàng rào, rừng thông tuyết, tuyết rơi",
+  "issues": [
+   "mặt chuồng tối, ít chi tiết gỗ"
+  ]
+ },
+ {
+  "id": "BC014",
+  "name": "Gác mái gỗ",
+  "desc": "Gác mái có xà gỗ thô, rơm khô, tia sáng lọt qua khe ván.",
+  "path": "cine3d/kinhdi/bc.js#BC014",
+  "preview": "cine3d/kinhdi/previews/BC014.jpg",
+  "source": "procedural three.js (cine3d/kinhdi/lib/setkit.js; skyDome từ cine3d/engine/sets.js)",
+  "license": "MIT (mã dự án)",
+  "origin": "new",
+  "reuse_of": null,
+  "videos": [
+   "KA04",
+   "KA16"
+  ],
+  "shared": true,
+  "status": "built",
+  "self_check": "đã xem preview (987 tam giác, build 168 ms): gác mái: mái ván có khe, vì kèo, tia sáng gradient, kiện rơm, rương, ghế, bóng đèn trần, cửa sổ hồi; đã sửa tia sáng đặc, thay bụi rơm",
+  "issues": [
+   "tối, rơm sàn đơn giản"
+  ]
+ },
+ {
+  "id": "BC015",
+  "name": "Rừng ven hồ Phần Lan",
+  "desc": "Rừng thông bên bờ hồ phẳng lặng, trời đêm hè trắng mờ.",
+  "path": "cine3d/kinhdi/bc.js#BC015",
+  "preview": "cine3d/kinhdi/previews/BC015.jpg",
+  "source": "procedural three.js (cine3d/kinhdi/lib/setkit.js; skyDome từ cine3d/engine/sets.js)",
+  "license": "MIT (mã dự án)",
+  "origin": "new",
+  "reuse_of": null,
+  "videos": [
+   "KA20"
+  ],
+  "shared": false,
+  "status": "built",
+  "self_check": "đã xem preview (25948 tam giác, build 124 ms): bờ hồ Phần Lan đêm trắng: thông Scots, cỏ, đá, mặt hồ sương, rừng bờ bên kia; đã sửa lỗi NaN (vật liệu clearcoat) gây vùng đen và loá",
+  "issues": [
+   "rừng xa đồng nhất"
+  ]
+ },
+ {
+  "id": "BC016",
+  "name": "Con đường đất vắng có xe đậu",
+  "desc": "Con đường đất ven đồi, một chiếc xe đậu, đèn pha mờ chiếu ra; xe đổi theo thời kỳ.",
+  "path": "cine3d/kinhdi/bc.js#BC016",
+  "preview": "cine3d/kinhdi/previews/BC016.jpg",
+  "source": "procedural three.js (cine3d/kinhdi/lib/setkit.js; skyDome từ cine3d/engine/sets.js)",
+  "license": "MIT (mã dự án)",
+  "origin": "new",
+  "reuse_of": null,
+  "videos": [
+   "KA05",
+   "KA19",
+   "KA28"
+  ],
+  "shared": true,
+  "status": "built",
+  "self_check": "đã xem preview (47090 tam giác, build 140 ms): đường đất vắng đêm có xe đậu (đèn hậu đỏ, đèn pha), cỏ, cây, cọc rào",
+  "issues": []
+ },
+ {
+  "id": "BC017",
+  "name": "Phố San Francisco đêm 1969",
+  "desc": "Phố dốc với nhà Victorian, đèn đường cam và sương biển.",
+  "path": "cine3d/kinhdi/bc.js#BC017",
+  "preview": "cine3d/kinhdi/previews/BC017.jpg",
+  "source": "procedural three.js (cine3d/kinhdi/lib/setkit.js; skyDome từ cine3d/engine/sets.js)",
+  "license": "MIT (mã dự án)",
+  "origin": "new",
+  "reuse_of": null,
+  "videos": [
+   "KA05"
+  ],
+  "shared": false,
+  "status": "built",
+  "self_check": "đã xem preview (7542 tam giác, build 130 ms): phố dốc San Francisco 1969 đêm sương: nhà Victorian bay window, đèn natri, xe",
+  "issues": [
+   "nhà Victorian còn khối, chưa rõ độ dốc, sương phẳng — cần nâng cấp"
+  ]
+ },
+ {
+  "id": "BC018",
+  "name": "Phố French Quarter 1919",
+  "desc": "Phố có ban công sắt uốn, đèn khí đốt, mặt đường đá ướt.",
+  "path": "cine3d/kinhdi/bc.js#BC018",
+  "preview": "cine3d/kinhdi/previews/BC018.jpg",
+  "source": "procedural three.js (cine3d/kinhdi/lib/setkit.js; skyDome từ cine3d/engine/sets.js)",
+  "license": "MIT (mã dự án)",
+  "origin": "new",
+  "reuse_of": null,
+  "videos": [
+   "KA06"
+  ],
+  "shared": false,
+  "status": "built",
+  "self_check": "đã xem preview (7634 tam giác, build 148 ms): French Quarter 1919: nhà 2 tầng ban công sắt, đèn gas, đá lát ướt, đêm sương",
+  "issues": [
+   "tối, đá lát ướt chưa nổi"
+  ]
+ },
+ {
+  "id": "BC019",
+  "name": "Phòng khách nhà gỗ cổ",
+  "desc": "Phòng khách cuối thế kỷ 19 đến đầu thế kỷ 20 với ghế bọc nhung, giấy dán tường hoa và đèn dầu.",
+  "path": "cine3d/kinhdi/bc.js#BC019",
+  "preview": "cine3d/kinhdi/previews/BC019.jpg",
+  "source": "procedural three.js (cine3d/kinhdi/lib/setkit.js; skyDome từ cine3d/engine/sets.js)",
+  "license": "MIT (mã dự án)",
+  "origin": "new",
+  "reuse_of": null,
+  "videos": [
+   "KA06",
+   "KA16",
+   "KA24",
+   "KA29"
+  ],
+  "shared": true,
+  "status": "built",
+  "self_check": "đã xem preview (1210 tam giác, build 76 ms): phòng khách Victorian: giấy dán tường, lò sưởi, gương, ghế bành nhung, bàn tròn đèn dầu đổ bóng",
+  "issues": [
+   "ghế bành dạng khối"
+  ]
+ },
+ {
+  "id": "BC020",
+  "name": "Đồi Vintém đêm",
+  "desc": "Đồi cỏ bụi nhiệt đới, xa xa là ánh đèn thành phố Niterói và vịnh.",
+  "path": "cine3d/kinhdi/bc.js#BC020",
+  "preview": "cine3d/kinhdi/previews/BC020.jpg",
+  "source": "procedural three.js (cine3d/kinhdi/lib/setkit.js; skyDome từ cine3d/engine/sets.js)",
+  "license": "MIT (mã dự án)",
+  "origin": "new",
+  "reuse_of": null,
+  "videos": [
+   "KA07"
+  ],
+  "shared": false,
+  "status": "built",
+  "self_check": "đã xem preview (50392 tam giác, build 118 ms): đồi Vintém Niterói đêm: cỏ cao, bụi, cây nhiệt đới, đèn thành phố xa, dãy núi; đã sửa mảnh đen trôi và loá mặt nước",
+  "issues": [
+   "vịnh nước bị đất che, đèn thành phố nhỏ"
+  ]
+ }
+]

@@ -18,6 +18,8 @@ Mọi tài sản đều dựng procedural bằng mã của dự án, tự sáng 
 | Giấy phép | Nguồn | Số lượng | ID |
 |---|---|---|---|
 | MIT (mã của dự án) | procedural three.js (kinhdi/dc.js + kinhdi/lib/propkit.js), chữ/ký hiệu tự sáng tác bằng canvas | 20 | DC001, DC002, DC003, DC004, DC005, DC006, DC007, DC008, DC009, DC010, DC011, DC012 … |
+| MIT (mã dự án) | procedural three.js (cine3d/kinhdi/lib/setkit.js; skyDome từ cine3d/engine/sets.js) | 19 | BC002, BC003, BC004, BC005, BC006, BC007, BC008, BC009, BC010, BC011, BC012, BC013 … |
+| CC0 (Poly Haven) + MIT (mã dự án) | engine/sets.js desk (Poly Haven CC0: tea_set_01, desk_lamp_arm_01, vân gỗ walnut) + thêm hồ sơ/bảng ghim/ghế procedural | 1 | BC001 |
 | MIT (mã dự án), âm thanh thuộc dự án | procedural numpy (kinhdi/audio/sfx.py#AT001, dsp.py) | 1 | AT001 |
 | MIT (mã dự án), âm thanh thuộc dự án | procedural numpy (kinhdi/audio/sfx.py#AT002, dsp.py) | 1 | AT002 |
 | MIT (mã dự án), âm thanh thuộc dự án | procedural numpy (kinhdi/audio/sfx.py#AT003, dsp.py) | 1 | AT003 |

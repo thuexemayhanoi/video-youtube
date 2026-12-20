@@ -1,4 +1,879 @@
 {
+ "AT001": {
+  "score": 8.0,
+  "band": "PASS PREMIUM",
+  "issues": [],
+  "evidence": {
+   "checked_by": "planning/kenh-kinh-di/asset-bible-320/tools/qa_score.py",
+   "method": "đo file âm thanh (soundfile + ffmpeg ebur128)",
+   "file": "cine3d/kinhdi/audio/out/AT001.ogg",
+   "sha1": "304045eec1eec05b",
+   "metrics": {
+    "duration": 20.0,
+    "sr": 48000,
+    "channels": 2,
+    "lufs": -18.1,
+    "true_peak": -4.9,
+    "peak": 0.571,
+    "clipped_samples": 0,
+    "silence_ratio": 0.0,
+    "lr_corr": 0.002,
+    "loop_seam_db": 0.06,
+    "centroid_hz": 1112,
+    "bandwidth_hz": 1857
+   }
+  }
+ },
+ "AT002": {
+  "score": 8.0,
+  "band": "PASS PREMIUM",
+  "issues": [],
+  "evidence": {
+   "checked_by": "planning/kenh-kinh-di/asset-bible-320/tools/qa_score.py",
+   "method": "đo file âm thanh (soundfile + ffmpeg ebur128)",
+   "file": "cine3d/kinhdi/audio/out/AT002.ogg",
+   "sha1": "89e4bd8f78b85cfb",
+   "metrics": {
+    "duration": 20.0,
+    "sr": 48000,
+    "channels": 2,
+    "lufs": -18.1,
+    "true_peak": -4.7,
+    "peak": 0.585,
+    "clipped_samples": 0,
+    "silence_ratio": 0.0,
+    "lr_corr": 0.035,
+    "loop_seam_db": 0.5,
+    "centroid_hz": 4269,
+    "bandwidth_hz": 4643
+   }
+  }
+ },
+ "AT003": {
+  "score": 8.0,
+  "band": "PASS PREMIUM",
+  "issues": [],
+  "evidence": {
+   "checked_by": "planning/kenh-kinh-di/asset-bible-320/tools/qa_score.py",
+   "method": "đo file âm thanh (soundfile + ffmpeg ebur128)",
+   "file": "cine3d/kinhdi/audio/out/AT003.ogg",
+   "sha1": "56e0447268888c64",
+   "metrics": {
+    "duration": 12.0,
+    "sr": 48000,
+    "channels": 2,
+    "lufs": -18.4,
+    "true_peak": -1.9,
+    "peak": 0.778,
+    "clipped_samples": 0,
+    "silence_ratio": 0.0,
+    "lr_corr": 0.628,
+    "loop_seam_db": 0.07,
+    "centroid_hz": 4430,
+    "bandwidth_hz": 3579
+   }
+  }
+ },
+ "AT004": {
+  "score": 8.0,
+  "band": "PASS PREMIUM",
+  "issues": [],
+  "evidence": {
+   "checked_by": "planning/kenh-kinh-di/asset-bible-320/tools/qa_score.py",
+   "method": "đo file âm thanh (soundfile + ffmpeg ebur128)",
+   "file": "cine3d/kinhdi/audio/out/AT004.ogg",
+   "sha1": "d1a67bca6c4f73c6",
+   "metrics": {
+    "duration": 14.0,
+    "sr": 48000,
+    "channels": 2,
+    "lufs": -18.0,
+    "true_peak": -2.3,
+    "peak": 0.761,
+    "clipped_samples": 0,
+    "silence_ratio": 0.0,
+    "lr_corr": 0.4,
+    "loop_seam_db": 0.05,
+    "centroid_hz": 1647,
+    "bandwidth_hz": 3102
+   }
+  }
+ },
+ "AT005": {
+  "score": 8.0,
+  "band": "PASS PREMIUM",
+  "issues": [],
+  "evidence": {
+   "checked_by": "planning/kenh-kinh-di/asset-bible-320/tools/qa_score.py",
+   "method": "đo file âm thanh (soundfile + ffmpeg ebur128)",
+   "file": "cine3d/kinhdi/audio/out/AT005.ogg",
+   "sha1": "5babf79fd9ced35b",
+   "metrics": {
+    "duration": 18.0,
+    "sr": 48000,
+    "channels": 2,
+    "lufs": -18.5,
+    "true_peak": -2.6,
+    "peak": 0.745,
+    "clipped_samples": 0,
+    "silence_ratio": 0.0,
+    "lr_corr": 0.456,
+    "loop_seam_db": 1.65,
+    "centroid_hz": 6012,
+    "bandwidth_hz": 4362
+   }
+  }
+ },
+ "AT006": {
+  "score": 8.0,
+  "band": "PASS PREMIUM",
+  "issues": [],
+  "evidence": {
+   "checked_by": "planning/kenh-kinh-di/asset-bible-320/tools/qa_score.py",
+   "method": "đo file âm thanh (soundfile + ffmpeg ebur128)",
+   "file": "cine3d/kinhdi/audio/out/AT006.ogg",
+   "sha1": "8e2426b54a6a8a44",
+   "metrics": {
+    "duration": 18.0,
+    "sr": 48000,
+    "channels": 2,
+    "lufs": -18.1,
+    "true_peak": -3.5,
+    "peak": 0.666,
+    "clipped_samples": 0,
+    "silence_ratio": 0.0,
+    "lr_corr": 0.146,
+    "loop_seam_db": 0.64,
+    "centroid_hz": 570,
+    "bandwidth_hz": 1021
+   }
+  }
+ },
+ "AT007": {
+  "score": 8.0,
+  "band": "PASS PREMIUM",
+  "issues": [],
+  "evidence": {
+   "checked_by": "planning/kenh-kinh-di/asset-bible-320/tools/qa_score.py",
+   "method": "đo file âm thanh (soundfile + ffmpeg ebur128)",
+   "file": "cine3d/kinhdi/audio/out/AT007.ogg",
+   "sha1": "24260202e656c207",
+   "metrics": {
+    "duration": 16.0,
+    "sr": 48000,
+    "channels": 2,
+    "lufs": -18.2,
+    "true_peak": -4.0,
+    "peak": 0.629,
+    "clipped_samples": 0,
+    "silence_ratio": 0.0,
+    "lr_corr": 0.359,
+    "loop_seam_db": 0.45,
+    "centroid_hz": 2049,
+    "bandwidth_hz": 2371
+   }
+  }
+ },
+ "AT008": {
+  "score": 8.0,
+  "band": "PASS PREMIUM",
+  "issues": [],
+  "evidence": {
+   "checked_by": "planning/kenh-kinh-di/asset-bible-320/tools/qa_score.py",
+   "method": "đo file âm thanh (soundfile + ffmpeg ebur128)",
+   "file": "cine3d/kinhdi/audio/out/AT008.ogg",
+   "sha1": "7ba4240265ae4ac7",
+   "metrics": {
+    "duration": 12.0,
+    "sr": 48000,
+    "channels": 2,
+    "lufs": -18.1,
+    "true_peak": -2.8,
+    "peak": 0.648,
+    "clipped_samples": 0,
+    "silence_ratio": 0.0,
+    "lr_corr": 0.328,
+    "loop_seam_db": 1.3,
+    "centroid_hz": 4952,
+    "bandwidth_hz": 5278
+   }
+  }
+ },
+ "AT009": {
+  "score": 8.0,
+  "band": "PASS PREMIUM",
+  "issues": [],
+  "evidence": {
+   "checked_by": "planning/kenh-kinh-di/asset-bible-320/tools/qa_score.py",
+   "method": "đo file âm thanh (soundfile + ffmpeg ebur128)",
+   "file": "cine3d/kinhdi/audio/out/AT009.ogg",
+   "sha1": "6668179937868f62",
+   "metrics": {
+    "duration": 15.0,
+    "sr": 48000,
+    "channels": 2,
+    "lufs": -18.1,
+    "true_peak": -3.5,
+    "peak": 0.622,
+    "clipped_samples": 0,
+    "silence_ratio": 0.0,
+    "lr_corr": 0.632,
+    "loop_seam_db": 0.04,
+    "centroid_hz": 5806,
+    "bandwidth_hz": 5852
+   }
+  }
+ },
+ "AT010": {
+  "score": 8.0,
+  "band": "PASS PREMIUM",
+  "issues": [],
+  "evidence": {
+   "checked_by": "planning/kenh-kinh-di/asset-bible-320/tools/qa_score.py",
+   "method": "đo file âm thanh (soundfile + ffmpeg ebur128)",
+   "file": "cine3d/kinhdi/audio/out/AT010.ogg",
+   "sha1": "621898a2dce44410",
+   "metrics": {
+    "duration": 10.0,
+    "sr": 48000,
+    "channels": 2,
+    "lufs": -18.4,
+    "true_peak": -2.6,
+    "peak": 0.727,
+    "clipped_samples": 0,
+    "silence_ratio": 0.0,
+    "lr_corr": 0.865,
+    "loop_seam_db": 0.12,
+    "centroid_hz": 6360,
+    "bandwidth_hz": 3897
+   }
+  }
+ },
+ "AT011": {
+  "score": 7.5,
+  "band": "PASS PRODUCTION",
+  "issues": [],
+  "evidence": {
+   "checked_by": "planning/kenh-kinh-di/asset-bible-320/tools/qa_score.py",
+   "method": "đo file âm thanh (soundfile + ffmpeg ebur128)",
+   "file": "cine3d/kinhdi/audio/out/AT011.ogg",
+   "sha1": "869ec49d566bf3f6",
+   "metrics": {
+    "duration": 20.0,
+    "sr": 48000,
+    "channels": 2,
+    "lufs": -18.0,
+    "true_peak": -4.3,
+    "peak": 0.609,
+    "clipped_samples": 0,
+    "silence_ratio": 0.0,
+    "lr_corr": 0.751,
+    "loop_seam_db": 0.05,
+    "centroid_hz": 87,
+    "bandwidth_hz": 138
+   }
+  }
+ },
+ "AT012": {
+  "score": 8.0,
+  "band": "PASS PREMIUM",
+  "issues": [],
+  "evidence": {
+   "checked_by": "planning/kenh-kinh-di/asset-bible-320/tools/qa_score.py",
+   "method": "đo file âm thanh (soundfile + ffmpeg ebur128)",
+   "file": "cine3d/kinhdi/audio/out/AT012.ogg",
+   "sha1": "2bb5fa5ea1cd8cc6",
+   "metrics": {
+    "duration": 20.0,
+    "sr": 48000,
+    "channels": 2,
+    "lufs": -18.4,
+    "true_peak": -7.0,
+    "peak": 0.446,
+    "clipped_samples": 0,
+    "silence_ratio": 0.0,
+    "lr_corr": 0.009,
+    "loop_seam_db": 0.17,
+    "centroid_hz": 3318,
+    "bandwidth_hz": 2989
+   }
+  }
+ },
+ "AT013": {
+  "score": 8.0,
+  "band": "PASS PREMIUM",
+  "issues": [],
+  "evidence": {
+   "checked_by": "planning/kenh-kinh-di/asset-bible-320/tools/qa_score.py",
+   "method": "đo file âm thanh (soundfile + ffmpeg ebur128)",
+   "file": "cine3d/kinhdi/audio/out/AT013.ogg",
+   "sha1": "3c116a0ba90ee8a3",
+   "metrics": {
+    "duration": 18.0,
+    "sr": 48000,
+    "channels": 2,
+    "lufs": -18.4,
+    "true_peak": -3.4,
+    "peak": 0.675,
+    "clipped_samples": 0,
+    "silence_ratio": 0.0,
+    "lr_corr": 0.058,
+    "loop_seam_db": 0.11,
+    "centroid_hz": 5809,
+    "bandwidth_hz": 3809
+   }
+  }
+ },
+ "AT014": {
+  "score": 8.0,
+  "band": "PASS PREMIUM",
+  "issues": [],
+  "evidence": {
+   "checked_by": "planning/kenh-kinh-di/asset-bible-320/tools/qa_score.py",
+   "method": "đo file âm thanh (soundfile + ffmpeg ebur128)",
+   "file": "cine3d/kinhdi/audio/out/AT014.ogg",
+   "sha1": "4216ea0573d24a73",
+   "metrics": {
+    "duration": 20.0,
+    "sr": 48000,
+    "channels": 2,
+    "lufs": -18.0,
+    "true_peak": -3.5,
+    "peak": 0.665,
+    "clipped_samples": 0,
+    "silence_ratio": 0.0,
+    "lr_corr": 0.618,
+    "loop_seam_db": 0.06,
+    "centroid_hz": 4421,
+    "bandwidth_hz": 1058
+   }
+  }
+ },
+ "AT015": {
+  "score": 8.0,
+  "band": "PASS PREMIUM",
+  "issues": [],
+  "evidence": {
+   "checked_by": "planning/kenh-kinh-di/asset-bible-320/tools/qa_score.py",
+   "method": "đo file âm thanh (soundfile + ffmpeg ebur128)",
+   "file": "cine3d/kinhdi/audio/out/AT015.ogg",
+   "sha1": "99b6af2ebe75d20a",
+   "metrics": {
+    "duration": 18.0,
+    "sr": 48000,
+    "channels": 2,
+    "lufs": -18.0,
+    "true_peak": -2.3,
+    "peak": 0.761,
+    "clipped_samples": 0,
+    "silence_ratio": 0.0,
+    "lr_corr": 0.545,
+    "loop_seam_db": 0.3,
+    "centroid_hz": 2573,
+    "bandwidth_hz": 3320
+   }
+  }
+ },
+ "AT016": {
+  "score": 8.0,
+  "band": "PASS PREMIUM",
+  "issues": [],
+  "evidence": {
+   "checked_by": "planning/kenh-kinh-di/asset-bible-320/tools/qa_score.py",
+   "method": "đo file âm thanh (soundfile + ffmpeg ebur128)",
+   "file": "cine3d/kinhdi/audio/out/AT016.ogg",
+   "sha1": "8b4f5ac89040cfa9",
+   "metrics": {
+    "duration": 20.0,
+    "sr": 48000,
+    "channels": 2,
+    "lufs": -18.3,
+    "true_peak": -5.9,
+    "peak": 0.504,
+    "clipped_samples": 0,
+    "silence_ratio": 0.0,
+    "lr_corr": 0.02,
+    "loop_seam_db": 0.09,
+    "centroid_hz": 4530,
+    "bandwidth_hz": 5617
+   }
+  }
+ },
+ "AT017": {
+  "score": 8.0,
+  "band": "PASS PREMIUM",
+  "issues": [],
+  "evidence": {
+   "checked_by": "planning/kenh-kinh-di/asset-bible-320/tools/qa_score.py",
+   "method": "đo file âm thanh (soundfile + ffmpeg ebur128)",
+   "file": "cine3d/kinhdi/audio/out/AT017.ogg",
+   "sha1": "783598974564a216",
+   "metrics": {
+    "duration": 15.0,
+    "sr": 48000,
+    "channels": 2,
+    "lufs": -18.2,
+    "true_peak": -3.4,
+    "peak": 0.671,
+    "clipped_samples": 0,
+    "silence_ratio": 0.0,
+    "lr_corr": 0.116,
+    "loop_seam_db": 0.09,
+    "centroid_hz": 2377,
+    "bandwidth_hz": 3227
+   }
+  }
+ },
+ "AT018": {
+  "score": 8.0,
+  "band": "PASS PREMIUM",
+  "issues": [],
+  "evidence": {
+   "checked_by": "planning/kenh-kinh-di/asset-bible-320/tools/qa_score.py",
+   "method": "đo file âm thanh (soundfile + ffmpeg ebur128)",
+   "file": "cine3d/kinhdi/audio/out/AT018.ogg",
+   "sha1": "7dae30e038ff756c",
+   "metrics": {
+    "duration": 12.0,
+    "sr": 48000,
+    "channels": 2,
+    "lufs": -18.0,
+    "true_peak": -7.4,
+    "peak": 0.423,
+    "clipped_samples": 0,
+    "silence_ratio": 0.0,
+    "lr_corr": 0.792,
+    "loop_seam_db": 0.19,
+    "centroid_hz": 3150,
+    "bandwidth_hz": 3380
+   }
+  }
+ },
+ "AT019": {
+  "score": 8.0,
+  "band": "PASS PREMIUM",
+  "issues": [],
+  "evidence": {
+   "checked_by": "planning/kenh-kinh-di/asset-bible-320/tools/qa_score.py",
+   "method": "đo file âm thanh (soundfile + ffmpeg ebur128)",
+   "file": "cine3d/kinhdi/audio/out/AT019.ogg",
+   "sha1": "a48577b44b7f9bbf",
+   "metrics": {
+    "duration": 20.0,
+    "sr": 48000,
+    "channels": 2,
+    "lufs": -18.1,
+    "true_peak": -6.1,
+    "peak": 0.495,
+    "clipped_samples": 0,
+    "silence_ratio": 0.0,
+    "lr_corr": 0.107,
+    "loop_seam_db": 0.36,
+    "centroid_hz": 1260,
+    "bandwidth_hz": 2715
+   }
+  }
+ },
+ "AT020": {
+  "score": 8.0,
+  "band": "PASS PREMIUM",
+  "issues": [],
+  "evidence": {
+   "checked_by": "planning/kenh-kinh-di/asset-bible-320/tools/qa_score.py",
+   "method": "đo file âm thanh (soundfile + ffmpeg ebur128)",
+   "file": "cine3d/kinhdi/audio/out/AT020.ogg",
+   "sha1": "00be93bb07160783",
+   "metrics": {
+    "duration": 16.0,
+    "sr": 48000,
+    "channels": 2,
+    "lufs": -18.2,
+    "true_peak": -2.2,
+    "peak": 0.771,
+    "clipped_samples": 0,
+    "silence_ratio": 0.003,
+    "lr_corr": 0.359,
+    "loop_seam_db": 4.83,
+    "centroid_hz": 2031,
+    "bandwidth_hz": 1285
+   }
+  }
+ },
+ "AT021": {
+  "score": 8.0,
+  "band": "PASS PREMIUM",
+  "issues": [],
+  "evidence": {
+   "checked_by": "planning/kenh-kinh-di/asset-bible-320/tools/qa_score.py",
+   "method": "đo file âm thanh (soundfile + ffmpeg ebur128)",
+   "file": "cine3d/kinhdi/audio/out/AT021.ogg",
+   "sha1": "d190c781a44c8181",
+   "metrics": {
+    "duration": 8.0,
+    "sr": 48000,
+    "channels": 2,
+    "lufs": -18.0,
+    "true_peak": -11.7,
+    "peak": 0.26,
+    "clipped_samples": 0,
+    "silence_ratio": 0.0,
+    "lr_corr": 0.424,
+    "loop_seam_db": 0.67,
+    "centroid_hz": 3951,
+    "bandwidth_hz": 2605
+   }
+  }
+ },
+ "AT022": {
+  "score": 8.0,
+  "band": "PASS PREMIUM",
+  "issues": [],
+  "evidence": {
+   "checked_by": "planning/kenh-kinh-di/asset-bible-320/tools/qa_score.py",
+   "method": "đo file âm thanh (soundfile + ffmpeg ebur128)",
+   "file": "cine3d/kinhdi/audio/out/AT022.ogg",
+   "sha1": "0da13b7f8e29abe6",
+   "metrics": {
+    "duration": 16.0,
+    "sr": 48000,
+    "channels": 2,
+    "lufs": -18.0,
+    "true_peak": -2.2,
+    "peak": 0.77,
+    "clipped_samples": 0,
+    "silence_ratio": 0.0,
+    "lr_corr": 0.459,
+    "loop_seam_db": 0.52,
+    "centroid_hz": 2074,
+    "bandwidth_hz": 3762
+   }
+  }
+ },
+ "AT023": {
+  "score": 8.0,
+  "band": "PASS PREMIUM",
+  "issues": [],
+  "evidence": {
+   "checked_by": "planning/kenh-kinh-di/asset-bible-320/tools/qa_score.py",
+   "method": "đo file âm thanh (soundfile + ffmpeg ebur128)",
+   "file": "cine3d/kinhdi/audio/out/AT023.ogg",
+   "sha1": "15a1418629720c18",
+   "metrics": {
+    "duration": 7.0,
+    "sr": 48000,
+    "channels": 2,
+    "lufs": -18.2,
+    "true_peak": -4.1,
+    "peak": 0.624,
+    "clipped_samples": 0,
+    "silence_ratio": 0.0,
+    "lr_corr": 0.461,
+    "loop_seam_db": 0.05,
+    "centroid_hz": 1840,
+    "bandwidth_hz": 2290
+   }
+  }
+ },
+ "AT024": {
+  "score": 8.0,
+  "band": "PASS PREMIUM",
+  "issues": [],
+  "evidence": {
+   "checked_by": "planning/kenh-kinh-di/asset-bible-320/tools/qa_score.py",
+   "method": "đo file âm thanh (soundfile + ffmpeg ebur128)",
+   "file": "cine3d/kinhdi/audio/out/AT024.ogg",
+   "sha1": "ff44210fcb1521bf",
+   "metrics": {
+    "duration": 20.0,
+    "sr": 48000,
+    "channels": 2,
+    "lufs": -18.0,
+    "true_peak": -3.8,
+    "peak": 0.649,
+    "clipped_samples": 0,
+    "silence_ratio": 0.0,
+    "lr_corr": -0.253,
+    "loop_seam_db": 0.47,
+    "centroid_hz": 933,
+    "bandwidth_hz": 1841
+   }
+  }
+ },
+ "AT025": {
+  "score": 8.0,
+  "band": "PASS PREMIUM",
+  "issues": [],
+  "evidence": {
+   "checked_by": "planning/kenh-kinh-di/asset-bible-320/tools/qa_score.py",
+   "method": "đo file âm thanh (soundfile + ffmpeg ebur128)",
+   "file": "cine3d/kinhdi/audio/out/AT025.ogg",
+   "sha1": "41a9da3af0d7a5ce",
+   "metrics": {
+    "duration": 18.0,
+    "sr": 48000,
+    "channels": 2,
+    "lufs": -18.1,
+    "true_peak": -3.2,
+    "peak": 0.691,
+    "clipped_samples": 0,
+    "silence_ratio": 0.0,
+    "lr_corr": 0.108,
+    "loop_seam_db": 0.09,
+    "centroid_hz": 5903,
+    "bandwidth_hz": 5169
+   }
+  }
+ },
+ "AT026": {
+  "score": 8.0,
+  "band": "PASS PREMIUM",
+  "issues": [],
+  "evidence": {
+   "checked_by": "planning/kenh-kinh-di/asset-bible-320/tools/qa_score.py",
+   "method": "đo file âm thanh (soundfile + ffmpeg ebur128)",
+   "file": "cine3d/kinhdi/audio/out/AT026.ogg",
+   "sha1": "8ca1ab96ae91f672",
+   "metrics": {
+    "duration": 16.0,
+    "sr": 48000,
+    "channels": 2,
+    "lufs": -18.1,
+    "true_peak": -4.7,
+    "peak": 0.579,
+    "clipped_samples": 0,
+    "silence_ratio": 0.0,
+    "lr_corr": 0.187,
+    "loop_seam_db": 0.03,
+    "centroid_hz": 2654,
+    "bandwidth_hz": 3451
+   }
+  }
+ },
+ "AT027": {
+  "score": 8.0,
+  "band": "PASS PREMIUM",
+  "issues": [],
+  "evidence": {
+   "checked_by": "planning/kenh-kinh-di/asset-bible-320/tools/qa_score.py",
+   "method": "đo file âm thanh (soundfile + ffmpeg ebur128)",
+   "file": "cine3d/kinhdi/audio/out/AT027.ogg",
+   "sha1": "ffe6935bbb705995",
+   "metrics": {
+    "duration": 16.0,
+    "sr": 48000,
+    "channels": 2,
+    "lufs": -18.3,
+    "true_peak": -3.0,
+    "peak": 0.696,
+    "clipped_samples": 0,
+    "silence_ratio": 0.0,
+    "lr_corr": 0.015,
+    "loop_seam_db": 2.01,
+    "centroid_hz": 4597,
+    "bandwidth_hz": 4480
+   }
+  }
+ },
+ "AT028": {
+  "score": 8.0,
+  "band": "PASS PREMIUM",
+  "issues": [],
+  "evidence": {
+   "checked_by": "planning/kenh-kinh-di/asset-bible-320/tools/qa_score.py",
+   "method": "đo file âm thanh (soundfile + ffmpeg ebur128)",
+   "file": "cine3d/kinhdi/audio/out/AT028.ogg",
+   "sha1": "66ed8f29e02ff2ca",
+   "metrics": {
+    "duration": 18.0,
+    "sr": 48000,
+    "channels": 2,
+    "lufs": -18.3,
+    "true_peak": -4.5,
+    "peak": 0.594,
+    "clipped_samples": 0,
+    "silence_ratio": 0.0,
+    "lr_corr": 0.035,
+    "loop_seam_db": 0.49,
+    "centroid_hz": 1805,
+    "bandwidth_hz": 2057
+   }
+  }
+ },
+ "AT029": {
+  "score": 8.0,
+  "band": "PASS PREMIUM",
+  "issues": [],
+  "evidence": {
+   "checked_by": "planning/kenh-kinh-di/asset-bible-320/tools/qa_score.py",
+   "method": "đo file âm thanh (soundfile + ffmpeg ebur128)",
+   "file": "cine3d/kinhdi/audio/out/AT029.ogg",
+   "sha1": "2526d08e697ae92c",
+   "metrics": {
+    "duration": 12.0,
+    "sr": 48000,
+    "channels": 2,
+    "lufs": -18.3,
+    "true_peak": -4.6,
+    "peak": 0.581,
+    "clipped_samples": 0,
+    "silence_ratio": 0.0,
+    "lr_corr": 0.751,
+    "loop_seam_db": 0.01,
+    "centroid_hz": 4221,
+    "bandwidth_hz": 4215
+   }
+  }
+ },
+ "AT030": {
+  "score": 8.0,
+  "band": "PASS PREMIUM",
+  "issues": [],
+  "evidence": {
+   "checked_by": "planning/kenh-kinh-di/asset-bible-320/tools/qa_score.py",
+   "method": "đo file âm thanh (soundfile + ffmpeg ebur128)",
+   "file": "cine3d/kinhdi/audio/out/AT030.ogg",
+   "sha1": "0e212d4b49bddbbd",
+   "metrics": {
+    "duration": 6.0,
+    "sr": 48000,
+    "channels": 2,
+    "lufs": -18.1,
+    "true_peak": -3.2,
+    "peak": 0.675,
+    "clipped_samples": 0,
+    "silence_ratio": 0.0,
+    "lr_corr": 0.717,
+    "loop_seam_db": 1.52,
+    "centroid_hz": 3521,
+    "bandwidth_hz": 3247
+   }
+  }
+ },
+ "AT031": {
+  "score": 8.0,
+  "band": "PASS PREMIUM",
+  "issues": [],
+  "evidence": {
+   "checked_by": "planning/kenh-kinh-di/asset-bible-320/tools/qa_score.py",
+   "method": "đo file âm thanh (soundfile + ffmpeg ebur128)",
+   "file": "cine3d/kinhdi/audio/out/AT031.ogg",
+   "sha1": "838027593b99b6c8",
+   "metrics": {
+    "duration": 16.0,
+    "sr": 48000,
+    "channels": 2,
+    "lufs": -18.2,
+    "true_peak": -2.4,
+    "peak": 0.755,
+    "clipped_samples": 0,
+    "silence_ratio": 0.0,
+    "lr_corr": 0.235,
+    "loop_seam_db": 5.86,
+    "centroid_hz": 3659,
+    "bandwidth_hz": 3717
+   }
+  }
+ },
+ "AT032": {
+  "score": 8.0,
+  "band": "PASS PREMIUM",
+  "issues": [],
+  "evidence": {
+   "checked_by": "planning/kenh-kinh-di/asset-bible-320/tools/qa_score.py",
+   "method": "đo file âm thanh (soundfile + ffmpeg ebur128)",
+   "file": "cine3d/kinhdi/audio/out/AT032.ogg",
+   "sha1": "c20a305375cb100b",
+   "metrics": {
+    "duration": 20.0,
+    "sr": 48000,
+    "channels": 2,
+    "lufs": -18.1,
+    "true_peak": -5.2,
+    "peak": 0.547,
+    "clipped_samples": 0,
+    "silence_ratio": 0.0,
+    "lr_corr": 0.186,
+    "loop_seam_db": 0.03,
+    "centroid_hz": 1335,
+    "bandwidth_hz": 2984
+   }
+  }
+ },
+ "AT033": {
+  "score": 8.0,
+  "band": "PASS PREMIUM",
+  "issues": [],
+  "evidence": {
+   "checked_by": "planning/kenh-kinh-di/asset-bible-320/tools/qa_score.py",
+   "method": "đo file âm thanh (soundfile + ffmpeg ebur128)",
+   "file": "cine3d/kinhdi/audio/out/AT033.ogg",
+   "sha1": "9e5f9534b7afa569",
+   "metrics": {
+    "duration": 16.0,
+    "sr": 48000,
+    "channels": 2,
+    "lufs": -18.0,
+    "true_peak": -4.7,
+    "peak": 0.551,
+    "clipped_samples": 0,
+    "silence_ratio": 0.0,
+    "lr_corr": 0.77,
+    "loop_seam_db": 0.01,
+    "centroid_hz": 5301,
+    "bandwidth_hz": 5665
+   }
+  }
+ },
+ "AT034": {
+  "score": 8.0,
+  "band": "PASS PREMIUM",
+  "issues": [],
+  "evidence": {
+   "checked_by": "planning/kenh-kinh-di/asset-bible-320/tools/qa_score.py",
+   "method": "đo file âm thanh (soundfile + ffmpeg ebur128)",
+   "file": "cine3d/kinhdi/audio/out/AT034.ogg",
+   "sha1": "2fe82048aef2f71e",
+   "metrics": {
+    "duration": 5.0,
+    "sr": 48000,
+    "channels": 2,
+    "lufs": -18.4,
+    "true_peak": -3.0,
+    "peak": 0.705,
+    "clipped_samples": 0,
+    "silence_ratio": 0.0,
+    "lr_corr": 0.844,
+    "loop_seam_db": 0.8,
+    "centroid_hz": 5802,
+    "bandwidth_hz": 3660
+   }
+  }
+ },
+ "AT035": {
+  "score": 8.0,
+  "band": "PASS PREMIUM",
+  "issues": [],
+  "evidence": {
+   "checked_by": "planning/kenh-kinh-di/asset-bible-320/tools/qa_score.py",
+   "method": "đo file âm thanh (soundfile + ffmpeg ebur128)",
+   "file": "cine3d/kinhdi/audio/out/AT035.ogg",
+   "sha1": "d9d1e95127fc6b75",
+   "metrics": {
+    "duration": 8.0,
+    "sr": 48000,
+    "channels": 2,
+    "lufs": -18.0,
+    "true_peak": -2.8,
+    "peak": 0.723,
+    "clipped_samples": 0,
+    "silence_ratio": 0.0,
+    "lr_corr": 0.268,
+    "loop_seam_db": 0.14,
+    "centroid_hz": 1896,
+    "bandwidth_hz": 3336
+   }
+  }
+ },
  "DC001": {
   "score": 6.6,
   "band": "PASS STANDARD",
@@ -660,7 +1535,18 @@
   }
  },
  "DC013": {
-  "pending": "chưa chấm vision",
+  "score": 5.8,
+  "band": "PASS BASIC",
+  "issues": [
+   "Tờ báo không gấp đôi như mô tả, chỉ có một nếp gấp rất mờ",
+   "Giấy chưa ngả vàng đủ rõ, màu hơi nhạt và sạch",
+   "Tên báo bị cắt ở hai mép (E GREYHAVEN COUR...)",
+   "Tít lớn vẫn rõ nét, chưa mờ như yêu cầu",
+   "Cột chữ là các vạch giả, không có độ chi tiết khi nhìn gần",
+   "Ánh sáng phẳng, chưa có không khí điện ảnh tối, thiếu vignette",
+   "Bàn gỗ lặp họa tiết, giấy thiếu nếp nhăn và vết ố",
+   "Ảnh minh họa nhà quá đơn giản"
+  ],
   "evidence": {
    "checked_by": "planning/kenh-kinh-di/asset-bible-320/tools/qa_score.py",
    "method": "render preview + kiểm tra tự động + Claude vision",
@@ -678,6 +1564,31 @@
     "meshes": 17,
     "buildMs": 188,
     "renderMs": 1402
+   },
+   "vision": {
+    "model": "claude-sonnet-5-5",
+    "rubric": "v1",
+    "score": 5.8,
+    "recognizable": true,
+    "safety_ok": true,
+    "period_ok": true,
+    "issues": [
+     "Tờ báo không gấp đôi như mô tả, chỉ có một nếp gấp rất mờ",
+     "Giấy chưa ngả vàng đủ rõ, màu hơi nhạt và sạch",
+     "Tên báo bị cắt ở hai mép (E GREYHAVEN COUR...)",
+     "Tít lớn vẫn rõ nét, chưa mờ như yêu cầu",
+     "Cột chữ là các vạch giả, không có độ chi tiết khi nhìn gần",
+     "Ánh sáng phẳng, chưa có không khí điện ảnh tối, thiếu vignette",
+     "Bàn gỗ lặp họa tiết, giấy thiếu nếp nhăn và vết ố",
+     "Ảnh minh họa nhà quá đơn giản"
+    ],
+    "strengths": [
+     "Nhận ra ngay là tờ báo cũ với tên báo, tít và bố cục cột",
+     "Kiểu chữ serif phù hợp báo thời kỳ đầu",
+     "Ảnh nhà tạo gợi ý bí ẩn",
+     "Không có nội dung vi phạm an toàn",
+     "Mặt bàn gỗ tối tạo tương phản tốt với giấy"
+    ]
    }
   }
  },
@@ -847,7 +1758,17 @@
   }
  },
  "DC017": {
-  "pending": "chưa chấm vision",
+  "score": 3.8,
+  "band": "FAIL",
+  "issues": [
+   "Không nhận ra ủng valenki: chỉ thấy một ống trụ cao, các khối đá tròn và một vật giống quai chuông, không có hình dáng ủng",
+   "Các khối xám giống đá cuội hơn là ủng nỉ, thiếu cổ ủng, mũi ủng và đế",
+   "Tất len chỉ là hai mảnh trắng nhỏ, cong, rời rạc, giống sừng hoặc băng vải, không giống đôi tất",
+   "Không có yếu tố lều như vải lều hoặc đồ đạc, bối cảnh là nền sỏi trống",
+   "Chất liệu nỉ thiếu sợi và bề mặt mờ, ảnh nhiễu hạt nhiều",
+   "Bố cục lộn xộn, vật thể nhỏ ở giữa khung, tỷ lệ các vật không hợp lý",
+   "Ánh sáng phẳng, thiếu điểm nhấn điện ảnh"
+  ],
   "evidence": {
    "checked_by": "planning/kenh-kinh-di/asset-bible-320/tools/qa_score.py",
    "method": "render preview + kiểm tra tự động + Claude vision",
@@ -865,6 +1786,29 @@
     "meshes": 28,
     "buildMs": 98,
     "renderMs": 1553
+   },
+   "vision": {
+    "model": "claude-sonnet-5-5",
+    "rubric": "v1",
+    "score": 3.8,
+    "recognizable": false,
+    "safety_ok": true,
+    "period_ok": true,
+    "issues": [
+     "Không nhận ra ủng valenki: chỉ thấy một ống trụ cao, các khối đá tròn và một vật giống quai chuông, không có hình dáng ủng",
+     "Các khối xám giống đá cuội hơn là ủng nỉ, thiếu cổ ủng, mũi ủng và đế",
+     "Tất len chỉ là hai mảnh trắng nhỏ, cong, rời rạc, giống sừng hoặc băng vải, không giống đôi tất",
+     "Không có yếu tố lều như vải lều hoặc đồ đạc, bối cảnh là nền sỏi trống",
+     "Chất liệu nỉ thiếu sợi và bề mặt mờ, ảnh nhiễu hạt nhiều",
+     "Bố cục lộn xộn, vật thể nhỏ ở giữa khung, tỷ lệ các vật không hợp lý",
+     "Ánh sáng phẳng, thiếu điểm nhấn điện ảnh"
+    ],
+    "strengths": [
+     "Tông màu xám lạnh tạo không khí u ám",
+     "Không có nội dung vi phạm an toàn",
+     "Tất có họa tiết đan và viền đỏ gợi chất len",
+     "Có bóng đổ dưới vật thể giúp vật nằm trên nền"
+    ]
    }
   }
  },

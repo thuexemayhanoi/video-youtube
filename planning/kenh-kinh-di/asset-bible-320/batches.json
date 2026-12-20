@@ -9,5 +9,10 @@
   "lo": "1 (DC001–DC020)",
   "t": "2026-12-20 15:47",
   "noi_dung": "20 đạo cụ đầu + propkit.js, chấm QA"
+ },
+ {
+  "lo": "2 (AT001–AT020)",
+  "t": "2026-12-20 15:48",
+  "noi_dung": "20 hiệu ứng âm thanh procedural, đo QA"
  }
 ]
