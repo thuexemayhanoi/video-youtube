@@ -1,0 +1,3905 @@
+{
+ "KA01": {
+  "vu_an": "Thảm kịch đèo Dyatlov",
+  "nhu_cau": "Cần đèo tuyết Ural về đêm, chiếc lều bị rạch từ bên trong, dấu chân trên tuyết và rừng tuyết tùng với lửa trại đã tàn. Âm thanh gồm bão tuyết, gió núi và bước chân lún tuyết; không dựng thi thể.",
+  "canh_chinh": [
+   "Nhóm leo núi dựng lều trên sườn dốc lúc chạng vạng",
+   "Chiếc lều rách bay phần phật trong bão đêm",
+   "Chuỗi dấu chân dẫn xuống bìa rừng tuyết tùng",
+   "Bàn hồ sơ so sánh các giả thuyết với kết luận lở tuyết 2020–2021"
+  ],
+  "so_tai_san": 49,
+  "dung_chung": [
+   "NV001",
+   "BC001",
+   "BC002",
+   "DC001",
+   "DC002",
+   "DC003",
+   "DC004",
+   "DC005",
+   "DC014",
+   "HC001",
+   "HC002",
+   "HC003",
+   "HC004",
+   "HC023",
+   "FX001",
+   "FX003",
+   "FX004",
+   "FX005",
+   "FX009",
+   "FX015",
+   "FX024",
+   "AT001",
+   "AT002",
+   "AT003",
+   "AT008",
+   "AT010",
+   "AT011",
+   "AT027",
+   "NH001",
+   "NH005",
+   "DH001",
+   "DH002",
+   "DH003",
+   "DH004",
+   "DH005"
+  ],
+  "dac_thu": [
+   "NV002",
+   "NV003",
+   "NV004",
+   "BC005",
+   "BC006",
+   "TP001",
+   "TP002",
+   "DC015",
+   "DC016",
+   "DC017",
+   "DC018",
+   "DC019",
+   "PT001",
+   "HC005"
+  ],
+  "theo_hang_muc": {
+   "NV": [
+    "NV001",
+    "NV002",
+    "NV003",
+    "NV004"
+   ],
+   "BC": [
+    "BC001",
+    "BC002",
+    "BC005",
+    "BC006"
+   ],
+   "TP": [
+    "TP001",
+    "TP002"
+   ],
+   "DC": [
+    "DC001",
+    "DC002",
+    "DC003",
+    "DC004",
+    "DC005",
+    "DC014",
+    "DC015",
+    "DC016",
+    "DC017",
+    "DC018",
+    "DC019"
+   ],
+   "PT": [
+    "PT001"
+   ],
+   "HC": [
+    "HC001",
+    "HC002",
+    "HC003",
+    "HC004",
+    "HC005",
+    "HC023"
+   ],
+   "FX": [
+    "FX001",
+    "FX003",
+    "FX004",
+    "FX005",
+    "FX009",
+    "FX015",
+    "FX024"
+   ],
+   "AT": [
+    "AT001",
+    "AT002",
+    "AT003",
+    "AT008",
+    "AT010",
+    "AT011",
+    "AT027"
+   ],
+   "NH": [
+    "NH001",
+    "NH005"
+   ],
+   "DH": [
+    "DH001",
+    "DH002",
+    "DH003",
+    "DH004",
+    "DH005"
+   ]
+  },
+  "san_sang": 0
+ },
+ "KA02": {
+  "vu_an": "Người đàn ông Somerton (Tamám Shud)",
+  "nhu_cau": "Cần bãi biển Somerton năm 1948, phòng gửi hành lý ở ga tàu, vali, sách thơ và mẩu giấy 'Tamám Shud' cùng dòng mật mã 3D. Âm thanh gồm sóng biển, còi tàu và tiếng giấy sột soạt; kết bằng phần giải mã danh tính qua ADN năm 2022.",
+  "canh_chinh": [
+   "Bãi biển buổi sớm với dấu vết trên cát, không dựng thi thể",
+   "Vali không nhãn trong phòng gửi đồ của ga tàu",
+   "Mẩu giấy 'Tamám Shud' và dòng mật mã phát sáng",
+   "Phòng thí nghiệm ADN và sơ đồ phả hệ dẫn tới cú twist danh tính"
+  ],
+  "so_tai_san": 54,
+  "dung_chung": [
+   "NV001",
+   "NV039",
+   "BC001",
+   "BC002",
+   "BC012",
+   "DC001",
+   "DC002",
+   "DC003",
+   "DC004",
+   "DC007",
+   "DC011",
+   "DC013",
+   "DC014",
+   "DC020",
+   "DC023",
+   "DC061",
+   "DC069",
+   "PT002",
+   "PT011",
+   "HC001",
+   "HC002",
+   "HC006",
+   "HC007",
+   "HC020",
+   "HC027",
+   "HC029",
+   "FX003",
+   "FX004",
+   "FX007",
+   "FX010",
+   "FX013",
+   "FX018",
+   "AT005",
+   "AT008",
+   "AT009",
+   "AT010",
+   "AT011",
+   "AT015",
+   "AT025",
+   "NH001",
+   "NH006",
+   "DH001",
+   "DH002",
+   "DH003",
+   "DH004",
+   "DH007",
+   "DH012"
+  ],
+  "dac_thu": [
+   "NV005",
+   "NV006",
+   "BC008",
+   "TP003",
+   "TP004",
+   "DC021",
+   "DC022"
+  ],
+  "theo_hang_muc": {
+   "NV": [
+    "NV001",
+    "NV005",
+    "NV006",
+    "NV039"
+   ],
+   "BC": [
+    "BC001",
+    "BC002",
+    "BC008",
+    "BC012"
+   ],
+   "TP": [
+    "TP003",
+    "TP004"
+   ],
+   "DC": [
+    "DC001",
+    "DC002",
+    "DC003",
+    "DC004",
+    "DC007",
+    "DC011",
+    "DC013",
+    "DC014",
+    "DC020",
+    "DC021",
+    "DC022",
+    "DC023",
+    "DC061",
+    "DC069"
+   ],
+   "PT": [
+    "PT002",
+    "PT011"
+   ],
+   "HC": [
+    "HC001",
+    "HC002",
+    "HC006",
+    "HC007",
+    "HC020",
+    "HC027",
+    "HC029"
+   ],
+   "FX": [
+    "FX003",
+    "FX004",
+    "FX007",
+    "FX010",
+    "FX013",
+    "FX018"
+   ],
+   "AT": [
+    "AT005",
+    "AT008",
+    "AT009",
+    "AT010",
+    "AT011",
+    "AT015",
+    "AT025"
+   ],
+   "NH": [
+    "NH001",
+    "NH006"
+   ],
+   "DH": [
+    "DH001",
+    "DH002",
+    "DH003",
+    "DH004",
+    "DH007",
+    "DH012"
+   ]
+  },
+  "san_sang": 0
+ },
+ "KA03": {
+  "vu_an": "Người phụ nữ Isdal",
+  "nhu_cau": "Cần thung lũng đá Isdal, khách sạn Bergen năm 1970, chiếc vali ở ga tàu với hộ chiếu giả và tóc giả, cùng bản đồ lộ trình nhiều khách sạn. Không khí lạnh kiểu Bắc Âu, có tiếng gió rừng; không tả vết bỏng.",
+  "canh_chinh": [
+   "Thung lũng đá và rừng bạch dương phủ sương",
+   "Người phụ nữ quay lưng kéo vali qua sảnh khách sạn",
+   "Vali mở ra với hộ chiếu, tóc giả và quần áo đã bị gỡ nhãn",
+   "Bản đồ lộ trình nối các khách sạn ở châu Âu"
+  ],
+  "so_tai_san": 40,
+  "dung_chung": [
+   "NV001",
+   "BC001",
+   "BC002",
+   "BC011",
+   "BC012",
+   "DC001",
+   "DC002",
+   "DC003",
+   "DC004",
+   "DC007",
+   "DC014",
+   "DC020",
+   "DC023",
+   "DC025",
+   "PT009",
+   "HC001",
+   "HC002",
+   "HC007",
+   "HC029",
+   "FX003",
+   "FX004",
+   "FX013",
+   "FX023",
+   "AT008",
+   "AT009",
+   "AT010",
+   "AT011",
+   "AT013",
+   "NH001",
+   "NH010",
+   "DH001",
+   "DH002",
+   "DH003",
+   "DH004",
+   "DH008"
+  ],
+  "dac_thu": [
+   "NV007",
+   "NV008",
+   "BC010",
+   "TP005",
+   "DC024"
+  ],
+  "theo_hang_muc": {
+   "NV": [
+    "NV001",
+    "NV007",
+    "NV008"
+   ],
+   "BC": [
+    "BC001",
+    "BC002",
+    "BC010",
+    "BC011",
+    "BC012"
+   ],
+   "TP": [
+    "TP005"
+   ],
+   "DC": [
+    "DC001",
+    "DC002",
+    "DC003",
+    "DC004",
+    "DC007",
+    "DC014",
+    "DC020",
+    "DC023",
+    "DC024",
+    "DC025"
+   ],
+   "PT": [
+    "PT009"
+   ],
+   "HC": [
+    "HC001",
+    "HC002",
+    "HC007",
+    "HC029"
+   ],
+   "FX": [
+    "FX003",
+    "FX004",
+    "FX013",
+    "FX023"
+   ],
+   "AT": [
+    "AT008",
+    "AT009",
+    "AT010",
+    "AT011",
+    "AT013"
+   ],
+   "NH": [
+    "NH001",
+    "NH010"
+   ],
+   "DH": [
+    "DH001",
+    "DH002",
+    "DH003",
+    "DH004",
+    "DH008"
+   ]
+  },
+  "san_sang": 0
+ },
+ "KA04": {
+  "vu_an": "Thảm án Hinterkaifeck",
+  "nhu_cau": "Cần trang trại Bavaria thập niên 1920 trong tuyết, dấu chân đi từ rừng tới mà không quay ra, gác mái gỗ tối và đèn dầu. Âm thanh gồm bước chân trên sàn gác, cửa kẽo kẹt và gió đông; tuyệt đối không dựng cảnh gây án.",
+  "canh_chinh": [
+   "Dấu chân trên tuyết đi từ bìa rừng tới trang trại",
+   "Người nông dân rọi đèn lên cửa sập gác mái",
+   "Bóng tối trải dài trên gác mái gỗ",
+   "Sơ đồ mặt bằng trang trại và dòng thời gian những ngày trước vụ án"
+  ],
+  "so_tai_san": 52,
+  "dung_chung": [
+   "NV001",
+   "BC001",
+   "BC002",
+   "BC014",
+   "DC001",
+   "DC002",
+   "DC003",
+   "DC004",
+   "DC005",
+   "DC006",
+   "DC009",
+   "DC012",
+   "DC014",
+   "DC026",
+   "DC027",
+   "HC001",
+   "HC002",
+   "HC003",
+   "HC004",
+   "HC025",
+   "FX001",
+   "FX003",
+   "FX004",
+   "FX005",
+   "FX014",
+   "FX015",
+   "FX021",
+   "FX024",
+   "AT001",
+   "AT002",
+   "AT003",
+   "AT004",
+   "AT008",
+   "AT010",
+   "AT011",
+   "AT023",
+   "AT026",
+   "NH001",
+   "NH002",
+   "NH005",
+   "NH007",
+   "DH001",
+   "DH002",
+   "DH003",
+   "DH004",
+   "DH006"
+  ],
+  "dac_thu": [
+   "NV009",
+   "NV010",
+   "BC013",
+   "TP006",
+   "TP007",
+   "PT014"
+  ],
+  "theo_hang_muc": {
+   "NV": [
+    "NV001",
+    "NV009",
+    "NV010"
+   ],
+   "BC": [
+    "BC001",
+    "BC002",
+    "BC013",
+    "BC014"
+   ],
+   "TP": [
+    "TP006",
+    "TP007"
+   ],
+   "DC": [
+    "DC001",
+    "DC002",
+    "DC003",
+    "DC004",
+    "DC005",
+    "DC006",
+    "DC009",
+    "DC012",
+    "DC014",
+    "DC026",
+    "DC027"
+   ],
+   "PT": [
+    "PT014"
+   ],
+   "HC": [
+    "HC001",
+    "HC002",
+    "HC003",
+    "HC004",
+    "HC025"
+   ],
+   "FX": [
+    "FX001",
+    "FX003",
+    "FX004",
+    "FX005",
+    "FX014",
+    "FX015",
+    "FX021",
+    "FX024"
+   ],
+   "AT": [
+    "AT001",
+    "AT002",
+    "AT003",
+    "AT004",
+    "AT008",
+    "AT010",
+    "AT011",
+    "AT023",
+    "AT026"
+   ],
+   "NH": [
+    "NH001",
+    "NH002",
+    "NH005",
+    "NH007"
+   ],
+   "DH": [
+    "DH001",
+    "DH002",
+    "DH003",
+    "DH004",
+    "DH006"
+   ]
+  },
+  "san_sang": 0
+ },
+ "KA05": {
+  "vu_an": "Kẻ sát nhân Zodiac",
+  "nhu_cau": "Cần phố San Francisco về đêm năm 1969, con đường vắng có xe đậu, tòa soạn báo nhận thư và mật mã Z340 được diễn hoạt bằng 3D. Âm thanh gồm máy đánh chữ, chuông điện thoại và còi cảnh sát; không nêu tên nghi phạm.",
+  "canh_chinh": [
+   "Phong bì gửi tới tòa soạn được mở dưới đèn bàn",
+   "Ký tự mật mã bay lên và tự sắp xếp thành bản giải năm 2020",
+   "Xe cảnh sát rọi đèn trên con đường vắng",
+   "Bản đồ đánh dấu các địa điểm khu vực vịnh"
+  ],
+  "so_tai_san": 51,
+  "dung_chung": [
+   "NV001",
+   "NV011",
+   "NV012",
+   "BC001",
+   "BC002",
+   "BC003",
+   "BC004",
+   "BC016",
+   "TP009",
+   "DC001",
+   "DC002",
+   "DC003",
+   "DC004",
+   "DC007",
+   "DC008",
+   "DC010",
+   "DC011",
+   "DC013",
+   "DC014",
+   "HC001",
+   "HC002",
+   "HC008",
+   "HC009",
+   "HC017",
+   "HC028",
+   "FX003",
+   "FX004",
+   "FX006",
+   "FX010",
+   "FX011",
+   "FX012",
+   "AT008",
+   "AT009",
+   "AT010",
+   "AT011",
+   "AT012",
+   "AT018",
+   "AT020",
+   "AT031",
+   "AT034",
+   "NH001",
+   "NH004",
+   "NH008",
+   "DH001",
+   "DH002",
+   "DH003",
+   "DH004",
+   "DH007",
+   "DH010"
+  ],
+  "dac_thu": [
+   "BC017",
+   "PT005"
+  ],
+  "theo_hang_muc": {
+   "NV": [
+    "NV001",
+    "NV011",
+    "NV012"
+   ],
+   "BC": [
+    "BC001",
+    "BC002",
+    "BC003",
+    "BC004",
+    "BC016",
+    "BC017"
+   ],
+   "TP": [
+    "TP009"
+   ],
+   "DC": [
+    "DC001",
+    "DC002",
+    "DC003",
+    "DC004",
+    "DC007",
+    "DC008",
+    "DC010",
+    "DC011",
+    "DC013",
+    "DC014"
+   ],
+   "PT": [
+    "PT005"
+   ],
+   "HC": [
+    "HC001",
+    "HC002",
+    "HC008",
+    "HC009",
+    "HC017",
+    "HC028"
+   ],
+   "FX": [
+    "FX003",
+    "FX004",
+    "FX006",
+    "FX010",
+    "FX011",
+    "FX012"
+   ],
+   "AT": [
+    "AT008",
+    "AT009",
+    "AT010",
+    "AT011",
+    "AT012",
+    "AT018",
+    "AT020",
+    "AT031",
+    "AT034"
+   ],
+   "NH": [
+    "NH001",
+    "NH004",
+    "NH008"
+   ],
+   "DH": [
+    "DH001",
+    "DH002",
+    "DH003",
+    "DH004",
+    "DH007",
+    "DH010"
+   ]
+  },
+  "san_sang": 0
+ },
+ "KA06": {
+  "vu_an": "Kẻ cầm rìu New Orleans",
+  "nhu_cau": "Cần phố French Quarter năm 1919 với ban công sắt, phòng khách có máy hát, nhạc công jazz và lá thư in trên báo. Nhạc jazz 1919 tự sáng tác vang khắp thành phố; không dựng cảnh tấn công.",
+  "canh_chinh": [
+   "Trang báo đăng lá thư hẹn đêm 19/3/1919",
+   "Nhạc công thổi kèn trên ban công",
+   "Mọi ô cửa sổ đều sáng đèn, nhạc jazz vang suốt đêm",
+   "Cư dân khóa cửa và vặn máy hát"
+  ],
+  "so_tai_san": 53,
+  "dung_chung": [
+   "NV001",
+   "BC001",
+   "BC002",
+   "BC004",
+   "BC019",
+   "TP011",
+   "DC001",
+   "DC002",
+   "DC003",
+   "DC004",
+   "DC006",
+   "DC007",
+   "DC009",
+   "DC010",
+   "DC013",
+   "DC014",
+   "HC001",
+   "HC002",
+   "HC008",
+   "HC009",
+   "HC021",
+   "HC022",
+   "FX003",
+   "FX004",
+   "FX006",
+   "FX014",
+   "FX020",
+   "FX021",
+   "AT008",
+   "AT009",
+   "AT010",
+   "AT011",
+   "AT012",
+   "AT030",
+   "AT032",
+   "AT034",
+   "NH001",
+   "DH001",
+   "DH002",
+   "DH003",
+   "DH004",
+   "DH010",
+   "DH011"
+  ],
+  "dac_thu": [
+   "NV013",
+   "NV014",
+   "BC018",
+   "TP010",
+   "DC028",
+   "DC029",
+   "DC030",
+   "PT015",
+   "HC010",
+   "NH003"
+  ],
+  "theo_hang_muc": {
+   "NV": [
+    "NV001",
+    "NV013",
+    "NV014"
+   ],
+   "BC": [
+    "BC001",
+    "BC002",
+    "BC004",
+    "BC018",
+    "BC019"
+   ],
+   "TP": [
+    "TP010",
+    "TP011"
+   ],
+   "DC": [
+    "DC001",
+    "DC002",
+    "DC003",
+    "DC004",
+    "DC006",
+    "DC007",
+    "DC009",
+    "DC010",
+    "DC013",
+    "DC014",
+    "DC028",
+    "DC029",
+    "DC030"
+   ],
+   "PT": [
+    "PT015"
+   ],
+   "HC": [
+    "HC001",
+    "HC002",
+    "HC008",
+    "HC009",
+    "HC010",
+    "HC021",
+    "HC022"
+   ],
+   "FX": [
+    "FX003",
+    "FX004",
+    "FX006",
+    "FX014",
+    "FX020",
+    "FX021"
+   ],
+   "AT": [
+    "AT008",
+    "AT009",
+    "AT010",
+    "AT011",
+    "AT012",
+    "AT030",
+    "AT032",
+    "AT034"
+   ],
+   "NH": [
+    "NH001",
+    "NH003"
+   ],
+   "DH": [
+    "DH001",
+    "DH002",
+    "DH003",
+    "DH004",
+    "DH010",
+    "DH011"
+   ]
+  },
+  "san_sang": 0
+ },
+ "KA07": {
+  "vu_an": "Hai xác chết đeo mặt nạ chì",
+  "nhu_cau": "Cần đồi Vintém ở Niterói về đêm, hai mặt nạ chì, áo mưa, sổ tay ghi giờ hẹn và lệnh uống viên nang. Âm thanh gồm côn trùng đêm nhiệt đới và gió đồi; không dựng thi thể.",
+  "canh_chinh": [
+   "Hai bóng người leo đồi lúc chạng vạng",
+   "Mặt nạ chì đặt trên cỏ dưới ánh đèn pin",
+   "Trang sổ tay với dòng chữ hẹn giờ được phóng to",
+   "Cảnh sát ghi chép bên dải dây phong tỏa"
+  ],
+  "so_tai_san": 39,
+  "dung_chung": [
+   "NV001",
+   "BC001",
+   "BC002",
+   "DC001",
+   "DC002",
+   "DC003",
+   "DC004",
+   "DC005",
+   "DC014",
+   "DC032",
+   "DC053",
+   "HC001",
+   "HC002",
+   "HC004",
+   "HC029",
+   "FX003",
+   "FX004",
+   "FX013",
+   "FX019",
+   "AT008",
+   "AT010",
+   "AT011",
+   "AT013",
+   "AT014",
+   "NH001",
+   "NH004",
+   "DH001",
+   "DH002",
+   "DH003",
+   "DH004",
+   "DH008"
+  ],
+  "dac_thu": [
+   "NV015",
+   "NV016",
+   "BC020",
+   "TP012",
+   "TP013",
+   "DC031",
+   "DC033",
+   "HC011"
+  ],
+  "theo_hang_muc": {
+   "NV": [
+    "NV001",
+    "NV015",
+    "NV016"
+   ],
+   "BC": [
+    "BC001",
+    "BC002",
+    "BC020"
+   ],
+   "TP": [
+    "TP012",
+    "TP013"
+   ],
+   "DC": [
+    "DC001",
+    "DC002",
+    "DC003",
+    "DC004",
+    "DC005",
+    "DC014",
+    "DC031",
+    "DC032",
+    "DC033",
+    "DC053"
+   ],
+   "PT": [],
+   "HC": [
+    "HC001",
+    "HC002",
+    "HC004",
+    "HC011",
+    "HC029"
+   ],
+   "FX": [
+    "FX003",
+    "FX004",
+    "FX013",
+    "FX019"
+   ],
+   "AT": [
+    "AT008",
+    "AT010",
+    "AT011",
+    "AT013",
+    "AT014"
+   ],
+   "NH": [
+    "NH001",
+    "NH004"
+   ],
+   "DH": [
+    "DH001",
+    "DH002",
+    "DH003",
+    "DH004",
+    "DH008"
+   ]
+  },
+  "san_sang": 0
+ },
+ "KA08": {
+  "vu_an": "Tàu ma Mary Celeste",
+  "nhu_cau": "Cần tàu buồm năm 1872 trôi dạt trong sương, khoang thuyền trưởng còn nguyên đồ đạc, nhật ký hàng hải và thùng hàng. Âm thanh gồm sóng, gỗ kẽo kẹt và buồm phần phật; nội dung an toàn quảng cáo.",
+  "canh_chinh": [
+   "Con tàu trống không hiện ra trong sương mù",
+   "Boong tàu với dây thừng thả lỏng và giá xuồng cứu sinh bỏ trống",
+   "Khoang thuyền trưởng với nhật ký mở và la bàn",
+   "Hải đồ thể hiện hải trình và các giả thuyết"
+  ],
+  "so_tai_san": 43,
+  "dung_chung": [
+   "NV001",
+   "NV017",
+   "BC001",
+   "BC002",
+   "TP014",
+   "DC001",
+   "DC002",
+   "DC003",
+   "DC004",
+   "DC006",
+   "DC014",
+   "DC034",
+   "DC036",
+   "HC001",
+   "HC002",
+   "FX002",
+   "FX003",
+   "FX004",
+   "FX007",
+   "FX014",
+   "FX017",
+   "AT008",
+   "AT010",
+   "AT011",
+   "AT024",
+   "NH001",
+   "NH006",
+   "DH001",
+   "DH002",
+   "DH003",
+   "DH004",
+   "DH009",
+   "DH014"
+  ],
+  "dac_thu": [
+   "NV018",
+   "BC022",
+   "BC023",
+   "TP015",
+   "DC035",
+   "DC037",
+   "PT003",
+   "HC012",
+   "AT006",
+   "AT007"
+  ],
+  "theo_hang_muc": {
+   "NV": [
+    "NV001",
+    "NV017",
+    "NV018"
+   ],
+   "BC": [
+    "BC001",
+    "BC002",
+    "BC022",
+    "BC023"
+   ],
+   "TP": [
+    "TP014",
+    "TP015"
+   ],
+   "DC": [
+    "DC001",
+    "DC002",
+    "DC003",
+    "DC004",
+    "DC006",
+    "DC014",
+    "DC034",
+    "DC035",
+    "DC036",
+    "DC037"
+   ],
+   "PT": [
+    "PT003"
+   ],
+   "HC": [
+    "HC001",
+    "HC002",
+    "HC012"
+   ],
+   "FX": [
+    "FX002",
+    "FX003",
+    "FX004",
+    "FX007",
+    "FX014",
+    "FX017"
+   ],
+   "AT": [
+    "AT006",
+    "AT007",
+    "AT008",
+    "AT010",
+    "AT011",
+    "AT024"
+   ],
+   "NH": [
+    "NH001",
+    "NH006"
+   ],
+   "DH": [
+    "DH001",
+    "DH002",
+    "DH003",
+    "DH004",
+    "DH009",
+    "DH014"
+   ]
+  },
+  "san_sang": 0
+ },
+ "KA09": {
+  "vu_an": "Ba người gác hải đăng Flannan",
+  "nhu_cau": "Cần đảo Eilean Mòr với ngọn hải đăng đã tắt đèn, phòng trực, chiếc áo mưa còn treo trên móc và cuốn nhật ký. Âm thanh gồm sóng lớn đập vách đá và gió; có khung so sánh tách rõ sự thật với truyền thuyết.",
+  "canh_chinh": [
+   "Thuyền tiếp tế tới đảo nhưng hải đăng không có ánh đèn",
+   "Người gác leo cầu thang xoắn với đèn bão",
+   "Chiếc áo mưa đơn độc trên móc",
+   "Sóng lớn trùm lên bến phía tây, minh họa giả thuyết"
+  ],
+  "so_tai_san": 53,
+  "dung_chung": [
+   "NV001",
+   "NV017",
+   "BC001",
+   "BC002",
+   "TP014",
+   "DC001",
+   "DC002",
+   "DC003",
+   "DC004",
+   "DC005",
+   "DC006",
+   "DC009",
+   "DC014",
+   "DC034",
+   "DC036",
+   "DC057",
+   "HC001",
+   "HC002",
+   "HC004",
+   "HC006",
+   "FX002",
+   "FX003",
+   "FX004",
+   "FX007",
+   "FX014",
+   "FX015",
+   "FX017",
+   "AT001",
+   "AT004",
+   "AT005",
+   "AT008",
+   "AT010",
+   "AT011",
+   "AT023",
+   "AT024",
+   "NH001",
+   "NH006",
+   "DH001",
+   "DH002",
+   "DH003",
+   "DH004",
+   "DH009",
+   "DH014"
+  ],
+  "dac_thu": [
+   "NV019",
+   "BC024",
+   "BC025",
+   "TP016",
+   "DC038",
+   "DC039",
+   "DC040",
+   "PT004",
+   "HC013",
+   "FX008"
+  ],
+  "theo_hang_muc": {
+   "NV": [
+    "NV001",
+    "NV017",
+    "NV019"
+   ],
+   "BC": [
+    "BC001",
+    "BC002",
+    "BC024",
+    "BC025"
+   ],
+   "TP": [
+    "TP014",
+    "TP016"
+   ],
+   "DC": [
+    "DC001",
+    "DC002",
+    "DC003",
+    "DC004",
+    "DC005",
+    "DC006",
+    "DC009",
+    "DC014",
+    "DC034",
+    "DC036",
+    "DC038",
+    "DC039",
+    "DC040",
+    "DC057"
+   ],
+   "PT": [
+    "PT004"
+   ],
+   "HC": [
+    "HC001",
+    "HC002",
+    "HC004",
+    "HC006",
+    "HC013"
+   ],
+   "FX": [
+    "FX002",
+    "FX003",
+    "FX004",
+    "FX007",
+    "FX008",
+    "FX014",
+    "FX015",
+    "FX017"
+   ],
+   "AT": [
+    "AT001",
+    "AT004",
+    "AT005",
+    "AT008",
+    "AT010",
+    "AT011",
+    "AT023",
+    "AT024"
+   ],
+   "NH": [
+    "NH001",
+    "NH006"
+   ],
+   "DH": [
+    "DH001",
+    "DH002",
+    "DH003",
+    "DH004",
+    "DH009",
+    "DH014"
+   ]
+  },
+  "san_sang": 0
+ },
+ "KA10": {
+  "vu_an": "Quái nhân 21 khuôn mặt (Glico-Morinaga)",
+  "nhu_cau": "Cần siêu thị Nhật năm 1984, hộp kẹo không thương hiệu có nhãn cảnh báo, phố đêm Kansai và tòa soạn nhận thư chế giễu. Âm thanh gồm tiếng siêu thị, còi cảnh sát và synth thập niên 1980; không hướng dẫn cách đầu độc.",
+  "canh_chinh": [
+   "Kệ kẹo trong siêu thị dưới ánh đèn huỳnh quang",
+   "Nhãn cảnh báo dán trên các hộp kẹo",
+   "Cảnh sát Nhật đọc lá thư chế giễu",
+   "Bản đồ cuộc truy đuổi ở Osaka và Kobe"
+  ],
+  "so_tai_san": 50,
+  "dung_chung": [
+   "NV001",
+   "NV020",
+   "BC001",
+   "BC002",
+   "BC003",
+   "BC004",
+   "BC028",
+   "TP017",
+   "DC001",
+   "DC002",
+   "DC003",
+   "DC004",
+   "DC007",
+   "DC008",
+   "DC010",
+   "DC014",
+   "PT008",
+   "HC001",
+   "HC002",
+   "HC008",
+   "HC009",
+   "HC014",
+   "FX003",
+   "FX004",
+   "FX011",
+   "FX012",
+   "AT008",
+   "AT009",
+   "AT010",
+   "AT011",
+   "AT018",
+   "AT019",
+   "AT020",
+   "AT032",
+   "AT034",
+   "NH001",
+   "NH004",
+   "NH008",
+   "DH001",
+   "DH002",
+   "DH003",
+   "DH004",
+   "DH007",
+   "DH011"
+  ],
+  "dac_thu": [
+   "NV021",
+   "BC027",
+   "TP018",
+   "DC041",
+   "DC042",
+   "DC043"
+  ],
+  "theo_hang_muc": {
+   "NV": [
+    "NV001",
+    "NV020",
+    "NV021"
+   ],
+   "BC": [
+    "BC001",
+    "BC002",
+    "BC003",
+    "BC004",
+    "BC027",
+    "BC028"
+   ],
+   "TP": [
+    "TP017",
+    "TP018"
+   ],
+   "DC": [
+    "DC001",
+    "DC002",
+    "DC003",
+    "DC004",
+    "DC007",
+    "DC008",
+    "DC010",
+    "DC014",
+    "DC041",
+    "DC042",
+    "DC043"
+   ],
+   "PT": [
+    "PT008"
+   ],
+   "HC": [
+    "HC001",
+    "HC002",
+    "HC008",
+    "HC009",
+    "HC014"
+   ],
+   "FX": [
+    "FX003",
+    "FX004",
+    "FX011",
+    "FX012"
+   ],
+   "AT": [
+    "AT008",
+    "AT009",
+    "AT010",
+    "AT011",
+    "AT018",
+    "AT019",
+    "AT020",
+    "AT032",
+    "AT034"
+   ],
+   "NH": [
+    "NH001",
+    "NH004",
+    "NH008"
+   ],
+   "DH": [
+    "DH001",
+    "DH002",
+    "DH003",
+    "DH004",
+    "DH007",
+    "DH011"
+   ]
+  },
+  "san_sang": 0
+ },
+ "KA11": {
+  "vu_an": "D.B. Cooper",
+  "nhu_cau": "Cần cabin Boeing 727 năm 1971, đường băng đêm mưa, túi tiền, dù và cửa sau máy bay mở trong mưa gió. Âm thanh gồm động cơ phản lực và gió rít ở cửa sau.",
+  "canh_chinh": [
+   "Hành khách đeo kính râm đưa phong bì cho tiếp viên",
+   "Máy bay đỗ trên đường băng mưa chờ tiền chuộc",
+   "Cửa sau mở ra, một bóng người nhảy vào màn đêm",
+   "Sơ đồ đường bay và vùng có thể đã nhảy dù"
+  ],
+  "so_tai_san": 47,
+  "dung_chung": [
+   "NV001",
+   "NV011",
+   "BC001",
+   "BC002",
+   "BC004",
+   "BC007",
+   "TP009",
+   "DC001",
+   "DC002",
+   "DC003",
+   "DC004",
+   "DC007",
+   "DC008",
+   "DC013",
+   "DC014",
+   "HC001",
+   "HC002",
+   "FX003",
+   "FX004",
+   "FX006",
+   "FX019",
+   "AT008",
+   "AT010",
+   "AT011",
+   "AT012",
+   "NH001",
+   "NH004",
+   "DH001",
+   "DH002",
+   "DH003",
+   "DH004",
+   "DH008"
+  ],
+  "dac_thu": [
+   "NV022",
+   "NV023",
+   "BC029",
+   "BC030",
+   "TP019",
+   "TP020",
+   "DC044",
+   "DC045",
+   "DC046",
+   "PT007",
+   "HC015",
+   "HC016",
+   "AT016",
+   "AT017",
+   "DH013"
+  ],
+  "theo_hang_muc": {
+   "NV": [
+    "NV001",
+    "NV011",
+    "NV022",
+    "NV023"
+   ],
+   "BC": [
+    "BC001",
+    "BC002",
+    "BC004",
+    "BC007",
+    "BC029",
+    "BC030"
+   ],
+   "TP": [
+    "TP009",
+    "TP019",
+    "TP020"
+   ],
+   "DC": [
+    "DC001",
+    "DC002",
+    "DC003",
+    "DC004",
+    "DC007",
+    "DC008",
+    "DC013",
+    "DC014",
+    "DC044",
+    "DC045",
+    "DC046"
+   ],
+   "PT": [
+    "PT007"
+   ],
+   "HC": [
+    "HC001",
+    "HC002",
+    "HC015",
+    "HC016"
+   ],
+   "FX": [
+    "FX003",
+    "FX004",
+    "FX006",
+    "FX019"
+   ],
+   "AT": [
+    "AT008",
+    "AT010",
+    "AT011",
+    "AT012",
+    "AT016",
+    "AT017"
+   ],
+   "NH": [
+    "NH001",
+    "NH004"
+   ],
+   "DH": [
+    "DH001",
+    "DH002",
+    "DH003",
+    "DH004",
+    "DH008",
+    "DH013"
+   ]
+  },
+  "san_sang": 0
+ },
+ "KA12": {
+  "vu_an": "Năm người hạt Yuba",
+  "nhu_cau": "Cần bãi đỗ xe sau trận bóng rổ năm 1978, chiếc sedan lăn bánh lên núi tuyết Sierra và rừng đêm. Giọng kể tôn trọng, nhạc piano thưa, tiếng gió tuyết.",
+  "canh_chinh": [
+   "Năm người rời nhà thi đấu ra bãi đỗ xe",
+   "Đèn pha xe trên đường núi phủ tuyết",
+   "Chiếc xe bị bỏ lại trong tuyết dưới ánh đèn pin",
+   "Bản đồ địa hình tuyến đường"
+  ],
+  "so_tai_san": 50,
+  "dung_chung": [
+   "NV001",
+   "NV011",
+   "NV028",
+   "BC001",
+   "BC002",
+   "BC007",
+   "TP009",
+   "DC001",
+   "DC002",
+   "DC003",
+   "DC004",
+   "DC005",
+   "DC007",
+   "DC008",
+   "DC012",
+   "DC014",
+   "PT006",
+   "HC001",
+   "HC002",
+   "HC003",
+   "HC004",
+   "HC017",
+   "FX001",
+   "FX003",
+   "FX004",
+   "FX005",
+   "FX012",
+   "FX015",
+   "FX024",
+   "AT001",
+   "AT002",
+   "AT003",
+   "AT008",
+   "AT010",
+   "AT011",
+   "AT018",
+   "AT031",
+   "NH001",
+   "NH002",
+   "NH005",
+   "DH001",
+   "DH002",
+   "DH003",
+   "DH004",
+   "DH005"
+  ],
+  "dac_thu": [
+   "NV024",
+   "BC032",
+   "TP021",
+   "DC047",
+   "DC048"
+  ],
+  "theo_hang_muc": {
+   "NV": [
+    "NV001",
+    "NV011",
+    "NV024",
+    "NV028"
+   ],
+   "BC": [
+    "BC001",
+    "BC002",
+    "BC007",
+    "BC032"
+   ],
+   "TP": [
+    "TP009",
+    "TP021"
+   ],
+   "DC": [
+    "DC001",
+    "DC002",
+    "DC003",
+    "DC004",
+    "DC005",
+    "DC007",
+    "DC008",
+    "DC012",
+    "DC014",
+    "DC047",
+    "DC048"
+   ],
+   "PT": [
+    "PT006"
+   ],
+   "HC": [
+    "HC001",
+    "HC002",
+    "HC003",
+    "HC004",
+    "HC017"
+   ],
+   "FX": [
+    "FX001",
+    "FX003",
+    "FX004",
+    "FX005",
+    "FX012",
+    "FX015",
+    "FX024"
+   ],
+   "AT": [
+    "AT001",
+    "AT002",
+    "AT003",
+    "AT008",
+    "AT010",
+    "AT011",
+    "AT018",
+    "AT031"
+   ],
+   "NH": [
+    "NH001",
+    "NH002",
+    "NH005"
+   ],
+   "DH": [
+    "DH001",
+    "DH002",
+    "DH003",
+    "DH004",
+    "DH005"
+   ]
+  },
+  "san_sang": 0
+ },
+ "KA13": {
+  "vu_an": "Ai đã đặt Bella vào cây du?",
+  "nhu_cau": "Cần rừng Hagley năm 1943 với hốc cây du, bức tường gạch có dòng chữ phấn và các cậu bé thời chiến. Âm thanh gồm tiếng cú, gió rừng và tiếng phấn cào trên tường; hợp làm Shorts.",
+  "canh_chinh": [
+   "Bốn cậu bé đi xuyên rừng",
+   "Hốc cây du tối om, không dựng bộ xương",
+   "Dòng chữ phấn hiện dần trên tường gạch",
+   "Cảnh sát Anh ghi chép, nhà báo chụp ảnh"
+  ],
+  "so_tai_san": 46,
+  "dung_chung": [
+   "NV001",
+   "BC001",
+   "BC002",
+   "BC034",
+   "DC001",
+   "DC002",
+   "DC003",
+   "DC004",
+   "DC005",
+   "DC007",
+   "DC013",
+   "DC014",
+   "DC032",
+   "DC050",
+   "DC072",
+   "PT013",
+   "HC001",
+   "HC002",
+   "HC004",
+   "HC008",
+   "HC029",
+   "FX002",
+   "FX003",
+   "FX004",
+   "FX013",
+   "FX016",
+   "AT008",
+   "AT009",
+   "AT010",
+   "AT011",
+   "AT013",
+   "AT026",
+   "NH001",
+   "NH002",
+   "DH001",
+   "DH002",
+   "DH003",
+   "DH004",
+   "DH009"
+  ],
+  "dac_thu": [
+   "NV025",
+   "NV026",
+   "BC033",
+   "TP022",
+   "TP023",
+   "DC049",
+   "HC018"
+  ],
+  "theo_hang_muc": {
+   "NV": [
+    "NV001",
+    "NV025",
+    "NV026"
+   ],
+   "BC": [
+    "BC001",
+    "BC002",
+    "BC033",
+    "BC034"
+   ],
+   "TP": [
+    "TP022",
+    "TP023"
+   ],
+   "DC": [
+    "DC001",
+    "DC002",
+    "DC003",
+    "DC004",
+    "DC005",
+    "DC007",
+    "DC013",
+    "DC014",
+    "DC032",
+    "DC049",
+    "DC050",
+    "DC072"
+   ],
+   "PT": [
+    "PT013"
+   ],
+   "HC": [
+    "HC001",
+    "HC002",
+    "HC004",
+    "HC008",
+    "HC018",
+    "HC029"
+   ],
+   "FX": [
+    "FX002",
+    "FX003",
+    "FX004",
+    "FX013",
+    "FX016"
+   ],
+   "AT": [
+    "AT008",
+    "AT009",
+    "AT010",
+    "AT011",
+    "AT013",
+    "AT026"
+   ],
+   "NH": [
+    "NH001",
+    "NH002"
+   ],
+   "DH": [
+    "DH001",
+    "DH002",
+    "DH003",
+    "DH004",
+    "DH009"
+   ]
+  },
+  "san_sang": 0
+ },
+ "KA14": {
+  "vu_an": "Thuốc Tylenol tẩm độc Chicago",
+  "nhu_cau": "Cần hiệu thuốc Mỹ năm 1982, lọ thuốc trắng không nhãn hiệu, niêm phong nhôm và infographic giải thích sự ra đời của niêm phong an toàn. Âm thanh gồm còi cảnh sát và tiếng máy tính tiền; không mô tả cách tẩm độc.",
+  "canh_chinh": [
+   "Dược sĩ xếp lọ thuốc lên kệ",
+   "Trang báo với tít cảnh báo toàn quốc",
+   "Lọ thuốc được thu hồi khỏi kệ",
+   "Infographic các lớp niêm phong an toàn"
+  ],
+  "so_tai_san": 46,
+  "dung_chung": [
+   "NV001",
+   "NV028",
+   "BC001",
+   "BC002",
+   "BC003",
+   "BC004",
+   "DC001",
+   "DC002",
+   "DC003",
+   "DC004",
+   "DC007",
+   "DC008",
+   "DC010",
+   "DC013",
+   "DC014",
+   "DC053",
+   "HC001",
+   "HC002",
+   "HC008",
+   "HC009",
+   "HC014",
+   "FX003",
+   "FX004",
+   "FX012",
+   "AT008",
+   "AT009",
+   "AT010",
+   "AT011",
+   "AT018",
+   "AT019",
+   "AT020",
+   "NH001",
+   "NH004",
+   "NH008",
+   "DH001",
+   "DH002",
+   "DH003",
+   "DH004",
+   "DH011"
+  ],
+  "dac_thu": [
+   "NV027",
+   "BC035",
+   "TP024",
+   "DC051",
+   "DC052",
+   "HC019",
+   "DH015"
+  ],
+  "theo_hang_muc": {
+   "NV": [
+    "NV001",
+    "NV027",
+    "NV028"
+   ],
+   "BC": [
+    "BC001",
+    "BC002",
+    "BC003",
+    "BC004",
+    "BC035"
+   ],
+   "TP": [
+    "TP024"
+   ],
+   "DC": [
+    "DC001",
+    "DC002",
+    "DC003",
+    "DC004",
+    "DC007",
+    "DC008",
+    "DC010",
+    "DC013",
+    "DC014",
+    "DC051",
+    "DC052",
+    "DC053"
+   ],
+   "PT": [],
+   "HC": [
+    "HC001",
+    "HC002",
+    "HC008",
+    "HC009",
+    "HC014",
+    "HC019"
+   ],
+   "FX": [
+    "FX003",
+    "FX004",
+    "FX012"
+   ],
+   "AT": [
+    "AT008",
+    "AT009",
+    "AT010",
+    "AT011",
+    "AT018",
+    "AT019",
+    "AT020"
+   ],
+   "NH": [
+    "NH001",
+    "NH004",
+    "NH008"
+   ],
+   "DH": [
+    "DH001",
+    "DH002",
+    "DH003",
+    "DH004",
+    "DH011",
+    "DH015"
+   ]
+  },
+  "san_sang": 0
+ },
+ "KA15": {
+  "vu_an": "Sự biến mất của Louis Le Prince",
+  "nhu_cau": "Cần xưởng chế tạo máy quay năm 1888, ga và toa tàu đêm Dijon–Paris, máy quay gỗ và cuộn phim. Âm thanh gồm tiếng tàu hơi nước và máy quay quay tay, nhạc thế kỷ 19.",
+  "canh_chinh": [
+   "Nhà phát minh chỉnh máy quay gỗ trong xưởng",
+   "Hành khách bước lên toa tàu đêm với vali",
+   "Toa tàu trống khi tàu tới Paris",
+   "Dải phim chiếu với hiệu ứng nhấp nháy"
+  ],
+  "so_tai_san": 43,
+  "dung_chung": [
+   "NV001",
+   "NV030",
+   "BC001",
+   "BC002",
+   "TP025",
+   "DC001",
+   "DC002",
+   "DC003",
+   "DC004",
+   "DC006",
+   "DC009",
+   "DC014",
+   "DC020",
+   "DC032",
+   "DC075",
+   "PT002",
+   "PT010",
+   "HC001",
+   "HC002",
+   "HC020",
+   "FX002",
+   "FX003",
+   "FX004",
+   "FX014",
+   "FX020",
+   "AT008",
+   "AT010",
+   "AT011",
+   "AT015",
+   "AT022",
+   "NH001",
+   "NH009",
+   "DH001",
+   "DH002",
+   "DH003",
+   "DH004",
+   "DH008"
+  ],
+  "dac_thu": [
+   "NV029",
+   "BC036",
+   "BC037",
+   "DC054",
+   "DC055",
+   "AT029"
+  ],
+  "theo_hang_muc": {
+   "NV": [
+    "NV001",
+    "NV029",
+    "NV030"
+   ],
+   "BC": [
+    "BC001",
+    "BC002",
+    "BC036",
+    "BC037"
+   ],
+   "TP": [
+    "TP025"
+   ],
+   "DC": [
+    "DC001",
+    "DC002",
+    "DC003",
+    "DC004",
+    "DC006",
+    "DC009",
+    "DC014",
+    "DC020",
+    "DC032",
+    "DC054",
+    "DC055",
+    "DC075"
+   ],
+   "PT": [
+    "PT002",
+    "PT010"
+   ],
+   "HC": [
+    "HC001",
+    "HC002",
+    "HC020"
+   ],
+   "FX": [
+    "FX002",
+    "FX003",
+    "FX004",
+    "FX014",
+    "FX020"
+   ],
+   "AT": [
+    "AT008",
+    "AT010",
+    "AT011",
+    "AT015",
+    "AT022",
+    "AT029"
+   ],
+   "NH": [
+    "NH001",
+    "NH009"
+   ],
+   "DH": [
+    "DH001",
+    "DH002",
+    "DH003",
+    "DH004",
+    "DH008"
+   ]
+  },
+  "san_sang": 0
+ },
+ "KA16": {
+  "vu_an": "Án rìu Villisca",
+  "nhu_cau": "Cần ngôi nhà gỗ ở Iowa năm 1912, những tấm gương phủ vải, gác mái và đèn dầu. Kể hoàn toàn bằng không gian; tuyệt đối không dựng cảnh gây án.",
+  "canh_chinh": [
+   "Phố chính thị trấn nhỏ lúc hoàng hôn",
+   "Ngôi nhà gỗ tối dưới ánh đèn đường",
+   "Tấm gương phủ vải trắng trong ánh đèn dầu",
+   "Sơ đồ mặt bằng ngôi nhà"
+  ],
+  "so_tai_san": 48,
+  "dung_chung": [
+   "NV001",
+   "NV033",
+   "BC001",
+   "BC002",
+   "BC014",
+   "BC019",
+   "BC039",
+   "BC041",
+   "TP011",
+   "DC001",
+   "DC002",
+   "DC003",
+   "DC004",
+   "DC005",
+   "DC006",
+   "DC007",
+   "DC009",
+   "DC012",
+   "DC013",
+   "DC014",
+   "DC026",
+   "DC027",
+   "DC057",
+   "PT010",
+   "HC001",
+   "HC002",
+   "HC004",
+   "HC022",
+   "HC029",
+   "FX003",
+   "FX004",
+   "FX014",
+   "FX021",
+   "AT004",
+   "AT008",
+   "AT010",
+   "AT011",
+   "AT023",
+   "AT026",
+   "AT030",
+   "NH001",
+   "NH002",
+   "DH001",
+   "DH002",
+   "DH003",
+   "DH004",
+   "DH006"
+  ],
+  "dac_thu": [
+   "DC056"
+  ],
+  "theo_hang_muc": {
+   "NV": [
+    "NV001",
+    "NV033"
+   ],
+   "BC": [
+    "BC001",
+    "BC002",
+    "BC014",
+    "BC019",
+    "BC039",
+    "BC041"
+   ],
+   "TP": [
+    "TP011"
+   ],
+   "DC": [
+    "DC001",
+    "DC002",
+    "DC003",
+    "DC004",
+    "DC005",
+    "DC006",
+    "DC007",
+    "DC009",
+    "DC012",
+    "DC013",
+    "DC014",
+    "DC026",
+    "DC027",
+    "DC056",
+    "DC057"
+   ],
+   "PT": [
+    "PT010"
+   ],
+   "HC": [
+    "HC001",
+    "HC002",
+    "HC004",
+    "HC022",
+    "HC029"
+   ],
+   "FX": [
+    "FX003",
+    "FX004",
+    "FX014",
+    "FX021"
+   ],
+   "AT": [
+    "AT004",
+    "AT008",
+    "AT010",
+    "AT011",
+    "AT023",
+    "AT026",
+    "AT030"
+   ],
+   "NH": [
+    "NH001",
+    "NH002"
+   ],
+   "DH": [
+    "DH001",
+    "DH002",
+    "DH003",
+    "DH004",
+    "DH006"
+   ]
+  },
+  "san_sang": 0
+ },
+ "KA17": {
+  "vu_an": "Jack the Ripper",
+  "nhu_cau": "Cần phố Whitechapel năm 1888 với sương mù, đèn khí đốt và cảnh sát London tuần tra, lá thư 'From Hell' và bức tường có chữ phấn. Không tả vết thương.",
+  "canh_chinh": [
+   "Cảnh sát tuần tra con phố sương mù với đèn bullseye",
+   "Lá thư 'From Hell' trên bàn hồ sơ",
+   "Bản đồ Whitechapel đánh dấu các địa điểm",
+   "Bảng so sánh sự thật với các giả thuyết"
+  ],
+  "so_tai_san": 49,
+  "dung_chung": [
+   "NV001",
+   "NV032",
+   "BC001",
+   "BC002",
+   "BC004",
+   "BC034",
+   "BC038",
+   "TP027",
+   "DC001",
+   "DC002",
+   "DC003",
+   "DC004",
+   "DC006",
+   "DC010",
+   "DC012",
+   "DC013",
+   "DC014",
+   "DC050",
+   "DC075",
+   "PT010",
+   "HC001",
+   "HC002",
+   "HC009",
+   "HC021",
+   "FX002",
+   "FX003",
+   "FX004",
+   "FX014",
+   "FX016",
+   "FX021",
+   "AT008",
+   "AT010",
+   "AT011",
+   "AT022",
+   "AT032",
+   "AT034",
+   "NH001",
+   "NH009",
+   "DH001",
+   "DH002",
+   "DH003",
+   "DH004",
+   "DH009",
+   "DH010"
+  ],
+  "dac_thu": [
+   "NV031",
+   "TP026",
+   "DC058",
+   "DC059",
+   "AT021"
+  ],
+  "theo_hang_muc": {
+   "NV": [
+    "NV001",
+    "NV031",
+    "NV032"
+   ],
+   "BC": [
+    "BC001",
+    "BC002",
+    "BC004",
+    "BC034",
+    "BC038"
+   ],
+   "TP": [
+    "TP026",
+    "TP027"
+   ],
+   "DC": [
+    "DC001",
+    "DC002",
+    "DC003",
+    "DC004",
+    "DC006",
+    "DC010",
+    "DC012",
+    "DC013",
+    "DC014",
+    "DC050",
+    "DC058",
+    "DC059",
+    "DC075"
+   ],
+   "PT": [
+    "PT010"
+   ],
+   "HC": [
+    "HC001",
+    "HC002",
+    "HC009",
+    "HC021"
+   ],
+   "FX": [
+    "FX002",
+    "FX003",
+    "FX004",
+    "FX014",
+    "FX016",
+    "FX021"
+   ],
+   "AT": [
+    "AT008",
+    "AT010",
+    "AT011",
+    "AT021",
+    "AT022",
+    "AT032",
+    "AT034"
+   ],
+   "NH": [
+    "NH001",
+    "NH009"
+   ],
+   "DH": [
+    "DH001",
+    "DH002",
+    "DH003",
+    "DH004",
+    "DH009",
+    "DH010"
+   ]
+  },
+  "san_sang": 0
+ },
+ "KA18": {
+  "vu_an": "Thảm án Setagaya",
+  "nhu_cau": "Cần ngôi nhà Nhật về đêm năm 2000 với máy tính CRT và tủ lạnh, xe cảnh sát và hình ADN. Cách kể cực kỳ tiết chế, nhạc piano thưa.",
+  "canh_chinh": [
+   "Ngôi nhà tối bên rìa công viên",
+   "Màn hình CRT sáng trong căn phòng trống",
+   "Túi vật chứng và chuỗi ADN",
+   "Sơ đồ mặt bằng ngôi nhà"
+  ],
+  "so_tai_san": 40,
+  "dung_chung": [
+   "NV001",
+   "NV020",
+   "BC001",
+   "BC002",
+   "BC028",
+   "TP017",
+   "DC001",
+   "DC002",
+   "DC003",
+   "DC004",
+   "DC005",
+   "DC012",
+   "DC014",
+   "DC061",
+   "PT008",
+   "HC001",
+   "HC002",
+   "HC004",
+   "HC025",
+   "HC027",
+   "FX003",
+   "FX004",
+   "FX012",
+   "FX018",
+   "FX021",
+   "AT004",
+   "AT008",
+   "AT010",
+   "AT011",
+   "AT020",
+   "NH001",
+   "NH002",
+   "DH001",
+   "DH002",
+   "DH003",
+   "DH004",
+   "DH006"
+  ],
+  "dac_thu": [
+   "BC040",
+   "DC060",
+   "AT033"
+  ],
+  "theo_hang_muc": {
+   "NV": [
+    "NV001",
+    "NV020"
+   ],
+   "BC": [
+    "BC001",
+    "BC002",
+    "BC028",
+    "BC040"
+   ],
+   "TP": [
+    "TP017"
+   ],
+   "DC": [
+    "DC001",
+    "DC002",
+    "DC003",
+    "DC004",
+    "DC005",
+    "DC012",
+    "DC014",
+    "DC060",
+    "DC061"
+   ],
+   "PT": [
+    "PT008"
+   ],
+   "HC": [
+    "HC001",
+    "HC002",
+    "HC004",
+    "HC025",
+    "HC027"
+   ],
+   "FX": [
+    "FX003",
+    "FX004",
+    "FX012",
+    "FX018",
+    "FX021"
+   ],
+   "AT": [
+    "AT004",
+    "AT008",
+    "AT010",
+    "AT011",
+    "AT020",
+    "AT033"
+   ],
+   "NH": [
+    "NH001",
+    "NH002"
+   ],
+   "DH": [
+    "DH001",
+    "DH002",
+    "DH003",
+    "DH004",
+    "DH006"
+   ]
+  },
+  "san_sang": 0
+ },
+ "KA19": {
+  "vu_an": "Bóng ma Texarkana",
+  "nhu_cau": "Cần thị trấn Mỹ năm 1946 lúc hoàng hôn, người dân khóa cửa, con đường vắng có xe đậu và tòa soạn. Mọi cảnh đều tự dựng 3D, không dùng hình ảnh từ phim.",
+  "canh_chinh": [
+   "Mặt trời lặn trên phố chính",
+   "Người dân khóa cửa và kéo rèm",
+   "Xe cảnh sát tuần tra con đường vắng",
+   "Bản đồ các địa điểm"
+  ],
+  "so_tai_san": 57,
+  "dung_chung": [
+   "NV001",
+   "NV012",
+   "NV034",
+   "BC001",
+   "BC002",
+   "BC004",
+   "BC016",
+   "BC021",
+   "BC041",
+   "TP008",
+   "DC001",
+   "DC002",
+   "DC003",
+   "DC004",
+   "DC005",
+   "DC007",
+   "DC008",
+   "DC012",
+   "DC013",
+   "DC014",
+   "DC071",
+   "DC072",
+   "PT011",
+   "HC001",
+   "HC002",
+   "HC004",
+   "HC008",
+   "HC017",
+   "HC022",
+   "HC028",
+   "FX003",
+   "FX004",
+   "FX006",
+   "FX012",
+   "FX013",
+   "FX017",
+   "FX021",
+   "FX025",
+   "AT008",
+   "AT009",
+   "AT010",
+   "AT011",
+   "AT012",
+   "AT014",
+   "AT018",
+   "AT020",
+   "AT030",
+   "AT031",
+   "NH001",
+   "NH004",
+   "DH001",
+   "DH002",
+   "DH003",
+   "DH004",
+   "DH009",
+   "DH010"
+  ],
+  "dac_thu": [
+   "DC062"
+  ],
+  "theo_hang_muc": {
+   "NV": [
+    "NV001",
+    "NV012",
+    "NV034"
+   ],
+   "BC": [
+    "BC001",
+    "BC002",
+    "BC004",
+    "BC016",
+    "BC021",
+    "BC041"
+   ],
+   "TP": [
+    "TP008"
+   ],
+   "DC": [
+    "DC001",
+    "DC002",
+    "DC003",
+    "DC004",
+    "DC005",
+    "DC007",
+    "DC008",
+    "DC012",
+    "DC013",
+    "DC014",
+    "DC062",
+    "DC071",
+    "DC072"
+   ],
+   "PT": [
+    "PT011"
+   ],
+   "HC": [
+    "HC001",
+    "HC002",
+    "HC004",
+    "HC008",
+    "HC017",
+    "HC022",
+    "HC028"
+   ],
+   "FX": [
+    "FX003",
+    "FX004",
+    "FX006",
+    "FX012",
+    "FX013",
+    "FX017",
+    "FX021",
+    "FX025"
+   ],
+   "AT": [
+    "AT008",
+    "AT009",
+    "AT010",
+    "AT011",
+    "AT012",
+    "AT014",
+    "AT018",
+    "AT020",
+    "AT030",
+    "AT031"
+   ],
+   "NH": [
+    "NH001",
+    "NH004"
+   ],
+   "DH": [
+    "DH001",
+    "DH002",
+    "DH003",
+    "DH004",
+    "DH009",
+    "DH010"
+   ]
+  },
+  "san_sang": 0
+ },
+ "KA20": {
+  "vu_an": "Thảm án hồ Bodom",
+  "nhu_cau": "Cần rừng ven hồ Bodom đêm hè năm 1960, chiếc lều sụp và lửa trại. Phần cuối là phòng xử án, nêu rõ phán quyết trắng án năm 2005.",
+  "canh_chinh": [
+   "Bốn thiếu niên ngồi quanh lửa trại bên hồ",
+   "Chiếc lều sụp lúc rạng sáng, không có người trong khung hình",
+   "Phân tích ADN năm 2004",
+   "Phòng xử án và thẻ phán quyết trắng án"
+  ],
+  "so_tai_san": 45,
+  "dung_chung": [
+   "NV001",
+   "BC001",
+   "BC002",
+   "BC003",
+   "DC001",
+   "DC002",
+   "DC003",
+   "DC004",
+   "DC005",
+   "DC007",
+   "DC012",
+   "DC014",
+   "DC061",
+   "PT013",
+   "HC001",
+   "HC002",
+   "HC004",
+   "HC023",
+   "HC026",
+   "HC027",
+   "FX003",
+   "FX004",
+   "FX009",
+   "FX018",
+   "FX022",
+   "AT008",
+   "AT010",
+   "AT011",
+   "AT013",
+   "AT014",
+   "AT027",
+   "AT028",
+   "AT035",
+   "NH001",
+   "NH002",
+   "NH010",
+   "DH001",
+   "DH002",
+   "DH003",
+   "DH004"
+  ],
+  "dac_thu": [
+   "NV035",
+   "NV036",
+   "BC015",
+   "TP028",
+   "DC063"
+  ],
+  "theo_hang_muc": {
+   "NV": [
+    "NV001",
+    "NV035",
+    "NV036"
+   ],
+   "BC": [
+    "BC001",
+    "BC002",
+    "BC003",
+    "BC015"
+   ],
+   "TP": [
+    "TP028"
+   ],
+   "DC": [
+    "DC001",
+    "DC002",
+    "DC003",
+    "DC004",
+    "DC005",
+    "DC007",
+    "DC012",
+    "DC014",
+    "DC061",
+    "DC063"
+   ],
+   "PT": [
+    "PT013"
+   ],
+   "HC": [
+    "HC001",
+    "HC002",
+    "HC004",
+    "HC023",
+    "HC026",
+    "HC027"
+   ],
+   "FX": [
+    "FX003",
+    "FX004",
+    "FX009",
+    "FX018",
+    "FX022"
+   ],
+   "AT": [
+    "AT008",
+    "AT010",
+    "AT011",
+    "AT013",
+    "AT014",
+    "AT027",
+    "AT028",
+    "AT035"
+   ],
+   "NH": [
+    "NH001",
+    "NH002",
+    "NH010"
+   ],
+   "DH": [
+    "DH001",
+    "DH002",
+    "DH003",
+    "DH004"
+   ]
+  },
+  "san_sang": 0
+ },
+ "KA21": {
+  "vu_an": "Peter Bergmann",
+  "nhu_cau": "Cần thị trấn Sligo năm 2009 với khách sạn, bến xe và bãi biển Rosses Point, cùng các túi đồ đạc bị vứt dần. Tránh suy diễn về cái chết, chỉ bám theo kết luận pháp y.",
+  "canh_chinh": [
+   "Người đàn ông quay lưng xách túi nilon đi trên phố",
+   "Quần áo đã bị cắt nhãn trong phòng khách sạn",
+   "Bãi biển lúc bình minh",
+   "Bản đồ lộ trình nhiều ngày"
+  ],
+  "so_tai_san": 42,
+  "dung_chung": [
+   "NV001",
+   "BC001",
+   "BC002",
+   "BC011",
+   "BC012",
+   "DC001",
+   "DC002",
+   "DC003",
+   "DC004",
+   "DC014",
+   "DC020",
+   "DC023",
+   "DC025",
+   "PT009",
+   "HC001",
+   "HC002",
+   "HC006",
+   "HC007",
+   "HC029",
+   "FX002",
+   "FX003",
+   "FX004",
+   "FX007",
+   "FX025",
+   "AT005",
+   "AT008",
+   "AT010",
+   "AT011",
+   "NH001",
+   "NH002",
+   "NH006",
+   "DH001",
+   "DH002",
+   "DH003",
+   "DH004",
+   "DH008"
+  ],
+  "dac_thu": [
+   "NV037",
+   "BC042",
+   "TP029",
+   "DC064",
+   "DC065",
+   "HC024"
+  ],
+  "theo_hang_muc": {
+   "NV": [
+    "NV001",
+    "NV037"
+   ],
+   "BC": [
+    "BC001",
+    "BC002",
+    "BC011",
+    "BC012",
+    "BC042"
+   ],
+   "TP": [
+    "TP029"
+   ],
+   "DC": [
+    "DC001",
+    "DC002",
+    "DC003",
+    "DC004",
+    "DC014",
+    "DC020",
+    "DC023",
+    "DC025",
+    "DC064",
+    "DC065"
+   ],
+   "PT": [
+    "PT009"
+   ],
+   "HC": [
+    "HC001",
+    "HC002",
+    "HC006",
+    "HC007",
+    "HC024",
+    "HC029"
+   ],
+   "FX": [
+    "FX002",
+    "FX003",
+    "FX004",
+    "FX007",
+    "FX025"
+   ],
+   "AT": [
+    "AT005",
+    "AT008",
+    "AT010",
+    "AT011"
+   ],
+   "NH": [
+    "NH001",
+    "NH002",
+    "NH006"
+   ],
+   "DH": [
+    "DH001",
+    "DH002",
+    "DH003",
+    "DH004",
+    "DH008"
+   ]
+  },
+  "san_sang": 0
+ },
+ "KA22": {
+  "vu_an": "Người canh chừng (The Watcher)",
+  "nhu_cau": "Cần ngôi nhà ngoại ô Mỹ năm 2014 với hộp thư và những lá thư in. Không nêu địa chỉ hay tên gia đình, không dùng cảnh phim Netflix.",
+  "canh_chinh": [
+   "Hộp thư trước nhà lúc chạng vạng",
+   "Bàn tay mở phong bì",
+   "Bóng người phản chiếu trên cửa sổ, chỉ mang tính gợi ý",
+   "Gia đình khóa cửa"
+  ],
+  "so_tai_san": 40,
+  "dung_chung": [
+   "NV001",
+   "NV038",
+   "BC001",
+   "BC002",
+   "DC001",
+   "DC002",
+   "DC003",
+   "DC004",
+   "DC005",
+   "DC010",
+   "DC014",
+   "HC001",
+   "HC002",
+   "HC004",
+   "HC009",
+   "HC022",
+   "HC025",
+   "FX003",
+   "FX004",
+   "FX006",
+   "FX012",
+   "FX021",
+   "AT004",
+   "AT008",
+   "AT010",
+   "AT011",
+   "AT012",
+   "AT020",
+   "AT023",
+   "AT030",
+   "AT034",
+   "NH001",
+   "NH007",
+   "DH001",
+   "DH002",
+   "DH003",
+   "DH004",
+   "DH006"
+  ],
+  "dac_thu": [
+   "BC043",
+   "DC066"
+  ],
+  "theo_hang_muc": {
+   "NV": [
+    "NV001",
+    "NV038"
+   ],
+   "BC": [
+    "BC001",
+    "BC002",
+    "BC043"
+   ],
+   "TP": [],
+   "DC": [
+    "DC001",
+    "DC002",
+    "DC003",
+    "DC004",
+    "DC005",
+    "DC010",
+    "DC014",
+    "DC066"
+   ],
+   "PT": [],
+   "HC": [
+    "HC001",
+    "HC002",
+    "HC004",
+    "HC009",
+    "HC022",
+    "HC025"
+   ],
+   "FX": [
+    "FX003",
+    "FX004",
+    "FX006",
+    "FX012",
+    "FX021"
+   ],
+   "AT": [
+    "AT004",
+    "AT008",
+    "AT010",
+    "AT011",
+    "AT012",
+    "AT020",
+    "AT023",
+    "AT030",
+    "AT034"
+   ],
+   "NH": [
+    "NH001",
+    "NH007"
+   ],
+   "DH": [
+    "DH001",
+    "DH002",
+    "DH003",
+    "DH004",
+    "DH006"
+   ]
+  },
+  "san_sang": 0
+ },
+ "KA23": {
+  "vu_an": "Ngôi nhà Amityville",
+  "nhu_cau": "Cần ngôi nhà Amityville với ô cửa sổ hình con mắt và xe cảnh sát năm 1974. Tách rõ phần vụ án đã xử với phần truyền thuyết ma ám.",
+  "canh_chinh": [
+   "Ngôi nhà về đêm với hai ô cửa sổ sáng",
+   "Phòng xử án và thẻ phán quyết",
+   "Gia đình mới dọn đến rồi rời đi",
+   "Bảng so sánh sự thật với truyền thuyết"
+  ],
+  "so_tai_san": 46,
+  "dung_chung": [
+   "NV001",
+   "NV028",
+   "NV038",
+   "BC001",
+   "BC002",
+   "BC003",
+   "TP009",
+   "DC001",
+   "DC002",
+   "DC003",
+   "DC004",
+   "DC005",
+   "DC007",
+   "DC008",
+   "DC014",
+   "DC026",
+   "DC067",
+   "PT006",
+   "HC001",
+   "HC002",
+   "HC004",
+   "HC025",
+   "HC026",
+   "FX003",
+   "FX004",
+   "FX012",
+   "FX017",
+   "FX019",
+   "FX021",
+   "AT004",
+   "AT008",
+   "AT010",
+   "AT011",
+   "AT018",
+   "AT023",
+   "AT031",
+   "AT035",
+   "NH001",
+   "NH007",
+   "DH001",
+   "DH002",
+   "DH003",
+   "DH004",
+   "DH006",
+   "DH009"
+  ],
+  "dac_thu": [
+   "BC044"
+  ],
+  "theo_hang_muc": {
+   "NV": [
+    "NV001",
+    "NV028",
+    "NV038"
+   ],
+   "BC": [
+    "BC001",
+    "BC002",
+    "BC003",
+    "BC044"
+   ],
+   "TP": [
+    "TP009"
+   ],
+   "DC": [
+    "DC001",
+    "DC002",
+    "DC003",
+    "DC004",
+    "DC005",
+    "DC007",
+    "DC008",
+    "DC014",
+    "DC026",
+    "DC067"
+   ],
+   "PT": [
+    "PT006"
+   ],
+   "HC": [
+    "HC001",
+    "HC002",
+    "HC004",
+    "HC025",
+    "HC026"
+   ],
+   "FX": [
+    "FX003",
+    "FX004",
+    "FX012",
+    "FX017",
+    "FX019",
+    "FX021"
+   ],
+   "AT": [
+    "AT004",
+    "AT008",
+    "AT010",
+    "AT011",
+    "AT018",
+    "AT023",
+    "AT031",
+    "AT035"
+   ],
+   "NH": [
+    "NH001",
+    "NH007"
+   ],
+   "DH": [
+    "DH001",
+    "DH002",
+    "DH003",
+    "DH004",
+    "DH006",
+    "DH009"
+   ]
+  },
+  "san_sang": 0
+ },
+ "KA24": {
+  "vu_an": "Vụ Lizzie Borden",
+  "nhu_cau": "Cần ngôi nhà ở Fall River năm 1892, lò bếp gang, phòng xử án và xe ngựa. Không gán tội cho người đã được tuyên trắng án.",
+  "canh_chinh": [
+   "Ngôi nhà gỗ vào trưa hè",
+   "Lò bếp gang trong gian bếp",
+   "Phòng xử án tuyên trắng án",
+   "Sơ đồ mặt bằng và dòng thời gian"
+  ],
+  "so_tai_san": 45,
+  "dung_chung": [
+   "NV001",
+   "NV030",
+   "NV032",
+   "NV033",
+   "BC001",
+   "BC002",
+   "BC003",
+   "BC019",
+   "BC039",
+   "TP025",
+   "TP027",
+   "DC001",
+   "DC002",
+   "DC003",
+   "DC004",
+   "DC006",
+   "DC009",
+   "DC012",
+   "DC013",
+   "DC014",
+   "DC057",
+   "DC067",
+   "PT010",
+   "HC001",
+   "HC002",
+   "HC026",
+   "FX003",
+   "FX004",
+   "FX014",
+   "FX023",
+   "AT004",
+   "AT008",
+   "AT010",
+   "AT011",
+   "AT022",
+   "AT023",
+   "AT035",
+   "NH001",
+   "NH009",
+   "DH001",
+   "DH002",
+   "DH003",
+   "DH004",
+   "DH006"
+  ],
+  "dac_thu": [
+   "DC068"
+  ],
+  "theo_hang_muc": {
+   "NV": [
+    "NV001",
+    "NV030",
+    "NV032",
+    "NV033"
+   ],
+   "BC": [
+    "BC001",
+    "BC002",
+    "BC003",
+    "BC019",
+    "BC039"
+   ],
+   "TP": [
+    "TP025",
+    "TP027"
+   ],
+   "DC": [
+    "DC001",
+    "DC002",
+    "DC003",
+    "DC004",
+    "DC006",
+    "DC009",
+    "DC012",
+    "DC013",
+    "DC014",
+    "DC057",
+    "DC067",
+    "DC068"
+   ],
+   "PT": [
+    "PT010"
+   ],
+   "HC": [
+    "HC001",
+    "HC002",
+    "HC026"
+   ],
+   "FX": [
+    "FX003",
+    "FX004",
+    "FX014",
+    "FX023"
+   ],
+   "AT": [
+    "AT004",
+    "AT008",
+    "AT010",
+    "AT011",
+    "AT022",
+    "AT023",
+    "AT035"
+   ],
+   "NH": [
+    "NH001",
+    "NH009"
+   ],
+   "DH": [
+    "DH001",
+    "DH002",
+    "DH003",
+    "DH004",
+    "DH006"
+   ]
+  },
+  "san_sang": 0
+ },
+ "KA25": {
+  "vu_an": "Người phụ nữ ở đồi cát (Lady of the Dunes)",
+  "nhu_cau": "Cần đồi cát Provincetown, phòng thí nghiệm ADN năm 2022 và sơ đồ phả hệ. Cần kiểm tra lại tình trạng vụ án trước khi sản xuất.",
+  "canh_chinh": [
+   "Đồi cát lộng gió lúc hoàng hôn",
+   "Kỹ thuật viên dùng pipet trong phòng thí nghiệm ADN",
+   "Cây phả hệ sáng dần cho tới khi lộ ra tên",
+   "Thẻ trạng thái vụ án"
+  ],
+  "so_tai_san": 40,
+  "dung_chung": [
+   "NV001",
+   "NV028",
+   "NV039",
+   "BC001",
+   "BC002",
+   "TP009",
+   "DC001",
+   "DC002",
+   "DC003",
+   "DC004",
+   "DC005",
+   "DC007",
+   "DC012",
+   "DC014",
+   "DC061",
+   "DC069",
+   "PT006",
+   "HC001",
+   "HC002",
+   "HC004",
+   "HC006",
+   "HC027",
+   "FX003",
+   "FX004",
+   "FX007",
+   "FX012",
+   "FX018",
+   "AT005",
+   "AT008",
+   "AT010",
+   "AT011",
+   "AT025",
+   "NH001",
+   "NH002",
+   "DH001",
+   "DH002",
+   "DH003",
+   "DH004",
+   "DH012"
+  ],
+  "dac_thu": [
+   "BC045"
+  ],
+  "theo_hang_muc": {
+   "NV": [
+    "NV001",
+    "NV028",
+    "NV039"
+   ],
+   "BC": [
+    "BC001",
+    "BC002",
+    "BC045"
+   ],
+   "TP": [
+    "TP009"
+   ],
+   "DC": [
+    "DC001",
+    "DC002",
+    "DC003",
+    "DC004",
+    "DC005",
+    "DC007",
+    "DC012",
+    "DC014",
+    "DC061",
+    "DC069"
+   ],
+   "PT": [
+    "PT006"
+   ],
+   "HC": [
+    "HC001",
+    "HC002",
+    "HC004",
+    "HC006",
+    "HC027"
+   ],
+   "FX": [
+    "FX003",
+    "FX004",
+    "FX007",
+    "FX012",
+    "FX018"
+   ],
+   "AT": [
+    "AT005",
+    "AT008",
+    "AT010",
+    "AT011",
+    "AT025"
+   ],
+   "NH": [
+    "NH001",
+    "NH002"
+   ],
+   "DH": [
+    "DH001",
+    "DH002",
+    "DH003",
+    "DH004",
+    "DH012"
+   ]
+  },
+  "san_sang": 0
+ },
+ "KA26": {
+  "vu_an": "Thược Dược Đen (Black Dahlia)",
+  "nhu_cau": "Cần phố Los Angeles năm 1947 với đèn neon, tòa soạn nhận gói bưu kiện và đèn flash máy ảnh báo chí. Tuyệt đối không dựng thi thể.",
+  "canh_chinh": [
+   "Phố neon trong đêm mưa",
+   "Gói bưu kiện đặt trên bàn tòa soạn",
+   "Phóng viên chạy vào tòa soạn",
+   "Điều tra viên đọc hồ sơ"
+  ],
+  "so_tai_san": 49,
+  "dung_chung": [
+   "NV001",
+   "NV012",
+   "NV034",
+   "BC001",
+   "BC002",
+   "BC003",
+   "BC004",
+   "BC021",
+   "TP008",
+   "DC001",
+   "DC002",
+   "DC003",
+   "DC004",
+   "DC007",
+   "DC008",
+   "DC010",
+   "DC012",
+   "DC013",
+   "DC014",
+   "DC071",
+   "DC072",
+   "PT011",
+   "HC001",
+   "HC002",
+   "HC008",
+   "HC009",
+   "HC028",
+   "HC029",
+   "FX003",
+   "FX004",
+   "FX006",
+   "FX011",
+   "FX013",
+   "AT008",
+   "AT009",
+   "AT010",
+   "AT011",
+   "AT012",
+   "AT018",
+   "AT032",
+   "AT034",
+   "NH001",
+   "NH004",
+   "DH001",
+   "DH002",
+   "DH003",
+   "DH004",
+   "DH011"
+  ],
+  "dac_thu": [
+   "DC070"
+  ],
+  "theo_hang_muc": {
+   "NV": [
+    "NV001",
+    "NV012",
+    "NV034"
+   ],
+   "BC": [
+    "BC001",
+    "BC002",
+    "BC003",
+    "BC004",
+    "BC021"
+   ],
+   "TP": [
+    "TP008"
+   ],
+   "DC": [
+    "DC001",
+    "DC002",
+    "DC003",
+    "DC004",
+    "DC007",
+    "DC008",
+    "DC010",
+    "DC012",
+    "DC013",
+    "DC014",
+    "DC070",
+    "DC071",
+    "DC072"
+   ],
+   "PT": [
+    "PT011"
+   ],
+   "HC": [
+    "HC001",
+    "HC002",
+    "HC008",
+    "HC009",
+    "HC028",
+    "HC029"
+   ],
+   "FX": [
+    "FX003",
+    "FX004",
+    "FX006",
+    "FX011",
+    "FX013"
+   ],
+   "AT": [
+    "AT008",
+    "AT009",
+    "AT010",
+    "AT011",
+    "AT012",
+    "AT018",
+    "AT032",
+    "AT034"
+   ],
+   "NH": [
+    "NH001",
+    "NH004"
+   ],
+   "DH": [
+    "DH001",
+    "DH002",
+    "DH003",
+    "DH004",
+    "DH011"
+   ]
+  },
+  "san_sang": 0
+ },
+ "KA27": {
+  "vu_an": "Đồ tể Cleveland",
+  "nhu_cau": "Cần khe đường sắt công nghiệp Cleveland thập niên 1930 và phố đô thị, chỉ kể qua tư liệu điều tra.",
+  "canh_chinh": [
+   "Khe đường sắt trong sương khói",
+   "Điều tra viên với huy hiệu và sổ tay",
+   "Bản đồ đánh dấu các địa điểm",
+   "Phòng thẩm vấn trống"
+  ],
+  "so_tai_san": 40,
+  "dung_chung": [
+   "NV001",
+   "NV034",
+   "BC001",
+   "BC002",
+   "BC003",
+   "BC021",
+   "TP008",
+   "DC001",
+   "DC002",
+   "DC003",
+   "DC004",
+   "DC005",
+   "DC007",
+   "DC012",
+   "DC013",
+   "DC014",
+   "DC071",
+   "DC072",
+   "PT011",
+   "HC001",
+   "HC002",
+   "HC004",
+   "HC008",
+   "HC029",
+   "FX003",
+   "FX004",
+   "FX013",
+   "FX023",
+   "AT008",
+   "AT009",
+   "AT010",
+   "AT011",
+   "NH001",
+   "NH004",
+   "DH001",
+   "DH002",
+   "DH003",
+   "DH004",
+   "DH010"
+  ],
+  "dac_thu": [
+   "BC026"
+  ],
+  "theo_hang_muc": {
+   "NV": [
+    "NV001",
+    "NV034"
+   ],
+   "BC": [
+    "BC001",
+    "BC002",
+    "BC003",
+    "BC021",
+    "BC026"
+   ],
+   "TP": [
+    "TP008"
+   ],
+   "DC": [
+    "DC001",
+    "DC002",
+    "DC003",
+    "DC004",
+    "DC005",
+    "DC007",
+    "DC012",
+    "DC013",
+    "DC014",
+    "DC071",
+    "DC072"
+   ],
+   "PT": [
+    "PT011"
+   ],
+   "HC": [
+    "HC001",
+    "HC002",
+    "HC004",
+    "HC008",
+    "HC029"
+   ],
+   "FX": [
+    "FX003",
+    "FX004",
+    "FX013",
+    "FX023"
+   ],
+   "AT": [
+    "AT008",
+    "AT009",
+    "AT010",
+    "AT011"
+   ],
+   "NH": [
+    "NH001",
+    "NH004"
+   ],
+   "DH": [
+    "DH001",
+    "DH002",
+    "DH003",
+    "DH004",
+    "DH010"
+   ]
+  },
+  "san_sang": 0
+ },
+ "KA28": {
+  "vu_an": "Quái vật Florence",
+  "nhu_cau": "Cần vùng đồi Tuscany về đêm, con đường vắng có xe Fiat đậu và cảnh sát Ý. Các phán quyết pháp lý phải được nêu chính xác.",
+  "canh_chinh": [
+   "Đồi nho dưới ánh trăng",
+   "Đèn xe cảnh sát trên con đường đất",
+   "Phòng xử án",
+   "Bản đồ các địa điểm trong 17 năm"
+  ],
+  "so_tai_san": 43,
+  "dung_chung": [
+   "NV001",
+   "BC001",
+   "BC002",
+   "BC003",
+   "BC016",
+   "DC001",
+   "DC002",
+   "DC003",
+   "DC004",
+   "DC005",
+   "DC007",
+   "DC012",
+   "DC014",
+   "DC072",
+   "HC001",
+   "HC002",
+   "HC004",
+   "HC017",
+   "HC026",
+   "FX003",
+   "FX004",
+   "FX012",
+   "FX023",
+   "FX025",
+   "AT008",
+   "AT010",
+   "AT011",
+   "AT013",
+   "AT014",
+   "AT020",
+   "AT031",
+   "AT035",
+   "NH001",
+   "NH004",
+   "DH001",
+   "DH002",
+   "DH003",
+   "DH004",
+   "DH010"
+  ],
+  "dac_thu": [
+   "NV040",
+   "BC009",
+   "TP030",
+   "PT012"
+  ],
+  "theo_hang_muc": {
+   "NV": [
+    "NV001",
+    "NV040"
+   ],
+   "BC": [
+    "BC001",
+    "BC002",
+    "BC003",
+    "BC009",
+    "BC016"
+   ],
+   "TP": [
+    "TP030"
+   ],
+   "DC": [
+    "DC001",
+    "DC002",
+    "DC003",
+    "DC004",
+    "DC005",
+    "DC007",
+    "DC012",
+    "DC014",
+    "DC072"
+   ],
+   "PT": [
+    "PT012"
+   ],
+   "HC": [
+    "HC001",
+    "HC002",
+    "HC004",
+    "HC017",
+    "HC026"
+   ],
+   "FX": [
+    "FX003",
+    "FX004",
+    "FX012",
+    "FX023",
+    "FX025"
+   ],
+   "AT": [
+    "AT008",
+    "AT010",
+    "AT011",
+    "AT013",
+    "AT014",
+    "AT020",
+    "AT031",
+    "AT035"
+   ],
+   "NH": [
+    "NH001",
+    "NH004"
+   ],
+   "DH": [
+    "DH001",
+    "DH002",
+    "DH003",
+    "DH004",
+    "DH010"
+   ]
+  },
+  "san_sang": 0
+ },
+ "KA29": {
+  "vu_an": "Kẻ giết người hầu ở Austin",
+  "nhu_cau": "Cần thị trấn Austin những năm 1884–1885, nhà gỗ, đèn dầu và xe ngựa. Tư liệu ít nên dựa vào bản đồ và báo cũ.",
+  "canh_chinh": [
+   "Phố chính thị trấn với xe ngựa",
+   "Nhà gỗ trong ánh đèn dầu",
+   "Trang báo cũ",
+   "Bản đồ các địa điểm"
+  ],
+  "so_tai_san": 38,
+  "dung_chung": [
+   "NV001",
+   "NV033",
+   "BC001",
+   "BC002",
+   "BC019",
+   "BC039",
+   "BC041",
+   "TP027",
+   "DC001",
+   "DC002",
+   "DC003",
+   "DC004",
+   "DC006",
+   "DC012",
+   "DC013",
+   "DC014",
+   "DC073",
+   "PT010",
+   "HC001",
+   "HC002",
+   "HC029",
+   "FX003",
+   "FX004",
+   "FX014",
+   "FX023",
+   "AT004",
+   "AT008",
+   "AT010",
+   "AT011",
+   "AT014",
+   "AT022",
+   "NH001",
+   "NH009",
+   "DH001",
+   "DH002",
+   "DH003",
+   "DH004",
+   "DH010"
+  ],
+  "dac_thu": [],
+  "theo_hang_muc": {
+   "NV": [
+    "NV001",
+    "NV033"
+   ],
+   "BC": [
+    "BC001",
+    "BC002",
+    "BC019",
+    "BC039",
+    "BC041"
+   ],
+   "TP": [
+    "TP027"
+   ],
+   "DC": [
+    "DC001",
+    "DC002",
+    "DC003",
+    "DC004",
+    "DC006",
+    "DC012",
+    "DC013",
+    "DC014",
+    "DC073"
+   ],
+   "PT": [
+    "PT010"
+   ],
+   "HC": [
+    "HC001",
+    "HC002",
+    "HC029"
+   ],
+   "FX": [
+    "FX003",
+    "FX004",
+    "FX014",
+    "FX023"
+   ],
+   "AT": [
+    "AT004",
+    "AT008",
+    "AT010",
+    "AT011",
+    "AT014",
+    "AT022"
+   ],
+   "NH": [
+    "NH001",
+    "NH009"
+   ],
+   "DH": [
+    "DH001",
+    "DH002",
+    "DH003",
+    "DH004",
+    "DH010"
+   ]
+  },
+  "san_sang": 0
+ },
+ "KA30": {
+  "vu_an": "Cái chết của Mary Rogers",
+  "nhu_cau": "Cần New York năm 1841 với phố đá lát, bờ sông Hudson và người viết dùng bút lông. Góc kể văn học, nhạc vĩ cầm thế kỷ 19, ít máu me.",
+  "canh_chinh": [
+   "Phố đá lát với đèn khí đốt",
+   "Bờ sông Hudson và bến phà",
+   "Trang báo năm 1841",
+   "Người viết ngồi soạn truyện trinh thám"
+  ],
+  "so_tai_san": 46,
+  "dung_chung": [
+   "NV001",
+   "NV030",
+   "NV032",
+   "BC001",
+   "BC002",
+   "BC004",
+   "BC038",
+   "TP025",
+   "TP027",
+   "DC001",
+   "DC002",
+   "DC003",
+   "DC004",
+   "DC006",
+   "DC013",
+   "DC014",
+   "DC067",
+   "DC073",
+   "DC075",
+   "PT010",
+   "HC001",
+   "HC002",
+   "HC021",
+   "FX002",
+   "FX003",
+   "FX004",
+   "FX014",
+   "FX020",
+   "FX022",
+   "FX023",
+   "AT008",
+   "AT010",
+   "AT011",
+   "AT022",
+   "AT024",
+   "AT028",
+   "NH001",
+   "NH009",
+   "DH001",
+   "DH002",
+   "DH003",
+   "DH004",
+   "DH011"
+  ],
+  "dac_thu": [
+   "BC031",
+   "DC074",
+   "HC030"
+  ],
+  "theo_hang_muc": {
+   "NV": [
+    "NV001",
+    "NV030",
+    "NV032"
+   ],
+   "BC": [
+    "BC001",
+    "BC002",
+    "BC004",
+    "BC031",
+    "BC038"
+   ],
+   "TP": [
+    "TP025",
+    "TP027"
+   ],
+   "DC": [
+    "DC001",
+    "DC002",
+    "DC003",
+    "DC004",
+    "DC006",
+    "DC013",
+    "DC014",
+    "DC067",
+    "DC073",
+    "DC074",
+    "DC075"
+   ],
+   "PT": [
+    "PT010"
+   ],
+   "HC": [
+    "HC001",
+    "HC002",
+    "HC021",
+    "HC030"
+   ],
+   "FX": [
+    "FX002",
+    "FX003",
+    "FX004",
+    "FX014",
+    "FX020",
+    "FX022",
+    "FX023"
+   ],
+   "AT": [
+    "AT008",
+    "AT010",
+    "AT011",
+    "AT022",
+    "AT024",
+    "AT028"
+   ],
+   "NH": [
+    "NH001",
+    "NH009"
+   ],
+   "DH": [
+    "DH001",
+    "DH002",
+    "DH003",
+    "DH004",
+    "DH011"
+   ]
+  },
+  "san_sang": 0
+ }
+}

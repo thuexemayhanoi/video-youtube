@@ -1,0 +1,142 @@
+{
+ "summary": {
+  "NV": {
+   "ten": "Nhân vật 3D",
+   "ke_hoach": 40,
+   "da_dung": 0,
+   "dat_qa": 0,
+   "diem_tb": null,
+   "moi": 0,
+   "tai_su_dung": 0,
+   "dieu_chinh": 0,
+   "bands": {
+    "—": 40
+   }
+  },
+  "BC": {
+   "ten": "Bối cảnh 3D",
+   "ke_hoach": 45,
+   "da_dung": 0,
+   "dat_qa": 0,
+   "diem_tb": null,
+   "moi": 0,
+   "tai_su_dung": 0,
+   "dieu_chinh": 0,
+   "bands": {
+    "—": 45
+   }
+  },
+  "TP": {
+   "ten": "Trang phục",
+   "ke_hoach": 30,
+   "da_dung": 0,
+   "dat_qa": 0,
+   "diem_tb": null,
+   "moi": 0,
+   "tai_su_dung": 0,
+   "dieu_chinh": 0,
+   "bands": {
+    "—": 30
+   }
+  },
+  "DC": {
+   "ten": "Đạo cụ, đồ vật",
+   "ke_hoach": 75,
+   "da_dung": 0,
+   "dat_qa": 0,
+   "diem_tb": null,
+   "moi": 0,
+   "tai_su_dung": 0,
+   "dieu_chinh": 0,
+   "bands": {
+    "—": 75
+   }
+  },
+  "PT": {
+   "ten": "Phương tiện",
+   "ke_hoach": 15,
+   "da_dung": 0,
+   "dat_qa": 0,
+   "diem_tb": null,
+   "moi": 0,
+   "tai_su_dung": 0,
+   "dieu_chinh": 0,
+   "bands": {
+    "—": 15
+   }
+  },
+  "HC": {
+   "ten": "Hoạt cảnh nhân vật",
+   "ke_hoach": 30,
+   "da_dung": 0,
+   "dat_qa": 0,
+   "diem_tb": null,
+   "moi": 0,
+   "tai_su_dung": 0,
+   "dieu_chinh": 0,
+   "bands": {
+    "—": 30
+   }
+  },
+  "FX": {
+   "ten": "Hiệu ứng hình ảnh",
+   "ke_hoach": 25,
+   "da_dung": 0,
+   "dat_qa": 0,
+   "diem_tb": null,
+   "moi": 0,
+   "tai_su_dung": 0,
+   "dieu_chinh": 0,
+   "bands": {
+    "—": 25
+   }
+  },
+  "AT": {
+   "ten": "Hiệu ứng âm thanh",
+   "ke_hoach": 35,
+   "da_dung": 0,
+   "dat_qa": 0,
+   "diem_tb": null,
+   "moi": 0,
+   "tai_su_dung": 0,
+   "dieu_chinh": 0,
+   "bands": {
+    "—": 35
+   }
+  },
+  "NH": {
+   "ten": "Nhạc nền",
+   "ke_hoach": 10,
+   "da_dung": 0,
+   "dat_qa": 0,
+   "diem_tb": null,
+   "moi": 0,
+   "tai_su_dung": 0,
+   "dieu_chinh": 0,
+   "bands": {
+    "—": 10
+   }
+  },
+  "DH": {
+   "ten": "Đồ họa, bản đồ, hồ sơ",
+   "ke_hoach": 15,
+   "da_dung": 0,
+   "dat_qa": 0,
+   "diem_tb": null,
+   "moi": 0,
+   "tai_su_dung": 0,
+   "dieu_chinh": 0,
+   "bands": {
+    "—": 15
+   }
+  }
+ },
+ "total": {
+  "ke_hoach": 320,
+  "da_dung": 0,
+  "dat_qa": 0,
+  "moi": 0,
+  "tai_su_dung": 0,
+  "dieu_chinh": 0
+ }
+}
