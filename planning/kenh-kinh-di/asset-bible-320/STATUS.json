@@ -48,18 +48,17 @@
   "DC": {
    "ten": "Đạo cụ, đồ vật",
    "ke_hoach": 75,
-   "da_dung": 60,
-   "dat_qa": 59,
-   "diem_tb": 6.14,
-   "moi": 60,
+   "da_dung": 75,
+   "dat_qa": 74,
+   "diem_tb": 6.15,
+   "moi": 75,
    "tai_su_dung": 0,
    "dieu_chinh": 0,
    "bands": {
     "PASS PRODUCTION": 1,
-    "PASS STANDARD": 42,
-    "PASS BASIC": 16,
-    "FAIL": 1,
-    "—": 15
+    "PASS STANDARD": 56,
+    "PASS BASIC": 17,
+    "FAIL": 1
    }
   },
   "PT": {
@@ -149,9 +148,9 @@
  },
  "total": {
   "ke_hoach": 320,
-  "da_dung": 275,
-  "dat_qa": 270,
-  "moi": 248,
+  "da_dung": 290,
+  "dat_qa": 285,
+  "moi": 263,
   "tai_su_dung": 0,
   "dieu_chinh": 27
  }

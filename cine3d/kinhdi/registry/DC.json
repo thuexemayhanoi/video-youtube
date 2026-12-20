@@ -1287,9 +1287,9 @@
   ],
   "shared": false,
   "status": "built",
-  "self_check": "đã xem preview: Gương bầu dục khung gỗ chạm đính nút đồng, móc treo, bị phủ tấm vải trắng rủ có nếp, lộ phần đỉnh khung. · 10004 tam giác (gồm bề mặt preview), build 238 ms",
+  "self_check": "đã xem preview: Sửa sau QA FAIL: gương đứng (cheval) khung gỗ chạm chữ nhật, gờ mạ, hạt chạm, hoa hồng góc, mái cuộn xoắn + vỏ sò, trụ tiện + chân cong; vải trắng vắt qua thanh trên, rủ có nếp lớn dần xuống dưới, mép lượn, góc dưới phải vén lên lộ mặt gương; tường giấy sau, đổ bóng rõ. · 14612 tam giác (gồm bề mặt preview), build 259 ms",
   "issues": [
-   "nếp vải còn ít, vải hơi phẳng"
+   "mặt gương là phản chiếu giả (texture), mép vải mỏng như tấm, gấu trái hơi cứng"
   ]
  },
  {
@@ -1366,6 +1366,318 @@
   "self_check": "đã xem preview: Bộ máy tính 2000: màn CRT vỏ be (màn hình hiện cửa sổ \"C:\\>dir\", tệp tự đặt), bàn phím be, chuột bi có dây trên lót chuột. · 25838 tam giác (gồm bề mặt preview), build 198 ms",
   "issues": [
    "25,8k tam giác (gần trần ngân sách)"
+  ]
+ },
+ {
+  "id": "DC061",
+  "name": "Túi vật chứng ADN",
+  "desc": "Túi nhựa trong có dải niêm phong đỏ và thẻ mã vạch.",
+  "path": "cine3d/kinhdi/dc.js#DC061",
+  "preview": "cine3d/kinhdi/previews/DC061.jpg",
+  "source": "procedural three.js (kinhdi/dc.js + kinhdi/lib/propkit.js), chữ/ký hiệu tự sáng tác bằng canvas",
+  "license": "MIT (mã của dự án)",
+  "origin": "new",
+  "reuse_of": null,
+  "videos": [
+   "KA02",
+   "KA18",
+   "KA20",
+   "KA25"
+  ],
+  "shared": true,
+  "status": "built",
+  "self_check": "đã xem preview: Túi chứng cứ nhựa trong niêm phong: dải đỏ NIÊM PHONG, nhãn MẪU SINH HỌC kẻ ô, mã vạch, ống tăm bông bên trong, thẻ mã vạch tự đặt, trên khay inox. · 1780 tam giác (gồm bề mặt preview), build 118 ms",
+  "issues": [
+   "vật trung tính (không mẫu máu/sinh học thật)",
+   "dải chữ niêm phong chồng nhau ở mép"
+  ]
+ },
+ {
+  "id": "DC062",
+  "name": "Biển giới nghiêm & then cửa",
+  "desc": "Tấm bìa viết tay dán ở cửa cùng then cài sắt mới lắp.",
+  "path": "cine3d/kinhdi/dc.js#DC062",
+  "preview": "cine3d/kinhdi/previews/DC062.jpg",
+  "source": "procedural three.js (kinhdi/dc.js + kinhdi/lib/propkit.js), chữ/ký hiệu tự sáng tác bằng canvas",
+  "license": "MIT (mã của dự án)",
+  "origin": "new",
+  "reuse_of": null,
+  "videos": [
+   "KA19"
+  ],
+  "shared": false,
+  "status": "built",
+  "self_check": "đã xem preview: Cửa gỗ sơn trên tường vữa: biển bìa các-tông viết tay GIỜ GIỚI NGHIÊM Sau 21:00, đinh ghim 4 góc, chốt cửa thép mới gắn vít. · 1814 tam giác (gồm bề mặt preview), build 322 ms",
+  "issues": [
+   "chữ viết tay dùng font sans có rung, chưa thật nét bút lông"
+  ]
+ },
+ {
+  "id": "DC063",
+  "name": "Lều cắm trại sụp",
+  "desc": "Lều vải nhỏ màu vàng nâu đổ xuống một bên, cọc bung, không có người.",
+  "path": "cine3d/kinhdi/dc.js#DC063",
+  "preview": "cine3d/kinhdi/previews/DC063.jpg",
+  "source": "procedural three.js (kinhdi/dc.js + kinhdi/lib/propkit.js), chữ/ký hiệu tự sáng tác bằng canvas",
+  "license": "MIT (mã của dự án)",
+  "origin": "new",
+  "reuse_of": null,
+  "videos": [
+   "KA20"
+  ],
+  "shared": false,
+  "status": "built",
+  "self_check": "đã xem preview: Lều cắm trại nhỏ màu vàng nâu bị sập một nửa trên cỏ: vải nylon nhăn, 2 cọc khung uốn gãy dáng, cọc đất bật ra, dây chằng. · 9136 tam giác (gồm bề mặt preview), build 87 ms",
+  "issues": [
+   "chưa có khóa kéo cửa/đường may"
+  ]
+ },
+ {
+  "id": "DC064",
+  "name": "Túi nilon đồ đạc",
+  "desc": "Túi nilon tím đựng quần áo gấp, đặt cạnh thùng rác kim loại.",
+  "path": "cine3d/kinhdi/dc.js#DC064",
+  "preview": "cine3d/kinhdi/previews/DC064.jpg",
+  "source": "procedural three.js (kinhdi/dc.js + kinhdi/lib/propkit.js), chữ/ký hiệu tự sáng tác bằng canvas",
+  "license": "MIT (mã của dự án)",
+  "origin": "new",
+  "reuse_of": null,
+  "videos": [
+   "KA21"
+  ],
+  "shared": false,
+  "status": "built",
+  "self_check": "đã xem preview: Túi nilon tím bóng buộc nút quai, căng phồng (quần áo gấp bên trong) cạnh thùng rác kẽm lượn sóng có nắp, quai, trên nền đá lát. · 3022 tam giác (gồm bề mặt preview), build 81 ms",
+  "issues": [
+   "không thấy quần áo bên trong (túi đục)"
+  ]
+ },
+ {
+  "id": "DC065",
+  "name": "Vé xe buýt & tem",
+  "desc": "Vé xe buýt Ireland năm 2009 và mấy con tem thư.",
+  "path": "cine3d/kinhdi/dc.js#DC065",
+  "preview": "cine3d/kinhdi/previews/DC065.jpg",
+  "source": "procedural three.js (kinhdi/dc.js + kinhdi/lib/propkit.js), chữ/ký hiệu tự sáng tác bằng canvas",
+  "license": "MIT (mã của dự án)",
+  "origin": "new",
+  "reuse_of": null,
+  "videos": [
+   "KA21"
+  ],
+  "shared": false,
+  "status": "built",
+  "self_check": "đã xem preview: Vé xe buýt một chiều 2009 thiết kế hư cấu (tuyến 17A, giờ, giá EUR, không logo hãng) + 3 tem bưu chính hư cấu răng cưa trên bàn gỗ. · 1220 tam giác (gồm bề mặt preview), build 174 ms",
+  "issues": [
+   "vòng hoa văn chống giả trên vé hơi nhòe"
+  ]
+ },
+ {
+  "id": "DC066",
+  "name": "Hộp thư ngoại ô",
+  "desc": "Hộp thư kim loại đen trên cột gỗ, cờ đỏ dựng lên, không có số nhà.",
+  "path": "cine3d/kinhdi/dc.js#DC066",
+  "preview": "cine3d/kinhdi/previews/DC066.jpg",
+  "source": "procedural three.js (kinhdi/dc.js + kinhdi/lib/propkit.js), chữ/ký hiệu tự sáng tác bằng canvas",
+  "license": "MIT (mã của dự án)",
+  "origin": "new",
+  "reuse_of": null,
+  "videos": [
+   "KA22"
+  ],
+  "shared": false,
+  "status": "built",
+  "self_check": "đã xem preview: Hộp thư Mỹ ngoại ô sơn đen mái vòm trên cột gỗ có thanh chống, cờ đỏ dựng lên, không số nhà, trên cỏ đêm. · 6489 tam giác (gồm bề mặt preview), build 125 ms",
+  "issues": []
+ },
+ {
+  "id": "DC067",
+  "name": "Giá nến đồng",
+  "desc": "Giá nến ba nhánh bằng đồng, nến sáp trắng chảy dở.",
+  "path": "cine3d/kinhdi/dc.js#DC067",
+  "preview": "cine3d/kinhdi/previews/DC067.jpg",
+  "source": "procedural three.js (kinhdi/dc.js + kinhdi/lib/propkit.js), chữ/ký hiệu tự sáng tác bằng canvas",
+  "license": "MIT (mã của dự án)",
+  "origin": "new",
+  "reuse_of": null,
+  "videos": [
+   "KA23",
+   "KA24",
+   "KA30"
+  ],
+  "shared": true,
+  "status": "built",
+  "self_check": "đã xem preview: Chân nến đồng ba nhánh (đế tiện, tay cong), 3 nến trắng có giọt sáp, ngọn lửa động + đèn điểm nhấp nháy (update). · 4252 tam giác (gồm bề mặt preview), build 180 ms",
+  "issues": [
+   "giọt sáp nhỏ khó thấy"
+  ]
+ },
+ {
+  "id": "DC068",
+  "name": "Lò bếp gang 1890s",
+  "desc": "Bếp gang đen có cửa lò và ống khói, lửa đỏ lập lòe.",
+  "path": "cine3d/kinhdi/dc.js#DC068",
+  "preview": "cine3d/kinhdi/previews/DC068.jpg",
+  "source": "procedural three.js (kinhdi/dc.js + kinhdi/lib/propkit.js), chữ/ký hiệu tự sáng tác bằng canvas",
+  "license": "MIT (mã của dự án)",
+  "origin": "new",
+  "reuse_of": null,
+  "videos": [
+   "KA24"
+  ],
+  "shared": false,
+  "status": "built",
+  "self_check": "đã xem preview: Bếp lò gang 1890s: thân hộp, 2 nắp lò tròn, chân tiện, ống khói, cửa lò song chắn hé mở, lửa đỏ + đèn nhấp nháy (update), tường vữa sau. · 3078 tam giác (gồm bề mặt preview), build 208 ms",
+  "issues": [
+   "lửa là mặt phẳng texture, không có than 3D"
+  ]
+ },
+ {
+  "id": "DC069",
+  "name": "Bộ thiết bị phả hệ ADN",
+  "desc": "Máy giải trình tự trắng, giá ống nghiệm và pipet trong phòng lab sáng.",
+  "path": "cine3d/kinhdi/dc.js#DC069",
+  "preview": "cine3d/kinhdi/previews/DC069.jpg",
+  "source": "procedural three.js (kinhdi/dc.js + kinhdi/lib/propkit.js), chữ/ký hiệu tự sáng tác bằng canvas",
+  "license": "MIT (mã của dự án)",
+  "origin": "new",
+  "reuse_of": null,
+  "videos": [
+   "KA02",
+   "KA25"
+  ],
+  "shared": true,
+  "status": "built",
+  "self_check": "đã xem preview: Bộ phòng lab DNA: máy giải trình tự trắng có màn hình đồ thị 4 màu (tự vẽ), giá ống nghiệm nắp màu, 2 pipet, hộp đầu tip, trên bàn inox. · 3926 tam giác (gồm bề mặt preview), build 105 ms",
+  "issues": [
+   "không logo hãng; pipet đơn giản"
+  ]
+ },
+ {
+  "id": "DC070",
+  "name": "Gói bưu kiện gửi báo",
+  "desc": "Gói giấy nâu buộc dây, chữ dán cắt từ báo, đặt trên bàn tòa soạn.",
+  "path": "cine3d/kinhdi/dc.js#DC070",
+  "preview": "cine3d/kinhdi/previews/DC070.jpg",
+  "source": "procedural three.js (kinhdi/dc.js + kinhdi/lib/propkit.js), chữ/ký hiệu tự sáng tác bằng canvas",
+  "license": "MIT (mã của dự án)",
+  "origin": "new",
+  "reuse_of": null,
+  "videos": [
+   "KA26"
+  ],
+  "shared": false,
+  "status": "built",
+  "self_check": "đã xem preview: Bưu kiện giấy kraft buộc dây gai, mặt trên dán chữ cắt từ báo nhiều font (tự soạn \"GỬI TÒA SOẠN BÁO...\"), trên bàn gỗ tòa soạn. · 1368 tam giác (gồm bề mặt preview), build 187 ms",
+  "issues": [
+   "chữ cắt dán hơi sáng do phản quang"
+  ]
+ },
+ {
+  "id": "DC071",
+  "name": "Huy hiệu cảnh sát 1930s–40s",
+  "desc": "Huy hiệu kim loại hình khiên trong ví da, số hiệu được làm mờ.",
+  "path": "cine3d/kinhdi/dc.js#DC071",
+  "preview": "cine3d/kinhdi/previews/DC071.jpg",
+  "source": "procedural three.js (kinhdi/dc.js + kinhdi/lib/propkit.js), chữ/ký hiệu tự sáng tác bằng canvas",
+  "license": "MIT (mã của dự án)",
+  "origin": "new",
+  "reuse_of": null,
+  "videos": [
+   "KA19",
+   "KA26",
+   "KA27"
+  ],
+  "shared": true,
+  "status": "built",
+  "self_check": "đã xem preview: Huy hiệu cảnh sát khiên mạ vàng 1930s (sao, chữ CẢNH SÁT chung, số làm mờ) trong ví da mở, thẻ ngành trống ảnh, không cơ quan thật. · 2516 tam giác (gồm bề mặt preview), build 193 ms",
+  "issues": []
+ },
+ {
+  "id": "DC072",
+  "name": "Máy ảnh báo chí có flash",
+  "desc": "Máy ảnh Speed Graphic có đèn flash dạng chảo bạc.",
+  "path": "cine3d/kinhdi/dc.js#DC072",
+  "preview": "cine3d/kinhdi/previews/DC072.jpg",
+  "source": "procedural three.js (kinhdi/dc.js + kinhdi/lib/propkit.js), chữ/ký hiệu tự sáng tác bằng canvas",
+  "license": "MIT (mã của dự án)",
+  "origin": "new",
+  "reuse_of": null,
+  "videos": [
+   "KA13",
+   "KA19",
+   "KA26",
+   "KA27",
+   "KA28"
+  ],
+  "shared": true,
+  "status": "built",
+  "self_check": "đã xem preview: Máy ảnh báo chí dáng Speed-Graphic không thương hiệu: thân da đen, giường chrome mở, ống xếp, ống kính, kính ngắm, tay cầm + đèn flash đĩa bạc có bóng đèn. · 2332 tam giác (gồm bề mặt preview), build 206 ms",
+  "issues": [
+   "chi tiết ray/núm còn giản lược"
+  ]
+ },
+ {
+  "id": "DC073",
+  "name": "Bút lông ngỗng & lọ mực",
+  "desc": "Bút lông ngỗng cắm trong lọ mực thủy tinh, kèm giấy thấm.",
+  "path": "cine3d/kinhdi/dc.js#DC073",
+  "preview": "cine3d/kinhdi/previews/DC073.jpg",
+  "source": "procedural three.js (kinhdi/dc.js + kinhdi/lib/propkit.js), chữ/ký hiệu tự sáng tác bằng canvas",
+  "license": "MIT (mã của dự án)",
+  "origin": "new",
+  "reuse_of": null,
+  "videos": [
+   "KA29",
+   "KA30"
+  ],
+  "shared": true,
+  "status": "built",
+  "self_check": "đã xem preview: Bút lông ngỗng (lông texture alpha, ống bút) cắm lọ mực thủy tinh có mực đen, trên tờ giấy thấm in ngược vết chữ. · 1670 tam giác (gồm bề mặt preview), build 170 ms",
+  "issues": [
+   "lọ thủy tinh hơi đục"
+  ]
+ },
+ {
+  "id": "DC074",
+  "name": "Truyện trinh thám & bản thảo",
+  "desc": "Tạp chí văn học năm 1842 và chồng bản thảo viết tay.",
+  "path": "cine3d/kinhdi/dc.js#DC074",
+  "preview": "cine3d/kinhdi/previews/DC074.jpg",
+  "source": "procedural three.js (kinhdi/dc.js + kinhdi/lib/propkit.js), chữ/ký hiệu tự sáng tác bằng canvas",
+  "license": "MIT (mã của dự án)",
+  "origin": "new",
+  "reuse_of": null,
+  "videos": [
+   "KA30"
+  ],
+  "shared": false,
+  "status": "built",
+  "self_check": "đã xem preview: Tạp chí văn học 1842 hư cấu \"THE LANTERN REVIEW\" Tập IV Số 3 MDCCCXLII bìa giấy ố + xấp 5 trang bản thảo viết tay mực nâu \"Chương I\". · 1496 tam giác (gồm bề mặt preview), build 192 ms",
+  "issues": [
+   "chữ bản thảo là nét nguệch ngoạc, không đọc được (cố ý)"
+  ]
+ },
+ {
+  "id": "DC075",
+  "name": "Đèn đường khí đốt",
+  "desc": "Cột đèn gang có lồng kính, ánh lửa vàng nhạt trong sương.",
+  "path": "cine3d/kinhdi/dc.js#DC075",
+  "preview": "cine3d/kinhdi/previews/DC075.jpg",
+  "source": "procedural three.js (kinhdi/dc.js + kinhdi/lib/propkit.js), chữ/ký hiệu tự sáng tác bằng canvas",
+  "license": "MIT (mã của dự án)",
+  "origin": "new",
+  "reuse_of": null,
+  "videos": [
+   "KA15",
+   "KA17",
+   "KA30"
+  ],
+  "shared": true,
+  "status": "built",
+  "self_check": "đã xem preview: Cột đèn gas gang (đế tiện, vòng gờ, xà ngang) với lồng đèn kính 4 mặt, ngọn lửa vàng + đèn điểm nhấp nháy, trong sương mù trên đá cuội. · 2642 tam giác (gồm bề mặt preview), build 75 ms",
+  "issues": [
+   "cột cao nên vật nhỏ trong khung dọc 16:9"
   ]
  }
 ]

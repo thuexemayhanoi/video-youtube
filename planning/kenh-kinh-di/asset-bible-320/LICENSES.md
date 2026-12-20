@@ -17,7 +17,7 @@ Mọi tài sản đều dựng procedural bằng mã của dự án, tự sáng 
 
 | Giấy phép | Nguồn | Số lượng | ID |
 |---|---|---|---|
-| MIT (mã của dự án) | procedural three.js (kinhdi/dc.js + kinhdi/lib/propkit.js), chữ/ký hiệu tự sáng tác bằng canvas | 60 | DC001, DC002, DC003, DC004, DC005, DC006, DC007, DC008, DC009, DC010, DC011, DC012 … |
+| MIT (mã của dự án) | procedural three.js (kinhdi/dc.js + kinhdi/lib/propkit.js), chữ/ký hiệu tự sáng tác bằng canvas | 75 | DC001, DC002, DC003, DC004, DC005, DC006, DC007, DC008, DC009, DC010, DC011, DC012 … |
 | MIT (mã dự án) | procedural three.js (cine3d/kinhdi/lib/setkit.js; skyDome từ cine3d/engine/sets.js) | 41 | BC002, BC003, BC004, BC005, BC006, BC007, BC008, BC009, BC010, BC011, BC012, BC013 … |
 | MIT (mã của dự án) | procedural three.js (kinhdi/lib/human.js, kinhdi/tp.js OUTFIT) | 40 | NV001, NV002, NV003, NV004, NV005, NV006, NV007, NV008, NV009, NV010, NV011, NV012 … |
 | MIT (mã của dự án) | procedural three.js (kinhdi/lib/human.js) | 30 | TP001, TP002, TP003, TP004, TP005, TP006, TP007, TP008, TP009, TP010, TP011, TP012 … |

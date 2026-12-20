@@ -177,18 +177,18 @@ A.HC009 = { name: 'Mở phong bì đọc thư', build(K) {
   const env = prop(K, 'envelope'); holdProp(C(a), 'L', env, [0, -.02, .06], [Math.PI / 2, 0, 0]);
   const letter = prop(K, 'paper'); letter.scale.set(.7, 1, .5); holdProp(C(a), 'R', letter, [0, -.02, .06], [Math.PI / 2, 0, 0]);
   const strip = box(K, .16, .004, .012, 'paper', '#d9c9a5', [0, .0, .055]); env.add(strip);
-  const base = addPose(HH(a).base, { shoulderL: [-.9, 0, -.25], elbowL: [-1.1, 0, 0], shoulderR: [-.9, 0, .25], elbowR: [-1.1, 0, 0], neck: [.25, 0, 0], head: [.15, 0, 0] });
-  const tear = addPose(base, { shoulderR: [-.15, 0, .15], elbowR: [-.2, 0, 0], wristR: [0, 0, .5] });
-  const read = addPose(base, { shoulderR: [-.35, 0, -.15], elbowR: [-.35, 0, 0], shoulderL: [.6, 0, .15], elbowL: [.7, 0, 0], neck: [.05, 0, 0], head: [.1, 0, 0] });
-  return clip({ object: root, env: 'studio', view: { pos: [.8, 1.55, 1.5], aim: [0, 1.3, .2], fov: 36 } }, 6, (u, t) => {
+  const R0 = HH(a).base, base = addPose(R0, { shoulderL: [-.6, 0, -.1], elbowL: [-1.0, 0, 0], wristL: [.5, 0, 0], shoulderR: [-.6, 0, .1], elbowR: [-1.0, 0, 0], wristR: [.5, 0, 0], neck: [.32, 0, 0], head: [.22, 0, 0] });
+  const tear = addPose(base, { shoulderR: [.1, 0, .2], elbowR: [.35, 0, 0] });
+  const read = addPose(R0, { shoulderL: [-.05, 0, -.05], elbowL: [-.35, 0, 0], shoulderR: [-.7, 0, .28], elbowR: [-1.1, 0, 0], wristR: [.35, 0, 0], neck: [.3, 0, 0], head: [.2, 0, 0] });
+  return clip({ object: root, env: 'studio', view: { pos: [1.0, 1.5, 1.9], aim: [0, 1.28, 0], fov: 36 } }, 6, (u, t) => {
     pose(C(a), idlePose(C(a), t, keyPose([[0, base], [.8, base], [1.3, tear], [1.8, base], [2.4, read], [5.2, read], [6, base]], u))); blink(C(a), t, u > 3 && u < 5.5 ? 'focused' : 'neutral');
     strip.visible = u < 1.2 || u > 5.8; letter.visible = u > 1.9 && u < 5.6; }); } };
 
 A.HC010 = { name: 'Chơi nhạc jazz', build(K) {
-  const root = stage(K, { wallC: '#1b1418', floorC: '#3a2a22' }), a = actor(K, 'NV013', { hold: { R: ['trumpet', [0, -.03, .06], [0, 0, 0]] }, poseAdd: {} }); root.add(a);
-  const spot = new THREE.SpotLight('#ffcc88', 30, 9, .35, .5, 1.4); spot.position.set(1.2, 3.6, 2); spot.target = a; spot.castShadow = true; root.add(spot);
-  const base = addPose(straight(HH(a).base), { shoulderR: [-1.35, 0, .55], elbowR: [-1.7, 0, 0], wristR: [-.2, 0, -.2], shoulderL: [-1.2, 0, -.35], elbowL: [-1.6, 0, 0], head: [-.12, 0, 0], neck: [-.05, 0, 0] });
-  return clip({ object: root, env: 'night', view: { pos: [1.1, 1.45, 2.4], aim: [0, 1.25, 0], fov: 34 } }, 2, (u, t) => {
+  const root = stage(K, { wallC: '#1b1418', floorC: '#3a2a22' }), a = actor(K, 'NV013', { hold: null, poseAdd: {} }); root.add(a); { const tr = prop(K, 'trumpet'); tr.position.set(.0, -.035, .2); tr.rotation.set(.18, 0, 0); HH(a).J.skull.add(tr); }
+  const spot = new THREE.SpotLight('#ffcc88', 12, 9, .35, .5, 1.4); spot.position.set(1.2, 3.6, 2); spot.target = a; spot.castShadow = true; root.add(spot);
+  const base = addPose(straight(HH(a).base), { shoulderR: [-.95, 0, .42], elbowR: [-1.55, 0, 0], wristR: [.2, 0, 0], shoulderL: [-.9, 0, -.42], elbowL: [-1.5, 0, 0], wristL: [.2, 0, 0], head: [-.12, 0, 0], neck: [-.05, 0, 0] });
+  return clip({ object: root, env: 'night', view: { pos: [1.9, 1.45, 1.7], aim: [0, 1.2, 0], fov: 34 } }, 2, (u, t) => {
     const b = Math.sin(u * TAU), b2 = Math.sin(u / 2 * TAU);
     pose(C(a), addPose(base, { spine: [b * .03 - .05, b2 * .08, 0], chest: [-b * .04, 0, b2 * .04], kneeL: [Math.max(0, b) * .12, 0, 0], ankleR: [-Math.max(0, Math.sin(u * TAU * 2)) * .25, 0, 0], hips: [0, b2 * .06, 0] })); blink(C(a), t, 'calm'); }); } };
 
@@ -225,7 +225,7 @@ A.HC013 = { name: 'Leo cầu thang xoắn', build(K) {
   for (let i = -8; i < N; i++) { const p = new THREE.Group(); p.add(box(K, R, .07, .38, 'stone', '#77726a', [R / 2 + .18, i * dH, 0])); p.rotation.y = -i * dA; stair.add(p); }
   stair.add(new THREE.Mesh(new THREE.CylinderGeometry(R + .35, R + .35, 9, 32, 1, true), mat(K, 'stone', '#4d4944', { side: THREE.BackSide })));
   const a = actor(K, 'NV019', { hold: { R: ['lantern', [0, -.02, 0], [0, 0, 0], { intensity: 2.2 }] } }, 1); a.position.set(.75, 0, 0); a.rotation.y = -Math.PI / 2 + .15; root.add(a);
-  return clip({ object: root, env: 'night', view: { pos: [-.15, 1.5, 1.45], aim: [.7, 1.1, -.2], fov: 50 } }, 2.4, (u, t) => {
+  return clip({ object: root, env: 'night', view: { pos: [-.55, 1.25, 1.75], aim: [.7, .95, -.1], fov: 52 } }, 2.4, (u, t) => {
     const ph = u / 2.4, c = Math.cos(ph * TAU); stair.rotation.y = ph * 2 * dA; stair.position.y = -ph * 2 * dH;
     let P = walkPose(C(a), ph, { stride: .65, lean: .12 }); P.kneeL[0] += Math.max(0, c) * .5; P.kneeR[0] += Math.max(0, -c) * .5; P.hipL[0] -= Math.max(0, c) * .3; P.hipR[0] -= Math.max(0, -c) * .3;
     pose(C(a), addPose(P, { shoulderR: [-.7 - P.shoulderR[0], 0, .1], elbowR: [-.9 - P.elbowR[0], 0, 0] })); blink(C(a), t, 'focused'); }); } };
@@ -236,7 +236,7 @@ A.HC014 = { name: 'Lấy hàng trên kệ', build(K) {
   shelf.add(box(K, .45, 1.8, .03, 'wood', '#bdb6a8', [0, .9, -1.1]), box(K, .45, 1.8, .03, 'wood', '#bdb6a8', [0, .9, 1.1]));
   const cols = ['#c0392b', '#d4ac0d', '#2e86c1', '#28b463', '#e67e22', '#d5d8dc'];
   for (let r = 0; r < 4; r++) for (let i = 0; i < 9; i++) if (!(r === 2 && i === 5)) shelf.add(box(K, .14, .16, .16, 'plastic', cols[(r * 3 + i) % 6], [.02, .4 + r * .45, -.95 + i * .23]));
-  const cart = new THREE.Group(); cart.position.set(.15, 0, .65); root.add(cart);
+  const cart = new THREE.Group(); cart.position.set(.25, 0, 1.0); root.add(cart);
   const bk = new THREE.Mesh(new THREE.BoxGeometry(.5, .35, .7, 4, 3, 5), new THREE.MeshStandardMaterial({ color: '#9aa0a6', metalness: .8, roughness: .35, wireframe: true })); bk.position.y = .75; cart.add(bk);
   for (const sx of [-.2, .2]) for (const sz of [-.3, .3]) cart.add(cyl(K, .04, .04, .03, 'plastic', '#222', [sx, .04, sz], [0, 0, Math.PI / 2], 10), cyl(K, .01, .01, .55, 'metal', '#9aa0a6', [sx, .32, sz], null, 6));
   const item = box(K, .14, .16, .16, 'plastic', '#2e86c1'), inHand = item.clone(); holdProp(C(a), 'R', inHand, [0, -.06, .04]);

@@ -1,6 +1,6 @@
 # QA REPORT · Asset Bible 320
 
-Cập nhật: 2026-12-20 16:22 UTC. Sinh tự động bởi `tools/build_bible.py` từ `qa_results.json` (chấm bởi `tools/qa_score.py`).
+Cập nhật: 2026-12-20 16:24 UTC. Sinh tự động bởi `tools/build_bible.py` từ `qa_results.json` (chấm bởi `tools/qa_score.py`).
 
 Thang điểm: <5 FAIL (bắt buộc sửa) · 5–5,9 PASS BASIC · 6–6,9 PASS STANDARD · 7–7,9 PASS PRODUCTION · 8–10 PASS PREMIUM.
 
@@ -13,14 +13,14 @@ Bằng chứng: tài sản hình được render preview thật (`cine3d/kinhdi/
 | NV Nhân vật 3D | 40 | 40 | 38 | 5.52 | 40 | 0 | 0 | FAIL: 2, PASS BASIC: 37, PASS STANDARD: 1 |
 | BC Bối cảnh 3D | 45 | 45 | 45 | 6.23 | 44 | 0 | 1 | PASS BASIC: 8, PASS PRODUCTION: 1, PASS STANDARD: 36 |
 | TP Trang phục | 30 | 30 | 28 | 5.45 | 30 | 0 | 0 | FAIL: 2, PASS BASIC: 27, PASS STANDARD: 1 |
-| DC Đạo cụ, đồ vật | 75 | 60 | 59 | 6.14 | 60 | 0 | 0 | FAIL: 1, PASS BASIC: 16, PASS PRODUCTION: 1, PASS STANDARD: 42, —: 15 |
+| DC Đạo cụ, đồ vật | 75 | 75 | 74 | 6.15 | 75 | 0 | 0 | FAIL: 1, PASS BASIC: 17, PASS PRODUCTION: 1, PASS STANDARD: 56 |
 | PT Phương tiện | 15 | 15 | 15 | 5.92 | 15 | 0 | 0 | PASS BASIC: 7, PASS STANDARD: 8 |
 | HC Hoạt cảnh nhân vật | 30 | 0 | 0 | — | 0 | 0 | 0 | —: 30 |
 | FX Hiệu ứng hình ảnh | 25 | 25 | 25 | 6.05 | 21 | 0 | 4 | PASS BASIC: 9, PASS STANDARD: 16 |
 | AT Hiệu ứng âm thanh | 35 | 35 | 35 | 6.77 | 14 | 0 | 21 | PASS PRODUCTION: 9, PASS STANDARD: 26 |
 | NH Nhạc nền | 10 | 10 | 10 | 6.92 | 9 | 0 | 1 | PASS PRODUCTION: 5, PASS STANDARD: 5 |
 | DH Đồ họa, bản đồ, hồ sơ | 15 | 15 | 15 | 6.64 | 15 | 0 | 0 | PASS BASIC: 1, PASS PRODUCTION: 6, PASS STANDARD: 8 |
-| **Tổng** | **320** | **275** | **270** | | 248 | 0 | 27 | |
+| **Tổng** | **320** | **290** | **285** | | 263 | 0 | 27 | |
 
 Video có danh sách tài sản: 30/30 · ID trùng: 0 · tài sản thiếu file: 0
 
@@ -30,22 +30,7 @@ Video có danh sách tài sản: 30/30 · ID trùng: 0 · tài sản thiếu fil
 - NV024 Thanh niên Mỹ 1978 — Cần sửa (FAIL) · 4.5: Không có áo parka rõ ràng: các nhân vật mặc áo len, áo cardigan hoặc áo khoác ngắn, không có mũ lông hay dáng parka dài; Quần jeans có nhưng giống nhau, chưa có chi tiết đặc trưng; Tư thế đứng cứng nh
 - TP018 Đồ thường ngày Nhật 1984 — Cần sửa (FAIL) · 4.5: Không thấy khẩu trang vải rõ ràng trên mặt người mẫu; Mũ lưỡi trai không rõ, chỉ giống mũ tròn/tóc đen nhỏ, không có lưỡi trai; Áo trông giống áo cổ đứng/áo len màu xanh xám, chưa rõ là áo khoác gió (
 - TP028 Đồ cắm trại Phần Lan 1960 — Cần sửa (FAIL) · 4.5: Áo len không có họa tiết Bắc Âu rõ ràng, chỉ là màu xanh nhạt trơn; Không thấy áo gió bên ngoài, thiếu lớp trang phục theo mô tả; Quần dạ chỉ là hai khối nâu xám phẳng, không thấy chất liệu len dạ; Ng
-- DC056 Gương phủ vải — Cần sửa (FAIL) · 4.5: Không nhận ra là gương: khung gỗ chạm gần như không thấy, chỉ có một vòng cung gỗ nâu nhỏ ở phía trên; Tấm vải trông như tờ giấy phẳng, cứng, không rủ mềm và không có nếp gấp tự nhiên; Khung gương khô
-- DC061 Túi vật chứng ADN — Chưa dựng: 
-- DC062 Biển giới nghiêm & then cửa — Chưa dựng: 
-- DC063 Lều cắm trại sụp — Chưa dựng: 
-- DC064 Túi nilon đồ đạc — Chưa dựng: 
-- DC065 Vé xe buýt & tem — Chưa dựng: 
-- DC066 Hộp thư ngoại ô — Chưa dựng: 
-- DC067 Giá nến đồng — Chưa dựng: 
-- DC068 Lò bếp gang 1890s — Chưa dựng: 
-- DC069 Bộ thiết bị phả hệ ADN — Chưa dựng: 
-- DC070 Gói bưu kiện gửi báo — Chưa dựng: 
-- DC071 Huy hiệu cảnh sát 1930s–40s — Chưa dựng: 
-- DC072 Máy ảnh báo chí có flash — Chưa dựng: 
-- DC073 Bút lông ngỗng & lọ mực — Chưa dựng: 
-- DC074 Truyện trinh thám & bản thảo — Chưa dựng: 
-- DC075 Đèn đường khí đốt — Chưa dựng: 
+- DC065 Vé xe buýt & tem — Cần sửa (FAIL) · 4.6: Vé ghi tiếng Việt (VÉ MỘT CHIỀU, TUYẾN, TỪ, ĐẾN) và tem ghi BƯU CHÍNH, không phải Ireland; sai quốc gia rõ ràng; Giá EUR 2.20 và tem 1€ ở năm 2009 là hợp lý với Ireland, nhưng văn bản và địa danh lại 
 - HC001 Ngồi đọc hồ sơ — Chưa dựng: 
 - HC002 Ghim manh mối lên bảng — Chưa dựng: 
 - HC003 Đi bộ trong tuyết ngược gió — Chưa dựng: 
@@ -167,6 +152,7 @@ Video có danh sách tài sản: 30/30 · ID trùng: 0 · tài sản thiếu fil
 - DC051 Lọ thuốc trắng không nhãn (5.6): Nhãn không hoàn toàn trống: có sọc đỏ và các vạch xám giả chữ, lệch so với yêu cầu 'nhãn trống'; Hai lọ chồng chéo, lọ nằm ngang che lọ đứng, bố cục hơi rối và có vẻ xuyên/chạm mesh; Ánh sáng phẳng, c
 - DC058 Lá thư 'From Hell' (5.4): Có thêm một mảnh giấy nhỏ thứ hai, vi phạm yêu cầu 'chỉ có giấy, không kèm vật gì khác'; Tờ giấy phẳng, không nhàu như mô tả, thiếu nếp gấp và vết nhăn; Nét chữ là các đường lượn sóng lặp lại, giống m
 - DC059 Còi & đèn bullseye (5.6): Còi cảnh sát bằng đồng trông giống tay cầm/khóa nhỏ, không nhận ra rõ là còi (thiếu thân còi tròn, lỗ thổi, dây xích); Đèn bullseye chỉ có một thấu kính phẳng phát sáng như bóng đèn, thiếu độ lồi và k
+- DC063 Lều cắm trại sụp (5.3): Trông giống tấm vải phủ đồi hơn là một chiếc lều; thiếu cấu trúc lều như cửa, đường may, dây chằng; Hai cọc/sào đen mảnh và cong, không rõ chức năng, trông như vạch đen trên vải; Cọc bung chỉ là các q
 - PT004 Tàu tiếp tế hơi nước 1900 (5.6): Thân tàu trông như tấm phẳng nổi trên mặt nước, đáy lơ lửng, không có đường nước và bọt sóng; Thượng tầng và boong khá thô, ít chi tiết như lan can, xuồng cứu sinh, tời hàng; Cột buồm và dây chằng quá
 - PT006 Xe sedan Mỹ 1970s (5.8): Hình khối rất low-poly, thân xe phẳng và thiếu chi tiết; Mui vinyl không rõ, chỉ thấy kính và mui tối mờ, chưa thể hiện chất liệu vinyl; Màu xanh nhạt hơi nhạt và bệt, thiếu phản xạ và chiều sâu chất 
 - PT009 Xe buýt châu Âu (5.4): Chỉ có một kiểu xe hiện đại low-floor, không phân biệt được biến thể Na Uy 1970 và Ireland 2009; Thiết kế kiểu thập niên 2000 nên không đúng thời kỳ cho biến thể 1970; Hình khối thô, cửa là mảng đen p
@@ -190,7 +176,7 @@ Video có danh sách tài sản: 30/30 · ID trùng: 0 · tài sản thiếu fil
 | Video | Vụ án | Tài sản | Đạt QA | Dùng chung | Đặc thù |
 |---|---|---|---|---|---|
 | KA01 | Thảm kịch đèo Dyatlov | 49 | 43 | 35 | 14 |
-| KA02 | Người đàn ông Somerton (Tamám Shud) | 54 | 45 | 47 | 7 |
+| KA02 | Người đàn ông Somerton (Tamám Shud) | 54 | 47 | 47 | 7 |
 | KA03 | Người phụ nữ Isdal | 40 | 36 | 35 | 5 |
 | KA04 | Thảm án Hinterkaifeck | 52 | 47 | 46 | 6 |
 | KA05 | Kẻ sát nhân Zodiac | 51 | 45 | 49 | 2 |
@@ -201,21 +187,21 @@ Video có danh sách tài sản: 30/30 · ID trùng: 0 · tài sản thiếu fil
 | KA10 | Quái nhân 21 khuôn mặt (Glico-Morinaga) | 50 | 44 | 44 | 6 |
 | KA11 | D.B. Cooper | 47 | 43 | 32 | 15 |
 | KA12 | Năm người hạt Yuba | 50 | 44 | 45 | 5 |
-| KA13 | Ai đã đặt Bella vào cây du? | 46 | 39 | 39 | 7 |
+| KA13 | Ai đã đặt Bella vào cây du? | 46 | 40 | 39 | 7 |
 | KA14 | Thuốc Tylenol tẩm độc Chicago | 46 | 40 | 39 | 7 |
-| KA15 | Sự biến mất của Louis Le Prince | 43 | 39 | 37 | 6 |
-| KA16 | Án rìu Villisca | 48 | 42 | 47 | 1 |
-| KA17 | Jack the Ripper | 49 | 44 | 44 | 5 |
-| KA18 | Thảm án Setagaya | 40 | 34 | 37 | 3 |
-| KA19 | Bóng ma Texarkana | 57 | 47 | 56 | 1 |
-| KA20 | Thảm án hồ Bodom | 45 | 36 | 40 | 5 |
-| KA21 | Peter Bergmann | 42 | 34 | 36 | 6 |
-| KA22 | Người canh chừng (The Watcher) | 40 | 33 | 38 | 2 |
-| KA23 | Ngôi nhà Amityville | 46 | 40 | 45 | 1 |
-| KA24 | Vụ Lizzie Borden | 45 | 40 | 44 | 1 |
-| KA25 | Người phụ nữ ở đồi cát (Lady of the Dunes) | 40 | 33 | 39 | 1 |
-| KA26 | Thược Dược Đen (Black Dahlia) | 49 | 40 | 48 | 1 |
-| KA27 | Đồ tể Cleveland | 40 | 33 | 39 | 1 |
-| KA28 | Quái vật Florence | 43 | 37 | 39 | 4 |
-| KA29 | Kẻ giết người hầu ở Austin | 38 | 34 | 38 | 0 |
-| KA30 | Cái chết của Mary Rogers | 46 | 38 | 43 | 3 |
+| KA15 | Sự biến mất của Louis Le Prince | 43 | 40 | 37 | 6 |
+| KA16 | Án rìu Villisca | 48 | 43 | 47 | 1 |
+| KA17 | Jack the Ripper | 49 | 45 | 44 | 5 |
+| KA18 | Thảm án Setagaya | 40 | 35 | 37 | 3 |
+| KA19 | Bóng ma Texarkana | 57 | 50 | 56 | 1 |
+| KA20 | Thảm án hồ Bodom | 45 | 38 | 40 | 5 |
+| KA21 | Peter Bergmann | 42 | 35 | 36 | 6 |
+| KA22 | Người canh chừng (The Watcher) | 40 | 34 | 38 | 2 |
+| KA23 | Ngôi nhà Amityville | 46 | 41 | 45 | 1 |
+| KA24 | Vụ Lizzie Borden | 45 | 42 | 44 | 1 |
+| KA25 | Người phụ nữ ở đồi cát (Lady of the Dunes) | 40 | 35 | 39 | 1 |
+| KA26 | Thược Dược Đen (Black Dahlia) | 49 | 43 | 48 | 1 |
+| KA27 | Đồ tể Cleveland | 40 | 35 | 39 | 1 |
+| KA28 | Quái vật Florence | 43 | 38 | 39 | 4 |
+| KA29 | Kẻ giết người hầu ở Austin | 38 | 35 | 38 | 0 |
+| KA30 | Cái chết của Mary Rogers | 46 | 42 | 43 | 3 |
