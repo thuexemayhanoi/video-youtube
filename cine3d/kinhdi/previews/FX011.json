@@ -1,0 +1,21 @@
+{
+ "id": "FX011",
+ "name": "Biển neon chớp tắt phản chiếu trên mặt đường ướt",
+ "buildMs": 89,
+ "tris": 118,
+ "meshes": 12,
+ "size": [
+  14,
+  8,
+  10.06
+ ],
+ "times": [
+  0,
+  0.25,
+  0.5,
+  1.25
+ ],
+ "ok": true,
+ "renderMs": 2064,
+ "errors": []
+}

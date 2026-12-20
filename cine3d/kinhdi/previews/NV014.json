@@ -1,0 +1,19 @@
+{
+ "id": "NV014",
+ "name": "Cư dân nữ New Orleans 1919",
+ "buildMs": 81,
+ "tris": 11904,
+ "meshes": 68,
+ "size": [
+  16,
+  6.01,
+  16
+ ],
+ "times": [
+  0,
+  1
+ ],
+ "ok": true,
+ "renderMs": 1917,
+ "errors": []
+}

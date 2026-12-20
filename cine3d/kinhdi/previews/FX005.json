@@ -1,0 +1,21 @@
+{
+ "id": "FX005",
+ "name": "Dấu chân lún tuyết hiện dần rồi bị tuyết phủ",
+ "buildMs": 83,
+ "tris": 1500,
+ "meshes": 99,
+ "size": [
+  200,
+  6,
+  200
+ ],
+ "times": [
+  0.6,
+  2,
+  4.6,
+  9
+ ],
+ "ok": true,
+ "renderMs": 1649,
+ "errors": []
+}

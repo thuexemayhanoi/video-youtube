@@ -1,18 +1,18 @@
 {
  "id": "NV099",
  "name": "debug mặt",
- "buildMs": 102,
- "tris": 14808,
- "meshes": 89,
+ "buildMs": 109,
+ "tris": 13378,
+ "meshes": 78,
  "size": [
-  12.47,
+  16,
   6.01,
-  12
+  16
  ],
  "times": [
   0
  ],
  "ok": true,
- "renderMs": 1723,
+ "renderMs": 1763,
  "errors": []
 }

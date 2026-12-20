@@ -1,11 +1,17 @@
 {
  "AT001": {
-  "score": 8.0,
-  "band": "PASS PREMIUM",
-  "issues": [],
+  "score": 6.8,
+  "band": "PASS STANDARD",
+  "issues": [
+   "Lớp hú cộng hưởng trượt 230–520 Hz chỉ thấy mờ quanh 4–7 s (vệt nhỏ ~450–500 Hz), không rõ ràng và không lặp lại theo các cơn gió khác trong 20 s",
+   "Cơn giật khá nông: biên độ dạng sóng gần như đều, LRA 6.5 nhưng đường bao L/R ít thay đổi",
+   "Năng lượng dải trầm 50–100 Hz rất dày, thấp hơn dải 90 Hz của mô tả, có thể gây đục",
+   "Tương quan L/R ~0 cho thấy hai kênh độc lập hoàn toàn, có thể thiếu cảm giác gắn kết không gian",
+   "Lớp xa vang thung lũng khó nhận ra trong phổ"
+  ],
   "evidence": {
    "checked_by": "planning/kenh-kinh-di/asset-bible-320/tools/qa_score.py",
-   "method": "đo file âm thanh (soundfile + ffmpeg ebur128)",
+   "method": "đo file âm thanh (soundfile + ffmpeg ebur128) + Claude vision đọc dạng sóng/phổ; chưa có người nghe thử",
    "file": "cine3d/kinhdi/audio/out/AT001.ogg",
    "sha1": "304045eec1eec05b",
    "metrics": {
@@ -21,16 +27,41 @@
     "loop_seam_db": 0.06,
     "centroid_hz": 1112,
     "bandwidth_hz": 1857
+   },
+   "tech_score": 5.7,
+   "spectrum_review": {
+    "model": "claude-sonnet-5-5",
+    "score": 6.8,
+    "matches_desc": true,
+    "issues": [
+     "Lớp hú cộng hưởng trượt 230–520 Hz chỉ thấy mờ quanh 4–7 s (vệt nhỏ ~450–500 Hz), không rõ ràng và không lặp lại theo các cơn gió khác trong 20 s",
+     "Cơn giật khá nông: biên độ dạng sóng gần như đều, LRA 6.5 nhưng đường bao L/R ít thay đổi",
+     "Năng lượng dải trầm 50–100 Hz rất dày, thấp hơn dải 90 Hz của mô tả, có thể gây đục",
+     "Tương quan L/R ~0 cho thấy hai kênh độc lập hoàn toàn, có thể thiếu cảm giác gắn kết không gian",
+     "Lớp xa vang thung lũng khó nhận ra trong phổ"
+    ],
+    "strengths": [
+     "Dải năng lượng chính tập trung dưới 1 kHz và giảm mượt lên cao, đúng đặc tính gió brown/pink band-pass",
+     "Có cơn giật chậm rõ ở khoảng 3–9 s với phổ mở rộng lên 10 kHz rồi thu hẹp lại",
+     "Vòng lặp liền mạch tốt: lệch đầu/cuối 0.06 dB, không im lặng, không clipping",
+     "Độ rộng stereo tốt nhờ lệch pha L/R, mức âm lượng hợp lý -18.1 LUFS, true peak -4.9 dBTP"
+    ]
    }
   }
  },
  "AT002": {
-  "score": 8.0,
-  "band": "PASS PREMIUM",
-  "issues": [],
+  "score": 6.8,
+  "band": "PASS STANDARD",
+  "issues": [
+   "Điều biến gió cao khá nông: biên độ dạng sóng gần như đều, chỉ có một cơn rõ quanh 4–6 s nên chưa thật 'điều biến mạnh'",
+   "Tiếng rít hẹp 900–1800 Hz chỉ hiện dưới dạng vài vòng cung mảnh, thưa và yếu, dễ bị gió nền che",
+   "Lớp hạt tuyết quất cao tần chưa rõ thành xung dày theo cơn; vùng trên 5 kHz tối và mỏng ở 5–7 s, ngược với kỳ vọng cơn gió mạnh thì hạt dày",
+   "Tương quan L/R rất thấp (0.035) nghe có thể quá rộng/không tự nhiên, khó giữ tương thích mono",
+   "Nền trầm dưới 200 Hz khá mạnh và đều, dạng sọc dọc, có thể nặng và kém 'xa'"
+  ],
   "evidence": {
    "checked_by": "planning/kenh-kinh-di/asset-bible-320/tools/qa_score.py",
-   "method": "đo file âm thanh (soundfile + ffmpeg ebur128)",
+   "method": "đo file âm thanh (soundfile + ffmpeg ebur128) + Claude vision đọc dạng sóng/phổ; chưa có người nghe thử",
    "file": "cine3d/kinhdi/audio/out/AT002.ogg",
    "sha1": "89e4bd8f78b85cfb",
    "metrics": {
@@ -46,16 +77,40 @@
     "loop_seam_db": 0.5,
     "centroid_hz": 4269,
     "bandwidth_hz": 4643
+   },
+   "tech_score": 5.7,
+   "spectrum_review": {
+    "model": "claude-sonnet-5-5",
+    "score": 6.8,
+    "matches_desc": true,
+    "issues": [
+     "Điều biến gió cao khá nông: biên độ dạng sóng gần như đều, chỉ có một cơn rõ quanh 4–6 s nên chưa thật 'điều biến mạnh'",
+     "Tiếng rít hẹp 900–1800 Hz chỉ hiện dưới dạng vài vòng cung mảnh, thưa và yếu, dễ bị gió nền che",
+     "Lớp hạt tuyết quất cao tần chưa rõ thành xung dày theo cơn; vùng trên 5 kHz tối và mỏng ở 5–7 s, ngược với kỳ vọng cơn gió mạnh thì hạt dày",
+     "Tương quan L/R rất thấp (0.035) nghe có thể quá rộng/không tự nhiên, khó giữ tương thích mono",
+     "Nền trầm dưới 200 Hz khá mạnh và đều, dạng sọc dọc, có thể nặng và kém 'xa'"
+    ],
+    "strengths": [
+     "Phổ rộng, năng lượng giảm dần theo tần số hợp lý cho gió bão, có nhiều lớp từ trầm đến cao",
+     "Có tiếng rít dạng vòng cung trôi tần (khoảng 1–1.8 kHz) đúng dải yêu cầu, tạo chuyển động",
+     "Có biến thiên theo thời gian với cơn mạnh quanh 4–6 s và các đợt nhỏ về sau",
+     "Vòng lặp tốt (chênh đầu/cuối 0.5 dB), không clip, không im lặng, mức âm lượng và true peak ổn"
+    ]
    }
   }
  },
  "AT003": {
-  "score": 8.0,
-  "band": "PASS PREMIUM",
-  "issues": [],
+  "score": 6.8,
+  "band": "PASS STANDARD",
+  "issues": [
+   "Phổ trải rất rộng lên tới ~18-20 kHz, vượt dải lọc 600–6000 Hz của mô tả; centroid 4430 Hz hơi sáng cho tuyết nén",
+   "Biên độ và hình dạng các bước khá đều, ít biến thiên giữa các bước nên hơi máy móc",
+   "Sự xen kẽ trái/phải chỉ thể hiện nhẹ (tương quan L/R 0.628), khó xác nhận rõ ràng từ dạng sóng",
+   "Nền gió xa không thấy rõ; phần thịch trầm dưới 100 Hz hơi liên tục, chưa gắn rõ theo từng bước"
+  ],
   "evidence": {
    "checked_by": "planning/kenh-kinh-di/asset-bible-320/tools/qa_score.py",
-   "method": "đo file âm thanh (soundfile + ffmpeg ebur128)",
+   "method": "đo file âm thanh (soundfile + ffmpeg ebur128) + Claude vision đọc dạng sóng/phổ; chưa có người nghe thử",
    "file": "cine3d/kinhdi/audio/out/AT003.ogg",
    "sha1": "56e0447268888c64",
    "metrics": {
@@ -71,16 +126,41 @@
     "loop_seam_db": 0.07,
     "centroid_hz": 4430,
     "bandwidth_hz": 3579
+   },
+   "tech_score": 5.7,
+   "spectrum_review": {
+    "model": "claude-sonnet-5-5",
+    "score": 7.0,
+    "matches_desc": true,
+    "issues": [
+     "Phổ trải rất rộng lên tới ~18-20 kHz, vượt dải lọc 600–6000 Hz của mô tả; centroid 4430 Hz hơi sáng cho tuyết nén",
+     "Biên độ và hình dạng các bước khá đều, ít biến thiên giữa các bước nên hơi máy móc",
+     "Sự xen kẽ trái/phải chỉ thể hiện nhẹ (tương quan L/R 0.628), khó xác nhận rõ ràng từ dạng sóng",
+     "Nền gió xa không thấy rõ; phần thịch trầm dưới 100 Hz hơi liên tục, chưa gắn rõ theo từng bước"
+    ],
+    "strengths": [
+     "Đủ 20 bước đều đặn theo nhịp 0,6 s, đúng cấu trúc xung lặp",
+     "Mỗi bước có phần attack nhanh rồi tắt dần ~0,25 s, giống chùm hạt lạo xạo",
+     "Có năng lượng trầm 40–100 Hz đồng bộ theo bước, tương ứng tiếng thịch",
+     "Vòng lặp mượt (seam 0.07 dB), không clip, không có khoảng lặng, LUFS và true peak hợp lý",
+     "Dạng sóng L/R có chênh lệch nhịp và biên độ nhẹ tạo cảm giác không gian"
+    ]
    }
   }
  },
  "AT004": {
-  "score": 8.0,
-  "band": "PASS PREMIUM",
-  "issues": [],
+  "score": 6.6,
+  "band": "PASS STANDARD",
+  "issues": [
+   "Có 8 sự kiện bước chân với khoảng cách khá đều, hơi máy móc và thiếu biến thiên nhịp",
+   "Tiếng cót két kéo dài do ma sát (chuỗi xung stick-slip) không thấy rõ; chủ yếu là các đợt noise/formant sau mỗi cú gõ",
+   "Năng lượng lên đến 5–8 kHz với các dải formant hình vòm lặp lại giống nhau giữa các sự kiện, nghe có thể giống tổng hợp",
+   "Tương quan L/R thấp (0.4) và hai kênh có khác biệt về biên độ, có thể gây cảm giác không gian không tự nhiên cho phòng nhỏ",
+   "Các sự kiện ở 5.2s, 13.1s yếu hơn và ngắn, tạo thiếu nhất quán về vai trò"
+  ],
   "evidence": {
    "checked_by": "planning/kenh-kinh-di/asset-bible-320/tools/qa_score.py",
-   "method": "đo file âm thanh (soundfile + ffmpeg ebur128)",
+   "method": "đo file âm thanh (soundfile + ffmpeg ebur128) + Claude vision đọc dạng sóng/phổ; chưa có người nghe thử",
    "file": "cine3d/kinhdi/audio/out/AT004.ogg",
    "sha1": "d1a67bca6c4f73c6",
    "metrics": {
@@ -96,16 +176,41 @@
     "loop_seam_db": 0.05,
     "centroid_hz": 1647,
     "bandwidth_hz": 3102
+   },
+   "tech_score": 5.7,
+   "spectrum_review": {
+    "model": "claude-sonnet-5-5",
+    "score": 6.4,
+    "matches_desc": true,
+    "issues": [
+     "Có 8 sự kiện bước chân với khoảng cách khá đều, hơi máy móc và thiếu biến thiên nhịp",
+     "Tiếng cót két kéo dài do ma sát (chuỗi xung stick-slip) không thấy rõ; chủ yếu là các đợt noise/formant sau mỗi cú gõ",
+     "Năng lượng lên đến 5–8 kHz với các dải formant hình vòm lặp lại giống nhau giữa các sự kiện, nghe có thể giống tổng hợp",
+     "Tương quan L/R thấp (0.4) và hai kênh có khác biệt về biên độ, có thể gây cảm giác không gian không tự nhiên cho phòng nhỏ",
+     "Các sự kiện ở 5.2s, 13.1s yếu hơn và ngắn, tạo thiếu nhất quán về vai trò"
+    ],
+    "strengths": [
+     "Mỗi bước có đột biến transient rõ cùng năng lượng mạnh ở 50–130 Hz, đúng với tiếng thịch",
+     "Có thân cộng hưởng ở 300–400 Hz, 700 Hz, 1.6 kHz giống ván gỗ cộng hưởng",
+     "Biến thiên biên độ và độ dài giữa các sự kiện tạo sự đa dạng hợp lý",
+     "Số đo kỹ thuật tốt: không clip, true peak -2.3 dBTP, vòng lặp liền mạch 0.05 dB"
+    ]
    }
   }
  },
  "AT005": {
-  "score": 8.0,
-  "band": "PASS PREMIUM",
-  "issues": [],
+  "score": 7.0,
+  "band": "PASS PRODUCTION",
+  "issues": [
+   "Phổ cao tần ở đầu và cuối đoạn (0–3 s, 10–12 s) gần như tối, nền sóng xa liên tục có thể hơi yếu ở dải trung-cao",
+   "Sóng thứ hai trông tương tự sóng thứ nhất nên biến thiên giữa hai con sóng hơi lặp",
+   "Tương quan L/R 0.456 và vòng lặp chênh đầu/cuối 1.65 dB, mối nối có thể nghe thấy nhẹ",
+   "Đoạn dâng của sóng khá đột ngột ở 3.2 s và 12.4 s (cạnh dọc rõ), có thể thiếu độ dâng mượt tự nhiên",
+   "Không nghe được nên chưa kiểm chứng quét trái–phải của bọt"
+  ],
   "evidence": {
    "checked_by": "planning/kenh-kinh-di/asset-bible-320/tools/qa_score.py",
-   "method": "đo file âm thanh (soundfile + ffmpeg ebur128)",
+   "method": "đo file âm thanh (soundfile + ffmpeg ebur128) + Claude vision đọc dạng sóng/phổ; chưa có người nghe thử",
    "file": "cine3d/kinhdi/audio/out/AT005.ogg",
    "sha1": "5babf79fd9ced35b",
    "metrics": {
@@ -121,16 +226,42 @@
     "loop_seam_db": 1.65,
     "centroid_hz": 6012,
     "bandwidth_hz": 4362
+   },
+   "tech_score": 5.7,
+   "spectrum_review": {
+    "model": "claude-sonnet-5-5",
+    "score": 7.2,
+    "matches_desc": true,
+    "issues": [
+     "Phổ cao tần ở đầu và cuối đoạn (0–3 s, 10–12 s) gần như tối, nền sóng xa liên tục có thể hơi yếu ở dải trung-cao",
+     "Sóng thứ hai trông tương tự sóng thứ nhất nên biến thiên giữa hai con sóng hơi lặp",
+     "Tương quan L/R 0.456 và vòng lặp chênh đầu/cuối 1.65 dB, mối nối có thể nghe thấy nhẹ",
+     "Đoạn dâng của sóng khá đột ngột ở 3.2 s và 12.4 s (cạnh dọc rõ), có thể thiếu độ dâng mượt tự nhiên",
+     "Không nghe được nên chưa kiểm chứng quét trái–phải của bọt"
+    ],
+    "strengths": [
+     "Hai con sóng rõ ràng ở khoảng 4 s và 13 s với đường bao dâng rồi rút dần đúng mô tả",
+     "Phổ băng rộng đến 20 kHz khi sóng đổ vỡ, sau đó hạt cao tần giảm dần như bọt sủi rút",
+     "Nền trầm 30–200 Hz dày và liên tục tạo cảm giác sóng xa",
+     "Dạng sóng L/R khác nhau về đường bao cho thấy có panning/quét stereo",
+     "Không clipping, true peak -2.6 dBTP, không có khoảng lặng, LRA 11.5 cho dải động tốt"
+    ]
    }
   }
  },
  "AT006": {
-  "score": 8.0,
-  "band": "PASS PREMIUM",
-  "issues": [],
+  "score": 7.0,
+  "band": "PASS PRODUCTION",
+  "issues": [
+   "L/R correlation is very low (0.146), so the stereo image may be overly wide or unnatural for a hull-internal ambience",
+   "The 'creaking rope' layer is hard to separate; the harmonic bands near 1k/2k/3.3k appear in only two events (~2s and ~13.5s), so the creak is sparse",
+   "The wave pulses look fairly periodic (about every 2-2.5 s), which risks sounding mechanical",
+   "The very strong energy below 150 Hz is nearly constant, so the hull resonance could sound like a drone or muddy",
+   "The loop seam is fine at 0.64 dB, but spectral continuity at the edges is not verified"
+  ],
   "evidence": {
    "checked_by": "planning/kenh-kinh-di/asset-bible-320/tools/qa_score.py",
-   "method": "đo file âm thanh (soundfile + ffmpeg ebur128)",
+   "method": "đo file âm thanh (soundfile + ffmpeg ebur128) + Claude vision đọc dạng sóng/phổ; chưa có người nghe thử",
    "file": "cine3d/kinhdi/audio/out/AT006.ogg",
    "sha1": "8e2426b54a6a8a44",
    "metrics": {
@@ -146,16 +277,43 @@
     "loop_seam_db": 0.64,
     "centroid_hz": 570,
     "bandwidth_hz": 1021
+   },
+   "tech_score": 5.7,
+   "spectrum_review": {
+    "model": "claude-sonnet-5-5",
+    "score": 7.2,
+    "matches_desc": true,
+    "issues": [
+     "L/R correlation is very low (0.146), so the stereo image may be overly wide or unnatural for a hull-internal ambience",
+     "The 'creaking rope' layer is hard to separate; the harmonic bands near 1k/2k/3.3k appear in only two events (~2s and ~13.5s), so the creak is sparse",
+     "The wave pulses look fairly periodic (about every 2-2.5 s), which risks sounding mechanical",
+     "The very strong energy below 150 Hz is nearly constant, so the hull resonance could sound like a drone or muddy",
+     "The loop seam is fine at 0.64 dB, but spectral continuity at the edges is not verified"
+    ],
+    "strengths": [
+     "Dense energy at 30-700 Hz matches the low water slaps and ~110 Hz hull resonance",
+     "Wave bursts of broadband noise rising to ~6-8 kHz vary in length and intensity, giving a natural rhythm",
+     "Harmonic formant bands with a pitch glide at ~2s and ~13.5s fit wood creaks or rope squeaks",
+     "Mid-band bands around 500-700 Hz suggest a short wooden cabin reverb",
+     "Measurements are healthy: no clipping, true peak -3.5 dBTP, no silence, centroid 570 Hz fits a dark ambience",
+     "Both channels have clear but different dynamic envelopes, giving depth"
+    ]
    }
   }
  },
  "AT007": {
-  "score": 8.0,
-  "band": "PASS PREMIUM",
-  "issues": [],
+  "score": 7.0,
+  "band": "PASS PRODUCTION",
+  "issues": [
+   "Phần phật điều biến 7–14 Hz không thể xác nhận từ ảnh; đường bao trông khá giống nhau giữa các cơn",
+   "Ba tiếng phựt gần như lặp lại cùng một khuôn (khoảng 0, 5.6, 10.9 s), nên hơi máy móc và khoảng cách không đều",
+   "Năng lượng trầm 30–70 Hz rất mạnh và dạng khối; dây thừng ù có thể quá nặng và nghe như bass block",
+   "Tương quan L/R thấp (0.359) nên hình ảnh stereo có thể hơi rộng hoặc không ổn định",
+   "Nền gió biển khó phân biệt với lớp vải buồm trong phổ"
+  ],
   "evidence": {
    "checked_by": "planning/kenh-kinh-di/asset-bible-320/tools/qa_score.py",
-   "method": "đo file âm thanh (soundfile + ffmpeg ebur128)",
+   "method": "đo file âm thanh (soundfile + ffmpeg ebur128) + Claude vision đọc dạng sóng/phổ; chưa có người nghe thử",
    "file": "cine3d/kinhdi/audio/out/AT007.ogg",
    "sha1": "24260202e656c207",
    "metrics": {
@@ -171,16 +329,42 @@
     "loop_seam_db": 0.45,
     "centroid_hz": 2049,
     "bandwidth_hz": 2371
+   },
+   "tech_score": 5.7,
+   "spectrum_review": {
+    "model": "claude-sonnet-5-5",
+    "score": 7.2,
+    "matches_desc": true,
+    "issues": [
+     "Phần phật điều biến 7–14 Hz không thể xác nhận từ ảnh; đường bao trông khá giống nhau giữa các cơn",
+     "Ba tiếng phựt gần như lặp lại cùng một khuôn (khoảng 0, 5.6, 10.9 s), nên hơi máy móc và khoảng cách không đều",
+     "Năng lượng trầm 30–70 Hz rất mạnh và dạng khối; dây thừng ù có thể quá nặng và nghe như bass block",
+     "Tương quan L/R thấp (0.359) nên hình ảnh stereo có thể hơi rộng hoặc không ổn định",
+     "Nền gió biển khó phân biệt với lớp vải buồm trong phổ"
+    ],
+    "strengths": [
+     "Cấu trúc ba cơn gió với tiếng phựt đột biến ở đầu mỗi đoạn khớp mô tả buồm căng",
+     "Noise trung dải 150–2500 Hz có năng lượng dày, phù hợp tiếng vải đập, kèm đuôi thưa dần lên cao",
+     "Đường bao tăng giảm theo từng cơn tạo biến thiên tự nhiên, không bị clip",
+     "Lớp trầm liên tục thể hiện dây thừng ù và nền gió, tạo độ dày",
+     "Vòng lặp khớp tốt (chênh đầu/cuối 0.45 dB), không có khoảng lặng, mức âm lượng ổn (-18.2 LUFS, TP -4 dBTP)"
+    ]
    }
   }
  },
  "AT008": {
-  "score": 8.0,
-  "band": "PASS PREMIUM",
-  "issues": [],
+  "score": 6.5,
+  "band": "PASS STANDARD",
+  "issues": [
+   "Có 12 xung trong 12 s, đều đặn như nhau; không thấy rõ sự xen kẽ tích cao/tắc thấp, các xung gần như giống hệt nhau nên hơi đơn điệu",
+   "Nền phòng không \"rất nhỏ\": dải dưới 500 Hz có nhiều năng lượng nhiễu liên tục, dạng sọc dọc, có thể làm bẩn nền",
+   "Tương quan L/R thấp (0.328), hình ảnh stereo có thể rộng hoặc không ổn định so với phòng nhỏ",
+   "Chênh lệch đầu/cuối vòng lặp 1.3 dB, có thể nghe thấy chỗ nối",
+   "Centroid cao (~4.9 kHz) và băng thông rộng, có thể hơi chói so với đồng hồ gỗ ấm"
+  ],
   "evidence": {
    "checked_by": "planning/kenh-kinh-di/asset-bible-320/tools/qa_score.py",
-   "method": "đo file âm thanh (soundfile + ffmpeg ebur128)",
+   "method": "đo file âm thanh (soundfile + ffmpeg ebur128) + Claude vision đọc dạng sóng/phổ; chưa có người nghe thử",
    "file": "cine3d/kinhdi/audio/out/AT008.ogg",
    "sha1": "7ba4240265ae4ac7",
    "metrics": {
@@ -196,16 +380,41 @@
     "loop_seam_db": 1.3,
     "centroid_hz": 4952,
     "bandwidth_hz": 5278
+   },
+   "tech_score": 5.7,
+   "spectrum_review": {
+    "model": "claude-sonnet-5-5",
+    "score": 6.3,
+    "matches_desc": true,
+    "issues": [
+     "Có 12 xung trong 12 s, đều đặn như nhau; không thấy rõ sự xen kẽ tích cao/tắc thấp, các xung gần như giống hệt nhau nên hơi đơn điệu",
+     "Nền phòng không \"rất nhỏ\": dải dưới 500 Hz có nhiều năng lượng nhiễu liên tục, dạng sọc dọc, có thể làm bẩn nền",
+     "Tương quan L/R thấp (0.328), hình ảnh stereo có thể rộng hoặc không ổn định so với phòng nhỏ",
+     "Chênh lệch đầu/cuối vòng lặp 1.3 dB, có thể nghe thấy chỗ nối",
+     "Centroid cao (~4.9 kHz) và băng thông rộng, có thể hơi chói so với đồng hồ gỗ ấm"
+    ],
+    "strengths": [
+     "Nhịp 60 bpm chính xác, xung sắc nét, đúng độ dài 12 s",
+     "Có các vạch cộng hưởng rõ ở ~450 Hz, ~880 Hz, ~2 kHz, ~3.5 kHz, khớp hộp gỗ và cộng hưởng kim loại",
+     "Đuôi suy giảm tự nhiên, năng lượng cao tần tắt nhanh sau mỗi xung, gợi phòng nhỏ",
+     "Không clipping, true peak -2.8 dBTP, mức âm lượng hợp lý, không có khoảng lặng"
+    ]
    }
   }
  },
  "AT009": {
-  "score": 8.0,
-  "band": "PASS PREMIUM",
-  "issues": [],
+  "score": 7.0,
+  "band": "PASS PRODUCTION",
+  "issues": [
+   "Bell at ~8.8-10.3s shows as steady horizontal lines with a flat sustained block, looks synthetic and somewhat long for a bell ding, lacking natural decay",
+   "Carriage return (ratchet + clack) is not clearly distinguishable from typing bursts around 8.5-9.5s",
+   "Low-frequency energy at 50-250 Hz is heavy and continuous throughout, which may sound like a boomy room or rumble rather than a quiet office",
+   "Key strikes look quite similar in spectrum, so timbre variation between keys may be limited",
+   "Centroid of 5.8 kHz is fairly bright, which may make clicks harsh"
+  ],
   "evidence": {
    "checked_by": "planning/kenh-kinh-di/asset-bible-320/tools/qa_score.py",
-   "method": "đo file âm thanh (soundfile + ffmpeg ebur128)",
+   "method": "đo file âm thanh (soundfile + ffmpeg ebur128) + Claude vision đọc dạng sóng/phổ; chưa có người nghe thử",
    "file": "cine3d/kinhdi/audio/out/AT009.ogg",
    "sha1": "6668179937868f62",
    "metrics": {
@@ -221,16 +430,42 @@
     "loop_seam_db": 0.04,
     "centroid_hz": 5806,
     "bandwidth_hz": 5852
+   },
+   "tech_score": 5.7,
+   "spectrum_review": {
+    "model": "claude-sonnet-5-5",
+    "score": 7.2,
+    "matches_desc": true,
+    "issues": [
+     "Bell at ~8.8-10.3s shows as steady horizontal lines with a flat sustained block, looks synthetic and somewhat long for a bell ding, lacking natural decay",
+     "Carriage return (ratchet + clack) is not clearly distinguishable from typing bursts around 8.5-9.5s",
+     "Low-frequency energy at 50-250 Hz is heavy and continuous throughout, which may sound like a boomy room or rumble rather than a quiet office",
+     "Key strikes look quite similar in spectrum, so timbre variation between keys may be limited",
+     "Centroid of 5.8 kHz is fairly bright, which may make clicks harsh"
+    ],
+    "strengths": [
+     "Clear phrase-like clusters of keystrokes separated by pauses, matching human typing rhythm",
+     "Broadband transients up to 20 kHz with a resonant band near 1.5 kHz and 2.7 kHz give a plausible metallic typebar character",
+     "Bell with harmonic partials around 1.1-7 kHz appears near the end of a line, followed by a distinct low-frequency thump for the return",
+     "Level is healthy at -18 LUFS with no clipping, true peak -3.5 dBTP and good stereo width (corr 0.63)",
+     "Variation in burst length and amplitude adds a natural, layered feel"
+    ]
    }
   }
  },
  "AT010": {
-  "score": 8.0,
-  "band": "PASS PREMIUM",
-  "issues": [],
+  "score": 6.8,
+  "band": "PASS STANDARD",
+  "issues": [
+   "Dải noise của các lần lật trang kéo lên tới 20 kHz, vượt khoảng 800–9000 Hz theo yêu cầu, nên có thể hơi chói hoặc tổng hợp",
+   "Bốn lần lật trang có hình dạng và độ lớn khá giống nhau, hơi đều và lặp lại",
+   "Phổ không cho thấy rõ các gai nhăn giấy (transient) ngắn, các vệt có dạng bầu mịn",
+   "Nền dưới 200 Hz khá dày và đồng đều dạng sọc, có thể là rumble tổng hợp ở mức hơi cao",
+   "Tiếng cọ xát giấy trên bàn nhẹ, dễ bị lấn át và ít chi tiết"
+  ],
   "evidence": {
    "checked_by": "planning/kenh-kinh-di/asset-bible-320/tools/qa_score.py",
-   "method": "đo file âm thanh (soundfile + ffmpeg ebur128)",
+   "method": "đo file âm thanh (soundfile + ffmpeg ebur128) + Claude vision đọc dạng sóng/phổ; chưa có người nghe thử",
    "file": "cine3d/kinhdi/audio/out/AT010.ogg",
    "sha1": "621898a2dce44410",
    "metrics": {
@@ -246,16 +481,42 @@
     "loop_seam_db": 0.12,
     "centroid_hz": 6360,
     "bandwidth_hz": 3897
+   },
+   "tech_score": 5.7,
+   "spectrum_review": {
+    "model": "claude-sonnet-5-5",
+    "score": 6.8,
+    "matches_desc": true,
+    "issues": [
+     "Dải noise của các lần lật trang kéo lên tới 20 kHz, vượt khoảng 800–9000 Hz theo yêu cầu, nên có thể hơi chói hoặc tổng hợp",
+     "Bốn lần lật trang có hình dạng và độ lớn khá giống nhau, hơi đều và lặp lại",
+     "Phổ không cho thấy rõ các gai nhăn giấy (transient) ngắn, các vệt có dạng bầu mịn",
+     "Nền dưới 200 Hz khá dày và đồng đều dạng sọc, có thể là rumble tổng hợp ở mức hơi cao",
+     "Tiếng cọ xát giấy trên bàn nhẹ, dễ bị lấn át và ít chi tiết"
+    ],
+    "strengths": [
+     "Có đúng 4 sự kiện lật trang rõ ràng, phân bố theo thời gian khoảng 1s, 3,3s, 5,6s, 8,2s",
+     "Giữa các lần lật có các vệt noise nhỏ hơn, tập trung ở dải giữa-cao, hợp với giấy cọ xát nhẹ",
+     "Dạng sóng có đường bao tăng giảm tự nhiên với gai biên độ không đều",
+     "Kênh L/R tương quan 0,865, cho cảm giác stereo mic gần hợp lý",
+     "Không có clip, true peak -2,6 dBTP và độ to -18,4 LUFS ổn"
+    ]
    }
   }
  },
  "AT011": {
-  "score": 7.5,
-  "band": "PASS PRODUCTION",
-  "issues": [],
+  "score": 6.7,
+  "band": "PASS STANDARD",
+  "issues": [
+   "Envelope swells show several lobes (~3.5 s, 7.5 s, 16.5 s) rather than a clean single 10 s cycle, so the periodicity is somewhat irregular",
+   "Harmonics 2-3 (~80-170 Hz) blend into the noise band in the spectrogram and are hard to tell apart, so audibility on small speakers is uncertain",
+   "Faint energy up to ~500 Hz is slightly beyond the noise band of 80-200 Hz",
+   "L/R correlation of 0.751 is fairly wide for sub-bass, which could cause phase issues in mono playback",
+   "Spectrogram is dominated by fine vertical striping, suggesting fast amplitude modulation or STFT resolution artifacts"
+  ],
   "evidence": {
    "checked_by": "planning/kenh-kinh-di/asset-bible-320/tools/qa_score.py",
-   "method": "đo file âm thanh (soundfile + ffmpeg ebur128)",
+   "method": "đo file âm thanh (soundfile + ffmpeg ebur128) + Claude vision đọc dạng sóng/phổ; chưa có người nghe thử",
    "file": "cine3d/kinhdi/audio/out/AT011.ogg",
    "sha1": "869ec49d566bf3f6",
    "metrics": {
@@ -271,16 +532,43 @@
     "loop_seam_db": 0.05,
     "centroid_hz": 87,
     "bandwidth_hz": 138
+   },
+   "tech_score": 5.4,
+   "spectrum_review": {
+    "model": "claude-sonnet-5-5",
+    "score": 7.0,
+    "matches_desc": true,
+    "issues": [
+     "Envelope swells show several lobes (~3.5 s, 7.5 s, 16.5 s) rather than a clean single 10 s cycle, so the periodicity is somewhat irregular",
+     "Harmonics 2-3 (~80-170 Hz) blend into the noise band in the spectrogram and are hard to tell apart, so audibility on small speakers is uncertain",
+     "Faint energy up to ~500 Hz is slightly beyond the noise band of 80-200 Hz",
+     "L/R correlation of 0.751 is fairly wide for sub-bass, which could cause phase issues in mono playback",
+     "Spectrogram is dominated by fine vertical striping, suggesting fast amplitude modulation or STFT resolution artifacts"
+    ],
+    "strengths": [
+     "Energy is concentrated below 60 Hz with a centroid of 87 Hz, matching the sub-bass drone",
+     "Loop seam of 0.05 dB and a clean end-to-end level indicate a seamless loop",
+     "No clipping, no silence, true peak -4.3 dBTP and -18 LUFS are safe levels",
+     "Layered structure: strong fundamentals at 41-58 Hz, harmonics at 80-170 Hz, and a light noise band up to ~200 Hz",
+     "Slow swell and decay in the waveform, with beating between sines, gives depth and variation",
+     "Nothing above 1 kHz, so no stray high-frequency artifacts"
+    ]
    }
   }
  },
  "AT012": {
-  "score": 8.0,
-  "band": "PASS PREMIUM",
-  "issues": [],
+  "score": 6.5,
+  "band": "PASS STANDARD",
+  "issues": [
+   "Waveform is very uniform with almost no dynamic variation (LRA 1.0), so it is monotonous over 20 s",
+   "Sparse gutter drips with sliding pitch (plops) are not clearly visible in the spectrogram; no distinct sparse events stand out",
+   "Centroid ~3.3 kHz and strong energy at 5-8 kHz suggest it may be brighter than a 'slightly muffled, heard from indoors' sound",
+   "Spectrogram shows stable horizontal banding with no clear separation between the tile (400-2500 Hz) and glass (2-9 kHz) layers",
+   "L/R correlation ~0 means two independent channels, so the stereo image may be wide and the left/right drips are not distinguishable"
+  ],
   "evidence": {
    "checked_by": "planning/kenh-kinh-di/asset-bible-320/tools/qa_score.py",
-   "method": "đo file âm thanh (soundfile + ffmpeg ebur128)",
+   "method": "đo file âm thanh (soundfile + ffmpeg ebur128) + Claude vision đọc dạng sóng/phổ; chưa có người nghe thử",
    "file": "cine3d/kinhdi/audio/out/AT012.ogg",
    "sha1": "2bb5fa5ea1cd8cc6",
    "metrics": {
@@ -296,16 +584,42 @@
     "loop_seam_db": 0.17,
     "centroid_hz": 3318,
     "bandwidth_hz": 2989
+   },
+   "tech_score": 5.7,
+   "spectrum_review": {
+    "model": "claude-sonnet-5-5",
+    "score": 6.3,
+    "matches_desc": true,
+    "issues": [
+     "Waveform is very uniform with almost no dynamic variation (LRA 1.0), so it is monotonous over 20 s",
+     "Sparse gutter drips with sliding pitch (plops) are not clearly visible in the spectrogram; no distinct sparse events stand out",
+     "Centroid ~3.3 kHz and strong energy at 5-8 kHz suggest it may be brighter than a 'slightly muffled, heard from indoors' sound",
+     "Spectrogram shows stable horizontal banding with no clear separation between the tile (400-2500 Hz) and glass (2-9 kHz) layers",
+     "L/R correlation ~0 means two independent channels, so the stereo image may be wide and the left/right drips are not distinguishable"
+    ],
+    "strengths": [
+     "Dense broadband noise with energy from 50 Hz to ~18 kHz fits dense rain on a roof",
+     "Dense impulse texture at 400-2500 Hz appears as a bright band, matching the tile layer",
+     "Upper band 2-9 kHz is present with a gradual rolloff above 10 kHz, creating a plausible muffled high end",
+     "Loop seam 0.17 dB, no clipping, no silence, safe true peak -7 dBTP",
+     "Decorrelated L/R channels give a wide, natural rain space"
+    ]
    }
   }
  },
  "AT013": {
-  "score": 8.0,
-  "band": "PASS PREMIUM",
-  "issues": [],
+  "score": 6.7,
+  "band": "PASS STANDARD",
+  "issues": [
+   "Trọng tâm phổ khoảng 5,8 kHz khá cao so với mô tả có nền gió trầm 150–700 Hz; dải trầm trông yếu hơn so với dải 2–8 kHz",
+   "Các hạt lách tách và tiếng cành kẽo kẹt thưa không thấy rõ trên phổ, chủ yếu là noise băng rộng khá đồng nhất",
+   "Tương quan L/R 0,058 gần như hai kênh độc lập, có thể gây cảm giác không gian rộng giả, kém tự nhiên và mất tương thích mono",
+   "Biên độ ở đầu và cuối rất nhỏ so với giữa, tuy khớp vòng lặp tốt nhưng đoạn giữa phồng lên một lần nên kém tự nhiên khi lặp",
+   "Phổ dưới 100 Hz có các vạch dọc, có thể là nhiễu tần thấp hoặc artifact"
+  ],
   "evidence": {
    "checked_by": "planning/kenh-kinh-di/asset-bible-320/tools/qa_score.py",
-   "method": "đo file âm thanh (soundfile + ffmpeg ebur128)",
+   "method": "đo file âm thanh (soundfile + ffmpeg ebur128) + Claude vision đọc dạng sóng/phổ; chưa có người nghe thử",
    "file": "cine3d/kinhdi/audio/out/AT013.ogg",
    "sha1": "3c116a0ba90ee8a3",
    "metrics": {
@@ -321,16 +635,42 @@
     "loop_seam_db": 0.11,
     "centroid_hz": 5809,
     "bandwidth_hz": 3809
+   },
+   "tech_score": 5.7,
+   "spectrum_review": {
+    "model": "claude-sonnet-5-5",
+    "score": 6.6,
+    "matches_desc": true,
+    "issues": [
+     "Trọng tâm phổ khoảng 5,8 kHz khá cao so với mô tả có nền gió trầm 150–700 Hz; dải trầm trông yếu hơn so với dải 2–8 kHz",
+     "Các hạt lách tách và tiếng cành kẽo kẹt thưa không thấy rõ trên phổ, chủ yếu là noise băng rộng khá đồng nhất",
+     "Tương quan L/R 0,058 gần như hai kênh độc lập, có thể gây cảm giác không gian rộng giả, kém tự nhiên và mất tương thích mono",
+     "Biên độ ở đầu và cuối rất nhỏ so với giữa, tuy khớp vòng lặp tốt nhưng đoạn giữa phồng lên một lần nên kém tự nhiên khi lặp",
+     "Phổ dưới 100 Hz có các vạch dọc, có thể là nhiễu tần thấp hoặc artifact"
+    ],
+    "strengths": [
+     "Năng lượng tập trung 1,5–8 kHz đúng với lá va nhau, thể hiện rõ cơn gió lên rồi xuống quanh 4–14 s",
+     "Độ chênh đầu/cuối 0,11 dB cho thấy vòng lặp liền mạch, không clip, không có khoảng lặng",
+     "LRA 8,4 và đường bao biến thiên cho thấy động thái hợp lý",
+     "Có nền trầm 150–700 Hz và hai kênh khác nhau tạo chiều sâu không gian",
+     "True peak -3,4 dBTP và loudness -18,4 LUFS ở mức an toàn"
+    ]
    }
   }
  },
  "AT014": {
-  "score": 8.0,
-  "band": "PASS PREMIUM",
-  "issues": [],
+  "score": 6.8,
+  "band": "PASS STANDARD",
+  "issues": [
+   "Dải cricket tập trung chủ yếu ở khoảng 4–5 kHz, ít thấy sự phân tách rõ giữa 6 con dế về cao độ (3,9–5 kHz) và nhịp",
+   "Lớp rè châu chấu/ve ở 6–9 kHz hiện thành các khối khá đồng đều, mép đầu/cuối đợt rất rõ, hơi nhân tạo",
+   "Năng lượng nền dưới 1 kHz rất dày và đều (noise hồng/nâu), có thể che lớp côn trùng và hơi không tự nhiên cho cảnh đêm yên tĩnh",
+   "Dải 20–50 Hz có kết cấu sọc dọc, có thể là rumble hoặc lỗi tổng hợp",
+   "Tương quan L/R 0.618 và kênh R yếu hơn L, hình ảnh stereo có thể lệch"
+  ],
   "evidence": {
    "checked_by": "planning/kenh-kinh-di/asset-bible-320/tools/qa_score.py",
-   "method": "đo file âm thanh (soundfile + ffmpeg ebur128)",
+   "method": "đo file âm thanh (soundfile + ffmpeg ebur128) + Claude vision đọc dạng sóng/phổ; chưa có người nghe thử",
    "file": "cine3d/kinhdi/audio/out/AT014.ogg",
    "sha1": "4216ea0573d24a73",
    "metrics": {
@@ -346,16 +686,42 @@
     "loop_seam_db": 0.06,
     "centroid_hz": 4421,
     "bandwidth_hz": 1058
+   },
+   "tech_score": 5.7,
+   "spectrum_review": {
+    "model": "claude-sonnet-5-5",
+    "score": 7.0,
+    "matches_desc": true,
+    "issues": [
+     "Dải cricket tập trung chủ yếu ở khoảng 4–5 kHz, ít thấy sự phân tách rõ giữa 6 con dế về cao độ (3,9–5 kHz) và nhịp",
+     "Lớp rè châu chấu/ve ở 6–9 kHz hiện thành các khối khá đồng đều, mép đầu/cuối đợt rất rõ, hơi nhân tạo",
+     "Năng lượng nền dưới 1 kHz rất dày và đều (noise hồng/nâu), có thể che lớp côn trùng và hơi không tự nhiên cho cảnh đêm yên tĩnh",
+     "Dải 20–50 Hz có kết cấu sọc dọc, có thể là rumble hoặc lỗi tổng hợp",
+     "Tương quan L/R 0.618 và kênh R yếu hơn L, hình ảnh stereo có thể lệch"
+    ],
+    "strengths": [
+     "Các đường dế nằm đúng dải 3,9–5 kHz, có các xung ngắt quãng dạng cụm khớp mô tả",
+     "Lớp ve/châu chấu 6–9 kHz xuất hiện theo từng đợt (khoảng 0–2,5 s, 7–10 s, 13–17 s, 18–20 s) đúng yêu cầu",
+     "Dạng sóng cho thấy các cụm xung có biến thiên biên độ tự nhiên, không bị clip",
+     "Độ lệch đầu/cuối vòng lặp 0.06 dB nên loop mượt, không có khoảng lặng",
+     "Có nền xa dày gợi không gian ngoài trời, phổ nhiều lớp"
+    ]
    }
   }
  },
  "AT015": {
-  "score": 8.0,
-  "band": "PASS PREMIUM",
-  "issues": [],
+  "score": 7.0,
+  "band": "PASS PRODUCTION",
+  "issues": [
+   "Dải trầm 40–120 Hz rất mạnh và gần như đều, có thể hơi nặng, che các lớp trung",
+   "Còi hơi chỉ xuất hiện một lần (~12.8–15.4 s) và trông như các vạch tần số tĩnh, thiếu độ vibrato hay hài tự nhiên",
+   "Phần tiếng cạch kim loại ở 1–2 kHz khá yếu so với phần ầm, khó thấy rõ dạng cặp tiếng",
+   "Centroid 2573 Hz và dải thượng cao 5–20 kHz có noise mờ, có thể hơi chói",
+   "Tương quan L/R 0.545 khá rộng, không rõ là hợp lý cho nguồn vật lý"
+  ],
   "evidence": {
    "checked_by": "planning/kenh-kinh-di/asset-bible-320/tools/qa_score.py",
-   "method": "đo file âm thanh (soundfile + ffmpeg ebur128)",
+   "method": "đo file âm thanh (soundfile + ffmpeg ebur128) + Claude vision đọc dạng sóng/phổ; chưa có người nghe thử",
    "file": "cine3d/kinhdi/audio/out/AT015.ogg",
    "sha1": "99b6af2ebe75d20a",
    "metrics": {
@@ -371,16 +737,43 @@
     "loop_seam_db": 0.3,
     "centroid_hz": 2573,
     "bandwidth_hz": 3320
+   },
+   "tech_score": 5.7,
+   "spectrum_review": {
+    "model": "claude-sonnet-5-5",
+    "score": 7.2,
+    "matches_desc": true,
+    "issues": [
+     "Dải trầm 40–120 Hz rất mạnh và gần như đều, có thể hơi nặng, che các lớp trung",
+     "Còi hơi chỉ xuất hiện một lần (~12.8–15.4 s) và trông như các vạch tần số tĩnh, thiếu độ vibrato hay hài tự nhiên",
+     "Phần tiếng cạch kim loại ở 1–2 kHz khá yếu so với phần ầm, khó thấy rõ dạng cặp tiếng",
+     "Centroid 2573 Hz và dải thượng cao 5–20 kHz có noise mờ, có thể hơi chói",
+     "Tương quan L/R 0.545 khá rộng, không rõ là hợp lý cho nguồn vật lý"
+    ],
+    "strengths": [
+     "Xung piston đều đặn khoảng 0.5 s thể hiện rõ trên dạng sóng với tần suất khớp mô tả 4 nhát mỗi vòng bánh",
+     "Phổ noise 300–2500 Hz theo xung phù hợp tiếng phì phò hơi nước",
+     "Có các vạch ngang ~1 kHz và ~2.2 kHz lặp theo nhịp, phù hợp tiếng gõ khớp ray",
+     "Còi hai nốt rõ ràng với 4 vạch hài (~550 Hz, ~700 Hz, ~1.1 kHz, ~1.4 kHz) và đoạn có hơi thở ở đầu làm tăng biên độ",
+     "Ầm thân tàu trầm có nhịp điều biến theo xung, tạo chiều sâu",
+     "Không có clip, true peak -2.3 dBTP, vòng lặp mượt chênh 0.3 dB, không có khoảng lặng"
+    ]
    }
   }
  },
  "AT016": {
-  "score": 8.0,
-  "band": "PASS PREMIUM",
-  "issues": [],
+  "score": 6.2,
+  "band": "PASS STANDARD",
+  "issues": [
+   "Spectrogram is very uniform over 20 s, with little slow variation; the claimed slow modulation of the 3.2 kHz whine is not visible, and the line looks like a constant thin tone",
+   "L/R correlation of 0.02 means the channels are almost fully decorrelated, which is unnatural for cabin noise and may sound artificially wide",
+   "Spectral centroid of 4530 Hz and bandwidth of 5617 Hz are high for a bass-heavy cabin hum; the high band looks noisy and may be too bright",
+   "The 140 Hz harmonics are not clearly distinguishable from the broadband low-frequency noise, so the propeller layer is weak",
+   "Cabin air/wind conditioning layers show no evident slow evolution, so the whole sound is monotone"
+  ],
   "evidence": {
    "checked_by": "planning/kenh-kinh-di/asset-bible-320/tools/qa_score.py",
-   "method": "đo file âm thanh (soundfile + ffmpeg ebur128)",
+   "method": "đo file âm thanh (soundfile + ffmpeg ebur128) + Claude vision đọc dạng sóng/phổ; chưa có người nghe thử",
    "file": "cine3d/kinhdi/audio/out/AT016.ogg",
    "sha1": "8b4f5ac89040cfa9",
    "metrics": {
@@ -396,16 +789,41 @@
     "loop_seam_db": 0.09,
     "centroid_hz": 4530,
     "bandwidth_hz": 5617
+   },
+   "tech_score": 5.7,
+   "spectrum_review": {
+    "model": "claude-sonnet-5-5",
+    "score": 5.8,
+    "matches_desc": true,
+    "issues": [
+     "Spectrogram is very uniform over 20 s, with little slow variation; the claimed slow modulation of the 3.2 kHz whine is not visible, and the line looks like a constant thin tone",
+     "L/R correlation of 0.02 means the channels are almost fully decorrelated, which is unnatural for cabin noise and may sound artificially wide",
+     "Spectral centroid of 4530 Hz and bandwidth of 5617 Hz are high for a bass-heavy cabin hum; the high band looks noisy and may be too bright",
+     "The 140 Hz harmonics are not clearly distinguishable from the broadband low-frequency noise, so the propeller layer is weak",
+     "Cabin air/wind conditioning layers show no evident slow evolution, so the whole sound is monotone"
+    ],
+    "strengths": [
+     "Energy concentrated in the low band below 500 Hz and decreasing toward high frequencies, matching the pink-filtered cabin hum",
+     "A thin line at around 3.2 kHz matches the distant whine requirement",
+     "Loop seam is only 0.09 dB, there is no clipping or silence, and levels are stable (-18.3 LUFS, TP -5.9 dBTP)",
+     "Stable waveform with no spurious spikes, suitable for a seamless loop"
+    ]
    }
   }
  },
  "AT017": {
-  "score": 8.0,
-  "band": "PASS PREMIUM",
-  "issues": [],
+  "score": 7.0,
+  "band": "PASS PRODUCTION",
+  "issues": [
+   "Tương quan L/R rất thấp (0.116) nên ảnh stereo có thể quá rộng, khó chịu khi nghe tai nghe",
+   "Tiếng hú khe cửa là đường sin mảnh khá sạch, hơi nhân tạo và thiếu hài âm hoặc nhiễu",
+   "Động cơ xa phía sau không nổi bật riêng, chủ yếu lẫn trong dải trầm",
+   "Dải trầm dưới 200 Hz dạng sọc đồng đều, có thể hơi phẳng, thiếu biến thiên chậm",
+   "Dao động áp suất 2-7 Hz thấy rõ ở độ lớn, nhưng chu kỳ khá đều nên hơi cơ học"
+  ],
   "evidence": {
    "checked_by": "planning/kenh-kinh-di/asset-bible-320/tools/qa_score.py",
-   "method": "đo file âm thanh (soundfile + ffmpeg ebur128)",
+   "method": "đo file âm thanh (soundfile + ffmpeg ebur128) + Claude vision đọc dạng sóng/phổ; chưa có người nghe thử",
    "file": "cine3d/kinhdi/audio/out/AT017.ogg",
    "sha1": "783598974564a216",
    "metrics": {
@@ -421,16 +839,41 @@
     "loop_seam_db": 0.09,
     "centroid_hz": 2377,
     "bandwidth_hz": 3227
+   },
+   "tech_score": 5.7,
+   "spectrum_review": {
+    "model": "claude-sonnet-5-5",
+    "score": 7.2,
+    "matches_desc": true,
+    "issues": [
+     "Tương quan L/R rất thấp (0.116) nên ảnh stereo có thể quá rộng, khó chịu khi nghe tai nghe",
+     "Tiếng hú khe cửa là đường sin mảnh khá sạch, hơi nhân tạo và thiếu hài âm hoặc nhiễu",
+     "Động cơ xa phía sau không nổi bật riêng, chủ yếu lẫn trong dải trầm",
+     "Dải trầm dưới 200 Hz dạng sọc đồng đều, có thể hơi phẳng, thiếu biến thiên chậm",
+     "Dao động áp suất 2-7 Hz thấy rõ ở độ lớn, nhưng chu kỳ khá đều nên hơi cơ học"
+    ],
+    "strengths": [
+     "Nhiễu băng rộng gầm mạnh, năng lượng dày từ 30 Hz đến khoảng 10 kHz, đúng brown + pink",
+     "Tiếng hú trượt 800-1600 Hz thấy rõ, đường cong lên xuống mượt, khớp dải 700-1600 Hz",
+     "Biên độ dao động theo nhịp, cao nhất quanh 9-10 s, tạo cảm giác các đợt gió",
+     "Phần cao tần dao động cùng nhịp với đường bao, tạo độ sâu",
+     "Vòng lặp tốt: chênh đầu/cuối 0.09 dB, không clip, không im lặng, true peak -3.4 dBTP an toàn"
+    ]
    }
   }
  },
  "AT018": {
-  "score": 8.0,
-  "band": "PASS PREMIUM",
-  "issues": [],
+  "score": 7.0,
+  "band": "PASS PRODUCTION",
+  "issues": [
+   "Nền noise băng rộng ở dải thấp (50–500 Hz) khá dày và đều suốt 12 s, không giống chuông cơ sạch; có thể là vang phòng hoặc nhiễu thừa",
+   "Cụm búa gõ 20 Hz hiện ra như các vạch dọc băng rộng lên tới 20 kHz, hơi gắt và nhân tạo so với chuông kim loại thật",
+   "Các hài ở 2,4/3/4/5/6,8 kHz nhìn rất đều và sắc như sin thuần, hơi thiếu biến thiên tự nhiên giữa các lần lặp",
+   "Bốn chu kỳ 3 s gần giống hệt nhau, ít biến thiên giữa các lần lặp"
+  ],
   "evidence": {
    "checked_by": "planning/kenh-kinh-di/asset-bible-320/tools/qa_score.py",
-   "method": "đo file âm thanh (soundfile + ffmpeg ebur128)",
+   "method": "đo file âm thanh (soundfile + ffmpeg ebur128) + Claude vision đọc dạng sóng/phổ; chưa có người nghe thử",
    "file": "cine3d/kinhdi/audio/out/AT018.ogg",
    "sha1": "7dae30e038ff756c",
    "metrics": {
@@ -446,16 +889,42 @@
     "loop_seam_db": 0.19,
     "centroid_hz": 3150,
     "bandwidth_hz": 3380
+   },
+   "tech_score": 5.7,
+   "spectrum_review": {
+    "model": "claude-sonnet-5-5",
+    "score": 7.2,
+    "matches_desc": true,
+    "issues": [
+     "Nền noise băng rộng ở dải thấp (50–500 Hz) khá dày và đều suốt 12 s, không giống chuông cơ sạch; có thể là vang phòng hoặc nhiễu thừa",
+     "Cụm búa gõ 20 Hz hiện ra như các vạch dọc băng rộng lên tới 20 kHz, hơi gắt và nhân tạo so với chuông kim loại thật",
+     "Các hài ở 2,4/3/4/5/6,8 kHz nhìn rất đều và sắc như sin thuần, hơi thiếu biến thiên tự nhiên giữa các lần lặp",
+     "Bốn chu kỳ 3 s gần giống hệt nhau, ít biến thiên giữa các lần lặp"
+    ],
+    "strengths": [
+     "Chu kỳ lặp 3 s rõ ràng, đúng 4 lần trong 12 s như mô tả",
+     "Cấu trúc reng đôi (hai cụm ~0,4 s cách nhau khoảng nghỉ) thấy rõ trên cả dạng sóng lẫn phổ",
+     "Các vạch năng lượng mạnh quanh 1,02 và 1,29 kHz khớp chính xác tần số chuông yêu cầu",
+     "Các hài trên cao không điều hòa, tạo âm sắc kim loại",
+     "Đuôi vang phòng và hậu quả giảm dần sau mỗi cụm khả tín",
+     "Số đo ổn: không clip, true peak -7,4 dBTP, nối vòng lặp 0,19 dB, L/R có độ rộng stereo hợp lý"
+    ]
    }
   }
  },
  "AT019": {
-  "score": 8.0,
-  "band": "PASS PREMIUM",
-  "issues": [],
+  "score": 6.8,
+  "band": "PASS STANDARD",
+  "issues": [
+   "Dải 100-500 Hz rất dày và đều, hơi nặng nề so với tiếng đám đông xa, có thể gây đục",
+   "Tiếng 'ting' của máy tính tiền lặp lại ở các thời điểm rất giống nhau (5.3s, 14s, 19s) với cùng tần số, nghe máy móc",
+   "Độ tương quan L/R thấp (0.107) nên hình ảnh stereo có thể rộng bất thường hoặc thiếu mạch lạc",
+   "Dạng sóng gần như phẳng, ít biến thiên động nên thiếu sự kiện nổi bật như xe đẩy",
+   "Không thấy rõ tiếng ù đèn/điều hòa ở dải thấp dưới 100 Hz dạng tông ổn định"
+  ],
   "evidence": {
    "checked_by": "planning/kenh-kinh-di/asset-bible-320/tools/qa_score.py",
-   "method": "đo file âm thanh (soundfile + ffmpeg ebur128)",
+   "method": "đo file âm thanh (soundfile + ffmpeg ebur128) + Claude vision đọc dạng sóng/phổ; chưa có người nghe thử",
    "file": "cine3d/kinhdi/audio/out/AT019.ogg",
    "sha1": "a48577b44b7f9bbf",
    "metrics": {
@@ -471,16 +940,43 @@
     "loop_seam_db": 0.36,
     "centroid_hz": 1260,
     "bandwidth_hz": 2715
+   },
+   "tech_score": 5.7,
+   "spectrum_review": {
+    "model": "claude-sonnet-5-5",
+    "score": 6.8,
+    "matches_desc": true,
+    "issues": [
+     "Dải 100-500 Hz rất dày và đều, hơi nặng nề so với tiếng đám đông xa, có thể gây đục",
+     "Tiếng 'ting' của máy tính tiền lặp lại ở các thời điểm rất giống nhau (5.3s, 14s, 19s) với cùng tần số, nghe máy móc",
+     "Độ tương quan L/R thấp (0.107) nên hình ảnh stereo có thể rộng bất thường hoặc thiếu mạch lạc",
+     "Dạng sóng gần như phẳng, ít biến thiên động nên thiếu sự kiện nổi bật như xe đẩy",
+     "Không thấy rõ tiếng ù đèn/điều hòa ở dải thấp dưới 100 Hz dạng tông ổn định"
+    ],
+    "strengths": [
+     "Phổ có nền đám đông băng rộng tập trung 200-1000 Hz hợp lý với tiếng nói xa không rõ lời",
+     "Các vạch 'ting' hài âm ở khoảng 2.6k, 3.8k, 5k rất rõ, đúng với tiếng máy tính tiền",
+     "Các xung băng rộng dọc (phím bấm hoặc lạch cạch) xuất hiện ở khoảng 5.5s, 13.8s, 19s tạo nhịp",
+     "Cụm sự kiện giữa 8.5-11.5s ở 2-6 kHz bổ sung lớp chi tiết như tiếng leng keng hay xe đẩy",
+     "Số đo kỹ thuật tốt: không clip, đỉnh thật -6.1 dBTP, khớp vòng lặp 0.36 dB"
+    ]
    }
   }
  },
  "AT020": {
-  "score": 8.0,
-  "band": "PASS PREMIUM",
-  "issues": [],
+  "score": 6.8,
+  "band": "PASS STANDARD",
+  "issues": [
+   "Dải wail thấp nhất khoảng 600–1500 Hz, hơi lệch so với yêu cầu 650–1500 Hz; nền noise băng rộng dưới 500 Hz khá dày và đều, không giống vang phố tự nhiên",
+   "Biên độ L/R không đối xứng rõ: L đạt đỉnh ở khoảng 7,3 s còn R đạt đỉnh ở khoảng 7,7 s, và R kéo dài đuôi lâu ở cuối, nên hiệu ứng lướt qua hơi lạ",
+   "Đoạn yelp ở 6,5–8,7 s có dạng răng cưa đều đặn, hơi máy móc; chuyển tiếp sang wail tại khoảng 9 s khá đột ngột",
+   "Chu kỳ wail có vẻ thay đổi nhẹ ở cuối (đáy ở khoảng 11 s và 14 s), có thể do Doppler; chưa xác minh được",
+   "Vết cắt ngang phẳng ở khoảng 2 kHz và 1 kHz trong vùng yelp có thể là artifact tổng hợp",
+   "Loop seam 4,83 dB, nhưng đây là one-shot nên không đáng kể"
+  ],
   "evidence": {
    "checked_by": "planning/kenh-kinh-di/asset-bible-320/tools/qa_score.py",
-   "method": "đo file âm thanh (soundfile + ffmpeg ebur128)",
+   "method": "đo file âm thanh (soundfile + ffmpeg ebur128) + Claude vision đọc dạng sóng/phổ; chưa có người nghe thử",
    "file": "cine3d/kinhdi/audio/out/AT020.ogg",
    "sha1": "00be93bb07160783",
    "metrics": {
@@ -496,16 +992,45 @@
     "loop_seam_db": 4.83,
     "centroid_hz": 2031,
     "bandwidth_hz": 1285
+   },
+   "tech_score": 5.7,
+   "spectrum_review": {
+    "model": "claude-sonnet-5-5",
+    "score": 7.0,
+    "matches_desc": true,
+    "issues": [
+     "Dải wail thấp nhất khoảng 600–1500 Hz, hơi lệch so với yêu cầu 650–1500 Hz; nền noise băng rộng dưới 500 Hz khá dày và đều, không giống vang phố tự nhiên",
+     "Biên độ L/R không đối xứng rõ: L đạt đỉnh ở khoảng 7,3 s còn R đạt đỉnh ở khoảng 7,7 s, và R kéo dài đuôi lâu ở cuối, nên hiệu ứng lướt qua hơi lạ",
+     "Đoạn yelp ở 6,5–8,7 s có dạng răng cưa đều đặn, hơi máy móc; chuyển tiếp sang wail tại khoảng 9 s khá đột ngột",
+     "Chu kỳ wail có vẻ thay đổi nhẹ ở cuối (đáy ở khoảng 11 s và 14 s), có thể do Doppler; chưa xác minh được",
+     "Vết cắt ngang phẳng ở khoảng 2 kHz và 1 kHz trong vùng yelp có thể là artifact tổng hợp",
+     "Loop seam 4,83 dB, nhưng đây là one-shot nên không đáng kể"
+    ],
+    "strengths": [
+     "Đường cong Doppler rõ: tần số wail và các hài bậc cao dịch mượt, biên độ đạt đỉnh khi xe đi ngang rồi giảm dần",
+     "Nhiều hài (4–5 bậc) tạo âm sắc còi dày, gần với còi thật",
+     "Có đoạn yelp nhanh xen giữa wail đúng yêu cầu",
+     "Suy giảm 1/r và hấp thụ không khí thể hiện qua hài cao yếu dần khi xa",
+     "Stereo có chênh lệch thời gian và biên độ giữa L/R, tạo cảm giác xe chạy ngang",
+     "Số đo hợp lý: không clip, LUFS -18,2, true peak -2,2 dBTP"
+    ]
    }
   }
  },
  "AT021": {
-  "score": 8.0,
-  "band": "PASS PREMIUM",
-  "issues": [],
+  "score": 6.7,
+  "band": "PASS STANDARD",
+  "issues": [
+   "Phần đuôi vang trông ngắn hơn RT60 1,3 s: năng lượng dải cao tắt nhanh sau mỗi hồi, chỉ còn vệt mảnh ở 2,4 kHz kéo dài chút ít",
+   "Hồi dài kéo từ 0,6 s đến khoảng 2,3 s, hơi dài hơn 1,6 s mô tả",
+   "Nền noise băng rộng dưới 1 kHz khá đều suốt 8 s, nghe như tiếng ồn nền nhân tạo, không giống vang ngõ hẹp",
+   "Khoảng 5 s đến 8 s gần như không có nội dung ngoài nền noise nên phần cuối đơn điệu",
+   "Hai tông 2,35 và 2,52 kHz không tách rõ trên phổ, khó xác nhận phách rè; các hồi có vẻ chỉ là một vạch chính quanh 2,4 kHz cùng hài bậc hai khoảng 4,8 kHz",
+   "Tương quan L/R 0,424 khá thấp, kênh R có biên độ nhỏ hơn L, có thể lệch ảnh âm"
+  ],
   "evidence": {
    "checked_by": "planning/kenh-kinh-di/asset-bible-320/tools/qa_score.py",
-   "method": "đo file âm thanh (soundfile + ffmpeg ebur128)",
+   "method": "đo file âm thanh (soundfile + ffmpeg ebur128) + Claude vision đọc dạng sóng/phổ; chưa có người nghe thử",
    "file": "cine3d/kinhdi/audio/out/AT021.ogg",
    "sha1": "d190c781a44c8181",
    "metrics": {
@@ -521,16 +1046,43 @@
     "loop_seam_db": 0.67,
     "centroid_hz": 3951,
     "bandwidth_hz": 2605
+   },
+   "tech_score": 5.7,
+   "spectrum_review": {
+    "model": "claude-sonnet-5-5",
+    "score": 6.6,
+    "matches_desc": true,
+    "issues": [
+     "Phần đuôi vang trông ngắn hơn RT60 1,3 s: năng lượng dải cao tắt nhanh sau mỗi hồi, chỉ còn vệt mảnh ở 2,4 kHz kéo dài chút ít",
+     "Hồi dài kéo từ 0,6 s đến khoảng 2,3 s, hơi dài hơn 1,6 s mô tả",
+     "Nền noise băng rộng dưới 1 kHz khá đều suốt 8 s, nghe như tiếng ồn nền nhân tạo, không giống vang ngõ hẹp",
+     "Khoảng 5 s đến 8 s gần như không có nội dung ngoài nền noise nên phần cuối đơn điệu",
+     "Hai tông 2,35 và 2,52 kHz không tách rõ trên phổ, khó xác nhận phách rè; các hồi có vẻ chỉ là một vạch chính quanh 2,4 kHz cùng hài bậc hai khoảng 4,8 kHz",
+     "Tương quan L/R 0,424 khá thấp, kênh R có biên độ nhỏ hơn L, có thể lệch ảnh âm"
+    ],
+    "strengths": [
+     "Cấu trúc thời gian khớp mô tả: một hồi dài rồi hai hồi ngắn với khoảng nghỉ rõ ràng",
+     "Vạch tông hẹp quanh 2,4 kHz và hài bậc hai khoảng 4,8 kHz phù hợp còi đồng",
+     "Dải năng lượng rộng đến khoảng 16 kHz cho thấy thành phần hơi thở và rung lưỡi gà",
+     "Không clip, true peak -11,7 dBTP an toàn, độ ồn -18 LUFS hợp lý",
+     "Có ít nhiều đuôi vang và độ rộng stereo tạo cảm giác không gian"
+    ]
    }
   }
  },
  "AT022": {
-  "score": 8.0,
-  "band": "PASS PREMIUM",
-  "issues": [],
+  "score": 7.0,
+  "band": "PASS PRODUCTION",
+  "issues": [
+   "Dải trầm 30–150 Hz rất dày và gần như đồng đều suốt 16 s, có thể làm âm bị đục và át xung cứng của vó ngựa",
+   "Các xung vó khá đều đặn, ít biến thiên nhịp hoặc dynamics (LRA 0.5), nghe có thể máy móc",
+   "Kẽo kẹt thân xe và leng keng dây cương khó nhận ra rõ trên phổ, chỉ thấy vài vạch ngang rải rác",
+   "Vang phố hẹp thể hiện yếu, đuôi vang ngắn; vùng 11–13 s có đám nhiễu hơi khác thường",
+   "Tương quan L/R thấp (0.459) và dạng sóng L với R khác nhau khá nhiều, có thể gây cảm giác không ổn định hình ảnh âm"
+  ],
   "evidence": {
    "checked_by": "planning/kenh-kinh-di/asset-bible-320/tools/qa_score.py",
-   "method": "đo file âm thanh (soundfile + ffmpeg ebur128)",
+   "method": "đo file âm thanh (soundfile + ffmpeg ebur128) + Claude vision đọc dạng sóng/phổ; chưa có người nghe thử",
    "file": "cine3d/kinhdi/audio/out/AT022.ogg",
    "sha1": "0da13b7f8e29abe6",
    "metrics": {
@@ -546,16 +1098,43 @@
     "loop_seam_db": 0.52,
     "centroid_hz": 2074,
     "bandwidth_hz": 3762
+   },
+   "tech_score": 5.7,
+   "spectrum_review": {
+    "model": "claude-sonnet-5-5",
+    "score": 7.2,
+    "matches_desc": true,
+    "issues": [
+     "Dải trầm 30–150 Hz rất dày và gần như đồng đều suốt 16 s, có thể làm âm bị đục và át xung cứng của vó ngựa",
+     "Các xung vó khá đều đặn, ít biến thiên nhịp hoặc dynamics (LRA 0.5), nghe có thể máy móc",
+     "Kẽo kẹt thân xe và leng keng dây cương khó nhận ra rõ trên phổ, chỉ thấy vài vạch ngang rải rác",
+     "Vang phố hẹp thể hiện yếu, đuôi vang ngắn; vùng 11–13 s có đám nhiễu hơi khác thường",
+     "Tương quan L/R thấp (0.459) và dạng sóng L với R khác nhau khá nhiều, có thể gây cảm giác không ổn định hình ảnh âm"
+    ],
+    "strengths": [
+     "Xung dọc rộng băng đến 20 kHz đều đặn, khớp với tiếng lộp cộp của vó ngựa nước kiệu trên đá",
+     "Có dải cộng hưởng rõ quanh 600–1500 Hz đúng yêu cầu thân tiếng vó",
+     "Có thân trầm mạnh và nhiều lớp tần số từ trầm đến cao, tạo chiều sâu",
+     "Các vạch ngang ở 2–10 kHz gợi ý tiếng leng keng kim loại của dây cương hoặc bánh bọc sắt",
+     "Vòng lặp mượt (seam 0.52 dB), không clip, không có khoảng lặng, mức âm ổn định -18 LUFS"
+    ]
    }
   }
  },
  "AT023": {
-  "score": 8.0,
-  "band": "PASS PREMIUM",
-  "issues": [],
+  "score": 6.5,
+  "band": "PASS STANDARD",
+  "issues": [
+   "Phần rít kéo dài khoảng 0,5–4,2 s (~3,7 s) khá khớp, nhưng phổ cho thấy các dải formant ngang gần như tĩnh (~1,1k, 2,3k, 3,8k) nên chưa rõ sự trượt cao độ 150→60 Hz kiểu stick-slip",
+   "Đường bao biên độ của phần rít khá đều, thiếu các xung stick-slip rõ rệt và ít biến thiên chậm",
+   "Tiếng chạm chặn cửa ở ~4,25 s là một đột biến băng rộng lên tới 20 kHz, hơi giống tiếng click/thump nhân tạo, có thể mạnh hơn kiểu chạm nhẹ",
+   "Đuôi vang phòng gỗ ngắn nhưng khá thưa, tạo cảm giác không gian hạn chế",
+   "Phần nền dưới 100 Hz kéo dài suốt, có thể là rumble thừa; sau 5 s còn nhiễu nền tím trải rộng",
+   "Tương quan L/R 0,461 thấp, kênh R yếu hơn L, hình ảnh stereo hơi lệch"
+  ],
   "evidence": {
    "checked_by": "planning/kenh-kinh-di/asset-bible-320/tools/qa_score.py",
-   "method": "đo file âm thanh (soundfile + ffmpeg ebur128)",
+   "method": "đo file âm thanh (soundfile + ffmpeg ebur128) + Claude vision đọc dạng sóng/phổ; chưa có người nghe thử",
    "file": "cine3d/kinhdi/audio/out/AT023.ogg",
    "sha1": "15a1418629720c18",
    "metrics": {
@@ -571,16 +1150,42 @@
     "loop_seam_db": 0.05,
     "centroid_hz": 1840,
     "bandwidth_hz": 2290
+   },
+   "tech_score": 5.7,
+   "spectrum_review": {
+    "model": "claude-sonnet-5-5",
+    "score": 6.3,
+    "matches_desc": true,
+    "issues": [
+     "Phần rít kéo dài khoảng 0,5–4,2 s (~3,7 s) khá khớp, nhưng phổ cho thấy các dải formant ngang gần như tĩnh (~1,1k, 2,3k, 3,8k) nên chưa rõ sự trượt cao độ 150→60 Hz kiểu stick-slip",
+     "Đường bao biên độ của phần rít khá đều, thiếu các xung stick-slip rõ rệt và ít biến thiên chậm",
+     "Tiếng chạm chặn cửa ở ~4,25 s là một đột biến băng rộng lên tới 20 kHz, hơi giống tiếng click/thump nhân tạo, có thể mạnh hơn kiểu chạm nhẹ",
+     "Đuôi vang phòng gỗ ngắn nhưng khá thưa, tạo cảm giác không gian hạn chế",
+     "Phần nền dưới 100 Hz kéo dài suốt, có thể là rumble thừa; sau 5 s còn nhiễu nền tím trải rộng",
+     "Tương quan L/R 0,461 thấp, kênh R yếu hơn L, hình ảnh stereo hơi lệch"
+    ],
+    "strengths": [
+     "Cấu trúc thời gian đúng mô tả: khoảng lặng ngắn, rít ~3,7 s, rồi tiếng chạm gỗ kết thúc",
+     "Cộng hưởng tấm cửa gỗ thể hiện qua nhiều dải hài/formant từ 200 Hz đến ~4 kHz",
+     "Có thân năng lượng thấp 150–250 Hz và tiếng chạm có nội dung 50–500 Hz hợp lý cho gỗ",
+     "Số đo sạch: không clip, true peak -4,1 dBTP, LUFS -18,2 phù hợp"
+    ]
    }
   }
  },
  "AT024": {
-  "score": 8.0,
-  "band": "PASS PREMIUM",
-  "issues": [],
+  "score": 6.7,
+  "band": "PASS STANDARD",
+  "issues": [
+   "Tương quan L/R âm (-0.253) làm kênh lệch pha, có thể gây triệt tiêu khi nghe mono và cảm giác không gian không tự nhiên",
+   "Còi diaphone xuất hiện khoảng mỗi ~8-10 s nhưng cường độ trên dạng sóng L/R không đồng đều, hơi lệch giữa hai kênh",
+   "Các tiếng chuông phao hiện là vạch xung hẹp lặp khá giống nhau, độ thất thường theo sóng chưa rõ",
+   "Không thấy rõ tiếng “ụt” hạ giọng cuối trên phổ (không có vệt tần số giảm), khó xác nhận",
+   "Nước vỗ nhẹ khó phân biệt, nền thấp tần dày đặc có thể làm đục mix"
+  ],
   "evidence": {
    "checked_by": "planning/kenh-kinh-di/asset-bible-320/tools/qa_score.py",
-   "method": "đo file âm thanh (soundfile + ffmpeg ebur128)",
+   "method": "đo file âm thanh (soundfile + ffmpeg ebur128) + Claude vision đọc dạng sóng/phổ; chưa có người nghe thử",
    "file": "cine3d/kinhdi/audio/out/AT024.ogg",
    "sha1": "ff44210fcb1521bf",
    "metrics": {
@@ -596,16 +1201,42 @@
     "loop_seam_db": 0.47,
     "centroid_hz": 933,
     "bandwidth_hz": 1841
+   },
+   "tech_score": 5.7,
+   "spectrum_review": {
+    "model": "claude-sonnet-5-5",
+    "score": 6.6,
+    "matches_desc": true,
+    "issues": [
+     "Tương quan L/R âm (-0.253) làm kênh lệch pha, có thể gây triệt tiêu khi nghe mono và cảm giác không gian không tự nhiên",
+     "Còi diaphone xuất hiện khoảng mỗi ~8-10 s nhưng cường độ trên dạng sóng L/R không đồng đều, hơi lệch giữa hai kênh",
+     "Các tiếng chuông phao hiện là vạch xung hẹp lặp khá giống nhau, độ thất thường theo sóng chưa rõ",
+     "Không thấy rõ tiếng “ụt” hạ giọng cuối trên phổ (không có vệt tần số giảm), khó xác nhận",
+     "Nước vỗ nhẹ khó phân biệt, nền thấp tần dày đặc có thể làm đục mix"
+    ],
+    "strengths": [
+     "Hài hòa âm giàu hài rõ trên phổ (nền ~150 Hz đến vài kHz) đúng kiểu còi diaphone",
+     "Còi lặp theo chu kỳ khoảng 10 s, có vang kéo dài và bao hình lên xuống tự nhiên",
+     "Xung chuông cao tần rải rác ở 1.5, 3.6, 5, 11, 14, 15.8, 19 s tạo tính bất quy tắc",
+     "Không clipping, true peak -3.8 dBTP, không có khoảng lặng, mối nối vòng lặp 0.47 dB tốt",
+     "Nhiều lớp từ nền thấp tần đến hài và xung cao tần, có biến thiên động"
+    ]
    }
   }
  },
  "AT025": {
-  "score": 8.0,
-  "band": "PASS PREMIUM",
-  "issues": [],
+  "score": 6.6,
+  "band": "PASS STANDARD",
+  "issues": [
+   "Dải 2,5–12 kHz của cát lăn không thấy dày lên rõ rệt theo cơn gió; khoảng 9–11 s lại tối đi ở dải cao, nên đợt gió mạnh không nhất quán với mô tả",
+   "Phổ trải khá đều và giống noise băng rộng, thiếu xung hạt rào rào hay cấu trúc cơn gió rõ ràng",
+   "Lớp sóng xa rất nhẹ gần như không nhận ra trong phổ",
+   "Tương quan L/R 0,108 rất thấp, có thể nghe rộng giả tạo hoặc thiếu đồng pha; độ lệch trái/phải theo thời gian không rõ",
+   "Dạng sóng biến thiên biên độ thấp, khá đơn điệu"
+  ],
   "evidence": {
    "checked_by": "planning/kenh-kinh-di/asset-bible-320/tools/qa_score.py",
-   "method": "đo file âm thanh (soundfile + ffmpeg ebur128)",
+   "method": "đo file âm thanh (soundfile + ffmpeg ebur128) + Claude vision đọc dạng sóng/phổ; chưa có người nghe thử",
    "file": "cine3d/kinhdi/audio/out/AT025.ogg",
    "sha1": "41a9da3af0d7a5ce",
    "metrics": {
@@ -621,16 +1252,41 @@
     "loop_seam_db": 0.09,
     "centroid_hz": 5903,
     "bandwidth_hz": 5169
+   },
+   "tech_score": 5.7,
+   "spectrum_review": {
+    "model": "claude-sonnet-5-5",
+    "score": 6.4,
+    "matches_desc": true,
+    "issues": [
+     "Dải 2,5–12 kHz của cát lăn không thấy dày lên rõ rệt theo cơn gió; khoảng 9–11 s lại tối đi ở dải cao, nên đợt gió mạnh không nhất quán với mô tả",
+     "Phổ trải khá đều và giống noise băng rộng, thiếu xung hạt rào rào hay cấu trúc cơn gió rõ ràng",
+     "Lớp sóng xa rất nhẹ gần như không nhận ra trong phổ",
+     "Tương quan L/R 0,108 rất thấp, có thể nghe rộng giả tạo hoặc thiếu đồng pha; độ lệch trái/phải theo thời gian không rõ",
+     "Dạng sóng biến thiên biên độ thấp, khá đơn điệu"
+    ],
+    "strengths": [
+     "Vòng lặp tốt: chênh đầu/cuối chỉ 0,09 dB, không có khoảng lặng, không clip",
+     "Năng lượng tập trung ở 50–1000 Hz (gió biển) và có phần đuôi cao tần, đúng định hướng mô tả",
+     "Có biến thiên chậm theo thời gian: khoảng 2 kHz mờ đi quanh 16 s, khoảng 10 kHz tối đi quanh 10 s, tạo cảm giác các đợt gió",
+     "Mức âm lượng -18,1 LUFS và true peak -3,2 dBTP hợp lý, LRA 4,2 cho độ động vừa phải"
+    ]
    }
   }
  },
  "AT026": {
-  "score": 8.0,
-  "band": "PASS PREMIUM",
-  "issues": [],
+  "score": 6.8,
+  "band": "PASS STANDARD",
+  "issues": [
+   "Quạ chỉ có hai tiếng ở đoạn đầu (~0.7 s và 1.3 s) và ba tiếng ở đoạn 8–10 s; các lần kêu hơi đều, ít biến thiên về cao độ và cường độ",
+   "Cú ở ~390 Hz có dạng dải ngang khá phẳng, gần như tông tĩnh, ít biến thiên tần số tự nhiên; chưa rõ độ vang dài kiểu rừng",
+   "Tương quan L/R thấp (0.187) và quạ lệch hẳn sang kênh R trong khi cú nghiêng L, hơi giả tạo về không gian",
+   "Nền đêm ở dải thấp dưới 200 Hz khá dày và có sọc, có thể gây ù hoặc rung không mong muốn",
+   "Tiếng quạ có năng lượng kéo lên tận 20 kHz, hơi sáng và chói so với quạ ở khoảng cách trung bình"
+  ],
   "evidence": {
    "checked_by": "planning/kenh-kinh-di/asset-bible-320/tools/qa_score.py",
-   "method": "đo file âm thanh (soundfile + ffmpeg ebur128)",
+   "method": "đo file âm thanh (soundfile + ffmpeg ebur128) + Claude vision đọc dạng sóng/phổ; chưa có người nghe thử",
    "file": "cine3d/kinhdi/audio/out/AT026.ogg",
    "sha1": "8ca1ab96ae91f672",
    "metrics": {
@@ -646,16 +1302,41 @@
     "loop_seam_db": 0.03,
     "centroid_hz": 2654,
     "bandwidth_hz": 3451
+   },
+   "tech_score": 5.7,
+   "spectrum_review": {
+    "model": "claude-sonnet-5-5",
+    "score": 7.0,
+    "matches_desc": true,
+    "issues": [
+     "Quạ chỉ có hai tiếng ở đoạn đầu (~0.7 s và 1.3 s) và ba tiếng ở đoạn 8–10 s; các lần kêu hơi đều, ít biến thiên về cao độ và cường độ",
+     "Cú ở ~390 Hz có dạng dải ngang khá phẳng, gần như tông tĩnh, ít biến thiên tần số tự nhiên; chưa rõ độ vang dài kiểu rừng",
+     "Tương quan L/R thấp (0.187) và quạ lệch hẳn sang kênh R trong khi cú nghiêng L, hơi giả tạo về không gian",
+     "Nền đêm ở dải thấp dưới 200 Hz khá dày và có sọc, có thể gây ù hoặc rung không mong muốn",
+     "Tiếng quạ có năng lượng kéo lên tận 20 kHz, hơi sáng và chói so với quạ ở khoảng cách trung bình"
+    ],
+    "strengths": [
+     "Cú hù–hù-hù rõ ở khoảng 4.6–7 s và 12.2–14.5 s với dải ~390 Hz cùng hài ~780 Hz, khớp mô tả",
+     "Quạ có cấu trúc formant rõ quanh 1.2, 2.1 và 3.3 kHz, hài và nhiễu dày, phù hợp tiếng khàn",
+     "Bố cục thời gian xen kẽ quạ và cú tạo nhịp 16 s hợp lý, chia thành hai nửa tương tự nhau",
+     "Chỉ số kỹ thuật tốt: không clip, true peak -4.7 dBTP, mối nối vòng lặp 0.03 dB, nền đêm nhẹ liên tục"
+    ]
    }
   }
  },
  "AT027": {
-  "score": 8.0,
-  "band": "PASS PREMIUM",
-  "issues": [],
+  "score": 6.8,
+  "band": "PASS STANDARD",
+  "issues": [
+   "Phổ trên 10 kHz khá nhiều năng lượng tím, hơi sáng cho lửa trại, có thể hơi chói",
+   "Tương quan L/R gần 0 (0.015) nên hai kênh gần như độc lập, ảnh âm thanh có thể kém tự nhiên, thiếu thành phần mono ở phần ầm trầm",
+   "Dạng sóng khá đều, chỉ có vài tiếng nổ lớn rõ (khoảng 1.2 s, 6.6 s, 10.9 s), động lực học thấp (LRA 0.6)",
+   "Chênh lệch đầu/cuối 2.01 dB có thể gây gập ghềnh nhẹ ở điểm nối vòng lặp",
+   "Tiếng ầm trầm dưới 200 Hz khá đều, ít chập chờn rõ rệt"
+  ],
   "evidence": {
    "checked_by": "planning/kenh-kinh-di/asset-bible-320/tools/qa_score.py",
-   "method": "đo file âm thanh (soundfile + ffmpeg ebur128)",
+   "method": "đo file âm thanh (soundfile + ffmpeg ebur128) + Claude vision đọc dạng sóng/phổ; chưa có người nghe thử",
    "file": "cine3d/kinhdi/audio/out/AT027.ogg",
    "sha1": "ffe6935bbb705995",
    "metrics": {
@@ -671,16 +1352,41 @@
     "loop_seam_db": 2.01,
     "centroid_hz": 4597,
     "bandwidth_hz": 4480
+   },
+   "tech_score": 5.7,
+   "spectrum_review": {
+    "model": "claude-sonnet-5-5",
+    "score": 6.8,
+    "matches_desc": true,
+    "issues": [
+     "Phổ trên 10 kHz khá nhiều năng lượng tím, hơi sáng cho lửa trại, có thể hơi chói",
+     "Tương quan L/R gần 0 (0.015) nên hai kênh gần như độc lập, ảnh âm thanh có thể kém tự nhiên, thiếu thành phần mono ở phần ầm trầm",
+     "Dạng sóng khá đều, chỉ có vài tiếng nổ lớn rõ (khoảng 1.2 s, 6.6 s, 10.9 s), động lực học thấp (LRA 0.6)",
+     "Chênh lệch đầu/cuối 2.01 dB có thể gây gập ghềnh nhẹ ở điểm nối vòng lặp",
+     "Tiếng ầm trầm dưới 200 Hz khá đều, ít chập chờn rõ rệt"
+    ],
+    "strengths": [
+     "Nhiều xung lách tách nhọn dạng vạch dọc trải 1–6 kHz với cộng hưởng ngắn, đúng đặc trưng củi nổ",
+     "Có vài tiếng nổ lớn dạng vạch dọc băng rộng lên tới 20 kHz, khớp mô tả",
+     "Lớp xì xào 2–6 kHz rõ ràng và lớp ầm trầm dày dưới 300 Hz tạo nhiều tầng",
+     "Không bị clip, true peak -3 dBTP an toàn, không có khoảng lặng"
+    ]
    }
   }
  },
  "AT028": {
-  "score": 8.0,
-  "band": "PASS PREMIUM",
-  "issues": [],
+  "score": 6.8,
+  "band": "PASS STANDARD",
+  "issues": [
+   "Waveform envelope is very uniform with little slow variation, so the slow lapping waves hitting the bank are barely visible",
+   "Strong, dense low-frequency energy below 200 Hz (50–100 Hz bands look bright and blocky) goes beyond the 200–3000 Hz flow band and may sound like rumble",
+   "L/R correlation of 0.035 is almost fully decorrelated, so the stereo image may feel overly wide or artificial",
+   "Bubble sine glides are not clearly distinguishable in the spectrogram, only vertical streaks around 1–3 kHz",
+   "LRA 0.5 means almost no dynamic change, so the sound is monotonous over 18 s"
+  ],
   "evidence": {
    "checked_by": "planning/kenh-kinh-di/asset-bible-320/tools/qa_score.py",
-   "method": "đo file âm thanh (soundfile + ffmpeg ebur128)",
+   "method": "đo file âm thanh (soundfile + ffmpeg ebur128) + Claude vision đọc dạng sóng/phổ; chưa có người nghe thử",
    "file": "cine3d/kinhdi/audio/out/AT028.ogg",
    "sha1": "66ed8f29e02ff2ca",
    "metrics": {
@@ -696,16 +1402,41 @@
     "loop_seam_db": 0.49,
     "centroid_hz": 1805,
     "bandwidth_hz": 2057
+   },
+   "tech_score": 5.7,
+   "spectrum_review": {
+    "model": "claude-sonnet-5-5",
+    "score": 6.8,
+    "matches_desc": true,
+    "issues": [
+     "Waveform envelope is very uniform with little slow variation, so the slow lapping waves hitting the bank are barely visible",
+     "Strong, dense low-frequency energy below 200 Hz (50–100 Hz bands look bright and blocky) goes beyond the 200–3000 Hz flow band and may sound like rumble",
+     "L/R correlation of 0.035 is almost fully decorrelated, so the stereo image may feel overly wide or artificial",
+     "Bubble sine glides are not clearly distinguishable in the spectrogram, only vertical streaks around 1–3 kHz",
+     "LRA 0.5 means almost no dynamic change, so the sound is monotonous over 18 s"
+    ],
+    "strengths": [
+     "Energy is concentrated at 200–3000 Hz with a gradual roll-off above 5 kHz, matching flowing water",
+     "Vertical streaks at 1–2 kHz suggest many small bubbles with a natural babbling texture",
+     "Loop seam of 0.49 dB, no clipping, no silence, and a safe true peak of -4.5 dBTP",
+     "Both channels have similar texture but different detail, giving an open outdoor feel",
+     "Centroid of about 1805 Hz is consistent with the babbling brook description"
+    ]
    }
   }
  },
  "AT029": {
-  "score": 8.0,
-  "band": "PASS PREMIUM",
-  "issues": [],
+  "score": 6.6,
+  "band": "PASS STANDARD",
+  "issues": [
+   "Dạng sóng gần như phẳng, ít biến thiên biên độ theo nhịp tay quay 2 vòng/giây nên phần điều biến chưa rõ",
+   "Dải cao 5k–20k là nhiễu đều, hơi giống noise nền, thiếu các xung cạch riêng biệt",
+   "Tương quan L/R 0.751 và hai kênh khá giống nhau, độ rộng stereo hạn chế",
+   "Sự dao động tốc độ chỉ thể hiện nhẹ ở dải ~3 kHz, tổng thể khá đơn điệu theo thời gian"
+  ],
   "evidence": {
    "checked_by": "planning/kenh-kinh-di/asset-bible-320/tools/qa_score.py",
-   "method": "đo file âm thanh (soundfile + ffmpeg ebur128)",
+   "method": "đo file âm thanh (soundfile + ffmpeg ebur128) + Claude vision đọc dạng sóng/phổ; chưa có người nghe thử",
    "file": "cine3d/kinhdi/audio/out/AT029.ogg",
    "sha1": "2526d08e697ae92c",
    "metrics": {
@@ -721,16 +1452,40 @@
     "loop_seam_db": 0.01,
     "centroid_hz": 4221,
     "bandwidth_hz": 4215
+   },
+   "tech_score": 5.7,
+   "spectrum_review": {
+    "model": "claude-sonnet-5-5",
+    "score": 6.5,
+    "matches_desc": true,
+    "issues": [
+     "Dạng sóng gần như phẳng, ít biến thiên biên độ theo nhịp tay quay 2 vòng/giây nên phần điều biến chưa rõ",
+     "Dải cao 5k–20k là nhiễu đều, hơi giống noise nền, thiếu các xung cạch riêng biệt",
+     "Tương quan L/R 0.751 và hai kênh khá giống nhau, độ rộng stereo hạn chế",
+     "Sự dao động tốc độ chỉ thể hiện nhẹ ở dải ~3 kHz, tổng thể khá đơn điệu theo thời gian"
+    ],
+    "strengths": [
+     "Có vạch xung dọc đều đặn trên toàn phổ, phù hợp với nhịp cóc và kéo phim",
+     "Dải thấp 50–200 Hz dày, có cấu trúc xung, tạo cảm giác động cơ cơ khí",
+     "Các vạch hài ổn định quanh 1.2 kHz, 3 kHz và 5 kHz, có độ lượn nhẹ khớp với tốc độ dao động",
+     "Vòng lặp khớp tốt (seam 0.01 dB), không clip, mức âm lượng hợp lý (-18.3 LUFS, TP -4.6 dBTP)"
+    ]
    }
   }
  },
  "AT030": {
-  "score": 8.0,
-  "band": "PASS PREMIUM",
-  "issues": [],
+  "score": 6.8,
+  "band": "PASS STANDARD",
+  "issues": [
+   "Đoạn nhiễu dải rộng 2,6–3,5 s (ma sát then) hơi đều và mờ, thiếu các xung trượt không đều nên hơi giống nhiễu hồng/băng thông",
+   "Chuỗi lạch cạch của chốt bi chỉ có khoảng 6–7 xung, thưa và nhỏ so với các sự kiện sau",
+   "Phần đuôi vang sau 4 s gần như chỉ có nhiễu nền, phòng vang ngắn khó xác nhận",
+   "Nhiều dải ngang ở tần thấp (50–200 Hz) kéo dài suốt clip trông như nhiễu nền nhân tạo",
+   "Loop seam 1,52 dB và tương quan L/R 0,717 không ảnh hưởng nhiều vì là one-shot"
+  ],
   "evidence": {
    "checked_by": "planning/kenh-kinh-di/asset-bible-320/tools/qa_score.py",
-   "method": "đo file âm thanh (soundfile + ffmpeg ebur128)",
+   "method": "đo file âm thanh (soundfile + ffmpeg ebur128) + Claude vision đọc dạng sóng/phổ; chưa có người nghe thử",
    "file": "cine3d/kinhdi/audio/out/AT030.ogg",
    "sha1": "0e212d4b49bddbbd",
    "metrics": {
@@ -746,16 +1501,42 @@
     "loop_seam_db": 1.52,
     "centroid_hz": 3521,
     "bandwidth_hz": 3247
+   },
+   "tech_score": 5.7,
+   "spectrum_review": {
+    "model": "claude-sonnet-5-5",
+    "score": 7.0,
+    "matches_desc": true,
+    "issues": [
+     "Đoạn nhiễu dải rộng 2,6–3,5 s (ma sát then) hơi đều và mờ, thiếu các xung trượt không đều nên hơi giống nhiễu hồng/băng thông",
+     "Chuỗi lạch cạch của chốt bi chỉ có khoảng 6–7 xung, thưa và nhỏ so với các sự kiện sau",
+     "Phần đuôi vang sau 4 s gần như chỉ có nhiễu nền, phòng vang ngắn khó xác nhận",
+     "Nhiều dải ngang ở tần thấp (50–200 Hz) kéo dài suốt clip trông như nhiễu nền nhân tạo",
+     "Loop seam 1,52 dB và tương quan L/R 0,717 không ảnh hưởng nhiều vì là one-shot"
+    ],
+    "strengths": [
+     "Cấu trúc thời gian khớp mô tả: chuỗi xung chốt bi ~0,5–1 s, cạch lò xo ~1,45 s và 1,62 s, then trượt 2,6–3,5 s, đóng cộp ~3,55 s",
+     "Cú đóng cộp có năng lượng tần thấp 50–200 Hz mạnh kèm các vạch cộng hưởng kim loại ở ~0,9k, 1,6k và 2,7k, nghe chắc và nặng",
+     "Cạch lò xo có các vạch hài ổn định ở 1,8k, 2,3k và 3k với đuôi tắt dần tự nhiên",
+     "Biến thiên động và phổ rõ ràng giữa các giai đoạn, không clip, true peak -3,2 dBTP an toàn",
+     "Hình ảnh stereo L/R hơi khác nhau tạo độ rộng hợp lý"
+    ]
    }
   }
  },
  "AT031": {
-  "score": 8.0,
-  "band": "PASS PREMIUM",
-  "issues": [],
+  "score": 6.8,
+  "band": "PASS STANDARD",
+  "issues": [
+   "Biên độ L và R lệch pha thời gian lớn: L đạt đỉnh khoảng 7–8 s, R khoảng 8–9 s, và kênh còn lại gần như im lặng ở nửa kia, nên panning trái→phải hơi cực đoan, ít tự nhiên và lr_corr thấp (0.235)",
+   "Các vạch hài của máy nổ ở 50–200 Hz là dải ngang gần như tĩnh, chưa thấy Doppler dịch tần rõ rệt khi xe đi qua",
+   "Độ sáng tần thấp vẫn mạnh ở cuối clip, nên chưa chắc có suy giảm 1/r và hấp thụ không khí đủ rõ khi xe xa",
+   "Trọng tâm phổ khá cao (3.6 kHz) và noise băng rộng dày, có thể làm lốp sỏi lấn át động cơ trầm",
+   "Loop seam 5.86 dB, nhưng là one-shot nên ít ảnh hưởng"
+  ],
   "evidence": {
    "checked_by": "planning/kenh-kinh-di/asset-bible-320/tools/qa_score.py",
-   "method": "đo file âm thanh (soundfile + ffmpeg ebur128)",
+   "method": "đo file âm thanh (soundfile + ffmpeg ebur128) + Claude vision đọc dạng sóng/phổ; chưa có người nghe thử",
    "file": "cine3d/kinhdi/audio/out/AT031.ogg",
    "sha1": "838027593b99b6c8",
    "metrics": {
@@ -771,16 +1552,42 @@
     "loop_seam_db": 5.86,
     "centroid_hz": 3659,
     "bandwidth_hz": 3717
+   },
+   "tech_score": 5.7,
+   "spectrum_review": {
+    "model": "claude-sonnet-5-5",
+    "score": 6.8,
+    "matches_desc": true,
+    "issues": [
+     "Biên độ L và R lệch pha thời gian lớn: L đạt đỉnh khoảng 7–8 s, R khoảng 8–9 s, và kênh còn lại gần như im lặng ở nửa kia, nên panning trái→phải hơi cực đoan, ít tự nhiên và lr_corr thấp (0.235)",
+     "Các vạch hài của máy nổ ở 50–200 Hz là dải ngang gần như tĩnh, chưa thấy Doppler dịch tần rõ rệt khi xe đi qua",
+     "Độ sáng tần thấp vẫn mạnh ở cuối clip, nên chưa chắc có suy giảm 1/r và hấp thụ không khí đủ rõ khi xe xa",
+     "Trọng tâm phổ khá cao (3.6 kHz) và noise băng rộng dày, có thể làm lốp sỏi lấn át động cơ trầm",
+     "Loop seam 5.86 dB, nhưng là one-shot nên ít ảnh hưởng"
+    ],
+    "strengths": [
+     "Đường bao biên độ tăng rồi giảm đối xứng, đúng kịch bản xe tới gần rồi đi xa",
+     "Noise dải 2–10 kHz mạnh nhất quanh 7–9 s, khớp với tiếng lốp nghiến sỏi mạnh lên khi xe ở gần",
+     "Có các vạch hài trầm 50–400 Hz tương ứng ống xả và nhịp đánh lửa, sáng nhất khi xe gần",
+     "Phổ nhiều lớp, từ trầm đến noise cao tần, có biến thiên theo thời gian",
+     "Không clipping, true peak -2.4 dBTP, không có đoạn im lặng"
+    ]
    }
   }
  },
  "AT032": {
-  "score": 8.0,
-  "band": "PASS PREMIUM",
-  "issues": [],
+  "score": 6.5,
+  "band": "PASS STANDARD",
+  "issues": [
+   "Các vạch dọc rất đều đặn ở dải cao (khoảng 0,5–1 s một vạch, trải tới 20 kHz) trông giống xung nhân tạo lặp, ít giống bước chân tự nhiên lác đác",
+   "Tràng cười ngắn không thấy rõ trong phổ, khó phân biệt với các formant của tiếng rì rầm",
+   "Dạng sóng khá phẳng, ít biến thiên động, chỉ vài đoạn nhô quanh 13,5 s và 15,5 s",
+   "Tương quan L/R thấp (0,186) và hai kênh khác nhau rõ, có thể gây cảm giác không gian không ổn định hoặc lệch pha khi nghe mono",
+   "Phần trầm 50–150 Hz khá đều kiểu noise, thiếu biến đổi chậm của nền phố"
+  ],
   "evidence": {
    "checked_by": "planning/kenh-kinh-di/asset-bible-320/tools/qa_score.py",
-   "method": "đo file âm thanh (soundfile + ffmpeg ebur128)",
+   "method": "đo file âm thanh (soundfile + ffmpeg ebur128) + Claude vision đọc dạng sóng/phổ; chưa có người nghe thử",
    "file": "cine3d/kinhdi/audio/out/AT032.ogg",
    "sha1": "c20a305375cb100b",
    "metrics": {
@@ -796,16 +1603,41 @@
     "loop_seam_db": 0.03,
     "centroid_hz": 1335,
     "bandwidth_hz": 2984
+   },
+   "tech_score": 5.7,
+   "spectrum_review": {
+    "model": "claude-sonnet-5-5",
+    "score": 6.3,
+    "matches_desc": true,
+    "issues": [
+     "Các vạch dọc rất đều đặn ở dải cao (khoảng 0,5–1 s một vạch, trải tới 20 kHz) trông giống xung nhân tạo lặp, ít giống bước chân tự nhiên lác đác",
+     "Tràng cười ngắn không thấy rõ trong phổ, khó phân biệt với các formant của tiếng rì rầm",
+     "Dạng sóng khá phẳng, ít biến thiên động, chỉ vài đoạn nhô quanh 13,5 s và 15,5 s",
+     "Tương quan L/R thấp (0,186) và hai kênh khác nhau rõ, có thể gây cảm giác không gian không ổn định hoặc lệch pha khi nghe mono",
+     "Phần trầm 50–150 Hz khá đều kiểu noise, thiếu biến đổi chậm của nền phố"
+    ],
+    "strengths": [
+     "Năng lượng tập trung ở 200–1000 Hz với các dải formant chồng lớp, hợp với tiếng đám đông nói xa không rõ lời",
+     "Có nền trầm dày đặc và độ vang mượt, phù hợp phố đêm",
+     "Vòng lặp tốt (chênh đầu/cuối 0,03 dB), không clip, không có đoạn im lặng",
+     "Mức -18,1 LUFS và true peak -5,2 dBTP an toàn, còn headroom để trộn"
+    ]
    }
   }
  },
  "AT033": {
-  "score": 8.0,
-  "band": "PASS PREMIUM",
-  "issues": [],
+  "score": 7.0,
+  "band": "PASS PRODUCTION",
+  "issues": [
+   "Dải thấp dưới 300 Hz là các dải ngang rất dày và bão hòa gần như phẳng, nghe có thể quá nặng nề và ít tự nhiên so với ù 60 Hz cùng hài",
+   "Tiếng rít flyback 15,7 kHz hiện ra như một đường mảnh khá rõ, có thể hơi nổi so với yêu cầu 'nhẹ'",
+   "Các chuỗi lạch cạch lặp lại khá giống nhau (cụm 1 và 4 gần như trùng), nên cảm giác hơi máy móc",
+   "Phổ tần cao của các xung kéo lên tới 20 kHz, có thể quá chói với phòng nhỏ",
+   "Tương quan L/R 0,77 và kênh R có vẻ ít xung hơn ở đầu, nhưng độ rộng stereo khá hạn chế"
+  ],
   "evidence": {
    "checked_by": "planning/kenh-kinh-di/asset-bible-320/tools/qa_score.py",
-   "method": "đo file âm thanh (soundfile + ffmpeg ebur128)",
+   "method": "đo file âm thanh (soundfile + ffmpeg ebur128) + Claude vision đọc dạng sóng/phổ; chưa có người nghe thử",
    "file": "cine3d/kinhdi/audio/out/AT033.ogg",
    "sha1": "9e5f9534b7afa569",
    "metrics": {
@@ -821,16 +1653,42 @@
     "loop_seam_db": 0.01,
     "centroid_hz": 5301,
     "bandwidth_hz": 5665
+   },
+   "tech_score": 5.7,
+   "spectrum_review": {
+    "model": "claude-sonnet-5-5",
+    "score": 7.2,
+    "matches_desc": true,
+    "issues": [
+     "Dải thấp dưới 300 Hz là các dải ngang rất dày và bão hòa gần như phẳng, nghe có thể quá nặng nề và ít tự nhiên so với ù 60 Hz cùng hài",
+     "Tiếng rít flyback 15,7 kHz hiện ra như một đường mảnh khá rõ, có thể hơi nổi so với yêu cầu 'nhẹ'",
+     "Các chuỗi lạch cạch lặp lại khá giống nhau (cụm 1 và 4 gần như trùng), nên cảm giác hơi máy móc",
+     "Phổ tần cao của các xung kéo lên tới 20 kHz, có thể quá chói với phòng nhỏ",
+     "Tương quan L/R 0,77 và kênh R có vẻ ít xung hơn ở đầu, nhưng độ rộng stereo khá hạn chế"
+    ],
+    "strengths": [
+     "Có các chuỗi xung đột biến rõ ràng theo từng cụm, khớp với tiếng đầu đọc ổ cứng lạch cạch và phím gõ",
+     "Có các cộng hưởng ở khoảng 1,5–2,5 kHz và 3–5 kHz tạo âm sắc cơ học đáng tin",
+     "Nền ù điện và hài tần thấp liên tục, kèm đường 15,7 kHz đúng tần số yêu cầu",
+     "Biến thiên mật độ giữa các cụm (thưa ở đầu, dày ở 5,7–7,6 s và 11,2–13,3 s) tạo chiều sâu",
+     "Vòng lặp mượt (seam 0,01 dB), không clip, true peak -4,7 dBTP an toàn"
+    ]
    }
   }
  },
  "AT034": {
-  "score": 8.0,
-  "band": "PASS PREMIUM",
-  "issues": [],
+  "score": 6.7,
+  "band": "PASS STANDARD",
+  "issues": [
+   "Phần xé 'roạt' (~1.2–1.8 s) dài khoảng 0.6 s nhưng có vẻ khởi đầu đột ngột, chưa thấy rõ độ tăng dần; năng lượng trải rộng từ 500 Hz đến 20 kHz, rộng hơn dải 1–7 kHz yêu cầu",
+   "Phổ có nhiều năng lượng ở dải trên 7 kHz (đến ~20 kHz) nên nghe có thể chói, giống noise trắng hơn sợi giấy",
+   "Nền tần thấp (<500 Hz) khá mạnh và đều suốt 5 s, giống noise nền/tiếng ù, làm giảm độ sạch của phòng nhỏ",
+   "Tờ thư bật (~3.4 s) rất ngắn, chỉ như một click, ít chi tiết và không có đuôi vang phòng rõ rệt",
+   "Tương quan L/R 0.844 và dạng sóng L/R gần giống nhau nên độ rộng không gian hạn chế"
+  ],
   "evidence": {
    "checked_by": "planning/kenh-kinh-di/asset-bible-320/tools/qa_score.py",
-   "method": "đo file âm thanh (soundfile + ffmpeg ebur128)",
+   "method": "đo file âm thanh (soundfile + ffmpeg ebur128) + Claude vision đọc dạng sóng/phổ; chưa có người nghe thử",
    "file": "cine3d/kinhdi/audio/out/AT034.ogg",
    "sha1": "2fe82048aef2f71e",
    "metrics": {
@@ -846,16 +1704,42 @@
     "loop_seam_db": 0.8,
     "centroid_hz": 5802,
     "bandwidth_hz": 3660
+   },
+   "tech_score": 5.7,
+   "spectrum_review": {
+    "model": "claude-sonnet-5-5",
+    "score": 6.6,
+    "matches_desc": true,
+    "issues": [
+     "Phần xé 'roạt' (~1.2–1.8 s) dài khoảng 0.6 s nhưng có vẻ khởi đầu đột ngột, chưa thấy rõ độ tăng dần; năng lượng trải rộng từ 500 Hz đến 20 kHz, rộng hơn dải 1–7 kHz yêu cầu",
+     "Phổ có nhiều năng lượng ở dải trên 7 kHz (đến ~20 kHz) nên nghe có thể chói, giống noise trắng hơn sợi giấy",
+     "Nền tần thấp (<500 Hz) khá mạnh và đều suốt 5 s, giống noise nền/tiếng ù, làm giảm độ sạch của phòng nhỏ",
+     "Tờ thư bật (~3.4 s) rất ngắn, chỉ như một click, ít chi tiết và không có đuôi vang phòng rõ rệt",
+     "Tương quan L/R 0.844 và dạng sóng L/R gần giống nhau nên độ rộng không gian hạn chế"
+    ],
+    "strengths": [
+     "Cấu trúc thời gian rõ ràng, đúng trình tự: sột soạt nhẹ, xé mạnh, rút thư (noise mềm), rồi bật thư",
+     "Sự kiện xé có biên độ và mật độ năng lượng lớn nhất, tạo điểm nhấn rõ so với các đoạn khác",
+     "Đoạn rút thư (~2.6–3.2 s) có noise mềm biên độ thấp, khớp mô tả",
+     "Không clipping, true peak -3 dBTP, mức âm lượng hợp lý",
+     "Có biến thiên động và khoảng lặng giữa các sự kiện"
+    ]
    }
   }
  },
  "AT035": {
-  "score": 8.0,
-  "band": "PASS PREMIUM",
-  "issues": [],
+  "score": 6.7,
+  "band": "PASS STANDARD",
+  "issues": [
+   "Phần vang hội trường trông ngắn hơn RT60 ~2,6 s: đuôi dạng sóng tắt khoảng 2,5 s, các mode gỗ cao chỉ kéo dài tới ~3,5 s",
+   "Nền sàn nhiễu băng rộng dưới 500 Hz kéo suốt 8 s, phổ có vẻ ồn và không im ắng như mô tả nền phòng xử",
+   "Năng lượng thịch 120 Hz kéo dài khá lâu và dày, có thể đục hoặc ù",
+   "Hai cú gõ có dạng sóng gần giống nhau, ít biến thiên giữa hai lần gõ",
+   "Tương quan L/R thấp 0,268 nên hình ảnh stereo có thể rộng bất thường, và LRA 23,8 lớn do phần sau gần như im"
+  ],
   "evidence": {
    "checked_by": "planning/kenh-kinh-di/asset-bible-320/tools/qa_score.py",
-   "method": "đo file âm thanh (soundfile + ffmpeg ebur128)",
+   "method": "đo file âm thanh (soundfile + ffmpeg ebur128) + Claude vision đọc dạng sóng/phổ; chưa có người nghe thử",
    "file": "cine3d/kinhdi/audio/out/AT035.ogg",
    "sha1": "d9d1e95127fc6b75",
    "metrics": {
@@ -871,6 +1755,1098 @@
     "loop_seam_db": 0.14,
     "centroid_hz": 1896,
     "bandwidth_hz": 3336
+   },
+   "tech_score": 5.7,
+   "spectrum_review": {
+    "model": "claude-sonnet-5-5",
+    "score": 6.6,
+    "matches_desc": true,
+    "issues": [
+     "Phần vang hội trường trông ngắn hơn RT60 ~2,6 s: đuôi dạng sóng tắt khoảng 2,5 s, các mode gỗ cao chỉ kéo dài tới ~3,5 s",
+     "Nền sàn nhiễu băng rộng dưới 500 Hz kéo suốt 8 s, phổ có vẻ ồn và không im ắng như mô tả nền phòng xử",
+     "Năng lượng thịch 120 Hz kéo dài khá lâu và dày, có thể đục hoặc ù",
+     "Hai cú gõ có dạng sóng gần giống nhau, ít biến thiên giữa hai lần gõ",
+     "Tương quan L/R thấp 0,268 nên hình ảnh stereo có thể rộng bất thường, và LRA 23,8 lớn do phần sau gần như im"
+    ],
+    "strengths": [
+     "Có hai xung gõ rõ ràng tại ~0,6 s và ~1,25 s với transient rộng băng tới 20 kHz, đúng kiểu búa gõ hai lần",
+     "Các vạch mode gỗ thấy rõ quanh 0,8 kHz, 1,7 kHz, 2,9 kHz và thêm khoảng 4 kHz, khớp mô tả",
+     "Có khối thịch bàn mạnh quanh 80–150 Hz đúng yêu cầu",
+     "Đuôi vang tắt dần tự nhiên, không clip (true peak -2,8 dBTP)",
+     "Cấu trúc nhiều lớp: xung, mode cộng hưởng, thịch thấp và vang"
+    ]
+   }
+  }
+ },
+ "BC001": {
+  "score": 6.4,
+  "band": "PASS STANDARD",
+  "issues": [
+   "Mặt bàn màu xám nhạt, không giống gỗ tối màu như yêu cầu",
+   "Ánh sáng ấm yếu, đèn bàn đỏ không chiếu ra vùng sáng ấm rõ ràng, vệt sáng trắng lạnh",
+   "Bộ ấm trà và đĩa chiếm nhiều chỗ, lệch chủ đề điều tra hồ sơ",
+   "Giấy tờ ít và phẳng, chưa có độ hỗn độn của hồ sơ điều tra",
+   "Hộp hồ sơ đơn giản, thiếu nhãn hay chi tiết",
+   "Cảnh quá tối và nhiễu hạt, phần nền phía trái gần như đen",
+   "Khung đèn mảnh, hình khối thô"
+  ],
+  "evidence": {
+   "checked_by": "planning/kenh-kinh-di/asset-bible-320/tools/qa_score.py",
+   "method": "render preview + kiểm tra tự động + Claude vision",
+   "preview": "cine3d/kinhdi/previews/BC001.jpg",
+   "sha1": "bdd71b6da3db9b3d",
+   "image": {
+    "w": 960,
+    "h": 540,
+    "mean": 0.157,
+    "std": 0.189,
+    "p95": 0.627
+   },
+   "render_meta": {
+    "tris": 64922,
+    "meshes": 45,
+    "buildMs": 190,
+    "renderMs": 2427
+   },
+   "vision": {
+    "model": "claude-sonnet-5-5",
+    "rubric": "v1",
+    "score": 6.4,
+    "recognizable": true,
+    "safety_ok": true,
+    "period_ok": true,
+    "issues": [
+     "Mặt bàn màu xám nhạt, không giống gỗ tối màu như yêu cầu",
+     "Ánh sáng ấm yếu, đèn bàn đỏ không chiếu ra vùng sáng ấm rõ ràng, vệt sáng trắng lạnh",
+     "Bộ ấm trà và đĩa chiếm nhiều chỗ, lệch chủ đề điều tra hồ sơ",
+     "Giấy tờ ít và phẳng, chưa có độ hỗn độn của hồ sơ điều tra",
+     "Hộp hồ sơ đơn giản, thiếu nhãn hay chi tiết",
+     "Cảnh quá tối và nhiễu hạt, phần nền phía trái gần như đen",
+     "Khung đèn mảnh, hình khối thô"
+    ],
+    "strengths": [
+     "Nhận ra bàn điều tra với đèn bàn, hộp hồ sơ, giấy tờ và bảng ghim ghi chú",
+     "Bố cục chéo có chiều sâu, ánh sáng tương phản tạo không khí bí ẩn",
+     "Bảng ghim giấy ở nền tăng chất điều tra",
+     "Bộ ấm trà có chi tiết và phản chiếu tốt",
+     "Không có yếu tố vi phạm an toàn, phù hợp thời kỳ"
+    ]
+   }
+  }
+ },
+ "BC002": {
+  "score": 6.6,
+  "band": "PASS STANDARD",
+  "issues": [
+   "Không thấy bụi lơ lửng rõ rệt trong khung hình",
+   "Hộp các-tông lặp lại, nhãn chỉ là vạch mờ, không đọc được số đánh số",
+   "Ảnh preview ghép nhiều góc nhìn lặp lại, bố cục bị cắt thành dải",
+   "Đèn huỳnh quang chỉ sáng điểm, ít tạo vệt sáng hay phản chiếu lên sàn và kệ",
+   "Sàn và trần quá tối, thiếu chi tiết chất liệu"
+  ],
+  "evidence": {
+   "checked_by": "planning/kenh-kinh-di/asset-bible-320/tools/qa_score.py",
+   "method": "render preview + kiểm tra tự động + Claude vision",
+   "preview": "cine3d/kinhdi/previews/BC002.jpg",
+   "sha1": "239bf553d89c71cc",
+   "image": {
+    "w": 1920,
+    "h": 540,
+    "mean": 0.12,
+    "std": 0.092,
+    "p95": 0.263
+   },
+   "render_meta": {
+    "tris": 1164,
+    "meshes": 102,
+    "buildMs": 122,
+    "renderMs": 1776
+   },
+   "vision": {
+    "model": "claude-sonnet-5-5",
+    "rubric": "v1",
+    "score": 6.6,
+    "recognizable": true,
+    "safety_ok": true,
+    "period_ok": true,
+    "issues": [
+     "Không thấy bụi lơ lửng rõ rệt trong khung hình",
+     "Hộp các-tông lặp lại, nhãn chỉ là vạch mờ, không đọc được số đánh số",
+     "Ảnh preview ghép nhiều góc nhìn lặp lại, bố cục bị cắt thành dải",
+     "Đèn huỳnh quang chỉ sáng điểm, ít tạo vệt sáng hay phản chiếu lên sàn và kệ",
+     "Sàn và trần quá tối, thiếu chi tiết chất liệu"
+    ],
+    "strengths": [
+     "Nhận ra ngay phòng lưu trữ với kệ kim loại và hộp các-tông xếp dãy",
+     "Phối cảnh hành lang sâu tạo không khí bí ẩn",
+     "Ánh sáng tối, tương phản thấp phù hợp phong cách điện ảnh",
+     "Tỷ lệ kệ và hộp hợp lý, có nhãn trên hộp",
+     "Không có yếu tố vi phạm an toàn"
+    ]
+   }
+  }
+ },
+ "BC003": {
+  "score": 6.2,
+  "band": "PASS STANDARD",
+  "issues": [
+   "Chỉ thấy rõ một ghế; ghế thứ hai bị khuất trong bóng tối nên khó xác nhận có đủ hai ghế",
+   "Tường và sàn quá tối, thiếu chi tiết chất liệu; tường không rõ là màu xám",
+   "Mặt bàn trông như vật liệu phẳng, chưa giống kim loại, không có phản chiếu",
+   "Bóng đèn treo nằm sát mép khung hình, dây treo gần như không thấy",
+   "Bảng đen hoặc cửa sổ lớn trên tường hơi trống và thiếu giải thích",
+   "Ánh sáng từ đèn không tạo vòng sáng rõ trên bàn; tờ giấy phát sáng quá mức",
+   "Không có dấu hiệu thời kỳ cụ thể để nhận biết nội thất thay theo thời kỳ"
+  ],
+  "evidence": {
+   "checked_by": "planning/kenh-kinh-di/asset-bible-320/tools/qa_score.py",
+   "method": "render preview + kiểm tra tự động + Claude vision",
+   "preview": "cine3d/kinhdi/previews/BC003.jpg",
+   "sha1": "15beee51a0086c52",
+   "image": {
+    "w": 960,
+    "h": 540,
+    "mean": 0.112,
+    "std": 0.099,
+    "p95": 0.239
+   },
+   "render_meta": {
+    "tris": 712,
+    "meshes": 43,
+    "buildMs": 74,
+    "renderMs": 1335
+   },
+   "vision": {
+    "model": "claude-sonnet-5-5",
+    "rubric": "v1",
+    "score": 6.2,
+    "recognizable": true,
+    "safety_ok": true,
+    "period_ok": true,
+    "issues": [
+     "Chỉ thấy rõ một ghế; ghế thứ hai bị khuất trong bóng tối nên khó xác nhận có đủ hai ghế",
+     "Tường và sàn quá tối, thiếu chi tiết chất liệu; tường không rõ là màu xám",
+     "Mặt bàn trông như vật liệu phẳng, chưa giống kim loại, không có phản chiếu",
+     "Bóng đèn treo nằm sát mép khung hình, dây treo gần như không thấy",
+     "Bảng đen hoặc cửa sổ lớn trên tường hơi trống và thiếu giải thích",
+     "Ánh sáng từ đèn không tạo vòng sáng rõ trên bàn; tờ giấy phát sáng quá mức",
+     "Không có dấu hiệu thời kỳ cụ thể để nhận biết nội thất thay theo thời kỳ"
+    ],
+    "strengths": [
+     "Bố cục phòng thẩm vấn dễ nhận ra với bàn ở giữa và đèn treo phía trên",
+     "Không khí tối, căng thẳng, hợp phong cách phim tài liệu bí ẩn",
+     "Điểm nhấn ánh sáng trên tờ giấy và cốc tạo tiêu điểm thị giác",
+     "Sàn gạch ô vuông và tường thô tạo cảm giác phòng giam, thể chế",
+     "Không có yếu tố vi phạm an toàn, không logo"
+    ]
+   }
+  }
+ },
+ "BC004": {
+  "score": 6.4,
+  "band": "PASS STANDARD",
+  "issues": [
+   "Ảnh quá tối, vùng góc trái và phải gần như đen, mất chi tiết",
+   "Máy đánh chữ nhỏ và mờ, khó nhận ra rõ từ xa",
+   "Chồng báo trông như khối trắng phẳng, thiếu chi tiết tờ giấy",
+   "Bàn ghế đơn giản, chất liệu gỗ thiếu họa tiết và độ bóng",
+   "Đèn treo chỉ có quầng sáng nhưng chiếu sáng lên bàn yếu, thiếu đổ bóng thuyết phục",
+   "Chưa thể hiện rõ dấu hiệu của một giai đoạn cụ thể trong 1841–1984",
+   "Vật thể góc phải dưới bị cắt và khó đọc"
+  ],
+  "evidence": {
+   "checked_by": "planning/kenh-kinh-di/asset-bible-320/tools/qa_score.py",
+   "method": "render preview + kiểm tra tự động + Claude vision",
+   "preview": "cine3d/kinhdi/previews/BC004.jpg",
+   "sha1": "23a2faf052fa1c80",
+   "image": {
+    "w": 960,
+    "h": 540,
+    "mean": 0.103,
+    "std": 0.092,
+    "p95": 0.267
+   },
+   "render_meta": {
+    "tris": 2186,
+    "meshes": 84,
+    "buildMs": 89,
+    "renderMs": 2291
+   },
+   "vision": {
+    "model": "claude-sonnet-5-5",
+    "rubric": "v1",
+    "score": 6.4,
+    "recognizable": true,
+    "safety_ok": true,
+    "period_ok": true,
+    "issues": [
+     "Ảnh quá tối, vùng góc trái và phải gần như đen, mất chi tiết",
+     "Máy đánh chữ nhỏ và mờ, khó nhận ra rõ từ xa",
+     "Chồng báo trông như khối trắng phẳng, thiếu chi tiết tờ giấy",
+     "Bàn ghế đơn giản, chất liệu gỗ thiếu họa tiết và độ bóng",
+     "Đèn treo chỉ có quầng sáng nhưng chiếu sáng lên bàn yếu, thiếu đổ bóng thuyết phục",
+     "Chưa thể hiện rõ dấu hiệu của một giai đoạn cụ thể trong 1841–1984",
+     "Vật thể góc phải dưới bị cắt và khó đọc"
+    ],
+    "strengths": [
+     "Bố cục căn phòng lớn với nhiều bàn, cột và đèn treo đúng mô tả tòa soạn",
+     "Không khí tối, bí ẩn và điện ảnh với tông nâu ấm đối lập cửa sổ xanh lạnh",
+     "Đèn chụp hình nón có quầng sáng tạo chiều sâu",
+     "Phối cảnh và tỷ lệ bàn ghế hợp lý, có lớp tiền cảnh, trung cảnh, hậu cảnh",
+     "Có letterbox và grain tạo cảm giác phim",
+     "Không có nội dung vi phạm an toàn"
+    ]
+   }
+  }
+ },
+ "BC005": {
+  "score": 6.4,
+  "band": "PASS STANDARD",
+  "issues": [
+   "Cảnh giống rừng thông trên đồng tuyết phẳng hơn là sườn núi/đèo trọc dốc; thiếu địa hình dốc và đường chân trời núi",
+   "Gió thổi bụi tuyết chỉ thể hiện qua vài hạt nhỏ và dải sương mỏng, chưa rõ chuyển động",
+   "Cây tùng dạng low-poly, hình khối lặp lại, nằm khá gần chứ chưa lùi xa như mô tả",
+   "Mặt tuyết phẳng, thiếu chi tiết bề mặt, vệt gió và độ nhấp nhô",
+   "Dải sương nằm ngang trông hơi giả, có cạnh cứng",
+   "Hình ảnh nhiễu hạt và hơi tối, tương phản thấp ở tiền cảnh"
+  ],
+  "evidence": {
+   "checked_by": "planning/kenh-kinh-di/asset-bible-320/tools/qa_score.py",
+   "method": "render preview + kiểm tra tự động + Claude vision",
+   "preview": "cine3d/kinhdi/previews/BC005.jpg",
+   "sha1": "f0b6e7f82f85a1e7",
+   "image": {
+    "w": 1920,
+    "h": 540,
+    "mean": 0.293,
+    "std": 0.223,
+    "p95": 0.596
+   },
+   "render_meta": {
+    "tris": 59468,
+    "meshes": 28,
+    "buildMs": 223,
+    "renderMs": 2683
+   },
+   "vision": {
+    "model": "claude-sonnet-5-5",
+    "rubric": "v1",
+    "score": 6.4,
+    "recognizable": true,
+    "safety_ok": true,
+    "period_ok": true,
+    "issues": [
+     "Cảnh giống rừng thông trên đồng tuyết phẳng hơn là sườn núi/đèo trọc dốc; thiếu địa hình dốc và đường chân trời núi",
+     "Gió thổi bụi tuyết chỉ thể hiện qua vài hạt nhỏ và dải sương mỏng, chưa rõ chuyển động",
+     "Cây tùng dạng low-poly, hình khối lặp lại, nằm khá gần chứ chưa lùi xa như mô tả",
+     "Mặt tuyết phẳng, thiếu chi tiết bề mặt, vệt gió và độ nhấp nhô",
+     "Dải sương nằm ngang trông hơi giả, có cạnh cứng",
+     "Hình ảnh nhiễu hạt và hơi tối, tương phản thấp ở tiền cảnh"
+    ],
+    "strengths": [
+     "Bảng màu xanh đen lạnh tạo không khí bí ẩn, đúng phong cách điện ảnh tối",
+     "Rặng tuyết tùng phủ tuyết có silhouette rõ, chiều sâu nhiều lớp",
+     "Sương mù mỏng tạo chiều sâu khí quyển",
+     "Bố cục stereo ổn, không có lỗi kỹ thuật nặng",
+     "Không có yếu tố vi phạm an toàn"
+    ]
+   }
+  }
+ },
+ "BC006": {
+  "score": 6.4,
+  "band": "PASS STANDARD",
+  "issues": [
+   "Cây thông lớn chỉ thấy phần thân dưới, tán bị cắt khỏi khung hình nên bố cục hơi lạ",
+   "Lửa trại tàn nhỏ và nằm khá xa gốc cây, chưa thật sự 'dưới gốc cây'",
+   "Tuyết trên cây lớn gần như không thấy, chưa đạt 'phủ tuyết dày'",
+   "Mặt tuyết phẳng, ít chi tiết, thiếu dấu chân hay độ gồ ghề",
+   "Đống than hồng nhỏ, ánh sáng cam yếu, chi tiết củi và đá còn thô"
+  ],
+  "evidence": {
+   "checked_by": "planning/kenh-kinh-di/asset-bible-320/tools/qa_score.py",
+   "method": "render preview + kiểm tra tự động + Claude vision",
+   "preview": "cine3d/kinhdi/previews/BC006.jpg",
+   "sha1": "8b1f9da1b182408b",
+   "image": {
+    "w": 1920,
+    "h": 540,
+    "mean": 0.303,
+    "std": 0.176,
+    "p95": 0.51
+   },
+   "render_meta": {
+    "tris": 25958,
+    "meshes": 27,
+    "buildMs": 178,
+    "renderMs": 2913
+   },
+   "vision": {
+    "model": "claude-sonnet-5-5",
+    "rubric": "v1",
+    "score": 6.4,
+    "recognizable": true,
+    "safety_ok": true,
+    "period_ok": true,
+    "issues": [
+     "Cây thông lớn chỉ thấy phần thân dưới, tán bị cắt khỏi khung hình nên bố cục hơi lạ",
+     "Lửa trại tàn nhỏ và nằm khá xa gốc cây, chưa thật sự 'dưới gốc cây'",
+     "Tuyết trên cây lớn gần như không thấy, chưa đạt 'phủ tuyết dày'",
+     "Mặt tuyết phẳng, ít chi tiết, thiếu dấu chân hay độ gồ ghề",
+     "Đống than hồng nhỏ, ánh sáng cam yếu, chi tiết củi và đá còn thô"
+    ],
+    "strengths": [
+     "Ánh cam của than hồng tương phản đẹp với tông xanh lạnh, tạo không khí bí ẩn",
+     "Sương mù và các lớp cây phía xa tạo chiều sâu",
+     "Phong cách low-poly nhất quán, hạt tuyết rơi tăng không khí",
+     "Ảnh stereo trái/phải ổn định, không có lỗi kỹ thuật nặng"
+    ]
+   }
+  }
+ },
+ "BC007": {
+  "score": 5.6,
+  "band": "PASS BASIC",
+  "issues": [
+   "Cảnh quá tối, chi tiết cây thông và địa hình gần như chìm trong bóng đen",
+   "Cây thông low-poly thô, thiếu tán lá và cành đặc trưng của rừng thông Tây Bắc Mỹ",
+   "Con đường đất chưa ngoằn ngoèo rõ ràng, tương phản thấp với nền",
+   "Mưa là các vệt mảnh đều, thiếu độ sâu và không thấy chế độ tuyết",
+   "Đá và địa hình khối thô, chất liệu phẳng",
+   "Sương mù xa nhạt, thiếu điểm nhấn ánh sáng điện ảnh"
+  ],
+  "evidence": {
+   "checked_by": "planning/kenh-kinh-di/asset-bible-320/tools/qa_score.py",
+   "method": "render preview + kiểm tra tự động + Claude vision",
+   "preview": "cine3d/kinhdi/previews/BC007.jpg",
+   "sha1": "80693abc7a83268e",
+   "image": {
+    "w": 1920,
+    "h": 540,
+    "mean": 0.106,
+    "std": 0.073,
+    "p95": 0.239
+   },
+   "render_meta": {
+    "tris": 40472,
+    "meshes": 20,
+    "buildMs": 128,
+    "renderMs": 2275
+   },
+   "vision": {
+    "model": "claude-sonnet-5-5",
+    "rubric": "v1",
+    "score": 5.6,
+    "recognizable": true,
+    "safety_ok": true,
+    "period_ok": true,
+    "issues": [
+     "Cảnh quá tối, chi tiết cây thông và địa hình gần như chìm trong bóng đen",
+     "Cây thông low-poly thô, thiếu tán lá và cành đặc trưng của rừng thông Tây Bắc Mỹ",
+     "Con đường đất chưa ngoằn ngoèo rõ ràng, tương phản thấp với nền",
+     "Mưa là các vệt mảnh đều, thiếu độ sâu và không thấy chế độ tuyết",
+     "Đá và địa hình khối thô, chất liệu phẳng",
+     "Sương mù xa nhạt, thiếu điểm nhấn ánh sáng điện ảnh"
+    ],
+    "strengths": [
+     "Không khí đêm mưa u ám phù hợp phong cách bí ẩn",
+     "Hạt mưa rõ, tạo cảm giác chuyển động",
+     "Bố cục có đường dẫn mắt vào sâu và sương mù xa",
+     "Hình ảnh stereo hai mắt nhất quán, không lỗi kỹ thuật nặng"
+    ]
+   }
+  }
+ },
+ "BC008": {
+  "score": 6.3,
+  "band": "PASS STANDARD",
+  "issues": [
+   "Bãi cát phẳng, trống và thiếu chi tiết bề mặt (không có vết sóng cát, rong biển, dấu chân)",
+   "Nước biển chỉ là một dải tối nhỏ ở chân trời, chưa thể hiện rõ nước xám và sóng vỗ",
+   "Cây dạng low-poly khối thô, cửa sổ nhà đơn giản",
+   "Bờ kè và bậc thang texture phẳng, ánh sáng còn đều, thiếu độ tương phản điện ảnh",
+   "Bố cục lệch phải, nửa trái trống"
+  ],
+  "evidence": {
+   "checked_by": "planning/kenh-kinh-di/asset-bible-320/tools/qa_score.py",
+   "method": "render preview + kiểm tra tự động + Claude vision",
+   "preview": "cine3d/kinhdi/previews/BC008.jpg",
+   "sha1": "612bf656ccad785e",
+   "image": {
+    "w": 1920,
+    "h": 540,
+    "mean": 0.556,
+    "std": 0.153,
+    "p95": 0.714
+   },
+   "render_meta": {
+    "tris": 70824,
+    "meshes": 103,
+    "buildMs": 162,
+    "renderMs": 2594
+   },
+   "vision": {
+    "model": "claude-sonnet-5-5",
+    "rubric": "v1",
+    "score": 6.3,
+    "recognizable": true,
+    "safety_ok": true,
+    "period_ok": true,
+    "issues": [
+     "Bãi cát phẳng, trống và thiếu chi tiết bề mặt (không có vết sóng cát, rong biển, dấu chân)",
+     "Nước biển chỉ là một dải tối nhỏ ở chân trời, chưa thể hiện rõ nước xám và sóng vỗ",
+     "Cây dạng low-poly khối thô, cửa sổ nhà đơn giản",
+     "Bờ kè và bậc thang texture phẳng, ánh sáng còn đều, thiếu độ tương phản điện ảnh",
+     "Bố cục lệch phải, nửa trái trống"
+    ],
+    "strengths": [
+     "Không khí sớm âm u, sương mù xám phù hợp tông bí ẩn",
+     "Bờ kè đá, bậc thang, lan can và đèn đường gợi đúng bối cảnh Adelaide thập niên 1940",
+     "Dãy nhà ven biển đúng thời kỳ, chiều sâu tốt nhờ sương",
+     "Không có yếu tố vi phạm an toàn, render stereo ổn định"
+    ]
+   }
+  }
+ },
+ "BC009": {
+  "score": 6.6,
+  "band": "PASS STANDARD",
+  "issues": [
+   "Không thấy rõ nguồn ánh trăng; ánh sáng trăng và bóng đổ yếu",
+   "Hàng nho thành các khối low-poly thô, thiếu chi tiết giàn nho",
+   "Lối đất quá rộng và nhẵn, giống con đường trơn, ít chất liệu đất",
+   "Hàng bách ở xa nhỏ, chỉ một cụm bách lớn nổi bật; chưa thật thẳng tắp dọc lối",
+   "Có nhiễu hạt và độ tương phản thấp, vùng tối hơi bết"
+  ],
+  "evidence": {
+   "checked_by": "planning/kenh-kinh-di/asset-bible-320/tools/qa_score.py",
+   "method": "render preview + kiểm tra tự động + Claude vision",
+   "preview": "cine3d/kinhdi/previews/BC009.jpg",
+   "sha1": "05c46c4ddbcae645",
+   "image": {
+    "w": 960,
+    "h": 540,
+    "mean": 0.179,
+    "std": 0.091,
+    "p95": 0.322
+   },
+   "render_meta": {
+    "tris": 52922,
+    "meshes": 10,
+    "buildMs": 126,
+    "renderMs": 1590
+   },
+   "vision": {
+    "model": "claude-sonnet-5-5",
+    "rubric": "v1",
+    "score": 6.6,
+    "recognizable": true,
+    "safety_ok": true,
+    "period_ok": true,
+    "issues": [
+     "Không thấy rõ nguồn ánh trăng; ánh sáng trăng và bóng đổ yếu",
+     "Hàng nho thành các khối low-poly thô, thiếu chi tiết giàn nho",
+     "Lối đất quá rộng và nhẵn, giống con đường trơn, ít chất liệu đất",
+     "Hàng bách ở xa nhỏ, chỉ một cụm bách lớn nổi bật; chưa thật thẳng tắp dọc lối",
+     "Có nhiễu hạt và độ tương phản thấp, vùng tối hơi bết"
+    ],
+    "strengths": [
+     "Không khí đêm xanh lam bí ẩn, bầu trời đầy sao",
+     "Ngôi nhà nông trại có cửa sổ sáng ấm tạo điểm nhấn và tương phản màu",
+     "Bố cục đường dẫn mắt về cây bách ở trung tâm",
+     "Hàng nho hai bên tạo chiều sâu và nhận ra bối cảnh Tuscany",
+     "Khung hình điện ảnh với letterbox"
+    ]
+   }
+  }
+ },
+ "BC010": {
+  "score": 6.3,
+  "band": "PASS STANDARD",
+  "issues": [
+   "Cây thân trắng mảnh trụi lá, ít giống bạch dương (thiếu vết sọc đen trên vỏ, không có tán lá)",
+   "Rêu xám không rõ, mặt đất chủ yếu là cỏ khô và màu xanh xám nhạt",
+   "Đá low-poly còn thô, các khối đá lớn ở góc trên trông phẳng và góc cạnh",
+   "Sương thấp mỏng, chưa tạo được độ sâu thật sự ở tiền cảnh",
+   "Ảnh dạng stereo side-by-side, độ tương phản thấp và hơi phẳng"
+  ],
+  "evidence": {
+   "checked_by": "planning/kenh-kinh-di/asset-bible-320/tools/qa_score.py",
+   "method": "render preview + kiểm tra tự động + Claude vision",
+   "preview": "cine3d/kinhdi/previews/BC010.jpg",
+   "sha1": "986fbba632635a5e",
+   "image": {
+    "w": 1920,
+    "h": 540,
+    "mean": 0.458,
+    "std": 0.14,
+    "p95": 0.678
+   },
+   "render_meta": {
+    "tris": 47594,
+    "meshes": 26,
+    "buildMs": 137,
+    "renderMs": 2040
+   },
+   "vision": {
+    "model": "claude-sonnet-5-5",
+    "rubric": "v1",
+    "score": 6.3,
+    "recognizable": true,
+    "safety_ok": true,
+    "period_ok": true,
+    "issues": [
+     "Cây thân trắng mảnh trụi lá, ít giống bạch dương (thiếu vết sọc đen trên vỏ, không có tán lá)",
+     "Rêu xám không rõ, mặt đất chủ yếu là cỏ khô và màu xanh xám nhạt",
+     "Đá low-poly còn thô, các khối đá lớn ở góc trên trông phẳng và góc cạnh",
+     "Sương thấp mỏng, chưa tạo được độ sâu thật sự ở tiền cảnh",
+     "Ảnh dạng stereo side-by-side, độ tương phản thấp và hơi phẳng"
+    ],
+    "strengths": [
+     "Không khí lạnh, mờ sương, đúng phong cách bí ẩn",
+     "Địa hình thung lũng dốc có bố cục sâu, có đường dẫn mắt",
+     "Bảng màu xám xanh đồng nhất, mang tính điện ảnh",
+     "Cỏ khô rải rác tạo chi tiết bề mặt và lớp tiền cảnh",
+     "Không có yếu tố vi phạm an toàn"
+    ]
+   }
+  }
+ },
+ "BC011": {
+  "score": 6.6,
+  "band": "PASS STANDARD",
+  "issues": [
+   "Giường quá đơn giản, chăn gối thiếu chi tiết và độ nhăn vải",
+   "Tủ đầu giường và bàn cạnh cửa sổ là khối hộp thô, thiếu chi tiết",
+   "Rèm chưa đủ dày, nếp gấp ít, nhìn phẳng",
+   "Giấy dán tường hoa lặp lại, họa tiết mờ, chưa rõ chất liệu",
+   "Thiếu đồ vật nhận diện thời kỳ (điện thoại bàn, radio, TV) nên khó phân biệt 1970 hay 2009",
+   "Cửa sổ xanh phẳng, không có cảnh ngoài hay ánh sáng khuếch tán",
+   "Sàn trơn, không có thảm hay chất liệu"
+  ],
+  "evidence": {
+   "checked_by": "planning/kenh-kinh-di/asset-bible-320/tools/qa_score.py",
+   "method": "render preview + kiểm tra tự động + Claude vision",
+   "preview": "cine3d/kinhdi/previews/BC011.jpg",
+   "sha1": "b8c1e8e660af3483",
+   "image": {
+    "w": 960,
+    "h": 540,
+    "mean": 0.196,
+    "std": 0.152,
+    "p95": 0.498
+   },
+   "render_meta": {
+    "tris": 864,
+    "meshes": 50,
+    "buildMs": 132,
+    "renderMs": 2450
+   },
+   "vision": {
+    "model": "claude-sonnet-5-5",
+    "rubric": "v1",
+    "score": 6.6,
+    "recognizable": true,
+    "safety_ok": true,
+    "period_ok": true,
+    "issues": [
+     "Giường quá đơn giản, chăn gối thiếu chi tiết và độ nhăn vải",
+     "Tủ đầu giường và bàn cạnh cửa sổ là khối hộp thô, thiếu chi tiết",
+     "Rèm chưa đủ dày, nếp gấp ít, nhìn phẳng",
+     "Giấy dán tường hoa lặp lại, họa tiết mờ, chưa rõ chất liệu",
+     "Thiếu đồ vật nhận diện thời kỳ (điện thoại bàn, radio, TV) nên khó phân biệt 1970 hay 2009",
+     "Cửa sổ xanh phẳng, không có cảnh ngoài hay ánh sáng khuếch tán",
+     "Sàn trơn, không có thảm hay chất liệu"
+    ],
+    "strengths": [
+     "Nhận ra ngay phòng khách sạn nhỏ với giường đơn, đèn ngủ, rèm và cửa sổ",
+     "Ánh sáng đèn ngủ ấm tương phản với ánh xanh đêm ngoài cửa sổ, tạo không khí bí ẩn điện ảnh",
+     "Bố cục góc máy có chiều sâu, letterbox điện ảnh",
+     "Giấy dán tường hoa hợp phong cách châu Âu cổ điển",
+     "Không có yếu tố vi phạm an toàn"
+    ]
+   }
+  }
+ },
+ "BC012": {
+  "score": 5.8,
+  "band": "PASS BASIC",
+  "issues": [
+   "Các vali trông giống hộp khối vuông, thiếu tay cầm, khóa, đai da nên khó nhận ra là vali",
+   "Thẻ số chỉ là mảnh giấy trắng nhỏ, không đọc được số",
+   "Nửa dưới khung hình (mặt trước quầy và sàn) quá tối, trống, thiếu chi tiết",
+   "Ánh đèn vàng yếu, hai đèn treo chưa tạo vệt sáng rõ trên quầy và kệ",
+   "Quầy gỗ phẳng, thiếu chi tiết như chuông, sổ ghi, cửa chắn hay song sắt",
+   "Màu sắc các hộp na ná nhau, vật liệu chưa thuyết phục, nhiễu hạt khá nhiều",
+   "Tường bên trái và bên phải trống, thiếu đồ trang trí như đồng hồ, bảng giờ tàu"
+  ],
+  "evidence": {
+   "checked_by": "planning/kenh-kinh-di/asset-bible-320/tools/qa_score.py",
+   "method": "render preview + kiểm tra tự động + Claude vision",
+   "preview": "cine3d/kinhdi/previews/BC012.jpg",
+   "sha1": "1b0388c0e8f3c4f4",
+   "image": {
+    "w": 960,
+    "h": 540,
+    "mean": 0.127,
+    "std": 0.113,
+    "p95": 0.329
+   },
+   "render_meta": {
+    "tris": 824,
+    "meshes": 35,
+    "buildMs": 98,
+    "renderMs": 2610
+   },
+   "vision": {
+    "model": "claude-sonnet-5-5",
+    "rubric": "v1",
+    "score": 5.8,
+    "recognizable": true,
+    "safety_ok": true,
+    "period_ok": true,
+    "issues": [
+     "Các vali trông giống hộp khối vuông, thiếu tay cầm, khóa, đai da nên khó nhận ra là vali",
+     "Thẻ số chỉ là mảnh giấy trắng nhỏ, không đọc được số",
+     "Nửa dưới khung hình (mặt trước quầy và sàn) quá tối, trống, thiếu chi tiết",
+     "Ánh đèn vàng yếu, hai đèn treo chưa tạo vệt sáng rõ trên quầy và kệ",
+     "Quầy gỗ phẳng, thiếu chi tiết như chuông, sổ ghi, cửa chắn hay song sắt",
+     "Màu sắc các hộp na ná nhau, vật liệu chưa thuyết phục, nhiễu hạt khá nhiều",
+     "Tường bên trái và bên phải trống, thiếu đồ trang trí như đồng hồ, bảng giờ tàu"
+    ],
+    "strengths": [
+     "Biển LEFT LUGGAGE rõ ràng, dễ đọc, giúp nhận ra bối cảnh ngay",
+     "Bố cục đối xứng, quầy phía trước và kệ phía sau đúng mô tả",
+     "Tông màu nâu vàng ấm tạo không khí bí ẩn, hoài cổ",
+     "Đèn chụp treo kiểu cổ phù hợp thời kỳ",
+     "Nhiều hộp gắn thẻ xếp kín kệ tạo cảm giác phòng gửi đồ đang hoạt động",
+     "Có chuông đồng và tờ giấy nhỏ trên quầy làm điểm nhấn",
+     "Không có yếu tố vi phạm an toàn"
+    ]
+   }
+  }
+ },
+ "BC013": {
+  "score": 6.0,
+  "band": "PASS STANDARD",
+  "issues": [
+   "Phần chuồng gia súc quá tối, gần như một khối đen, thiếu chi tiết ván gỗ và cửa chuồng",
+   "Nhà ở và chuồng nối liền nhưng ít phân biệt, thiếu ống khói và chi tiết đặc trưng Bavaria như ban công gỗ, cửa chớp, mái hiên nhô",
+   "Mái tuyết phẳng, ít chi tiết, mái chưa đủ dốc theo kiểu Bavaria",
+   "Sân tuyết trống, thiếu vật dụng nông trại như củi, xe kéo, rơm",
+   "Cây khô và hàng rào đơn giản, hàng rào hơi mỏng và lặp lại",
+   "Rừng thông phía sau mờ và phẳng, ít chiều sâu"
+  ],
+  "evidence": {
+   "checked_by": "planning/kenh-kinh-di/asset-bible-320/tools/qa_score.py",
+   "method": "render preview + kiểm tra tự động + Claude vision",
+   "preview": "cine3d/kinhdi/previews/BC013.jpg",
+   "sha1": "084c33677d80079f",
+   "image": {
+    "w": 1920,
+    "h": 540,
+    "mean": 0.438,
+    "std": 0.246,
+    "p95": 0.698
+   },
+   "render_meta": {
+    "tris": 31764,
+    "meshes": 62,
+    "buildMs": 115,
+    "renderMs": 2311
+   },
+   "vision": {
+    "model": "claude-sonnet-5-5",
+    "rubric": "v1",
+    "score": 6.0,
+    "recognizable": true,
+    "safety_ok": true,
+    "period_ok": true,
+    "issues": [
+     "Phần chuồng gia súc quá tối, gần như một khối đen, thiếu chi tiết ván gỗ và cửa chuồng",
+     "Nhà ở và chuồng nối liền nhưng ít phân biệt, thiếu ống khói và chi tiết đặc trưng Bavaria như ban công gỗ, cửa chớp, mái hiên nhô",
+     "Mái tuyết phẳng, ít chi tiết, mái chưa đủ dốc theo kiểu Bavaria",
+     "Sân tuyết trống, thiếu vật dụng nông trại như củi, xe kéo, rơm",
+     "Cây khô và hàng rào đơn giản, hàng rào hơi mỏng và lặp lại",
+     "Rừng thông phía sau mờ và phẳng, ít chiều sâu"
+    ],
+    "strengths": [
+     "Bố cục điện ảnh tối, lạnh, tạo không khí bí ẩn",
+     "Cửa sổ sáng ấm tạo điểm nhấn tương phản mạnh với nền tuyết xanh lạnh",
+     "Tuyết trên mái và rừng thông sát nhà đúng mô tả",
+     "Cây trơ trụi và tuyết rơi nhẹ tăng cảm giác mùa đông",
+     "Cảnh ổn định dạng stereo, không có lỗi mesh rõ rệt và an toàn"
+    ]
+   }
+  }
+ },
+ "BC014": {
+  "score": 6.0,
+  "band": "PASS STANDARD",
+  "issues": [
+   "Ảnh quá tối, chi tiết xà gỗ và ván mái khó nhìn",
+   "Rơm chỉ là các búi cỏ nhỏ thưa, chưa giống đống rơm khô",
+   "Các thùng/hộp khối thô, chất liệu đơn điệu",
+   "Tia sáng lọt qua khe ván mờ, ít và chưa rõ nguồn",
+   "Có đốm sáng tròn như đèn lơ lửng giữa cảnh, không rõ nguồn gốc",
+   "Hạt nhiễu (noise) hơi nhiều"
+  ],
+  "evidence": {
+   "checked_by": "planning/kenh-kinh-di/asset-bible-320/tools/qa_score.py",
+   "method": "render preview + kiểm tra tự động + Claude vision",
+   "preview": "cine3d/kinhdi/previews/BC014.jpg",
+   "sha1": "e1fb83c445dd90da",
+   "image": {
+    "w": 960,
+    "h": 540,
+    "mean": 0.071,
+    "std": 0.082,
+    "p95": 0.243
+   },
+   "render_meta": {
+    "tris": 987,
+    "meshes": 73,
+    "buildMs": 168,
+    "renderMs": 3776
+   },
+   "vision": {
+    "model": "claude-sonnet-5-5",
+    "rubric": "v1",
+    "score": 6.0,
+    "recognizable": true,
+    "safety_ok": true,
+    "period_ok": true,
+    "issues": [
+     "Ảnh quá tối, chi tiết xà gỗ và ván mái khó nhìn",
+     "Rơm chỉ là các búi cỏ nhỏ thưa, chưa giống đống rơm khô",
+     "Các thùng/hộp khối thô, chất liệu đơn điệu",
+     "Tia sáng lọt qua khe ván mờ, ít và chưa rõ nguồn",
+     "Có đốm sáng tròn như đèn lơ lửng giữa cảnh, không rõ nguồn gốc",
+     "Hạt nhiễu (noise) hơi nhiều"
+    ],
+    "strengths": [
+     "Khung xà gỗ chữ A đặc trưng của gác mái, bố cục đối xứng có chiều sâu",
+     "Tia sáng xiên và hạt bụi tạo không khí bí ẩn",
+     "Tông màu lạnh xanh đối lập vàng ấm hợp phong cách điện ảnh tối",
+     "Không có yếu tố vi phạm an toàn"
+    ]
+   }
+  }
+ },
+ "BC015": {
+  "score": 6.0,
+  "band": "PASS STANDARD",
+  "issues": [
+   "Mặt hồ không rõ ràng: trông như dải sương/tối đục, thiếu phản chiếu cây và bầu trời nên khó nhận ra là hồ phẳng lặng",
+   "Hàng thông phía xa lặp lại, hình khối đều và phẳng, thiếu chiều sâu",
+   "Cỏ và đá tiền cảnh thô, lặp lại, đất thiếu chất liệu",
+   "Cây thông tiền cảnh bên phải bị cắt, hình khối low-poly thô",
+   "Bầu trời xám nhạt, chưa gợi rõ cảm giác đêm trắng mùa hè (thiếu ánh vàng hồng ở chân trời)",
+   "Có khối đen vuông mờ ở mép hồ bên phải trông như lỗi"
+  ],
+  "evidence": {
+   "checked_by": "planning/kenh-kinh-di/asset-bible-320/tools/qa_score.py",
+   "method": "render preview + kiểm tra tự động + Claude vision",
+   "preview": "cine3d/kinhdi/previews/BC015.jpg",
+   "sha1": "bcbf52d247d284c1",
+   "image": {
+    "w": 960,
+    "h": 540,
+    "mean": 0.468,
+    "std": 0.183,
+    "p95": 0.737
+   },
+   "render_meta": {
+    "tris": 25948,
+    "meshes": 23,
+    "buildMs": 124,
+    "renderMs": 1772
+   },
+   "vision": {
+    "model": "claude-sonnet-5-5",
+    "rubric": "v1",
+    "score": 6.0,
+    "recognizable": true,
+    "safety_ok": true,
+    "period_ok": true,
+    "issues": [
+     "Mặt hồ không rõ ràng: trông như dải sương/tối đục, thiếu phản chiếu cây và bầu trời nên khó nhận ra là hồ phẳng lặng",
+     "Hàng thông phía xa lặp lại, hình khối đều và phẳng, thiếu chiều sâu",
+     "Cỏ và đá tiền cảnh thô, lặp lại, đất thiếu chất liệu",
+     "Cây thông tiền cảnh bên phải bị cắt, hình khối low-poly thô",
+     "Bầu trời xám nhạt, chưa gợi rõ cảm giác đêm trắng mùa hè (thiếu ánh vàng hồng ở chân trời)",
+     "Có khối đen vuông mờ ở mép hồ bên phải trông như lỗi"
+    ],
+    "strengths": [
+     "Sương mù và phối cảnh khí quyển tạo không khí bí ẩn, tĩnh lặng",
+     "Bố cục rõ ràng với tiền cảnh, hồ và rừng thông phía xa",
+     "Bảng màu trầm, lạnh phù hợp phong cách phim tài liệu tối",
+     "Silhouette thông kiểu Bắc Âu nhận ra được, không vi phạm an toàn"
+    ]
+   }
+  }
+ },
+ "BC016": {
+  "score": 6.2,
+  "band": "PASS STANDARD",
+  "issues": [
+   "Xe quá tối và khối hộp thô, khó nhận ra kiểu xe hay thời kỳ cụ thể",
+   "Đèn pha mờ chiếu ra rất yếu, không thấy chùm sáng rõ trên mặt đường",
+   "Mặt đường đất thiếu chi tiết, trông như nền phẳng sáng nhạt, không có vệt bánh xe",
+   "Cây low-poly đơn giản, lặp lại; cỏ dạng gai hơi thưa",
+   "Cột hàng rào đơn lẻ trông hơi lạc lõng"
+  ],
+  "evidence": {
+   "checked_by": "planning/kenh-kinh-di/asset-bible-320/tools/qa_score.py",
+   "method": "render preview + kiểm tra tự động + Claude vision",
+   "preview": "cine3d/kinhdi/previews/BC016.jpg",
+   "sha1": "4ea7d5f73d5c45f5",
+   "image": {
+    "w": 960,
+    "h": 540,
+    "mean": 0.179,
+    "std": 0.135,
+    "p95": 0.498
+   },
+   "render_meta": {
+    "tris": 47090,
+    "meshes": 41,
+    "buildMs": 140,
+    "renderMs": 2107
+   },
+   "vision": {
+    "model": "claude-sonnet-5-5",
+    "rubric": "v1",
+    "score": 6.2,
+    "recognizable": true,
+    "safety_ok": true,
+    "period_ok": true,
+    "issues": [
+     "Xe quá tối và khối hộp thô, khó nhận ra kiểu xe hay thời kỳ cụ thể",
+     "Đèn pha mờ chiếu ra rất yếu, không thấy chùm sáng rõ trên mặt đường",
+     "Mặt đường đất thiếu chi tiết, trông như nền phẳng sáng nhạt, không có vệt bánh xe",
+     "Cây low-poly đơn giản, lặp lại; cỏ dạng gai hơi thưa",
+     "Cột hàng rào đơn lẻ trông hơi lạc lõng"
+    ],
+    "strengths": [
+     "Không khí đêm bí ẩn với ánh trăng, sao và sương mù nhẹ",
+     "Bố cục điện ảnh có đường đất dẫn mắt tới chiếc xe đậu",
+     "Đèn hậu đỏ tạo điểm nhấn màu tốt",
+     "Silhouette đồi và cây tạo chiều sâu",
+     "Hạt nhiễu phim và letterbox tăng cảm giác điện ảnh"
+    ]
+   }
+  }
+ },
+ "BC017": {
+  "score": 5.6,
+  "band": "PASS BASIC",
+  "issues": [
+   "Nhà Victorian quá khối hộp, thiếu bay window, mái dốc, trang trí đặc trưng",
+   "Độ dốc của phố không rõ, trông gần như phẳng",
+   "Sương mù quá đều và xám, ảnh tối và thiếu tương phản",
+   "Đèn đường chỉ là đốm cam nhỏ, ánh sáng đổ xuống mặt đường yếu",
+   "Xe ở giữa phố mờ, chỉ thấy hai đèn pha, hình khối thô",
+   "Nhiều noise hạt, chi tiết vật liệu nghèo nàn"
+  ],
+  "evidence": {
+   "checked_by": "planning/kenh-kinh-di/asset-bible-320/tools/qa_score.py",
+   "method": "render preview + kiểm tra tự động + Claude vision",
+   "preview": "cine3d/kinhdi/previews/BC017.jpg",
+   "sha1": "eee37490f6578d91",
+   "image": {
+    "w": 1920,
+    "h": 540,
+    "mean": 0.242,
+    "std": 0.161,
+    "p95": 0.533
+   },
+   "render_meta": {
+    "tris": 7542,
+    "meshes": 403,
+    "buildMs": 130,
+    "renderMs": 2342
+   },
+   "vision": {
+    "model": "claude-sonnet-5-5",
+    "rubric": "v1",
+    "score": 5.6,
+    "recognizable": true,
+    "safety_ok": true,
+    "period_ok": true,
+    "issues": [
+     "Nhà Victorian quá khối hộp, thiếu bay window, mái dốc, trang trí đặc trưng",
+     "Độ dốc của phố không rõ, trông gần như phẳng",
+     "Sương mù quá đều và xám, ảnh tối và thiếu tương phản",
+     "Đèn đường chỉ là đốm cam nhỏ, ánh sáng đổ xuống mặt đường yếu",
+     "Xe ở giữa phố mờ, chỉ thấy hai đèn pha, hình khối thô",
+     "Nhiều noise hạt, chi tiết vật liệu nghèo nàn"
+    ],
+    "strengths": [
+     "Bố cục phố hai bên có phối cảnh sâu tốt",
+     "Cửa sổ sáng ấm tạo điểm nhấn và không khí bí ẩn",
+     "Sương và tông xanh lạnh tương phản với đèn cam",
+     "Không có yếu tố vi phạm an toàn, phù hợp bối cảnh thập niên 1960"
+    ]
+   }
+  }
+ },
+ "BC018": {
+  "score": 5.6,
+  "band": "PASS BASIC",
+  "issues": [
+   "Không thấy đèn khí đốt rõ ràng trên phố",
+   "Mặt đường đá ướt thiếu phản chiếu và chi tiết đá lát, trông phẳng và tối",
+   "Quá tối, mặt tiền tòa nhà gần như mất chi tiết",
+   "Ban công sắt uốn nhỏ, thô, thiếu hoa văn đặc trưng",
+   "Nhiễu hạt nhiều, khối nhà đơn giản và lặp lại"
+  ],
+  "evidence": {
+   "checked_by": "planning/kenh-kinh-di/asset-bible-320/tools/qa_score.py",
+   "method": "render preview + kiểm tra tự động + Claude vision",
+   "preview": "cine3d/kinhdi/previews/BC018.jpg",
+   "sha1": "e8f4049ca113ce55",
+   "image": {
+    "w": 960,
+    "h": 540,
+    "mean": 0.16,
+    "std": 0.158,
+    "p95": 0.518
+   },
+   "render_meta": {
+    "tris": 7634,
+    "meshes": 483,
+    "buildMs": 148,
+    "renderMs": 2082
+   },
+   "vision": {
+    "model": "claude-sonnet-5-5",
+    "rubric": "v1",
+    "score": 5.6,
+    "recognizable": true,
+    "safety_ok": true,
+    "period_ok": true,
+    "issues": [
+     "Không thấy đèn khí đốt rõ ràng trên phố",
+     "Mặt đường đá ướt thiếu phản chiếu và chi tiết đá lát, trông phẳng và tối",
+     "Quá tối, mặt tiền tòa nhà gần như mất chi tiết",
+     "Ban công sắt uốn nhỏ, thô, thiếu hoa văn đặc trưng",
+     "Nhiễu hạt nhiều, khối nhà đơn giản và lặp lại"
+    ],
+    "strengths": [
+     "Bố cục phố hẹp có điểm tụ rõ, chiều sâu tốt",
+     "Ánh sáng cửa sổ ấm tương phản với sương xanh lạnh tạo không khí bí ẩn",
+     "Nhà nhiều tầng có ban công gợi đúng kiến trúc French Quarter",
+     "Sương mù ở cuối phố tăng cảm giác điện ảnh"
+    ]
+   }
+  }
+ },
+ "BC019": {
+  "score": 5.8,
+  "band": "PASS BASIC",
+  "issues": [
+   "Ghế bọc nhung chỉ là các khối hộp thô, không có chi tiết nhung, nút bọc hay chân ghế cổ điển",
+   "Giấy dán tường hoa quá tối và mờ, hoa chỉ là họa tiết sao mờ nhạt khó nhận ra",
+   "Đèn dầu nhỏ, trông giống đèn hiện đại hoặc đèn dung nham hơn là đèn dầu cổ",
+   "Tổng thể quá tối, nhiễu hạt nhiều, chi tiết lò sưởi và khung tranh gần như chìm trong bóng đen",
+   "Chưa thể hiện rõ là nhà gỗ cổ, thiếu ván gỗ, dầm hay chi tiết gỗ",
+   "Ghế bên phải bị cắt khung và hình khối thô, tay ghế trông lệch",
+   "Sàn/thảm sáng phẳng, thiếu chất liệu"
+  ],
+  "evidence": {
+   "checked_by": "planning/kenh-kinh-di/asset-bible-320/tools/qa_score.py",
+   "method": "render preview + kiểm tra tự động + Claude vision",
+   "preview": "cine3d/kinhdi/previews/BC019.jpg",
+   "sha1": "9109ef0a4bcce5e0",
+   "image": {
+    "w": 960,
+    "h": 540,
+    "mean": 0.096,
+    "std": 0.102,
+    "p95": 0.322
+   },
+   "render_meta": {
+    "tris": 1210,
+    "meshes": 58,
+    "buildMs": 76,
+    "renderMs": 1764
+   },
+   "vision": {
+    "model": "claude-sonnet-5-5",
+    "rubric": "v1",
+    "score": 5.8,
+    "recognizable": true,
+    "safety_ok": true,
+    "period_ok": true,
+    "issues": [
+     "Ghế bọc nhung chỉ là các khối hộp thô, không có chi tiết nhung, nút bọc hay chân ghế cổ điển",
+     "Giấy dán tường hoa quá tối và mờ, hoa chỉ là họa tiết sao mờ nhạt khó nhận ra",
+     "Đèn dầu nhỏ, trông giống đèn hiện đại hoặc đèn dung nham hơn là đèn dầu cổ",
+     "Tổng thể quá tối, nhiễu hạt nhiều, chi tiết lò sưởi và khung tranh gần như chìm trong bóng đen",
+     "Chưa thể hiện rõ là nhà gỗ cổ, thiếu ván gỗ, dầm hay chi tiết gỗ",
+     "Ghế bên phải bị cắt khung và hình khối thô, tay ghế trông lệch",
+     "Sàn/thảm sáng phẳng, thiếu chất liệu"
+    ],
+    "strengths": [
+     "Bố cục rõ ràng với bàn tròn, đèn, hai ghế bành và lò sưởi",
+     "Điểm sáng ấm từ đèn trên bàn tạo không khí bí ẩn, điện ảnh",
+     "Bảng màu đỏ nâu ấm hợp thời kỳ và tông tối",
+     "Có thanh viền đen điện ảnh và khung tranh trên lò sưởi tạo chiều sâu",
+     "An toàn nội dung, không có yếu tố vi phạm"
+    ]
+   }
+  }
+ },
+ "BC020": {
+  "score": 6.0,
+  "band": "PASS STANDARD",
+  "issues": [
+   "Ánh đèn thành phố Niterói chỉ là dải chấm nhỏ mờ, chưa thấy rõ vịnh/mặt nước",
+   "Quá tối, chi tiết cỏ và đá chìm trong bóng, độ tương phản thấp",
+   "Cây bên phải là khối thô, nằm sát mép khung và cắt ngang khung hình",
+   "Cỏ lặp lại đều, nền xanh xám phẳng, thiếu độ sâu",
+   "Nhiễu hạt khá nặng"
+  ],
+  "evidence": {
+   "checked_by": "planning/kenh-kinh-di/asset-bible-320/tools/qa_score.py",
+   "method": "render preview + kiểm tra tự động + Claude vision",
+   "preview": "cine3d/kinhdi/previews/BC020.jpg",
+   "sha1": "0b4a2550e7627010",
+   "image": {
+    "w": 960,
+    "h": 540,
+    "mean": 0.153,
+    "std": 0.147,
+    "p95": 0.475
+   },
+   "render_meta": {
+    "tris": 50392,
+    "meshes": 9,
+    "buildMs": 118,
+    "renderMs": 1587
+   },
+   "vision": {
+    "model": "claude-sonnet-5-5",
+    "rubric": "v1",
+    "score": 6.0,
+    "recognizable": true,
+    "safety_ok": true,
+    "period_ok": true,
+    "issues": [
+     "Ánh đèn thành phố Niterói chỉ là dải chấm nhỏ mờ, chưa thấy rõ vịnh/mặt nước",
+     "Quá tối, chi tiết cỏ và đá chìm trong bóng, độ tương phản thấp",
+     "Cây bên phải là khối thô, nằm sát mép khung và cắt ngang khung hình",
+     "Cỏ lặp lại đều, nền xanh xám phẳng, thiếu độ sâu",
+     "Nhiễu hạt khá nặng"
+    ],
+    "strengths": [
+     "Không khí đêm bí ẩn, bầu trời có sao và quầng sáng mờ",
+     "Đường đồi núi xa tạo lớp chiều sâu",
+     "Cỏ bụi nhiệt đới cao tạo tiền cảnh đúng mô tả",
+     "Dải đèn thành phố ấm tương phản với tông lạnh",
+     "Khung hình điện ảnh có letterbox"
+    ]
    }
   }
  },

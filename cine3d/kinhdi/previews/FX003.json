@@ -1,0 +1,21 @@
+{
+ "id": "FX003",
+ "name": "Hạt phim, xước nhẹ & tối viền (lớp phủ tư liệu cũ)",
+ "buildMs": 68,
+ "tris": 90,
+ "meshes": 10,
+ "size": [
+  16,
+  8.5,
+  16
+ ],
+ "times": [
+  0,
+  0.5,
+  1.04,
+  1.5
+ ],
+ "ok": true,
+ "renderMs": 1771,
+ "errors": []
+}

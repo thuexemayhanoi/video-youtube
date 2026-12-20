@@ -1,0 +1,301 @@
+[
+ {
+  "id": "PT001",
+  "name": "Xe tải Liên Xô 1950s",
+  "desc": "Xe tải quân sự màu ô liu có thùng bạt, bánh xích tuyết.",
+  "path": "cine3d/kinhdi/pt.js#PT001",
+  "preview": "cine3d/kinhdi/previews/PT001.jpg",
+  "source": "procedural three.js (kinhdi/pt.js + kinhdi/lib/ptkit.js), không logo/huy hiệu thật",
+  "license": "MIT (mã của dự án)",
+  "origin": "new",
+  "reuse_of": null,
+  "videos": [
+   "KA01"
+  ],
+  "shared": false,
+  "status": "built",
+  "self_check": "đã xem preview 2 góc: cabin ô liu, nắp ca-pô, lưới tản nhiệt dọc, thùng bạt vòm có sườn, 6 bánh xích chống trượt; 8 976 tam giác",
+  "issues": []
+ },
+ {
+  "id": "PT002",
+  "name": "Tàu hỏa hơi nước",
+  "desc": "Đầu máy hơi nước đen kéo các toa gỗ; biến thể châu Âu năm 1890 và Úc năm 1948.",
+  "path": "cine3d/kinhdi/pt.js#PT002",
+  "preview": "cine3d/kinhdi/previews/PT002.jpg",
+  "source": "procedural three.js (kinhdi/pt.js + kinhdi/lib/ptkit.js), không logo/huy hiệu thật",
+  "license": "MIT (mã của dự án)",
+  "origin": "new",
+  "reuse_of": null,
+  "videos": [
+   "KA02",
+   "KA15"
+  ],
+  "shared": true,
+  "status": "built",
+  "self_check": "đã xem preview: đầu máy hơi nước (nồi hơi, vòm, đai đồng, ống khói, bánh dẫn + thanh truyền), toa than, toa gỗ cửa sổ sáng, khói + hơi nước động; biến thể opts.variant=\"au\" xanh + gạt trâu; 30 004 tam giác",
+  "issues": [
+   "toa than là khối đen trơn, ít chi tiết"
+  ]
+ },
+ {
+  "id": "PT003",
+  "name": "Tàu buồm brigantine 1872",
+  "desc": "Tàu gỗ hai cột buồm, thân sơn đen, buồm vải xám.",
+  "path": "cine3d/kinhdi/pt.js#PT003",
+  "preview": "cine3d/kinhdi/previews/PT003.jpg",
+  "source": "procedural three.js (kinhdi/pt.js + kinhdi/lib/ptkit.js), không logo/huy hiệu thật",
+  "license": "MIT (mã của dự án)",
+  "origin": "new",
+  "reuse_of": null,
+  "videos": [
+   "KA08"
+  ],
+  "shared": false,
+  "status": "built",
+  "self_check": "đã xem preview: brigantine thân đen sọc mớn nước, boong ván, 2 cột buồm, 4 buồm vuông + buồm gaff + buồm tam giác, dây chằng; biển động + sương; 23 738 tam giác",
+  "issues": []
+ },
+ {
+  "id": "PT004",
+  "name": "Tàu tiếp tế hơi nước 1900",
+  "desc": "Tàu hơi nước nhỏ có ống khói đen và boong gỗ, dùng tiếp tế hải đăng.",
+  "path": "cine3d/kinhdi/pt.js#PT004",
+  "preview": "cine3d/kinhdi/previews/PT004.jpg",
+  "source": "procedural three.js (kinhdi/pt.js + kinhdi/lib/ptkit.js), không logo/huy hiệu thật",
+  "license": "MIT (mã của dự án)",
+  "origin": "new",
+  "reuse_of": null,
+  "videos": [
+   "KA09"
+  ],
+  "shared": false,
+  "status": "built",
+  "self_check": "đã xem preview: tàu tiếp tế hơi nước thân đen đáy đỏ, cabin trắng, ống khói đen viền, xuồng cứu sinh, khói đen bay; 22 922 tam giác",
+  "issues": []
+ },
+ {
+  "id": "PT005",
+  "name": "Xe sedan Mỹ 1960s",
+  "desc": "Sedan dài màu trắng có vây đuôi, đèn pha tròn.",
+  "path": "cine3d/kinhdi/pt.js#PT005",
+  "preview": "cine3d/kinhdi/previews/PT005.jpg",
+  "source": "procedural three.js (kinhdi/pt.js + kinhdi/lib/ptkit.js), không logo/huy hiệu thật",
+  "license": "MIT (mã của dự án)",
+  "origin": "new",
+  "reuse_of": null,
+  "videos": [
+   "KA05"
+  ],
+  "shared": false,
+  "status": "built",
+  "self_check": "đã xem preview: sedan Mỹ 1960s trắng có vây đuôi, viền crôm, cản crôm, đèn tròn đôi; 10 344 tam giác",
+  "issues": [
+   "thân hơi vuông khối, ít đường cong"
+  ]
+ },
+ {
+  "id": "PT006",
+  "name": "Xe sedan Mỹ 1970s",
+  "desc": "Sedan hai cửa màu xanh nhạt, thân vuông, mui vinyl.",
+  "path": "cine3d/kinhdi/pt.js#PT006",
+  "preview": "cine3d/kinhdi/previews/PT006.jpg",
+  "source": "procedural three.js (kinhdi/pt.js + kinhdi/lib/ptkit.js), không logo/huy hiệu thật",
+  "license": "MIT (mã của dự án)",
+  "origin": "new",
+  "reuse_of": null,
+  "videos": [
+   "KA12",
+   "KA23",
+   "KA25"
+  ],
+  "shared": true,
+  "status": "built",
+  "self_check": "đã xem preview: coupe/sedan 1970s xanh nhạt mui vinyl xanh đậm, đèn chữ nhật, cản crôm; 6 246 tam giác",
+  "issues": []
+ },
+ {
+  "id": "PT007",
+  "name": "Máy bay ba động cơ 1971",
+  "desc": "Máy bay phản lực ba động cơ đặt ở đuôi, có cầu thang sau thả xuống, sơn hãng hư cấu.",
+  "path": "cine3d/kinhdi/pt.js#PT007",
+  "preview": "cine3d/kinhdi/previews/PT007.jpg",
+  "source": "procedural three.js (kinhdi/pt.js + kinhdi/lib/ptkit.js), không logo/huy hiệu thật",
+  "license": "MIT (mã của dự án)",
+  "origin": "new",
+  "reuse_of": null,
+  "videos": [
+   "KA11"
+  ],
+  "shared": false,
+  "status": "built",
+  "self_check": "đã xem preview: máy bay 3 động cơ đuôi chữ T, cánh xuôi, cầu thang sau mở, sơn hãng hư cấu (sọc teal/cam, không logo thật), đèn beacon nhấp nháy; 8 240 tam giác",
+  "issues": []
+ },
+ {
+  "id": "PT008",
+  "name": "Xe cảnh sát Nhật",
+  "desc": "Sedan sơn trắng đen, đèn đỏ trên nóc, kiểu thập niên 1980–2000.",
+  "path": "cine3d/kinhdi/pt.js#PT008",
+  "preview": "cine3d/kinhdi/previews/PT008.jpg",
+  "source": "procedural three.js (kinhdi/pt.js + kinhdi/lib/ptkit.js), không logo/huy hiệu thật",
+  "license": "MIT (mã của dự án)",
+  "origin": "new",
+  "reuse_of": null,
+  "videos": [
+   "KA10",
+   "KA18"
+  ],
+  "shared": true,
+  "status": "built",
+  "self_check": "đã xem preview: xe cảnh sát kiểu Nhật trắng/đen, đèn mui đỏ nhấp nháy, biển số trống, không chữ/huy hiệu thật; 6 572 tam giác",
+  "issues": []
+ },
+ {
+  "id": "PT009",
+  "name": "Xe buýt châu Âu",
+  "desc": "Xe buýt một tầng; biến thể Na Uy năm 1970 và Ireland năm 2009.",
+  "path": "cine3d/kinhdi/pt.js#PT009",
+  "preview": "cine3d/kinhdi/previews/PT009.jpg",
+  "source": "procedural three.js (kinhdi/pt.js + kinhdi/lib/ptkit.js), không logo/huy hiệu thật",
+  "license": "MIT (mã của dự án)",
+  "origin": "new",
+  "reuse_of": null,
+  "videos": [
+   "KA03",
+   "KA21"
+  ],
+  "shared": true,
+  "status": "built",
+  "self_check": "đã xem preview: xe buýt châu Âu đỏ/kem 1970 (variant \"ie\" trắng/xanh 2009), cửa sổ dải, cửa gấp; 5 476 tam giác",
+  "issues": [
+   "bản 1970 trông hơi hiện đại (thân hộp phẳng)"
+  ]
+ },
+ {
+  "id": "PT010",
+  "name": "Xe ngựa thế kỷ 19",
+  "desc": "Xe ngựa bốn bánh có mui đen, một ngựa kéo.",
+  "path": "cine3d/kinhdi/pt.js#PT010",
+  "preview": "cine3d/kinhdi/previews/PT010.jpg",
+  "source": "procedural three.js (kinhdi/pt.js + kinhdi/lib/ptkit.js), không logo/huy hiệu thật",
+  "license": "MIT (mã của dự án)",
+  "origin": "new",
+  "reuse_of": null,
+  "videos": [
+   "KA15",
+   "KA16",
+   "KA17",
+   "KA24",
+   "KA29",
+   "KA30"
+  ],
+  "shared": true,
+  "status": "built",
+  "self_check": "đã xem preview: xe ngựa buggy TK19 mui gấp, ghế lái, đèn lồng, 4 bánh nan gỗ, càng + ngựa dáng tiện (lathe) có bước đi; 9 736 tam giác",
+  "issues": [
+   "ngựa cách điệu, hơi giống đồ chơi gỗ",
+   "thùng sau còn khối"
+  ]
+ },
+ {
+  "id": "PT011",
+  "name": "Xe Ford 1940s",
+  "desc": "Sedan đen bo tròn, chắn bùn lớn, có biến thể xe cảnh sát.",
+  "path": "cine3d/kinhdi/pt.js#PT011",
+  "preview": "cine3d/kinhdi/previews/PT011.jpg",
+  "source": "procedural three.js (kinhdi/pt.js + kinhdi/lib/ptkit.js), không logo/huy hiệu thật",
+  "license": "MIT (mã của dự án)",
+  "origin": "new",
+  "reuse_of": null,
+  "videos": [
+   "KA02",
+   "KA19",
+   "KA26",
+   "KA27"
+  ],
+  "shared": true,
+  "status": "built",
+  "self_check": "đã xem preview: Ford 1940s thân tròn, chắn bùn rời, bậc lên xuống, lưới tản nhiệt dọc, đèn pha trên chắn bùn, lốp trắng viền; opts.police = cửa trắng + còi đỏ, không huy hiệu; 10 612 tam giác",
+  "issues": []
+ },
+ {
+  "id": "PT012",
+  "name": "Xe Fiat nhỏ 1970s",
+  "desc": "Xe Fiat nhỏ màu be, thân tròn, đậu trên đường đất.",
+  "path": "cine3d/kinhdi/pt.js#PT012",
+  "preview": "cine3d/kinhdi/previews/PT012.jpg",
+  "source": "procedural three.js (kinhdi/pt.js + kinhdi/lib/ptkit.js), không logo/huy hiệu thật",
+  "license": "MIT (mã của dự án)",
+  "origin": "new",
+  "reuse_of": null,
+  "videos": [
+   "KA28"
+  ],
+  "shared": false,
+  "status": "built",
+  "self_check": "đã xem preview: Fiat nhỏ 1970s màu be, thân tròn, mui vải, khe tản nhiệt sau; 6 852 tam giác",
+  "issues": [
+   "chưa thật tròn như nguyên mẫu, hơi khối"
+  ]
+ },
+ {
+  "id": "PT013",
+  "name": "Xe đạp cổ",
+  "desc": "Xe đạp khung thép đen có giỏ trước, dùng cho bối cảnh thập niên 1940–60.",
+  "path": "cine3d/kinhdi/pt.js#PT013",
+  "preview": "cine3d/kinhdi/previews/PT013.jpg",
+  "source": "procedural three.js (kinhdi/pt.js + kinhdi/lib/ptkit.js), không logo/huy hiệu thật",
+  "license": "MIT (mã của dự án)",
+  "origin": "new",
+  "reuse_of": null,
+  "videos": [
+   "KA13",
+   "KA20"
+  ],
+  "shared": true,
+  "status": "built",
+  "self_check": "đã xem preview: xe đạp cổ khung thép, bánh 32 nan, yên da, giỏ mây, chắn bùn; 3 992 tam giác",
+  "issues": []
+ },
+ {
+  "id": "PT014",
+  "name": "Xe kéo nông trại Bavaria",
+  "desc": "Xe gỗ hai bánh do ngựa kéo, chở rơm.",
+  "path": "cine3d/kinhdi/pt.js#PT014",
+  "preview": "cine3d/kinhdi/previews/PT014.jpg",
+  "source": "procedural three.js (kinhdi/pt.js + kinhdi/lib/ptkit.js), không logo/huy hiệu thật",
+  "license": "MIT (mã của dự án)",
+  "origin": "new",
+  "reuse_of": null,
+  "videos": [
+   "KA04"
+  ],
+  "shared": false,
+  "status": "built",
+  "self_check": "đã xem preview: xe kéo nông trại ván gỗ chở đống rơm mịn có sợi, 2 bánh lớn, càng + ngựa; 7 920 tam giác",
+  "issues": [
+   "ngựa cách điệu (dùng chung với PT010)"
+  ]
+ },
+ {
+  "id": "PT015",
+  "name": "Xe điện New Orleans 1919",
+  "desc": "Toa xe điện gỗ sơn xanh có cần lấy điện, chạy trên đường ray phố.",
+  "path": "cine3d/kinhdi/pt.js#PT015",
+  "preview": "cine3d/kinhdi/previews/PT015.jpg",
+  "source": "procedural three.js (kinhdi/pt.js + kinhdi/lib/ptkit.js), không logo/huy hiệu thật",
+  "license": "MIT (mã của dự án)",
+  "origin": "new",
+  "reuse_of": null,
+  "videos": [
+   "KA06"
+  ],
+  "shared": false,
+  "status": "built",
+  "self_check": "đã xem preview: xe điện mặt đất New Orleans 1919 xanh/kem/đỏ, mái monitor, cần lấy điện + dây trên cao, giá chuyển hướng, đường ray lát đá; 8 986 tam giác",
+  "issues": [
+   "đầu xe hơi trơn"
+  ]
+ }
+]

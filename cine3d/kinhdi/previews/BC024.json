@@ -1,0 +1,19 @@
+{
+ "id": "BC024",
+ "name": "Đảo Eilean Mòr và hải đăng Flannan",
+ "buildMs": 161,
+ "tris": 79688,
+ "meshes": 62,
+ "size": [
+  600,
+  600,
+  600
+ ],
+ "times": [
+  0,
+  3
+ ],
+ "ok": true,
+ "renderMs": 2149,
+ "errors": []
+}

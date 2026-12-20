@@ -1,0 +1,18 @@
+{
+ "id": "BC025",
+ "name": "Phòng trực hải đăng (bếp – phòng ăn)",
+ "buildMs": 74,
+ "tris": 1250,
+ "meshes": 85,
+ "size": [
+  5.05,
+  2.7,
+  4.62
+ ],
+ "times": [
+  0
+ ],
+ "ok": true,
+ "renderMs": 1872,
+ "errors": []
+}

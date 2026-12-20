@@ -14,5 +14,10 @@
   "lo": "2 (AT001–AT020)",
   "t": "2026-12-20 15:48",
   "noi_dung": "20 hiệu ứng âm thanh procedural, đo QA"
+ },
+ {
+  "lo": "3 (BC001–BC020)",
+  "t": "2026-12-20 15:53",
+  "noi_dung": "20 bối cảnh + setkit.js; QA âm thanh siết lại (thông số ≤6,5 + Claude đọc phổ, trần 7,5)"
  }
 ]

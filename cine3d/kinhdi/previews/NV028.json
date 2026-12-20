@@ -1,0 +1,19 @@
+{
+ "id": "NV028",
+ "name": "Điều tra viên Mỹ 1970s–2020s",
+ "buildMs": 83,
+ "tris": 15728,
+ "meshes": 95,
+ "size": [
+  16,
+  6.01,
+  16
+ ],
+ "times": [
+  0,
+  1
+ ],
+ "ok": true,
+ "renderMs": 1780,
+ "errors": []
+}

@@ -1,9 +1,9 @@
 {
  "id": "NV009",
  "name": "Nông dân Bavaria 1920s",
- "buildMs": 87,
- "tris": 14152,
- "meshes": 98,
+ "buildMs": 91,
+ "tris": 14936,
+ "meshes": 102,
  "size": [
   16,
   6.01,
@@ -14,6 +14,6 @@
   1
  ],
  "ok": true,
- "renderMs": 2398,
+ "renderMs": 2471,
  "errors": []
 }

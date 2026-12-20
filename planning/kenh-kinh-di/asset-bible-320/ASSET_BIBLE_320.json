@@ -1,6 +1,6 @@
 {
  "title": "Asset Bible 320 · Kênh kinh dị (30 vụ án bí ẩn)",
- "updated": "2026-12-20 15:48 UTC",
+ "updated": "2026-12-20 15:53 UTC",
  "categories": {
   "NV": {
    "ten": "Nhân vật 3D",
@@ -1016,11 +1016,19 @@
     "KA30"
    ],
    "dung_chung": true,
-   "trang_thai": "Đã dựng, chờ QA",
-   "diem_qa": null,
-   "xep_loai": "",
-   "loi_can_sua": [],
-   "bang_chung_qa": "",
+   "trang_thai": "Đạt QA",
+   "diem_qa": 6.4,
+   "xep_loai": "PASS STANDARD",
+   "loi_can_sua": [
+    "Mặt bàn màu xám nhạt, không giống gỗ tối màu như yêu cầu",
+    "Ánh sáng ấm yếu, đèn bàn đỏ không chiếu ra vùng sáng ấm rõ ràng, vệt sáng trắng lạnh",
+    "Bộ ấm trà và đĩa chiếm nhiều chỗ, lệch chủ đề điều tra hồ sơ",
+    "Giấy tờ ít và phẳng, chưa có độ hỗn độn của hồ sơ điều tra",
+    "Hộp hồ sơ đơn giản, thiếu nhãn hay chi tiết",
+    "Cảnh quá tối và nhiễu hạt, phần nền phía trái gần như đen",
+    "Khung đèn mảnh, hình khối thô"
+   ],
+   "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
    "tu_kiem_tra": "đã xem preview (64922 tam giác, build 190 ms): bàn gỗ, đèn bàn ấm, hồ sơ, bảng ghim; đã bỏ quả cầu bokeh trôi nổi, sửa màu gáy sách"
   },
   {
@@ -1067,11 +1075,17 @@
     "KA30"
    ],
    "dung_chung": true,
-   "trang_thai": "Đã dựng, chờ QA",
-   "diem_qa": null,
-   "xep_loai": "",
-   "loi_can_sua": [],
-   "bang_chung_qa": "",
+   "trang_thai": "Đạt QA",
+   "diem_qa": 6.6,
+   "xep_loai": "PASS STANDARD",
+   "loi_can_sua": [
+    "Không thấy bụi lơ lửng rõ rệt trong khung hình",
+    "Hộp các-tông lặp lại, nhãn chỉ là vạch mờ, không đọc được số đánh số",
+    "Ảnh preview ghép nhiều góc nhìn lặp lại, bố cục bị cắt thành dải",
+    "Đèn huỳnh quang chỉ sáng điểm, ít tạo vệt sáng hay phản chiếu lên sàn và kệ",
+    "Sàn và trần quá tối, thiếu chi tiết chất liệu"
+   ],
+   "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
    "tu_kiem_tra": "đã xem preview (1164 tam giác, build 122 ms): dãy kệ hộp hồ sơ, đèn huỳnh quang (1 bóng nhấp nháy theo times), bụi; bố cục sâu tốt"
   },
   {
@@ -1097,13 +1111,20 @@
     "KA28"
    ],
    "dung_chung": true,
-   "trang_thai": "Đã dựng, chờ QA",
-   "diem_qa": null,
-   "xep_loai": "",
+   "trang_thai": "Đạt QA",
+   "diem_qa": 6.2,
+   "xep_loai": "PASS STANDARD",
    "loi_can_sua": [
+    "Chỉ thấy rõ một ghế; ghế thứ hai bị khuất trong bóng tối nên khó xác nhận có đủ hai ghế",
+    "Tường và sàn quá tối, thiếu chi tiết chất liệu; tường không rõ là màu xám",
+    "Mặt bàn trông như vật liệu phẳng, chưa giống kim loại, không có phản chiếu",
+    "Bóng đèn treo nằm sát mép khung hình, dây treo gần như không thấy",
+    "Bảng đen hoặc cửa sổ lớn trên tường hơi trống và thiếu giải thích",
+    "Ánh sáng từ đèn không tạo vòng sáng rõ trên bàn; tờ giấy phát sáng quá mức",
+    "Không có dấu hiệu thời kỳ cụ thể để nhận biết nội thất thay theo thời kỳ",
     "hơi tối, chi tiết tường ít"
    ],
-   "bang_chung_qa": "",
+   "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
    "tu_kiem_tra": "đã xem preview (712 tam giác, build 74 ms): phòng xám, bàn ghế kim loại, gương một chiều, cửa thép, đèn treo; đã giảm quầng sáng, tăng đèn"
   },
   {
@@ -1129,11 +1150,19 @@
     "KA30"
    ],
    "dung_chung": true,
-   "trang_thai": "Đã dựng, chờ QA",
-   "diem_qa": null,
-   "xep_loai": "",
-   "loi_can_sua": [],
-   "bang_chung_qa": "",
+   "trang_thai": "Đạt QA",
+   "diem_qa": 6.4,
+   "xep_loai": "PASS STANDARD",
+   "loi_can_sua": [
+    "Ảnh quá tối, vùng góc trái và phải gần như đen, mất chi tiết",
+    "Máy đánh chữ nhỏ và mờ, khó nhận ra rõ từ xa",
+    "Chồng báo trông như khối trắng phẳng, thiếu chi tiết tờ giấy",
+    "Bàn ghế đơn giản, chất liệu gỗ thiếu họa tiết và độ bóng",
+    "Đèn treo chỉ có quầng sáng nhưng chiếu sáng lên bàn yếu, thiếu đổ bóng thuyết phục",
+    "Chưa thể hiện rõ dấu hiệu của một giai đoạn cụ thể trong 1841–1984",
+    "Vật thể góc phải dưới bị cắt và khó đọc"
+   ],
+   "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
    "tu_kiem_tra": "đã xem preview (2186 tam giác, build 89 ms): 12 bàn tòa soạn, máy chữ, chồng báo, đèn chụp xanh, cửa sổ cao; tốt"
   },
   {
@@ -1151,13 +1180,19 @@
     "KA01"
    ],
    "dung_chung": false,
-   "trang_thai": "Đã dựng, chờ QA",
-   "diem_qa": null,
-   "xep_loai": "",
+   "trang_thai": "Đạt QA",
+   "diem_qa": 6.4,
+   "xep_loai": "PASS STANDARD",
    "loi_can_sua": [
+    "Cảnh giống rừng thông trên đồng tuyết phẳng hơn là sườn núi/đèo trọc dốc; thiếu địa hình dốc và đường chân trời núi",
+    "Gió thổi bụi tuyết chỉ thể hiện qua vài hạt nhỏ và dải sương mỏng, chưa rõ chuyển động",
+    "Cây tùng dạng low-poly, hình khối lặp lại, nằm khá gần chứ chưa lùi xa như mô tả",
+    "Mặt tuyết phẳng, thiếu chi tiết bề mặt, vệt gió và độ nhấp nhô",
+    "Dải sương nằm ngang trông hơi giả, có cạnh cứng",
+    "Hình ảnh nhiễu hạt và hơi tối, tương phản thấp ở tiền cảnh",
     "thông dạng tầng cách điệu"
    ],
-   "bang_chung_qa": "",
+   "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
    "tu_kiem_tra": "đã xem preview (59468 tam giác, build 223 ms): sườn dốc tuyết Ural, đá kurumnik phủ tuyết, thông lùn, tuyết bay, sương; góc máy từ trên dốc nhìn xuống"
   },
   {
@@ -1175,13 +1210,18 @@
     "KA01"
    ],
    "dung_chung": false,
-   "trang_thai": "Đã dựng, chờ QA",
-   "diem_qa": null,
-   "xep_loai": "",
+   "trang_thai": "Đạt QA",
+   "diem_qa": 6.4,
+   "xep_loai": "PASS STANDARD",
    "loi_can_sua": [
+    "Cây thông lớn chỉ thấy phần thân dưới, tán bị cắt khỏi khung hình nên bố cục hơi lạ",
+    "Lửa trại tàn nhỏ và nằm khá xa gốc cây, chưa thật sự 'dưới gốc cây'",
+    "Tuyết trên cây lớn gần như không thấy, chưa đạt 'phủ tuyết dày'",
+    "Mặt tuyết phẳng, ít chi tiết, thiếu dấu chân hay độ gồ ghề",
+    "Đống than hồng nhỏ, ánh sáng cam yếu, chi tiết củi và đá còn thô",
     "cây dạng tầng cách điệu"
    ],
-   "bang_chung_qa": "",
+   "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
    "tu_kiem_tra": "đã xem preview (25958 tam giác, build 178 ms): bìa rừng tuyết, bếp lửa tàn (vòng đá, củi cháy, than đỏ nhấp nháy, khói), cây tuyết tùng; không người"
   },
   {
@@ -1200,13 +1240,19 @@
     "KA12"
    ],
    "dung_chung": true,
-   "trang_thai": "Đã dựng, chờ QA",
-   "diem_qa": null,
-   "xep_loai": "",
+   "trang_thai": "Đạt QA",
+   "diem_qa": 5.6,
+   "xep_loai": "PASS BASIC",
    "loi_can_sua": [
+    "Cảnh quá tối, chi tiết cây thông và địa hình gần như chìm trong bóng đen",
+    "Cây thông low-poly thô, thiếu tán lá và cành đặc trưng của rừng thông Tây Bắc Mỹ",
+    "Con đường đất chưa ngoằn ngoèo rõ ràng, tương phản thấp với nền",
+    "Mưa là các vệt mảnh đều, thiếu độ sâu và không thấy chế độ tuyết",
+    "Đá và địa hình khối thô, chất liệu phẳng",
+    "Sương mù xa nhạt, thiếu điểm nhấn ánh sáng điện ảnh",
     "tối, mặt đường đơn giản"
    ],
-   "bang_chung_qa": "",
+   "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
    "tu_kiem_tra": "đã xem preview (40472 tam giác, build 128 ms): rừng núi Mỹ đêm mưa (opts.weather='snow' cho tuyết), đường quanh co, mưa động; đã sửa ánh trăng lọt khe cây gây vệt trắng"
   },
   {
@@ -1224,13 +1270,18 @@
     "KA02"
    ],
    "dung_chung": false,
-   "trang_thai": "Đã dựng, chờ QA",
-   "diem_qa": null,
-   "xep_loai": "",
+   "trang_thai": "Đạt QA",
+   "diem_qa": 6.3,
+   "xep_loai": "PASS STANDARD",
    "loi_can_sua": [
+    "Bãi cát phẳng, trống và thiếu chi tiết bề mặt (không có vết sóng cát, rong biển, dấu chân)",
+    "Nước biển chỉ là một dải tối nhỏ ở chân trời, chưa thể hiện rõ nước xám và sóng vỗ",
+    "Cây dạng low-poly khối thô, cửa sổ nhà đơn giản",
+    "Bờ kè và bậc thang texture phẳng, ánh sáng còn đều, thiếu độ tương phản điện ảnh",
+    "Bố cục lệch phải, nửa trái trống",
     "khoảng cát tiền cảnh trống"
    ],
-   "bang_chung_qa": "",
+   "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
    "tu_kiem_tra": "đã xem preview (70824 tam giác, build 162 ms): bãi cát Somerton có gợn, tường kè bậc thang, lan can, đèn gas, nhà phố 1940s, biển xám xa; sương nhẹ"
   },
   {
@@ -1248,11 +1299,17 @@
     "KA28"
    ],
    "dung_chung": false,
-   "trang_thai": "Đã dựng, chờ QA",
-   "diem_qa": null,
-   "xep_loai": "",
-   "loi_can_sua": [],
-   "bang_chung_qa": "",
+   "trang_thai": "Đạt QA",
+   "diem_qa": 6.6,
+   "xep_loai": "PASS STANDARD",
+   "loi_can_sua": [
+    "Không thấy rõ nguồn ánh trăng; ánh sáng trăng và bóng đổ yếu",
+    "Hàng nho thành các khối low-poly thô, thiếu chi tiết giàn nho",
+    "Lối đất quá rộng và nhẵn, giống con đường trơn, ít chất liệu đất",
+    "Hàng bách ở xa nhỏ, chỉ một cụm bách lớn nổi bật; chưa thật thẳng tắp dọc lối",
+    "Có nhiễu hạt và độ tương phản thấp, vùng tối hơi bết"
+   ],
+   "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
    "tu_kiem_tra": "đã xem preview (52922 tam giác, build 126 ms): đồi Tuscany đêm: hàng nho, bách thẳng, lối đất, trang trại có cửa sổ sáng, trăng sao; đã đổi địa hình dốc xuống để thấy chiều sâu"
   },
   {
@@ -1270,13 +1327,18 @@
     "KA03"
    ],
    "dung_chung": false,
-   "trang_thai": "Đã dựng, chờ QA",
-   "diem_qa": null,
-   "xep_loai": "",
+   "trang_thai": "Đạt QA",
+   "diem_qa": 6.3,
+   "xep_loai": "PASS STANDARD",
    "loi_can_sua": [
+    "Cây thân trắng mảnh trụi lá, ít giống bạch dương (thiếu vết sọc đen trên vỏ, không có tán lá)",
+    "Rêu xám không rõ, mặt đất chủ yếu là cỏ khô và màu xanh xám nhạt",
+    "Đá low-poly còn thô, các khối đá lớn ở góc trên trông phẳng và góc cạnh",
+    "Sương thấp mỏng, chưa tạo được độ sâu thật sự ở tiền cảnh",
+    "Ảnh dạng stereo side-by-side, độ tương phản thấp và hơi phẳng",
     "màu hơi nhạt"
    ],
-   "bang_chung_qa": "",
+   "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
    "tu_kiem_tra": "đã xem preview (47594 tam giác, build 137 ms): thung lũng Isdal: sườn chữ V, cỏ, đá tảng, vách đá, bạch dương trụi, sương lớp"
   },
   {
@@ -1295,11 +1357,19 @@
     "KA21"
    ],
    "dung_chung": true,
-   "trang_thai": "Đã dựng, chờ QA",
-   "diem_qa": null,
-   "xep_loai": "",
-   "loi_can_sua": [],
-   "bang_chung_qa": "",
+   "trang_thai": "Đạt QA",
+   "diem_qa": 6.6,
+   "xep_loai": "PASS STANDARD",
+   "loi_can_sua": [
+    "Giường quá đơn giản, chăn gối thiếu chi tiết và độ nhăn vải",
+    "Tủ đầu giường và bàn cạnh cửa sổ là khối hộp thô, thiếu chi tiết",
+    "Rèm chưa đủ dày, nếp gấp ít, nhìn phẳng",
+    "Giấy dán tường hoa lặp lại, họa tiết mờ, chưa rõ chất liệu",
+    "Thiếu đồ vật nhận diện thời kỳ (điện thoại bàn, radio, TV) nên khó phân biệt 1970 hay 2009",
+    "Cửa sổ xanh phẳng, không có cảnh ngoài hay ánh sáng khuếch tán",
+    "Sàn trơn, không có thảm hay chất liệu"
+   ],
+   "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
    "tu_kiem_tra": "đã xem preview (864 tam giác, build 132 ms): phòng khách sạn 1970 (opts.era 2009): giấy dán tường hoa, giường, đèn ngủ đổ bóng, rèm, cửa sổ đêm, bàn ghế"
   },
   {
@@ -1319,11 +1389,19 @@
     "KA21"
    ],
    "dung_chung": true,
-   "trang_thai": "Đã dựng, chờ QA",
-   "diem_qa": null,
-   "xep_loai": "",
-   "loi_can_sua": [],
-   "bang_chung_qa": "",
+   "trang_thai": "Đạt QA",
+   "diem_qa": 5.8,
+   "xep_loai": "PASS BASIC",
+   "loi_can_sua": [
+    "Các vali trông giống hộp khối vuông, thiếu tay cầm, khóa, đai da nên khó nhận ra là vali",
+    "Thẻ số chỉ là mảnh giấy trắng nhỏ, không đọc được số",
+    "Nửa dưới khung hình (mặt trước quầy và sàn) quá tối, trống, thiếu chi tiết",
+    "Ánh đèn vàng yếu, hai đèn treo chưa tạo vệt sáng rõ trên quầy và kệ",
+    "Quầy gỗ phẳng, thiếu chi tiết như chuông, sổ ghi, cửa chắn hay song sắt",
+    "Màu sắc các hộp na ná nhau, vật liệu chưa thuyết phục, nhiễu hạt khá nhiều",
+    "Tường bên trái và bên phải trống, thiếu đồ trang trí như đồng hồ, bảng giờ tàu"
+   ],
+   "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
    "tu_kiem_tra": "đã xem preview (824 tam giác, build 98 ms): phòng gửi hành lý: quầy gỗ, chuông, kệ vali có thẻ, biển LEFT LUGGAGE, đèn treo, bụi; đã sửa biển bị cắt chữ và tường caro"
   },
   {
@@ -1341,13 +1419,19 @@
     "KA04"
    ],
    "dung_chung": false,
-   "trang_thai": "Đã dựng, chờ QA",
-   "diem_qa": null,
-   "xep_loai": "",
+   "trang_thai": "Đạt QA",
+   "diem_qa": 6.0,
+   "xep_loai": "PASS STANDARD",
    "loi_can_sua": [
+    "Phần chuồng gia súc quá tối, gần như một khối đen, thiếu chi tiết ván gỗ và cửa chuồng",
+    "Nhà ở và chuồng nối liền nhưng ít phân biệt, thiếu ống khói và chi tiết đặc trưng Bavaria như ban công gỗ, cửa chớp, mái hiên nhô",
+    "Mái tuyết phẳng, ít chi tiết, mái chưa đủ dốc theo kiểu Bavaria",
+    "Sân tuyết trống, thiếu vật dụng nông trại như củi, xe kéo, rơm",
+    "Cây khô và hàng rào đơn giản, hàng rào hơi mỏng và lặp lại",
+    "Rừng thông phía sau mờ và phẳng, ít chiều sâu",
     "mặt chuồng tối, ít chi tiết gỗ"
    ],
-   "bang_chung_qa": "",
+   "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
    "tu_kiem_tra": "đã xem preview (31764 tam giác, build 115 ms): trang trại Bavaria 1920s nhà+chuồng liền mái phủ tuyết, 1 cửa sổ sáng, hàng rào, rừng thông tuyết, tuyết rơi"
   },
   {
@@ -1366,13 +1450,19 @@
     "KA16"
    ],
    "dung_chung": true,
-   "trang_thai": "Đã dựng, chờ QA",
-   "diem_qa": null,
-   "xep_loai": "",
+   "trang_thai": "Đạt QA",
+   "diem_qa": 6.0,
+   "xep_loai": "PASS STANDARD",
    "loi_can_sua": [
+    "Ảnh quá tối, chi tiết xà gỗ và ván mái khó nhìn",
+    "Rơm chỉ là các búi cỏ nhỏ thưa, chưa giống đống rơm khô",
+    "Các thùng/hộp khối thô, chất liệu đơn điệu",
+    "Tia sáng lọt qua khe ván mờ, ít và chưa rõ nguồn",
+    "Có đốm sáng tròn như đèn lơ lửng giữa cảnh, không rõ nguồn gốc",
+    "Hạt nhiễu (noise) hơi nhiều",
     "tối, rơm sàn đơn giản"
    ],
-   "bang_chung_qa": "",
+   "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
    "tu_kiem_tra": "đã xem preview (987 tam giác, build 168 ms): gác mái: mái ván có khe, vì kèo, tia sáng gradient, kiện rơm, rương, ghế, bóng đèn trần, cửa sổ hồi; đã sửa tia sáng đặc, thay bụi rơm"
   },
   {
@@ -1390,13 +1480,19 @@
     "KA20"
    ],
    "dung_chung": false,
-   "trang_thai": "Đã dựng, chờ QA",
-   "diem_qa": null,
-   "xep_loai": "",
+   "trang_thai": "Đạt QA",
+   "diem_qa": 6.0,
+   "xep_loai": "PASS STANDARD",
    "loi_can_sua": [
+    "Mặt hồ không rõ ràng: trông như dải sương/tối đục, thiếu phản chiếu cây và bầu trời nên khó nhận ra là hồ phẳng lặng",
+    "Hàng thông phía xa lặp lại, hình khối đều và phẳng, thiếu chiều sâu",
+    "Cỏ và đá tiền cảnh thô, lặp lại, đất thiếu chất liệu",
+    "Cây thông tiền cảnh bên phải bị cắt, hình khối low-poly thô",
+    "Bầu trời xám nhạt, chưa gợi rõ cảm giác đêm trắng mùa hè (thiếu ánh vàng hồng ở chân trời)",
+    "Có khối đen vuông mờ ở mép hồ bên phải trông như lỗi",
     "rừng xa đồng nhất"
    ],
-   "bang_chung_qa": "",
+   "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
    "tu_kiem_tra": "đã xem preview (25948 tam giác, build 124 ms): bờ hồ Phần Lan đêm trắng: thông Scots, cỏ, đá, mặt hồ sương, rừng bờ bên kia; đã sửa lỗi NaN (vật liệu clearcoat) gây vùng đen và loá"
   },
   {
@@ -1416,11 +1512,17 @@
     "KA28"
    ],
    "dung_chung": true,
-   "trang_thai": "Đã dựng, chờ QA",
-   "diem_qa": null,
-   "xep_loai": "",
-   "loi_can_sua": [],
-   "bang_chung_qa": "",
+   "trang_thai": "Đạt QA",
+   "diem_qa": 6.2,
+   "xep_loai": "PASS STANDARD",
+   "loi_can_sua": [
+    "Xe quá tối và khối hộp thô, khó nhận ra kiểu xe hay thời kỳ cụ thể",
+    "Đèn pha mờ chiếu ra rất yếu, không thấy chùm sáng rõ trên mặt đường",
+    "Mặt đường đất thiếu chi tiết, trông như nền phẳng sáng nhạt, không có vệt bánh xe",
+    "Cây low-poly đơn giản, lặp lại; cỏ dạng gai hơi thưa",
+    "Cột hàng rào đơn lẻ trông hơi lạc lõng"
+   ],
+   "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
    "tu_kiem_tra": "đã xem preview (47090 tam giác, build 140 ms): đường đất vắng đêm có xe đậu (đèn hậu đỏ, đèn pha), cỏ, cây, cọc rào"
   },
   {
@@ -1438,13 +1540,19 @@
     "KA05"
    ],
    "dung_chung": false,
-   "trang_thai": "Đã dựng, chờ QA",
-   "diem_qa": null,
-   "xep_loai": "",
+   "trang_thai": "Đạt QA",
+   "diem_qa": 5.6,
+   "xep_loai": "PASS BASIC",
    "loi_can_sua": [
+    "Nhà Victorian quá khối hộp, thiếu bay window, mái dốc, trang trí đặc trưng",
+    "Độ dốc của phố không rõ, trông gần như phẳng",
+    "Sương mù quá đều và xám, ảnh tối và thiếu tương phản",
+    "Đèn đường chỉ là đốm cam nhỏ, ánh sáng đổ xuống mặt đường yếu",
+    "Xe ở giữa phố mờ, chỉ thấy hai đèn pha, hình khối thô",
+    "Nhiều noise hạt, chi tiết vật liệu nghèo nàn",
     "nhà Victorian còn khối, chưa rõ độ dốc, sương phẳng — cần nâng cấp"
    ],
-   "bang_chung_qa": "",
+   "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
    "tu_kiem_tra": "đã xem preview (7542 tam giác, build 130 ms): phố dốc San Francisco 1969 đêm sương: nhà Victorian bay window, đèn natri, xe"
   },
   {
@@ -1462,13 +1570,18 @@
     "KA06"
    ],
    "dung_chung": false,
-   "trang_thai": "Đã dựng, chờ QA",
-   "diem_qa": null,
-   "xep_loai": "",
+   "trang_thai": "Đạt QA",
+   "diem_qa": 5.6,
+   "xep_loai": "PASS BASIC",
    "loi_can_sua": [
+    "Không thấy đèn khí đốt rõ ràng trên phố",
+    "Mặt đường đá ướt thiếu phản chiếu và chi tiết đá lát, trông phẳng và tối",
+    "Quá tối, mặt tiền tòa nhà gần như mất chi tiết",
+    "Ban công sắt uốn nhỏ, thô, thiếu hoa văn đặc trưng",
+    "Nhiễu hạt nhiều, khối nhà đơn giản và lặp lại",
     "tối, đá lát ướt chưa nổi"
    ],
-   "bang_chung_qa": "",
+   "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
    "tu_kiem_tra": "đã xem preview (7634 tam giác, build 148 ms): French Quarter 1919: nhà 2 tầng ban công sắt, đèn gas, đá lát ướt, đêm sương"
   },
   {
@@ -1489,13 +1602,20 @@
     "KA29"
    ],
    "dung_chung": true,
-   "trang_thai": "Đã dựng, chờ QA",
-   "diem_qa": null,
-   "xep_loai": "",
+   "trang_thai": "Đạt QA",
+   "diem_qa": 5.8,
+   "xep_loai": "PASS BASIC",
    "loi_can_sua": [
+    "Ghế bọc nhung chỉ là các khối hộp thô, không có chi tiết nhung, nút bọc hay chân ghế cổ điển",
+    "Giấy dán tường hoa quá tối và mờ, hoa chỉ là họa tiết sao mờ nhạt khó nhận ra",
+    "Đèn dầu nhỏ, trông giống đèn hiện đại hoặc đèn dung nham hơn là đèn dầu cổ",
+    "Tổng thể quá tối, nhiễu hạt nhiều, chi tiết lò sưởi và khung tranh gần như chìm trong bóng đen",
+    "Chưa thể hiện rõ là nhà gỗ cổ, thiếu ván gỗ, dầm hay chi tiết gỗ",
+    "Ghế bên phải bị cắt khung và hình khối thô, tay ghế trông lệch",
+    "Sàn/thảm sáng phẳng, thiếu chất liệu",
     "ghế bành dạng khối"
    ],
-   "bang_chung_qa": "",
+   "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
    "tu_kiem_tra": "đã xem preview (1210 tam giác, build 76 ms): phòng khách Victorian: giấy dán tường, lò sưởi, gương, ghế bành nhung, bàn tròn đèn dầu đổ bóng"
   },
   {
@@ -1513,13 +1633,18 @@
     "KA07"
    ],
    "dung_chung": false,
-   "trang_thai": "Đã dựng, chờ QA",
-   "diem_qa": null,
-   "xep_loai": "",
+   "trang_thai": "Đạt QA",
+   "diem_qa": 6.0,
+   "xep_loai": "PASS STANDARD",
    "loi_can_sua": [
+    "Ánh đèn thành phố Niterói chỉ là dải chấm nhỏ mờ, chưa thấy rõ vịnh/mặt nước",
+    "Quá tối, chi tiết cỏ và đá chìm trong bóng, độ tương phản thấp",
+    "Cây bên phải là khối thô, nằm sát mép khung và cắt ngang khung hình",
+    "Cỏ lặp lại đều, nền xanh xám phẳng, thiếu độ sâu",
+    "Nhiễu hạt khá nặng",
     "vịnh nước bị đất che, đèn thành phố nhỏ"
    ],
-   "bang_chung_qa": "",
+   "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
    "tu_kiem_tra": "đã xem preview (50392 tam giác, build 118 ms): đồi Vintém Niterói đêm: cỏ cao, bụi, cây nhiệt đới, đèn thành phố xa, dãy núi; đã sửa mảnh đen trôi và loá mặt nước"
   },
   {
@@ -4832,122 +4957,126 @@
    "hang_muc": "Phương tiện",
    "ten": "Xe tải Liên Xô 1950s",
    "mo_ta": "Xe tải quân sự màu ô liu có thùng bạt, bánh xích tuyết.",
-   "duong_dan": "",
-   "preview": "",
-   "nguon": "",
-   "giay_phep": "",
-   "nguon_goc": "",
+   "duong_dan": "cine3d/kinhdi/pt.js#PT001",
+   "preview": "cine3d/kinhdi/previews/PT001.jpg",
+   "nguon": "procedural three.js (kinhdi/pt.js + kinhdi/lib/ptkit.js), không logo/huy hiệu thật",
+   "giay_phep": "MIT (mã của dự án)",
+   "nguon_goc": "Mới",
    "tai_su_dung_tu": "",
    "video_su_dung": [
     "KA01"
    ],
    "dung_chung": false,
-   "trang_thai": "Chưa dựng",
+   "trang_thai": "Đã dựng, chờ QA",
    "diem_qa": null,
    "xep_loai": "",
    "loi_can_sua": [],
    "bang_chung_qa": "",
-   "tu_kiem_tra": ""
+   "tu_kiem_tra": "đã xem preview 2 góc: cabin ô liu, nắp ca-pô, lưới tản nhiệt dọc, thùng bạt vòm có sườn, 6 bánh xích chống trượt; 8 976 tam giác"
   },
   {
    "id": "PT002",
    "hang_muc": "Phương tiện",
    "ten": "Tàu hỏa hơi nước",
    "mo_ta": "Đầu máy hơi nước đen kéo các toa gỗ; biến thể châu Âu năm 1890 và Úc năm 1948.",
-   "duong_dan": "",
-   "preview": "",
-   "nguon": "",
-   "giay_phep": "",
-   "nguon_goc": "",
+   "duong_dan": "cine3d/kinhdi/pt.js#PT002",
+   "preview": "cine3d/kinhdi/previews/PT002.jpg",
+   "nguon": "procedural three.js (kinhdi/pt.js + kinhdi/lib/ptkit.js), không logo/huy hiệu thật",
+   "giay_phep": "MIT (mã của dự án)",
+   "nguon_goc": "Mới",
    "tai_su_dung_tu": "",
    "video_su_dung": [
     "KA02",
     "KA15"
    ],
    "dung_chung": true,
-   "trang_thai": "Chưa dựng",
+   "trang_thai": "Đã dựng, chờ QA",
    "diem_qa": null,
    "xep_loai": "",
-   "loi_can_sua": [],
+   "loi_can_sua": [
+    "toa than là khối đen trơn, ít chi tiết"
+   ],
    "bang_chung_qa": "",
-   "tu_kiem_tra": ""
+   "tu_kiem_tra": "đã xem preview: đầu máy hơi nước (nồi hơi, vòm, đai đồng, ống khói, bánh dẫn + thanh truyền), toa than, toa gỗ cửa sổ sáng, khói + hơi nước động; biến thể opts.variant=\"au\" xanh + gạt trâu; 30 004 tam giác"
   },
   {
    "id": "PT003",
    "hang_muc": "Phương tiện",
    "ten": "Tàu buồm brigantine 1872",
    "mo_ta": "Tàu gỗ hai cột buồm, thân sơn đen, buồm vải xám.",
-   "duong_dan": "",
-   "preview": "",
-   "nguon": "",
-   "giay_phep": "",
-   "nguon_goc": "",
+   "duong_dan": "cine3d/kinhdi/pt.js#PT003",
+   "preview": "cine3d/kinhdi/previews/PT003.jpg",
+   "nguon": "procedural three.js (kinhdi/pt.js + kinhdi/lib/ptkit.js), không logo/huy hiệu thật",
+   "giay_phep": "MIT (mã của dự án)",
+   "nguon_goc": "Mới",
    "tai_su_dung_tu": "",
    "video_su_dung": [
     "KA08"
    ],
    "dung_chung": false,
-   "trang_thai": "Chưa dựng",
+   "trang_thai": "Đã dựng, chờ QA",
    "diem_qa": null,
    "xep_loai": "",
    "loi_can_sua": [],
    "bang_chung_qa": "",
-   "tu_kiem_tra": ""
+   "tu_kiem_tra": "đã xem preview: brigantine thân đen sọc mớn nước, boong ván, 2 cột buồm, 4 buồm vuông + buồm gaff + buồm tam giác, dây chằng; biển động + sương; 23 738 tam giác"
   },
   {
    "id": "PT004",
    "hang_muc": "Phương tiện",
    "ten": "Tàu tiếp tế hơi nước 1900",
    "mo_ta": "Tàu hơi nước nhỏ có ống khói đen và boong gỗ, dùng tiếp tế hải đăng.",
-   "duong_dan": "",
-   "preview": "",
-   "nguon": "",
-   "giay_phep": "",
-   "nguon_goc": "",
+   "duong_dan": "cine3d/kinhdi/pt.js#PT004",
+   "preview": "cine3d/kinhdi/previews/PT004.jpg",
+   "nguon": "procedural three.js (kinhdi/pt.js + kinhdi/lib/ptkit.js), không logo/huy hiệu thật",
+   "giay_phep": "MIT (mã của dự án)",
+   "nguon_goc": "Mới",
    "tai_su_dung_tu": "",
    "video_su_dung": [
     "KA09"
    ],
    "dung_chung": false,
-   "trang_thai": "Chưa dựng",
+   "trang_thai": "Đã dựng, chờ QA",
    "diem_qa": null,
    "xep_loai": "",
    "loi_can_sua": [],
    "bang_chung_qa": "",
-   "tu_kiem_tra": ""
+   "tu_kiem_tra": "đã xem preview: tàu tiếp tế hơi nước thân đen đáy đỏ, cabin trắng, ống khói đen viền, xuồng cứu sinh, khói đen bay; 22 922 tam giác"
   },
   {
    "id": "PT005",
    "hang_muc": "Phương tiện",
    "ten": "Xe sedan Mỹ 1960s",
    "mo_ta": "Sedan dài màu trắng có vây đuôi, đèn pha tròn.",
-   "duong_dan": "",
-   "preview": "",
-   "nguon": "",
-   "giay_phep": "",
-   "nguon_goc": "",
+   "duong_dan": "cine3d/kinhdi/pt.js#PT005",
+   "preview": "cine3d/kinhdi/previews/PT005.jpg",
+   "nguon": "procedural three.js (kinhdi/pt.js + kinhdi/lib/ptkit.js), không logo/huy hiệu thật",
+   "giay_phep": "MIT (mã của dự án)",
+   "nguon_goc": "Mới",
    "tai_su_dung_tu": "",
    "video_su_dung": [
     "KA05"
    ],
    "dung_chung": false,
-   "trang_thai": "Chưa dựng",
+   "trang_thai": "Đã dựng, chờ QA",
    "diem_qa": null,
    "xep_loai": "",
-   "loi_can_sua": [],
+   "loi_can_sua": [
+    "thân hơi vuông khối, ít đường cong"
+   ],
    "bang_chung_qa": "",
-   "tu_kiem_tra": ""
+   "tu_kiem_tra": "đã xem preview: sedan Mỹ 1960s trắng có vây đuôi, viền crôm, cản crôm, đèn tròn đôi; 10 344 tam giác"
   },
   {
    "id": "PT006",
    "hang_muc": "Phương tiện",
    "ten": "Xe sedan Mỹ 1970s",
    "mo_ta": "Sedan hai cửa màu xanh nhạt, thân vuông, mui vinyl.",
-   "duong_dan": "",
-   "preview": "",
-   "nguon": "",
-   "giay_phep": "",
-   "nguon_goc": "",
+   "duong_dan": "cine3d/kinhdi/pt.js#PT006",
+   "preview": "cine3d/kinhdi/previews/PT006.jpg",
+   "nguon": "procedural three.js (kinhdi/pt.js + kinhdi/lib/ptkit.js), không logo/huy hiệu thật",
+   "giay_phep": "MIT (mã của dự án)",
+   "nguon_goc": "Mới",
    "tai_su_dung_tu": "",
    "video_su_dung": [
     "KA12",
@@ -4955,91 +5084,93 @@
     "KA25"
    ],
    "dung_chung": true,
-   "trang_thai": "Chưa dựng",
+   "trang_thai": "Đã dựng, chờ QA",
    "diem_qa": null,
    "xep_loai": "",
    "loi_can_sua": [],
    "bang_chung_qa": "",
-   "tu_kiem_tra": ""
+   "tu_kiem_tra": "đã xem preview: coupe/sedan 1970s xanh nhạt mui vinyl xanh đậm, đèn chữ nhật, cản crôm; 6 246 tam giác"
   },
   {
    "id": "PT007",
    "hang_muc": "Phương tiện",
    "ten": "Máy bay ba động cơ 1971",
    "mo_ta": "Máy bay phản lực ba động cơ đặt ở đuôi, có cầu thang sau thả xuống, sơn hãng hư cấu.",
-   "duong_dan": "",
-   "preview": "",
-   "nguon": "",
-   "giay_phep": "",
-   "nguon_goc": "",
+   "duong_dan": "cine3d/kinhdi/pt.js#PT007",
+   "preview": "cine3d/kinhdi/previews/PT007.jpg",
+   "nguon": "procedural three.js (kinhdi/pt.js + kinhdi/lib/ptkit.js), không logo/huy hiệu thật",
+   "giay_phep": "MIT (mã của dự án)",
+   "nguon_goc": "Mới",
    "tai_su_dung_tu": "",
    "video_su_dung": [
     "KA11"
    ],
    "dung_chung": false,
-   "trang_thai": "Chưa dựng",
+   "trang_thai": "Đã dựng, chờ QA",
    "diem_qa": null,
    "xep_loai": "",
    "loi_can_sua": [],
    "bang_chung_qa": "",
-   "tu_kiem_tra": ""
+   "tu_kiem_tra": "đã xem preview: máy bay 3 động cơ đuôi chữ T, cánh xuôi, cầu thang sau mở, sơn hãng hư cấu (sọc teal/cam, không logo thật), đèn beacon nhấp nháy; 8 240 tam giác"
   },
   {
    "id": "PT008",
    "hang_muc": "Phương tiện",
    "ten": "Xe cảnh sát Nhật",
    "mo_ta": "Sedan sơn trắng đen, đèn đỏ trên nóc, kiểu thập niên 1980–2000.",
-   "duong_dan": "",
-   "preview": "",
-   "nguon": "",
-   "giay_phep": "",
-   "nguon_goc": "",
+   "duong_dan": "cine3d/kinhdi/pt.js#PT008",
+   "preview": "cine3d/kinhdi/previews/PT008.jpg",
+   "nguon": "procedural three.js (kinhdi/pt.js + kinhdi/lib/ptkit.js), không logo/huy hiệu thật",
+   "giay_phep": "MIT (mã của dự án)",
+   "nguon_goc": "Mới",
    "tai_su_dung_tu": "",
    "video_su_dung": [
     "KA10",
     "KA18"
    ],
    "dung_chung": true,
-   "trang_thai": "Chưa dựng",
+   "trang_thai": "Đã dựng, chờ QA",
    "diem_qa": null,
    "xep_loai": "",
    "loi_can_sua": [],
    "bang_chung_qa": "",
-   "tu_kiem_tra": ""
+   "tu_kiem_tra": "đã xem preview: xe cảnh sát kiểu Nhật trắng/đen, đèn mui đỏ nhấp nháy, biển số trống, không chữ/huy hiệu thật; 6 572 tam giác"
   },
   {
    "id": "PT009",
    "hang_muc": "Phương tiện",
    "ten": "Xe buýt châu Âu",
    "mo_ta": "Xe buýt một tầng; biến thể Na Uy năm 1970 và Ireland năm 2009.",
-   "duong_dan": "",
-   "preview": "",
-   "nguon": "",
-   "giay_phep": "",
-   "nguon_goc": "",
+   "duong_dan": "cine3d/kinhdi/pt.js#PT009",
+   "preview": "cine3d/kinhdi/previews/PT009.jpg",
+   "nguon": "procedural three.js (kinhdi/pt.js + kinhdi/lib/ptkit.js), không logo/huy hiệu thật",
+   "giay_phep": "MIT (mã của dự án)",
+   "nguon_goc": "Mới",
    "tai_su_dung_tu": "",
    "video_su_dung": [
     "KA03",
     "KA21"
    ],
    "dung_chung": true,
-   "trang_thai": "Chưa dựng",
+   "trang_thai": "Đã dựng, chờ QA",
    "diem_qa": null,
    "xep_loai": "",
-   "loi_can_sua": [],
+   "loi_can_sua": [
+    "bản 1970 trông hơi hiện đại (thân hộp phẳng)"
+   ],
    "bang_chung_qa": "",
-   "tu_kiem_tra": ""
+   "tu_kiem_tra": "đã xem preview: xe buýt châu Âu đỏ/kem 1970 (variant \"ie\" trắng/xanh 2009), cửa sổ dải, cửa gấp; 5 476 tam giác"
   },
   {
    "id": "PT010",
    "hang_muc": "Phương tiện",
    "ten": "Xe ngựa thế kỷ 19",
    "mo_ta": "Xe ngựa bốn bánh có mui đen, một ngựa kéo.",
-   "duong_dan": "",
-   "preview": "",
-   "nguon": "",
-   "giay_phep": "",
-   "nguon_goc": "",
+   "duong_dan": "cine3d/kinhdi/pt.js#PT010",
+   "preview": "cine3d/kinhdi/previews/PT010.jpg",
+   "nguon": "procedural three.js (kinhdi/pt.js + kinhdi/lib/ptkit.js), không logo/huy hiệu thật",
+   "giay_phep": "MIT (mã của dự án)",
+   "nguon_goc": "Mới",
    "tai_su_dung_tu": "",
    "video_su_dung": [
     "KA15",
@@ -5050,23 +5181,26 @@
     "KA30"
    ],
    "dung_chung": true,
-   "trang_thai": "Chưa dựng",
+   "trang_thai": "Đã dựng, chờ QA",
    "diem_qa": null,
    "xep_loai": "",
-   "loi_can_sua": [],
+   "loi_can_sua": [
+    "ngựa cách điệu, hơi giống đồ chơi gỗ",
+    "thùng sau còn khối"
+   ],
    "bang_chung_qa": "",
-   "tu_kiem_tra": ""
+   "tu_kiem_tra": "đã xem preview: xe ngựa buggy TK19 mui gấp, ghế lái, đèn lồng, 4 bánh nan gỗ, càng + ngựa dáng tiện (lathe) có bước đi; 9 736 tam giác"
   },
   {
    "id": "PT011",
    "hang_muc": "Phương tiện",
    "ten": "Xe Ford 1940s",
    "mo_ta": "Sedan đen bo tròn, chắn bùn lớn, có biến thể xe cảnh sát.",
-   "duong_dan": "",
-   "preview": "",
-   "nguon": "",
-   "giay_phep": "",
-   "nguon_goc": "",
+   "duong_dan": "cine3d/kinhdi/pt.js#PT011",
+   "preview": "cine3d/kinhdi/previews/PT011.jpg",
+   "nguon": "procedural three.js (kinhdi/pt.js + kinhdi/lib/ptkit.js), không logo/huy hiệu thật",
+   "giay_phep": "MIT (mã của dự án)",
+   "nguon_goc": "Mới",
    "tai_su_dung_tu": "",
    "video_su_dung": [
     "KA02",
@@ -5075,101 +5209,107 @@
     "KA27"
    ],
    "dung_chung": true,
-   "trang_thai": "Chưa dựng",
+   "trang_thai": "Đã dựng, chờ QA",
    "diem_qa": null,
    "xep_loai": "",
    "loi_can_sua": [],
    "bang_chung_qa": "",
-   "tu_kiem_tra": ""
+   "tu_kiem_tra": "đã xem preview: Ford 1940s thân tròn, chắn bùn rời, bậc lên xuống, lưới tản nhiệt dọc, đèn pha trên chắn bùn, lốp trắng viền; opts.police = cửa trắng + còi đỏ, không huy hiệu; 10 612 tam giác"
   },
   {
    "id": "PT012",
    "hang_muc": "Phương tiện",
    "ten": "Xe Fiat nhỏ 1970s",
    "mo_ta": "Xe Fiat nhỏ màu be, thân tròn, đậu trên đường đất.",
-   "duong_dan": "",
-   "preview": "",
-   "nguon": "",
-   "giay_phep": "",
-   "nguon_goc": "",
+   "duong_dan": "cine3d/kinhdi/pt.js#PT012",
+   "preview": "cine3d/kinhdi/previews/PT012.jpg",
+   "nguon": "procedural three.js (kinhdi/pt.js + kinhdi/lib/ptkit.js), không logo/huy hiệu thật",
+   "giay_phep": "MIT (mã của dự án)",
+   "nguon_goc": "Mới",
    "tai_su_dung_tu": "",
    "video_su_dung": [
     "KA28"
    ],
    "dung_chung": false,
-   "trang_thai": "Chưa dựng",
+   "trang_thai": "Đã dựng, chờ QA",
    "diem_qa": null,
    "xep_loai": "",
-   "loi_can_sua": [],
+   "loi_can_sua": [
+    "chưa thật tròn như nguyên mẫu, hơi khối"
+   ],
    "bang_chung_qa": "",
-   "tu_kiem_tra": ""
+   "tu_kiem_tra": "đã xem preview: Fiat nhỏ 1970s màu be, thân tròn, mui vải, khe tản nhiệt sau; 6 852 tam giác"
   },
   {
    "id": "PT013",
    "hang_muc": "Phương tiện",
    "ten": "Xe đạp cổ",
    "mo_ta": "Xe đạp khung thép đen có giỏ trước, dùng cho bối cảnh thập niên 1940–60.",
-   "duong_dan": "",
-   "preview": "",
-   "nguon": "",
-   "giay_phep": "",
-   "nguon_goc": "",
+   "duong_dan": "cine3d/kinhdi/pt.js#PT013",
+   "preview": "cine3d/kinhdi/previews/PT013.jpg",
+   "nguon": "procedural three.js (kinhdi/pt.js + kinhdi/lib/ptkit.js), không logo/huy hiệu thật",
+   "giay_phep": "MIT (mã của dự án)",
+   "nguon_goc": "Mới",
    "tai_su_dung_tu": "",
    "video_su_dung": [
     "KA13",
     "KA20"
    ],
    "dung_chung": true,
-   "trang_thai": "Chưa dựng",
+   "trang_thai": "Đã dựng, chờ QA",
    "diem_qa": null,
    "xep_loai": "",
    "loi_can_sua": [],
    "bang_chung_qa": "",
-   "tu_kiem_tra": ""
+   "tu_kiem_tra": "đã xem preview: xe đạp cổ khung thép, bánh 32 nan, yên da, giỏ mây, chắn bùn; 3 992 tam giác"
   },
   {
    "id": "PT014",
    "hang_muc": "Phương tiện",
    "ten": "Xe kéo nông trại Bavaria",
    "mo_ta": "Xe gỗ hai bánh do ngựa kéo, chở rơm.",
-   "duong_dan": "",
-   "preview": "",
-   "nguon": "",
-   "giay_phep": "",
-   "nguon_goc": "",
+   "duong_dan": "cine3d/kinhdi/pt.js#PT014",
+   "preview": "cine3d/kinhdi/previews/PT014.jpg",
+   "nguon": "procedural three.js (kinhdi/pt.js + kinhdi/lib/ptkit.js), không logo/huy hiệu thật",
+   "giay_phep": "MIT (mã của dự án)",
+   "nguon_goc": "Mới",
    "tai_su_dung_tu": "",
    "video_su_dung": [
     "KA04"
    ],
    "dung_chung": false,
-   "trang_thai": "Chưa dựng",
+   "trang_thai": "Đã dựng, chờ QA",
    "diem_qa": null,
    "xep_loai": "",
-   "loi_can_sua": [],
+   "loi_can_sua": [
+    "ngựa cách điệu (dùng chung với PT010)"
+   ],
    "bang_chung_qa": "",
-   "tu_kiem_tra": ""
+   "tu_kiem_tra": "đã xem preview: xe kéo nông trại ván gỗ chở đống rơm mịn có sợi, 2 bánh lớn, càng + ngựa; 7 920 tam giác"
   },
   {
    "id": "PT015",
    "hang_muc": "Phương tiện",
    "ten": "Xe điện New Orleans 1919",
    "mo_ta": "Toa xe điện gỗ sơn xanh có cần lấy điện, chạy trên đường ray phố.",
-   "duong_dan": "",
-   "preview": "",
-   "nguon": "",
-   "giay_phep": "",
-   "nguon_goc": "",
+   "duong_dan": "cine3d/kinhdi/pt.js#PT015",
+   "preview": "cine3d/kinhdi/previews/PT015.jpg",
+   "nguon": "procedural three.js (kinhdi/pt.js + kinhdi/lib/ptkit.js), không logo/huy hiệu thật",
+   "giay_phep": "MIT (mã của dự án)",
+   "nguon_goc": "Mới",
    "tai_su_dung_tu": "",
    "video_su_dung": [
     "KA06"
    ],
    "dung_chung": false,
-   "trang_thai": "Chưa dựng",
+   "trang_thai": "Đã dựng, chờ QA",
    "diem_qa": null,
    "xep_loai": "",
-   "loi_can_sua": [],
+   "loi_can_sua": [
+    "đầu xe hơi trơn"
+   ],
    "bang_chung_qa": "",
-   "tu_kiem_tra": ""
+   "tu_kiem_tra": "đã xem preview: xe điện mặt đất New Orleans 1919 xanh/kem/đỏ, mái monitor, cần lấy điện + dây trên cao, giá chuyển hướng, đường ray lát đá; 8 986 tam giác"
   },
   {
    "id": "HC001",
@@ -5958,11 +6098,11 @@
    "hang_muc": "Hiệu ứng hình ảnh",
    "ten": "Bão tuyết hạt",
    "mo_ta": "Hệ hạt tuyết dày bay ngang theo gió, độ đặc thay đổi được.",
-   "duong_dan": "",
-   "preview": "",
-   "nguon": "",
-   "giay_phep": "",
-   "nguon_goc": "",
+   "duong_dan": "cine3d/kinhdi/fx.js#FX001",
+   "preview": "cine3d/kinhdi/previews/FX001.jpg",
+   "nguon": "procedural three.js (kinhdi/fx.js: Points/InstancedMesh/shader GLSL tự viết)",
+   "giay_phep": "MIT (mã của dự án)",
+   "nguon_goc": "Mới",
    "tai_su_dung_tu": "",
    "video_su_dung": [
     "KA01",
@@ -5970,23 +6110,23 @@
     "KA12"
    ],
    "dung_chung": true,
-   "trang_thai": "Chưa dựng",
+   "trang_thai": "Đã dựng, chờ QA",
    "diem_qa": null,
    "xep_loai": "",
    "loi_can_sua": [],
    "bang_chung_qa": "",
-   "tu_kiem_tra": ""
+   "tu_kiem_tra": "đã xem contact sheet 4 mốc: bông tuyết gần/xa bay ngang theo gió, sương gió lùa trôi, rừng thông phủ tuyết; mật độ opts.density"
   },
   {
    "id": "FX002",
    "hang_muc": "Hiệu ứng hình ảnh",
    "ten": "Sương mù thể tích",
    "mo_ta": "Sương xám lạnh trôi chậm; có biến thể vàng cho London.",
-   "duong_dan": "",
-   "preview": "",
-   "nguon": "",
-   "giay_phep": "",
-   "nguon_goc": "",
+   "duong_dan": "cine3d/kinhdi/fx.js#FX002",
+   "preview": "cine3d/kinhdi/previews/FX002.jpg",
+   "nguon": "procedural three.js (kinhdi/fx.js: Points/InstancedMesh/shader GLSL tự viết)",
+   "giay_phep": "MIT (mã của dự án)",
+   "nguon_goc": "Mới",
    "tai_su_dung_tu": "",
    "video_su_dung": [
     "KA08",
@@ -5998,23 +6138,23 @@
     "KA30"
    ],
    "dung_chung": true,
-   "trang_thai": "Chưa dựng",
+   "trang_thai": "Đã dựng, chờ QA",
    "diem_qa": null,
    "xep_loai": "",
    "loi_can_sua": [],
    "bang_chung_qa": "",
-   "tu_kiem_tra": ""
+   "tu_kiem_tra": "đã xem 4 mốc: các mảng sương lớn trôi ngang chậm quanh cột đèn đường; opts.variant=\"london\" ngả vàng"
   },
   {
    "id": "FX003",
    "hang_muc": "Hiệu ứng hình ảnh",
    "ten": "Hạt phim & vignette lưu trữ",
    "mo_ta": "Lớp phủ hạt phim, xước nhẹ và tối viền, tạo cảm giác tư liệu cũ.",
-   "duong_dan": "",
-   "preview": "",
-   "nguon": "",
-   "giay_phep": "",
-   "nguon_goc": "",
+   "duong_dan": "cine3d/kinhdi/fx.js#FX003",
+   "preview": "cine3d/kinhdi/previews/FX003.jpg",
+   "nguon": "procedural three.js (kinhdi/fx.js: Points/InstancedMesh/shader GLSL tự viết)",
+   "giay_phep": "MIT (mã của dự án)",
+   "nguon_goc": "Mới",
    "tai_su_dung_tu": "",
    "video_su_dung": [
     "KA01",
@@ -6049,23 +6189,23 @@
     "KA30"
    ],
    "dung_chung": true,
-   "trang_thai": "Chưa dựng",
+   "trang_thai": "Đã dựng, chờ QA",
    "diem_qa": null,
    "xep_loai": "",
    "loi_can_sua": [],
    "bang_chung_qa": "",
-   "tu_kiem_tra": ""
+   "tu_kiem_tra": "đã xem 4 mốc: hạt phim đổi mỗi khung 24 fps, vệt xước dọc xuất hiện/biến mất, đốm bụi, tối viền; lớp phủ clip-space dùng được mọi cảnh (opts.strength)"
   },
   {
    "id": "FX004",
    "hang_muc": "Hiệu ứng hình ảnh",
    "ten": "Bụi trong tia sáng",
    "mo_ta": "Hạt bụi lơ lửng trong chùm sáng xiên.",
-   "duong_dan": "",
-   "preview": "",
-   "nguon": "",
-   "giay_phep": "",
-   "nguon_goc": "",
+   "duong_dan": "cine3d/kinhdi/fx.js#FX004",
+   "preview": "cine3d/kinhdi/previews/FX004.jpg",
+   "nguon": "procedural three.js (kinhdi/fx.js: Points/InstancedMesh/shader GLSL tự viết)",
+   "giay_phep": "MIT (mã của dự án)",
+   "nguon_goc": "Mới",
    "tai_su_dung_tu": "",
    "video_su_dung": [
     "KA01",
@@ -6100,23 +6240,23 @@
     "KA30"
    ],
    "dung_chung": true,
-   "trang_thai": "Chưa dựng",
+   "trang_thai": "Đã dựng, chờ QA",
    "diem_qa": null,
    "xep_loai": "",
    "loi_can_sua": [],
    "bang_chung_qa": "",
-   "tu_kiem_tra": ""
+   "tu_kiem_tra": "đã xem 4 mốc: chùm sáng xiên từ cửa sổ, hạt bụi chỉ sáng khi nằm trong nón sáng, lấp lánh + trôi chậm"
   },
   {
    "id": "FX005",
    "hang_muc": "Hiệu ứng hình ảnh",
    "ten": "Dấu chân lún tuyết",
    "mo_ta": "Decal dấu chân hiện dần theo chuỗi rồi bị tuyết phủ mờ.",
-   "duong_dan": "",
-   "preview": "",
-   "nguon": "",
-   "giay_phep": "",
-   "nguon_goc": "",
+   "duong_dan": "cine3d/kinhdi/fx.js#FX005",
+   "preview": "cine3d/kinhdi/previews/FX005.jpg",
+   "nguon": "procedural three.js (kinhdi/fx.js: Points/InstancedMesh/shader GLSL tự viết)",
+   "giay_phep": "MIT (mã của dự án)",
+   "nguon_goc": "Mới",
    "tai_su_dung_tu": "",
    "video_su_dung": [
     "KA01",
@@ -6124,23 +6264,25 @@
     "KA12"
    ],
    "dung_chung": true,
-   "trang_thai": "Chưa dựng",
+   "trang_thai": "Đã dựng, chờ QA",
    "diem_qa": null,
    "xep_loai": "",
-   "loi_can_sua": [],
+   "loi_can_sua": [
+    "nền tuyết phẳng, ít gợn"
+   ],
    "bang_chung_qa": "",
-   "tu_kiem_tra": ""
+   "tu_kiem_tra": "đã xem 4 mốc: dấu giày hiện lần lượt thành vệt đi, rồi bị tuyết rơi phủ mờ dần"
   },
   {
    "id": "FX006",
    "hang_muc": "Hiệu ứng hình ảnh",
    "ten": "Mưa đêm & giọt trên kính",
    "mo_ta": "Mưa xiên kèm giọt nước chảy trên kính xe hoặc cửa sổ.",
-   "duong_dan": "",
-   "preview": "",
-   "nguon": "",
-   "giay_phep": "",
-   "nguon_goc": "",
+   "duong_dan": "cine3d/kinhdi/fx.js#FX006",
+   "preview": "cine3d/kinhdi/previews/FX006.jpg",
+   "nguon": "procedural three.js (kinhdi/fx.js: Points/InstancedMesh/shader GLSL tự viết)",
+   "giay_phep": "MIT (mã của dự án)",
+   "nguon_goc": "Mới",
    "tai_su_dung_tu": "",
    "video_su_dung": [
     "KA05",
@@ -6151,24 +6293,24 @@
     "KA26"
    ],
    "dung_chung": true,
-   "trang_thai": "Chưa dựng",
+   "trang_thai": "Đã dựng, chờ QA",
    "diem_qa": null,
    "xep_loai": "",
    "loi_can_sua": [],
    "bang_chung_qa": "",
-   "tu_kiem_tra": ""
+   "tu_kiem_tra": "đã xem 4 mốc: vệt mưa xiên rơi, bắn tóe sát đất, giọt nước + vệt chảy trên kính phía trước camera, đèn đường nhòe xa"
   },
   {
    "id": "FX007",
    "hang_muc": "Hiệu ứng hình ảnh",
    "ten": "Sóng biển & bọt",
    "mo_ta": "Mặt biển mô phỏng sóng vỗ, bọt trắng tràn lên bờ.",
-   "duong_dan": "",
-   "preview": "",
-   "nguon": "",
-   "giay_phep": "",
-   "nguon_goc": "",
-   "tai_su_dung_tu": "island",
+   "duong_dan": "cine3d/kinhdi/fx.js#FX007",
+   "preview": "cine3d/kinhdi/previews/FX007.jpg",
+   "nguon": "procedural three.js (kinhdi/fx.js: Points/InstancedMesh/shader GLSL tự viết)",
+   "giay_phep": "MIT (mã của dự án)",
+   "nguon_goc": "Điều chỉnh từ có sẵn",
+   "tai_su_dung_tu": "cine3d/engine/sets.js#island (ý tưởng biển dịch đỉnh, viết lại)",
    "video_su_dung": [
     "KA02",
     "KA08",
@@ -6177,34 +6319,34 @@
     "KA25"
    ],
    "dung_chung": true,
-   "trang_thai": "Chưa dựng",
+   "trang_thai": "Đã dựng, chờ QA",
    "diem_qa": null,
    "xep_loai": "",
    "loi_can_sua": [],
    "bang_chung_qa": "",
-   "tu_kiem_tra": ""
+   "tu_kiem_tra": "đã xem 4 mốc: sóng chạy vào bờ, ngọn sóng trắng theo độ dốc, dải bọt ren tiến lùi trên cát, đá ven bờ"
   },
   {
    "id": "FX008",
    "hang_muc": "Hiệu ứng hình ảnh",
    "ten": "Tia đèn hải đăng quét",
    "mo_ta": "Chùm sáng thể tích xoay quanh tháp đèn, có thể cho tắt đột ngột.",
-   "duong_dan": "",
-   "preview": "",
-   "nguon": "",
-   "giay_phep": "",
-   "nguon_goc": "",
-   "tai_su_dung_tu": "island",
+   "duong_dan": "cine3d/kinhdi/fx.js#FX008",
+   "preview": "cine3d/kinhdi/previews/FX008.jpg",
+   "nguon": "procedural three.js (kinhdi/fx.js: Points/InstancedMesh/shader GLSL tự viết)",
+   "giay_phep": "MIT (mã của dự án)",
+   "nguon_goc": "Điều chỉnh từ có sẵn",
+   "tai_su_dung_tu": "cine3d/engine/sets.js#island (biển) + kinhdi/lib/ptkit waterPlane",
    "video_su_dung": [
     "KA09"
    ],
    "dung_chung": false,
-   "trang_thai": "Chưa dựng",
+   "trang_thai": "Đã dựng, chờ QA",
    "diem_qa": null,
    "xep_loai": "",
    "loi_can_sua": [],
    "bang_chung_qa": "",
-   "tu_kiem_tra": ""
+   "tu_kiem_tra": "đã xem 4 mốc: hai tia đèn hải đăng quét vòng trong sương, khung cuối đèn tắt đột ngột (opts.offAt)"
   },
   {
    "id": "FX009",
@@ -6658,10 +6800,16 @@
    ],
    "dung_chung": true,
    "trang_thai": "Đạt QA",
-   "diem_qa": 8.0,
-   "xep_loai": "PASS PREMIUM",
-   "loi_can_sua": [],
-   "bang_chung_qa": "đo file âm thanh (soundfile + ffmpeg ebur128)",
+   "diem_qa": 6.8,
+   "xep_loai": "PASS STANDARD",
+   "loi_can_sua": [
+    "Lớp hú cộng hưởng trượt 230–520 Hz chỉ thấy mờ quanh 4–7 s (vệt nhỏ ~450–500 Hz), không rõ ràng và không lặp lại theo các cơn gió khác trong 20 s",
+    "Cơn giật khá nông: biên độ dạng sóng gần như đều, LRA 6.5 nhưng đường bao L/R ít thay đổi",
+    "Năng lượng dải trầm 50–100 Hz rất dày, thấp hơn dải 90 Hz của mô tả, có thể gây đục",
+    "Tương quan L/R ~0 cho thấy hai kênh độc lập hoàn toàn, có thể thiếu cảm giác gắn kết không gian",
+    "Lớp xa vang thung lũng khó nhận ra trong phổ"
+   ],
+   "bang_chung_qa": "đo file âm thanh (soundfile + ffmpeg ebur128) + Claude vision đọc dạng sóng/phổ; chưa có người nghe thử",
    "tu_kiem_tra": "đo: -18.1 LUFS, TP -4.9 dBTP, 20.0 s, im lặng 0%, chênh mức đầu/cuối 0.06 dB (50 ms); đã xem ảnh phổ: năng lượng 80–900 Hz đổi theo cơn giật, vệt hú 230–520 Hz trượt rõ, không clip, không im lặng"
   },
   {
@@ -6682,10 +6830,16 @@
    ],
    "dung_chung": true,
    "trang_thai": "Đạt QA",
-   "diem_qa": 8.0,
-   "xep_loai": "PASS PREMIUM",
-   "loi_can_sua": [],
-   "bang_chung_qa": "đo file âm thanh (soundfile + ffmpeg ebur128)",
+   "diem_qa": 6.8,
+   "xep_loai": "PASS STANDARD",
+   "loi_can_sua": [
+    "Điều biến gió cao khá nông: biên độ dạng sóng gần như đều, chỉ có một cơn rõ quanh 4–6 s nên chưa thật 'điều biến mạnh'",
+    "Tiếng rít hẹp 900–1800 Hz chỉ hiện dưới dạng vài vòng cung mảnh, thưa và yếu, dễ bị gió nền che",
+    "Lớp hạt tuyết quất cao tần chưa rõ thành xung dày theo cơn; vùng trên 5 kHz tối và mỏng ở 5–7 s, ngược với kỳ vọng cơn gió mạnh thì hạt dày",
+    "Tương quan L/R rất thấp (0.035) nghe có thể quá rộng/không tự nhiên, khó giữ tương thích mono",
+    "Nền trầm dưới 200 Hz khá mạnh và đều, dạng sọc dọc, có thể nặng và kém 'xa'"
+   ],
+   "bang_chung_qa": "đo file âm thanh (soundfile + ffmpeg ebur128) + Claude vision đọc dạng sóng/phổ; chưa có người nghe thử",
    "tu_kiem_tra": "đo: -18.1 LUFS, TP -4.7 dBTP, 20.0 s, im lặng 0%, chênh mức đầu/cuối 0.5 dB (50 ms); đã xem ảnh phổ: dải 400–3500 Hz dày, vệt rít ~1–1,8 kHz uốn theo cơn, lớp hạt cao tần, nền trầm"
   },
   {
@@ -6706,10 +6860,15 @@
    ],
    "dung_chung": true,
    "trang_thai": "Đạt QA",
-   "diem_qa": 8.0,
-   "xep_loai": "PASS PREMIUM",
-   "loi_can_sua": [],
-   "bang_chung_qa": "đo file âm thanh (soundfile + ffmpeg ebur128)",
+   "diem_qa": 6.8,
+   "xep_loai": "PASS STANDARD",
+   "loi_can_sua": [
+    "Phổ trải rất rộng lên tới ~18-20 kHz, vượt dải lọc 600–6000 Hz của mô tả; centroid 4430 Hz hơi sáng cho tuyết nén",
+    "Biên độ và hình dạng các bước khá đều, ít biến thiên giữa các bước nên hơi máy móc",
+    "Sự xen kẽ trái/phải chỉ thể hiện nhẹ (tương quan L/R 0.628), khó xác nhận rõ ràng từ dạng sóng",
+    "Nền gió xa không thấy rõ; phần thịch trầm dưới 100 Hz hơi liên tục, chưa gắn rõ theo từng bước"
+   ],
+   "bang_chung_qa": "đo file âm thanh (soundfile + ffmpeg ebur128) + Claude vision đọc dạng sóng/phổ; chưa có người nghe thử",
    "tu_kiem_tra": "đo: -18.4 LUFS, TP -1.9 dBTP, 12.0 s, im lặng 0%, chênh mức đầu/cuối 0.07 dB (50 ms); đã xem ảnh phổ: 20 bước đều, mỗi bước là chùm hạt 0,6–8 kHz + thịch <150 Hz, trái/phải xen kẽ"
   },
   {
@@ -6735,10 +6894,16 @@
    ],
    "dung_chung": true,
    "trang_thai": "Đạt QA",
-   "diem_qa": 8.0,
-   "xep_loai": "PASS PREMIUM",
-   "loi_can_sua": [],
-   "bang_chung_qa": "đo file âm thanh (soundfile + ffmpeg ebur128)",
+   "diem_qa": 6.6,
+   "xep_loai": "PASS STANDARD",
+   "loi_can_sua": [
+    "Có 8 sự kiện bước chân với khoảng cách khá đều, hơi máy móc và thiếu biến thiên nhịp",
+    "Tiếng cót két kéo dài do ma sát (chuỗi xung stick-slip) không thấy rõ; chủ yếu là các đợt noise/formant sau mỗi cú gõ",
+    "Năng lượng lên đến 5–8 kHz với các dải formant hình vòm lặp lại giống nhau giữa các sự kiện, nghe có thể giống tổng hợp",
+    "Tương quan L/R thấp (0.4) và hai kênh có khác biệt về biên độ, có thể gây cảm giác không gian không tự nhiên cho phòng nhỏ",
+    "Các sự kiện ở 5.2s, 13.1s yếu hơn và ngắn, tạo thiếu nhất quán về vai trò"
+   ],
+   "bang_chung_qa": "đo file âm thanh (soundfile + ffmpeg ebur128) + Claude vision đọc dạng sóng/phổ; chưa có người nghe thử",
    "tu_kiem_tra": "đo: -18.0 LUFS, TP -2.3 dBTP, 14.0 s, im lặng 0%, chênh mức đầu/cuối 0.05 dB (50 ms); đã xem ảnh phổ: thịch bước 90–130 Hz, creak có chuỗi hài + formant 380/820/1650/2900 Hz (đã sửa từ noise thành creak có cao độ)"
   },
   {
@@ -6760,10 +6925,16 @@
    ],
    "dung_chung": true,
    "trang_thai": "Đạt QA",
-   "diem_qa": 8.0,
-   "xep_loai": "PASS PREMIUM",
-   "loi_can_sua": [],
-   "bang_chung_qa": "đo file âm thanh (soundfile + ffmpeg ebur128)",
+   "diem_qa": 7.0,
+   "xep_loai": "PASS PRODUCTION",
+   "loi_can_sua": [
+    "Phổ cao tần ở đầu và cuối đoạn (0–3 s, 10–12 s) gần như tối, nền sóng xa liên tục có thể hơi yếu ở dải trung-cao",
+    "Sóng thứ hai trông tương tự sóng thứ nhất nên biến thiên giữa hai con sóng hơi lặp",
+    "Tương quan L/R 0.456 và vòng lặp chênh đầu/cuối 1.65 dB, mối nối có thể nghe thấy nhẹ",
+    "Đoạn dâng của sóng khá đột ngột ở 3.2 s và 12.4 s (cạnh dọc rõ), có thể thiếu độ dâng mượt tự nhiên",
+    "Không nghe được nên chưa kiểm chứng quét trái–phải của bọt"
+   ],
+   "bang_chung_qa": "đo file âm thanh (soundfile + ffmpeg ebur128) + Claude vision đọc dạng sóng/phổ; chưa có người nghe thử",
    "tu_kiem_tra": "đo: -18.5 LUFS, TP -2.6 dBTP, 18.0 s, im lặng 0%, chênh mức đầu/cuối 1.65 dB (50 ms); đã xem ảnh phổ: 2 chu kỳ dâng–đổ–rút, đổ vỡ băng rộng rồi bọt cao tần tắt dần mượt (đã sửa lỗi cắt cụt bọt và vệt răng lược)"
   },
   {
@@ -6782,10 +6953,16 @@
    ],
    "dung_chung": false,
    "trang_thai": "Đạt QA",
-   "diem_qa": 8.0,
-   "xep_loai": "PASS PREMIUM",
-   "loi_can_sua": [],
-   "bang_chung_qa": "đo file âm thanh (soundfile + ffmpeg ebur128)",
+   "diem_qa": 7.0,
+   "xep_loai": "PASS PRODUCTION",
+   "loi_can_sua": [
+    "L/R correlation is very low (0.146), so the stereo image may be overly wide or unnatural for a hull-internal ambience",
+    "The 'creaking rope' layer is hard to separate; the harmonic bands near 1k/2k/3.3k appear in only two events (~2s and ~13.5s), so the creak is sparse",
+    "The wave pulses look fairly periodic (about every 2-2.5 s), which risks sounding mechanical",
+    "The very strong energy below 150 Hz is nearly constant, so the hull resonance could sound like a drone or muddy",
+    "The loop seam is fine at 0.64 dB, but spectral continuity at the edges is not verified"
+   ],
+   "bang_chung_qa": "đo file âm thanh (soundfile + ffmpeg ebur128) + Claude vision đọc dạng sóng/phổ; chưa có người nghe thử",
    "tu_kiem_tra": "đo: -18.1 LUFS, TP -3.5 dBTP, 18.0 s, im lặng 0%, chênh mức đầu/cuối 0.64 dB (50 ms); đã xem ảnh phổ: nước vỗ mạn trầm từng nhịp, rên gỗ 160–1100 Hz, dây thừng 900–3200 Hz thưa"
   },
   {
@@ -6804,10 +6981,16 @@
    ],
    "dung_chung": false,
    "trang_thai": "Đạt QA",
-   "diem_qa": 8.0,
-   "xep_loai": "PASS PREMIUM",
-   "loi_can_sua": [],
-   "bang_chung_qa": "đo file âm thanh (soundfile + ffmpeg ebur128)",
+   "diem_qa": 7.0,
+   "xep_loai": "PASS PRODUCTION",
+   "loi_can_sua": [
+    "Phần phật điều biến 7–14 Hz không thể xác nhận từ ảnh; đường bao trông khá giống nhau giữa các cơn",
+    "Ba tiếng phựt gần như lặp lại cùng một khuôn (khoảng 0, 5.6, 10.9 s), nên hơi máy móc và khoảng cách không đều",
+    "Năng lượng trầm 30–70 Hz rất mạnh và dạng khối; dây thừng ù có thể quá nặng và nghe như bass block",
+    "Tương quan L/R thấp (0.359) nên hình ảnh stereo có thể hơi rộng hoặc không ổn định",
+    "Nền gió biển khó phân biệt với lớp vải buồm trong phổ"
+   ],
+   "bang_chung_qa": "đo file âm thanh (soundfile + ffmpeg ebur128) + Claude vision đọc dạng sóng/phổ; chưa có người nghe thử",
    "tu_kiem_tra": "đo: -18.2 LUFS, TP -4.0 dBTP, 16.0 s, im lặng 0%, chênh mức đầu/cuối 0.45 dB (50 ms); đã xem ảnh phổ: vải buồm đập theo cơn (đã tăng tương phản phần phật), 3 tiếng phựt trầm, gió nền"
   },
   {
@@ -6855,10 +7038,16 @@
    ],
    "dung_chung": true,
    "trang_thai": "Đạt QA",
-   "diem_qa": 8.0,
-   "xep_loai": "PASS PREMIUM",
-   "loi_can_sua": [],
-   "bang_chung_qa": "đo file âm thanh (soundfile + ffmpeg ebur128)",
+   "diem_qa": 6.5,
+   "xep_loai": "PASS STANDARD",
+   "loi_can_sua": [
+    "Có 12 xung trong 12 s, đều đặn như nhau; không thấy rõ sự xen kẽ tích cao/tắc thấp, các xung gần như giống hệt nhau nên hơi đơn điệu",
+    "Nền phòng không \"rất nhỏ\": dải dưới 500 Hz có nhiều năng lượng nhiễu liên tục, dạng sọc dọc, có thể làm bẩn nền",
+    "Tương quan L/R thấp (0.328), hình ảnh stereo có thể rộng hoặc không ổn định so với phòng nhỏ",
+    "Chênh lệch đầu/cuối vòng lặp 1.3 dB, có thể nghe thấy chỗ nối",
+    "Centroid cao (~4.9 kHz) và băng thông rộng, có thể hơi chói so với đồng hồ gỗ ấm"
+   ],
+   "bang_chung_qa": "đo file âm thanh (soundfile + ffmpeg ebur128) + Claude vision đọc dạng sóng/phổ; chưa có người nghe thử",
    "tu_kiem_tra": "đo: -18.1 LUFS, TP -2.8 dBTP, 12.0 s, im lặng 0%, chênh mức đầu/cuối 1.3 dB (50 ms); đã xem ảnh phổ: 12 nhịp đều, tích/tắc khác cao độ, cộng hưởng 2–7 kHz và hộp gỗ 400–900 Hz, đuôi vang ngắn"
   },
   {
@@ -6886,10 +7075,16 @@
    ],
    "dung_chung": true,
    "trang_thai": "Đạt QA",
-   "diem_qa": 8.0,
-   "xep_loai": "PASS PREMIUM",
-   "loi_can_sua": [],
-   "bang_chung_qa": "đo file âm thanh (soundfile + ffmpeg ebur128)",
+   "diem_qa": 7.0,
+   "xep_loai": "PASS PRODUCTION",
+   "loi_can_sua": [
+    "Bell at ~8.8-10.3s shows as steady horizontal lines with a flat sustained block, looks synthetic and somewhat long for a bell ding, lacking natural decay",
+    "Carriage return (ratchet + clack) is not clearly distinguishable from typing bursts around 8.5-9.5s",
+    "Low-frequency energy at 50-250 Hz is heavy and continuous throughout, which may sound like a boomy room or rumble rather than a quiet office",
+    "Key strikes look quite similar in spectrum, so timbre variation between keys may be limited",
+    "Centroid of 5.8 kHz is fairly bright, which may make clicks harsh"
+   ],
+   "bang_chung_qa": "đo file âm thanh (soundfile + ffmpeg ebur128) + Claude vision đọc dạng sóng/phổ; chưa có người nghe thử",
    "tu_kiem_tra": "đo: -18.1 LUFS, TP -3.5 dBTP, 15.0 s, im lặng 0%, one-shot; đã xem ảnh phổ: cụm phím có nhịp người gõ, chuông cuối dòng ~2,35 kHz, bánh cóc + cạch về dòng"
   },
   {
@@ -6937,10 +7132,16 @@
    ],
    "dung_chung": true,
    "trang_thai": "Đạt QA",
-   "diem_qa": 8.0,
-   "xep_loai": "PASS PREMIUM",
-   "loi_can_sua": [],
-   "bang_chung_qa": "đo file âm thanh (soundfile + ffmpeg ebur128)",
+   "diem_qa": 6.8,
+   "xep_loai": "PASS STANDARD",
+   "loi_can_sua": [
+    "Dải noise của các lần lật trang kéo lên tới 20 kHz, vượt khoảng 800–9000 Hz theo yêu cầu, nên có thể hơi chói hoặc tổng hợp",
+    "Bốn lần lật trang có hình dạng và độ lớn khá giống nhau, hơi đều và lặp lại",
+    "Phổ không cho thấy rõ các gai nhăn giấy (transient) ngắn, các vệt có dạng bầu mịn",
+    "Nền dưới 200 Hz khá dày và đồng đều dạng sọc, có thể là rumble tổng hợp ở mức hơi cao",
+    "Tiếng cọ xát giấy trên bàn nhẹ, dễ bị lấn át và ít chi tiết"
+   ],
+   "bang_chung_qa": "đo file âm thanh (soundfile + ffmpeg ebur128) + Claude vision đọc dạng sóng/phổ; chưa có người nghe thử",
    "tu_kiem_tra": "đo: -18.4 LUFS, TP -2.6 dBTP, 10.0 s, im lặng 0%, one-shot; đã xem ảnh phổ: 4 vệt lật trang 0,8–9 kHz có gai nhăn (đã tăng lớp nhăn), 3 lần cọ nhẹ, nền phòng"
   },
   {
@@ -6988,10 +7189,16 @@
    ],
    "dung_chung": true,
    "trang_thai": "Đạt QA",
-   "diem_qa": 7.5,
-   "xep_loai": "PASS PRODUCTION",
-   "loi_can_sua": [],
-   "bang_chung_qa": "đo file âm thanh (soundfile + ffmpeg ebur128)",
+   "diem_qa": 6.7,
+   "xep_loai": "PASS STANDARD",
+   "loi_can_sua": [
+    "Envelope swells show several lobes (~3.5 s, 7.5 s, 16.5 s) rather than a clean single 10 s cycle, so the periodicity is somewhat irregular",
+    "Harmonics 2-3 (~80-170 Hz) blend into the noise band in the spectrogram and are hard to tell apart, so audibility on small speakers is uncertain",
+    "Faint energy up to ~500 Hz is slightly beyond the noise band of 80-200 Hz",
+    "L/R correlation of 0.751 is fairly wide for sub-bass, which could cause phase issues in mono playback",
+    "Spectrogram is dominated by fine vertical striping, suggesting fast amplitude modulation or STFT resolution artifacts"
+   ],
+   "bang_chung_qa": "đo file âm thanh (soundfile + ffmpeg ebur128) + Claude vision đọc dạng sóng/phổ; chưa có người nghe thử",
    "tu_kiem_tra": "đo: -18.0 LUFS, TP -4.3 dBTP, 20.0 s, im lặng 0%, chênh mức đầu/cuối 0.05 dB (50 ms); đã xem ảnh phổ: năng lượng tập trung 41–58 Hz + bội 82–123 Hz, phồng–lắng chu kỳ 10 s, không có gì >300 Hz"
   },
   {
@@ -7015,10 +7222,16 @@
    ],
    "dung_chung": true,
    "trang_thai": "Đạt QA",
-   "diem_qa": 8.0,
-   "xep_loai": "PASS PREMIUM",
-   "loi_can_sua": [],
-   "bang_chung_qa": "đo file âm thanh (soundfile + ffmpeg ebur128)",
+   "diem_qa": 6.5,
+   "xep_loai": "PASS STANDARD",
+   "loi_can_sua": [
+    "Waveform is very uniform with almost no dynamic variation (LRA 1.0), so it is monotonous over 20 s",
+    "Sparse gutter drips with sliding pitch (plops) are not clearly visible in the spectrogram; no distinct sparse events stand out",
+    "Centroid ~3.3 kHz and strong energy at 5-8 kHz suggest it may be brighter than a 'slightly muffled, heard from indoors' sound",
+    "Spectrogram shows stable horizontal banding with no clear separation between the tile (400-2500 Hz) and glass (2-9 kHz) layers",
+    "L/R correlation ~0 means two independent channels, so the stereo image may be wide and the left/right drips are not distinguishable"
+   ],
+   "bang_chung_qa": "đo file âm thanh (soundfile + ffmpeg ebur128) + Claude vision đọc dạng sóng/phổ; chưa có người nghe thử",
    "tu_kiem_tra": "đo: -18.4 LUFS, TP -7.0 dBTP, 20.0 s, im lặng 0%, chênh mức đầu/cuối 0.17 dB (50 ms); đã xem ảnh phổ: mưa băng rộng 400 Hz–12 kHz đều, đã bỏ vệt tần cố định (28+20 kernel ngẫu nhiên), giọt máng thưa"
   },
   {
@@ -7041,10 +7254,16 @@
    ],
    "dung_chung": true,
    "trang_thai": "Đạt QA",
-   "diem_qa": 8.0,
-   "xep_loai": "PASS PREMIUM",
-   "loi_can_sua": [],
-   "bang_chung_qa": "đo file âm thanh (soundfile + ffmpeg ebur128)",
+   "diem_qa": 6.7,
+   "xep_loai": "PASS STANDARD",
+   "loi_can_sua": [
+    "Trọng tâm phổ khoảng 5,8 kHz khá cao so với mô tả có nền gió trầm 150–700 Hz; dải trầm trông yếu hơn so với dải 2–8 kHz",
+    "Các hạt lách tách và tiếng cành kẽo kẹt thưa không thấy rõ trên phổ, chủ yếu là noise băng rộng khá đồng nhất",
+    "Tương quan L/R 0,058 gần như hai kênh độc lập, có thể gây cảm giác không gian rộng giả, kém tự nhiên và mất tương thích mono",
+    "Biên độ ở đầu và cuối rất nhỏ so với giữa, tuy khớp vòng lặp tốt nhưng đoạn giữa phồng lên một lần nên kém tự nhiên khi lặp",
+    "Phổ dưới 100 Hz có các vạch dọc, có thể là nhiễu tần thấp hoặc artifact"
+   ],
+   "bang_chung_qa": "đo file âm thanh (soundfile + ffmpeg ebur128) + Claude vision đọc dạng sóng/phổ; chưa có người nghe thử",
    "tu_kiem_tra": "đo: -18.4 LUFS, TP -3.4 dBTP, 18.0 s, im lặng 0%, chênh mức đầu/cuối 0.11 dB (50 ms); đã xem ảnh phổ: lá 1,5–8 kHz dày theo cơn (đã nâng mức đáy cơn lặng), cành kẽo kẹt thưa, gió trầm"
   },
   {
@@ -7067,10 +7286,16 @@
    ],
    "dung_chung": true,
    "trang_thai": "Đạt QA",
-   "diem_qa": 8.0,
-   "xep_loai": "PASS PREMIUM",
-   "loi_can_sua": [],
-   "bang_chung_qa": "đo file âm thanh (soundfile + ffmpeg ebur128)",
+   "diem_qa": 6.8,
+   "xep_loai": "PASS STANDARD",
+   "loi_can_sua": [
+    "Dải cricket tập trung chủ yếu ở khoảng 4–5 kHz, ít thấy sự phân tách rõ giữa 6 con dế về cao độ (3,9–5 kHz) và nhịp",
+    "Lớp rè châu chấu/ve ở 6–9 kHz hiện thành các khối khá đồng đều, mép đầu/cuối đợt rất rõ, hơi nhân tạo",
+    "Năng lượng nền dưới 1 kHz rất dày và đều (noise hồng/nâu), có thể che lớp côn trùng và hơi không tự nhiên cho cảnh đêm yên tĩnh",
+    "Dải 20–50 Hz có kết cấu sọc dọc, có thể là rumble hoặc lỗi tổng hợp",
+    "Tương quan L/R 0.618 và kênh R yếu hơn L, hình ảnh stereo có thể lệch"
+   ],
+   "bang_chung_qa": "đo file âm thanh (soundfile + ffmpeg ebur128) + Claude vision đọc dạng sóng/phổ; chưa có người nghe thử",
    "tu_kiem_tra": "đo: -18.0 LUFS, TP -3.5 dBTP, 20.0 s, im lặng 0%, chênh mức đầu/cuối 0.06 dB (50 ms); đã xem ảnh phổ: dế 3,9–5 kHz nhiều cá thể, ve rè 6–8 kHz từng đợt (đã giảm mức và thu hẹp dải)"
   },
   {
@@ -7090,10 +7315,16 @@
    ],
    "dung_chung": true,
    "trang_thai": "Đạt QA",
-   "diem_qa": 8.0,
-   "xep_loai": "PASS PREMIUM",
-   "loi_can_sua": [],
-   "bang_chung_qa": "đo file âm thanh (soundfile + ffmpeg ebur128)",
+   "diem_qa": 7.0,
+   "xep_loai": "PASS PRODUCTION",
+   "loi_can_sua": [
+    "Dải trầm 40–120 Hz rất mạnh và gần như đều, có thể hơi nặng, che các lớp trung",
+    "Còi hơi chỉ xuất hiện một lần (~12.8–15.4 s) và trông như các vạch tần số tĩnh, thiếu độ vibrato hay hài tự nhiên",
+    "Phần tiếng cạch kim loại ở 1–2 kHz khá yếu so với phần ầm, khó thấy rõ dạng cặp tiếng",
+    "Centroid 2573 Hz và dải thượng cao 5–20 kHz có noise mờ, có thể hơi chói",
+    "Tương quan L/R 0.545 khá rộng, không rõ là hợp lý cho nguồn vật lý"
+   ],
+   "bang_chung_qa": "đo file âm thanh (soundfile + ffmpeg ebur128) + Claude vision đọc dạng sóng/phổ; chưa có người nghe thử",
    "tu_kiem_tra": "đo: -18.0 LUFS, TP -2.3 dBTP, 18.0 s, im lặng 0%, chênh mức đầu/cuối 0.3 dB (50 ms); đã xem ảnh phổ: nhát hơi đều, cặp tiếng ray kim loại, ầm trầm, còi hơi 560/700 Hz nằm giữa file (điểm nối chọn chỗ yên)"
   },
   {
@@ -7112,10 +7343,16 @@
    ],
    "dung_chung": false,
    "trang_thai": "Đạt QA",
-   "diem_qa": 8.0,
-   "xep_loai": "PASS PREMIUM",
-   "loi_can_sua": [],
-   "bang_chung_qa": "đo file âm thanh (soundfile + ffmpeg ebur128)",
+   "diem_qa": 6.2,
+   "xep_loai": "PASS STANDARD",
+   "loi_can_sua": [
+    "Spectrogram is very uniform over 20 s, with little slow variation; the claimed slow modulation of the 3.2 kHz whine is not visible, and the line looks like a constant thin tone",
+    "L/R correlation of 0.02 means the channels are almost fully decorrelated, which is unnatural for cabin noise and may sound artificially wide",
+    "Spectral centroid of 4530 Hz and bandwidth of 5617 Hz are high for a bass-heavy cabin hum; the high band looks noisy and may be too bright",
+    "The 140 Hz harmonics are not clearly distinguishable from the broadband low-frequency noise, so the propeller layer is weak",
+    "Cabin air/wind conditioning layers show no evident slow evolution, so the whole sound is monotone"
+   ],
+   "bang_chung_qa": "đo file âm thanh (soundfile + ffmpeg ebur128) + Claude vision đọc dạng sóng/phổ; chưa có người nghe thử",
    "tu_kiem_tra": "đo: -18.3 LUFS, TP -5.9 dBTP, 20.0 s, im lặng 0%, chênh mức đầu/cuối 0.09 dB (50 ms); đã xem ảnh phổ: ù cabin băng rộng thiên trầm, vệt rít 3,2 kHz mảnh, không dao động bất thường"
   },
   {
@@ -7134,10 +7371,16 @@
    ],
    "dung_chung": false,
    "trang_thai": "Đạt QA",
-   "diem_qa": 8.0,
-   "xep_loai": "PASS PREMIUM",
-   "loi_can_sua": [],
-   "bang_chung_qa": "đo file âm thanh (soundfile + ffmpeg ebur128)",
+   "diem_qa": 7.0,
+   "xep_loai": "PASS PRODUCTION",
+   "loi_can_sua": [
+    "Tương quan L/R rất thấp (0.116) nên ảnh stereo có thể quá rộng, khó chịu khi nghe tai nghe",
+    "Tiếng hú khe cửa là đường sin mảnh khá sạch, hơi nhân tạo và thiếu hài âm hoặc nhiễu",
+    "Động cơ xa phía sau không nổi bật riêng, chủ yếu lẫn trong dải trầm",
+    "Dải trầm dưới 200 Hz dạng sọc đồng đều, có thể hơi phẳng, thiếu biến thiên chậm",
+    "Dao động áp suất 2-7 Hz thấy rõ ở độ lớn, nhưng chu kỳ khá đều nên hơi cơ học"
+   ],
+   "bang_chung_qa": "đo file âm thanh (soundfile + ffmpeg ebur128) + Claude vision đọc dạng sóng/phổ; chưa có người nghe thử",
    "tu_kiem_tra": "đo: -18.2 LUFS, TP -3.4 dBTP, 15.0 s, im lặng 0%, chênh mức đầu/cuối 0.09 dB (50 ms); đã xem ảnh phổ: gió gầm băng rộng, buffeting áp suất, vệt hú khe cửa 0,7–1,6 kHz trượt"
   },
   {
@@ -7162,10 +7405,15 @@
    ],
    "dung_chung": true,
    "trang_thai": "Đạt QA",
-   "diem_qa": 8.0,
-   "xep_loai": "PASS PREMIUM",
-   "loi_can_sua": [],
-   "bang_chung_qa": "đo file âm thanh (soundfile + ffmpeg ebur128)",
+   "diem_qa": 7.0,
+   "xep_loai": "PASS PRODUCTION",
+   "loi_can_sua": [
+    "Nền noise băng rộng ở dải thấp (50–500 Hz) khá dày và đều suốt 12 s, không giống chuông cơ sạch; có thể là vang phòng hoặc nhiễu thừa",
+    "Cụm búa gõ 20 Hz hiện ra như các vạch dọc băng rộng lên tới 20 kHz, hơi gắt và nhân tạo so với chuông kim loại thật",
+    "Các hài ở 2,4/3/4/5/6,8 kHz nhìn rất đều và sắc như sin thuần, hơi thiếu biến thiên tự nhiên giữa các lần lặp",
+    "Bốn chu kỳ 3 s gần giống hệt nhau, ít biến thiên giữa các lần lặp"
+   ],
+   "bang_chung_qa": "đo file âm thanh (soundfile + ffmpeg ebur128) + Claude vision đọc dạng sóng/phổ; chưa có người nghe thử",
    "tu_kiem_tra": "đo: -18.0 LUFS, TP -7.4 dBTP, 12.0 s, im lặng 0%, chênh mức đầu/cuối 0.19 dB (50 ms); đã xem ảnh phổ: 4 chu kỳ reng đôi, hài chuông 1,02/1,29 kHz và bội không điều hòa, đuôi vang phòng"
   },
   {
@@ -7185,10 +7433,16 @@
    ],
    "dung_chung": true,
    "trang_thai": "Đạt QA",
-   "diem_qa": 8.0,
-   "xep_loai": "PASS PREMIUM",
-   "loi_can_sua": [],
-   "bang_chung_qa": "đo file âm thanh (soundfile + ffmpeg ebur128)",
+   "diem_qa": 6.8,
+   "xep_loai": "PASS STANDARD",
+   "loi_can_sua": [
+    "Dải 100-500 Hz rất dày và đều, hơi nặng nề so với tiếng đám đông xa, có thể gây đục",
+    "Tiếng 'ting' của máy tính tiền lặp lại ở các thời điểm rất giống nhau (5.3s, 14s, 19s) với cùng tần số, nghe máy móc",
+    "Độ tương quan L/R thấp (0.107) nên hình ảnh stereo có thể rộng bất thường hoặc thiếu mạch lạc",
+    "Dạng sóng gần như phẳng, ít biến thiên động nên thiếu sự kiện nổi bật như xe đẩy",
+    "Không thấy rõ tiếng ù đèn/điều hòa ở dải thấp dưới 100 Hz dạng tông ổn định"
+   ],
+   "bang_chung_qa": "đo file âm thanh (soundfile + ffmpeg ebur128) + Claude vision đọc dạng sóng/phổ; chưa có người nghe thử",
    "tu_kiem_tra": "đo: -18.1 LUFS, TP -6.1 dBTP, 20.0 s, im lặng 0%, chênh mức đầu/cuối 0.36 dB (50 ms); đã xem ảnh phổ: rì rầm đám đông 150–1500 Hz không rõ lời, 3 tiếng ting 2,64 kHz, xe đẩy lạch cạch, ù điện 100/200 Hz"
   },
   {
@@ -7213,10 +7467,17 @@
    ],
    "dung_chung": true,
    "trang_thai": "Đạt QA",
-   "diem_qa": 8.0,
-   "xep_loai": "PASS PREMIUM",
-   "loi_can_sua": [],
-   "bang_chung_qa": "đo file âm thanh (soundfile + ffmpeg ebur128)",
+   "diem_qa": 6.8,
+   "xep_loai": "PASS STANDARD",
+   "loi_can_sua": [
+    "Dải wail thấp nhất khoảng 600–1500 Hz, hơi lệch so với yêu cầu 650–1500 Hz; nền noise băng rộng dưới 500 Hz khá dày và đều, không giống vang phố tự nhiên",
+    "Biên độ L/R không đối xứng rõ: L đạt đỉnh ở khoảng 7,3 s còn R đạt đỉnh ở khoảng 7,7 s, và R kéo dài đuôi lâu ở cuối, nên hiệu ứng lướt qua hơi lạ",
+    "Đoạn yelp ở 6,5–8,7 s có dạng răng cưa đều đặn, hơi máy móc; chuyển tiếp sang wail tại khoảng 9 s khá đột ngột",
+    "Chu kỳ wail có vẻ thay đổi nhẹ ở cuối (đáy ở khoảng 11 s và 14 s), có thể do Doppler; chưa xác minh được",
+    "Vết cắt ngang phẳng ở khoảng 2 kHz và 1 kHz trong vùng yelp có thể là artifact tổng hợp",
+    "Loop seam 4,83 dB, nhưng đây là one-shot nên không đáng kể"
+   ],
+   "bang_chung_qa": "đo file âm thanh (soundfile + ffmpeg ebur128) + Claude vision đọc dạng sóng/phổ; chưa có người nghe thử",
    "tu_kiem_tra": "đo: -18.2 LUFS, TP -2.2 dBTP, 16.0 s, im lặng 0%, one-shot; đã xem ảnh phổ: wail 650–1500 Hz + đoạn yelp (đã làm mượt chỗ chuyển), cao độ tụt rõ sau khi xe qua (Doppler), trái→phải"
   },
   {
@@ -7235,10 +7496,17 @@
    ],
    "dung_chung": false,
    "trang_thai": "Đạt QA",
-   "diem_qa": 8.0,
-   "xep_loai": "PASS PREMIUM",
-   "loi_can_sua": [],
-   "bang_chung_qa": "đo file âm thanh (soundfile + ffmpeg ebur128)",
+   "diem_qa": 6.7,
+   "xep_loai": "PASS STANDARD",
+   "loi_can_sua": [
+    "Phần đuôi vang trông ngắn hơn RT60 1,3 s: năng lượng dải cao tắt nhanh sau mỗi hồi, chỉ còn vệt mảnh ở 2,4 kHz kéo dài chút ít",
+    "Hồi dài kéo từ 0,6 s đến khoảng 2,3 s, hơi dài hơn 1,6 s mô tả",
+    "Nền noise băng rộng dưới 1 kHz khá đều suốt 8 s, nghe như tiếng ồn nền nhân tạo, không giống vang ngõ hẹp",
+    "Khoảng 5 s đến 8 s gần như không có nội dung ngoài nền noise nên phần cuối đơn điệu",
+    "Hai tông 2,35 và 2,52 kHz không tách rõ trên phổ, khó xác nhận phách rè; các hồi có vẻ chỉ là một vạch chính quanh 2,4 kHz cùng hài bậc hai khoảng 4,8 kHz",
+    "Tương quan L/R 0,424 khá thấp, kênh R có biên độ nhỏ hơn L, có thể lệch ảnh âm"
+   ],
+   "bang_chung_qa": "đo file âm thanh (soundfile + ffmpeg ebur128) + Claude vision đọc dạng sóng/phổ; chưa có người nghe thử",
    "tu_kiem_tra": "đo: -18.0 LUFS, TP -11.7 dBTP, 8.0 s, im lặng 0%, one-shot; đã xem ảnh phổ: 3 hồi còi 2,35/2,52 kHz có phách, vang ngõ hẹp; nền phố nhẹ để không có đoạn im lặng tuyệt đối"
   },
   {
@@ -7261,10 +7529,16 @@
    ],
    "dung_chung": true,
    "trang_thai": "Đạt QA",
-   "diem_qa": 8.0,
-   "xep_loai": "PASS PREMIUM",
-   "loi_can_sua": [],
-   "bang_chung_qa": "đo file âm thanh (soundfile + ffmpeg ebur128)",
+   "diem_qa": 7.0,
+   "xep_loai": "PASS PRODUCTION",
+   "loi_can_sua": [
+    "Dải trầm 30–150 Hz rất dày và gần như đồng đều suốt 16 s, có thể làm âm bị đục và át xung cứng của vó ngựa",
+    "Các xung vó khá đều đặn, ít biến thiên nhịp hoặc dynamics (LRA 0.5), nghe có thể máy móc",
+    "Kẽo kẹt thân xe và leng keng dây cương khó nhận ra rõ trên phổ, chỉ thấy vài vạch ngang rải rác",
+    "Vang phố hẹp thể hiện yếu, đuôi vang ngắn; vùng 11–13 s có đám nhiễu hơi khác thường",
+    "Tương quan L/R thấp (0.459) và dạng sóng L với R khác nhau khá nhiều, có thể gây cảm giác không ổn định hình ảnh âm"
+   ],
+   "bang_chung_qa": "đo file âm thanh (soundfile + ffmpeg ebur128) + Claude vision đọc dạng sóng/phổ; chưa có người nghe thử",
    "tu_kiem_tra": "đo: -18.0 LUFS, TP -2.2 dBTP, 16.0 s, im lặng 0%, chênh mức đầu/cuối 0.52 dB (50 ms); đã xem ảnh phổ: vó ngựa cặp nhịp đều với mode 0,6–3 kHz, bánh xe lọc cọc trầm, leng keng dây cương"
   },
   {
@@ -7288,10 +7562,17 @@
    ],
    "dung_chung": true,
    "trang_thai": "Đạt QA",
-   "diem_qa": 8.0,
-   "xep_loai": "PASS PREMIUM",
-   "loi_can_sua": [],
-   "bang_chung_qa": "đo file âm thanh (soundfile + ffmpeg ebur128)",
+   "diem_qa": 6.5,
+   "xep_loai": "PASS STANDARD",
+   "loi_can_sua": [
+    "Phần rít kéo dài khoảng 0,5–4,2 s (~3,7 s) khá khớp, nhưng phổ cho thấy các dải formant ngang gần như tĩnh (~1,1k, 2,3k, 3,8k) nên chưa rõ sự trượt cao độ 150→60 Hz kiểu stick-slip",
+    "Đường bao biên độ của phần rít khá đều, thiếu các xung stick-slip rõ rệt và ít biến thiên chậm",
+    "Tiếng chạm chặn cửa ở ~4,25 s là một đột biến băng rộng lên tới 20 kHz, hơi giống tiếng click/thump nhân tạo, có thể mạnh hơn kiểu chạm nhẹ",
+    "Đuôi vang phòng gỗ ngắn nhưng khá thưa, tạo cảm giác không gian hạn chế",
+    "Phần nền dưới 100 Hz kéo dài suốt, có thể là rumble thừa; sau 5 s còn nhiễu nền tím trải rộng",
+    "Tương quan L/R 0,461 thấp, kênh R yếu hơn L, hình ảnh stereo hơi lệch"
+   ],
+   "bang_chung_qa": "đo file âm thanh (soundfile + ffmpeg ebur128) + Claude vision đọc dạng sóng/phổ; chưa có người nghe thử",
    "tu_kiem_tra": "đo: -18.2 LUFS, TP -4.1 dBTP, 7.0 s, im lặng 0%, one-shot; đã xem ảnh phổ: creak bản lề 3,6 s có chuỗi hài trượt và formant tấm cửa, kết thúc tiếng gỗ chạm 95–980 Hz"
   },
   {
@@ -7312,10 +7593,16 @@
    ],
    "dung_chung": true,
    "trang_thai": "Đạt QA",
-   "diem_qa": 8.0,
-   "xep_loai": "PASS PREMIUM",
-   "loi_can_sua": [],
-   "bang_chung_qa": "đo file âm thanh (soundfile + ffmpeg ebur128)",
+   "diem_qa": 6.7,
+   "xep_loai": "PASS STANDARD",
+   "loi_can_sua": [
+    "Tương quan L/R âm (-0.253) làm kênh lệch pha, có thể gây triệt tiêu khi nghe mono và cảm giác không gian không tự nhiên",
+    "Còi diaphone xuất hiện khoảng mỗi ~8-10 s nhưng cường độ trên dạng sóng L/R không đồng đều, hơi lệch giữa hai kênh",
+    "Các tiếng chuông phao hiện là vạch xung hẹp lặp khá giống nhau, độ thất thường theo sóng chưa rõ",
+    "Không thấy rõ tiếng “ụt” hạ giọng cuối trên phổ (không có vệt tần số giảm), khó xác nhận",
+    "Nước vỗ nhẹ khó phân biệt, nền thấp tần dày đặc có thể làm đục mix"
+   ],
+   "bang_chung_qa": "đo file âm thanh (soundfile + ffmpeg ebur128) + Claude vision đọc dạng sóng/phổ; chưa có người nghe thử",
    "tu_kiem_tra": "đo: -18.0 LUFS, TP -3.8 dBTP, 20.0 s, im lặng 0%, chênh mức đầu/cuối 0.47 dB (50 ms); đã xem ảnh phổ: hai hồi còi ~150 Hz giàu hài có vang biển, chuông phao 560–600 Hz thưa, nước vỗ nhẹ"
   },
   {
@@ -7335,10 +7622,16 @@
    ],
    "dung_chung": true,
    "trang_thai": "Đạt QA",
-   "diem_qa": 8.0,
-   "xep_loai": "PASS PREMIUM",
-   "loi_can_sua": [],
-   "bang_chung_qa": "đo file âm thanh (soundfile + ffmpeg ebur128)",
+   "diem_qa": 6.6,
+   "xep_loai": "PASS STANDARD",
+   "loi_can_sua": [
+    "Dải 2,5–12 kHz của cát lăn không thấy dày lên rõ rệt theo cơn gió; khoảng 9–11 s lại tối đi ở dải cao, nên đợt gió mạnh không nhất quán với mô tả",
+    "Phổ trải khá đều và giống noise băng rộng, thiếu xung hạt rào rào hay cấu trúc cơn gió rõ ràng",
+    "Lớp sóng xa rất nhẹ gần như không nhận ra trong phổ",
+    "Tương quan L/R 0,108 rất thấp, có thể nghe rộng giả tạo hoặc thiếu đồng pha; độ lệch trái/phải theo thời gian không rõ",
+    "Dạng sóng biến thiên biên độ thấp, khá đơn điệu"
+   ],
+   "bang_chung_qa": "đo file âm thanh (soundfile + ffmpeg ebur128) + Claude vision đọc dạng sóng/phổ; chưa có người nghe thử",
    "tu_kiem_tra": "đo: -18.1 LUFS, TP -3.2 dBTP, 18.0 s, im lặng 0%, chênh mức đầu/cuối 0.09 dB (50 ms); đã xem ảnh phổ: hạt cát 2,5–13 kHz dày theo cơn, gió biển trầm, không vệt tần cố định"
   },
   {
@@ -7359,10 +7652,16 @@
    ],
    "dung_chung": true,
    "trang_thai": "Đạt QA",
-   "diem_qa": 8.0,
-   "xep_loai": "PASS PREMIUM",
-   "loi_can_sua": [],
-   "bang_chung_qa": "đo file âm thanh (soundfile + ffmpeg ebur128)",
+   "diem_qa": 6.8,
+   "xep_loai": "PASS STANDARD",
+   "loi_can_sua": [
+    "Quạ chỉ có hai tiếng ở đoạn đầu (~0.7 s và 1.3 s) và ba tiếng ở đoạn 8–10 s; các lần kêu hơi đều, ít biến thiên về cao độ và cường độ",
+    "Cú ở ~390 Hz có dạng dải ngang khá phẳng, gần như tông tĩnh, ít biến thiên tần số tự nhiên; chưa rõ độ vang dài kiểu rừng",
+    "Tương quan L/R thấp (0.187) và quạ lệch hẳn sang kênh R trong khi cú nghiêng L, hơi giả tạo về không gian",
+    "Nền đêm ở dải thấp dưới 200 Hz khá dày và có sọc, có thể gây ù hoặc rung không mong muốn",
+    "Tiếng quạ có năng lượng kéo lên tận 20 kHz, hơi sáng và chói so với quạ ở khoảng cách trung bình"
+   ],
+   "bang_chung_qa": "đo file âm thanh (soundfile + ffmpeg ebur128) + Claude vision đọc dạng sóng/phổ; chưa có người nghe thử",
    "tu_kiem_tra": "đo: -18.1 LUFS, TP -4.7 dBTP, 16.0 s, im lặng 0%, chênh mức đầu/cuối 0.03 dB (50 ms); đã xem ảnh phổ: quạ khàn formant 1,2/2,1/3,3 kHz, cú ~390 Hz xa (đã giảm mức cú cho đúng khoảng cách)"
   },
   {
@@ -7382,10 +7681,16 @@
    ],
    "dung_chung": true,
    "trang_thai": "Đạt QA",
-   "diem_qa": 8.0,
-   "xep_loai": "PASS PREMIUM",
-   "loi_can_sua": [],
-   "bang_chung_qa": "đo file âm thanh (soundfile + ffmpeg ebur128)",
+   "diem_qa": 6.8,
+   "xep_loai": "PASS STANDARD",
+   "loi_can_sua": [
+    "Phổ trên 10 kHz khá nhiều năng lượng tím, hơi sáng cho lửa trại, có thể hơi chói",
+    "Tương quan L/R gần 0 (0.015) nên hai kênh gần như độc lập, ảnh âm thanh có thể kém tự nhiên, thiếu thành phần mono ở phần ầm trầm",
+    "Dạng sóng khá đều, chỉ có vài tiếng nổ lớn rõ (khoảng 1.2 s, 6.6 s, 10.9 s), động lực học thấp (LRA 0.6)",
+    "Chênh lệch đầu/cuối 2.01 dB có thể gây gập ghềnh nhẹ ở điểm nối vòng lặp",
+    "Tiếng ầm trầm dưới 200 Hz khá đều, ít chập chờn rõ rệt"
+   ],
+   "bang_chung_qa": "đo file âm thanh (soundfile + ffmpeg ebur128) + Claude vision đọc dạng sóng/phổ; chưa có người nghe thử",
    "tu_kiem_tra": "đo: -18.3 LUFS, TP -3.0 dBTP, 16.0 s, im lặng 0%, chênh mức đầu/cuối 2.01 dB (50 ms); đã xem ảnh phổ: ầm lửa trầm chập chờn, xì xào 2–6 kHz, tiếng nổ nhọn rải rác + 3 nổ lớn"
   },
   {
@@ -7405,10 +7710,16 @@
    ],
    "dung_chung": true,
    "trang_thai": "Đạt QA",
-   "diem_qa": 8.0,
-   "xep_loai": "PASS PREMIUM",
-   "loi_can_sua": [],
-   "bang_chung_qa": "đo file âm thanh (soundfile + ffmpeg ebur128)",
+   "diem_qa": 6.8,
+   "xep_loai": "PASS STANDARD",
+   "loi_can_sua": [
+    "Waveform envelope is very uniform with little slow variation, so the slow lapping waves hitting the bank are barely visible",
+    "Strong, dense low-frequency energy below 200 Hz (50–100 Hz bands look bright and blocky) goes beyond the 200–3000 Hz flow band and may sound like rumble",
+    "L/R correlation of 0.035 is almost fully decorrelated, so the stereo image may feel overly wide or artificial",
+    "Bubble sine glides are not clearly distinguishable in the spectrogram, only vertical streaks around 1–3 kHz",
+    "LRA 0.5 means almost no dynamic change, so the sound is monotonous over 18 s"
+   ],
+   "bang_chung_qa": "đo file âm thanh (soundfile + ffmpeg ebur128) + Claude vision đọc dạng sóng/phổ; chưa có người nghe thử",
    "tu_kiem_tra": "đo: -18.3 LUFS, TP -4.5 dBTP, 18.0 s, im lặng 0%, chênh mức đầu/cuối 0.49 dB (50 ms); đã xem ảnh phổ: bọt nước dày 300–3000 Hz dạng vệt ngắn, dòng chảy đều, sóng nhỏ trầm"
   },
   {
@@ -7427,10 +7738,15 @@
    ],
    "dung_chung": false,
    "trang_thai": "Đạt QA",
-   "diem_qa": 8.0,
-   "xep_loai": "PASS PREMIUM",
-   "loi_can_sua": [],
-   "bang_chung_qa": "đo file âm thanh (soundfile + ffmpeg ebur128)",
+   "diem_qa": 6.6,
+   "xep_loai": "PASS STANDARD",
+   "loi_can_sua": [
+    "Dạng sóng gần như phẳng, ít biến thiên biên độ theo nhịp tay quay 2 vòng/giây nên phần điều biến chưa rõ",
+    "Dải cao 5k–20k là nhiễu đều, hơi giống noise nền, thiếu các xung cạch riêng biệt",
+    "Tương quan L/R 0.751 và hai kênh khá giống nhau, độ rộng stereo hạn chế",
+    "Sự dao động tốc độ chỉ thể hiện nhẹ ở dải ~3 kHz, tổng thể khá đơn điệu theo thời gian"
+   ],
+   "bang_chung_qa": "đo file âm thanh (soundfile + ffmpeg ebur128) + Claude vision đọc dạng sóng/phổ; chưa có người nghe thử",
    "tu_kiem_tra": "đo: -18.3 LUFS, TP -4.6 dBTP, 12.0 s, im lặng 0%, chênh mức đầu/cuối 0.01 dB (50 ms); đã xem ảnh phổ: cóc 16 răng/vòng + cạch kéo phim nhấn đầu vòng (đã giảm thịch 160 Hz), rì rì 1–4 kHz theo nhịp tay"
   },
   {
@@ -7452,10 +7768,16 @@
    ],
    "dung_chung": true,
    "trang_thai": "Đạt QA",
-   "diem_qa": 8.0,
-   "xep_loai": "PASS PREMIUM",
-   "loi_can_sua": [],
-   "bang_chung_qa": "đo file âm thanh (soundfile + ffmpeg ebur128)",
+   "diem_qa": 6.8,
+   "xep_loai": "PASS STANDARD",
+   "loi_can_sua": [
+    "Đoạn nhiễu dải rộng 2,6–3,5 s (ma sát then) hơi đều và mờ, thiếu các xung trượt không đều nên hơi giống nhiễu hồng/băng thông",
+    "Chuỗi lạch cạch của chốt bi chỉ có khoảng 6–7 xung, thưa và nhỏ so với các sự kiện sau",
+    "Phần đuôi vang sau 4 s gần như chỉ có nhiễu nền, phòng vang ngắn khó xác nhận",
+    "Nhiều dải ngang ở tần thấp (50–200 Hz) kéo dài suốt clip trông như nhiễu nền nhân tạo",
+    "Loop seam 1,52 dB và tương quan L/R 0,717 không ảnh hưởng nhiều vì là one-shot"
+   ],
+   "bang_chung_qa": "đo file âm thanh (soundfile + ffmpeg ebur128) + Claude vision đọc dạng sóng/phổ; chưa có người nghe thử",
    "tu_kiem_tra": "đo: -18.1 LUFS, TP -3.2 dBTP, 6.0 s, im lặng 0%, one-shot; đã xem ảnh phổ: chốt bi lạch cạch, cạch xoay chìa, ma sát then 1,5–5,5 kHz, cộp đóng then trầm"
   },
   {
@@ -7478,10 +7800,16 @@
    ],
    "dung_chung": true,
    "trang_thai": "Đạt QA",
-   "diem_qa": 8.0,
-   "xep_loai": "PASS PREMIUM",
-   "loi_can_sua": [],
-   "bang_chung_qa": "đo file âm thanh (soundfile + ffmpeg ebur128)",
+   "diem_qa": 6.8,
+   "xep_loai": "PASS STANDARD",
+   "loi_can_sua": [
+    "Biên độ L và R lệch pha thời gian lớn: L đạt đỉnh khoảng 7–8 s, R khoảng 8–9 s, và kênh còn lại gần như im lặng ở nửa kia, nên panning trái→phải hơi cực đoan, ít tự nhiên và lr_corr thấp (0.235)",
+    "Các vạch hài của máy nổ ở 50–200 Hz là dải ngang gần như tĩnh, chưa thấy Doppler dịch tần rõ rệt khi xe đi qua",
+    "Độ sáng tần thấp vẫn mạnh ở cuối clip, nên chưa chắc có suy giảm 1/r và hấp thụ không khí đủ rõ khi xe xa",
+    "Trọng tâm phổ khá cao (3.6 kHz) và noise băng rộng dày, có thể làm lốp sỏi lấn át động cơ trầm",
+    "Loop seam 5.86 dB, nhưng là one-shot nên ít ảnh hưởng"
+   ],
+   "bang_chung_qa": "đo file âm thanh (soundfile + ffmpeg ebur128) + Claude vision đọc dạng sóng/phổ; chưa có người nghe thử",
    "tu_kiem_tra": "đo: -18.2 LUFS, TP -2.4 dBTP, 16.0 s, im lặng 0%, one-shot; đã xem ảnh phổ: hài máy nổ 95–900 Hz, lốp nghiến sỏi mạnh nhất lúc xe qua (~8 s), cao độ tụt sau đó (Doppler), trái→phải"
   },
   {
@@ -7503,10 +7831,16 @@
    ],
    "dung_chung": true,
    "trang_thai": "Đạt QA",
-   "diem_qa": 8.0,
-   "xep_loai": "PASS PREMIUM",
-   "loi_can_sua": [],
-   "bang_chung_qa": "đo file âm thanh (soundfile + ffmpeg ebur128)",
+   "diem_qa": 6.5,
+   "xep_loai": "PASS STANDARD",
+   "loi_can_sua": [
+    "Các vạch dọc rất đều đặn ở dải cao (khoảng 0,5–1 s một vạch, trải tới 20 kHz) trông giống xung nhân tạo lặp, ít giống bước chân tự nhiên lác đác",
+    "Tràng cười ngắn không thấy rõ trong phổ, khó phân biệt với các formant của tiếng rì rầm",
+    "Dạng sóng khá phẳng, ít biến thiên động, chỉ vài đoạn nhô quanh 13,5 s và 15,5 s",
+    "Tương quan L/R thấp (0,186) và hai kênh khác nhau rõ, có thể gây cảm giác không gian không ổn định hoặc lệch pha khi nghe mono",
+    "Phần trầm 50–150 Hz khá đều kiểu noise, thiếu biến đổi chậm của nền phố"
+   ],
+   "bang_chung_qa": "đo file âm thanh (soundfile + ffmpeg ebur128) + Claude vision đọc dạng sóng/phổ; chưa có người nghe thử",
    "tu_kiem_tra": "đo: -18.1 LUFS, TP -5.2 dBTP, 20.0 s, im lặng 0%, chênh mức đầu/cuối 0.03 dB (50 ms); đã xem ảnh phổ: rì rầm 150–1500 Hz, tiếng cười xa ngắn, bước chân vỉa hè thưa (vệt dọc), nền phố trầm"
   },
   {
@@ -7525,10 +7859,16 @@
    ],
    "dung_chung": false,
    "trang_thai": "Đạt QA",
-   "diem_qa": 8.0,
-   "xep_loai": "PASS PREMIUM",
-   "loi_can_sua": [],
-   "bang_chung_qa": "đo file âm thanh (soundfile + ffmpeg ebur128)",
+   "diem_qa": 7.0,
+   "xep_loai": "PASS PRODUCTION",
+   "loi_can_sua": [
+    "Dải thấp dưới 300 Hz là các dải ngang rất dày và bão hòa gần như phẳng, nghe có thể quá nặng nề và ít tự nhiên so với ù 60 Hz cùng hài",
+    "Tiếng rít flyback 15,7 kHz hiện ra như một đường mảnh khá rõ, có thể hơi nổi so với yêu cầu 'nhẹ'",
+    "Các chuỗi lạch cạch lặp lại khá giống nhau (cụm 1 và 4 gần như trùng), nên cảm giác hơi máy móc",
+    "Phổ tần cao của các xung kéo lên tới 20 kHz, có thể quá chói với phòng nhỏ",
+    "Tương quan L/R 0,77 và kênh R có vẻ ít xung hơn ở đầu, nhưng độ rộng stereo khá hạn chế"
+   ],
+   "bang_chung_qa": "đo file âm thanh (soundfile + ffmpeg ebur128) + Claude vision đọc dạng sóng/phổ; chưa có người nghe thử",
    "tu_kiem_tra": "đo: -18.0 LUFS, TP -4.7 dBTP, 16.0 s, im lặng 0%, chênh mức đầu/cuối 0.01 dB (50 ms); đã xem ảnh phổ: vệt 15,7 kHz mảnh, ù 60 Hz và hài (đã giảm), chuỗi đầu đọc ổ cứng, phím gõ"
   },
   {
@@ -7552,10 +7892,16 @@
    ],
    "dung_chung": true,
    "trang_thai": "Đạt QA",
-   "diem_qa": 8.0,
-   "xep_loai": "PASS PREMIUM",
-   "loi_can_sua": [],
-   "bang_chung_qa": "đo file âm thanh (soundfile + ffmpeg ebur128)",
+   "diem_qa": 6.7,
+   "xep_loai": "PASS STANDARD",
+   "loi_can_sua": [
+    "Phần xé 'roạt' (~1.2–1.8 s) dài khoảng 0.6 s nhưng có vẻ khởi đầu đột ngột, chưa thấy rõ độ tăng dần; năng lượng trải rộng từ 500 Hz đến 20 kHz, rộng hơn dải 1–7 kHz yêu cầu",
+    "Phổ có nhiều năng lượng ở dải trên 7 kHz (đến ~20 kHz) nên nghe có thể chói, giống noise trắng hơn sợi giấy",
+    "Nền tần thấp (<500 Hz) khá mạnh và đều suốt 5 s, giống noise nền/tiếng ù, làm giảm độ sạch của phòng nhỏ",
+    "Tờ thư bật (~3.4 s) rất ngắn, chỉ như một click, ít chi tiết và không có đuôi vang phòng rõ rệt",
+    "Tương quan L/R 0.844 và dạng sóng L/R gần giống nhau nên độ rộng không gian hạn chế"
+   ],
+   "bang_chung_qa": "đo file âm thanh (soundfile + ffmpeg ebur128) + Claude vision đọc dạng sóng/phổ; chưa có người nghe thử",
    "tu_kiem_tra": "đo: -18.4 LUFS, TP -3.0 dBTP, 5.0 s, im lặng 0%, one-shot; đã xem ảnh phổ: cầm phong bì, xé roạt 1–7 kHz tăng dần, rút thư mềm, tờ thư bật nhẹ"
   },
   {
@@ -7577,22 +7923,28 @@
    ],
    "dung_chung": true,
    "trang_thai": "Đạt QA",
-   "diem_qa": 8.0,
-   "xep_loai": "PASS PREMIUM",
-   "loi_can_sua": [],
-   "bang_chung_qa": "đo file âm thanh (soundfile + ffmpeg ebur128)",
+   "diem_qa": 6.7,
+   "xep_loai": "PASS STANDARD",
+   "loi_can_sua": [
+    "Phần vang hội trường trông ngắn hơn RT60 ~2,6 s: đuôi dạng sóng tắt khoảng 2,5 s, các mode gỗ cao chỉ kéo dài tới ~3,5 s",
+    "Nền sàn nhiễu băng rộng dưới 500 Hz kéo suốt 8 s, phổ có vẻ ồn và không im ắng như mô tả nền phòng xử",
+    "Năng lượng thịch 120 Hz kéo dài khá lâu và dày, có thể đục hoặc ù",
+    "Hai cú gõ có dạng sóng gần giống nhau, ít biến thiên giữa hai lần gõ",
+    "Tương quan L/R thấp 0,268 nên hình ảnh stereo có thể rộng bất thường, và LRA 23,8 lớn do phần sau gần như im"
+   ],
+   "bang_chung_qa": "đo file âm thanh (soundfile + ffmpeg ebur128) + Claude vision đọc dạng sóng/phổ; chưa có người nghe thử",
    "tu_kiem_tra": "đo: -18.0 LUFS, TP -2.8 dBTP, 8.0 s, im lặng 0%, one-shot; đã xem ảnh phổ: hai nhát búa có mode gỗ 0,8/1,7/2,9 kHz + thịch 120 Hz, vang hội trường tắt dần ~3 s, nền phòng xử"
   },
   {
    "id": "NH001",
    "hang_muc": "Nhạc nền",
    "ten": "Drone chủ đề kênh",
-   "mo_ta": "Drone ambient tối với pad trầm và chuông xa, nhịp chậm, làm chủ đề chung của kênh.",
-   "duong_dan": "",
-   "preview": "",
-   "nguon": "",
-   "giay_phep": "",
-   "nguon_goc": "",
+   "mo_ta": "Drone chủ đề kênh 96 s vòng lặp, Rê thứ: drone trầm D1/D2/A2 tổng hợp cộng tính với bội âm chuyển động chậm, pad dây tối (Dm – B♭ – Gm – Asus4 – Dm – B♭maj7, 16 s mỗi hợp âm), chuông xa thưa vang dài, nhịp trống trầm rất chậm 8 s/lần.",
+   "duong_dan": "cine3d/kinhdi/audio/out/NH001.ogg",
+   "preview": "cine3d/kinhdi/previews/NH001.png",
+   "nguon": "procedural numpy (kinhdi/audio/music.py#NH001, dsp.py)",
+   "giay_phep": "MIT (mã dự án), âm thanh thuộc dự án",
+   "nguon_goc": "Mới",
    "tai_su_dung_tu": "ACE-Step track 1",
    "video_su_dung": [
     "KA01",
@@ -7627,24 +7979,24 @@
     "KA30"
    ],
    "dung_chung": true,
-   "trang_thai": "Chưa dựng",
+   "trang_thai": "Đã dựng, chờ QA",
    "diem_qa": null,
    "xep_loai": "",
    "loi_can_sua": [],
    "bang_chung_qa": "",
-   "tu_kiem_tra": ""
+   "tu_kiem_tra": "đo: -20.0 LUFS, TP -8.3 dBTP, 96.0 s, im lặng 0%, chênh mức đầu/cuối 0.06 dB (50 ms); chưa xem ảnh phổ"
   },
   {
    "id": "NH002",
    "hang_muc": "Nhạc nền",
    "ten": "Piano thưa u buồn",
-   "mo_ta": "Piano nốt rời rạc, reverb dài, giọng thứ, dành cho các đoạn tưởng niệm.",
-   "duong_dan": "",
-   "preview": "",
-   "nguon": "",
-   "giay_phep": "",
-   "nguon_goc": "",
-   "tai_su_dung_tu": "ACE-Step track 2",
+   "mo_ta": "Piano thưa u buồn ~61 s vòng lặp: điều chỉnh từ bản ACE-Step “photoreal” có sẵn của dự án (felt piano + cello, La thứ) — hạ 4 cung (chậm 26 %, sang Fa thứ), cắt đuôi fade, lọc tối, reverb hội trường dài, thêm pad trầm Fa rất nhẹ, nối vòng bằng crossfade đẳng công suất rồi reverb vòng tròn.",
+   "duong_dan": "cine3d/kinhdi/audio/out/NH002.ogg",
+   "preview": "cine3d/kinhdi/previews/NH002.png",
+   "nguon": "procedural numpy (kinhdi/audio/music.py#NH002, dsp.py)",
+   "giay_phep": "MIT (mã dự án), âm thanh thuộc dự án",
+   "nguon_goc": "Điều chỉnh từ có sẵn",
+   "tai_su_dung_tu": "cine3d/music/cine3d/photoreal.ogg (ACE-Step 1.5, MIT; cue 305 của cues_cine3d.json)",
    "video_su_dung": [
     "KA04",
     "KA12",
@@ -7656,45 +8008,45 @@
     "KA25"
    ],
    "dung_chung": true,
-   "trang_thai": "Chưa dựng",
+   "trang_thai": "Đã dựng, chờ QA",
    "diem_qa": null,
    "xep_loai": "",
    "loi_can_sua": [],
    "bang_chung_qa": "",
-   "tu_kiem_tra": ""
+   "tu_kiem_tra": "đo: -20.0 LUFS, TP -2.8 dBTP, 60.63 s, im lặng 0%, chênh mức đầu/cuối 2.04 dB (50 ms); chưa xem ảnh phổ"
   },
   {
    "id": "NH003",
    "hang_muc": "Nhạc nền",
    "ten": "Jazz 1919 tự sáng tác",
-   "mo_ta": "Jazz New Orleans gồm kèn trumpet, clarinet, banjo và trống snare, thu kiểu đĩa cổ.",
-   "duong_dan": "",
-   "preview": "",
-   "nguon": "",
-   "giay_phep": "",
-   "nguon_goc": "",
+   "mo_ta": "Jazz New Orleans 1919 tự sáng tác 64 s vòng lặp (120 bpm, Si giáng, 2 chorus 16 ô nhịp): kèn trumpet chơi giai điệu sinh theo luật (nốt hợp âm + đi bậc, nhịp nghịch phách), clarinet chạy obbligato móc đơn swing, banjo gảy 4 phách, tuba nhịp 1–3, snare chổi; xử lý kiểu đĩa than cổ (dải 250–4500 Hz, bão hòa nhẹ, tiếng lạo xạo, rè).",
+   "duong_dan": "cine3d/kinhdi/audio/out/NH003.ogg",
+   "preview": "cine3d/kinhdi/previews/NH003.png",
+   "nguon": "procedural numpy (kinhdi/audio/music.py#NH003, dsp.py)",
+   "giay_phep": "MIT (mã dự án), âm thanh thuộc dự án",
+   "nguon_goc": "Mới",
    "tai_su_dung_tu": "",
    "video_su_dung": [
     "KA06"
    ],
    "dung_chung": false,
-   "trang_thai": "Chưa dựng",
+   "trang_thai": "Đã dựng, chờ QA",
    "diem_qa": null,
    "xep_loai": "",
    "loi_can_sua": [],
    "bang_chung_qa": "",
-   "tu_kiem_tra": ""
+   "tu_kiem_tra": "đo: -20.1 LUFS, TP -10.8 dBTP, 64.0 s, im lặng 0%, chênh mức đầu/cuối 0.08 dB (50 ms); chưa xem ảnh phổ"
   },
   {
    "id": "NH004",
    "hang_muc": "Nhạc nền",
    "ten": "Dây trầm điều tra",
-   "mo_ta": "Bè dây cello ostinato căng thẳng với pulse đều, dùng cho phân đoạn truy đuổi.",
-   "duong_dan": "",
-   "preview": "",
-   "nguon": "",
-   "giay_phep": "",
-   "nguon_goc": "",
+   "mo_ta": "Dây trầm điều tra 80 s vòng lặp (96 bpm, Mi thứ): cello ostinato móc đơn căng thẳng (Em – C – Am – B, mỗi hợp âm 2 ô), contrabass ngân nốt gốc, violin tremolo cao ngân căng, trống trầm phách 1–3 và tiếng tích tắc móc đơn làm pulse đều; nửa sau dày hơn.",
+   "duong_dan": "cine3d/kinhdi/audio/out/NH004.ogg",
+   "preview": "cine3d/kinhdi/previews/NH004.png",
+   "nguon": "procedural numpy (kinhdi/audio/music.py#NH004, dsp.py)",
+   "giay_phep": "MIT (mã dự án), âm thanh thuộc dự án",
+   "nguon_goc": "Mới",
    "tai_su_dung_tu": "ACE-Step track 3",
    "video_su_dung": [
     "KA05",
@@ -7708,23 +8060,23 @@
     "KA28"
    ],
    "dung_chung": true,
-   "trang_thai": "Chưa dựng",
+   "trang_thai": "Đã dựng, chờ QA",
    "diem_qa": null,
    "xep_loai": "",
    "loi_can_sua": [],
    "bang_chung_qa": "",
-   "tu_kiem_tra": ""
+   "tu_kiem_tra": "đo: -20.0 LUFS, TP -5.3 dBTP, 80.0 s, im lặng 0%, chênh mức đầu/cuối 0.05 dB (50 ms); chưa xem ảnh phổ"
   },
   {
    "id": "NH005",
    "hang_muc": "Nhạc nền",
    "ten": "Ambient băng giá",
-   "mo_ta": "Pad lạnh, tiếng sáo gió và chuông kim loại mỏng, gợi núi tuyết.",
-   "duong_dan": "",
-   "preview": "",
-   "nguon": "",
-   "giay_phep": "",
-   "nguon_goc": "",
+   "mo_ta": "Ambient băng giá 80 s vòng lặp (La thứ ngũ cung): pad sine lạnh ở quãng cao (Am(add9) – Fmaj7 – Dm9 – Em7, 20 s mỗi hợp âm) với lớp lấp lánh quãng tám, sáo gió hơi thở chơi các câu ngắn ngũ cung, chuông kim loại mỏng rải rác, gió nhẹ.",
+   "duong_dan": "cine3d/kinhdi/audio/out/NH005.ogg",
+   "preview": "cine3d/kinhdi/previews/NH005.png",
+   "nguon": "procedural numpy (kinhdi/audio/music.py#NH005, dsp.py)",
+   "giay_phep": "MIT (mã dự án), âm thanh thuộc dự án",
+   "nguon_goc": "Mới",
    "tai_su_dung_tu": "ACE-Step track 4",
    "video_su_dung": [
     "KA01",
@@ -7732,12 +8084,12 @@
     "KA12"
    ],
    "dung_chung": true,
-   "trang_thai": "Chưa dựng",
+   "trang_thai": "Đã dựng, chờ QA",
    "diem_qa": null,
    "xep_loai": "",
    "loi_can_sua": [],
    "bang_chung_qa": "",
-   "tu_kiem_tra": ""
+   "tu_kiem_tra": "đo: -20.0 LUFS, TP -7.5 dBTP, 80.0 s, im lặng 0%, chênh mức đầu/cuối 0.18 dB (50 ms); chưa xem ảnh phổ"
   },
   {
    "id": "NH006",

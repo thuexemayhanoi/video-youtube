@@ -62,7 +62,8 @@ export function M(K, kind, color, o = {}) {
   if (o.side) m.side = o.side; if (o.opacity != null) { m.transparent = true; m.opacity = o.opacity; m.depthWrite = o.opacity > .6; }
   if (o.rough != null && 'roughness' in m) m.roughness = o.rough;
   if (kind === 'hair' && 'clearcoat' in m) { m.clearcoat = 0; m.roughness = .62; m.sheen = .35; }
-  if (kind === 'cloth' && 'sheen' in m) { m.sheen = o.sheen ?? .35; m.sheenColor = new THREE.Color(color).lerp(new THREE.Color('#ffffff'), .25); m.sheenRoughness = .7; }
+  if (kind === 'cloth' && m.color) { const hsl = {}; m.color.getHSL(hsl); if (hsl.l > .74) m.color.setHSL(hsl.h, hsl.s, .74 + (hsl.l - .74) * .3); }
+  if (kind === 'cloth' && 'sheen' in m) { m.sheen = o.sheen ?? (new THREE.Color(color).getHSL({}).l > .7 ? .12 : .35); m.sheenColor = new THREE.Color(color).lerp(new THREE.Color('#ffffff'), .25); m.sheenRoughness = .7; }
   MATS.set(key, m); return m;
 }
 
@@ -393,9 +394,9 @@ GARMENT.top = (H, L) => {
   const mat = clothMat(H, L.c, L), d = L.d ?? .008, s = L.s ?? 0;
   const lenY = { waist: .03, hip: -.1, crotch: -.14 }[L.len || 'hip'];
   segMesh(H, 'pelvis', mat, { d, s, y0: lenY }); segMesh(H, 'abdomen', mat, { d, s });
-  if (L.open === 'v') { const g = L.vgap ?? .42; segMesh(H, 'chest', mat, { d, s, y1: L.vy ?? .0 }); segMesh(H, 'chest', mat, { d, s, y0: L.vy ?? .0, y1: .215, arc: [g, TAU - g] });
+  if (L.open === 'v') { const g = L.vgap ?? .42; segMesh(H, 'chest', mat, { d, s, y1: L.vy ?? .0 }); segMesh(H, 'chest', mat, { d, s, y0: L.vy ?? .0, y1: .232, arc: [g, TAU - g] });
     if (L.collar === 'lapel') for (const sx of [1, -1]) { const lp = addMesh(H, 'chest', new THREE.BoxGeometry(.05, .19, .006), mat, [sx * .072, .1, .125 + d], [-.12, sx * .5, sx * .22]); } }
-  else segMesh(H, 'chest', mat, { d, s, y1: L.collar === 'turtle' ? .25 : .215 });
+  else segMesh(H, 'chest', mat, { d, s, y1: L.collar === 'turtle' ? .25 : .232 });
   for (const k of ['L', 'R']) {
     if (L.sleeves !== 'none') {
       segMesh(H, 'upperArm' + k, mat, { d: d * .9, s: s * .7, y0: L.sleeves === 'short' ? -.15 : -.32 });
@@ -404,6 +405,7 @@ GARMENT.top = (H, L) => {
       addMesh(H, 'shoulder' + k, new THREE.SphereGeometry(.047 + d * .6, 14, 10), mat, [(k === 'L' ? -1 : 1) * .01, -.05, 0], null, [1, 1.1, 1]);
     } else addMesh(H, 'shoulder' + k, new THREE.SphereGeometry(.045 + d * .5, 12, 8), mat, [0, -.02, 0], null, [1, .7, 1]);
   }
+  for (const sx of [1, -1]) addMesh(H, 'chest', new THREE.SphereGeometry(.06 + d, 14, 8), mat, [sx * .085, .19, -.01], [0, 0, sx * -.32], [1.3, .34, .95]);
   collar(H, L.collar, L.collarC ? clothMat(H, L.collarC) : mat, d);
   if (L.buttons) buttons(H, L.buttons, d);
   if (L.pocket) for (const sx of [1, -1]) addMesh(H, 'chest', new THREE.BoxGeometry(.05, .055, .004), M(H.K, 'cloth', L.pocket), [sx * .075, .06, .13 + d]);
@@ -431,8 +433,8 @@ GARMENT.pants = (H, L) => {
   for (const k of ['L', 'R']) {
     segMesh(H, 'thigh' + k, mat, { d: d + .004, s: L.loose ?? .04, y0: L.len === 'shorts' ? -.24 : -.43 });
     if (shinY != null) { segMesh(H, 'shin' + k, mat, { d: d + .004, s: L.loose ?? .06, y0: shinY, y1: .04, flare: L.flare || 0 }); addMesh(H, 'knee' + k, new THREE.SphereGeometry(.05 + d + (L.loose ?? .06) * .03, 12, 8), mat); }
-    if (L.stripe) addMesh(H, (shinY != null ? 'shin' : 'thigh') + k, new THREE.BoxGeometry(.012, .36, .012), M(H.K, 'cloth', L.stripe), [(k === 'L' ? 1 : -1) * (.062 + d), -.18, 0]),
-      addMesh(H, 'thigh' + k, new THREE.BoxGeometry(.012, .38, .012), M(H.K, 'cloth', L.stripe), [(k === 'L' ? 1 : -1) * (.092 + d), -.2, 0]);
+    if (L.stripe && shinY != null) addMesh(H, 'knee' + k, new THREE.BoxGeometry(.012, .36, .012), M(H.K, 'cloth', L.stripe), [(k === 'L' ? 1 : -1) * (.062 + d), -.18, 0]);
+    if (L.stripe) addMesh(H, 'hip' + k, new THREE.BoxGeometry(.012, .38, .012), M(H.K, 'cloth', L.stripe), [(k === 'L' ? 1 : -1) * (.07 + d + (L.loose ?? .04) * .05), -.2, 0], [0, 0, (k === 'L' ? -1 : 1) * .08]);
   }
   if (L.belt) belt(H, L.belt, d);
   if (L.braces) for (const sx of [1, -1]) addMesh(H, 'chest', new THREE.BoxGeometry(.022, .34, .006), M(H.K, 'cloth', L.braces), [sx * .07, .02, .125], [-.05, 0, sx * .08]);
@@ -450,7 +452,7 @@ GARMENT.skirt = (H, L) => {
     const rx = lerp(.15, hp.rx + .035 + w * .22 * u, Math.min(1, u * 3.2)) + (u > .3 ? (u - .3) * w * .1 : 0), rz = lerp(.105, hp.rz + .04 + w * .2 * u, Math.min(1, u * 3.2));
     const bz = L.bustle ? Math.exp(-Math.pow((u - .22) / .16, 2)) * .1 : 0;
     rings.push({ y, rx: rx * (1 + e * .05), rz: rz + bz * .5, z: -bz * .6 }); }
-  const m = addMesh(H, 'hips', tube(rings, n), mat); H.skirt = m;
+  const m = addMesh(H, 'hips', tube(rings, n), mat); H.skirt = m; H.skirtRings = rings;
   if (L.hem) addMesh(H, 'hips', tube([{ ...rings[8], y: bot }, { ...rings[8], y: bot + .025, rx: rings[8].rx + .003, rz: rings[8].rz + .003 }], n), M(H.K, 'cloth', L.hem));
   return m;
 };
@@ -458,9 +460,9 @@ GARMENT.skirt = (H, L) => {
 GARMENT.coat = (H, L) => {
   const mat = clothMat(H, L.c, L), d = L.d ?? .016;
   GARMENT.top(H, { ...L, d, s: L.s ?? .03, len: 'hip', collar: L.collar ?? 'lapel', open: L.vneck ?? ((L.collar ?? 'lapel') === 'lapel' ? 'v' : null), buttons: null });
-  const bot = { hip: -.16, thigh: -.33, knee: -.5, calf: -.68, ankle: -.82 }[L.len || 'knee'], rings = [], sc = 1 + (L.s ?? .04);
+  const bot = { hip: -.16, thigh: -.33, knee: -.5, calf: -.68, ankle: -.82 }[L.len || 'knee'], rings = [], sc = 1 + (L.s ?? .04), fl = (L.flare ?? .09) * clamp(-bot / .6, .3, 1.15);
   for (let i = 0; i <= 8; i++) { const u = i / 8, y = lerp(.02, bot, u), base = ringAt(H, 'pelvis', Math.max(y, -.07)), v = clamp((-.07 - y) / (-.07 - bot || 1));
-    rings.push({ y, rx: base.rx * sc + d + .004 + v * (L.flare ?? .13), rz: base.rz * sc + d + .006 + v * (L.flare ?? .13) * .9, z: (base.z || 0) * (1 - v) - .006 * v }); }
+    rings.push({ y, rx: base.rx * sc + d + .004 + v * fl, rz: base.rz * sc + d + .006 + v * fl * .9, z: (base.z || 0) * (1 - v) - .006 * v }); }
   const gap = L.open ? .32 : .05; const sk = addMesh(H, 'hips', tube(rings, 26, { arc: [gap, TAU - gap] }), mat.clone()); sk.material.side = THREE.DoubleSide; H.coatSkirt = sk;
   if (L.belt) belt(H, { c: L.belt, kind: 'cloth', buckle: '#6d624f' }, d, .07, .04);
   if (L.buttons !== false) buttons(H, { n: L.btnN || (L.double ? 3 : 4), double: L.double, c: L.btnC || '#1a1714', metal: L.btnMetal, top: (L.collar ?? 'lapel') === 'lapel' ? -.02 : .12, gap: .08 }, d);
@@ -473,7 +475,10 @@ GARMENT.vest = (H, L) => { GARMENT.top(H, { ...L, d: L.d ?? .013, sleeves: 'none
 GARMENT.apron = (H, L) => {
   const hp = H.segs.pelvis.r[3], mat = M(H.K, 'cloth', L.c || '#ece8de', { side: THREE.DoubleSide });
   const bot = L.len === 'long' ? -.72 : -.45, rings = [];
-  for (let i = 0; i <= 5; i++) { const u = i / 5; rings.push({ y: lerp(.07, bot, u), rx: hp.rx + .03 + u * .12, rz: hp.rz + .035 + u * .1, z: 0 }); }
+  for (let i = 0; i <= 5; i++) { const u = i / 5, y = lerp(.07, bot, u);
+    if (H.skirtRings) { const sr = H.skirtRings, a = sr[0].y, b = sr[sr.length - 1].y, t = clamp((y - a) / (b - a)) * (sr.length - 1), k = Math.min(sr.length - 2, Math.floor(t)), f = t - k;
+      rings.push({ y, rx: lerp(sr[k].rx, sr[k + 1].rx, f) + .012, rz: lerp(sr[k].rz, sr[k + 1].rz, f) + .014, z: lerp(sr[k].z || 0, sr[k + 1].z || 0, f) }); }
+    else rings.push({ y, rx: hp.rx + .03 + u * .12, rz: hp.rz + .035 + u * .1, z: 0 }); }
   addMesh(H, 'hips', tube(rings, 16, { arc: [-.95, .95] }), mat);
   if (L.bib) { const r = H.segs.chest.r; addMesh(H, 'chest', tube(inflate(clip(r, -.05, .1), .022), 16, { arc: [-.6, .6] }), mat); }
   addMesh(H, 'hips', new THREE.TorusGeometry(hp.rx + .03, .006, 4, 24), mat, [0, .07, 0], [Math.PI / 2, 0, 0], [1, (hp.rz + .03) / (hp.rx + .03), 1]);
@@ -482,7 +487,8 @@ GARMENT.apron = (H, L) => {
 GARMENT.cape = (H, L) => {
   const mat = M(H.K, L.kind || 'cloth', L.c, { side: THREE.DoubleSide }), rings = [];
   const bot = L.len === 'knee' ? -.75 : -.45;
-  for (let i = 0; i <= 6; i++) { const u = i / 6; rings.push({ y: lerp(.24, bot, u), rx: lerp(.07, .31 + (L.flare ?? .1), Math.min(1, u * 2.2)), rz: lerp(.07, .17 + (L.flare ?? .1) * .6, Math.min(1, u * 2.2)), z: -.01 }); }
+  const fl = L.flare ?? .06; rings.push({ y: .25, rx: .072, rz: .07, z: -.005 }, { y: .225, rx: .16, rz: .12, z: -.008 }, { y: .19, rx: .225, rz: .15, z: -.01 }, { y: .13, rx: .255, rz: .165, z: -.01 });
+  for (let i = 1; i <= 4; i++) { const u = i / 4; rings.push({ y: lerp(.13, bot, u), rx: .255 + fl * u, rz: .165 + fl * .7 * u, z: -.01 }); }
   addMesh(H, 'chest', tube(rings, 26, { arc: [.08, TAU - .08] }), mat);
 };
 // cà vạt / nơ
@@ -492,7 +498,7 @@ GARMENT.tie = (H, L) => { const mat = M(H.K, 'cloth', L.c); const z = (H.segs.ch
   addMesh(H, 'chest', new THREE.BoxGeometry(.022, .022, .012), mat, [0, .2, .092], [-.4, 0, Math.PI / 4]); };
 GARMENT.scarf = (H, L) => { const mat = M(H.K, 'cloth', L.c); addMesh(H, 'neck', new THREE.TorusGeometry(.068, .024, 8, 18), mat, [0, .0, .0], [Math.PI / 2 + .15, 0, 0]);
   if (L.tail !== false) addMesh(H, 'chest', new THREE.BoxGeometry(.07, .26, .02), mat, [.05, .09, .13], [-.15, 0, .15]);
-  if (L.shawl) { const rr = inflate(clip(H.segs.chest.r, .02, .23), .03, .06); addMesh(H, 'chest', tube(rr, 22), mat); for (const sx of [1, -1]) addMesh(H, 'chest', new THREE.ConeGeometry(.12, .3, 3), mat, [sx * .06, -.02, .125], [Math.PI, 0, 0], [1, 1, .15]); } };
+  if (L.shawl) { const rr = inflate(clip(H.segs.chest.r, .02, .23), .03, .06); addMesh(H, 'chest', tube(rr, 22), mat); } };
 GARMENT.socks = (H, L) => { const mat = clothMat(H, L.c, L); for (const k of ['L', 'R']) { segMesh(H, 'shin' + k, mat, { d: .005, y0: -.44, y1: L.high ? -.1 : -.3 });
   const g = tube(footRings(.006), 14, { cap: true }); g.rotateX(Math.PI / 2); addMesh(H, 'ankle' + k, g, mat); } };
 // giày: 'shoe'|'boot'|'sneaker'|'felt'(ủng nỉ)|'heel'|'wellies'
@@ -572,8 +578,8 @@ export function hat(H, type, c, L = {}) {
     case 'souwester': add(new THREE.SphereGeometry(1, 22, 12, 0, TAU, 0, Math.PI / 2), [0, -.02, -.005], [.095, .1, .112]);
       add(new THREE.CylinderGeometry(.15, .17, .008, 26), [0, -.03, -.03], [1, 1, 1.15], [-.22, 0, 0]); break;
     case 'pillbox': add(new THREE.CylinderGeometry(.065, .065, .05, 22), [0, .02, -.02], [1, 1, 1.1], [-.25, 0, 0]); break;
-    case 'bonnet': { const m2 = M(K, 'cloth', c, { side: THREE.DoubleSide }); add(new THREE.SphereGeometry(1, 22, 12, Math.PI * .5, Math.PI, 0, Math.PI * .62), [0, -.06, -.01], [.105, .13, .12], null, m2);
-      add(new THREE.TorusGeometry(.105, .016, 6, 22, Math.PI * 1.15), [0, -.07, .02], [1, 1.25, 1], [-.35, 0, -.07 * Math.PI * 2.2 - .35], m2);
+    case 'bonnet': { const m2 = M(K, 'cloth', c, { side: THREE.DoubleSide }); add(new THREE.SphereGeometry(1, 22, 12, Math.PI - .55, Math.PI + 1.1, 0, Math.PI * .62), [0, -.05, -.005], [.112, .145, .125], [.32, 0, 0], m2);
+      add(new THREE.TorusGeometry(.105, .016, 6, 22, Math.PI * 1.15), [0, -.075, .03], [1, 1.2, 1], [-.3, 0, -.075 * Math.PI], m2);
       add(new THREE.BoxGeometry(.012, .1, .004), [.06, -.18, .06], null, [0, 0, -.25], M(K, 'cloth', L.ribbon || '#3a2c2a')); add(new THREE.BoxGeometry(.012, .1, .004), [-.06, -.18, .06], null, [0, 0, .25], M(K, 'cloth', L.ribbon || '#3a2c2a')); break; }
     case 'hood': { const m2 = M(K, 'cloth', c, { side: THREE.DoubleSide }); add(new THREE.SphereGeometry(1, 22, 14, Math.PI * .5 + .45, Math.PI * 2 - .9, 0, Math.PI * .75), [0, -.07, -.01], [.12, .15, .13], null, m2);
       add(new THREE.TorusGeometry(.1, .018, 6, 24), [0, -.075, .045], [1, 1.32, 1], [-.12, 0, 0], L.fur ? M(K, 'hair', L.fur) : m2); break; }

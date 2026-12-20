@@ -1,0 +1,21 @@
+{
+ "id": "FX001",
+ "name": "Bão tuyết hạt (gió ngang, mật độ chỉnh được)",
+ "buildMs": 119,
+ "tris": 6032,
+ "meshes": 212,
+ "size": [
+  60,
+  15.82,
+  50.4
+ ],
+ "times": [
+  0,
+  1.3,
+  2.6,
+  3.9
+ ],
+ "ok": true,
+ "renderMs": 1977,
+ "errors": []
+}

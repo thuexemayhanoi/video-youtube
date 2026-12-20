@@ -1,0 +1,19 @@
+{
+ "id": "BC026",
+ "name": "Khe đường sắt Cleveland 1930s",
+ "buildMs": 246,
+ "tris": 41778,
+ "meshes": 56,
+ "size": [
+  600,
+  600,
+  600
+ ],
+ "times": [
+  0,
+  4
+ ],
+ "ok": true,
+ "renderMs": 4039,
+ "errors": []
+}

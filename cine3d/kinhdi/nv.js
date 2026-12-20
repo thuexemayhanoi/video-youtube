@@ -9,8 +9,8 @@ export const CAST = {
   NV001: { sex: 'f', age: 38, skin: SKIN.fair, hair: 'bob', hairColor: HAIR.chestnut, outfit: 'narrator', expr: 'calm', seed: 3 },
   NV002: { sex: 'm', age: 21, build: .9, height: 1.79, skin: SKIN.light, hair: 'crop', hairColor: HAIR.brown, outfit: 'climberM', props: [['backpack']], seed: 4 },
   NV003: { sex: 'f', age: 20, skin: SKIN.light, hair: 'braid', hairColor: HAIR.blond, outfit: 'TP001f', seed: 5 },
-  NV004: { sex: 'm', age: 47, build: 1.12, skin: SKIN.fair, hair: 'under-hat', hairColor: HAIR.dark, beard: 'trim', outfit: 'searcher', hold: { R: ['pole', [0, -.02, 0], [0, 0, 0]] }, poseAdd: { shoulderR: [-.35, 0, -.05], elbowR: [-.55, 0, 0] }, seed: 6 },
-  NV005: { sex: 'm', age: 41, build: 1.18, skin: SKIN.light, hair: 'under-hat', hairColor: HAIR.brown, beard: 'moustache', outfit: 'TP004', seed: 7, expr: 'focused' },
+  NV004: { sex: 'm', age: 47, build: 1.1, skin: SKIN.fair, hair: 'under-hat', hairColor: HAIR.brown, beard: 'moustache', outfit: 'searcher', hold: { R: ['pole', [0, -.02, 0], [0, 0, 0]] }, poseAdd: { shoulderR: [-.35, 0, -.05], elbowR: [-.55, 0, 0] }, seed: 6 },
+  NV005: { sex: 'm', age: 41, build: 1.08, skin: SKIN.light, hair: 'under-hat', hairColor: HAIR.brown, beard: 'moustache', outfit: 'TP004', seed: 7, expr: 'focused' },
   NV006: { group: [
     { sex: 'm', age: 52, build: 1.1, skin: SKIN.light, hair: 'under-hat', hairColor: HAIR.ash, outfit: 'aus48m', x: -.38, ry: .25, seed: 8 },
     { sex: 'f', age: 49, skin: SKIN.fair, hair: 'under-hat-f', hairColor: HAIR.brown, outfit: 'aus48f', x: .38, ry: -.2, seed: 9, hold: { L: ['handbag', [0, 0, 0], [0, 0, 0]] } }] },
@@ -47,7 +47,7 @@ export const CAST = {
   NV029: { sex: 'm', age: 51, height: 1.86, skin: SKIN.light, hair: 'receding', hairColor: HAIR.dark, beard: 'full', outfit: 'frock', expr: 'focused', seed: 38 },
   NV030: { sex: 'm', age: 34, skin: SKIN.light, hair: 'under-hat', hairColor: HAIR.brown, beard: 'sideburns', outfit: 'TP025', seed: 39 },
   NV031: { sex: 'm', age: 30, skin: SKIN.fair, hair: 'under-hat', hairColor: HAIR.chestnut, beard: 'moustache', outfit: 'TP026', seed: 40, expr: 'focused' },
-  NV032: { sex: 'f', age: 24, skin: SKIN.pale, hair: 'under-hat-f', hairColor: HAIR.auburn, outfit: 'TP027', seed: 41, expr: 'worried' },
+  NV032: { sex: 'f', age: 24, skin: SKIN.pale, hair: 'bunLow', hairColor: HAIR.auburn, outfit: 'TP027', seed: 41, expr: 'worried' },
   NV033: { group: [
     { sex: 'm', age: 46, build: 1.08, skin: SKIN.light, hair: 'under-hat', hairColor: HAIR.brown, beard: 'full', outfit: 'townM', x: -.38, ry: .2, seed: 42 },
     { sex: 'f', age: 44, skin: SKIN.fair, hair: 'bun', hairColor: HAIR.chestnut, outfit: 'townF', x: .38, ry: -.2, seed: 43 }] },
@@ -110,5 +110,5 @@ const NAMES = {
   NV036: 'Cảnh sát Phần Lan 1960', NV037: 'Người đàn ông lớn tuổi Sligo 2009', NV038: 'Gia đình Mỹ chuyển nhà', NV039: 'Nhà khoa học phả hệ ADN 2022', NV040: 'Cảnh sát Ý 1970s–80s',
 };
 const ENV = { NV003: 'fog', NV004: 'fog', NV002: 'fog', NV038: 'fog', NV007: 'studio' };
-ASSETS.NV099 = { name: 'debug mặt', build: K => showChars(K, CAST.NV001, { view: { pos: [.25, 1.53, .7], aim: [0, 1.52, 0], fov: 25 }, times: [0] }) };
+ASSETS.NV099 = { name: 'debug mặt', build: K => showChars(K, CAST[globalThis.DBG || 'NV032'], { view: { pos: [.35, 1.6, 1.1], aim: [0, 1.55, 0], fov: 30 }, times: [0] }) };
 for (const id in CAST) ASSETS[id] = { name: NAMES[id], build: (K) => showChars(K, CAST[id], { env: ENV[id] }) };

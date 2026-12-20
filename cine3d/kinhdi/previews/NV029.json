@@ -1,0 +1,19 @@
+{
+ "id": "NV029",
+ "name": "Nhà phát minh Pháp 1890",
+ "buildMs": 83,
+ "tris": 18100,
+ "meshes": 110,
+ "size": [
+  16,
+  6.01,
+  16
+ ],
+ "times": [
+  0,
+  1
+ ],
+ "ok": true,
+ "renderMs": 1814,
+ "errors": []
+}

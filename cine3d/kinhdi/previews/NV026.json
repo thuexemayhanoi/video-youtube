@@ -1,0 +1,19 @@
+{
+ "id": "NV026",
+ "name": "Cảnh sát Anh thời chiến",
+ "buildMs": 146,
+ "tris": 16162,
+ "meshes": 102,
+ "size": [
+  16,
+  6.01,
+  16
+ ],
+ "times": [
+  0,
+  1
+ ],
+ "ok": true,
+ "renderMs": 2381,
+ "errors": []
+}

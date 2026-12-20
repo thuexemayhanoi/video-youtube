@@ -1,0 +1,21 @@
+{
+ "id": "FX009",
+ "name": "Lửa trại nhỏ có tàn bay, hắt ánh cam",
+ "buildMs": 89,
+ "tris": 1940,
+ "meshes": 94,
+ "size": [
+  32,
+  8.34,
+  35.47
+ ],
+ "times": [
+  0,
+  0.37,
+  0.81,
+  1.26
+ ],
+ "ok": true,
+ "renderMs": 1935,
+ "errors": []
+}

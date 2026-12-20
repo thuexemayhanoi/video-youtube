@@ -1,0 +1,19 @@
+{
+ "id": "BC021",
+ "name": "Phố đô thị Mỹ 1930s–1940s đêm mưa",
+ "buildMs": 183,
+ "tris": 13934,
+ "meshes": 173,
+ "size": [
+  600,
+  600,
+  600
+ ],
+ "times": [
+  0,
+  1.2
+ ],
+ "ok": true,
+ "renderMs": 3333,
+ "errors": []
+}

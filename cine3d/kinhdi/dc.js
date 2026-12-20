@@ -286,39 +286,54 @@ def('DC014', 'Ảnh đen trắng mờ', (K, P) => {
 });
 
 def('DC015', 'Lều bạt rách 1959', (K, P) => {
-  const { THREE } = K, G = P.g(), Lh = 4, Wd = 1.8, Hh = 1.2;
-  const canvasT = P.fabricTex('tentgrey', '#5f625a', 151, 4); canvasT.repeat.set(4, 2);
-  const cm = P.tm('cloth', canvasT, { rough: .95, side: THREE.DoubleSide });
-  // mái chữ A võng giữa: lưới tham số
-  const nx = 40, ny = 10, geo = new THREE.BufferGeometry(), pos = [], idx = [], uv = [];
-  for (let side = 0; side < 2; side++) for (let i = 0; i <= nx; i++) for (let j = 0; j <= ny; j++) {
-    const u = i / nx, v = j / ny, x = (u - .5) * Lh, sag = Math.sin(u * Math.PI) * .25 * (u > .55 ? 1.6 : 1), ridge = Hh - sag;
-    const s = side ? 1 : -1; let y = ridge * (1 - v), z = s * v * Wd / 2; y += Math.sin(u * 23 + v * 5) * .02 * v; if (side === 1 && u > .6) { y *= 1 - .45 * v * (u - .6) / .4; }
-    pos.push(x, Math.max(0, y), z); uv.push(u * 4, v);
-  }
-  const row = ny + 1; for (let side = 0; side < 2; side++) for (let i = 0; i < nx; i++) for (let j = 0; j < ny; j++) { const o = side * (nx + 1) * row, a = o + i * row + j, b = a + row; idx.push(a, b, a + 1, b, b + 1, a + 1); }
-  geo.setAttribute('position', new THREE.Float32BufferAttribute(pos, 3)); geo.setAttribute('uv', new THREE.Float32BufferAttribute(uv, 2)); geo.setIndex(idx); geo.computeVertexNormals();
-  G.add(K.mesh(geo, cm));
-  // vách đầu lều
-  const tri = new THREE.Shape(); tri.moveTo(-Wd / 2, 0); tri.lineTo(Wd / 2, 0); tri.lineTo(0, Hh); tri.closePath(); const end = P.mesh(new THREE.ShapeGeometry(tri), cm, -Lh / 2, 0, 0); end.rotation.y = Math.PI / 2; G.add(end);
-  // vết rạch từ bên trong (sườn trước) + mép vải lật
-  const dark = P.basic('#050505');
-  [[-.6, .45, .9], [-.1, .4, 1.1], [.35, .35, .7]].forEach(([x, y, l], i) => { const s = P.box(.035, l * .55, .01, dark, x, y, Wd / 2 * (1 - y / (Hh - .2)) + .01); s.rotation.x = -.85; s.rotation.z = .1 * (i - 1); G.add(s);
-    const flap = P.box(.06, l * .5, .004, cm, x + .045, y, Wd / 2 * (1 - y / (Hh - .2)) + .04); flap.rotation.x = -.85; flap.rotation.y = .7; G.add(flap); });
-  // gậy trượt dựng mái
-  [-Lh / 2 + .05, Lh / 2 - .3].forEach(x => G.add(P.cyl(.012, .012, Hh + .2, P.m('wood', '#8a6a3a'), x, (Hh + .2) / 2 - .1, 0, 8)));
-  // tuyết phủ nửa lều
-  const snowM = P.m('ground', '#b9c3d2'); const r = K.rng(152);
-  G.add(P.tube([...Array(9)].map((_, i) => { const u = i / 8; return [(u - .5) * Lh, Hh - Math.sin(u * Math.PI) * .25 * (u > .55 ? 1.6 : 1) + .015, 0]; }), .012, P.m('wood', '#6a5030'), 24, 6));
-  // dây néo
-  [[-Lh / 2, 1], [-Lh / 2, -1], [Lh / 2 - .3, 1], [Lh / 2 - .3, -1]].forEach(([x, s]) => G.add(P.tube([[x, Hh + .05, 0], [x - Math.sign(x) * .5, Hh * .5, s * .6], [x - Math.sign(x) * .9, 0, s * 1.1]], .004, P.m('cloth', '#8a826e'), 8, 4)));
-  // tuyết vun: ụ thấp, rộng, lẫn vào nền; phủ sườn sau
-  const bumps = []; for (let i = 0; i < 14; i++) { const u = .3 + r() * .75; bumps.push([(u - .5) * Lh, -(Wd * .3 + r() * .5), .5 + r() * .5, .4 + r() * .3, .18 + r() * .3]); }
-  for (let i = 0; i < 6; i++) bumps.push([(r() - .3) * Lh, Wd * .5 + r() * .6, .6, .4, .12 + r() * .15]);
-  G.add(P.drift(Lh + 3, Wd + 3.5, bumps, P.snowMat(), 64, 5));
-  for (let i = 0; i < 10; i++) { const u = .5 + r() * .48, v = .15 + r() * .7, x = (u - .5) * Lh; const sag = Math.sin(u * Math.PI) * .25 * (u > .55 ? 1.6 : 1);
-    const s = P.mesh(new THREE.SphereGeometry(.32, 14, 6, 0, TAU, 0, Math.PI / 2), snowM, x, (Hh - sag) * (1 - v) + .01, -v * Wd / 2 - .01); s.rotation.x = -.93; s.scale.set(1.5, .1, 1); G.add(s); }
-  return [G, { ...P.SNOW, el: .3, az: .95, fit: .95 }];
+  const { THREE } = K, G = P.g(), Lh = 3.6, Wd = 1.9, Hh = 1.25;
+  const canvasT = P.fabricTex('tentgrey', '#6a6a5e', 151, 4); canvasT.repeat.set(5, 2);
+  // vết rách: lỗ thật trên sườn trước (alphaMap) — u dọc chiều dài, v từ nóc xuống
+  const slits = [[.22, .35, .5], [.36, .3, .55], [.5, .4, .45]];
+  const alpha = P.tex('tentalpha', 512, 256, (g, w, h) => { g.fillStyle = '#fff'; g.fillRect(0, 0, w, h); g.fillStyle = '#000';
+    slits.forEach(([u, v0, l], i) => { g.beginPath(); const x = u * w, y0 = v0 * h, y1 = (v0 + l) * h; g.moveTo(x, y0);
+      for (let y = y0; y <= y1; y += 6) g.lineTo(x + 7 * Math.sin((y - y0) / (y1 - y0) * Math.PI) + (i % 2 ? 2 : -2) * Math.sin(y * .5), y);
+      for (let y = y1; y >= y0; y -= 6) g.lineTo(x - 9 * Math.sin((y - y0) / (y1 - y0) * Math.PI) + Math.sin(y * .7) * 2, y); g.closePath(); g.fill(); }); }, { srgb: false });
+  const front = new THREE.MeshStandardMaterial({ map: canvasT, alphaMap: alpha, alphaTest: .5, roughness: .95, side: THREE.DoubleSide, color: '#a8a8a0' });
+  const back = P.tm('cloth', canvasT, { rough: .95, side: THREE.DoubleSide, color: '#a8a8a0' });
+  const ridgeY = u => Hh - Math.sin(u * Math.PI) * .12 - (u > .55 ? (u - .55) * .55 : 0);
+  const panel = (s, mat) => { const nx = 36, ny = 12, geo = new THREE.PlaneGeometry(1, 1, nx, ny), p = geo.attributes.position, uv = geo.attributes.uv;
+    for (let i = 0; i < p.count; i++) { const u = uv.getX(i), v = 1 - uv.getY(i); const rY = ridgeY(u);
+      let y = rY * (1 - v) - Math.sin(v * Math.PI) * .07 * (1 + Math.sin(u * 17) * .4), z = s * (v * Wd / 2 + Math.sin(v * Math.PI) * .05);
+      y += Math.sin(u * 31 + v * 7) * .012 * v; if (s < 0 && u > .5) { y -= Math.sin(v * Math.PI) * .18 * (u - .5) * 2; }
+      p.setXYZ(i, (u - .5) * Lh, Math.max(.005, y), z); uv.setXY(i, u, 1 - v); }
+    geo.computeVertexNormals(); return K.mesh(geo, mat); };
+  G.add(panel(1, front), panel(-1, back));
+  // bên trong tối (nhìn qua vết rách)
+  const inner = P.mesh(new THREE.BoxGeometry(Lh * .96, Hh * .4, Wd * .5), P.basic('#060606'), 0, .25, 0); inner.castShadow = false; G.add(inner);
+  // mép vải rách lật ra ngoài
+  slits.forEach(([u, v0, l], i) => { const x = (u - .5) * Lh, v = v0 + l / 2, rY = ridgeY(u), y = rY * (1 - v), z = v * Wd / 2 + .02;
+    const fl = P.sheet(.05, l * Wd / 2 * 1.05, back, { seed: 150 + i, curl: .3, seg: 4, lift: 0 }); fl.rotation.set(-Math.atan2(rY, Wd / 2) + Math.PI / 2 - .1, .5 + i * .1, 0); fl.rotation.x = Math.atan2(Wd / 2, rY) - Math.PI / 2 + .25; fl.position.set(x + .04, y, z); G.add(fl); });
+  // vách đầu (tam giác, kín)
+  [-1, 1].forEach(e => { const tri = new THREE.Shape(); tri.moveTo(-Wd / 2, 0); tri.lineTo(Wd / 2, 0); tri.lineTo(0, ridgeY(e < 0 ? 0 : 1)); tri.closePath();
+    const end = P.mesh(new THREE.ShapeGeometry(tri), back, e * Lh / 2, 0, 0); end.rotation.y = Math.PI / 2; G.add(end); });
+  // cột dựng hai đầu (gậy trượt tuyết buộc chéo) + cây nóc
+  const wood = P.m('wood', '#7a5a32', { rough: .7 });
+  [-1, 1].forEach(e => { const x = e * (Lh / 2 + .03), top = ridgeY(e < 0 ? 0 : 1); [-1, 1].forEach(s => { const pole = P.cyl(.014, .016, top + .35, wood, x, (top + .35) / 2 - .05, s * .12, 8); pole.rotation.x = -s * .2; G.add(pole); }); });
+  G.add(P.tube([...Array(9)].map((_, i) => { const u = i / 8; return [(u - .5) * (Lh + .1), ridgeY(u) + .012, 0]; }), .013, wood, 24, 6));
+  // dây néo + cọc gỗ cắm tuyết
+  const rope = P.m('cloth', '#9a927e');
+  [[-1, 1], [-1, -1], [1, 1], [1, -1]].forEach(([e, s]) => { const x = e * (Lh / 2 + .03), top = ridgeY(e < 0 ? 0 : 1), sx = x + e * .9, sz = s * .9;
+    G.add(P.tube([[x, top + .2, 0], [x + e * .45, top * .55, s * .45], [sx, .1, sz]], .006, rope, 10, 4)); const st = P.cyl(.02, .012, .3, wood, sx, .05, sz, 6); st.rotation.z = -e * .3; G.add(st); });
+  // tuyết: vun dọc hai mép đáy (lều lún vào tuyết) + phủ dày nửa sau mái
+  const r = K.rng(152), bumps = [];
+  for (let i = 0; i < 18; i++) { const x = (i / 17 - .5) * Lh * 1.05; bumps.push([x, Wd / 2 + .08, .35, .25, .1 + r() * .06]); bumps.push([x, -Wd / 2 - .08, .35, .3, .16 + r() * .1 + (x > 0 ? .1 : 0)]); }
+  for (let i = 0; i < 8; i++) bumps.push([(r() - .5) * Lh * 1.6, (r() - .5) * 4, .6, .5, .08 + r() * .12]);
+  G.add(P.drift(Lh + 4, Wd + 4.5, bumps, P.snowMat(), 72, 5));
+  // lớp tuyết trên mái (ôm theo mái, dày dần về phía sau/phải)
+  const capA = P.tex('snowcapA', 256, 128, (g, w, h) => { g.fillStyle = '#000'; g.fillRect(0, 0, w, h); const rr = K.rng(77); for (let i = 0; i < 160; i++) { const x = w * Math.sqrt(rr()), y = h * (1 - Math.pow(rr(), 2) * .9), rad = 4 + rr() * 12 * (x / w); const gr = g.createRadialGradient(x, y, 0, x, y, rad); gr.addColorStop(0, 'rgba(255,255,255,1)'); gr.addColorStop(1, 'rgba(255,255,255,0)'); g.fillStyle = gr; g.fillRect(x - rad, y - rad, rad * 2, rad * 2); } }, { srgb: false });
+  const sm = new THREE.MeshStandardMaterial({ color: '#aeb6c4', roughness: .9, alphaMap: capA, alphaTest: .45, side: THREE.DoubleSide }); const cap = (s) => { const nx = 24, ny = 8, geo = new THREE.PlaneGeometry(1, 1, nx, ny), p = geo.attributes.position, uv = geo.attributes.uv;
+    for (let i = 0; i < p.count; i++) { const u = .45 + uv.getX(i) * .55, v = .03 + (1 - uv.getY(i)) * .9, rY = ridgeY(u);
+      let y = rY * (1 - v) - Math.sin(v * Math.PI) * .07 * (1 + Math.sin(u * 17) * .4); if (s < 0) y -= Math.sin(v * Math.PI) * .18 * Math.max(0, u - .5) * 2;
+      const th = .02 * Math.min(1, (u - .45) * 8) * (s < 0 ? 1.4 : .6) + .006; p.setXYZ(i, (u - .5) * Lh, y + th, s * (v * Wd / 2 + Math.sin(v * Math.PI) * .05 + th * .6)); }
+    geo.computeVertexNormals(); const m = K.mesh(geo, sm); return m; };
+  G.add(cap(1), cap(-1));
+  return [G, { ...P.SNOW, el: .32, az: .75, fit: .95, keyDir: [-.6, .8, .55], keyI: 2.2 }];
 });
 
 def('DC016', 'Ván trượt tuyết gỗ', (K, P) => {
@@ -336,21 +351,33 @@ def('DC016', 'Ván trượt tuyết gỗ', (K, P) => {
 
 def('DC017', 'Ủng nỉ valenki & tất len', (K, P) => {
   const { THREE } = K, G = P.g();
-  const felt = P.tm('cloth', P.noiseTex('felt', '#5d5b57', .18), { rough: 1 });
-  const boot = (seed) => {
-    const shaft = P.sweep([[0, .43, -.005], [0, .3, 0], [0, .17, .005], [0, .08, .01]], t => (.058 + t * .006) * (1 + Math.sin(t * 30 + seed) * .012), felt, { n: 20, rs: 18, sy: () => .9, caps: false, up: [1, 0, 0] });
-    const foot = P.mesh(new THREE.SphereGeometry(1, 20, 14), felt, 0, .066, .075); foot.scale.set(.066, .066, .15);
-    const heel = P.mesh(new THREE.SphereGeometry(1, 16, 12), felt, 0, .1, .01); heel.scale.set(.066, .1, .07);
-    const top = P.torus(.058, .008, felt, 0, .43, -.005, TAU, 6, 20); top.rotation.x = Math.PI / 2; top.scale.set(1, .9, 1);
-    const hole = P.mesh(new THREE.CircleGeometry(.054, 20), P.m('cloth', '#141412'), 0, .432, -.005); hole.rotation.x = -Math.PI / 2;
-    return P.g(shaft, foot, heel, top, hole); };
-  const b1 = boot(1); b1.position.set(-.08, 0, 0); b1.rotation.y = .3; const b2 = boot(2); b2.rotation.set(0, -1.2, Math.PI / 2 - .05); b2.position.set(.2, .06, -.05); G.add(b1, b2);
-  const wool = P.tm('cloth', P.tex('wool', 128, 128, (g, w, h) => { g.fillStyle = '#b9ae98'; g.fillRect(0, 0, w, h); g.strokeStyle = 'rgba(80,60,40,.3)'; g.lineWidth = 2; for (let y = 0; y < h; y += 8) for (let x = 0; x < w; x += 8) { g.beginPath(); g.moveTo(x, y); g.lineTo(x + 4, y + 8); g.lineTo(x + 8, y); g.stroke(); }
-    g.fillStyle = '#7a2a22'; g.fillRect(0, 40, w, 10); }), { rough: 1 });
-  const sock = (pts) => P.sweep(pts, t => .03 * (t > .8 ? 1 - (t - .8) * 1.5 : 1), wool, { n: 30, rs: 12, sy: () => .5, up: [0, 1, 0] });
-  G.add(sock([[-.02, .012, .18], [.04, .012, .2], [.1, .013, .18], [.15, .012, .21], [.17, .014, .27]]));
-  G.add(sock([[-.17, .012, .12], [-.15, .013, .2], [-.1, .012, .26], [-.05, .013, .27]]));
-  return [G, { surface: 'canvas', el: .45, az: .4, fit: .85, key: '#ffd7a0', keyI: 2 }];
+  const felt = P.tm('cloth', P.tex('feltboot', 256, 256, (g, w, h) => { g.fillStyle = '#4e4b46'; g.fillRect(0, 0, w, h); P.speck(g, w, h, 6000, 'rgba(160,150,135,.18)', 1.4, 3); P.speck(g, w, h, 4000, 'rgba(0,0,0,.22)', 1.4, 4); P.blotch(g, w, h, 10, 'rgba(120,110,95,A)', 20, 60, .2, 5); }), { rough: 1 });
+  // một khối liền: ống cao thẳng đứng -> gót -> bàn chân dài, mũi tròn; mặt cắt bàn chân dẹt
+  const path = [[0, .47, -.02], [0, .3, -.012], [0, .16, -.005], [0, .09, .005], [0, .055, .04], [0, .048, .1], [0, .046, .17], [0, .045, .23], [0, .044, .27]];
+  const boot = (seed) => { const rf = t => t < .5 ? .056 + t * .01 : t < .9 ? .061 : .061 * Math.sqrt(Math.max(.0004, 1 - ((t - .9) / .1) ** 2));
+    const sx = t => t < .55 ? 1 : 1 - (t - .55) / .45 * .38, sy = t => t < .55 ? 1 : 1 + (t - .55) * .1;
+    const m = P.sweep(path, t => rf(t) * (1 + Math.sin(t * 40 + seed) * .01), felt, { n: 64, rs: 22, sx, sy, caps: false, up: [1, 0, 0] });
+    const b = P.g(m); // miệng ủng: viền dày + lòng tối
+    const rim = P.torus(.057, .007, felt, 0, .47, -.02, TAU, 6, 24); rim.rotation.x = Math.PI / 2; b.add(rim);
+    const hole = P.mesh(new THREE.CircleGeometry(.052, 24), P.basic('#0d0c0b'), 0, .474, -.02); hole.rotation.x = -Math.PI / 2; b.add(hole);
+    // đế mòn sẫm (vết bẩn) + nếp nhăn cổ chân
+    const sole = P.rbox(.11, .01, .28, .02, P.m('cloth', '#2e2a26', { rough: 1 }), 0, .005, .085); sole.scale.x = .92; sole.position.z = .1; b.add(sole);
+    return b; };
+  const b1 = boot(1); b1.position.set(-.1, 0, .06); b1.rotation.y = 1.5; G.add(b1);
+  const b2 = boot(2); b2.position.set(-.04, 0, -.1); b2.rotation.y = 1.25; G.add(b2);
+  // tất len gấp nằm cạnh: dẹt, có gót và cổ bo đỏ
+  const wool = P.tm('cloth', P.tex('wool2', 128, 128, (g, w, h) => { g.fillStyle = '#9c9282'; g.fillRect(0, 0, w, h); g.strokeStyle = 'rgba(60,45,30,.4)'; g.lineWidth = 2; for (let y = 0; y < h; y += 8) for (let x = 0; x < w; x += 8) { g.beginPath(); g.moveTo(x, y); g.lineTo(x + 4, y + 8); g.lineTo(x + 8, y); g.stroke(); } }), { rough: 1 });
+  const red = P.m('cloth', '#8a2a20', { rough: 1 });
+  const sock = (x, z, ry, seed) => { const s = P.g(); const pts = [[0, .009, -.09], [0, .009, 0], [.01, .009, .05], [.06, .009, .09], [.14, .009, .1]];
+    s.add(P.sweep(pts, t => .036 * (t > .9 ? 1 - (t - .9) * 3 : 1) * (1 + Math.sin(t * 50 + seed) * .03), wool, { n: 36, rs: 14, sy: () => .28, caps: true, up: [0, 1, 0] }));
+    const cuff = P.sweep([[0, .01, -.095], [0, .01, -.06]], () => .038, red, { n: 2, rs: 14, sy: () => .3, caps: true }); s.add(cuff);
+    s.position.set(x, 0, z); s.rotation.y = ry; return s; };
+  G.add(sock(.2, .16, -.6, 1), sock(.3, .08, -.4, 2));
+  // nếp vải lều phía sau (ngữ cảnh lều)
+  const tentT = P.fabricTex('tentgrey', '#6a6a5e', 151, 4); const wallM = P.tm('cloth', tentT, { rough: .95, side: THREE.DoubleSide, color: '#a8a8a0' });
+  const wg = new THREE.PlaneGeometry(1.4, .7, 30, 6); { const p = wg.attributes.position; for (let i = 0; i < p.count; i++) p.setZ(i, Math.sin(p.getX(i) * 14) * .025 + Math.sin(p.getX(i) * 5) * .03); wg.computeVertexNormals(); }
+  const wall = K.mesh(wg, wallM); wall.position.set(.05, .35, -.28); wall.rotation.x = -.25; wall.userData.noFit = true; G.add(wall);
+  return [G, { surface: 'canvas', backdrop: false, el: .3, az: .2, fit: .82, key: '#ffcf96', keyI: 3.2, keyDir: [-.7, .8, .6] }];
 });
 
 def('DC018', 'Nhật ký & máy ảnh Liên Xô 1950s', (K, P) => {

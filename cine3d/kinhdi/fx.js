@@ -5,6 +5,7 @@ import { M, glassM, lampM, setShadow, ext, rbox, bx, cy, tube, lines, wheel, plu
 import { skyDome } from '../engine/sets.js';
 
 const T4 = [0, 1.3, 2.6, 3.9];
+const at = (o, x, y, z) => (o.position.set(x, y, z), o), flat = o => (o.rotation.x = -Math.PI / 2, o);
 // ----------------------------------------------------------------- khung cảnh tối giản: nền + tường + 1 nguồn sáng
 function room({ wall = '#2b2926', floor = '#1d1c1a', wallZ = -3.5, w = 16, h = 8, wallTex, floorTex } = {}) {
   const G = new THREE.Group();
@@ -33,7 +34,7 @@ function textTex(text, { w = 1024, h = 256, font = 'bold 120px "DejaVu Sans"', c
 const smooth = (a, b, x) => { const u = Math.min(1, Math.max(0, (x - a) / (b - a))); return u * u * (3 - 2 * u); };
 function trees(G, n, seed, { rx = [-12, 12], rz = [-16, -5], col = '#0e1512', snow = false } = {}) { const r = rng(seed), m = M('foliage', col), sm = M('cloth', '#d8dee6');
   for (let i = 0; i < n; i++) { const x = rx[0] + r() * (rx[1] - rx[0]), z = rz[0] + r() * (rz[1] - rz[0]), s = .8 + r() * .8; const t = new THREE.Group(); t.position.set(x, 0, z); t.scale.setScalar(s);
-    t.add(cy(.07, .1, 1.2, M('wood', '#2a1e16'), 0, .6, 0, 6)); for (let k = 0; k < 3; k++) { t.add(new THREE.Mesh(new THREE.ConeGeometry(1 - k * .25, 1.4, 8), m)).position.set(0, 1.4 + k * .75, 0); if (snow) t.add(new THREE.Mesh(new THREE.ConeGeometry(.75 - k * .2, .5, 8), sm)).position.set(0, 1.85 + k * .75, 0); }
+    t.add(cy(.07, .1, 1.2, M('wood', '#2a1e16'), 0, .6, 0, 6)); for (let k = 0; k < 3; k++) { t.add(at(new THREE.Mesh(new THREE.ConeGeometry(1 - k * .25, 1.4, 8), m), 0, 1.05 + k * .75, 0)); if (snow) t.add(at(new THREE.Mesh(new THREE.ConeGeometry(.75 - k * .2, .5, 8), sm), 0, 1.5 + k * .75, 0)); }
     t.children.forEach(c => { if (c.isMesh) { c.castShadow = true; c.receiveShadow = true; } }); G.add(t); } }
 
 // ----------------------------------------------------------------- hệ hạt rơi/bay trong hộp quấn vòng (tuyết, mưa, bụi)
@@ -77,13 +78,13 @@ export const ASSETS = {
   FX001: { name: 'Bão tuyết hạt (gió ngang, mật độ chỉnh được)', build(K, o = {}) {
     const G = new THREE.Group(), dens = o.density ?? 1;
     const snow = new THREE.Mesh(new THREE.PlaneGeometry(60, 40, 40, 30), M('ground', '#cfd6df')); snow.rotation.x = -Math.PI / 2; { const p = snow.geometry.attributes.position; for (let i = 0; i < p.count; i++) p.setZ(i, noise1(p.getX(i) * .3, 1) * .25 + noise1(p.getY(i) * .4, 2) * .2); snow.geometry.computeVertexNormals(); } snow.receiveShadow = true; G.add(snow);
-    trees(G, 26, 7, { rz: [-22, -6], snow: true }); hemi(G, '#5a6c88', '#1a1e26', .55); dirLight(G, '#a9bede', .9, [-6, 9, 4], 14);
+    trees(G, 30, 7, { rx: [-18, 18], rz: [-30, -11], snow: true }); hemi(G, '#5a6c88', '#1a1e26', .55); dirLight(G, '#a9bede', .9, [-6, 9, 4], 14);
     const tent = ext([[-1.1, 0], [1.1, 0], [0, 1.2]], 2.2, M('cloth', '#3d3a2c'), { bevel: .02 }); tent.position.set(1.5, 0, -3); tent.rotation.y = .4; G.add(tent);
-    const near = boxParticles(Math.round(3500 * dens), [-14, 14, 0, 9, -14, 6], { size: .07, color: '#f2f6fa', opacity: .9, vel: [7, -1.6, 1], jitter: .5, seed: 11 });
-    const far = boxParticles(Math.round(5000 * dens), [-30, 30, 0, 14, -30, -10], { size: .12, color: '#dfe7ef', opacity: .6, vel: [9, -1.2, 0], jitter: .8, seed: 12 });
+    const near = boxParticles(Math.round(4500 * dens), [-10, 10, 0, 7, -8, 5.5], { size: .2, color: '#f2f6fa', opacity: .9, vel: [7, -1.6, 1], jitter: .5, seed: 11 });
+    const far = boxParticles(Math.round(5000 * dens), [-30, 30, 0, 14, -30, -10], { size: .3, color: '#dfe7ef', opacity: .55, vel: [9, -1.2, 0], jitter: .8, seed: 12 });
     const gust = fogBank(14, { area: [-16, 16, -12, 2], y: [.3, 2.5], size: [4, 8], color: '#c9d3de', opacity: .28, drift: [3.5, 0, 0], seed: 4 });
     G.add(near, far, gust);
-    return { object: G, ownLights: true, env: 'night', view: { pos: [0, 1.7, 6.5], aim: [0, 1.4, -4], fov: 42 }, times: T4,
+    return { object: G, ownLights: true, env: 'night', view: { pos: [0, 1.5, 6.5], aim: [0, 1.0, -4], fov: 46 }, times: T4,
       update(t, c) { near.userData.step(t); far.userData.step(t); gust.userData.step(t); if (c && c.scene) { c.scene.fog = new THREE.Fog('#2c3646', 6, 30); c.scene.background = new THREE.Color('#2c3646'); } } }; } },
 
   // ------------------------------------------------------------- FX002 sương mù thể tích
@@ -108,13 +109,13 @@ export const ASSETS = {
     G.add(bx(1.2, 1.6, .05, M('paper', '#d8ccb0'), -2.5, 2.2, -3.45));
     const ov = overlay(`
       void main(){ vec2 uv = vUv; float fr = floor(time * 24.);
-        float g = hash(uv * vec2(960., 540.) + fr * 13.1) - .5;                                 // hạt
+        float g = hash(floor(uv * vec2(960., 540.)) + vec2(fr * 13.1, fr * 7.7)) - .5;                                 // hạt
         float sc = 0.; for (int i = 0; i < 3; i++){ float fi = float(i); float x = hash(vec2(fr * .37 + fi, fi * 7.)); float on = step(.55, hash(vec2(fr, fi * 3.)));
           sc += on * smoothstep(.0015, 0., abs(uv.x - x - sin(uv.y * 3. + fr) * .002)) * (.5 + .5 * hash(vec2(floor(uv.y * 40.), fr))); }   // xước dọc
         float dust = step(.9985, hash(floor(uv * vec2(320., 180.)) + fr * 5.3));               // đốm bụi
         vec2 d = uv - .5; d.x *= aspect; float vig = smoothstep(.45, 1.05, length(d));           // tối viền
         float flick = .04 * (hash(vec2(fr, 1.)) - .5);
-        float a = clamp(vig * .75 + abs(g) * .35 + sc * .5 + dust * .7 + abs(flick), 0., 1.);
+        float a = clamp(vig * .75 + abs(g) * .22 + sc * .5 + dust * .7 + abs(flick), 0., 1.);
         vec3 c = mix(vec3(.08,.06,.04), vec3(.95,.9,.8), step(0., g) * (1. - vig)) ; c = mix(c, vec3(.9,.86,.78), sc + dust);
         gl_FragColor = vec4(c, a * ${(o.strength ?? 1).toFixed(2)}); }`);
     G.add(ov);
@@ -133,7 +134,7 @@ export const ASSETS = {
       vertexShader: 'varying vec2 vUv; varying vec3 vN, vV; void main(){ vUv = uv; vN = normalize(normalMatrix * normal); vec4 mv = modelViewMatrix * vec4(position,1.); vV = normalize(-mv.xyz); gl_Position = projectionMatrix * mv; }',
       fragmentShader: 'varying vec2 vUv; varying vec3 vN, vV; uniform float time; void main(){ float e = pow(abs(dot(vN, vV)), 1.5); float a = e * (vUv.y) * .22 * (.9 + .1 * sin(time * 2. + vUv.x * 30.)); gl_FragColor = vec4(vec3(1., .9, .72) * a, 1.); }' });
     const beam = new THREE.Mesh(beamG, beamM); beam.position.set(-3.4, 3.2, -.5); beam.quaternion.setFromUnitVectors(new THREE.Vector3(0, -1, 0), dir); G.add(beam);
-    const N = 1400, P = particles(N, { size: .025, color: '#fff1d6', opacity: 1, additive: true }), pos = P.userData.pos, r = rng(8), S = [];
+    const N = 1800, P = particles(N, { size: .07, color: '#fff1d6', opacity: 1, additive: true }), pos = P.userData.pos, r = rng(8), S = [];
     for (let i = 0; i < N; i++) S.push([r(), r(), r(), r() * 6.28]);
     const box = new THREE.Box3(new THREE.Vector3(-3.2, 0, -1.8), new THREE.Vector3(1.8, 3.4, 1.8)); G.add(P);
     const col = new Float32Array(N * 3); P.geometry.setAttribute('color', new THREE.BufferAttribute(col, 3)); P.material.vertexColors = true;
@@ -148,20 +149,20 @@ export const ASSETS = {
   // ------------------------------------------------------------- FX005 dấu chân lún tuyết
   FX005: { name: 'Dấu chân lún tuyết hiện dần rồi bị tuyết phủ', build(K, o = {}) {
     const G = new THREE.Group(); hemi(G, '#5d6f8c', '#1c2028', .5); const d = dirLight(G, '#b8c8e0', 1.0, [-3, 6, -6], 8);
-    const snow = new THREE.Mesh(new THREE.PlaneGeometry(30, 30, 30, 30), M('ground', '#d5dbe3')); snow.rotation.x = -Math.PI / 2; snow.receiveShadow = true; G.add(snow);
+    const snow = new THREE.Mesh(new THREE.PlaneGeometry(200, 200, 4, 4), M('ground', '#c9d0da')); snow.rotation.x = -Math.PI / 2; snow.receiveShadow = true; G.add(snow); d.castShadow = false;
     const fc = document.createElement('canvas'); fc.width = 128; fc.height = 256; { const g = fc.getContext('2d'); g.fillStyle = '#000'; g.fillRect(0, 0, 128, 256);
       g.fillStyle = '#fff'; g.beginPath(); g.ellipse(64, 80, 40, 66, 0, 0, 7); g.fill(); g.beginPath(); g.ellipse(64, 200, 32, 44, 0, 0, 7); g.fill();
       g.fillStyle = '#777'; for (let i = 0; i < 6; i++) g.fillRect(34, 40 + i * 18, 60, 6); }
     const ft = new THREE.CanvasTexture(fc);
     const prints = [], n = 14;
-    for (let i = 0; i < n; i++) { const m = new THREE.MeshStandardMaterial({ color: '#7d8a9e', roughness: 1, alphaMap: ft, transparent: true, opacity: 0, depthWrite: false });
-      const p = new THREE.Mesh(new THREE.PlaneGeometry(.16, .32), m); p.rotation.x = -Math.PI / 2; const z = 2.5 - i * .55, x = (i % 2 ? .14 : -.14) + Math.sin(i * .5) * .5;
+    for (let i = 0; i < n; i++) { const m = new THREE.MeshStandardMaterial({ color: '#5d6a80', roughness: 1, alphaMap: ft, transparent: true, opacity: 0, depthWrite: false });
+      const p = new THREE.Mesh(new THREE.PlaneGeometry(.2, .4), m); p.rotation.x = -Math.PI / 2; const z = 2.5 - i * .55, x = (i % 2 ? .14 : -.14) + Math.sin(i * .5) * .5;
       p.position.set(x, .006, z); p.rotation.z = Math.sin(i * .5) * .3; G.add(p); prints.push({ p, t0: i * .32 }); }
-    const fall = boxParticles(2500, [-8, 8, 0, 6, -10, 5], { size: .05, color: '#f4f7fb', opacity: .9, vel: [.8, -1.0, 0], jitter: .4, seed: 21 }); G.add(fall);
+    const fall = boxParticles(2500, [-8, 8, 0, 6, -10, 5], { size: .12, color: '#f4f7fb', opacity: .9, vel: [.8, -1.0, 0], jitter: .4, seed: 21 }); G.add(fall);
     trees(G, 12, 3, { rz: [-18, -9], snow: true });
-    return { object: G, ownLights: true, env: 'night', view: { pos: [1.8, 2.4, 5], aim: [0, 0, -1.5], fov: 40 }, times: [0.6, 2.0, 4.6, 9],
+    return { object: G, ownLights: true, env: 'night', view: { pos: [1.2, 1.9, 4.6], aim: [0, 0, -.6], fov: 42 }, times: [0.6, 2.0, 4.6, 9],
       update(t, c) { for (const q of prints) { const a = smooth(q.t0, q.t0 + .25, t), cover = smooth(q.t0 + 3, q.t0 + 7, t); q.p.material.opacity = a * (1 - cover * .85); } fall.userData.step(t);
-        if (c && c.scene) { c.scene.fog = new THREE.Fog('#323c4c', 8, 28); c.scene.background = new THREE.Color('#323c4c'); } } }; } },
+        if (c && c.scene) { c.scene.fog = new THREE.Fog('#4a5464', 3, 20); c.scene.background = new THREE.Color('#4a5464'); } } }; } },
 
   // ------------------------------------------------------------- FX006 mưa đêm + giọt trên kính
   FX006: { name: 'Mưa đêm xiên & giọt nước chảy trên kính', build(K, o = {}) {
@@ -170,7 +171,7 @@ export const ASSETS = {
     // đèn đường phía xa → đốm sáng nhòe sau kính
     for (let i = 0; i < 6; i++) { const x = -8 + i * 3.4, z = -10 - (i % 2) * 4; G.add(cy(.05, .07, 4, M('metal', '#111'), x, 2, z, 6)); const b = new THREE.Mesh(new THREE.SphereGeometry(.2, 10, 8), lampM(i % 3 ? '#ffcf8a' : '#cfe2ff', 4)); b.position.set(x, 4, z); G.add(b); ptLight(G, '#ffc880', 6, [x, 3.8, z], 9, false); }
     const rain = rainStreaks(2600, [-10, 10, 0, 10, -14, 2], { len: .5, vel: [-2, -12, 0], color: '#9fb0c4', opacity: .4 }); G.add(rain);
-    const splash = boxParticles(400, [-8, 8, .02, .12, -12, 1], { size: .05, color: '#c8d6e6', opacity: .5, vel: [0, 0, 0], jitter: .2, seed: 4 }); G.add(splash);
+    const splash = boxParticles(400, [-8, 8, .02, .12, -12, 1], { size: .018, color: '#c8d6e6', opacity: .5, vel: [0, 0, 0], jitter: .2, seed: 4 }); G.add(splash);
     // kính phía trước camera: shader giọt nước chạy xuống
     const glass = new THREE.Mesh(new THREE.PlaneGeometry(4.4, 2.6), new THREE.ShaderMaterial({ transparent: true, depthWrite: false, uniforms: { time: { value: 0 } },
       vertexShader: 'varying vec2 vUv; void main(){ vUv = uv; gl_Position = projectionMatrix * modelViewMatrix * vec4(position,1.); }',
@@ -182,8 +183,8 @@ export const ASSETS = {
             vec2 q = fract(vec2(g.x, vUv.y * 12. * (1. + fk * .7) + time * sp * 1.4 + r * 10.)) - .5; q.x += sin(q.y * 6. + rr * 10.) * .08;
             float drop = smoothstep(.13, .05, length(q * vec2(1., 1.6))) * step(.55, rr);
             float trail = smoothstep(.04, .0, abs(q.x)) * step(0., q.y) * step(.55, rr) * .35;
-            a += drop * .85 + trail; c += vec3(.75, .82, .9) * (drop * (.4 + .6 * smoothstep(.0, -.12, q.y)) + trail * .5); }
-          float still = step(.93, h(floor(vUv * vec2(90., 54.)))) * smoothstep(.5, .2, length(fract(vUv * vec2(90., 54.)) - .5)); a += still * .6; c += vec3(.8,.86,.92) * still * .5;
+            a += drop * .5 + trail * .6; c += vec3(.75, .82, .9) * (drop * .25 + drop * smoothstep(.06, .0, length(q - vec2(-.03, .03))) * .8 + trail * .4); }
+          vec2 sc = fract(vUv * vec2(70., 42.)) - .5; float sl = length(sc); float sOn = step(.975, h(floor(vUv * vec2(70., 42.)))); float rim = smoothstep(.32, .24, sl) * smoothstep(.12, .24, sl) * sOn; float hl = smoothstep(.1, .0, length(sc - vec2(-.1, .12))) * sOn; a += rim * .35 + hl * .5; c += vec3(.8,.86,.92) * (rim * .3 + hl * .8);
           gl_FragColor = vec4(c, clamp(a, 0., .9) * .55 + .06); }` }));
     glass.position.set(0, 1.5, 2.6); G.add(glass);
     G.add(bx(4.6, .3, .2, M('plastic', '#0a0a0a', { rough: .5 }), 0, .2, 2.65)); G.add(bx(.25, 2.8, .2, M('plastic', '#0a0a0a', { rough: .5 }), -2.25, 1.5, 2.65));
@@ -193,7 +194,7 @@ export const ASSETS = {
   // ------------------------------------------------------------- FX007 sóng biển & bọt
   FX007: { name: 'Sóng biển vỗ bờ & bọt trắng', build(K, o = {}) {
     const G = new THREE.Group(); hemi(G, '#8aa0b4', '#2a2620', .7); dirLight(G, '#f0e6d4', 1.4, [-8, 6, -10], 20);
-    const sand = new THREE.Mesh(new THREE.PlaneGeometry(60, 30, 60, 30), M('ground', '#8c7d64')); sand.rotation.x = -Math.PI / 2; { const p = sand.geometry.attributes.position; for (let i = 0; i < p.count; i++) p.setZ(i, (p.getY(i)) * .06 + noise1(p.getX(i) * .4, 2) * .05); sand.geometry.computeVertexNormals(); }
+    const sand = new THREE.Mesh(new THREE.PlaneGeometry(60, 30, 60, 30), M('ground', '#8c7d64')); sand.rotation.x = -Math.PI / 2; { const p = sand.geometry.attributes.position; for (let i = 0; i < p.count; i++) p.setZ(i, -(p.getY(i)) * .06 + .02 + noise1(p.getX(i) * .4, 2) * .05); sand.geometry.computeVertexNormals(); }
     sand.position.z = 6; sand.receiveShadow = true; G.add(sand);
     // biển: lưới dịch đỉnh, sóng chạy vào bờ (+z), màu bọt ở ngọn sóng
     const W = 70, D = 50, g = new THREE.PlaneGeometry(W, D, 110, 80); g.rotateX(-Math.PI / 2); g.translate(0, 0, -D / 2 + 6);
@@ -210,7 +211,7 @@ export const ASSETS = {
     const step = t => { for (let i = 0; i < p.count; i++) { const x = base[i * 3], z = base[i * 3 + 2]; const ph = z * .55 - t * 1.6 + Math.sin(x * .08) * .8;
       const shoal = Math.min(1, Math.max(0, (8 - z) / 30)); const crest = Math.pow(Math.max(0, Math.sin(ph)), 3);
       const y = (Math.sin(ph) * .35 + crest * .35) * (.4 + shoal) + Math.sin(x * .3 + t * .9) * .06 + Math.sin((x - z) * .7 + t * 1.3) * .04 - .05;
-      p.array[i * 3 + 1] = y; const f = Math.min(1, crest * shoal * 1.8); col.set([.1 + f * .8, .2 + f * .72, .25 + f * .7], i * 3); }
+      p.array[i * 3 + 1] = y; const f = Math.min(1, crest * shoal * 1.8); col.set([.06 + f * .84, .14 + f * .78, .18 + f * .76], i * 3); }
       p.needsUpdate = true; g.attributes.color.needsUpdate = true; g.computeVertexNormals();
       const run = Math.sin(t * 1.6 * .5) * 1.4; foam.position.set(0, .06 + Math.max(0, run) * .02, 6.6 + run); foam.material.uniforms.time.value = t; };
     step(0);
@@ -220,11 +221,11 @@ export const ASSETS = {
 
   // ------------------------------------------------------------- FX008 tia đèn hải đăng quét
   FX008: { name: 'Tia đèn hải đăng quét trong sương (có thể tắt đột ngột)', build(K, o = {}) {
-    const G = new THREE.Group(); hemi(G, '#2a3446', '#0a0a0c', .35);
+    const G = new THREE.Group(); hemi(G, '#3a4862', '#0a0a0c', .6); dirLight(G, '#9fb0d0', .9, [12, 14, 10], 14, [0, 5, -6]);
     const rock = new THREE.Mesh(new THREE.IcosahedronGeometry(6, 2), M('stone', '#2a2b2c')); rock.scale.set(1.6, .45, 1.2); rock.position.set(0, -.5, -6); rock.receiveShadow = true; G.add(rock);
     const tower = new THREE.Group(); tower.position.set(0, 1.5, -6);
     tower.add(cy(1.0, 1.4, 9, M('stone', '#d8d4ca'), 0, 4.5, 0, 24)); tower.add(cy(1.15, 1.15, .3, M('metal', '#1a1a1a'), 0, 9.1, 0, 24));
-    tower.add(cy(.8, .8, 1.3, glassM(), 0, 9.9, 0, 16)); tower.add(new THREE.Mesh(new THREE.ConeGeometry(1.0, .9, 16), M('metal', '#1a1a1a'))).position.set(0, 11, 0);
+    tower.add(cy(.8, .8, 1.3, glassM(), 0, 9.9, 0, 16)); tower.add(at(new THREE.Mesh(new THREE.ConeGeometry(1.0, .9, 16), M('metal', '#1a1a1a')), 0, 11, 0));
     const lamp = new THREE.Mesh(new THREE.SphereGeometry(.35, 14, 10), lampM('#fff6d8', 6)); lamp.position.y = 9.9; tower.add(lamp); setShadow(tower); G.add(tower);
     const pl = ptLight(G, '#fff1c8', 18, [0, 11.4, -6], 18, false);
     const mk = () => { const L = 60, g = new THREE.CylinderGeometry(.35, 7, L, 24, 1, true); g.translate(0, -L / 2, 0); g.rotateZ(Math.PI / 2);
@@ -245,7 +246,7 @@ export const ASSETS = {
     const G = new THREE.Group(); hemi(G, '#1a2234', '#0a0806', .15);
     const ground = new THREE.Mesh(new THREE.CircleGeometry(16, 40), M('ground', '#2a2620')); ground.rotation.x = -Math.PI / 2; ground.receiveShadow = true; G.add(ground);
     const logs = new THREE.Group(); for (let i = 0; i < 5; i++) { const a = i / 5 * 6.28; const l = tube([Math.cos(a) * .5, .05, Math.sin(a) * .5], [Math.cos(a) * .05, .35, Math.sin(a) * .05], .06, M('wood', '#2e2016'), 8); logs.add(l); }
-    for (let i = 0; i < 9; i++) { const a = i / 9 * 6.28; logs.add(new THREE.Mesh(new THREE.DodecahedronGeometry(.12, 0), M('stone', '#4a4640'))).position.set(Math.cos(a) * .7, .06, Math.sin(a) * .7); }
+    for (let i = 0; i < 9; i++) { const a = i / 9 * 6.28; logs.add(at(new THREE.Mesh(new THREE.DodecahedronGeometry(.12, 0), M('stone', '#4a4640')), Math.cos(a) * .7, .06, Math.sin(a) * .7)); }
     setShadow(logs); G.add(logs);
     const flameMat = () => new THREE.ShaderMaterial({ transparent: true, depthWrite: false, blending: THREE.AdditiveBlending, side: THREE.DoubleSide, uniforms: { time: { value: 0 }, seed: { value: Math.random() * 10 } },
       vertexShader: 'varying vec2 vUv; void main(){ vUv = uv; gl_Position = projectionMatrix * modelViewMatrix * vec4(position,1.); }',
@@ -255,15 +256,15 @@ export const ASSETS = {
           float w = (1. - y) * .42 * (.7 + .5 * nn); float d = abs(uv.x - .5 + sin(y * 6. + time * 4. + seed) * .04 * y);
           float a = smoothstep(w, w * .3, d) * smoothstep(1., .3, y + nn * .25) * smoothstep(0., .08, y);
           vec3 c = mix(vec3(1., .35, .05), vec3(1., .85, .45), smoothstep(.2, .0, d) * (1. - y)); gl_FragColor = vec4(c * a * 1.6, 1.); }` });
-    const flames = []; for (let i = 0; i < 4; i++) { const f = new THREE.Mesh(new THREE.PlaneGeometry(.75, 1.2), flameMat()); f.position.set(0, .72, 0); f.rotation.y = i / 4 * Math.PI; G.add(f); flames.push(f); }
+    const flames = []; for (let i = 0; i < 4; i++) { const f = new THREE.Mesh(new THREE.PlaneGeometry(1.0, 1.6), flameMat()); f.position.set(0, .85, 0); f.rotation.y = i / 4 * Math.PI; G.add(f); flames.push(f); }
     const glow = new THREE.Sprite(new THREE.SpriteMaterial({ map: dotTex(), color: '#ff8a30', transparent: true, opacity: .35, blending: THREE.AdditiveBlending, depthWrite: false })); glow.scale.set(3, 3, 1); glow.position.y = .6; G.add(glow);
     const fire = ptLight(G, '#ff8a3a', 22, [0, .8, 0], 10, true);
     const N = 160, E = particles(N, { size: .035, color: '#ffb060', additive: true }), ep = E.userData.pos, r = rng(4), S = []; for (let i = 0; i < N; i++) S.push([r(), r() * 6.28, .5 + r()]); G.add(E);
     const smoke = plume({ origin: [0, 1.4, 0], n: 20, rise: .8, spread: .3, grow: 3, size: .6, wind: [.2, 0, 0], color: '#4a4440', life: 6, opacity: .3, seed: 2 }); G.add(smoke.group);
     // khúc gỗ ngồi + tảng đá nhận ánh lửa (thay cho khuôn mặt, không dựng người)
-    G.add(tube([-1.8, .2, -.9], [-1.4, .2, 1.0], .2, M('wood', '#4a3626'), 10)); G.add(tube([1.5, .2, -1.2], [1.9, .2, .8], .2, M('wood', '#4a3626'), 10));
+    G.add(tube([-1.9, .15, -.9], [-1.5, .15, 1.0], .15, M('wood', '#2e221a'), 10)); G.add(tube([1.6, .15, -1.4], [2.0, .15, .6], .15, M('wood', '#2e221a'), 10));
     const tent = ext([[-1, 0], [1, 0], [0, 1.3]], 2, M('cloth', '#4a4a36'), { bevel: .02 }); tent.position.set(-.5, 0, -3.2); G.add(tent); setShadow(G);
-    trees(G, 18, 5, { rz: [-12, -5] });
+    trees(G, 18, 5, { rz: [-18, -9] });
     return { object: G, ownLights: true, env: 'night', view: { pos: [2.6, 1.5, 3.8], aim: [0, .6, -.5], fov: 44 }, times: [0, .37, .81, 1.26],
       update(t, c) { for (const f of flames) f.material.uniforms.time.value = t; const fl = .75 + .25 * Math.sin(t * 17) * Math.sin(t * 7.3) + .1 * Math.sin(t * 31); fire.intensity = 22 * fl; fire.position.x = Math.sin(t * 9) * .05; glow.material.opacity = .3 * fl;
         for (let i = 0; i < N; i++) { const [a, ph, s] = S[i]; const u = ((t * .35 * s + a) % 1); ep.set([Math.sin(ph) * .2 * (1 + u * 3) + Math.sin(t * 2 + ph) * .1 * u, .4 + u * 3.2, Math.cos(ph) * .2 * (1 + u * 3)], i * 3); }
@@ -275,16 +276,16 @@ export const ASSETS = {
     const desk = new THREE.Mesh(new THREE.PlaneGeometry(10, 6), M('wood', '#1e1813')); desk.rotation.x = -Math.PI / 2; desk.receiveShadow = true; G.add(desk);
     const paper = bx(2.6, .01, 1.6, M('paper', '#cdbf9f'), 0, .005, .8); G.add(paper);
     const final = (o.text || 'BẢN GIẢI MÃ').split(''); const glyphs = '▲◆●■✚ΘΦΨΩ∆⊕⊗◐◑ЖЯ'.split('');
-    const mats = {}; const mt = ch => mats[ch] || (mats[ch] = new THREE.SpriteMaterial({ map: textTex(ch, { w: 128, h: 128, font: 'bold 96px "DejaVu Sans"', color: '#d8f0ff', glow: 18 }), transparent: true, depthWrite: false, blending: THREE.AdditiveBlending }));
+    const mats = {}; const mt = ch => mats[ch] || (mats[ch] = new THREE.SpriteMaterial({ map: textTex(ch, { w: 128, h: 160, font: 'bold 78px "DejaVu Sans"', color: '#d8f0ff', glow: 18 }), transparent: true, depthWrite: false, blending: THREE.AdditiveBlending }));
     const N = 34, r = rng(7), S = [];
-    for (let i = 0; i < N; i++) { const s = new THREE.Sprite(mt(glyphs[i % glyphs.length])); s.scale.set(.22, .22, 1); G.add(s);
+    for (let i = 0; i < N; i++) { const s = new THREE.Sprite(mt(glyphs[i % glyphs.length])); s.scale.set(.24, .3, 1); G.add(s);
       const ix = i < final.length ? i : -1; S.push({ s, start: [(r() - .5) * 2.2, .02, .4 + r() * .9], mid: [(r() - .5) * 3.4, .8 + r() * 1.4, (r() - .5) * 1.2], ix, ph: r() * 6.28 }); }
     const slot = i => [(i - (final.length - 1) / 2) * .26, 1.35, 0];
     const pl = ptLight(G, '#9fd0ff', 4, [0, 1.5, .8], 6, false);
     const step = t => { for (const q of S) { const up = smooth(0, 1.2, t), arr = smooth(1.8, 3.2, t); let p;
         const m = q.mid.map((v, k) => v + (k === 1 ? Math.sin(t * 2 + q.ph) * .08 : Math.cos(t * 1.5 + q.ph) * .08));
         p = q.start.map((v, k) => v + (m[k] - v) * up);
-        if (q.ix >= 0) { const sl = slot(q.ix); p = p.map((v, k) => v + (sl[k] - v) * arr); q.s.material = arr > .5 ? mt(final[q.ix]) : mt(glyphs[(q.ix + Math.floor(t * 8)) % glyphs.length]); q.s.scale.setScalar(.22 + arr * .06); }
+        if (q.ix >= 0) { const sl = slot(q.ix); p = p.map((v, k) => v + (sl[k] - v) * arr); q.s.material = arr > .5 ? mt(final[q.ix]) : mt(glyphs[(q.ix + Math.floor(t * 8)) % glyphs.length]); q.s.scale.set(.24 + arr * .06, (.24 + arr * .06) * 1.25, 1); }
         else { q.s.material.opacity = 1; p[1] += arr * 0; q.s.scale.setScalar(.22 * (1 - arr * .7)); }
         q.s.position.set(...p); q.s.material.rotation = (1 - arr) * Math.sin(t * 3 + q.ph) * 1.2; } };
     step(0);
@@ -308,7 +309,7 @@ export const ASSETS = {
     refl.rotation.x = -Math.PI / 2; refl.position.set(0, .01, .55); G.add(refl);
     const pl = ptLight(G, color, 10, [0, 3, -1.5], 10, false);
     const pattern = [1, 1, 0, 1, 0, 0, 1, 1, 1, 0, 1, 1, 1, 1, 0, 1];
-    for (let i = 0; i < 6; i++) G.add(new THREE.Mesh(new THREE.CircleGeometry(.3 + i * .1, 16), new THREE.MeshPhysicalMaterial({ color: '#070809', roughness: .02, metalness: .2, clearcoat: 1 }))).position.set(-3 + i * 1.3, .012, 1 + (i % 3) * .8);
+    for (let i = 0; i < 6; i++) G.add(at(new THREE.Mesh(new THREE.CircleGeometry(.3 + i * .1, 16), new THREE.MeshPhysicalMaterial({ color: '#070809', roughness: .02, metalness: .2, clearcoat: 1 })), -3 + i * 1.3, .012, 1 + (i % 3) * .8));
     G.children.slice(-6).forEach(m => m.rotation.x = -Math.PI / 2);
     return { object: G, ownLights: true, env: 'none', view: { pos: [0, 1.4, 6], aim: [0, 1.6, -1], fov: 44 }, times: [0, .25, .5, 1.25],
       update(t) { const on = pattern[Math.floor(t * 8) % pattern.length] * (.85 + .15 * Math.sin(t * 60)); sign.material.opacity = .15 + .85 * on; halo.material.opacity = .4 * on; refl.material.uniforms.k.value = .15 + on; refl.material.uniforms.time.value = t; pl.intensity = 10 * on; } }; } },
@@ -362,7 +363,7 @@ export const ASSETS = {
   // ------------------------------------------------------------- FX015 hơi thở lạnh
   FX015: { name: 'Hơi thở lạnh phả ra trong trời giá', build(K, o = {}) {
     const G = new THREE.Group(); hemi(G, '#4a5a78', '#101318', .45); dirLight(G, '#a8bcd8', .8, [-3, 4, 3], 6);
-    G.add(new THREE.Mesh(new THREE.PlaneGeometry(20, 20), M('ground', '#c4ccd6'))).rotation.x = -Math.PI / 2;
+    G.add(flat(new THREE.Mesh(new THREE.PlaneGeometry(20, 20), M('ground', '#c4ccd6'))));
     // người minh họa trung tính (ma-nơ-canh tối, không danh tính): đầu + vai + mũ len
     const fig = new THREE.Group(); fig.position.set(0, 0, 0);
     const coat = M('cloth', '#2a2e36'), skin = M('skin', '#a88a74');
@@ -385,7 +386,7 @@ export const ASSETS = {
       for (let i = 0; i < 3000; i++) { g.fillStyle = `rgba(0,0,0,${r() * .15})`; g.fillRect(r() * 1024, r() * 512, 2, 2); } }
     const bt = new THREE.CanvasTexture(bc); bt.colorSpace = THREE.SRGBColorSpace;
     const wall = new THREE.Mesh(new THREE.PlaneGeometry(6, 3), new THREE.MeshStandardMaterial({ map: bt, roughness: .95 })); wall.position.set(0, 1.5, 0); G.add(wall);
-    G.add(new THREE.Mesh(new THREE.PlaneGeometry(10, 6), M('ground', '#2a2622'))).rotation.x = -Math.PI / 2;
+    G.add(flat(new THREE.Mesh(new THREE.PlaneGeometry(10, 6), M('ground', '#2a2622'))));
     const text = o.text || 'AI ĐÃ ĐƯA BELLA VÀO CÂY DU?';
     const tc = document.createElement('canvas'); tc.width = 2048; tc.height = 256; { const g = tc.getContext('2d'); g.font = 'bold 120px "DejaVu Sans"'; g.textBaseline = 'middle'; g.fillStyle = '#fff'; g.fillText(text, 40, 128);
       const id = g.getImageData(0, 0, 2048, 256), r = rng(3); for (let i = 0; i < id.data.length; i += 4) if (r() < .35) id.data[i + 3] *= .35; g.putImageData(id, 0, 0); }
@@ -408,8 +409,8 @@ export const ASSETS = {
     const G = new THREE.Group(); hemi(G, '#8aa0b8', '#2a2420', .7); dirLight(G, '#ffe8c8', 1.6, [-4, 6, 5], 10);
     // cảnh minh họa: hải đăng thu nhỏ trên đảo đá
     const isl = new THREE.Mesh(new THREE.IcosahedronGeometry(3, 2), M('stone', '#4a4a44')); isl.scale.set(1.4, .4, 1); G.add(isl);
-    G.add(cy(.45, .6, 3.2, M('stone', '#e0dcd2'), 0, 2.3, 0, 20)); G.add(cy(.38, .38, .5, glassM(), 0, 4.1, 0, 14)); G.add(new THREE.Mesh(new THREE.ConeGeometry(.5, .5, 14), M('metal', '#7a1a14'))).position.set(0, 4.6, 0);
-    G.add(new THREE.Mesh(new THREE.BoxGeometry(1, .7, .8), M('stone', '#d8d2c4'))).position.set(1.1, 1.1, .3);
+    G.add(cy(.45, .6, 3.2, M('stone', '#e0dcd2'), 0, 2.3, 0, 20)); G.add(cy(.38, .38, .5, glassM(), 0, 4.1, 0, 14)); G.add(at(new THREE.Mesh(new THREE.ConeGeometry(.5, .5, 14), M('metal', '#7a1a14')), 0, 4.6, 0));
+    G.add(at(new THREE.Mesh(new THREE.BoxGeometry(1, .7, .8), M('stone', '#d8d2c4')), 1.1, 1.1, .3));
     const sea = waterPlane({ size: 80, seg: 50, color: '#2a4a5c', amp: .12 }); sea.mesh.position.y = .1; G.add(sea.mesh); setShadow(G);
     const labelL = textTex('SỰ THẬT', { w: 512, h: 128, font: 'bold 64px "DejaVu Sans"', color: '#eaf6ee', bg: 'rgba(20,90,60,.85)' }), labelR = textTex('TRUYỀN THUYẾT', { w: 512, h: 128, font: 'bold 56px "DejaVu Sans"', color: '#2a1a08', bg: 'rgba(230,190,110,.9)' });
     const ov = overlay(`uniform float split, lab; uniform sampler2D tl, tr;
@@ -529,7 +530,7 @@ export const ASSETS = {
   // ------------------------------------------------------------- FX023 chuyển cảnh giấy cũ cháy viền
   FX023: { name: 'Chuyển cảnh: khung hình như giấy cũ cháy xém viền, lộ cảnh mới', build(K, o = {}) {
     const G = room({ wall: '#2a3440', floor: '#1a2028' }); hemi(G, '#6a7a90', '#141820', .7); dirLight(G, '#d8e4f0', 1.2, [3, 6, 4], 8);
-    G.add(cy(.4, .4, 2, M('stone', '#7a8088'), 0, 1, -1.5, 20)); G.add(new THREE.Mesh(new THREE.SphereGeometry(.5, 18, 12), M('metal', '#b8a060', { rough: .3 }))).position.set(0, 2.4, -1.5);
+    G.add(cy(.4, .4, 2, M('stone', '#7a8088'), 0, 1, -1.5, 20)); G.add(at(new THREE.Mesh(new THREE.SphereGeometry(.5, 18, 12), M('metal', '#b8a060', { rough: .3 })), 0, 2.4, -1.5));
     // ảnh "cảnh cũ" vẽ trên giấy: tông sepia, khung trắng
     const pc = document.createElement('canvas'); pc.width = 1024; pc.height = 576; { const g = pc.getContext('2d'), r = rng(5); const gr = g.createLinearGradient(0, 0, 0, 576); gr.addColorStop(0, '#c9b48e'); gr.addColorStop(1, '#8a7452'); g.fillStyle = gr; g.fillRect(0, 0, 1024, 576);
       g.fillStyle = '#5a4630'; g.fillRect(0, 380, 1024, 196); g.fillStyle = '#4a3a28'; for (let i = 0; i < 9; i++) { g.fillRect(80 + i * 110, 230 - (i % 3) * 30, 70, 160 + (i % 3) * 30); g.fillRect(70 + i * 110, 220 - (i % 3) * 30, 90, 16); }

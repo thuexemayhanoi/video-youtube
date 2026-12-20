@@ -19,6 +19,8 @@ Mọi tài sản đều dựng procedural bằng mã của dự án, tự sáng 
 |---|---|---|---|
 | MIT (mã của dự án) | procedural three.js (kinhdi/dc.js + kinhdi/lib/propkit.js), chữ/ký hiệu tự sáng tác bằng canvas | 20 | DC001, DC002, DC003, DC004, DC005, DC006, DC007, DC008, DC009, DC010, DC011, DC012 … |
 | MIT (mã dự án) | procedural three.js (cine3d/kinhdi/lib/setkit.js; skyDome từ cine3d/engine/sets.js) | 19 | BC002, BC003, BC004, BC005, BC006, BC007, BC008, BC009, BC010, BC011, BC012, BC013 … |
+| MIT (mã của dự án) | procedural three.js (kinhdi/pt.js + kinhdi/lib/ptkit.js), không logo/huy hiệu thật | 15 | PT001, PT002, PT003, PT004, PT005, PT006, PT007, PT008, PT009, PT010, PT011, PT012 … |
+| MIT (mã của dự án) | procedural three.js (kinhdi/fx.js: Points/InstancedMesh/shader GLSL tự viết) | 8 | FX001, FX002, FX003, FX004, FX005, FX006, FX007, FX008 |
 | CC0 (Poly Haven) + MIT (mã dự án) | engine/sets.js desk (Poly Haven CC0: tea_set_01, desk_lamp_arm_01, vân gỗ walnut) + thêm hồ sơ/bảng ghim/ghế procedural | 1 | BC001 |
 | MIT (mã dự án), âm thanh thuộc dự án | procedural numpy (kinhdi/audio/sfx.py#AT001, dsp.py) | 1 | AT001 |
 | MIT (mã dự án), âm thanh thuộc dự án | procedural numpy (kinhdi/audio/sfx.py#AT002, dsp.py) | 1 | AT002 |
@@ -55,5 +57,10 @@ Mọi tài sản đều dựng procedural bằng mã của dự án, tự sáng 
 | MIT (mã dự án), âm thanh thuộc dự án | procedural numpy (kinhdi/audio/sfx.py#AT033, dsp.py) | 1 | AT033 |
 | MIT (mã dự án), âm thanh thuộc dự án | procedural numpy (kinhdi/audio/sfx.py#AT034, dsp.py) | 1 | AT034 |
 | MIT (mã dự án), âm thanh thuộc dự án | procedural numpy (kinhdi/audio/sfx.py#AT035, dsp.py) | 1 | AT035 |
+| MIT (mã dự án), âm thanh thuộc dự án | procedural numpy (kinhdi/audio/music.py#NH001, dsp.py) | 1 | NH001 |
+| MIT (mã dự án), âm thanh thuộc dự án | procedural numpy (kinhdi/audio/music.py#NH002, dsp.py) | 1 | NH002 |
+| MIT (mã dự án), âm thanh thuộc dự án | procedural numpy (kinhdi/audio/music.py#NH003, dsp.py) | 1 | NH003 |
+| MIT (mã dự án), âm thanh thuộc dự án | procedural numpy (kinhdi/audio/music.py#NH004, dsp.py) | 1 | NH004 |
+| MIT (mã dự án), âm thanh thuộc dự án | procedural numpy (kinhdi/audio/music.py#NH005, dsp.py) | 1 | NH005 |
 
 Ghi chú an toàn nội dung: nhân vật là người minh họa trung tính (không tái hiện người thật), không thi thể, thương tích, máu, vũ khí tấn công hay cảnh gây án; chữ, mật mã, nhãn trên đồ vật là tự sáng tác, không logo/thương hiệu thật.

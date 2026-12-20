@@ -16,6 +16,7 @@ AB = REPO / 'planning/kenh-kinh-di/asset-bible-320'
 KD = REPO / 'cine3d/kinhdi'
 CACHE = AB / 'qa_cache.json'; RESULTS = AB / 'qa_results.json'
 RUBRIC_V = 'v1'
+AUDIO_V = 'a2'
 VIS_MODEL = 'claude-sonnet-5-5'
 CATS_VIS = ['NV', 'BC', 'TP', 'DC', 'PT', 'HC', 'FX', 'DH']; CATS_AUD = ['AT', 'NH']
 TRI_BUDGET = {'NV': 60000, 'TP': 80000, 'HC': 90000, 'BC': 400000, 'DC': 30000, 'PT': 80000, 'FX': 200000, 'DH': 50000}
@@ -83,7 +84,7 @@ def audio_metrics(p, cat):
 def audio_score(m, cat):
     issues = []; target = -18 if cat == 'AT' else -20
     if m['duration'] < 1 or m['lufs'] is None or m['lufs'] < -50: return 2.0, ['file rỗng/im lặng hoặc quá ngắn']
-    s = 5.0
+    s = 4.5
     if m['clipped_samples'] > 0: s -= 1.5; issues.append(f"clipping {m['clipped_samples']} mẫu")
     if m['silence_ratio'] > .4: s -= 1; issues.append(f"im lặng {m['silence_ratio']:.0%}")
     if abs(m['lufs'] - target) <= 2: s += 1
@@ -100,7 +101,23 @@ def audio_score(m, cat):
         else: issues.append(f"mối nối vòng lặp chênh {m['loop_seam_db']} dB")
     else:
         if m['loop_seam_db'] <= 6 or m['duration'] < 4: s += .5
-    return round(min(s, 9.0), 1), issues
+    return round(min(s * 6.5 / 8.5, 6.5) if s > 0 else s, 1), issues
+
+def audio_vision(entry, cat, png, m):
+    sys.path.insert(0, os.environ.get('CLAUDE_BUDGET_DIR', '/home/user/claude_budget'))
+    from budget_client import ask
+    im = Image.open(png).convert('RGB'); im.thumbnail((1280, 720)); buf = io.BytesIO(); im.save(buf, 'JPEG', quality=85)
+    kind = 'nhạc nền' if cat == 'NH' else 'hiệu ứng âm thanh'
+    t = f"""Bạn là kỹ sư âm thanh QA cho kênh phim tài liệu bí ẩn. Ảnh là dạng sóng + phổ (spectrogram) của {kind} {entry['id']} tổng hợp procedural.
+Tên: {entry.get('name','')}. Yêu cầu: {entry.get('desc','')}. Số đo: {json.dumps(m, ensure_ascii=False)}.
+Dựa trên cấu trúc thời gian–tần số (dải tần, nhịp/xung, đột biến, độ dày, biến thiên), đánh giá mức độ khả tín rằng âm này đúng với mô tả và có chiều sâu, theo thang 0–10:
+<5 không khớp mô tả (vd mô tả tiếng gõ mà phổ là noise đều đặn) hoặc lỗi; 5–5,9 khớp sơ bộ, đơn điệu; 6–6,9 khớp, có biến thiên hợp lý; 7–7,9 cấu trúc phong phú, nhiều lớp, rất khả tín; ≥8 xuất sắc.
+Lưu ý bạn không nghe được âm: hãy thận trọng, không cho trên 7,5."""
+    schema = {'type': 'object', 'additionalProperties': False, 'required': ['score', 'matches_desc', 'issues', 'strengths'],
+              'properties': {'score': {'type': 'number'}, 'matches_desc': {'type': 'boolean'}, 'issues': {'type': 'array', 'items': {'type': 'string'}}, 'strengths': {'type': 'array', 'items': {'type': 'string'}}}}
+    txt = ask([{'type': 'image', 'source': {'type': 'base64', 'media_type': 'image/jpeg', 'data': base64.b64encode(buf.getvalue()).decode()}}, {'type': 'text', 'text': t}],
+              model=VIS_MODEL, max_tokens=1200, output_config={'effort': 'low', 'format': {'type': 'json_schema', 'schema': schema}})
+    return json.loads(re.search(r'\{.*\}', txt, re.S).group(0))
 
 def band(s): return 'FAIL' if s < 5 else 'PASS BASIC' if s < 6 else 'PASS STANDARD' if s < 7 else 'PASS PRODUCTION' if s < 8 else 'PASS PREMIUM'
 
@@ -117,8 +134,19 @@ def main():
             if cat in CATS_AUD:
                 f = REPO / e.get('path', '').split('#')[0]
                 if not f.exists(): results[i] = {'score': 0, 'band': 'FAIL', 'issues': ['thiếu file âm thanh'], 'evidence': ev}; continue
-                m = audio_metrics(f, cat); s, issues = audio_score(m, cat)
-                ev.update({'method': 'đo file âm thanh (soundfile + ffmpeg ebur128)', 'file': str(f.relative_to(REPO)), 'sha1': sha(f), 'metrics': m})
+                m = audio_metrics(f, cat); tech, issues = audio_score(m, cat); h = sha(f)
+                ev.update({'method': 'đo file âm thanh (soundfile + ffmpeg ebur128) + Claude vision đọc dạng sóng/phổ; chưa có người nghe thử', 'file': str(f.relative_to(REPO)), 'sha1': h, 'metrics': m, 'tech_score': tech})
+                png = REPO / (e.get('preview') or f'cine3d/kinhdi/previews/{i}.png'); key = f'{i}:{h}:{AUDIO_V}'
+                if png.exists() and not a.no_vision and (a.force or key not in cache):
+                    try: cache[key] = audio_vision(e, cat, png, m); CACHE.write_text(json.dumps(cache, ensure_ascii=False, indent=1))
+                    except Exception as x: print('vision lỗi', i, x)
+                V = cache.get(key)
+                if V is None: s = min(tech, 5.5); issues.append('chưa có đánh giá phổ')
+                else:
+                    s = min(round(.5 * tech + .5 * float(V['score']) + .5, 1), 7.5); issues += V.get('issues', [])
+                    if not V.get('matches_desc', True): s = min(s, 4.5)
+                    ev['spectrum_review'] = {'model': VIS_MODEL, **V}
+                if tech < 4.5: s = min(s, tech)
             else:
                 img = REPO / (e.get('preview') or f'cine3d/kinhdi/previews/{i}.jpg')
                 if not img.exists(): results[i] = {'score': 0, 'band': 'FAIL', 'issues': ['thiếu ảnh preview'], 'evidence': ev}; continue

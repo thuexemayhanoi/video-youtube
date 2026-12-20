@@ -1,0 +1,21 @@
+{
+ "id": "FX013",
+ "name": "Chớp flash máy ảnh: lóe trắng rồi lóa mờ",
+ "buildMs": 92,
+ "tris": 576,
+ "meshes": 10,
+ "size": [
+  16,
+  8.5,
+  16
+ ],
+ "times": [
+  0,
+  0.05,
+  0.25,
+  0.7
+ ],
+ "ok": true,
+ "renderMs": 3694,
+ "errors": []
+}

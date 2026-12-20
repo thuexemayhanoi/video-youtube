@@ -18,7 +18,7 @@ export const OUTFIT = {
     jacket('#6c6252', { double: false, pat: 'herring' }), pants('#6c6252', { loose: .06 }), shoes('#3a2a1e')],
   TP004: [shirt('#c9c6b6'), { t: 'top', c: '#1f2a3d', d: .016, collar: 'stand', len: 'hip', buttons: { n: 5, metal: true, c: '#b8923e', top: .17, gap: .07 }, pocket: '#1f2a3d' }, pants('#1f2a3d'),
     { t: 'pants', c: '#1f2a3d', len: 'long', belt: { c: '#2a1d14', buckle: '#b8923e' }, d: .0072 }, { t: 'hat', type: 'peaked', c: '#1d2638', badge: '#c9a44e' }, shoes('#121212')],
-  TP005: [{ t: 'socks', c: '#3a302c', high: true }, { t: 'coat', c: '#7a5a40', len: 'knee', flare: .2, d: .022, s: .03, collar: 'lapel', btnN: 4, belt: null }, { t: 'headscarf', c: '#8b7f72' }, shoes('#2b2420', 'boot')],
+  TP005: [{ t: 'socks', c: '#3a302c', high: true }, { t: 'coat', c: '#7a5a40', len: 'knee', flare: .1, d: .022, s: .03, collar: 'lapel', btnN: 4, belt: null }, { t: 'headscarf', c: '#8b7f72' }, shoes('#2b2420', 'boot')],
   TP006: [shirt('#cfc3a6', { pat: 'tweed' }), pants('#3e3a33', { loose: .07, d: .01 }), { t: 'vest', c: '#4b3f31', pat: 'knit', btnC: '#c9b89a' }, { t: 'hat', type: 'felt', c: '#3b3631' }, shoes('#3a291b', 'boot')],
   TP007: [{ t: 'top', c: '#2e2a2b', d: .008, collar: 'stand', len: 'hip' }, { t: 'skirt', c: '#2e2a2b', len: 'ankle', flare: .45 }, { t: 'apron', c: '#ebe7dc', bib: true, len: 'long' }, { t: 'scarf', c: '#5b4f45', shawl: true, tail: false }, shoes('#161412')],
   TP008: [shirt('#e9e6dd'), { t: 'tie', c: '#5a2f2a' }, jacket('#5d6064', { double: true, btnN: 3, pat: 'pinstripe' }), pants('#5d6064', { loose: .07 }),
@@ -48,7 +48,7 @@ export const OUTFIT = {
   TP022: [shirt('#e6e0d0'), { t: 'top', c: '#7b6a48', d: .012, collar: 'v', len: 'hip', pat: 'knit' }, pants('#5b574b', { len: 'shorts', loose: .14 }), { t: 'socks', c: '#7a7a76', high: true },
     { t: 'hat', type: 'flatcap', c: '#5a5446' }, shoes('#3b2a1c')],
   TP023: [shirt('#d8d6d0'), { t: 'top', c: '#17181b', d: .016, collar: 'stand', len: 'hip', buttons: { n: 5, metal: true, c: '#b8bcc2', top: .17, gap: .07 } }, pants('#17181b', { belt: { c: '#111', buckle: '#999' } }),
-    { t: 'cape', c: '#1b1c20', len: 'hip', kind: 'plastic' }, { t: 'hat', type: 'custodian', c: '#141518', badge: '#b8bcc2' }, shoes('#0e0e0e', 'boot')],
+    { t: 'cape', c: '#1b1c20', len: 'hip' }, { t: 'hat', type: 'custodian', c: '#141518', badge: '#b8bcc2' }, shoes('#0e0e0e', 'boot')],
   TP024: [shirt('#b9c4d6', { pat: 'floral', pat2: '#7d8eaa' }), pants('#4c4a52'), { t: 'coat', c: '#f1efea', len: 'knee', open: true, d: .024, s: .05, flare: .1, btnC: '#ddd' },
     { t: 'badge', c: '#f6f4ee', d: .03, side: 'L', y: .09 }, shoes('#2a2522')],
   TP025: [shirt('#ece7dc', { collar: 'stand' }), { t: 'tie', c: '#111', bow: true }, pants('#24221f', { pat: 'pinstripe', pat2: '#4a4640' }), { t: 'vest', c: '#4a3b31', btnC: '#b49a62' },
@@ -61,7 +61,7 @@ export const OUTFIT = {
     { t: 'coat', c: '#6f8196', len: 'hip', d: .028, s: .07, flare: .06, collar: 'stand', open: true, buttons: false }, shoes('#3a2a1e', 'boot')],
   TP029: [shirt('#4a4c50'), { t: 'coat', c: '#1d1e21', len: 'hip', d: .022, s: .05, collar: 'stand', buttons: false, flare: .04 }, pants('#26272b'), { t: 'hat', type: 'cap', c: '#2a2c30' }, shoes('#1a1410')],
   TP030: [shirt('#e9e6df'), { t: 'tie', c: '#111', thin: true }, { t: 'top', c: '#111216', d: .016, collar: 'lapel', open: 'v', vgap: .32, len: 'hip', buttons: { n: 4, metal: true, c: '#c4c8ce', top: -.02, gap: .07 } },
-    pants('#111216', { stripe: '#b3202a' }), { t: 'sash', c: '#f2f1ec' }, { t: 'pants', c: '#111216', len: 'shorts', d: .0072, belt: { c: '#f2f1ec', buckle: '#c4c8ce' } }, { t: 'epaulettes', c: '#c4c8ce' },
+    pants('#111216', { stripe: '#b3202a', belt: { c: '#f2f1ec', buckle: '#c4c8ce' } }), { t: 'sash', c: '#f2f1ec' }, { t: 'epaulettes', c: '#c4c8ce' },
     { t: 'hat', type: 'kepi', c: '#111216', band: '#b3202a', badge: '#c4c8ce' }, shoes('#0d0d0d', 'boot')],
 
   // ----------------------------------------------------------------------------------------- biến thể cho nhân vật (dùng lại lớp trên)
@@ -112,7 +112,7 @@ const TPMETA = {
   TP016: ["Áo mưa dầu gác hải đăng", 'm'], TP017: ['Đồng phục cảnh sát Nhật', 'm'], TP018: ['Đồ thường ngày Nhật 1984', 'm'], TP019: ['Vest đen & áo mưa 1971', 'm'],
   TP020: ['Đồng phục tiếp viên 1971', 'f', { hair: 'bunLow', hairColor: '#4a3222' }], TP021: ['Parka & jeans Mỹ 1978', 'm'], TP022: ['Đồ trẻ em Anh 1940s', 'm', { kid: .55, height: 1.52, headScale: 1.08, age: 13 }],
   TP023: ['Đồng phục cảnh sát Anh 1940s', 'm'], TP024: ['Blouse dược sĩ 1980s', 'f', { hair: 'bob', hairColor: '#8a7e6e' }], TP025: ['Frock coat & mũ chóp', 'm'], TP026: ['Đồng phục bobby London 1888', 'm'],
-  TP027: ['Váy nữ thế kỷ 19', 'f', { hair: 'under-hat-f', hairColor: '#4a3222' }], TP028: ['Đồ cắm trại Phần Lan 1960', 'm'], TP029: ['Áo khoác tối & mũ lưỡi trai 2009', 'm'], TP030: ['Đồng phục carabinieri 1970s', 'm'],
+  TP027: ['Váy nữ thế kỷ 19', 'f', { hair: 'bunLow', hairColor: '#4a3222' }], TP028: ['Đồ cắm trại Phần Lan 1960', 'm'], TP029: ['Áo khoác tối & mũ lưỡi trai 2009', 'm'], TP030: ['Đồng phục carabinieri 1970s', 'm'],
 };
 export const ASSETS = {};
 for (const id in TPMETA) {

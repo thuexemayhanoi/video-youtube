@@ -1,0 +1,19 @@
+{
+ "id": "NV020",
+ "name": "Cảnh sát Nhật 1980s–2000",
+ "buildMs": 96,
+ "tris": 12658,
+ "meshes": 90,
+ "size": [
+  16,
+  6.01,
+  16
+ ],
+ "times": [
+  0,
+  1
+ ],
+ "ok": true,
+ "renderMs": 1678,
+ "errors": []
+}
