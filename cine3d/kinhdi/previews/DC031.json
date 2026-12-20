@@ -1,18 +1,18 @@
 {
  "id": "DC031",
  "name": "Mặt nạ chì thô",
- "buildMs": 119,
- "tris": 6208,
- "meshes": 24,
+ "buildMs": 216,
+ "tris": 5980,
+ "meshes": 22,
  "size": [
-  8,
-  0.82,
-  8
+  14.81,
+  7.75,
+  9.09
  ],
  "times": [
   0
  ],
  "ok": true,
- "renderMs": 1910,
+ "renderMs": 1691,
  "errors": []
 }

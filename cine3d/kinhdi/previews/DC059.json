@@ -1,0 +1,18 @@
+{
+ "id": "DC059",
+ "name": "Còi cảnh sát đồng & đèn bão thiếc",
+ "buildMs": 81,
+ "tris": 2542,
+ "meshes": 29,
+ "size": [
+  8,
+  0.98,
+  8
+ ],
+ "times": [
+  0
+ ],
+ "ok": true,
+ "renderMs": 1586,
+ "errors": []
+}

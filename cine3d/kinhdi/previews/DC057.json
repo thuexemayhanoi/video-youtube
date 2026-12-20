@@ -1,0 +1,18 @@
+{
+ "id": "DC057",
+ "name": "Đĩa sứ viền xanh & cốc thiếc",
+ "buildMs": 292,
+ "tris": 5796,
+ "meshes": 30,
+ "size": [
+  21.9,
+  11.46,
+  12.98
+ ],
+ "times": [
+  0
+ ],
+ "ok": true,
+ "renderMs": 1744,
+ "errors": []
+}

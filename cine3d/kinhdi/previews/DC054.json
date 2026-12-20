@@ -1,0 +1,18 @@
+{
+ "id": "DC054",
+ "name": "Máy quay phim hộp gỗ 1888 & chân gỗ",
+ "buildMs": 256,
+ "tris": 2232,
+ "meshes": 40,
+ "size": [
+  47.73,
+  27.99,
+  36.3
+ ],
+ "times": [
+  0
+ ],
+ "ok": true,
+ "renderMs": 1698,
+ "errors": []
+}

@@ -817,9 +817,9 @@
   ],
   "shared": false,
   "status": "built",
-  "self_check": "đã xem preview: Hai mặt nạ chì thô (tấm chì xám cắt tay, hai lỗ mắt chữ nhật, mép gập, lỗ xỏ dây) + sợi dây, đặt trên nền cỏ đồi (Brazil 1966). · 6208 tam giác (gồm bề mặt preview), build 119 ms",
+  "self_check": "đã xem preview: Dựng lại sau QA FAIL: mặt nạ chì che mắt uốn cong ôm theo mặt (trụ cong + sống mũi nhô, khuyết mũi), hai lỗ mắt cắt thô, mép răng cưa, bề mặt chì xám xỉn có vết gõ/xước, dây buộc hai bên; một chiếc trên giá trưng bày gỗ nền nỉ, một chiếc nằm trên bàn. Không đặt trên mặt người. · 5980 tam giác (gồm bề mặt preview), build 216 ms",
   "issues": [
-   "nền cỏ trông giống sỏi khi nhìn gần"
+   "chiếc nằm trên bàn nhìn nghiêng giống vòng cung"
   ]
  },
  {
@@ -991,5 +991,381 @@
   "status": "built",
   "self_check": "đã xem preview: Thấu kính Fresnel hải đăng: 13 vòng lăng kính thủy tinh trong, 8 sườn đồng, đế + chóp đồng, đèn sáng ở tâm. · 11956 tam giác (gồm bề mặt preview), build 83 ms",
   "issues": []
+ },
+ {
+  "id": "DC041",
+  "name": "Hộp kẹo không thương hiệu",
+  "desc": "Hộp kẹo giấy màu đỏ vàng phong cách năm 1984, không có logo thật.",
+  "path": "cine3d/kinhdi/dc.js#DC041",
+  "preview": "cine3d/kinhdi/previews/DC041.jpg",
+  "source": "procedural three.js (kinhdi/dc.js + kinhdi/lib/propkit.js), chữ/ký hiệu tự sáng tác bằng canvas",
+  "license": "MIT (mã của dự án)",
+  "origin": "new",
+  "reuse_of": null,
+  "videos": [
+   "KA10"
+  ],
+  "shared": false,
+  "status": "built",
+  "self_check": "đã xem preview: Ba hộp kẹo caramel giấy đỏ-vàng kiểu Nhật 1984, không thương hiệu thật: chữ \"キャラメル · CARAMEL · 12 viên\", giá ¥100, mặt bên thành phần + mã vạch giả tự vẽ. · 1160 tam giác (gồm bề mặt preview), build 98 ms",
+  "issues": []
+ },
+ {
+  "id": "DC042",
+  "name": "Nhãn cảnh báo",
+  "desc": "Nhãn dán giấy trắng có chữ cảnh báo tiếng Nhật in đỏ.",
+  "path": "cine3d/kinhdi/dc.js#DC042",
+  "preview": "cine3d/kinhdi/previews/DC042.jpg",
+  "source": "procedural three.js (kinhdi/dc.js + kinhdi/lib/propkit.js), chữ/ký hiệu tự sáng tác bằng canvas",
+  "license": "MIT (mã của dự án)",
+  "origin": "new",
+  "reuse_of": null,
+  "videos": [
+   "KA10"
+  ],
+  "shared": false,
+  "status": "built",
+  "self_check": "đã xem preview: Hai nhãn dán trắng viền đỏ chữ đỏ tiếng Nhật TỰ VIẾT (\"注意 / 開封された商品です / 買わないでください\" + chú thích Việt \"Cẩn thận: hàng đã bị mở\"), không chép thư/nhãn gốc của vụ án; cuộn băng dính. · 1636 tam giác (gồm bề mặt preview), build 187 ms",
+  "issues": []
+ },
+ {
+  "id": "DC043",
+  "name": "Cassette & máy ghi âm",
+  "desc": "Máy ghi âm cassette bạc và băng nhựa trong của thập niên 1980.",
+  "path": "cine3d/kinhdi/dc.js#DC043",
+  "preview": "cine3d/kinhdi/previews/DC043.jpg",
+  "source": "procedural three.js (kinhdi/dc.js + kinhdi/lib/propkit.js), chữ/ký hiệu tự sáng tác bằng canvas",
+  "license": "MIT (mã của dự án)",
+  "origin": "new",
+  "reuse_of": null,
+  "videos": [
+   "KA10"
+  ],
+  "shared": false,
+  "status": "built",
+  "self_check": "đã xem preview: Máy cassette xách tay bạc 1980s: loa lưới, ngăn băng nắp trong lộ băng C-60, hàng phím (REC đỏ), quai xách; băng cassette vỏ trong để rời. · 4304 tam giác (gồm bề mặt preview), build 216 ms",
+  "issues": []
+ },
+ {
+  "id": "DC044",
+  "name": "Dù nhảy",
+  "desc": "Túi dù vải ô liu có dây đai, đặt trên ghế máy bay.",
+  "path": "cine3d/kinhdi/dc.js#DC044",
+  "preview": "cine3d/kinhdi/previews/DC044.jpg",
+  "source": "procedural three.js (kinhdi/dc.js + kinhdi/lib/propkit.js), chữ/ký hiệu tự sáng tác bằng canvas",
+  "license": "MIT (mã của dự án)",
+  "origin": "new",
+  "reuse_of": null,
+  "videos": [
+   "KA11"
+  ],
+  "shared": false,
+  "status": "built",
+  "self_check": "đã xem preview: Hai ghế máy bay bọc vải xanh có khăn tựa đầu trắng, tay vịn, chân kim loại, vách cabin có cửa sổ bầu dục; túi dù màu ô liu có đai, khóa, tay giật đặt trên ghế. · 6172 tam giác (gồm bề mặt preview), build 206 ms",
+  "issues": [
+   "túi dù hơi nhỏ trong khung hình"
+  ]
+ },
+ {
+  "id": "DC045",
+  "name": "Túi tiền & tờ 20 USD",
+  "desc": "Túi vải trắng buộc dây và xấp tiền 20 USD đời 1969 được làm mờ số seri.",
+  "path": "cine3d/kinhdi/dc.js#DC045",
+  "preview": "cine3d/kinhdi/previews/DC045.jpg",
+  "source": "procedural three.js (kinhdi/dc.js + kinhdi/lib/propkit.js), chữ/ký hiệu tự sáng tác bằng canvas",
+  "license": "MIT (mã của dự án)",
+  "origin": "new",
+  "reuse_of": null,
+  "videos": [
+   "KA11"
+  ],
+  "shared": false,
+  "status": "built",
+  "self_check": "đã xem preview: Túi tiền vải trắng buộc dây có dấu \"BANK No. 07\"; ba xấp tiền 20 CÁCH ĐIỆU (ghi \"TỜ TIỀN MINH HỌA\", không chân dung, không hoa văn tiền thật, số seri làm mờ) — tránh làm giả tiền. · 1870 tam giác (gồm bề mặt preview), build 194 ms",
+  "issues": []
+ },
+ {
+  "id": "DC046",
+  "name": "Cà vạt kẹp",
+  "desc": "Cà vạt đen có kẹp ngọc trai giả, đặt trên khay chứng cứ.",
+  "path": "cine3d/kinhdi/dc.js#DC046",
+  "preview": "cine3d/kinhdi/previews/DC046.jpg",
+  "source": "procedural three.js (kinhdi/dc.js + kinhdi/lib/propkit.js), chữ/ký hiệu tự sáng tác bằng canvas",
+  "license": "MIT (mã của dự án)",
+  "origin": "new",
+  "reuse_of": null,
+  "videos": [
+   "KA11"
+  ],
+  "shared": false,
+  "status": "built",
+  "self_check": "đã xem preview: Cà vạt kẹp (clip-on) lụa đen có nút thắt sẵn và móc kim loại, kẹp cà vạt vàng gắn ngọc trai giả, đặt trong khay chứng cứ inox có thẻ \"VẬT CHỨNG · 1971\". · 3546 tam giác (gồm bề mặt preview), build 100 ms",
+  "issues": []
+ },
+ {
+  "id": "DC047",
+  "name": "Vé bóng rổ 1978",
+  "desc": "Vé giấy in chữ đỏ có cuống xé, tên đội được làm mờ.",
+  "path": "cine3d/kinhdi/dc.js#DC047",
+  "preview": "cine3d/kinhdi/previews/DC047.jpg",
+  "source": "procedural three.js (kinhdi/dc.js + kinhdi/lib/propkit.js), chữ/ký hiệu tự sáng tác bằng canvas",
+  "license": "MIT (mã của dự án)",
+  "origin": "new",
+  "reuse_of": null,
+  "videos": [
+   "KA12"
+  ],
+  "shared": false,
+  "status": "built",
+  "self_check": "đã xem preview: Hai vé bóng rổ 1978 in đỏ \"ADMIT ONE · VÉ VÀO CỬA\", tên đội làm mờ, SEC/ROW/SEAT, giá $4.50, cuống xé có số. · 1380 tam giác (gồm bề mặt preview), build 221 ms",
+  "issues": []
+ },
+ {
+  "id": "DC048",
+  "name": "Vỏ kẹo & hộp sữa",
+  "desc": "Vỏ thanh kẹo và hộp sữa giấy rỗng trên ghế xe.",
+  "path": "cine3d/kinhdi/dc.js#DC048",
+  "preview": "cine3d/kinhdi/previews/DC048.jpg",
+  "source": "procedural three.js (kinhdi/dc.js + kinhdi/lib/propkit.js), chữ/ký hiệu tự sáng tác bằng canvas",
+  "license": "MIT (mã của dự án)",
+  "origin": "new",
+  "reuse_of": null,
+  "videos": [
+   "KA12"
+  ],
+  "shared": false,
+  "status": "built",
+  "self_check": "đã xem preview: Ghế băng ô tô bọc vinyl nâu có đường may; hộp sữa giấy \"SỮA TƯƠI 1/2 PINT\" nằm nghiêng và hai vỏ kẹo giấy bóng nhàu \"KẸO BƠ\". · 2816 tam giác (gồm bề mặt preview), build 203 ms",
+  "issues": []
+ },
+ {
+  "id": "DC049",
+  "name": "Giày nữ đế crepe & nhẫn",
+  "desc": "Chiếc giày da đế crepe và nhẫn vàng mảnh trong khay chứng cứ.",
+  "path": "cine3d/kinhdi/dc.js#DC049",
+  "preview": "cine3d/kinhdi/previews/DC049.jpg",
+  "source": "procedural three.js (kinhdi/dc.js + kinhdi/lib/propkit.js), chữ/ký hiệu tự sáng tác bằng canvas",
+  "license": "MIT (mã của dự án)",
+  "origin": "new",
+  "reuse_of": null,
+  "videos": [
+   "KA13"
+  ],
+  "shared": false,
+  "status": "built",
+  "self_check": "đã xem preview: Giày nữ da nâu đế crepe màu mật ong (kiểu 1940s) và nhẫn vàng mảnh trong khay chứng cứ inox có thẻ ghi. · 6402 tam giác (gồm bề mặt preview), build 101 ms",
+  "issues": [
+   "dáng giày còn khối, chưa thanh như giày thật"
+  ]
+ },
+ {
+  "id": "DC050",
+  "name": "Viên phấn trắng",
+  "desc": "Viên phấn mòn đầu nằm trên bậu tường.",
+  "path": "cine3d/kinhdi/dc.js#DC050",
+  "preview": "cine3d/kinhdi/previews/DC050.jpg",
+  "source": "procedural three.js (kinhdi/dc.js + kinhdi/lib/propkit.js), chữ/ký hiệu tự sáng tác bằng canvas",
+  "license": "MIT (mã của dự án)",
+  "origin": "new",
+  "reuse_of": null,
+  "videos": [
+   "KA13",
+   "KA17"
+  ],
+  "shared": true,
+  "status": "built",
+  "self_check": "đã xem preview: Gờ đá dưới chân tường gạch: viên phấn trắng mòn + mẩu phấn ngắn, bụi phấn; ký hiệu phấn tự đặt mờ trên tường. · 1280 tam giác (gồm bề mặt preview), build 99 ms",
+  "issues": [
+   "viên phấn nhỏ so với khung hình"
+  ]
+ },
+ {
+  "id": "DC051",
+  "name": "Lọ thuốc trắng không nhãn",
+  "desc": "Lọ nhựa trắng nắp vặn với nhãn trống, đúng kiểu năm 1982.",
+  "path": "cine3d/kinhdi/dc.js#DC051",
+  "preview": "cine3d/kinhdi/previews/DC051.jpg",
+  "source": "procedural three.js (kinhdi/dc.js + kinhdi/lib/propkit.js), chữ/ký hiệu tự sáng tác bằng canvas",
+  "license": "MIT (mã của dự án)",
+  "origin": "new",
+  "reuse_of": null,
+  "videos": [
+   "KA14"
+  ],
+  "shared": false,
+  "status": "built",
+  "self_check": "đã xem preview: Hai lọ thuốc nhựa trắng 1982 nắp khía, nhãn trắng sọc đỏ để trống (không tên thuốc), một lọ đứng một lọ nằm. · 2508 tam giác (gồm bề mặt preview), build 82 ms",
+  "issues": []
+ },
+ {
+  "id": "DC052",
+  "name": "Niêm phong nhôm & màng co",
+  "desc": "Màng nhôm ép miệng lọ và vòng màng co nhựa trong.",
+  "path": "cine3d/kinhdi/dc.js#DC052",
+  "preview": "cine3d/kinhdi/previews/DC052.jpg",
+  "source": "procedural three.js (kinhdi/dc.js + kinhdi/lib/propkit.js), chữ/ký hiệu tự sáng tác bằng canvas",
+  "license": "MIT (mã của dự án)",
+  "origin": "new",
+  "reuse_of": null,
+  "videos": [
+   "KA14"
+  ],
+  "shared": false,
+  "status": "built",
+  "self_check": "đã xem preview: Hai màng niêm phong nhôm (một phẳng, một bị bóc nhàu) in \"NIÊM PHONG · không dùng nếu rách\" + vòng co nhựa trong suốt đã cắt. · 1568 tam giác (gồm bề mặt preview), build 85 ms",
+  "issues": []
+ },
+ {
+  "id": "DC053",
+  "name": "Viên nang trên khay",
+  "desc": "Vài viên nang hai màu trên khay inox, chỉ để minh họa.",
+  "path": "cine3d/kinhdi/dc.js#DC053",
+  "preview": "cine3d/kinhdi/previews/DC053.jpg",
+  "source": "procedural three.js (kinhdi/dc.js + kinhdi/lib/propkit.js), chữ/ký hiệu tự sáng tác bằng canvas",
+  "license": "MIT (mã của dự án)",
+  "origin": "new",
+  "reuse_of": null,
+  "videos": [
+   "KA07",
+   "KA14"
+  ],
+  "shared": true,
+  "status": "built",
+  "self_check": "đã xem preview: Khoảng 14 viên nang hai màu đỏ-trắng rải trên khay inox có thẻ \"MẪU KIỂM NGHIỆM\" (không mô tả chất độc). · 10074 tam giác (gồm bề mặt preview), build 91 ms",
+  "issues": []
+ },
+ {
+  "id": "DC054",
+  "name": "Máy quay gỗ 1888",
+  "desc": "Máy quay hộp gỗ gụ một ống kính, có tay quay đồng, đặt trên chân ba gỗ.",
+  "path": "cine3d/kinhdi/dc.js#DC054",
+  "preview": "cine3d/kinhdi/previews/DC054.jpg",
+  "source": "procedural three.js (kinhdi/dc.js + kinhdi/lib/propkit.js), chữ/ký hiệu tự sáng tác bằng canvas",
+  "license": "MIT (mã của dự án)",
+  "origin": "new",
+  "reuse_of": null,
+  "videos": [
+   "KA15"
+  ],
+  "shared": false,
+  "status": "built",
+  "self_check": "đã xem preview: Máy quay phim hộp gỗ gụ 1888 một ống kính đồng, tay quay đồng, hai hộp phim trên nóc, góc bọc đồng, đặt trên chân ba gỗ tần bì. · 2232 tam giác (gồm bề mặt preview), build 256 ms",
+  "issues": [
+   "máy nhỏ trong khung hình vì chân cao"
+  ]
+ },
+ {
+  "id": "DC055",
+  "name": "Cuộn phim giấy",
+  "desc": "Cuộn phim giấy nền dải nâu và dải phim có các khung hình nhỏ.",
+  "path": "cine3d/kinhdi/dc.js#DC055",
+  "preview": "cine3d/kinhdi/previews/DC055.jpg",
+  "source": "procedural three.js (kinhdi/dc.js + kinhdi/lib/propkit.js), chữ/ký hiệu tự sáng tác bằng canvas",
+  "license": "MIT (mã của dự án)",
+  "origin": "new",
+  "reuse_of": null,
+  "videos": [
+   "KA15"
+  ],
+  "shared": false,
+  "status": "built",
+  "self_check": "đã xem preview: Cuộn phim (lõi kim loại 4 lỗ, phim giấy nâu cuộn) và dải phim trải ra có lỗ răng + 7 khung hình đen trắng tự vẽ. · 2188 tam giác (gồm bề mặt preview), build 173 ms",
+  "issues": []
+ },
+ {
+  "id": "DC056",
+  "name": "Gương phủ vải",
+  "desc": "Gương khung gỗ chạm, phủ tấm vải trắng rủ xuống.",
+  "path": "cine3d/kinhdi/dc.js#DC056",
+  "preview": "cine3d/kinhdi/previews/DC056.jpg",
+  "source": "procedural three.js (kinhdi/dc.js + kinhdi/lib/propkit.js), chữ/ký hiệu tự sáng tác bằng canvas",
+  "license": "MIT (mã của dự án)",
+  "origin": "new",
+  "reuse_of": null,
+  "videos": [
+   "KA16"
+  ],
+  "shared": false,
+  "status": "built",
+  "self_check": "đã xem preview: Gương bầu dục khung gỗ chạm đính nút đồng, móc treo, bị phủ tấm vải trắng rủ có nếp, lộ phần đỉnh khung. · 10004 tam giác (gồm bề mặt preview), build 238 ms",
+  "issues": [
+   "nếp vải còn ít, vải hơi phẳng"
+  ]
+ },
+ {
+  "id": "DC057",
+  "name": "Bộ bát đĩa cổ",
+  "desc": "Đĩa sứ trắng viền xanh và cốc thiếc trên bàn gỗ.",
+  "path": "cine3d/kinhdi/dc.js#DC057",
+  "preview": "cine3d/kinhdi/previews/DC057.jpg",
+  "source": "procedural three.js (kinhdi/dc.js + kinhdi/lib/propkit.js), chữ/ký hiệu tự sáng tác bằng canvas",
+  "license": "MIT (mã của dự án)",
+  "origin": "new",
+  "reuse_of": null,
+  "videos": [
+   "KA09",
+   "KA16",
+   "KA24"
+  ],
+  "shared": true,
+  "status": "built",
+  "self_check": "đã xem preview: Đĩa sứ trắng viền xanh (một đĩa + chồng ba đĩa) và cốc thiếc xám có quai trên bàn gỗ. · 5796 tam giác (gồm bề mặt preview), build 292 ms",
+  "issues": []
+ },
+ {
+  "id": "DC058",
+  "name": "Lá thư 'From Hell'",
+  "desc": "Tờ giấy nhàu viết mực nâu đen, nét chữ nguệch ngoạc; chỉ có giấy, không kèm vật gì khác.",
+  "path": "cine3d/kinhdi/dc.js#DC058",
+  "preview": "cine3d/kinhdi/previews/DC058.jpg",
+  "source": "procedural three.js (kinhdi/dc.js + kinhdi/lib/propkit.js), chữ/ký hiệu tự sáng tác bằng canvas",
+  "license": "MIT (mã của dự án)",
+  "origin": "new",
+  "reuse_of": null,
+  "videos": [
+   "KA17"
+  ],
+  "shared": false,
+  "status": "built",
+  "self_check": "đã xem preview: Tờ thư giấy ngả màu nhàu nát, các dòng chữ nguệch ngoạc mực nâu đen KHÔNG đọc được (tự sinh, không chép thư gốc), vết mực + phong bì; chỉ là giấy, không có vật kèm. · 2564 tam giác (gồm bề mặt preview), build 175 ms",
+  "issues": []
+ },
+ {
+  "id": "DC059",
+  "name": "Còi & đèn bullseye",
+  "desc": "Còi cảnh sát bằng đồng và đèn bullseye bằng thiếc có thấu kính lồi.",
+  "path": "cine3d/kinhdi/dc.js#DC059",
+  "preview": "cine3d/kinhdi/previews/DC059.jpg",
+  "source": "procedural three.js (kinhdi/dc.js + kinhdi/lib/propkit.js), chữ/ký hiệu tự sáng tác bằng canvas",
+  "license": "MIT (mã của dự án)",
+  "origin": "new",
+  "reuse_of": null,
+  "videos": [
+   "KA17"
+  ],
+  "shared": false,
+  "status": "built",
+  "self_check": "đã xem preview: Còi cảnh sát đồng kèm xích và đèn mắt bò thiếc (thân trụ, mũ thông khói, thấu kính lồi phát ánh vàng, quai) trên nền đá cuội. · 2542 tam giác (gồm bề mặt preview), build 81 ms",
+  "issues": []
+ },
+ {
+  "id": "DC060",
+  "name": "Máy tính CRT 2000",
+  "desc": "Máy tính vỏ be, màn hình CRT và bàn phím, chuột bi.",
+  "path": "cine3d/kinhdi/dc.js#DC060",
+  "preview": "cine3d/kinhdi/previews/DC060.jpg",
+  "source": "procedural three.js (kinhdi/dc.js + kinhdi/lib/propkit.js), chữ/ký hiệu tự sáng tác bằng canvas",
+  "license": "MIT (mã của dự án)",
+  "origin": "new",
+  "reuse_of": null,
+  "videos": [
+   "KA18"
+  ],
+  "shared": false,
+  "status": "built",
+  "self_check": "đã xem preview: Bộ máy tính 2000: màn CRT vỏ be (màn hình hiện cửa sổ \"C:\\>dir\", tệp tự đặt), bàn phím be, chuột bi có dây trên lót chuột. · 25838 tam giác (gồm bề mặt preview), build 198 ms",
+  "issues": [
+   "25,8k tam giác (gần trần ngân sách)"
+  ]
  }
 ]

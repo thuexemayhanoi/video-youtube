@@ -1,0 +1,18 @@
+{
+ "id": "DC053",
+ "name": "Viên nang hai màu trên khay inox",
+ "buildMs": 91,
+ "tris": 10074,
+ "meshes": 78,
+ "size": [
+  9.45,
+  4.88,
+  8
+ ],
+ "times": [
+  0
+ ],
+ "ok": true,
+ "renderMs": 1651,
+ "errors": []
+}

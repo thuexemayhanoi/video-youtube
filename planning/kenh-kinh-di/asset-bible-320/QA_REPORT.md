@@ -1,6 +1,6 @@
 # QA REPORT · Asset Bible 320
 
-Cập nhật: 2026-12-20 16:09 UTC. Sinh tự động bởi `tools/build_bible.py` từ `qa_results.json` (chấm bởi `tools/qa_score.py`).
+Cập nhật: 2026-12-20 16:16 UTC. Sinh tự động bởi `tools/build_bible.py` từ `qa_results.json` (chấm bởi `tools/qa_score.py`).
 
 Thang điểm: <5 FAIL (bắt buộc sửa) · 5–5,9 PASS BASIC · 6–6,9 PASS STANDARD · 7–7,9 PASS PRODUCTION · 8–10 PASS PREMIUM.
 
@@ -10,52 +10,48 @@ Bằng chứng: tài sản hình được render preview thật (`cine3d/kinhdi/
 
 | Hạng mục | Kế hoạch | Đã dựng | Đạt ≥5 | Điểm TB | Mới | Tái sử dụng | Điều chỉnh | Phân bố |
 |---|---|---|---|---|---|---|---|---|
-| NV Nhân vật 3D | 40 | 40 | 34 | 5.32 | 40 | 0 | 0 | FAIL: 6, PASS BASIC: 34 |
+| NV Nhân vật 3D | 40 | 40 | 38 | 5.52 | 40 | 0 | 0 | FAIL: 2, PASS BASIC: 37, PASS STANDARD: 1 |
 | BC Bối cảnh 3D | 45 | 45 | 44 | 6.08 | 44 | 0 | 1 | FAIL: 1, PASS BASIC: 13, PASS STANDARD: 31 |
-| TP Trang phục | 30 | 30 | 28 | 5.43 | 30 | 0 | 0 | FAIL: 2, PASS BASIC: 27, PASS STANDARD: 1 |
-| DC Đạo cụ, đồ vật | 75 | 40 | 39 | 6.19 | 40 | 0 | 0 | FAIL: 1, PASS BASIC: 9, PASS PRODUCTION: 1, PASS STANDARD: 29, —: 35 |
+| TP Trang phục | 30 | 30 | 28 | 5.45 | 30 | 0 | 0 | FAIL: 2, PASS BASIC: 27, PASS STANDARD: 1 |
+| DC Đạo cụ, đồ vật | 75 | 60 | 39 | 6.19 | 60 | 0 | 0 | FAIL: 1, PASS BASIC: 9, PASS PRODUCTION: 1, PASS STANDARD: 29, —: 35 |
 | PT Phương tiện | 15 | 15 | 15 | 5.92 | 15 | 0 | 0 | PASS BASIC: 7, PASS STANDARD: 8 |
 | HC Hoạt cảnh nhân vật | 30 | 0 | 0 | — | 0 | 0 | 0 | —: 30 |
 | FX Hiệu ứng hình ảnh | 25 | 25 | 24 | 5.97 | 21 | 0 | 4 | FAIL: 1, PASS BASIC: 9, PASS STANDARD: 15 |
 | AT Hiệu ứng âm thanh | 35 | 35 | 35 | 6.77 | 14 | 0 | 21 | PASS PRODUCTION: 9, PASS STANDARD: 26 |
 | NH Nhạc nền | 10 | 10 | 10 | 6.92 | 9 | 0 | 1 | PASS PRODUCTION: 5, PASS STANDARD: 5 |
-| DH Đồ họa, bản đồ, hồ sơ | 15 | 15 | 0 | — | 15 | 0 | 0 | —: 15 |
-| **Tổng** | **320** | **255** | **229** | | 228 | 0 | 27 | |
+| DH Đồ họa, bản đồ, hồ sơ | 15 | 15 | 15 | 6.64 | 15 | 0 | 0 | PASS BASIC: 1, PASS PRODUCTION: 6, PASS STANDARD: 8 |
+| **Tổng** | **320** | **275** | **248** | | 248 | 0 | 27 | |
 
 Video có danh sách tài sản: 30/30 · ID trùng: 0 · tài sản thiếu file: 0
 
 ## Tài sản FAIL hoặc chưa đạt
 
-- NV017 Thủy thủ thế kỷ 19 — Cần sửa (FAIL) · 4.5: Không thấy râu quai nón rõ ràng; khuôn mặt thô, có vẻ bị lỗi mesh/texture ở mặt; Không có áo dầu (oilskin) rõ ràng, chỉ thấy áo len tối màu; Mũ len nhỏ, giống mũ bóng chày/mũ cứng hơn là mũ len thủy t
-- NV022 Hành khách đeo kính râm 1971 — Cần sửa (FAIL) · 4.5: Không thấy kính râm: mặt chỉ có hai chấm mắt đen và trông như mắt trống, không có gọng kính; Không thấy rõ vest tối màu: phần thân trên bị áo khoác màu be che hết, chỉ lộ cà vạt và sơ mi trắng; Áo kho
-- NV026 Cảnh sát Anh thời chiến — Cần sửa (FAIL) · 4.5: Thiếu mũ cảnh sát (custodian helmet) và huy hiệu, nên khó nhận ra là cảnh sát Anh; Áo choàng hình chuông cứng như tấm bìa, không có nếp vải hay độ rủ; Chi tiết mặt thô, đầu nhỏ so với thân, tóc dạng k
-- NV029 Nhà phát minh Pháp 1890 — Cần sửa (FAIL) · 4.5: Đầu bị cắt khỏi khung hình, không thấy rõ mặt và bộ râu rậm theo yêu cầu; Không xác nhận được độ tuổi khoảng 50 và râu rậm; Không thấy chi tiết đặc trưng của nhà phát minh như kính, dụng cụ hay đồng h
-- NV031 Cảnh sát London 1888 — Cần sửa (FAIL) · 4.5: Không có mũ custodian cao: đầu trần ở mặt sau, phía trước chỉ có một dải trắng mỏng nên không nhận ra là cảnh sát bobby; Đồng phục giống bộ jumpsuit/quần bó hiện đại, thiếu áo choàng dài đặc trưng, kh
-- NV036 Cảnh sát Phần Lan 1960 — Cần sửa (FAIL) · 4.5: Không thấy mũ kepi rõ ràng, đầu chỉ có dải trắng/đen nhỏ nên không đúng mô tả; Trông giống mục sư hoặc luật sư (cổ áo trắng dạng băng) hơn là cảnh sát; Thiếu huy hiệu, cầu vai, thắt lưng và các chi ti
+- NV015 Kỹ thuật viên điện tử Brazil 1966 — Cần sửa (FAIL) · 4.5: Trang phục là áo choàng trắng giống áo blouse phòng thí nghiệm, không thấy suit và áo mưa như mô tả; Không rõ là kỹ thuật viên điện tử Brazil 1966, thiếu chi tiết nhận diện (cà vạt, cổ áo, mũ mưa, dụn
+- NV024 Thanh niên Mỹ 1978 — Cần sửa (FAIL) · 4.5: Không có áo parka rõ ràng: các nhân vật mặc áo len, áo cardigan hoặc áo khoác ngắn, không có mũ lông hay dáng parka dài; Quần jeans có nhưng giống nhau, chưa có chi tiết đặc trưng; Tư thế đứng cứng nh
 - BC023 Khoang thuyền trưởng — Cần sửa (FAIL) · 4.5: Không thấy giường tầng trong khung hình, chỉ có một khối tối mờ bên trái; Cảnh quá tối, chi tiết gỗ và chất liệu gần như không đọc được; Đèn treo trông như chao đèn lơ lửng, không rõ dây treo hay đèn 
-- TP028 Đồ cắm trại Phần Lan 1960 — Cần sửa (FAIL) · 4.5: Áo len không có họa tiết Bắc Âu (màu xanh xám trơn); Không thấy áo gió bên ngoài rõ ràng; Quần dạ chỉ là ống màu nâu xám đơn giản, thiếu chất liệu; Hình khối thô, vai và tay áo phồng không tự nhiên; N
-- TP029 Áo khoác tối & mũ lưỡi trai 2009 — Cần sửa (FAIL) · 4.5: Không có mũ lưỡi trai rõ ràng: đầu chỉ có tóc/mũ đen tròn, không thấy lưỡi mũ phía trước; Mặt sau đầu có mảng sáng lạ, giống lỗi mesh hoặc texture; Áo khoác đen gần như hòa vào nền tối, thiếu chi tiết
+- TP018 Đồ thường ngày Nhật 1984 — Cần sửa (FAIL) · 4.5: Không thấy khẩu trang vải rõ ràng trên mặt người mẫu; Mũ lưỡi trai không rõ, chỉ giống mũ tròn/tóc đen nhỏ, không có lưỡi trai; Áo trông giống áo cổ đứng/áo len màu xanh xám, chưa rõ là áo khoác gió (
+- TP028 Đồ cắm trại Phần Lan 1960 — Cần sửa (FAIL) · 4.5: Áo len không có họa tiết Bắc Âu rõ ràng, chỉ là màu xanh nhạt trơn; Không thấy áo gió bên ngoài, thiếu lớp trang phục theo mô tả; Quần dạ chỉ là hai khối nâu xám phẳng, không thấy chất liệu len dạ; Ng
 - DC031 Mặt nạ chì — Cần sửa (FAIL) · 4.3: Trông như hai tấm phẳng nằm trên cỏ, không nhận ra là mặt nạ chì che mắt; Không có hình dạng mặt nạ cong ôm mặt, chỉ là tấm phẳng với lỗ chữ nhật; Dây buộc là một đường cong mảnh tách rời, không gắn v
-- DC041 Hộp kẹo không thương hiệu — Chưa dựng: 
-- DC042 Nhãn cảnh báo — Chưa dựng: 
-- DC043 Cassette & máy ghi âm — Chưa dựng: 
-- DC044 Dù nhảy — Chưa dựng: 
-- DC045 Túi tiền & tờ 20 USD — Chưa dựng: 
-- DC046 Cà vạt kẹp — Chưa dựng: 
-- DC047 Vé bóng rổ 1978 — Chưa dựng: 
-- DC048 Vỏ kẹo & hộp sữa — Chưa dựng: 
-- DC049 Giày nữ đế crepe & nhẫn — Chưa dựng: 
-- DC050 Viên phấn trắng — Chưa dựng: 
-- DC051 Lọ thuốc trắng không nhãn — Chưa dựng: 
-- DC052 Niêm phong nhôm & màng co — Chưa dựng: 
-- DC053 Viên nang trên khay — Chưa dựng: 
-- DC054 Máy quay gỗ 1888 — Chưa dựng: 
-- DC055 Cuộn phim giấy — Chưa dựng: 
-- DC056 Gương phủ vải — Chưa dựng: 
-- DC057 Bộ bát đĩa cổ — Chưa dựng: 
-- DC058 Lá thư 'From Hell' — Chưa dựng: 
-- DC059 Còi & đèn bullseye — Chưa dựng: 
-- DC060 Máy tính CRT 2000 — Chưa dựng: 
+- DC041 Hộp kẹo không thương hiệu — Đã dựng, chờ QA: 
+- DC042 Nhãn cảnh báo — Đã dựng, chờ QA: 
+- DC043 Cassette & máy ghi âm — Đã dựng, chờ QA: 
+- DC044 Dù nhảy — Đã dựng, chờ QA: túi dù hơi nhỏ trong khung hình
+- DC045 Túi tiền & tờ 20 USD — Đã dựng, chờ QA: 
+- DC046 Cà vạt kẹp — Đã dựng, chờ QA: 
+- DC047 Vé bóng rổ 1978 — Đã dựng, chờ QA: 
+- DC048 Vỏ kẹo & hộp sữa — Đã dựng, chờ QA: 
+- DC049 Giày nữ đế crepe & nhẫn — Đã dựng, chờ QA: dáng giày còn khối, chưa thanh như giày thật
+- DC050 Viên phấn trắng — Đã dựng, chờ QA: viên phấn nhỏ so với khung hình
+- DC051 Lọ thuốc trắng không nhãn — Đã dựng, chờ QA: 
+- DC052 Niêm phong nhôm & màng co — Đã dựng, chờ QA: 
+- DC053 Viên nang trên khay — Đã dựng, chờ QA: 
+- DC054 Máy quay gỗ 1888 — Đã dựng, chờ QA: máy nhỏ trong khung hình vì chân cao
+- DC055 Cuộn phim giấy — Đã dựng, chờ QA: 
+- DC056 Gương phủ vải — Đã dựng, chờ QA: nếp vải còn ít, vải hơi phẳng
+- DC057 Bộ bát đĩa cổ — Đã dựng, chờ QA: 
+- DC058 Lá thư 'From Hell' — Đã dựng, chờ QA: 
+- DC059 Còi & đèn bullseye — Đã dựng, chờ QA: 
+- DC060 Máy tính CRT 2000 — Đã dựng, chờ QA: 25,8k tam giác (gần trần ngân sách)
 - DC061 Túi vật chứng ADN — Chưa dựng: 
 - DC062 Biển giới nghiêm & then cửa — Chưa dựng: 
 - DC063 Lều cắm trại sụp — Chưa dựng: 
@@ -102,58 +98,46 @@ Video có danh sách tài sản: 30/30 · ID trùng: 0 · tài sản thiếu fil
 - HC029 Ghi chép sau dây phong tỏa — Chưa dựng: 
 - HC030 Viết bằng bút lông — Chưa dựng: 
 - FX016 Chữ phấn hiện dần — Cần sửa (FAIL) · 4.5: Chữ trông như font in sạch, không phải nét phấn vẽ tay; thiếu kết cấu phấn, nét thô và độ trong không đều; Không thấy bụi phấn rơi ở bất kỳ mốc thời gian nào; Chữ hiện dần theo kiểu gõ chữ (typewriter
-- DH001 Bản đồ thế giới định vị — Đã dựng, chờ QA: 
-- DH002 Thẻ hồ sơ vụ án — Đã dựng, chờ QA: 
-- DH003 Dòng thời gian — Đã dựng, chờ QA: 
-- DH004 Thẻ trạng thái pháp lý — Đã dựng, chờ QA: cần kiểm tra lại tình trạng pháp lý khi dùng cho từng video
-- DH005 Bản đồ địa hình núi — Đã dựng, chờ QA: địa hình là cách điệu, không phải dữ liệu độ cao thật
-- DH006 Sơ đồ mặt bằng nhà — Đã dựng, chờ QA: 
-- DH007 Bảng mật mã 3D — Đã dựng, chờ QA: 
-- DH008 Bản đồ lộ trình nhiều điểm — Đã dựng, chờ QA: 
-- DH009 Khung sự thật vs truyền thuyết — Đã dựng, chờ QA: 
-- DH010 Bản đồ điểm sự kiện — Đã dựng, chờ QA: chưa gắn với thành phố cụ thể (mẫu chung)
-- DH011 Trang báo tít động — Đã dựng, chờ QA: chữ thân bài là đoạn mẫu lặp lại
-- DH012 Cây phả hệ ADN — Đã dựng, chờ QA: 
-- DH013 Sơ đồ đường bay & vùng nhảy dù — Đã dựng, chờ QA: 
-- DH014 Hải đồ & sơ đồ tàu — Đã dựng, chờ QA: 
-- DH015 Infographic niêm phong an toàn — Đã dựng, chờ QA: 
 
 ## Cần nâng cấp (PASS BASIC, 5–5,9)
 
-- NV001 Nhà nghiên cứu dẫn chuyện (5.4): Kính chỉ là hai vòng mờ nhạt trên khuôn mặt, khó nhận ra; Khuôn mặt rất đơn giản, thiếu chi tiết và biểu cảm; Dáng đứng cứng kiểu T-pose, tay buông thẳng, không tự nhiên; Áo len thiếu họa tiết đan và 
-- NV002 Người leo núi nam Liên Xô 1959 (5.4): Hình khối rất thô, mặt không có chi tiết; Áo len thiếu họa tiết dệt và độ dày, trông giống áo khoác quân phục; Ba lô là một tấm phẳng, thiếu quai, nắp và khóa; Tay quá dài và cứng, tư thế đứng thẳng n
-- NV003 Người leo núi nữ Liên Xô 1959 (5.6): Hình khối rất thô, đầu và mặt trống như ma-nơ-canh, không có chi tiết khuôn mặt; Bím tóc tết nhỏ, khó nhận ra rõ từ phía sau, trông như một cục tròn; Cổ và thân trên tỷ lệ chưa tự nhiên, tay áo cứng v
-- NV004 Nhân viên tìm kiếm Liên Xô (5.2): Mũ lông có vành tai không rõ, trông giống tóc bob hoặc mũ hộp thô; Gương mặt quá đơn giản, không thể hiện được tuổi trung niên; Cây gậy dò tuyết quá mảnh, không có đầu kim loại và nhìn như cây gậy đi 
-- NV005 Cảnh sát Nam Úc 1948 (5.3): Hình khối rất thô, giống manequin low-poly; Không thấy mũ cảnh sát; đầu có vành trắng lạ trên trán; Khuôn mặt mờ, thiếu chi tiết, biểu cảm kỳ quặc; Tay và vai phồng bất tự nhiên, chân thẳng cứng, dáng
-- NV006 Nhân chứng bãi biển Úc 1948 (5.6): Hình khối thô, tay chân như ống, khớp vai và khuỷu cứng; Khuôn mặt thiếu chi tiết, biểu cảm trống rỗng; Quần ngắn của nam có hông và đùi phồng không tự nhiên, cẳng chân quá mảnh; Ánh sáng viền trắng b
-- NV007 Du khách nữ bí ẩn 1970 (5.8): Khung phải là góc nghiêng/profile, lộ một phần mặt (xám trơn), chưa hoàn toàn chỉ thấy bóng lưng; Vali bị che/lệch ở khung trái, nằm sau chân, trông không giống đang kéo; không có tay kéo hay bánh xe;
-- NV008 Điều tra viên Na Uy 1970 (5.4): Áo khoác có cổ cồn trắng và dáng dài giống áo giáo sĩ/thế kỷ 19, không giống điều tra viên năm 1970; Mũ trông như mũ bowler/mũ cứng chứ không rõ là mũ len; Hình khối thô, vai phồng và tay áo kỳ lạ, mặ
-- NV009 Nông dân Bavaria 1920s (5.3): Không thấy râu rậm như yêu cầu, mặt nhẵn và không rõ nét; Nhân vật không có vẻ lớn tuổi, thiếu nếp nhăn và tóc bạc ở chính diện; Mũ nỉ bị cắt mất ở mép khung hình trên, đầu sát mép; Chân bị cắt ở mép 
-- NV010 Người hầu gái Bavaria 1920s (5.6): Hình khối rất thô, low-poly, mặt gần như không có chi tiết; Tạp dề trắng sáng chói, bị cháy sáng và thiếu chất liệu vải; Vòng sáng mỏng ở thắt lưng trông như lỗi render/vật nổi; Tóc búi chỉ thấy rõ ở 
-- NV011 Thám tử Mỹ 1960s–70s (5.3): Cà vạt không rõ, trông giống nơ/cravat trắng dài thay vì cà vạt mảnh; Khuôn mặt trống, thiếu chi tiết, trông như hình nộm; Tóc không rõ là chải gọn, mặt trước gần như hói; Dáng đứng cứng, thẳng, chưa 
-- NV012 Phóng viên tòa soạn Mỹ (5.6): Không thấy rõ kẹp bút chì sau tai ở cả hai góc nhìn; Tay áo xắn chỉ thể hiện mờ nhạt, khuỷu tay không rõ nếp xắn; Khuôn mặt gần như trống, thiếu chi tiết và biểu cảm; Tư thế cứng như tượng (A-pose), t
-- NV013 Nhạc công jazz New Orleans 1919 (5.3): Trumpet chỉ thấy phần loa nhỏ, thân kèn và van không rõ, nhận diện nhạc cụ yếu; Bộ gilet sọc có vẻ giống áo liền thân, thiếu chi tiết túi, cổ áo; Nơ cổ nhỏ, khó thấy, trông như cổ áo trắng; Tư thế đứn
-- NV014 Cư dân nữ New Orleans 1919 (5.2): Không có cửa sổ hay bối cảnh trong cảnh, không đúng mô tả 'đứng bên cửa sổ'; Hình khối rất thô, khuôn mặt gần như không có chi tiết, tay chân đơn giản; Vòng đai ở eo trôi nổi tách khỏi cơ thể, trông n
-- NV015 Kỹ thuật viên điện tử Brazil 1966 (5.2): Áo mưa trắng dạng khối thô, trông giống áo blouse/áo khoác phòng thí nghiệm hơn là áo mưa; Không thấy rõ bộ suit bên trong, chỉ thấy quần sáng màu; Chi tiết mặt và tóc rất sơ sài, đầu nhỏ so với thân;
-- NV016 Cảnh sát Brazil 1966 (5.3): Hình khối rất thô, low-poly, mặt gần như không có chi tiết; Mũ kepi bị cắt mất ở mép khung hình, đầu sát mép trên; Tỷ lệ cơ thể hơi lạ: thân phình, chân ngắn, tay cứng; Tư thế đứng thẳng đơ như T-pose
-- NV018 Thuyền trưởng tàu buồm 1872 (5.6): Nhân vật bị cắt mất đỉnh đầu và chân ở mép khung hình; Tư thế đứng thẳng cứng như chữ T, thiếu tự nhiên; Mặt quá nhỏ và mờ, râu tỉa gọn khó nhìn rõ, tuổi khoảng 40 không rõ; Thiếu đặc trưng thuyền trư
-- NV019 Người gác hải đăng Scotland 1900 (5.4): Hình khối rất thô, áo mưa dầu như khối nhựa trơn thiếu nếp gấp và chất liệu dầu bóng; Áo len trắng quá phẳng, không có họa tiết đan hay cổ cao đặc trưng; Quần của nhân vật trái có lỗi mesh: viền răng 
-- NV020 Cảnh sát Nhật 1980s–2000 (5.2): Không có mũ cảnh sát rõ ràng; đầu chỉ có dải trắng mờ, khó nhận ra là mũ kepi; Găng tay trắng giống tay trần/tay trắng nhợt, không thể hiện rõ là găng; Hình khối thô, đầu nhỏ, cổ dài, vai phồng không 
-- NV021 Người mua sắm Nhật 1984 (5.6): Hình khối thô, mặt gần như không có chi tiết; Mảng trắng cháy sáng ở cổ áo/ngực trông như lỗi ánh sáng; Tóc uốn chỉ thấy rõ ở góc nhìn sau, phía trước còn mờ nhạt; Giỏ nhỏ, đơn giản, ít chi tiết đồ đi
-- NV023 Tiếp viên hàng không 1971 (5.6): Hình khối rất thô, mặt gần như không có chi tiết; Thiếu phụ kiện đặc trưng của tiếp viên (khăn quàng, mũ, găng, huy hiệu, cà vạt); Tư thế cứng như T-pose đứng thẳng, tay thõng đơ; Ánh sáng phẳng, thiế
-- NV024 Thanh niên Mỹ 1978 (5.4): vượt ngân sách tam giác 80460 > 60000; Áo khoác chỉ giống áo len/áo khoác dài, chưa rõ là parka (thiếu mũ lông, túi, khóa kéo ở hầu hết biến thể); Một số biến thể có mũ trùm nhưng chỉ thấy rõ ở góc nh
-- NV025 Cậu bé Anh 1943 (5.6): Tỷ lệ cơ thể giống người lớn, chân dài và thân hình quá cao so với cậu bé 12–14 tuổi; Mũ lưỡi trai nhỏ, trông như mũ bê-rê hoặc mũ thủy thủ, chưa rõ lưỡi trai; Áo len không có chi tiết đan, trông giốn
-- NV027 Dược sĩ Mỹ 1982 (5.6): Khuôn mặt rất nhỏ và thô, kính gọng to khó nhìn rõ ở khung hình này; Không thể hiện rõ độ tuổi khoảng 50, thiếu nếp nhăn hay tóc bạc rõ rệt; Blouse trắng quá sáng, cháy sáng và thiếu chi tiết như nếp 
-- NV028 Điều tra viên Mỹ 1970s–2020s (5.2): Áo có cổ xếp/cravat trắng giống trang phục luật sư hoặc thẩm phán Anh hơn là blazer của điều tra viên Mỹ; Thẻ ngành quá nhỏ, không rõ, trông như một mảnh trắng nhỏ; Khuôn mặt thiếu chi tiết và không t
-- NV030 Thị dân nam thế kỷ 19 (5.4): Mũ chóp bị cắt khỏi khung hình ở phía trên, chỉ thấy phần vành/đáy mũ nên khó nhận ra là mũ chóp; Hình khối thô, mặt gần như không có chi tiết; Tay và bàn tay quá nhỏ, mảnh, tỷ lệ với thân áo khoác ch
-- NV032 Thị dân nữ thế kỷ 19 (5.4): Mũ bonnet nhỏ, mỏng, gần như không nhận ra; từ phía sau chỉ thấy tóc búi, không có bonnet; Khăn len là khối phẳng màu be, thiếu nếp gấp và chất liệu vải; Mặt và tay quá đơn giản, đầu nhỏ so với thân, 
-- NV033 Cư dân thị trấn Mỹ 1880s–1910s (5.8): Hình khối thô, mặt gần như không có chi tiết, tay chân cứng đơ kiểu T-pose; Ánh sáng phẳng, thiếu ánh sáng điện ảnh và không khí bí ẩn; Nữ có phần thân trên phồng bất thường, vai và ngực thiếu tự nhiê
-- NV034 Điều tra viên Mỹ thập niên 1940 (5.4): Mũ trông phẳng, giống mũ cảnh sát/mũ lưỡi trai hơn là fedora với vành và nếp lõm đặc trưng; Hình khối rất thô, low-poly, mặt gần như không có biểu cảm nên khó thấy vẻ nghiêm nghị; Ánh sáng phẳng, thiế
-- NV035 Thiếu niên cắm trại Phần Lan 1960 (5.6): Hình khối rất thô, kiểu búp bê low-poly, mặt gần như không có chi tiết; Áo len của nam là một khối phẳng xanh xám, thiếu kết cấu len và nếp vải; tay áo cứng, có vết cắt/xuyên mesh ở gấu áo; Tư thế cứn
-- NV037 Người đàn ông lớn tuổi Sligo 2009 (5.2): Không có mũ lưỡi trai: đầu chỉ thấy tóc xám/mũ đen nhỏ, không rõ vành mũ; Túi nilon trông như quả trứng/bình trắng cứng, không có độ nhăn hay trong suốt của túi nilon; Tỷ lệ cơ thể cứng, chân dưới mờ 
-- NV038 Gia đình Mỹ chuyển nhà (5.8): Hình ảnh quá tối, độ tương phản thấp nên khó thấy chi tiết trang phục; Chi tiết trang phục theo năm 1975 hoặc 2014 chưa rõ, thiếu dấu hiệu đặc trưng của thời kỳ; Hình khối thô, tay chân cứng và dáng đ
-- NV039 Nhà khoa học phả hệ ADN 2022 (5.8): Găng tay xanh nhỏ, khó thấy, chỉ lộ ở bàn tay; Khuôn mặt thô, mắt phát sáng/lạ, thiếu chi tiết; Áo lab có xẻ giữa và đường cắt lạ, giống áo khoác dài hơn là áo lab; cổ nơ không hợp; Chân và giày tối, 
-- NV040 Cảnh sát Ý 1970s–80s (5.6): Hình khối người còn thô, đầu nhỏ và khuôn mặt thiếu chi tiết, không thể hiện rõ tuổi khoảng 40; Mũ kepi nhỏ và bị cắt ở mép khung hình phía trên; Dây đeo chéo trắng và cà vạt/nơ trắng phẳng, thiếu chấ
+- NV001 Nhà nghiên cứu dẫn chuyện (5.6): Hình khối thô, mặt phẳng và đơn giản, thiếu chi tiết da và tóc; Áo len ít chất liệu len đan, vai có khối phồng lạ; Tư thế đứng cứng như T-pose thả tay, thiếu sức sống; Bối cảnh trống, không có bàn hồ 
+- NV002 Người leo núi nam Liên Xô 1959 (5.2): Không thấy ba lô vải rõ ràng; chỉ có hai dây đeo mỏng nên khó nhận ra là ba lô; Áo len thiếu họa tiết đan, cổ lọ và chất liệu len dày, bề mặt phẳng như nhựa; Khuôn mặt quá đơn giản, mũi và mắt thô, bi
+- NV003 Người leo núi nữ Liên Xô 1959 (5.3): Không thấy tóc tết do mũ che hết và không có góc nhìn từ sau; Khuôn mặt thiếu nữ tính, trông trung tính và giống ma-nơ-canh; Áo khoác khối thô, ít chi tiết như khóa kéo, cổ áo, nếp vải; Vai và tay áo 
+- NV004 Nhân viên tìm kiếm Liên Xô (5.6): Hình khối rất thô, mặt và tay đơn giản như hoạt hình; Mũ lông có vành tai trông như khối hộp phẳng, thiếu chất liệu lông; Gậy dò tuyết quá mảnh, khó nhìn rõ, tay cầm gậy không rõ ràng; Áo bông chỉ có 
+- NV005 Cảnh sát Nam Úc 1948 (5.6): Dáng người gầy, thon, chưa chắc nịch như mô tả; Chi tiết quân phục thô: ít túi, thắt lưng, phù hiệu; mũ kepi chưa rõ kiểu cảnh sát Úc; Khuôn mặt hoạt hình, thiếu chất liệu và chi tiết da, chưa thấy rõ
+- NV006 Nhân chứng bãi biển Úc 1948 (5.8): Không có bối cảnh bãi biển (không cát, nước, đường chân trời), chỉ là nền tối trống; Nhân vật cứng, tư thế đứng thẳng như tượng, thiếu chuyển động dạo biển; Hình khối thô, vai và tay của cận cảnh nam 
+- NV007 Du khách nữ bí ẩn 1970 (5.6): Khung phải là cận cảnh nghiêng (profile) làm lộ một phần mặt, mâu thuẫn yêu cầu chỉ thấy bóng lưng; Mô hình cận cảnh rất thô, tóc giả là khối đa giác thô với mảng xám trắng lạ; Vali nhỏ, bị che khuất 
+- NV008 Điều tra viên Na Uy 1970 (5.8): Khuôn mặt quá nhẵn, trông như búp bê, không thể hiện được là nam trung niên (thiếu nếp nhăn, râu, bóng đổ); Mũ len trông như mũ cứng, thiếu kết cấu len đan và nếp gấp viền; Cuốn sổ tay nhỏ và mờ, khó 
+- NV009 Nông dân Bavaria 1920s (5.6): Hình khối rất thô, low-poly, khuôn mặt và râu đơn giản như hoạt hình; Đèn dầu quá nhỏ, nhìn như quả cầu phát sáng, không rõ là đèn dầu; Áo vải thô thiếu chất liệu và nếp vải, nhìn phẳng; Cảnh toàn thâ
+- NV010 Người hầu gái Bavaria 1920s (5.6): Hình khối rất thô, low-poly, mặt đơn giản thiếu biểu cảm; Cận cảnh bên phải: vai/ngực quá to, tỷ lệ cổ và thân không tự nhiên; Không thấy rõ búi tóc, tóc giống mũ trùm gần sát đầu; Túi hành lý rất nhỏ
+- NV011 Thám tử Mỹ 1960s–70s (5.6): Mô hình rất low-poly, khuôn mặt đơn giản, biểu cảm đờ; Tư thế đứng thẳng cứng, chưa thể hiện dáng mệt mỏi; Cà vạt không rõ là mảnh, cổ áo sơ mi và cà vạt gộp thành mảng trắng lớn; Áo khoác có họa tiết
+- NV012 Phóng viên tòa soạn Mỹ (5.4): Không thấy cây bút chì kẹp sau tai; Tay áo sơ mi xắn lên không rõ, ở cận cảnh vai áo phồng và thô; Khuôn mặt cứng, ít chi tiết, biểu cảm lạnh; Tư thế đứng thẳng đơ, thiếu tự nhiên; Cận cảnh bị cắt nga
+- NV013 Nhạc công jazz New Orleans 1919 (5.4): Kèn trumpet gần như không thấy rõ, chỉ có một chi tiết vàng nhỏ ở tay trái nên khó nhận ra nhạc cụ; Nơ quá nhỏ và cách điệu, trông như hình hộp trắng đen, không rõ là thắt nơ; Mặt thô và đơn giản, biể
+- NV014 Cư dân nữ New Orleans 1919 (5.2): Thiếu cửa sổ nên không đúng mô tả 'đứng bên cửa sổ'; Khuôn mặt đơn giản, trông nam tính, khó nhận ra là phụ nữ trung niên; Tóc là một khối tối thô, thiếu kiểu tóc búi thập niên 1910; Cận cảnh bị cháy 
+- NV016 Cảnh sát Brazil 1966 (5.6): Hình khối thô, low-poly, khuôn mặt hoạt hình thiếu chiều sâu; Vai và cánh tay phình bất thường, tỷ lệ phần thân trên hơi cứng; Kepi trông như hộp tròn, thiếu chi tiết quai và huy hiệu rõ ràng; Chất li
+- NV017 Thủy thủ thế kỷ 19 (5.4): Hình khối rất thô, low-poly; tay và chân cứng như ống; Không thấy rõ áo dầu (oilskin) ngoài áo len; chỉ là áo xanh đen trơn, thiếu chất liệu và nếp vải; Râu quai nón dạng khối nâu đơn giản, mặt thiếu 
+- NV018 Thuyền trưởng tàu buồm 1872 (5.6): Hình khối thô, low-poly, mặt và tay đơn giản; Áo khoác hai hàng khuy khó thấy ở cận cảnh, màu xanh đậm gần như lẫn với nền tối; Ánh sáng phẳng, thiếu ánh sáng viền và không khí bí ẩn điện ảnh; Nền trố
+- NV019 Người gác hải đăng Scotland 1900 (5.6): Áo mưa dầu màu vàng nâu dạng khối trơn, thiếu nếp gấp, độ bóng và chi tiết như khuy, cổ áo, dây; Áo len chỉ là khối trắng kem, không có kết cấu đan hoặc họa tiết; Ba biến thể chưa khác nhau rõ về độ t
+- NV020 Cảnh sát Nhật 1980s–2000 (5.8): Găng trắng chỉ là hai khối nhỏ, khó nhận ra ở cảnh toàn thân; Vai và cánh tay phồng, cứng, tỷ lệ hơi gượng, cổ dài; Khuôn mặt dạng hoạt hình, thiếu chi tiết tuổi 35 (nếp nhăn, tóc mai); Phù hiệu mũ nh
+- NV021 Người mua sắm Nhật 1984 (5.3): Tóc uốn kiểu lọn cuộn như tóc giả thế kỷ 18, không giống kiểu uốn perm của phụ nữ Nhật năm 1984; Khuôn mặt thô, đơn giản, thiếu nét châu Á và không thể hiện rõ độ tuổi 40; Nhân vật quá nhỏ trong khung
+- NV022 Hành khách đeo kính râm 1971 (5.6): Áo mưa màu be, hình khối thô, thiếu nếp vải và chất liệu; Vest tối màu bên trong gần như không thấy, chỉ thấy cà vạt và quần đen; Khuôn mặt low-poly đơn giản, thiếu chi tiết da và tóc; Tư thế đứng cứn
+- NV023 Tiếp viên hàng không 1971 (5.6): Hình khối thô, mặt cứng và gần như không có biểu cảm; Tóc búi không rõ, chỉ thấy tóc nâu ngắn dưới chiếc mũ nhỏ; Vai áo phồng bất thường, đường may cứng; Thiếu phụ kiện đặc trưng như khăn quàng, huy h
+- NV025 Cậu bé Anh 1943 (5.6): Hình khối thô, low-poly, mặt đơn giản và ít biểu cảm; Áo len không có chi tiết đan len hay chất liệu, trông như áo khoác trơn; Vai và tay có khớp nối thô, xuyên khối trông kỳ lạ; Mũ lưỡi trai không có
+- NV026 Cảnh sát Anh thời chiến (5.6): Không thấy áo choàng (cape/greatcoat) như mô tả, chỉ là áo tunic đen; Mũ custodian helmet có huy hiệu phát sáng trắng quá chói, trông như logo hiện đại; Hình khối thô, mặt đơn giản, ít chi tiết vải và
+- NV027 Dược sĩ Mỹ 1982 (5.8): Hình khối thô, low-poly; mặt ít chi tiết, biểu cảm đơ; Kính tròn nhỏ, chưa thật sự 'gọng to' như mô tả; Chưa thể hiện rõ tuổi khoảng 50 (thiếu nếp nhăn, tóc bạc/búi); Blouse sáng cháy, mất chi tiết nế
+- NV028 Điều tra viên Mỹ 1970s–2020s (5.4): Trang phục trông giống áo choàng luật sư/mục sư với cổ áo rủ trắng, không phải blazer điều tra viên; Không thấy rõ thẻ ngành đeo trên người; Hình khối thô, mặt đơn giản, tay chân cứng đơ; Cận cảnh bị 
+- NV029 Nhà phát minh Pháp 1890 (5.6): Hình khối low-poly thô, mặt đơn giản, ít chi tiết da và tóc; Râu chỉ là khối đen phẳng, chưa rậm và thiếu kết cấu sợi; Ở cảnh toàn thân, nhân vật nhỏ, tay mảnh và hơi cứng, tư thế đứng thẳng đơn điệu;
+- NV030 Thị dân nam thế kỷ 19 (5.8): Hình khối còn thô, mặt đơn giản như búp bê, thiếu chi tiết da và tóc; Tay và bàn tay quá nhỏ, mảnh, tỷ lệ hơi lệch so với thân áo; Chất liệu vải phẳng, ít nếp gấp, thiếu độ sâu; Ánh sáng phẳng, chưa c
+- NV032 Thị dân nữ thế kỷ 19 (5.4): Bonnet trông như dải băng/tai nghe mỏng, chưa rõ hình mũ bonnet; Khăn len giống áo choàng/yếm màu be cứng, thiếu nếp vải và độ rủ; Khuôn mặt và cơ thể quá thô, thân trên to và cứng, đầu nhỏ so với vai
+- NV033 Cư dân thị trấn Mỹ 1880s–1910s (5.6): Hình khối thô, low-poly, mặt và tay thiếu chi tiết; Tay áo trắng phẳng nhìn giống ống, không tự nhiên; Cả hai nhân vật đứng thẳng cứng như tượng, tư thế đơn điệu; Nhân vật nam và nữ ở xa nhỏ, nền trốn
+- NV034 Điều tra viên Mỹ thập niên 1940 (5.6): Mũ fedora không giống fedora: vành phẳng và rộng, có núm lạ trên đỉnh, giống mũ Cordobés hơn; Mũ lơ lửng, đáy mũ hở và tách khỏi trán trong cận cảnh; Sổ tay quá nhỏ và mơ hồ, trông như tờ giấy; Hình k
+- NV035 Thiếu niên cắm trại Phần Lan 1960 (5.2): Cả hai nhân vật trông giống người trưởng thành hoặc manikin, chưa rõ độ tuổi 15–18; Nhân vật nữ không rõ nét (không có tóc dài hay nét nữ tính), giới tính khó phân biệt; Cận cảnh nhân vật nam bị xuyên
+- NV036 Cảnh sát Phần Lan 1960 (5.8): Khuôn mặt trông trẻ, chưa rõ nét trung niên; Hình khối thô, low-poly, chất liệu vải thiếu chi tiết; Mũ kepi hơi giống mũ lưỡi trai/mũ quân đội, thiếu lưỡi trai rõ nét và huy hiệu chi tiết; Cổ áo và cà
+- NV037 Người đàn ông lớn tuổi Sligo 2009 (5.6): Túi nilon nhỏ như quả cầu trắng, khó nhận ra là túi xách; Mũ lưỡi trai thô: chỉ là mũ tròn đen, lưỡi mũ mỏng nhô ra sau gáy ở cận cảnh; Cận cảnh bên hông là mặt nghiêng, không phải bóng lưng như yêu c
+- NV038 Gia đình Mỹ chuyển nhà (5.6): Cận cảnh bên phải lộ khuôn mặt với mắt và miệng, trái với yêu cầu không lộ mặt; Hình khối thô, các góc cạnh low-poly lộ rõ ở bờ vai và cổ áo; Ảnh quá tối và thiếu tương phản, khó đọc trang phục nên kh
+- NV039 Nhà khoa học phả hệ ADN 2022 (5.6): Tóc ngắn như tóc nam, không thấy tóc buộc như mô tả; Khuôn mặt thô, trông khá nam tính, khó nhận ra là nữ khoảng 35 tuổi; Găng tay xanh quá nhỏ, chỉ thấy rõ ở cảnh toàn thân; Áo lab trắng quá phẳng, t
+- NV040 Cảnh sát Ý 1970s–80s (5.8): Hình khối còn thô, mặt low-poly và biểu cảm cứng; Thân người và vai ở cận cảnh bị cắt, thiếu chi tiết vải, nút và huy hiệu; Sọc đỏ ở quần mảnh, khó thấy ở khung toàn thân; Nhân vật nhỏ trong khung toà
 - BC007 Rừng núi Mỹ đêm mưa/tuyết (5.6): Cảnh quá tối, chi tiết cây thông và địa hình gần như chìm trong bóng đen; Cây thông low-poly thô, thiếu tán lá và cành đặc trưng của rừng thông Tây Bắc Mỹ; Con đường đất chưa ngoằn ngoèo rõ ràng, tươn
 - BC012 Phòng gửi hành lý ga tàu (5.8): Các vali trông giống hộp khối vuông, thiếu tay cầm, khóa, đai da nên khó nhận ra là vali; Thẻ số chỉ là mảnh giấy trắng nhỏ, không đọc được số; Nửa dưới khung hình (mặt trước quầy và sàn) quá tối, trố
 - BC014 Gác mái gỗ (5.8): Ảnh quá tối, chi tiết gỗ và chất liệu khó nhìn; Xà gỗ trông phẳng, thiếu vân gỗ thô; Rơm chỉ là các cụm cỏ nhỏ rời rạc, không giống đống rơm khô; Tia sáng lọt khe ván yếu, chỉ có vài vệt mảnh, không r
@@ -167,33 +151,33 @@ Video có danh sách tài sản: 30/30 · ID trùng: 0 · tài sản thiếu fil
 - BC035 Hiệu thuốc Mỹ 1982 (5.8): Ánh sáng sáng và phẳng, thiếu không khí tối bí ẩn kiểu điện ảnh; Lọ thuốc là các khối hộp màu thô, không giống lọ thuốc thật và màu quá sặc sỡ; Quầy dược phía sau trống, mờ nhạt, không có chi tiết như
 - BC036 Ga & toa tàu đêm 1890 (5.8): Mái vòm sắt gần như không nhìn thấy do quá tối, chỉ còn các đường cong mờ; Toa hạng nhất nhỏ, ở xa, không thấy rõ ốp gỗ và rèm nhung; Đầu máy hơi nước thô, khó đọc hình khối; Ảnh quá tối, vùng bên phả
 - BC037 Xưởng chế tạo máy quay 1888 (5.6): Cửa sổ lớn chỉ hiển thị màu trắng cháy sáng, không thấy khu vườn bên ngoài; Thiếu bánh răng rõ ràng trên bàn, các vật nhỏ trên bàn khó nhận diện; Ống kính chỉ là một chi tiết đồng nhỏ, máy quay là khố
-- TP001 Áo trượt tuyết Liên Xô 1959 (5.2): Mũ trùm chỉ thấy mờ ở mặt sau, mặt trước gần như không có mũ; Không thấy găng len, bàn tay để trơ; Khối áo thô, ít nếp vải và không có chất liệu vải bạt rõ; Người mẫu cứng, đầu trơ trụi, vai phồng khô
-- TP002 Đồ len mỏng đi tất (5.4): Áo len gần như không có chi tiết len (không có đường gân, cổ áo, bo tay), trông như khối nhựa xám; Tất len không rõ: bàn chân hiện màu da ở mặt trước, tất không đủ nhận ra; Quần và áo cùng tông xám, t
-- TP003 Suit Úc 1948 không nhãn (5.6): Hình khối còn thô, người mẫu giống manequin đơn giản, tay chân cứng; Chất liệu len đan chỉ là noise, không thấy rõ họa tiết đan; Cà vạt đỏ nhỏ, cổ áo sơ mi mờ, ít chi tiết cổ áo/ve áo; Ánh sáng phẳng 
-- TP004 Quân phục cảnh sát Úc 1940s (5.6): Khuy đồng quá nhỏ, khó thấy trong ánh sáng tối; Mũ có vành nhưng vành ngắn, giống mũ lưỡi trai thủy thủ hơn mũ cảnh sát Úc; Chất liệu vải phẳng, thiếu nếp gấp và chi tiết như túi, ve áo, thắt lưng; Tỷ
-- TP005 Áo khoác nữ châu Âu 1970 (5.6): Không thấy khăn trùm đầu rõ ràng; chỉ có tóc giả sẫm trông như mũ bó; Mặt người mẫu có dải trắng như kính/băng che mắt, gây khó hiểu; Tay và bàn tay người mẫu quá đơn giản, tỷ lệ tay hơi dài; Dáng áo 
-- TP006 Đồ nông dân Bavaria 1920s (5.4): Hình khối rất thô, mannequin trơn, tay và đầu thiếu chi tiết; Không thấy rõ áo vải thô tay dài; tay trông như để trần nên thiếu lớp áo sơ mi; Chất liệu len, dạ và da thiếu texture, các màu nâu xám gần
-- TP007 Váy hầu gái Đức 1920s (5.6): Hình khối rất thô, low-poly, thiếu chi tiết vải len (nếp gấp, họa tiết); Khăn choàng chỉ là một khối nâu phẳng, không có độ rủ tự nhiên; Mặt người mẫu trống, tay và đầu nhỏ, tỷ lệ hơi cứng; Tạp dề trắ
-- TP008 Vest & fedora Mỹ 1940s (5.6): Vest hai hàng khuy màu xám bị trench che gần hết, chỉ thấy một phần nhỏ với vài khuy; Hình khối thô, low-poly, vai phồng và tay áo cứng như ống; Mũ fedora nhỏ, vành phẳng, thiếu nếp lõm trên đỉnh nên 
-- TP009 Đồ thám tử Mỹ 1960s–70s (5.6): Cổ áo sơ mi nhọn không rõ, cà vạt trông như nơ/cravat trắng thay vì cà vạt mảnh; Chất liệu tweed chỉ là noise đồng màu, thiếu họa tiết herringbone/houndstooth; Ve áo khoác và khuy gần như không có, dá
-- TP010 Đồ nhạc công jazz 1919 (5.6): Nơ đen không rõ, trông như cà vạt nhỏ trắng kèm hai dải đỏ giống vệt máu; Không thấy rõ quần dây đeo (suspenders), quần đen phẳng; Gilet sọc phẳng, thiếu chi tiết túi, cổ áo, đường may; Người mẫu cứng
-- TP011 Váy phụ nữ Mỹ 1910s (5.4): Khối thô, thiếu chi tiết ren trên áo blouse, chỉ là bề mặt trắng phẳng; Tạp dề phẳng, thiếu nếp gấp, dây buộc và chất liệu vải; Cổ cao không rõ nét, thiếu cổ áo ren và tay áo phồng đặc trưng thập niên
-- TP012 Suit & áo mưa Brazil 1966 (5.2): Áo mưa trông như áo khoác trắng đục, chưa thấy độ trong mờ của nhựa nên không thấy rõ suit xám bên trong; Suit xám gần như không phân biệt được, chỉ thấy cà vạt đen; Hình khối thô, vai phồng và tay áo
-- TP013 Đồng phục cảnh sát Brazil 1960s (5.6): Hình khối thô, người mẫu dạng mannequin thiếu chi tiết; Mũ kepi nhỏ và đơn giản, không có visor hay huy hiệu rõ ràng; Tay áo ngắn không rõ ràng, cánh tay trần có màu quá nhợt như nhựa; Thắt lưng da mả
-- TP014 Đồ thủy thủ thế kỷ 19 (5.2): Phần hông/quần bị hở, áo len cắt ngang tạo khe hở và lộ mesh giữa áo và quần; Quần bó, thiếu độ dày, không giống vải bạt (không có nếp gấp hay kết cấu); Ủng quá nhỏ, gần như không nhìn thấy, không rõ 
-- TP015 Áo thuyền trưởng 1870s (5.8): Ảnh quá tối, áo xanh đậm gần như lẫn vào nền, khó thấy chi tiết; Khuy đồng rất nhỏ, không nổi bật, khó nhận ra hai hàng khuy; Huy hiệu trên mũ nhỏ, mũ trông phẳng, thiếu lưỡi trai rõ ràng; Tư thế cứng
-- TP016 Áo mưa dầu gác hải đăng (5.6): Hình khối rất thô, áo như hình nón/chuông, thiếu nếp gấp và độ bóng đặc trưng của oilskin; Màu vàng nhạt/be, chưa đủ vàng sẫm như yêu cầu; Mũ sou'wester thiếu vành đuôi dài che gáy, trông giống mũ rộn
-- TP017 Đồng phục cảnh sát Nhật (5.6): Găng tay trắng không rõ: bàn tay trông như da trần, chưa đúng mô tả; Mũ nhỏ, vành không rõ, huy hiệu mũ mờ; Hình khối thô, vai và tay áo phồng không tự nhiên; Chất liệu vải phẳng, ít nếp gấp, chi tiết
-- TP018 Đồ thường ngày Nhật 1984 (5.2): Mũ lưỡi trai không rõ: trông như mũ đen tròn hoặc tóc, không có vành mũ; Quần không đủ ống rộng, ôm và hơi bó, kèm ủng cao không đúng mô tả; Khẩu trang nhỏ, màu trắng và khó nhận ra ở góc nhìn xa; Áo 
-- TP019 Vest đen & áo mưa 1971 (5.4): Áo vest đen gần như không thấy, chỉ lộ quần đen; thân trên bị áo mưa be che hết; Kính râm trông như mắt kính tròn nhỏ, không rõ là kính râm; Cà vạt đen và sơ mi trắng rất nhỏ, thiếu chi tiết; Hình khố
-- TP020 Đồng phục tiếp viên 1971 (5.4): Mũ nhỏ gần như không nhìn thấy, chỉ giống búi tóc nên thiếu phụ kiện đặc trưng của đồng phục tiếp viên; Thắt lưng rất mảnh, mờ, khó nhận ra; Người mẫu thô, tư thế cứng, mặt trống không đặc điểm; Thiếu
-- TP021 Parka & jeans Mỹ 1978 (5.2): Không thấy viền lông trên mũ parka, mũ chỉ là khối trơn ở phía sau; Quần jeans ống thẳng, không có dáng ống loe đặc trưng 1978; Giày thể thao nhỏ, trắng, thiếu chi tiết; Mặt người mẫu trống, tay chân 
-- TP022 Đồ trẻ em Anh 1940s (5.6): Áo len cổ V không rõ, trông giống áo khoác có ve áo và cổ áo sơ mi; Chất liệu len thiếu họa tiết đan, bề mặt phẳng; Mũ vải nhỏ, hình khối thô; Người mẫu cứng, tư thế thẳng đơ, tay và chân đơn giản; Án
-- TP023 Đồng phục cảnh sát Anh 1940s (5.6): Mũ custodian thiếu hình dạng vòm cao đặc trưng, trông giống mũ tròn phẳng; Áo choàng mưa quá cứng, dạng chuông thô, thiếu nếp vải và cổ/cape layer; Mặt và tay là hình khối trơn, ít chi tiết; Ánh sáng 
-- TP024 Blouse dược sĩ 1980s (5.4): Thẻ tên trống gần như không nhìn thấy; Sơ mi họa tiết chỉ lộ nhỏ ở cổ, khó nhận ra; Áo blouse bị cháy sáng, mất chi tiết nếp vải, túi, khuy; Hình khối thô, mặt gần như trống, tay chân cứng; Phần chân 
-- TP025 Frock coat & mũ chóp (5.8): Hình khối thô, người mẫu mannequin đơn giản, tay cứng và thẳng; Chi tiết gilet, cravat và găng tay mờ, khó phân biệt ở độ phân giải này; Chất liệu vải phẳng, thiếu nếp gấp, cổ áo và ve áo không rõ; Ph
-- TP026 Đồng phục bobby London 1888 (5.4): Mũ custodian thấp và bị cắt mất ở mép trên khung hình, chưa rõ dáng mũ cao đặc trưng; Không thấy rõ thắt lưng có đèn (bull's-eye lantern) ở hông; Chất liệu dạ phẳng, thiếu nếp vải và chi tiết; Cổ đứng
-- TP027 Váy nữ thế kỷ 19 (5.3): Không thấy bustle rõ ở góc nhìn sau, váy chỉ là hình chuông trơn; Mũ bonnet nhỏ và khó nhận ra, nhìn sau không có mũ; Khăn len là mảng màu be phẳng, thiếu nếp gấp và chất liệu; Cổ cao không rõ chi tiế
+- TP001 Áo trượt tuyết Liên Xô 1959 (5.4): Hình khối rất thô, người mẫu dạng manequin đơn giản; Mũ trùm chỉ thấy rõ ở góc nhìn sau, mặt trước gần như không có; Găng len không rõ, bàn tay nhỏ và thiếu chi tiết; Không có nếp vải, đường may, khóa
+- TP002 Đồ len mỏng đi tất (5.3): Hình khối rất thô, người mẫu dạng mannequin thiếu chi tiết; Tất len gần như không phân biệt được với bàn chân trần, chân màu da nhạt nên có thể bị hiểu là đi chân trần; Áo len thiếu kết cấu len, không
+- TP003 Suit Úc 1948 không nhãn (5.6): Hình khối còn thô, vai và tay áo cứng như hộp; Chất liệu len đan gần như chỉ là noise, không thấy rõ sợi đan; Cà vạt đỏ nhỏ, chỉ thấy rõ ở góc nhìn phía trước; Áo khoác ngắn, quần và áo cùng màu làm m
+- TP004 Quân phục cảnh sát Úc 1940s (5.6): Hình khối thô, giống người mẫu gỗ, khớp tay chân lộ rõ; Khuy đồng và huy hiệu mũ quá nhỏ, khó thấy ở khung hình xa; Ánh sáng phẳng, tối, thiếu ánh sáng viền điện ảnh nên trang phục chìm vào nền; Chất 
+- TP005 Áo khoác nữ châu Âu 1970 (5.6): Khăn trùm đầu không rõ, chỉ thấy tóc sẫm ngắn; khăn gần như thiếu; Dáng chữ A chưa rõ, áo hơi thẳng như áo măng tô dài; Người mẫu khá thô, mặt trống, tay chân mảnh, tỷ lệ cứng; Chất liệu dạ phẳng, thi
+- TP006 Đồ nông dân Bavaria 1920s (5.4): Mannequin quá thô, thân và tay chân cứng, tư thế đơn điệu; Áo vải thô trắng gần như không thấy rõ, tay áo không có chất liệu, trông như tay trần; Ủng da không đủ rõ, quần và ủng gần như cùng màu; Mũ n
+- TP007 Váy hầu gái Đức 1920s (5.6): Hình khối rất thô, low-poly, ít chi tiết vải và nếp gấp; Khăn choàng giống một khối vai cứng, chưa có nếp khăn tự nhiên; Mặt và tay quá đơn giản, tư thế đứng cứng như tượng; Ánh sáng phẳng, thiếu ánh 
+- TP008 Vest & fedora Mỹ 1940s (5.4): Áo trench dài che gần hết vest nên không thấy rõ vest hai hàng khuy màu xám; Mũ fedora nhỏ, vành mỏng và giống mũ vành rộng hơn là fedora nỉ có nếp lõm; Người mẫu thô, tay chân mảnh, cứng, tư thế đơ; 
+- TP009 Đồ thám tử Mỹ 1960s–70s (5.4): Áo khoác tweed chỉ là khối màu nâu thô, texture tweed gần như không thấy rõ; Cổ áo sơ mi nhọn và cà vạt mảnh quá nhỏ, trông như một mảng trắng, khó nhận ra; Người mẫu cứng, tay thẳng, tỷ lệ vai và tay
+- TP010 Đồ nhạc công jazz 1919 (5.6): Nơ đen quá nhỏ, gần như không thấy; phần cổ có chi tiết đỏ giống vết máu gây hiểu nhầm; Không thấy dây đeo quần rõ ràng; Mô hình quá nhỏ trong khung hình, thiếu chi tiết cận cảnh; Ánh sáng phẳng, thiế
+- TP011 Váy phụ nữ Mỹ 1910s (5.6): Hình khối rất thô, low-poly, thiếu chi tiết ren trên áo blouse; Cổ cao chỉ là khối trụ đơn giản, không có nếp ren hay cúc; Tạp dề phẳng, không có nếp vải, dây hay túi; Mặt và tay thiếu chi tiết, tư th
+- TP012 Suit & áo mưa Brazil 1966 (5.2): Áo mưa trắng đục, giống áo blouse phòng thí nghiệm hơn là nhựa trong mờ; thiếu độ bóng và độ xuyên thấu; Suit xám bên trong gần như không nhìn thấy; chỉ thấy cà vạt và quần xám nhạt; Hình khối thô, va
+- TP013 Đồng phục cảnh sát Brazil 1960s (5.6): Mô hình người mẫu rất thô, tay chân mảnh và cứng, tỷ lệ hơi gượng; Mũ kepi nhỏ, thiếu phần visor và huy hiệu rõ nét; Thiếu chi tiết đặc trưng: túi ngực, cầu vai, cúc áo, phù hiệu quốc gia Brazil; Thắt
+- TP014 Đồ thủy thủ thế kỷ 19 (5.4): Hình khối rất thô, mannequin thiếu chi tiết; Áo len không thấy rõ kết cấu dệt hay cổ cao dày, trông như áo khoác trơn; Quần vải bạt thiếu nếp gấp và chất liệu thô; Mũ len nhỏ, chỉ là một khối tròn, kh
+- TP015 Áo thuyền trưởng 1870s (5.6): Mô hình nhỏ trong khung hình, chi tiết khó thấy; Khuy đồng hai hàng gần như không nhìn rõ, thiếu ánh kim loại; Mũ lưỡi trai quá nhỏ, huy hiệu mờ; Tay áo và thân áo hơi cứng, khối thô, tay phồng không 
+- TP016 Áo mưa dầu gác hải đăng (5.6): Áo khoác trông giống áo dạ/trench coat hơn là oilskin, thiếu độ bóng và nếp nhăn của vải dầu; Mũ sou'wester thiếu vành sau dài che gáy đặc trưng, trông giống mũ rộng vành thông thường; Cánh tay và thâ
+- TP017 Đồng phục cảnh sát Nhật (5.6): Găng tay trắng không rõ, bàn tay giống hình khối trắng thô; Vành mũ nhỏ và đơn giản, thiếu huy hiệu rõ ràng; Cơ thể quá mảnh, tỷ lệ hơi cứng như hình nộm; Chi tiết vải, đường may, cầu vai, thắt lưng g
+- TP019 Vest đen & áo mưa 1971 (5.6): Áo mưa be trông như áo khoác dày, thiếu chi tiết đặc trưng như cổ bẻ, đai thắt lưng, cầu vai, khuy; Vest đen gần như bị áo mưa che hết, chỉ thấy quần đen; Cà vạt đen và sơ mi trắng nhỏ, khó thấy rõ; K
+- TP020 Đồng phục tiếp viên 1971 (5.6): Mũ nhỏ gần như không thấy rõ, chỉ là một mảng nhỏ trên đầu; Thắt lưng mỏng, khó nhận ra và không tạo tương phản với váy; Hình khối thô, mặt gần như không có chi tiết; Ánh sáng phẳng, thiếu không khí đ
+- TP021 Parka & jeans Mỹ 1978 (5.4): Viền lông ở mũ parka gần như không thấy rõ, chỉ có mũ trơn; Quần jeans không có ống loe rõ rệt, gần như ống thẳng; Giày thể thao là khối trắng thô, thiếu chi tiết; Người mẫu cứng, vai vuông và tay thô
+- TP022 Đồ trẻ em Anh 1940s (5.6): Nhân vật quá nhỏ trong khung hình, chi tiết khó nhìn; Áo len cổ V không rõ, chỉ thấy cổ áo trắng nhỏ; Mũ vải nhỏ, hình khối thô; Người mẫu cao và gầy như người lớn, tỷ lệ chưa giống trẻ em; Chất liệu 
+- TP023 Đồng phục cảnh sát Anh 1940s (5.4): Quá tối, chi tiết đen trên nền đen khó đọc; Mũ custodian thiếu đường gờ và hình dáng đặc trưng, huy hiệu chỉ là chấm sáng mờ; Áo choàng mưa dạng khối hộp cứng, không có nếp vải hay cổ áo/cầu vai; Ngườ
+- TP024 Blouse dược sĩ 1980s (5.4): Thẻ tên trống gần như không thấy rõ ở mặt trước; Họa tiết sơ mi bên trong rất nhỏ, mờ, khó nhận ra; Hình khối thô, mặt và tay đơn giản, thiếu chi tiết vải và nếp gấp; Ánh sáng phẳng, chưa tạo được khô
+- TP025 Frock coat & mũ chóp (5.8): Hình khối thô, người mẫu rất nhỏ trong khung hình nên khó thấy chi tiết; Gilet gần như không nhìn thấy, chỉ có cravat nâu nhỏ; Găng tay không rõ, bàn tay trông như trắng nhợt; Chất liệu vải phẳng, thi
+- TP026 Đồng phục bobby London 1888 (5.6): Không thấy rõ thắt lưng và đèn lồng (bull's-eye lantern) như mô tả; Hình khối thô, người mẫu thiếu chi tiết, mặt trống; Ánh sáng phẳng và tối, thiếu điểm nhấn điện ảnh; Nhân vật nhỏ trong khung, khó t
+- TP027 Váy nữ thế kỷ 19 (5.2): Bustle phía sau gần như không rõ, từ góc sau chỉ thấy váy hơi phồng, chưa có độ nhô đặc trưng; Khăn len (shawl) gần như không có, chỉ là mảng màu be ở vai/ngực, không đọc ra là khăn; Bonnet nhỏ, mờ và
+- TP029 Áo khoác tối & mũ lưỡi trai 2009 (5.3): Mũ lưỡi trai nhỏ, trông như mũ beanie/mũ tròn, không thấy rõ phần lưỡi trai; Áo khoác đen hòa lẫn với nền tối, thiếu chi tiết như cổ áo, khóa kéo, túi nên khó nhận ra; Hình khối thô, vai và tay áo cứn
 - DC017 Ủng nỉ & tất len (5.6): Ủng trông như ống cống/ống nhựa trơn, thiếu kết cấu nỉ dạ và độ dày mềm của valenki; Đôi ủng quá cao và cứng, mũi ủng phẳng, thiếu đường cong tự nhiên; Tất len quá phẳng như tấm vải, không có độ phồng
 - DC023 Quần áo cắt nhãn & kéo (5.6): Kéo không rõ hình dạng: chỉ thấy hai vòng tròn đen và vài thanh trắng, lưỡi kéo không đọc được; Nhãn cổ áo vẫn còn dạng thẻ kim loại sáng, không thể hiện rõ đường cắt mất nhãn; Áo gấp quá phẳng như tấ
 - DC024 Hộ chiếu giả & tóc giả (5.6): Bộ tóc giả trông như một khối nấm/vỏ sò có sợi dựng đứng, không giống tóc giả tự nhiên; Tóc giả nhìn như đang chìm vào mặt bàn, có thể bị xuyên mesh; Ba cuốn hộ chiếu nhỏ, xếp chồng lộn xộn, chữ khó đ
@@ -219,38 +203,39 @@ Video có danh sách tài sản: 30/30 · ID trùng: 0 · tài sản thiếu fil
 - FX015 Hơi thở lạnh (5.8): Nhân vật rất thô, nhìn từ sau nên không thấy miệng; làn hơi bắt đầu từ cạnh đầu, không rõ phát ra từ miệng; Hơi thở là các đốm mờ mịn, thiếu độ xoáy và chi tiết khói; Chuyển động giữa các khung ít khá
 - FX017 Tách lớp sự thật/truyền thuyết (5.6): Ở khung 2 và 3, bên phải sepia chỉ là một mảng phẳng che phủ, không giữ lại bố cục cảnh nên giống tấm phủ hơn là tách đôi thật; Bên phải làm mất cả ngọn hải đăng và đảo ở các khung sau, nên so sánh mà
 - FX019 Chớp sáng xa trên trời (5.6): Tia chớp quá nhỏ, mảnh và mờ, chỉ xuất hiện ở 2 trong 4 khung; Đám mây là một khối mờ phẳng, thiếu chi tiết và độ sâu thể tích; Đường chân trời và núi là hình bóng thô, nửa dưới khung đen trống; Mây s
+- DH015 Infographic niêm phong an toàn (5.8): Nền sáng xám, không đúng phong cách điện ảnh tối, bí ẩn của kênh; Lọ thuốc là hình trụ trắng đơn giản, thiếu chi tiết và chất liệu; không giống lọ thuốc thật; Các lớp nắp, màng co, màng nhôm nhỏ và th
 
 ## Sẵn sàng theo video
 
 | Video | Vụ án | Tài sản | Đạt QA | Dùng chung | Đặc thù |
 |---|---|---|---|---|---|
-| KA01 | Thảm kịch đèo Dyatlov | 49 | 38 | 35 | 14 |
-| KA02 | Người đàn ông Somerton (Tamám Shud) | 54 | 39 | 47 | 7 |
-| KA03 | Người phụ nữ Isdal | 40 | 31 | 35 | 5 |
-| KA04 | Thảm án Hinterkaifeck | 52 | 42 | 46 | 6 |
-| KA05 | Kẻ sát nhân Zodiac | 51 | 39 | 49 | 2 |
-| KA06 | Kẻ cầm rìu New Orleans | 53 | 40 | 43 | 10 |
-| KA07 | Hai xác chết đeo mặt nạ chì | 39 | 27 | 31 | 8 |
-| KA08 | Tàu ma Mary Celeste | 43 | 32 | 33 | 10 |
-| KA09 | Ba người gác hải đăng Flannan | 53 | 40 | 43 | 10 |
-| KA10 | Quái nhân 21 khuôn mặt (Glico-Morinaga) | 50 | 36 | 44 | 6 |
-| KA11 | D.B. Cooper | 47 | 33 | 32 | 15 |
-| KA12 | Năm người hạt Yuba | 50 | 38 | 45 | 5 |
-| KA13 | Ai đã đặt Bella vào cây du? | 46 | 30 | 39 | 7 |
-| KA14 | Thuốc Tylenol tẩm độc Chicago | 46 | 31 | 39 | 7 |
-| KA15 | Sự biến mất của Louis Le Prince | 43 | 31 | 37 | 6 |
-| KA16 | Án rìu Villisca | 48 | 36 | 47 | 1 |
-| KA17 | Jack the Ripper | 49 | 33 | 44 | 5 |
-| KA18 | Thảm án Setagaya | 40 | 28 | 37 | 3 |
-| KA19 | Bóng ma Texarkana | 57 | 41 | 56 | 1 |
-| KA20 | Thảm án hồ Bodom | 45 | 31 | 40 | 5 |
-| KA21 | Peter Bergmann | 42 | 28 | 36 | 6 |
-| KA22 | Người canh chừng (The Watcher) | 40 | 28 | 38 | 2 |
-| KA23 | Ngôi nhà Amityville | 46 | 34 | 45 | 1 |
-| KA24 | Vụ Lizzie Borden | 45 | 34 | 44 | 1 |
-| KA25 | Người phụ nữ ở đồi cát (Lady of the Dunes) | 40 | 28 | 39 | 1 |
-| KA26 | Thược Dược Đen (Black Dahlia) | 49 | 35 | 48 | 1 |
-| KA27 | Đồ tể Cleveland | 40 | 28 | 39 | 1 |
-| KA28 | Quái vật Florence | 43 | 32 | 39 | 4 |
-| KA29 | Kẻ giết người hầu ở Austin | 38 | 29 | 38 | 0 |
-| KA30 | Cái chết của Mary Rogers | 46 | 33 | 43 | 3 |
+| KA01 | Thảm kịch đèo Dyatlov | 49 | 43 | 35 | 14 |
+| KA02 | Người đàn ông Somerton (Tamám Shud) | 54 | 45 | 47 | 7 |
+| KA03 | Người phụ nữ Isdal | 40 | 36 | 35 | 5 |
+| KA04 | Thảm án Hinterkaifeck | 52 | 47 | 46 | 6 |
+| KA05 | Kẻ sát nhân Zodiac | 51 | 45 | 49 | 2 |
+| KA06 | Kẻ cầm rìu New Orleans | 53 | 46 | 43 | 10 |
+| KA07 | Hai xác chết đeo mặt nạ chì | 39 | 31 | 31 | 8 |
+| KA08 | Tàu ma Mary Celeste | 43 | 39 | 33 | 10 |
+| KA09 | Ba người gác hải đăng Flannan | 53 | 47 | 43 | 10 |
+| KA10 | Quái nhân 21 khuôn mặt (Glico-Morinaga) | 50 | 41 | 44 | 6 |
+| KA11 | D.B. Cooper | 47 | 40 | 32 | 15 |
+| KA12 | Năm người hạt Yuba | 50 | 42 | 45 | 5 |
+| KA13 | Ai đã đặt Bella vào cây du? | 46 | 36 | 39 | 7 |
+| KA14 | Thuốc Tylenol tẩm độc Chicago | 46 | 37 | 39 | 7 |
+| KA15 | Sự biến mất của Louis Le Prince | 43 | 37 | 37 | 6 |
+| KA16 | Án rìu Villisca | 48 | 41 | 47 | 1 |
+| KA17 | Jack the Ripper | 49 | 40 | 44 | 5 |
+| KA18 | Thảm án Setagaya | 40 | 33 | 37 | 3 |
+| KA19 | Bóng ma Texarkana | 57 | 47 | 56 | 1 |
+| KA20 | Thảm án hồ Bodom | 45 | 36 | 40 | 5 |
+| KA21 | Peter Bergmann | 42 | 34 | 36 | 6 |
+| KA22 | Người canh chừng (The Watcher) | 40 | 33 | 38 | 2 |
+| KA23 | Ngôi nhà Amityville | 46 | 40 | 45 | 1 |
+| KA24 | Vụ Lizzie Borden | 45 | 39 | 44 | 1 |
+| KA25 | Người phụ nữ ở đồi cát (Lady of the Dunes) | 40 | 33 | 39 | 1 |
+| KA26 | Thược Dược Đen (Black Dahlia) | 49 | 40 | 48 | 1 |
+| KA27 | Đồ tể Cleveland | 40 | 33 | 39 | 1 |
+| KA28 | Quái vật Florence | 43 | 37 | 39 | 4 |
+| KA29 | Kẻ giết người hầu ở Austin | 38 | 34 | 38 | 0 |
+| KA30 | Cái chết của Mary Rogers | 46 | 38 | 43 | 3 |

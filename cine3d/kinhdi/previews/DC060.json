@@ -1,0 +1,18 @@
+{
+ "id": "DC060",
+ "name": "Máy tính bàn 2000 (CRT be, bàn phím, chuột bi)",
+ "buildMs": 198,
+ "tris": 25838,
+ "meshes": 102,
+ "size": [
+  30.46,
+  16.21,
+  18.8
+ ],
+ "times": [
+  0
+ ],
+ "ok": true,
+ "renderMs": 1888,
+ "errors": []
+}

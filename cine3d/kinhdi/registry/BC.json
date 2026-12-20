@@ -203,9 +203,10 @@
   ],
   "shared": true,
   "status": "built",
-  "self_check": "đã xem preview (40472 tam giác, build 128 ms): rừng núi Mỹ đêm mưa (opts.weather='snow' cho tuyết), đường quanh co, mưa động; đã sửa ánh trăng lọt khe cây gây vệt trắng",
+  "self_check": "đã xem preview (42544 tam giác, build 153 ms): NÂNG CẤP sau QA (5.6): đường nhựa ướt uốn lượn bám địa hình + vạch vàng đứt, cột phản quang, biển báo khúc cua vàng, đá; xe đỗ lề bật đèn pha (điểm nhấn sáng) + đèn hậu đỏ; rim trăng phản trên mặt đường ướt; thông nhiều tầng tán, mưa dày hơn; opts.weather='snow' đổi sang tuyết",
   "issues": [
-   "tối, mặt đường đơn giản"
+   "thông vẫn low-poly",
+   "chế độ tuyết chưa render kiểm lại sau nâng cấp"
   ]
  },
  {
@@ -302,7 +303,7 @@
   ],
   "shared": true,
   "status": "built",
-  "self_check": "đã xem preview (824 tam giác, build 98 ms): phòng gửi hành lý: quầy gỗ, chuông, kệ vali có thẻ, biển LEFT LUGGAGE, đèn treo, bụi; đã sửa biển bị cắt chữ và tường caro",
+  "self_check": "đã xem preview (1444 tam giác, build 127 ms): NÂNG CẤP sau QA (5.8): sáng hơn rõ (đèn treo mạnh hơn + đèn sảnh soi mặt quầy, hemi .45); vali có tay xách, 2 dây đai, 8 màu; thẻ hành lý in số đọc được (47/112/305); quầy pano kép, lưới song đồng, sổ ghi mở, lọ mực, chuông; đồng hồ tường mặt số; bảng DEPARTURES (tuyến Adelaide 1948) trên tường phải; ốp chân tường gỗ",
   "issues": []
  },
  {
@@ -392,7 +393,7 @@
   "desc": "Phố dốc với nhà Victorian, đèn đường cam và sương biển.",
   "path": "cine3d/kinhdi/bc.js#BC017",
   "preview": "cine3d/kinhdi/previews/BC017.jpg",
-  "source": "procedural three.js (cine3d/kinhdi/lib/setkit.js; skyDome từ cine3d/engine/sets.js)",
+  "source": "procedural three.js (setkit.js) + xe PT005 từ cine3d/kinhdi/pt.js",
   "license": "MIT (mã dự án)",
   "origin": "new",
   "reuse_of": null,
@@ -401,9 +402,10 @@
   ],
   "shared": false,
   "status": "built",
-  "self_check": "đã xem preview (7542 tam giác, build 130 ms): phố dốc San Francisco 1969 đêm sương: nhà Victorian bay window, đèn natri, xe",
+  "self_check": "đã xem preview (20390 tam giác, build 234 ms): NÂNG CẤP sau QA (5.6): nhà Victorian 'Painted Ladies' màu pastel, mái đầu hồi dốc + tường hồi có cửa sổ áp mái, bay window 3 mặt có phào trên/dưới, công-xon dưới mái, bậc thềm; vạch kẻ giữa + ray cáp treo; đèn natri mạnh hơn, ánh cửa sổ hắt ra phố, trăng viền từ sau; xe sedan 1960s PT005 thay bóng xe; sương ấm sáng hơn",
   "issues": [
-   "nhà Victorian còn khối, chưa rõ độ dốc, sương phẳng — cần nâng cấp"
+   "bay window không sáng còn tối",
+   "dốc chỉ đọc qua phối cảnh"
   ]
  },
  {
@@ -421,9 +423,10 @@
   ],
   "shared": false,
   "status": "built",
-  "self_check": "đã xem preview (7634 tam giác, build 148 ms): French Quarter 1919: nhà 2 tầng ban công sắt, đèn gas, đá lát ướt, đêm sương",
+  "self_check": "đã xem preview (8738 tam giác, build 216 ms): NÂNG CẤP sau QA (5.6): mặt tiền màu Creole sáng hơn, phào mái + tường chắn mái khác chiều cao từng nhà (bớt lặp), 6 đèn gas hạ dưới ban công nên nhìn thấy rõ đầu đèn, ánh cửa hàng hắt ra hiên, đá lát sáng/ướt hơn, trăng viền xanh, sương nhẹ",
   "issues": [
-   "tối, đá lát ướt chưa nổi"
+   "phản chiếu ướt trên đá lát còn yếu",
+   "lan can sắt chưa có hoa văn lá"
   ]
  },
  {
@@ -444,9 +447,9 @@
   ],
   "shared": true,
   "status": "built",
-  "self_check": "đã xem preview (1210 tam giác, build 76 ms): phòng khách Victorian: giấy dán tường, lò sưởi, gương, ghế bành nhung, bàn tròn đèn dầu đổ bóng",
+  "self_check": "đã xem preview (2366 tam giác, build 116 ms): NÂNG CẤP sau QA (5.8): ốp ván gỗ chân tường + trần ván + xà gỗ lộ + cột góc (đọc rõ nhà gỗ cổ), giấy dán tường hoa văn sáng hơn; ghế bành wingback có gối, tay cuộn, cánh, chân tiện; đèn dầu kiểu cổ (bình dầu tròn + ống thuỷ tinh phình LatheGeometry); lò sưởi gạch có than hồng; trăng xanh lọt cửa sổ; khung máy quay chứa đủ hai ghế",
   "issues": [
-   "ghế bành dạng khối"
+   "ghế nhung hơi sáng dưới đèn dầu"
   ]
  },
  {

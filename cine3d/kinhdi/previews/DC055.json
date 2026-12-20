@@ -1,0 +1,18 @@
+{
+ "id": "DC055",
+ "name": "Cuộn phim giấy & dải khung hình",
+ "buildMs": 173,
+ "tris": 2188,
+ "meshes": 29,
+ "size": [
+  18.56,
+  9.88,
+  11.68
+ ],
+ "times": [
+  0
+ ],
+ "ok": true,
+ "renderMs": 1957,
+ "errors": []
+}

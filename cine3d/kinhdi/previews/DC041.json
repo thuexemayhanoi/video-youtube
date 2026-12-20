@@ -1,7 +1,7 @@
 {
  "id": "DC041",
  "name": "Hộp kẹo đỏ-vàng 1984",
- "buildMs": 159,
+ "buildMs": 98,
  "tris": 1160,
  "meshes": 19,
  "size": [
@@ -13,6 +13,6 @@
   0
  ],
  "ok": true,
- "renderMs": 2053,
+ "renderMs": 1687,
  "errors": []
 }

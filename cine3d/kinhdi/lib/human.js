@@ -599,6 +599,10 @@ export function hat(H, type, c, L = {}) {
 export function dress(H, layers) { for (const L of layers) { const f = GARMENT[L.t]; if (!f) throw new Error('không có lớp trang phục ' + L.t); f(H, L); H.layers.push(L.t); } return H; }
 
 // ------------------------------------------------------------------------------------------------ đạo cụ cầm tay đơn giản
+let _beamTex = null;
+function beamTex() { if (_beamTex) return _beamTex; const c = document.createElement('canvas'); c.width = 4; c.height = 64; const x = c.getContext('2d');
+  const gr = x.createLinearGradient(0, 0, 0, 64); gr.addColorStop(0, '#fff'); gr.addColorStop(.35, '#777'); gr.addColorStop(1, '#000'); x.fillStyle = gr; x.fillRect(0, 0, 4, 64);
+  _beamTex = new THREE.CanvasTexture(c); return _beamTex; }
 export function prop(K, type, o = {}) {
   const g = new THREE.Group(), add = (geo, mat, p, r, s) => { const m = addMeshTo(g, geo, mat); if (p) m.position.set(...p); if (r) m.rotation.set(...r); if (s) m.scale.set(...s); return m; };
   const metal = M(K, 'metal', o.metal || '#6f6a60', { rough: .45 }), dark = M(K, 'plastic', '#1e1b18', { rough: .6 });
@@ -611,7 +615,7 @@ export function prop(K, type, o = {}) {
     case 'flashlight': { add(new THREE.CylinderGeometry(.016, .016, .16, 12), M(K, 'metal', o.c || '#3a3c40', { rough: .35 }), [0, 0, 0], [Math.PI / 2, 0, 0]); add(new THREE.CylinderGeometry(.026, .017, .05, 14), M(K, 'metal', o.c || '#3a3c40'), [0, 0, .1], [Math.PI / 2, 0, 0]);
       add(new THREE.CircleGeometry(.022, 14), M(K, 'emissive', '#fff6dc'), [0, 0, .1255]);
       if (o.light !== false) { const S = new THREE.SpotLight('#fff1d6', o.intensity ?? 18, 14, .32, .45, 1.4); S.position.set(0, 0, .12); S.target.position.set(0, 0, 2); g.add(S, S.target); S.castShadow = true; S.shadow.mapSize.set(512, 512); g.userData.light = S;
-        const cone = add(new THREE.ConeGeometry(.5, 2.6, 20, 1, true), new THREE.MeshBasicMaterial({ color: '#fff2d8', transparent: true, opacity: .07, depthWrite: false, side: THREE.DoubleSide, blending: THREE.AdditiveBlending }), [0, 0, 1.42], [-Math.PI / 2, 0, 0]); cone.castShadow = false; } break; }
+        const cone = add(new THREE.ConeGeometry(o.beamR ?? .42, 2.6, 20, 1, true), new THREE.MeshBasicMaterial({ color: '#fff2d8', transparent: true, opacity: o.beam ?? .045, depthWrite: false, side: THREE.FrontSide, blending: THREE.AdditiveBlending, alphaMap: beamTex(), fog: false }), [0, 0, 1.42], [-Math.PI / 2, 0, 0]); cone.castShadow = false; } break; }
     case 'notebook': add(new THREE.BoxGeometry(.09, .13, .012), M(K, 'cloth', o.c || '#3a2c22'), [0, 0, 0]); add(new THREE.BoxGeometry(.085, .125, .013), M(K, 'paper', '#ece4d0'), [.003, 0, 0]); break;
     case 'pencil': add(new THREE.CylinderGeometry(.0035, .0035, .14, 6), M(K, 'wood', '#c8a040'), [0, 0, 0], [0, 0, 0]); break;
     case 'paper': add(new THREE.BoxGeometry(.21, .003, .297), M(K, 'paper', o.c || '#eee6d2'), [0, 0, 0]); break;

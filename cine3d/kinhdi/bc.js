@@ -139,20 +139,35 @@ const BC006 = { name: 'Bìa rừng tuyết tùng & lửa trại tàn', build(K, 
     extra: t => { ember.intensity = 1.4 + Math.sin(t * 7) * .25 + Math.sin(t * 13.3) * .15; sm.position.y = 1.4 + (t * .1 % .3); } });
 } };
 
-const BC007 = { name: 'Rừng núi Mỹ đêm mưa/tuyết', build(K, o = {}) {
-  const weather = o.weather || 'rain', snow = weather === 'snow'; const G = new THREE.Group(); G.add(night('#03050a', '#141a24', '#05070a', snow ? .2 : 0, [6, 10, 14]));
-  const road = z => Math.sin(z * .09) * 3.5; const hh = (x, z) => { const d = Math.abs(x - road(z)); return fbm2(x * .05, z * .05, 2) * 2.4 + Math.max(0, d - 2.2) * .12 - z * .05; }; const y0 = hh(0, 0);
-  const groundCol = snow ? snowCol([.78, .82, .9]) : (x, z) => { const d = Math.abs(x - road(z)); const t = Math.min(1, Math.max(0, (d - 1.4) / 1.2)); const n = vnoise(x, z, 4) * .03; return [.3 * (1 - t) + .1 * t + n, .25 * (1 - t) + .13 * t + n, .2 * (1 - t) + .08 * t + n]; };
-  G.add(terrain(K, { size: 120, seg: 140, h: (x, z) => hh(x, z) - y0, cz: -30, mat: K.mat(snow ? 'stone' : 'ground', '#ffffff'), col: groundCol }));
-  const tr = scatter(320, 21, r => { const z = 4 - r() * 80, x = road(z) + (r() < .5 ? -1 : 1) * (4.2 + r() * 24); return [x, hh(x, z) - y0 - .1, z, 2.4 + r() * 2.4, r() * 6, .5]; }); G.add(pines(K, tr, { color: '#13201a', trunk: '#2a1e16', snow }));
-  G.add(bushes(K, scatter(80, 22, r => { const z = 6 - r() * 50, x = road(z) + (r() < .5 ? -1 : 1) * (2.3 + r() * 2); return [x, hh(x, z) - y0 - .15, z, .5 + r() * .6]; }), snow ? '#c8d0da' : '#1c2a1c'));
-  // cột mốc gỗ + biển báo ven đường
-  const post = K.box(.1, 1.2, .1, K.mat('wood', '#4a3a2a'), road(-6) + 2.4, hh(road(-6) + 2.4, -6) - y0 + .5, -6); G.add(post);
+const BC007 = { name: 'Rừng núi Mỹ đêm mưa/tuyết', async build(K, o = {}) {
+  const weather = o.weather || 'rain', snow = weather === 'snow'; const G = new THREE.Group(); G.add(night('#060a14', '#26324a', '#07090c', snow ? .2 : .1, [.3, .45, 1]));
+  const road = z => Math.sin(z * .09) * 3.5 + Math.sin(z * .031) * 2; const hh = (x, z) => { const d = Math.abs(x - road(z)); return fbm2(x * .05, z * .05, 2) * 2.4 + Math.max(0, d - 2.4) * .16 - z * .05; }; const y0 = hh(0, 0), Y = (x, z) => hh(x, z) - y0;
+  const groundCol = snow ? snowCol([.78, .82, .9]) : (x, z) => { const n = vnoise(x, z, 4) * .04; return [.16 + n, .17 + n, .11 + n]; };
+  G.add(terrain(K, { size: 120, seg: 140, h: Y, cz: -30, mat: K.mat(snow ? 'stone' : 'ground', '#ffffff'), col: groundCol }));
+  // mặt đường nhựa uốn lượn (dải lưới bám địa hình) + vạch vàng đứt giữa + lề sỏi
+  const segs = 180, wR = 3.6, pos = [], uv = [], idx = [];
+  for (let i = 0; i <= segs; i++) { const z = 12 - i * .5; for (let k = 0; k <= 4; k++) { const x = road(z) + (k / 4 - .5) * wR; pos.push(x, Y(x, z) + .04, z); uv.push(k / 4, i * .25); } }
+  for (let i = 0; i < segs; i++) for (let k = 0; k < 4; k++) { const a0 = i * 5 + k; idx.push(a0, a0 + 1, a0 + 5, a0 + 1, a0 + 6, a0 + 5); }
+  const rg = new THREE.BufferGeometry(); rg.setAttribute('position', new THREE.Float32BufferAttribute(pos, 3)); rg.setAttribute('uv', new THREE.Float32BufferAttribute(uv, 2)); rg.setIndex(idx); rg.computeVertexNormals();
+  const rd = new THREE.Mesh(rg, snow ? K.mat('stone', '#b8bcc4') : M.wet(K, '#3a3c40', T.noise(K, 'asph7', '#505256', 16, [1, 20]), .35)); rd.receiveShadow = true; G.add(rd);
+  const dash = []; for (let i = 0; i < 40; i++) { const z = 10 - i * 2.2, z2 = z - .6; const ang = Math.atan2(road(z) - road(z2), .6); dash.push({ p: [road(z - .3), Y(road(z - .3), z - .3) + .055, z - .3], r: [0, ang, 0] }); }
+  if (!snow) G.add(inst(K, new THREE.BoxGeometry(.1, .01, .9), M.glow('#c8a040', { tm: true }), dash, { cast: false }));
+  const tr = scatter(380, 21, r => { const z = 4 - r() * 80, x = road(z) + (r() < .5 ? -1 : 1) * (5.5 + r() * 24); return [x, Y(x, z) - .1, z, 1.8 + r() * 2.2, r() * 6, .5]; }, v => Math.hypot(v[0] - road(7), v[2] - 7) > 9); G.add(pines(K, tr, { color: '#1a2c22', trunk: '#3a2a1e', snow }));
+  G.add(rocks(K, scatter(40, 23, r => { const z = 4 - r() * 50, x = road(z) + (r() < .5 ? -1 : 1) * (2.4 + r() * 3); return [x, Y(x, z), z, .25 + r() * .45]; }), '#4a4a48'));
+  G.add(bushes(K, scatter(80, 22, r => { const z = 6 - r() * 50, x = road(z) + (r() < .5 ? -1 : 1) * (2.6 + r() * 2); return [x, Y(x, z) - .15, z, .5 + r() * .6]; }), snow ? '#c8d0da' : '#24341f'));
+  // biển báo khúc cua vàng + cột phản quang
+  const sx0 = road(-4) + 2.5, sgn = new THREE.Group(); sgn.position.set(sx0, Y(sx0, -4), -4); sgn.add(K.box(.07, 2.1, .07, K.mat('metal', '#8a8a8a'), 0, 1.05, 0));
+  const dia = K.box(.6, .6, .02, M.std(K, 'paint', '#ffffff', { map: S.tex(K, 'curve', 64, 64, (g, w, h) => { g.fillStyle = '#e8b820'; g.fillRect(0, 0, w, h); g.strokeStyle = '#111'; g.lineWidth = 6; g.beginPath(); g.moveTo(22, 54); g.lineTo(22, 34); g.quadraticCurveTo(22, 20, 40, 18); g.stroke(); g.beginPath(); g.moveTo(36, 10); g.lineTo(48, 18); g.lineTo(36, 26); g.fillStyle = '#111'; g.fill(); g.strokeRect(3, 3, w - 6, h - 6); }) }), 0, 2.0, 0); dia.rotation.z = Math.PI / 4; sgn.add(dia); sgn.rotation.y = Math.atan2(road(7) - sx0, 11); G.add(sgn);
+  const dl = []; for (let i = 0; i < 9; i++) { const z = 8 - i * 6; for (const sd of [-1, 1]) { const x = road(z) + sd * 2.15; dl.push({ p: [x, Y(x, z) + .45, z] }); } } G.add(inst(K, new THREE.BoxGeometry(.08, .9, .08), K.mat('paint', '#d8d8d0'), dl)); G.add(inst(K, new THREE.BoxGeometry(.085, .12, .085), M.glow('#ff9a3a', { tm: true }), dl.map(d => ({ p: [d.p[0], d.p[1] + .32, d.p[2]] })), { cast: false }));
+  // xe đỗ bên lề, đèn pha còn bật rọi về phía trước — điểm nhấn sáng duy nhất
+  const cz = -9, cx = road(cz) + 1.0, car = await vehicle(K, o.car, { style: 'mid', color: '#3a3a40' }); car.position.set(cx, Y(cx, cz) + .04, cz); car.rotation.y = Math.PI + .12; G.add(car);
+  for (const sd of [-1, 1]) { const hx = cx + sd * .6 - .3, hz = cz - 2.4; addLight(G, spotL('#fff0cc', 30, 32, [hx, Y(hx, hz) + .7, hz], [road(cz - 22) + sd * .5, Y(road(cz - 22), cz - 22), cz - 22], .38, { pen: .5, shadow: sd < 0 })); }
+  G.add(pointL('#ff3020', 1.2, 4, [cx, Y(cx, cz) + .8, cz + 2.5], { decay: 2 }));
   if (snow) G.add(snowfall(K, { n: 2800, area: [22, 10, 30], c: [0, -1, -8], speed: .9, wind: [1, 0], size: .05 }));
-  else G.add(rainfall(K, { n: 1800, area: [18, 9, 26], c: [0, -1, -6], speed: 10, op: .18, len: .28 }));
-  G.add(fogLayers(K, { n: 14, area: [30, 50], y: [.5, 3], size: [12, 3], color: snow ? '#8a94a8' : '#4a5462', op: .3, c: [0, -20] }));
-  return finish(G, { view: { pos: [road(7) + .3, hh(road(7), 7) - y0 + 1.6, 7], aim: [road(-20), hh(road(-20), -20) - y0 + 1.0, -20], fov: 42 }, env: 'night', times: [0, 1.2], aper: 4,
-    light: { sun: '#8a9ab8', sunI: snow ? 1.0 : .8, sunDir: [-8, 12, -6], fill: .32, sky: '#2a3448', ground: '#0a0c10', rim: '#5a7090', rimI: .5, shadowExtent: 16, sunTarget: [0, 0, -6] }, atmo: atmo({ fog: [snow ? '#1a2030' : '#0c1016', 8, 60], envI: .06 }) });
+  else G.add(rainfall(K, { n: 2600, area: [18, 9, 26], c: [0, -1, -8], speed: 11, op: .22, len: .32 }));
+  G.add(fogLayers(K, { n: 14, area: [30, 50], y: [.5, 3], size: [12, 3], color: snow ? '#8a94a8' : '#5a6676', op: .26, c: [0, -24] }));
+  return finish(G, { view: { pos: [road(7) - .4, Y(road(7) - .4, 7) + 1.6, 7], aim: [road(-18), Y(road(-18), -18) + 1.0, -18], fov: 44 }, env: 'night', times: [0, 1.2], aper: 4,
+    light: { sun: '#9aaccc', sunI: snow ? 1.1 : 1.0, sunDir: [6, 12, 10], fill: .5, sky: '#3a4864', ground: '#141820', rim: '#7a90b8', rimI: .8, rimDir: [-3, 6, -14], shadowExtent: 18, sunTarget: [0, 0, -6] }, atmo: atmo({ fog: [snow ? '#202838' : '#141a24', 10, 70], envI: .14 }) });
 } };
 
 const BC008 = { name: 'Bãi biển Somerton 1948', build(K, o = {}) {

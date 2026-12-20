@@ -1,9 +1,9 @@
 {
  "id": "BC007",
  "name": "Rừng núi Mỹ đêm mưa/tuyết",
- "buildMs": 128,
- "tris": 40472,
- "meshes": 20,
+ "buildMs": 153,
+ "tris": 42544,
+ "meshes": 42,
  "size": [
   600,
   600,
@@ -14,6 +14,6 @@
   1.2
  ],
  "ok": true,
- "renderMs": 2275,
+ "renderMs": 3723,
  "errors": []
 }

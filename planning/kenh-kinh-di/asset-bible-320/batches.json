@@ -44,5 +44,10 @@
   "lo": "8 (BC021–BC045, DC021–DC040)",
   "t": "2026-12-20 16:09",
   "noi_dung": "25 bối cảnh còn lại + 20 đạo cụ"
+ },
+ {
+  "lo": "9 (DH001–DH015, NV/TP v2)",
+  "t": "2026-12-20 16:16",
+  "noi_dung": "15 đồ họa PIL + Natural Earth; rig người v2 (mặt, mũ, tư thế), render lại 70 NV/TP"
  }
 ]

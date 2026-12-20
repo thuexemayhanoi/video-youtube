@@ -1,0 +1,18 @@
+{
+ "id": "DC050",
+ "name": "Viên phấn mòn trên gờ tường",
+ "buildMs": 99,
+ "tris": 1280,
+ "meshes": 23,
+ "size": [
+  9.35,
+  4.89,
+  8
+ ],
+ "times": [
+  0
+ ],
+ "ok": true,
+ "renderMs": 1707,
+ "errors": []
+}

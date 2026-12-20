@@ -1,0 +1,18 @@
+{
+ "id": "DC056",
+ "name": "Gương khung chạm phủ vải trắng",
+ "buildMs": 238,
+ "tris": 10004,
+ "meshes": 45,
+ "size": [
+  22.86,
+  4.57,
+  22.86
+ ],
+ "times": [
+  0
+ ],
+ "ok": true,
+ "renderMs": 1782,
+ "errors": []
+}

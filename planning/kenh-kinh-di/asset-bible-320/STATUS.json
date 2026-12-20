@@ -4,14 +4,15 @@
    "ten": "Nhân vật 3D",
    "ke_hoach": 40,
    "da_dung": 40,
-   "dat_qa": 34,
-   "diem_tb": 5.32,
+   "dat_qa": 38,
+   "diem_tb": 5.52,
    "moi": 40,
    "tai_su_dung": 0,
    "dieu_chinh": 0,
    "bands": {
-    "PASS BASIC": 34,
-    "FAIL": 6
+    "PASS BASIC": 37,
+    "FAIL": 2,
+    "PASS STANDARD": 1
    }
   },
   "BC": {
@@ -34,7 +35,7 @@
    "ke_hoach": 30,
    "da_dung": 30,
    "dat_qa": 28,
-   "diem_tb": 5.43,
+   "diem_tb": 5.45,
    "moi": 30,
    "tai_su_dung": 0,
    "dieu_chinh": 0,
@@ -47,10 +48,10 @@
   "DC": {
    "ten": "Đạo cụ, đồ vật",
    "ke_hoach": 75,
-   "da_dung": 40,
+   "da_dung": 60,
    "dat_qa": 39,
    "diem_tb": 6.19,
-   "moi": 40,
+   "moi": 60,
    "tai_su_dung": 0,
    "dieu_chinh": 0,
    "bands": {
@@ -135,21 +136,23 @@
    "ten": "Đồ họa, bản đồ, hồ sơ",
    "ke_hoach": 15,
    "da_dung": 15,
-   "dat_qa": 0,
-   "diem_tb": null,
+   "dat_qa": 15,
+   "diem_tb": 6.64,
    "moi": 15,
    "tai_su_dung": 0,
    "dieu_chinh": 0,
    "bands": {
-    "—": 15
+    "PASS PRODUCTION": 6,
+    "PASS STANDARD": 8,
+    "PASS BASIC": 1
    }
   }
  },
  "total": {
   "ke_hoach": 320,
-  "da_dung": 255,
-  "dat_qa": 229,
-  "moi": 228,
+  "da_dung": 275,
+  "dat_qa": 248,
+  "moi": 248,
   "tai_su_dung": 0,
   "dieu_chinh": 27
  }
