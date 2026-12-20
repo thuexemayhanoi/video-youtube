@@ -8148,5 +8148,26 @@
    "Silhouette cột rõ, tỷ lệ cao hợp lý, có vòng đai chi tiết",
    "Phù hợp phong cách điện ảnh tối, không có yếu tố vi phạm an toàn"
   ]
+ },
+ "DC065:e726f1ce4b4635d5:v1": {
+  "score": 7.1,
+  "recognizable": true,
+  "safety_ok": true,
+  "period_ok": true,
+  "issues": [
+   "Bố cục hơi lệch, vé và tem nằm rải rác, chưa có tiêu điểm rõ",
+   "Ánh sáng còn phẳng, thiếu không khí bí ẩn tối và tương phản điện ảnh",
+   "Họa tiết trên tem và dấu bưu điện còn đơn giản, hơi mờ",
+   "Vé dạng gập hơi cứng, mép giấy thiếu nếp nhăn và độ mòn",
+   "Chữ trên vé hơi nhỏ, khó đọc ở khung hình xa"
+  ],
+  "strengths": [
+   "Nhận ra ngay vé xe buýt Ireland và các con tem EIRE",
+   "Văn bản song ngữ Anh–Ireland, ngày 31 JAN 2009 và giá € đúng thời kỳ",
+   "Tem có răng cưa, họa tiết xoắn ốc Celtic và thiên nga hợp chủ đề",
+   "Chất liệu mặt bàn gỗ tối ấm, độ sâu trường ảnh tốt",
+   "Có dấu bấm lỗ và dấu validated làm vé thêm chân thực",
+   "Không có logo thật hay nội dung nhạy cảm"
+  ]
  }
 }

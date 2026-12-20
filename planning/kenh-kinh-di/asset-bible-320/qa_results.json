@@ -7606,54 +7606,54 @@
   }
  },
  "DC065": {
-  "score": 4.6,
-  "band": "FAIL",
+  "score": 7.1,
+  "band": "PASS PRODUCTION",
   "issues": [
-   "Vé ghi tiếng Việt (VÉ MỘT CHIỀU, TUYẾN, TỪ, ĐẾN) và tem ghi BƯU CHÍNH, không phải Ireland; sai quốc gia rõ ràng",
-   "Giá EUR 2.20 và tem 1€ ở năm 2009 là hợp lý với Ireland, nhưng văn bản và địa danh lại không phải Ireland",
-   "Tem trông như thẻ vuông màu trơn, thiếu răng cưa, hoa văn, hình ảnh nên không giống tem thư thật",
-   "Vé quá phẳng và sạch, thiếu nếp gấp, vết bẩn, độ dày giấy",
-   "Bố cục thưa, ánh sáng phẳng, chưa tạo được không khí bí ẩn điện ảnh",
-   "Chữ trên vé nhỏ, hơi mờ, tem 82 và 55 không phải mệnh giá tiền tệ rõ ràng"
+   "Bố cục hơi lệch, vé và tem nằm rải rác, chưa có tiêu điểm rõ",
+   "Ánh sáng còn phẳng, thiếu không khí bí ẩn tối và tương phản điện ảnh",
+   "Họa tiết trên tem và dấu bưu điện còn đơn giản, hơi mờ",
+   "Vé dạng gập hơi cứng, mép giấy thiếu nếp nhăn và độ mòn",
+   "Chữ trên vé hơi nhỏ, khó đọc ở khung hình xa"
   ],
   "evidence": {
    "checked_by": "planning/kenh-kinh-di/asset-bible-320/tools/qa_score.py",
    "method": "render preview + kiểm tra tự động + Claude vision",
    "preview": "cine3d/kinhdi/previews/DC065.jpg",
-   "sha1": "74705191f443cfa3",
+   "sha1": "e726f1ce4b4635d5",
    "image": {
     "w": 960,
     "h": 540,
-    "mean": 0.374,
-    "std": 0.164,
-    "p95": 0.851
+    "mean": 0.415,
+    "std": 0.187,
+    "p95": 0.855
    },
    "render_meta": {
-    "tris": 1220,
-    "meshes": 20,
-    "buildMs": 174,
-    "renderMs": 1318
+    "tris": 1318,
+    "meshes": 24,
+    "buildMs": 192,
+    "renderMs": 1899
    },
    "vision": {
     "model": "claude-sonnet-5-5",
     "rubric": "v1",
-    "score": 4.6,
+    "score": 7.1,
     "recognizable": true,
     "safety_ok": true,
-    "period_ok": false,
+    "period_ok": true,
     "issues": [
-     "Vé ghi tiếng Việt (VÉ MỘT CHIỀU, TUYẾN, TỪ, ĐẾN) và tem ghi BƯU CHÍNH, không phải Ireland; sai quốc gia rõ ràng",
-     "Giá EUR 2.20 và tem 1€ ở năm 2009 là hợp lý với Ireland, nhưng văn bản và địa danh lại không phải Ireland",
-     "Tem trông như thẻ vuông màu trơn, thiếu răng cưa, hoa văn, hình ảnh nên không giống tem thư thật",
-     "Vé quá phẳng và sạch, thiếu nếp gấp, vết bẩn, độ dày giấy",
-     "Bố cục thưa, ánh sáng phẳng, chưa tạo được không khí bí ẩn điện ảnh",
-     "Chữ trên vé nhỏ, hơi mờ, tem 82 và 55 không phải mệnh giá tiền tệ rõ ràng"
+     "Bố cục hơi lệch, vé và tem nằm rải rác, chưa có tiêu điểm rõ",
+     "Ánh sáng còn phẳng, thiếu không khí bí ẩn tối và tương phản điện ảnh",
+     "Họa tiết trên tem và dấu bưu điện còn đơn giản, hơi mờ",
+     "Vé dạng gập hơi cứng, mép giấy thiếu nếp nhăn và độ mòn",
+     "Chữ trên vé hơi nhỏ, khó đọc ở khung hình xa"
     ],
     "strengths": [
-     "Vé xe buýt dễ nhận ra với dải xanh lá và các trường thông tin",
-     "Mặt bàn gỗ có vân đẹp, độ sâu trường ảnh tốt",
-     "Không có vấn đề an toàn hay logo thật",
-     "Bố cục có chiều sâu, các tem rải tự nhiên"
+     "Nhận ra ngay vé xe buýt Ireland và các con tem EIRE",
+     "Văn bản song ngữ Anh–Ireland, ngày 31 JAN 2009 và giá € đúng thời kỳ",
+     "Tem có răng cưa, họa tiết xoắn ốc Celtic và thiên nga hợp chủ đề",
+     "Chất liệu mặt bàn gỗ tối ấm, độ sâu trường ảnh tốt",
+     "Có dấu bấm lỗ và dấu validated làm vé thêm chân thực",
+     "Không có logo thật hay nội dung nhạy cảm"
     ]
    }
   }

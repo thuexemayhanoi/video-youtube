@@ -1,0 +1,21 @@
+{
+ "id": "HC016",
+ "name": "Nhảy dù đêm (bóng xa)",
+ "buildMs": 106,
+ "tris": 20544,
+ "meshes": 152,
+ "size": [
+  16,
+  6.02,
+  17.5
+ ],
+ "times": [
+  0,
+  1,
+  2,
+  3
+ ],
+ "ok": true,
+ "renderMs": 1872,
+ "errors": []
+}

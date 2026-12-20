@@ -18,3 +18,4 @@
 - 2026-12-20 16:15 UTC · DC lô 3/4 (DC041–DC060): 20/20 dựng + preview + tự xem/sửa; sửa DC031 (QA FAIL) thành mặt nạ chì cong trên giá; registry/DC.json = 60.
 - 2026-12-20 · Sửa 2 FAIL theo điều phối: BC023 (giường tầng rõ ở trung cảnh, đèn vách, sáng hơn) và FX016 (chữ phấn vẽ tay canvas: nét thô, alpha không đều, rỗ; bụi phấn rơi + bung theo mốc times, đọng dưới chân tường). Nâng cấp thêm BC026 (sườn ô-liu tối, nhà máy + khói trong khung) và BC036 (đèn hồ quang chiếu sáng mái vòm sắt, tường ga). Re-render preview, cập nhật BC.json + FX.json (chỉ mục FX016).
 - DC lô 4/4 (DC061–DC075): 15/15 dựng + preview + tự xem/sửa; sửa DC056 (QA FAIL) thành gương đứng khung chạm, vải rủ vén góc lộ gương, tường + bóng; registry/DC.json = 75.
+- DC sửa DC065 (QA FAIL): vé xe buýt Ireland 2009 + tem ÉIRE hư cấu (song ngữ Anh/Ireland, răng cưa, hình minh họa, €), vé gấp có độ dày, key + bóng; registry/DC.json = 75.

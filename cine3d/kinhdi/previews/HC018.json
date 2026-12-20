@@ -1,0 +1,21 @@
+{
+ "id": "HC018",
+ "name": "Trẻ em đi qua rừng",
+ "buildMs": 97,
+ "tris": 47008,
+ "meshes": 323,
+ "size": [
+  16,
+  3.73,
+  16
+ ],
+ "times": [
+  0,
+  0.55,
+  1.1,
+  1.6500000000000001
+ ],
+ "ok": true,
+ "renderMs": 2252,
+ "errors": []
+}

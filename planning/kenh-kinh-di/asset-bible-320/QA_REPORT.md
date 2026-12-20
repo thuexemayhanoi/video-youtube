@@ -1,6 +1,6 @@
 # QA REPORT · Asset Bible 320
 
-Cập nhật: 2026-12-20 16:24 UTC. Sinh tự động bởi `tools/build_bible.py` từ `qa_results.json` (chấm bởi `tools/qa_score.py`).
+Cập nhật: 2026-12-20 16:26 UTC. Sinh tự động bởi `tools/build_bible.py` từ `qa_results.json` (chấm bởi `tools/qa_score.py`).
 
 Thang điểm: <5 FAIL (bắt buộc sửa) · 5–5,9 PASS BASIC · 6–6,9 PASS STANDARD · 7–7,9 PASS PRODUCTION · 8–10 PASS PREMIUM.
 
@@ -13,14 +13,14 @@ Bằng chứng: tài sản hình được render preview thật (`cine3d/kinhdi/
 | NV Nhân vật 3D | 40 | 40 | 38 | 5.52 | 40 | 0 | 0 | FAIL: 2, PASS BASIC: 37, PASS STANDARD: 1 |
 | BC Bối cảnh 3D | 45 | 45 | 45 | 6.23 | 44 | 0 | 1 | PASS BASIC: 8, PASS PRODUCTION: 1, PASS STANDARD: 36 |
 | TP Trang phục | 30 | 30 | 28 | 5.45 | 30 | 0 | 0 | FAIL: 2, PASS BASIC: 27, PASS STANDARD: 1 |
-| DC Đạo cụ, đồ vật | 75 | 75 | 74 | 6.15 | 75 | 0 | 0 | FAIL: 1, PASS BASIC: 17, PASS PRODUCTION: 1, PASS STANDARD: 56 |
+| DC Đạo cụ, đồ vật | 75 | 75 | 75 | 6.18 | 75 | 0 | 0 | PASS BASIC: 17, PASS PRODUCTION: 2, PASS STANDARD: 56 |
 | PT Phương tiện | 15 | 15 | 15 | 5.92 | 15 | 0 | 0 | PASS BASIC: 7, PASS STANDARD: 8 |
 | HC Hoạt cảnh nhân vật | 30 | 0 | 0 | — | 0 | 0 | 0 | —: 30 |
 | FX Hiệu ứng hình ảnh | 25 | 25 | 25 | 6.05 | 21 | 0 | 4 | PASS BASIC: 9, PASS STANDARD: 16 |
 | AT Hiệu ứng âm thanh | 35 | 35 | 35 | 6.77 | 14 | 0 | 21 | PASS PRODUCTION: 9, PASS STANDARD: 26 |
 | NH Nhạc nền | 10 | 10 | 10 | 6.92 | 9 | 0 | 1 | PASS PRODUCTION: 5, PASS STANDARD: 5 |
 | DH Đồ họa, bản đồ, hồ sơ | 15 | 15 | 15 | 6.64 | 15 | 0 | 0 | PASS BASIC: 1, PASS PRODUCTION: 6, PASS STANDARD: 8 |
-| **Tổng** | **320** | **290** | **285** | | 263 | 0 | 27 | |
+| **Tổng** | **320** | **290** | **286** | | 263 | 0 | 27 | |
 
 Video có danh sách tài sản: 30/30 · ID trùng: 0 · tài sản thiếu file: 0
 
@@ -30,7 +30,6 @@ Video có danh sách tài sản: 30/30 · ID trùng: 0 · tài sản thiếu fil
 - NV024 Thanh niên Mỹ 1978 — Cần sửa (FAIL) · 4.5: Không có áo parka rõ ràng: các nhân vật mặc áo len, áo cardigan hoặc áo khoác ngắn, không có mũ lông hay dáng parka dài; Quần jeans có nhưng giống nhau, chưa có chi tiết đặc trưng; Tư thế đứng cứng nh
 - TP018 Đồ thường ngày Nhật 1984 — Cần sửa (FAIL) · 4.5: Không thấy khẩu trang vải rõ ràng trên mặt người mẫu; Mũ lưỡi trai không rõ, chỉ giống mũ tròn/tóc đen nhỏ, không có lưỡi trai; Áo trông giống áo cổ đứng/áo len màu xanh xám, chưa rõ là áo khoác gió (
 - TP028 Đồ cắm trại Phần Lan 1960 — Cần sửa (FAIL) · 4.5: Áo len không có họa tiết Bắc Âu rõ ràng, chỉ là màu xanh nhạt trơn; Không thấy áo gió bên ngoài, thiếu lớp trang phục theo mô tả; Quần dạ chỉ là hai khối nâu xám phẳng, không thấy chất liệu len dạ; Ng
-- DC065 Vé xe buýt & tem — Cần sửa (FAIL) · 4.6: Vé ghi tiếng Việt (VÉ MỘT CHIỀU, TUYẾN, TỪ, ĐẾN) và tem ghi BƯU CHÍNH, không phải Ireland; sai quốc gia rõ ràng; Giá EUR 2.20 và tem 1€ ở năm 2009 là hợp lý với Ireland, nhưng văn bản và địa danh lại 
 - HC001 Ngồi đọc hồ sơ — Chưa dựng: 
 - HC002 Ghim manh mối lên bảng — Chưa dựng: 
 - HC003 Đi bộ trong tuyết ngược gió — Chưa dựng: 
@@ -195,7 +194,7 @@ Video có danh sách tài sản: 30/30 · ID trùng: 0 · tài sản thiếu fil
 | KA18 | Thảm án Setagaya | 40 | 35 | 37 | 3 |
 | KA19 | Bóng ma Texarkana | 57 | 50 | 56 | 1 |
 | KA20 | Thảm án hồ Bodom | 45 | 38 | 40 | 5 |
-| KA21 | Peter Bergmann | 42 | 35 | 36 | 6 |
+| KA21 | Peter Bergmann | 42 | 36 | 36 | 6 |
 | KA22 | Người canh chừng (The Watcher) | 40 | 34 | 38 | 2 |
 | KA23 | Ngôi nhà Amityville | 46 | 41 | 45 | 1 |
 | KA24 | Vụ Lizzie Borden | 45 | 42 | 44 | 1 |

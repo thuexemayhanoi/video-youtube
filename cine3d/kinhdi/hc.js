@@ -224,8 +224,8 @@ A.HC013 = { name: 'Leo cầu thang xoắn', build(K) {
   stair.add(cyl(K, .22, .22, 9, 'stone', '#6c675e', [0, 0, 0], null, 18));
   for (let i = -8; i < N; i++) { const p = new THREE.Group(); p.add(box(K, R, .07, .38, 'stone', '#77726a', [R / 2 + .18, i * dH, 0])); p.rotation.y = -i * dA; stair.add(p); }
   stair.add(new THREE.Mesh(new THREE.CylinderGeometry(R + .35, R + .35, 9, 32, 1, true), mat(K, 'stone', '#4d4944', { side: THREE.BackSide })));
-  const a = actor(K, 'NV019', { hold: { R: ['lantern', [0, -.02, 0], [0, 0, 0], { intensity: 2.2 }] } }, 1); a.position.set(.75, 0, 0); a.rotation.y = -Math.PI / 2 + .15; root.add(a);
-  return clip({ object: root, env: 'night', view: { pos: [-.55, 1.25, 1.75], aim: [.7, .95, -.1], fov: 52 } }, 2.4, (u, t) => {
+  const a = actor(K, 'NV019', { hold: { R: ['lantern', [0, -.02, 0], [0, 0, 0], { intensity: 2.2 }] } }, 1); a.position.set(.72, 0, 0); a.rotation.y = .12; root.add(a);
+  return clip({ object: root, env: 'night', view: { pos: [1.9, 2.0, -1.5], aim: [.6, .95, .25], fov: 46 } }, 2.4, (u, t) => {
     const ph = u / 2.4, c = Math.cos(ph * TAU); stair.rotation.y = ph * 2 * dA; stair.position.y = -ph * 2 * dH;
     let P = walkPose(C(a), ph, { stride: .65, lean: .12 }); P.kneeL[0] += Math.max(0, c) * .5; P.kneeR[0] += Math.max(0, -c) * .5; P.hipL[0] -= Math.max(0, c) * .3; P.hipR[0] -= Math.max(0, -c) * .3;
     pose(C(a), addPose(P, { shoulderR: [-.7 - P.shoulderR[0], 0, .1], elbowR: [-.9 - P.elbowR[0], 0, 0] })); blink(C(a), t, 'focused'); }); } };
@@ -266,22 +266,32 @@ A.HC016 = { name: 'Nhảy dù đêm (bóng xa)', build(K) {
   plane.add(cyl(K, 1.0, 1.0, 9, 'metal', '#3a3d42', [0, 2.6, -5], [Math.PI / 2, 0, 0], 20));
   const tail = new THREE.Mesh(new THREE.ConeGeometry(1.0, 3, 20), mat(K, 'metal', '#34373c')); tail.rotation.x = -Math.PI / 2; tail.position.set(0, 2.6, 1.0); plane.add(tail);
   plane.add(box(K, .2, 1.8, 1.6, 'metal', '#2e3135', [0, 3.9, .3]), box(K, .7, .04, 2.6, 'metal', '#55595f', [0, 1.05, 1.6], [-.68, 0, 0]));
+  plane.add(box(K, 4.2, .08, 1.1, 'metal', '#34373c', [0, 3.05, 1.5]), box(K, 15, .14, 2.4, 'metal', '#3a3d42', [0, 2.1, -6.2]));
+  for (let i = 0; i < 16; i++) plane.add(box(K, .02, .16, .2, 'emissive', '#e8c890', [1.0, 2.85, -9.2 + i * .55]));
+  for (const sx of [1, -1]) plane.add(cyl(K, .38, .38, 1.6, 'metal', '#2f3236', [sx * 1.35, 3.0, -.9], [Math.PI / 2, 0, 0], 14));
   const a = actor(K, 'NV022'); root.add(a); const sil = new THREE.MeshStandardMaterial({ color: '#101215', roughness: 1 }); a.traverse(o => { if (o.isMesh) o.material = sil; });
   const rain = particles(K, { n: 1600, box: [8, 6, 8], vel: [-.3, -7, 0], size: .02, c: '#9fb0c0', opacity: .6, center: [0, 3, 0] }); root.add(rain);
   const rl = new THREE.PointLight('#ff4030', 1.2, 6); rl.position.set(0, 3.2, 1.6); root.add(rl);
-  return clip({ object: root, env: 'night', view: { pos: [3.6, 1.6, 7.2], aim: [0, 1.4, 1.6], fov: 34 } }, 4, (u, t) => {
+  return clip({ object: root, env: 'night', view: { pos: [8.5, 1.4, 3.2], aim: [0, 2.0, -1.6], fov: 40 } }, 4, (u, t) => {
     const k = u / 4; a.position.set(0, Math.max(0, 2.0 - k * 2.6 * Math.tan(.68)), .7 + k * 2.6);
     pose(C(a), walkPose(C(a), u, { stride: .6 })); a.visible = k < .92; rl.intensity = Math.sin(t * 6) > .6 ? 1.2 : .18; rain.userData.update(t); }); } };
 
 A.HC017 = { name: 'Lái xe đêm', build(K) {
   const root = new THREE.Group(), a = actor(K, 'NV015'); hideSkirts(a); a.position.set(0, .05, 0); root.add(a);
-  root.add(box(K, .55, .14, .55, 'cloth', '#2a2522', [0, .48, -.02]), box(K, .55, .72, .12, 'cloth', '#2a2522', [0, .9, -.33], [-.12, 0, 0]), box(K, 1.6, .3, .5, 'plastic', '#1c1d20', [0, .92, .78]), box(K, 1.6, .02, .9, 'glass', '#203040', [0, 1.33, 1.15], [-.9, 0, 0]));
+  root.add(box(K, .55, .14, .55, 'cloth', '#2a2522', [0, .48, -.02]), box(K, .55, .72, .12, 'cloth', '#2a2522', [0, .9, -.33], [-.12, 0, 0]), box(K, 1.6, .3, .5, 'plastic', '#1c1d20', [.3, .92, .78]));
+  for (const x of [-.55, 1.15]) root.add(box(K, .06, .75, .06, 'plastic', '#16171a', [x, 1.38, 1.15], [-.6, 0, 0])); root.add(box(K, 1.8, .07, .07, 'plastic', '#16171a', [.3, 1.7, 1.38]), box(K, 1.8, 1.4, .05, 'plastic', '#0d0e10', [.3, .7, .98]));
+  root.add(box(K, 1.7, .05, 1.6, 'metal', '#2a2d33', [.3, 1.0, 1.85]));
+  const road = new THREE.Mesh(new THREE.PlaneGeometry(9, 60), mat(K, 'ground', '#1c1d1f')); road.rotation.x = -Math.PI / 2; road.position.set(.3, -.02, 31); root.add(road);
+  const dashes = []; for (let i = 0; i < 16; i++) { const d = box(K, .12, .01, 1.2, 'paper', '#d8d4c4', [-.6, .0, 3 + i * 3.4]); root.add(d); dashes.push(d); }
+  const posts = []; for (let i = 0; i < 12; i++) { const p = box(K, .08, .8, .08, 'paper', '#c9c4b2', [3.6, .4, 3 + i * 4.5333]); root.add(p); posts.push(p); }
+  const hl = new THREE.SpotLight('#fff0d0', 40, 30, .45, .6, 1.2); hl.position.set(.3, .8, 2.6); hl.target.position.set(.3, 0, 14); root.add(hl, hl.target);
   const wheel = new THREE.Mesh(new THREE.TorusGeometry(.19, .018, 8, 26), mat(K, 'plastic', '#111')); wheel.position.set(0, 1.0, .5); wheel.rotation.x = -1.1; root.add(wheel);
-  const sweep = new THREE.PointLight('#fff1cc', 0, 8, 1.4); root.add(sweep); const dash = new THREE.PointLight('#6fa0ff', .25, 1.5); dash.position.set(0, 1.0, .7); root.add(dash);
+  const sweep = new THREE.PointLight('#fff1cc', 0, 10, 1.4); root.add(sweep); const dash = new THREE.PointLight('#6fa0ff', .25, 1.5); dash.position.set(0, 1.0, .7); root.add(dash);
   const drive = addPose(sitP(a, { lean: .02 }), { shoulderL: [-1.05, 0, -.18], shoulderR: [-1.05, 0, .18], elbowL: [-.55, 0, 0], elbowR: [-.55, 0, 0], wristL: [0, 0, .3], wristR: [0, 0, -.3] });
-  return clip({ object: root, env: 'night', view: { pos: [.25, 1.45, -1.2], aim: [0, 1.15, .8], fov: 46 } }, 4, (u, t) => {
+  return clip({ object: root, env: 'night', view: { pos: [.62, 1.5, -1.05], aim: [.1, 1.12, 2.2], fov: 50 } }, 4, (u, t) => {
     const st = Math.sin(u / 4 * TAU) * .12; wheel.rotation.z = st * 2; pose(C(a), addPose(drive, { shoulderL: [st * .3, 0, 0], shoulderR: [-st * .3, 0, 0], head: [0, st * .4, 0] }));
-    const k = (u % 2) / 2; sweep.position.set(3 - k * 6, 1.4, 3 - k * 2); sweep.intensity = 6 * Math.sin(k * Math.PI); }); } };
+    const v = u * 6.8; dashes.forEach((d, i) => { d.position.z = 3 + ((i * 3.4 - v) % 54.4 + 54.4) % 54.4; }); posts.forEach((p, i) => { p.position.z = 3 + ((i * 4.5333 - v) % 54.4 + 54.4) % 54.4; });
+    const k = u / 4; sweep.position.set(-2.2, 1.2, 30 - k * 30); sweep.intensity = 3 * Math.sin(k * Math.PI); }); } };
 
 A.HC018 = { name: 'Trẻ em đi qua rừng', build(K) {
   const root = stage(K, { wall: false, floorC: '#2c3224' });

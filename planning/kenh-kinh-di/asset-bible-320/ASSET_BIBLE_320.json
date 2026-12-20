@@ -1,6 +1,6 @@
 {
  "title": "Asset Bible 320 · Kênh kinh dị (30 vụ án bí ẩn)",
- "updated": "2026-12-20 16:24 UTC",
+ "updated": "2026-12-20 16:26 UTC",
  "categories": {
   "NV": {
    "ten": "Nhân vật 3D",
@@ -5749,20 +5749,20 @@
     "KA21"
    ],
    "dung_chung": false,
-   "trang_thai": "Cần sửa (FAIL)",
-   "diem_qa": 4.6,
-   "xep_loai": "FAIL",
+   "trang_thai": "Đạt QA",
+   "diem_qa": 7.1,
+   "xep_loai": "PASS PRODUCTION",
    "loi_can_sua": [
-    "Vé ghi tiếng Việt (VÉ MỘT CHIỀU, TUYẾN, TỪ, ĐẾN) và tem ghi BƯU CHÍNH, không phải Ireland; sai quốc gia rõ ràng",
-    "Giá EUR 2.20 và tem 1€ ở năm 2009 là hợp lý với Ireland, nhưng văn bản và địa danh lại không phải Ireland",
-    "Tem trông như thẻ vuông màu trơn, thiếu răng cưa, hoa văn, hình ảnh nên không giống tem thư thật",
-    "Vé quá phẳng và sạch, thiếu nếp gấp, vết bẩn, độ dày giấy",
-    "Bố cục thưa, ánh sáng phẳng, chưa tạo được không khí bí ẩn điện ảnh",
-    "Chữ trên vé nhỏ, hơi mờ, tem 82 và 55 không phải mệnh giá tiền tệ rõ ràng",
-    "vòng hoa văn chống giả trên vé hơi nhòe"
+    "Bố cục hơi lệch, vé và tem nằm rải rác, chưa có tiêu điểm rõ",
+    "Ánh sáng còn phẳng, thiếu không khí bí ẩn tối và tương phản điện ảnh",
+    "Họa tiết trên tem và dấu bưu điện còn đơn giản, hơi mờ",
+    "Vé dạng gập hơi cứng, mép giấy thiếu nếp nhăn và độ mòn",
+    "Chữ trên vé hơi nhỏ, khó đọc ở khung hình xa",
+    "dấu sắc chữ Ó trong font mono nhỏ khó thấy",
+    "không logo hãng/bưu chính thật"
    ],
    "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
-   "tu_kiem_tra": "đã xem preview: Vé xe buýt một chiều 2009 thiết kế hư cấu (tuyến 17A, giờ, giá EUR, không logo hãng) + 3 tem bưu chính hư cấu răng cưa trên bàn gỗ. · 1220 tam giác (gồm bề mặt preview), build 174 ms"
+   "tu_kiem_tra": "đã xem preview: Sửa sau QA FAIL: vé xe buýt Ireland 2009 hư cấu song ngữ Anh/Ireland (RIVERLINE COUNTY BUS, SINGLE / AONTURAS, Eyre Square → Salthill, €2.20), giấy ố có độ dày, gấp đôi có nếp, lỗ bấm, dấu VALIDATED; 3 tem ÉIRE hư cấu răng cưa (alpha), hình hải đăng/thiên nga/xoắn ốc, mệnh giá €0.82/€0.55/€1.00, dấu hủy GAILLIMH; key ấm + bóng đổ. · 1318 tam giác (gồm bề mặt preview), build 192 ms"
   },
   {
    "id": "DC066",

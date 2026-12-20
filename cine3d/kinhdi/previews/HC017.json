@@ -1,0 +1,21 @@
+{
+ "id": "HC017",
+ "name": "Lái xe đêm",
+ "buildMs": 93,
+ "tris": 20658,
+ "meshes": 164,
+ "size": [
+  9,
+  1.9,
+  61.43
+ ],
+ "times": [
+  0,
+  1,
+  2,
+  3
+ ],
+ "ok": true,
+ "renderMs": 2378,
+ "errors": []
+}

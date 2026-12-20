@@ -1467,9 +1467,10 @@
   ],
   "shared": false,
   "status": "built",
-  "self_check": "đã xem preview: Vé xe buýt một chiều 2009 thiết kế hư cấu (tuyến 17A, giờ, giá EUR, không logo hãng) + 3 tem bưu chính hư cấu răng cưa trên bàn gỗ. · 1220 tam giác (gồm bề mặt preview), build 174 ms",
+  "self_check": "đã xem preview: Sửa sau QA FAIL: vé xe buýt Ireland 2009 hư cấu song ngữ Anh/Ireland (RIVERLINE COUNTY BUS, SINGLE / AONTURAS, Eyre Square → Salthill, €2.20), giấy ố có độ dày, gấp đôi có nếp, lỗ bấm, dấu VALIDATED; 3 tem ÉIRE hư cấu răng cưa (alpha), hình hải đăng/thiên nga/xoắn ốc, mệnh giá €0.82/€0.55/€1.00, dấu hủy GAILLIMH; key ấm + bóng đổ. · 1318 tam giác (gồm bề mặt preview), build 192 ms",
   "issues": [
-   "vòng hoa văn chống giả trên vé hơi nhòe"
+   "dấu sắc chữ Ó trong font mono nhỏ khó thấy",
+   "không logo hãng/bưu chính thật"
   ]
  },
  {

@@ -1,18 +1,18 @@
 {
  "id": "DC065",
- "name": "Vé xe buýt 2009 & tem",
- "buildMs": 174,
- "tris": 1220,
- "meshes": 20,
+ "name": "Vé xe buýt Ireland 2009 & tem ÉIRE (hư cấu)",
+ "buildMs": 192,
+ "tris": 1318,
+ "meshes": 24,
  "size": [
-  8.11,
-  3.83,
+  8,
+  3.65,
   8
  ],
  "times": [
   0
  ],
  "ok": true,
- "renderMs": 1318,
+ "renderMs": 1899,
  "errors": []
 }

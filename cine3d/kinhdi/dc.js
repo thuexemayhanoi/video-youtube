@@ -1145,14 +1145,42 @@ def('DC064', 'Túi nilon tím đựng quần áo & thùng rác kim loại', (K, 
   return [G, { surface: 'cobble', backWall: 'plaster', el: .3, az: .4, fit: .9, keyI: 2.2 }];
 });
 
-def('DC065', 'Vé xe buýt 2009 & tem', (K, P) => {
+def('DC065', 'Vé xe buýt Ireland 2009 & tem ÉIRE (hư cấu)', (K, P) => {
   const { THREE } = K, G = P.g();
-  const t = P.tex('busticket', 512, 220, (g, w, h) => { g.fillStyle = '#eef0e6'; g.fillRect(0, 0, w, h); g.fillStyle = '#1e7a4a'; g.fillRect(0, 0, w, 36); g.fillStyle = '#fff'; g.font = 'bold 20px "DejaVu Sans"'; g.fillText('VÉ MỘT CHIỀU · SINGLE · TICKET', 14, 25);
-    g.fillStyle = '#222'; g.font = '18px "DejaVu Sans Mono"'; ['TUYẾN / ROUTE   17A', 'TỪ / FROM   QUAY ST', 'ĐẾN / TO    HILL RD', '2009-01-31  23:47', 'EUR 2.20     No 0081'].forEach((s, i) => g.fillText(s, 14, 66 + i * 30)); g.strokeStyle = 'rgba(30,120,74,.3)'; for (let i = 0; i < 20; i++) { g.beginPath(); g.arc(w * .82, h * .6, 6 + i * 4, 0, 7); g.stroke(); } });
-  const s = P.sheet(.12, .052, P.paperMat(t, { color: '#e0e2d8', rough: .7 }), { seed: 65, curl: .04, lift: .002, seg: 6 }); s.rotation.y = .25; G.add(s);
-  const stamp = (k, col, val) => P.tex('stamp' + k, 160, 200, (g, w, h) => { g.fillStyle = '#f4f0e6'; g.fillRect(0, 0, w, h); g.fillStyle = col; g.fillRect(12, 12, w - 24, h - 24); g.fillStyle = '#f4f0e6'; g.font = 'bold 40px "DejaVu Serif"'; g.textAlign = 'center'; g.fillText(val, w / 2, h * .45); g.font = '14px "DejaVu Serif"'; g.fillText('BƯU CHÍNH', w / 2, h * .7); g.fillStyle = '#f4f0e6'; for (let i = 0; i < 10; i++) { g.beginPath(); g.arc(4 + i * 17, 0, 5, 0, 7); g.arc(4 + i * 17, h, 5, 0, 7); g.fill(); } });
-  [['#a83a2a', '55', .1, .04, -.3], ['#2a5a8a', '82', .14, -.02, .2], ['#3a7a3a', '1€', .06, -.05, .5]].forEach(([c, v, x, z, ry], i) => { const st = P.sheet(.026, .032, P.paperMat(stamp(i, c, v), { color: '#d8d4ca' }), { seed: 66 + i, lift: .002 + i * .0004, seg: 2 }); st.position.set(x, 0, z); st.rotation.y = ry; G.add(st); });
-  return [G, { surface: 'desk', el: .85, az: .2, fit: .9, keyI: 2.2 }];
+  // vé: giấy cũ, song ngữ Anh/Ireland, hãng hư cấu, không logo thật
+  const t = P.tex('busticket_ie', 640, 280, (g, w, h) => { P.paperBase(g, w, h, { color: '#e8e4d2', age: .6, seed: 651 });
+    g.fillStyle = '#1e6a48'; g.fillRect(0, 0, w, 44); g.fillStyle = '#f2eee0'; g.font = 'bold 24px "DejaVu Sans"'; g.fillText('RIVERLINE COUNTY BUS', 16, 30); g.font = '16px "DejaVu Sans"'; g.fillText('Bus an Chontae', 440, 30);
+    g.fillStyle = '#1a1a1a'; g.font = 'bold 26px "DejaVu Sans"'; g.fillText('SINGLE / AONTURAS', 16, 82);
+    g.font = '19px "DejaVu Sans Mono"'; ['ROUTE / BEALACH   17A', 'FROM / Ó    EYRE SQUARE', 'TO / GO     SALTHILL PROM', '31 JAN 2009    23:47', 'ADULT  €2.20   No 004181'].forEach((s, i) => g.fillText(s, 16, 116 + i * 30));
+    g.strokeStyle = 'rgba(30,106,72,.35)'; g.lineWidth = 1.5; for (let i = 0; i < 9; i++) { g.beginPath(); for (let x = 420; x < w - 14; x += 4) g.lineTo(x, 120 + i * 14 + Math.sin(x * .08 + i) * 5); g.stroke(); }
+    g.fillStyle = 'rgba(160,40,30,.75)'; g.font = 'bold 15px "DejaVu Sans Mono"'; g.save(); g.translate(470, 250); g.rotate(-.08); g.fillText('VALIDATED 23:48', 0, 0); g.restore();
+    g.strokeStyle = 'rgba(0,0,0,.25)'; g.setLineDash([4, 4]); g.beginPath(); g.moveTo(w / 2, 50); g.lineTo(w / 2, h); g.stroke(); g.setLineDash([]);
+    P.blotch(g, w, h, 6, 'rgba(120,90,40,A)', 20, 60, .12, 652); P.edgeBurn(g, w, h, 'rgba(110,80,30,A)', .5); });
+  t.wrapS = THREE.ClampToEdgeWrapping;
+  const TW = .14, TD = .06, th = .0012, edge = P.m('cloth', '#d6d0bc', { rough: .95 });
+  const half = (off) => { const m = t.clone(); m.needsUpdate = true; m.repeat.set(.5, 1); m.offset.set(off, 0); return new THREE.MeshStandardMaterial({ map: m, roughness: .95, envMapIntensity: .4 }); };
+  const back = P.m('cloth', '#ddd8c4', { rough: .95 });
+  const L = P.box(TW / 2, th, TD, [edge, edge, half(0), back, edge, edge], -TW / 4, th / 2, 0);
+  const hinge = P.g(); hinge.position.set(0, th, 0); hinge.rotation.z = .32; // nếp gấp giữa, nửa phải hơi dựng
+  hinge.add(P.box(TW / 2, th, TD, [edge, edge, half(.5), back, edge, edge], TW / 4, -th / 2, 0));
+  hinge.add(P.cyl(th * .6, th * .6, TD, edge, 0, -th / 2, 0, 6).rotateX(Math.PI / 2));
+  const ticket = P.g(L, hinge); ticket.add(P.cyl(.0035, .0035, th * 1.5, P.basic('#3a2a1a'), -.062, th / 2, -.02, 12)); // lỗ bấm
+  ticket.rotation.y = .18; ticket.position.set(-.035, 0, .012); G.add(ticket);
+  // tem ÉIRE hư cấu: răng cưa bằng alpha, hình minh họa nhỏ, mệnh giá €
+  const stamp = (k, col, val, draw) => P.tex('eire_stamp' + k, 200, 240, (g, w, h) => { g.clearRect(0, 0, w, h); g.fillStyle = '#f3efe2'; g.fillRect(8, 8, w - 16, h - 16);
+    g.globalCompositeOperation = 'destination-out'; for (let x = 8; x <= w - 8; x += 15) { g.beginPath(); g.arc(x, 8, 6, 0, 7); g.arc(x, h - 8, 6, 0, 7); g.fill(); } for (let y = 8; y <= h - 8; y += 15) { g.beginPath(); g.arc(8, y, 6, 0, 7); g.arc(w - 8, y, 6, 0, 7); g.fill(); } g.globalCompositeOperation = 'source-over';
+    g.fillStyle = col; g.fillRect(22, 22, w - 44, h - 44); g.save(); g.beginPath(); g.rect(30, 30, w - 60, h - 92); g.clip(); draw(g, w, h); g.restore();
+    g.fillStyle = '#f3efe2'; g.font = 'bold 22px "DejaVu Serif"'; g.textAlign = 'left'; g.fillText('ÉIRE', 30, h - 34); g.textAlign = 'right'; g.font = 'bold 22px "DejaVu Sans"'; g.fillText(val, w - 28, h - 34); });
+  const lighthouse = (g, w, h) => { g.fillStyle = '#cfe0ea'; g.fillRect(0, 0, w, h); g.fillStyle = '#4a6a80'; g.fillRect(0, h - 90, w, 60); g.fillStyle = '#f6f2e6'; g.beginPath(); g.moveTo(88, 150); g.lineTo(112, 150); g.lineTo(106, 60); g.lineTo(94, 60); g.fill(); g.fillStyle = '#a33'; g.fillRect(94, 90, 12, 14); g.fillRect(92, 50, 16, 12); g.fillStyle = '#ffd860'; g.beginPath(); g.moveTo(108, 56); g.lineTo(190, 36); g.lineTo(190, 70); g.fill(); };
+  const swan = (g, w, h) => { g.fillStyle = '#dfe9d8'; g.fillRect(0, 0, w, h); g.fillStyle = '#5a8a6a'; g.fillRect(0, 120, w, 40); g.fillStyle = '#fff'; g.beginPath(); g.ellipse(100, 118, 40, 16, 0, 0, 7); g.fill(); g.lineWidth = 9; g.strokeStyle = '#fff'; g.beginPath(); g.moveTo(70, 112); g.quadraticCurveTo(52, 60, 76, 58); g.stroke(); g.fillStyle = '#e08a20'; g.fillRect(76, 56, 12, 5); };
+  const spiral = (g, w, h) => { g.fillStyle = '#ead8b8'; g.fillRect(0, 0, w, h); g.strokeStyle = '#7a3a1a'; g.lineWidth = 5; [[70, 80], [130, 80], [100, 130]].forEach(([cx, cy]) => { g.beginPath(); for (let a = 0; a < 14; a += .2) g.lineTo(cx + Math.cos(a) * a * 2.3, cy + Math.sin(a) * a * 2.3); g.stroke(); }); };
+  [['#2a5a8a', '€0.82', lighthouse, .062, -.022, -.25], ['#3a7a3a', '€0.55', swan, .092, .006, .18], ['#9a3a26', '€1.00', spiral, .05, .036, -.05]].forEach(([c, v, d, x, z, ry], i) => {
+    const mat = new THREE.MeshStandardMaterial({ map: stamp(i, c, v, d), alphaTest: .5, roughness: .8, side: THREE.DoubleSide });
+    const st = P.sheet(.032, .038, mat, { seed: 66 + i, curl: .01, lift: .0006 + i * .0004, seg: 4 }); st.position.set(x, 0, z); st.rotation.y = ry; G.add(st); });
+  // dấu hủy tem gợn sóng
+  const pm = P.tex('postmark', 256, 128, (g, w, h) => { g.clearRect(0, 0, w, h); g.strokeStyle = 'rgba(25,25,30,.7)'; g.lineWidth = 3; g.beginPath(); g.arc(60, 64, 38, 0, 7); g.stroke(); g.font = 'bold 13px "DejaVu Sans"'; g.fillStyle = 'rgba(25,25,30,.7)'; g.fillText('GAILLIMH', 28, 60); g.fillText('02 II 09', 34, 78); for (let i = 0; i < 5; i++) { g.beginPath(); for (let x = 105; x < w; x += 4) g.lineTo(x, 34 + i * 15 + Math.sin(x * .1) * 5); g.stroke(); } });
+  const pmm = P.mesh(new THREE.PlaneGeometry(.05, .025), new THREE.MeshBasicMaterial({ map: pm, transparent: true, depthWrite: false }), .074, .0025, -.024); pmm.rotation.set(-Math.PI / 2, 0, -.15); G.add(pmm);
+  return [G, { surface: 'desk', el: .62, az: .25, fit: .98, key: '#ffd6a0', keyI: 2.1, keyDir: [-.7, .75, .35], rimI: 1 }];
 });
 
 def('DC066', 'Hộp thư đen trên cột gỗ', (K, P) => {
