@@ -1,0 +1,18 @@
+{
+ "id": "DC025",
+ "name": "Phiếu đăng ký khách sạn",
+ "buildMs": 174,
+ "tris": 2184,
+ "meshes": 24,
+ "size": [
+  11.29,
+  5.76,
+  8
+ ],
+ "times": [
+  0
+ ],
+ "ok": true,
+ "renderMs": 1605,
+ "errors": []
+}

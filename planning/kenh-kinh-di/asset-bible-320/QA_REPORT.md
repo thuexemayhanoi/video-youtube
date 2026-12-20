@@ -1,6 +1,6 @@
 # QA REPORT · Asset Bible 320
 
-Cập nhật: 2026-12-20 15:59 UTC. Sinh tự động bởi `tools/build_bible.py` từ `qa_results.json` (chấm bởi `tools/qa_score.py`).
+Cập nhật: 2026-12-20 16:04 UTC. Sinh tự động bởi `tools/build_bible.py` từ `qa_results.json` (chấm bởi `tools/qa_score.py`).
 
 Thang điểm: <5 FAIL (bắt buộc sửa) · 5–5,9 PASS BASIC · 6–6,9 PASS STANDARD · 7–7,9 PASS PRODUCTION · 8–10 PASS PREMIUM.
 
@@ -11,16 +11,16 @@ Bằng chứng: tài sản hình được render preview thật (`cine3d/kinhdi/
 | Hạng mục | Kế hoạch | Đã dựng | Đạt ≥5 | Điểm TB | Mới | Tái sử dụng | Điều chỉnh | Phân bố |
 |---|---|---|---|---|---|---|---|---|
 | NV Nhân vật 3D | 40 | 40 | 34 | 5.32 | 40 | 0 | 0 | FAIL: 6, PASS BASIC: 34 |
-| BC Bối cảnh 3D | 45 | 20 | 20 | 6.14 | 19 | 0 | 1 | PASS BASIC: 5, PASS STANDARD: 15, —: 25 |
-| TP Trang phục | 30 | 30 | 0 | — | 30 | 0 | 0 | —: 30 |
-| DC Đạo cụ, đồ vật | 75 | 20 | 18 | 5.96 | 20 | 0 | 0 | FAIL: 2, PASS BASIC: 5, PASS STANDARD: 13, —: 55 |
+| BC Bối cảnh 3D | 45 | 40 | 20 | 6.14 | 39 | 0 | 1 | PASS BASIC: 5, PASS STANDARD: 15, —: 25 |
+| TP Trang phục | 30 | 30 | 28 | 5.43 | 30 | 0 | 0 | FAIL: 2, PASS BASIC: 27, PASS STANDARD: 1 |
+| DC Đạo cụ, đồ vật | 75 | 20 | 20 | 6.4 | 20 | 0 | 0 | PASS BASIC: 1, PASS PRODUCTION: 1, PASS STANDARD: 18, —: 55 |
 | PT Phương tiện | 15 | 15 | 15 | 5.92 | 15 | 0 | 0 | PASS BASIC: 7, PASS STANDARD: 8 |
 | HC Hoạt cảnh nhân vật | 30 | 0 | 0 | — | 0 | 0 | 0 | —: 30 |
-| FX Hiệu ứng hình ảnh | 25 | 25 | 8 | 6.12 | 21 | 0 | 4 | PASS BASIC: 2, PASS STANDARD: 6, —: 17 |
+| FX Hiệu ứng hình ảnh | 25 | 25 | 24 | 5.97 | 21 | 0 | 4 | FAIL: 1, PASS BASIC: 9, PASS STANDARD: 15 |
 | AT Hiệu ứng âm thanh | 35 | 35 | 35 | 6.77 | 14 | 0 | 21 | PASS PRODUCTION: 9, PASS STANDARD: 26 |
 | NH Nhạc nền | 10 | 10 | 0 | — | 9 | 0 | 1 | —: 10 |
 | DH Đồ họa, bản đồ, hồ sơ | 15 | 0 | 0 | — | 0 | 0 | 0 | —: 15 |
-| **Tổng** | **320** | **195** | **130** | | 168 | 0 | 27 | |
+| **Tổng** | **320** | **215** | **176** | | 188 | 0 | 27 | |
 
 Video có danh sách tài sản: 30/30 · ID trùng: 0 · tài sản thiếu file: 0
 
@@ -32,63 +32,33 @@ Video có danh sách tài sản: 30/30 · ID trùng: 0 · tài sản thiếu fil
 - NV029 Nhà phát minh Pháp 1890 — Cần sửa (FAIL) · 4.5: Đầu bị cắt khỏi khung hình, không thấy rõ mặt và bộ râu rậm theo yêu cầu; Không xác nhận được độ tuổi khoảng 50 và râu rậm; Không thấy chi tiết đặc trưng của nhà phát minh như kính, dụng cụ hay đồng h
 - NV031 Cảnh sát London 1888 — Cần sửa (FAIL) · 4.5: Không có mũ custodian cao: đầu trần ở mặt sau, phía trước chỉ có một dải trắng mỏng nên không nhận ra là cảnh sát bobby; Đồng phục giống bộ jumpsuit/quần bó hiện đại, thiếu áo choàng dài đặc trưng, kh
 - NV036 Cảnh sát Phần Lan 1960 — Cần sửa (FAIL) · 4.5: Không thấy mũ kepi rõ ràng, đầu chỉ có dải trắng/đen nhỏ nên không đúng mô tả; Trông giống mục sư hoặc luật sư (cổ áo trắng dạng băng) hơn là cảnh sát; Thiếu huy hiệu, cầu vai, thắt lưng và các chi ti
-- BC021 Phố đô thị Mỹ 1930s–40s — Chưa dựng: 
-- BC022 Boong tàu buồm giữa biển sương — Chưa dựng: 
-- BC023 Khoang thuyền trưởng — Chưa dựng: 
-- BC024 Đảo Eilean Mòr & hải đăng — Chưa dựng: 
-- BC025 Phòng trực hải đăng — Chưa dựng: 
-- BC026 Khe đường sắt Cleveland 1930s — Chưa dựng: 
-- BC027 Siêu thị Nhật 1984 — Chưa dựng: 
-- BC028 Phố dân cư Nhật đêm — Chưa dựng: 
-- BC029 Cabin máy bay 1971 — Chưa dựng: 
-- BC030 Đường băng mưa đêm 1971 — Chưa dựng: 
-- BC031 Bờ sông Hudson 1841 — Chưa dựng: 
-- BC032 Nhà thi đấu & bãi đỗ xe 1978 — Chưa dựng: 
-- BC033 Rừng Hagley & cây du — Chưa dựng: 
-- BC034 Tường gạch phố cổ — Chưa dựng: 
-- BC035 Hiệu thuốc Mỹ 1982 — Chưa dựng: 
-- BC036 Ga & toa tàu đêm 1890 — Chưa dựng: 
-- BC037 Xưởng chế tạo máy quay 1888 — Chưa dựng: 
-- BC038 Phố đá lát sương mù thế kỷ 19 — Chưa dựng: 
-- BC039 Nhà gỗ nông thôn Mỹ ngoại cảnh — Chưa dựng: 
-- BC040 Nội thất nhà Nhật đêm 2000 — Chưa dựng: 
+- BC021 Phố đô thị Mỹ 1930s–40s — Đã dựng, chờ QA: biển neon vuông góc máy quay khó đọc
+- BC022 Boong tàu buồm giữa biển sương — Đã dựng, chờ QA: bánh lái/ca-bin đơn giản
+- BC023 Khoang thuyền trưởng — Đã dựng, chờ QA: giường nằm ngoài khung máy mặc định
+- BC024 Đảo Eilean Mòr & hải đăng — Đã dựng, chờ QA: bến tây khuất ngoài khung mặc định
+- BC025 Phòng trực hải đăng — Đã dựng, chờ QA: 
+- BC026 Khe đường sắt Cleveland 1930s — Đã dựng, chờ QA: sườn dốc màu sáng, khói nhà máy mờ
+- BC027 Siêu thị Nhật 1984 — Đã dựng, chờ QA: hàng hoá dạng hộp đơn giản
+- BC028 Phố dân cư Nhật đêm — Đã dựng, chờ QA: mặt nhà ít chi tiết
+- BC029 Cabin máy bay 1971 — Đã dựng, chờ QA: ghế dạng khối
+- BC030 Đường băng mưa đêm 1971 — Đã dựng, chờ QA: mặt đường chưa phản chiếu đèn
+- BC031 Bờ sông Hudson 1841 — Đã dựng, chờ QA: bờ đá tiền cảnh ít thấy trong khung mặc định
+- BC032 Nhà thi đấu & bãi đỗ xe 1978 — Đã dựng, chờ QA: 
+- BC033 Rừng Hagley & cây du — Đã dựng, chờ QA: cây du còn cách điệu
+- BC034 Tường gạch phố cổ — Đã dựng, chờ QA: 
+- BC035 Hiệu thuốc Mỹ 1982 — Đã dựng, chờ QA: 
+- BC036 Ga & toa tàu đêm 1890 — Đã dựng, chờ QA: mái vòm tối, khó đọc
+- BC037 Xưởng chế tạo máy quay 1888 — Đã dựng, chờ QA: ống kính nhỏ khó thấy
+- BC038 Phố đá lát sương mù thế kỷ 19 — Đã dựng, chờ QA: 
+- BC039 Nhà gỗ nông thôn Mỹ ngoại cảnh — Đã dựng, chờ QA: 
+- BC040 Nội thất nhà Nhật đêm 2000 — Đã dựng, chờ QA: tủ lạnh sát mép khung
 - BC041 Phố chính thị trấn nhỏ Mỹ — Chưa dựng: 
 - BC042 Bãi biển Rosses Point — Chưa dựng: 
 - BC043 Nhà ngoại ô Mỹ 2014 — Chưa dựng: 
 - BC044 Ngôi nhà Amityville — Chưa dựng: 
 - BC045 Đồi cát Provincetown — Chưa dựng: 
-- TP001 Áo trượt tuyết Liên Xô 1959 — Đã dựng, chờ QA: vạt áo ngắn hơi phồng ở hông
-- TP002 Đồ len mỏng đi tất — Đã dựng, chờ QA: 
-- TP003 Suit Úc 1948 không nhãn — Đã dựng, chờ QA: 
-- TP004 Quân phục cảnh sát Úc 1940s — Đã dựng, chờ QA: thân áo hơi khối
-- TP005 Áo khoác nữ châu Âu 1970 — Đã dựng, chờ QA: 
-- TP006 Đồ nông dân Bavaria 1920s — Đã dựng, chờ QA: 
-- TP007 Váy hầu gái Đức 1920s — Đã dựng, chờ QA: khăn choàng vai dạng khối
-- TP008 Vest & fedora Mỹ 1940s — Đã dựng, chờ QA: vạt măng tô hơi loe
-- TP009 Đồ thám tử Mỹ 1960s–70s — Đã dựng, chờ QA: 
-- TP010 Đồ nhạc công jazz 1919 — Đã dựng, chờ QA: 
-- TP011 Váy phụ nữ Mỹ 1910s — Đã dựng, chờ QA: blouse trắng sáng mạnh
-- TP012 Suit & áo mưa Brazil 1966 — Đã dựng, chờ QA: áo mưa nhựa sáng, phẳng
-- TP013 Đồng phục cảnh sát Brazil 1960s — Đã dựng, chờ QA: 
-- TP014 Đồ thủy thủ thế kỷ 19 — Đã dựng, chờ QA: gấu áo sau răng cưa nhẹ
-- TP015 Áo thuyền trưởng 1870s — Đã dựng, chờ QA: 
-- TP016 Áo mưa dầu gác hải đăng — Đã dựng, chờ QA: vạt áo loe rộng
-- TP017 Đồng phục cảnh sát Nhật — Đã dựng, chờ QA: 
-- TP018 Đồ thường ngày Nhật 1984 — Đã dựng, chờ QA: 
-- TP019 Vest đen & áo mưa 1971 — Đã dựng, chờ QA: 
-- TP020 Đồng phục tiếp viên 1971 — Đã dựng, chờ QA: 
-- TP021 Parka & jeans Mỹ 1978 — Đã dựng, chờ QA: 
-- TP022 Đồ trẻ em Anh 1940s — Đã dựng, chờ QA: 
-- TP023 Đồng phục cảnh sát Anh 1940s — Đã dựng, chờ QA: 
-- TP024 Blouse dược sĩ 1980s — Đã dựng, chờ QA: áo trắng sáng mạnh
-- TP025 Frock coat & mũ chóp — Đã dựng, chờ QA: 
-- TP026 Đồng phục bobby London 1888 — Đã dựng, chờ QA: 
-- TP027 Váy nữ thế kỷ 19 — Đã dựng, chờ QA: khăn choàng dạng khối
-- TP028 Đồ cắm trại Phần Lan 1960 — Đã dựng, chờ QA: 
-- TP029 Áo khoác tối & mũ lưỡi trai 2009 — Đã dựng, chờ QA: toàn màu tối, ít chi tiết
-- TP030 Đồng phục carabinieri 1970s — Đã dựng, chờ QA: 
-- DC015 Lều bạt rách — Cần sửa (FAIL) · 4.5: Lều trông như tấm bạt mỏng gập lại, trôi nổi trên mặt tuyết, không có điểm tiếp xúc hay bóng đổ nên không chạm đất; Chỉ có hai cọc mảnh, cấu trúc không đủ để đỡ tấm bạt; Không thấy tuyết phủ lên lều; 
-- DC017 Ủng nỉ & tất len — Cần sửa (FAIL) · 3.8: Không nhận ra ủng valenki: chỉ thấy một ống trụ cao, các khối đá tròn và một vật giống quai chuông, không có hình dáng ủng; Các khối xám giống đá cuội hơn là ủng nỉ, thiếu cổ ủng, mũi ủng và đế; Tất l
+- TP028 Đồ cắm trại Phần Lan 1960 — Cần sửa (FAIL) · 4.5: Áo len không có họa tiết Bắc Âu (màu xanh xám trơn); Không thấy áo gió bên ngoài rõ ràng; Quần dạ chỉ là ống màu nâu xám đơn giản, thiếu chất liệu; Hình khối thô, vai và tay áo phồng không tự nhiên; N
+- TP029 Áo khoác tối & mũ lưỡi trai 2009 — Cần sửa (FAIL) · 4.5: Không có mũ lưỡi trai rõ ràng: đầu chỉ có tóc/mũ đen tròn, không thấy lưỡi mũ phía trước; Mặt sau đầu có mảng sáng lạ, giống lỗi mesh hoặc texture; Áo khoác đen gần như hòa vào nền tối, thiếu chi tiết
 - DC021 Sách thơ & mẩu giấy 'Tamám Shud' — Chưa dựng: 
 - DC022 Bao thuốc & hộp diêm 1940s — Chưa dựng: 
 - DC023 Quần áo cắt nhãn & kéo — Chưa dựng: 
@@ -174,23 +144,7 @@ Video có danh sách tài sản: 30/30 · ID trùng: 0 · tài sản thiếu fil
 - HC028 Phóng viên chạy vào tòa soạn — Chưa dựng: 
 - HC029 Ghi chép sau dây phong tỏa — Chưa dựng: 
 - HC030 Viết bằng bút lông — Chưa dựng: 
-- FX009 Ánh lửa trại — Đã dựng, chờ QA: 
-- FX010 Diễn hoạt mật mã — Đã dựng, chờ QA: 
-- FX011 Neon nhấp nháy — Đã dựng, chờ QA: 
-- FX012 Đèn xoay cảnh sát — Đã dựng, chờ QA: thân xe tối giản
-- FX013 Chớp flash máy ảnh — Đã dựng, chờ QA: cảnh nền tối, máy ảnh khó nhận ra
-- FX014 Ánh đèn dầu lay động — Đã dựng, chờ QA: chuyển động bóng tinh tế, cần xem video để thấy rõ
-- FX015 Hơi thở lạnh — Đã dựng, chờ QA: ma-nơ-canh khối đơn giản (nhân vật thật lấy từ NV)
-- FX016 Chữ phấn hiện dần — Đã dựng, chờ QA: 
-- FX017 Tách lớp sự thật/truyền thuyết — Đã dựng, chờ QA: 
-- FX018 Hologram chuỗi ADN — Đã dựng, chờ QA: 
-- FX019 Chớp sáng xa trên trời — Đã dựng, chờ QA: 
-- FX020 Nhấp nháy máy chiếu cổ — Đã dựng, chờ QA: 
-- FX021 Bóng người dài trên tường — Đã dựng, chờ QA: 
-- FX022 Mặt nước gợn đêm — Đã dựng, chờ QA: mặt nước hơi xám
-- FX023 Chuyển cảnh giấy cũ cháy viền — Đã dựng, chờ QA: 
-- FX024 Băng giá trên kính — Đã dựng, chờ QA: 
-- FX025 Hoàng hôn chuyển đêm — Đã dựng, chờ QA: 
+- FX016 Chữ phấn hiện dần — Cần sửa (FAIL) · 4.5: Chữ trông như font in sạch, không phải nét phấn vẽ tay; thiếu kết cấu phấn, nét thô và độ trong không đều; Không thấy bụi phấn rơi ở bất kỳ mốc thời gian nào; Chữ hiện dần theo kiểu gõ chữ (typewriter
 - NH001 Drone chủ đề kênh — Đã dựng, chờ QA: 
 - NH002 Piano thưa u buồn — Đã dựng, chờ QA: 
 - NH003 Jazz 1919 tự sáng tác — Đã dựng, chờ QA: 
@@ -258,11 +212,34 @@ Video có danh sách tài sản: 30/30 · ID trùng: 0 · tài sản thiếu fil
 - BC017 Phố San Francisco đêm 1969 (5.6): Nhà Victorian quá khối hộp, thiếu bay window, mái dốc, trang trí đặc trưng; Độ dốc của phố không rõ, trông gần như phẳng; Sương mù quá đều và xám, ảnh tối và thiếu tương phản; Đèn đường chỉ là đốm cam
 - BC018 Phố French Quarter 1919 (5.6): Không thấy đèn khí đốt rõ ràng trên phố; Mặt đường đá ướt thiếu phản chiếu và chi tiết đá lát, trông phẳng và tối; Quá tối, mặt tiền tòa nhà gần như mất chi tiết; Ban công sắt uốn nhỏ, thô, thiếu hoa 
 - BC019 Phòng khách nhà gỗ cổ (5.8): Ghế bọc nhung chỉ là các khối hộp thô, không có chi tiết nhung, nút bọc hay chân ghế cổ điển; Giấy dán tường hoa quá tối và mờ, hoa chỉ là họa tiết sao mờ nhạt khó nhận ra; Đèn dầu nhỏ, trông giống đè
-- DC003 Kính lúp (5.6): Văn bản trên giấy bị lặp và chồng lên nhau, nhiều dòng đè lên nhau gây rối và trông như lỗi dựng; Kính lúp không có hiệu ứng phóng đại thật, vùng trong kính chỉ bị mờ/sáng trắng; Vành đồng không đủ xỉ
-- DC005 Đèn pin (5.8): Chùm sáng thể tích gần như không thấy, chỉ có một vệt sáng mờ trên sàn và không có tia sáng trong không khí; Hình khối đơn giản, ít chi tiết: thiếu kính/phản xạ ở đầu đèn, ít vít, đường nối và vân kim
-- DC008 Điện thoại quay số (5.8): Đĩa quay số phẳng và sáng trắng, thiếu lỗ ngón tay rõ ràng và không có số; Tổ hợp ống nghe và thân máy chưa thuyết phục: tay cầm mỏng, đế nhỏ, thân hình nêm, không có giá đỡ ống nghe; Dây xoắn ngắn, r
-- DC013 Tờ báo cũ (5.8): Tờ báo không gấp đôi như mô tả, chỉ có một nếp gấp rất mờ; Giấy chưa ngả vàng đủ rõ, màu hơi nhạt và sạch; Tên báo bị cắt ở hai mép (E GREYHAVEN COUR...); Tít lớn vẫn rõ nét, chưa mờ như yêu cầu; Cột 
-- DC016 Ván trượt tuyết gỗ (5.6): Ván trượt quá mảnh và mỏng, giống que hoặc cành cây hơn là ván trượt; Dây da và chỗ đặt chân gần như không thấy, chỉ có một móc nhỏ; Phần đầu ván cong chưa rõ, thiếu độ dày và vân gỗ; Tuyết phẳng, đơn
+- TP001 Áo trượt tuyết Liên Xô 1959 (5.2): Mũ trùm chỉ thấy mờ ở mặt sau, mặt trước gần như không có mũ; Không thấy găng len, bàn tay để trơ; Khối áo thô, ít nếp vải và không có chất liệu vải bạt rõ; Người mẫu cứng, đầu trơ trụi, vai phồng khô
+- TP002 Đồ len mỏng đi tất (5.4): Áo len gần như không có chi tiết len (không có đường gân, cổ áo, bo tay), trông như khối nhựa xám; Tất len không rõ: bàn chân hiện màu da ở mặt trước, tất không đủ nhận ra; Quần và áo cùng tông xám, t
+- TP003 Suit Úc 1948 không nhãn (5.6): Hình khối còn thô, người mẫu giống manequin đơn giản, tay chân cứng; Chất liệu len đan chỉ là noise, không thấy rõ họa tiết đan; Cà vạt đỏ nhỏ, cổ áo sơ mi mờ, ít chi tiết cổ áo/ve áo; Ánh sáng phẳng 
+- TP004 Quân phục cảnh sát Úc 1940s (5.6): Khuy đồng quá nhỏ, khó thấy trong ánh sáng tối; Mũ có vành nhưng vành ngắn, giống mũ lưỡi trai thủy thủ hơn mũ cảnh sát Úc; Chất liệu vải phẳng, thiếu nếp gấp và chi tiết như túi, ve áo, thắt lưng; Tỷ
+- TP005 Áo khoác nữ châu Âu 1970 (5.6): Không thấy khăn trùm đầu rõ ràng; chỉ có tóc giả sẫm trông như mũ bó; Mặt người mẫu có dải trắng như kính/băng che mắt, gây khó hiểu; Tay và bàn tay người mẫu quá đơn giản, tỷ lệ tay hơi dài; Dáng áo 
+- TP006 Đồ nông dân Bavaria 1920s (5.4): Hình khối rất thô, mannequin trơn, tay và đầu thiếu chi tiết; Không thấy rõ áo vải thô tay dài; tay trông như để trần nên thiếu lớp áo sơ mi; Chất liệu len, dạ và da thiếu texture, các màu nâu xám gần
+- TP007 Váy hầu gái Đức 1920s (5.6): Hình khối rất thô, low-poly, thiếu chi tiết vải len (nếp gấp, họa tiết); Khăn choàng chỉ là một khối nâu phẳng, không có độ rủ tự nhiên; Mặt người mẫu trống, tay và đầu nhỏ, tỷ lệ hơi cứng; Tạp dề trắ
+- TP008 Vest & fedora Mỹ 1940s (5.6): Vest hai hàng khuy màu xám bị trench che gần hết, chỉ thấy một phần nhỏ với vài khuy; Hình khối thô, low-poly, vai phồng và tay áo cứng như ống; Mũ fedora nhỏ, vành phẳng, thiếu nếp lõm trên đỉnh nên 
+- TP009 Đồ thám tử Mỹ 1960s–70s (5.6): Cổ áo sơ mi nhọn không rõ, cà vạt trông như nơ/cravat trắng thay vì cà vạt mảnh; Chất liệu tweed chỉ là noise đồng màu, thiếu họa tiết herringbone/houndstooth; Ve áo khoác và khuy gần như không có, dá
+- TP010 Đồ nhạc công jazz 1919 (5.6): Nơ đen không rõ, trông như cà vạt nhỏ trắng kèm hai dải đỏ giống vệt máu; Không thấy rõ quần dây đeo (suspenders), quần đen phẳng; Gilet sọc phẳng, thiếu chi tiết túi, cổ áo, đường may; Người mẫu cứng
+- TP011 Váy phụ nữ Mỹ 1910s (5.4): Khối thô, thiếu chi tiết ren trên áo blouse, chỉ là bề mặt trắng phẳng; Tạp dề phẳng, thiếu nếp gấp, dây buộc và chất liệu vải; Cổ cao không rõ nét, thiếu cổ áo ren và tay áo phồng đặc trưng thập niên
+- TP012 Suit & áo mưa Brazil 1966 (5.2): Áo mưa trông như áo khoác trắng đục, chưa thấy độ trong mờ của nhựa nên không thấy rõ suit xám bên trong; Suit xám gần như không phân biệt được, chỉ thấy cà vạt đen; Hình khối thô, vai phồng và tay áo
+- TP013 Đồng phục cảnh sát Brazil 1960s (5.6): Hình khối thô, người mẫu dạng mannequin thiếu chi tiết; Mũ kepi nhỏ và đơn giản, không có visor hay huy hiệu rõ ràng; Tay áo ngắn không rõ ràng, cánh tay trần có màu quá nhợt như nhựa; Thắt lưng da mả
+- TP014 Đồ thủy thủ thế kỷ 19 (5.2): Phần hông/quần bị hở, áo len cắt ngang tạo khe hở và lộ mesh giữa áo và quần; Quần bó, thiếu độ dày, không giống vải bạt (không có nếp gấp hay kết cấu); Ủng quá nhỏ, gần như không nhìn thấy, không rõ 
+- TP015 Áo thuyền trưởng 1870s (5.8): Ảnh quá tối, áo xanh đậm gần như lẫn vào nền, khó thấy chi tiết; Khuy đồng rất nhỏ, không nổi bật, khó nhận ra hai hàng khuy; Huy hiệu trên mũ nhỏ, mũ trông phẳng, thiếu lưỡi trai rõ ràng; Tư thế cứng
+- TP016 Áo mưa dầu gác hải đăng (5.6): Hình khối rất thô, áo như hình nón/chuông, thiếu nếp gấp và độ bóng đặc trưng của oilskin; Màu vàng nhạt/be, chưa đủ vàng sẫm như yêu cầu; Mũ sou'wester thiếu vành đuôi dài che gáy, trông giống mũ rộn
+- TP017 Đồng phục cảnh sát Nhật (5.6): Găng tay trắng không rõ: bàn tay trông như da trần, chưa đúng mô tả; Mũ nhỏ, vành không rõ, huy hiệu mũ mờ; Hình khối thô, vai và tay áo phồng không tự nhiên; Chất liệu vải phẳng, ít nếp gấp, chi tiết
+- TP018 Đồ thường ngày Nhật 1984 (5.2): Mũ lưỡi trai không rõ: trông như mũ đen tròn hoặc tóc, không có vành mũ; Quần không đủ ống rộng, ôm và hơi bó, kèm ủng cao không đúng mô tả; Khẩu trang nhỏ, màu trắng và khó nhận ra ở góc nhìn xa; Áo 
+- TP019 Vest đen & áo mưa 1971 (5.4): Áo vest đen gần như không thấy, chỉ lộ quần đen; thân trên bị áo mưa be che hết; Kính râm trông như mắt kính tròn nhỏ, không rõ là kính râm; Cà vạt đen và sơ mi trắng rất nhỏ, thiếu chi tiết; Hình khố
+- TP020 Đồng phục tiếp viên 1971 (5.4): Mũ nhỏ gần như không nhìn thấy, chỉ giống búi tóc nên thiếu phụ kiện đặc trưng của đồng phục tiếp viên; Thắt lưng rất mảnh, mờ, khó nhận ra; Người mẫu thô, tư thế cứng, mặt trống không đặc điểm; Thiếu
+- TP021 Parka & jeans Mỹ 1978 (5.2): Không thấy viền lông trên mũ parka, mũ chỉ là khối trơn ở phía sau; Quần jeans ống thẳng, không có dáng ống loe đặc trưng 1978; Giày thể thao nhỏ, trắng, thiếu chi tiết; Mặt người mẫu trống, tay chân 
+- TP022 Đồ trẻ em Anh 1940s (5.6): Áo len cổ V không rõ, trông giống áo khoác có ve áo và cổ áo sơ mi; Chất liệu len thiếu họa tiết đan, bề mặt phẳng; Mũ vải nhỏ, hình khối thô; Người mẫu cứng, tư thế thẳng đơ, tay và chân đơn giản; Án
+- TP023 Đồng phục cảnh sát Anh 1940s (5.6): Mũ custodian thiếu hình dạng vòm cao đặc trưng, trông giống mũ tròn phẳng; Áo choàng mưa quá cứng, dạng chuông thô, thiếu nếp vải và cổ/cape layer; Mặt và tay là hình khối trơn, ít chi tiết; Ánh sáng 
+- TP024 Blouse dược sĩ 1980s (5.4): Thẻ tên trống gần như không nhìn thấy; Sơ mi họa tiết chỉ lộ nhỏ ở cổ, khó nhận ra; Áo blouse bị cháy sáng, mất chi tiết nếp vải, túi, khuy; Hình khối thô, mặt gần như trống, tay chân cứng; Phần chân 
+- TP025 Frock coat & mũ chóp (5.8): Hình khối thô, người mẫu mannequin đơn giản, tay cứng và thẳng; Chi tiết gilet, cravat và găng tay mờ, khó phân biệt ở độ phân giải này; Chất liệu vải phẳng, thiếu nếp gấp, cổ áo và ve áo không rõ; Ph
+- TP026 Đồng phục bobby London 1888 (5.4): Mũ custodian thấp và bị cắt mất ở mép trên khung hình, chưa rõ dáng mũ cao đặc trưng; Không thấy rõ thắt lưng có đèn (bull's-eye lantern) ở hông; Chất liệu dạ phẳng, thiếu nếp vải và chi tiết; Cổ đứng
+- TP027 Váy nữ thế kỷ 19 (5.3): Không thấy bustle rõ ở góc nhìn sau, váy chỉ là hình chuông trơn; Mũ bonnet nhỏ và khó nhận ra, nhìn sau không có mũ; Khăn len là mảng màu be phẳng, thiếu nếp gấp và chất liệu; Cổ cao không rõ chi tiế
+- DC017 Ủng nỉ & tất len (5.6): Ủng trông như ống cống/ống nhựa trơn, thiếu kết cấu nỉ dạ và độ dày mềm của valenki; Đôi ủng quá cao và cứng, mũi ủng phẳng, thiếu đường cong tự nhiên; Tất len quá phẳng như tấm vải, không có độ phồng
 - PT004 Tàu tiếp tế hơi nước 1900 (5.6): Thân tàu trông như tấm phẳng nổi trên mặt nước, đáy lơ lửng, không có đường nước và bọt sóng; Thượng tầng và boong khá thô, ít chi tiết như lan can, xuồng cứu sinh, tời hàng; Cột buồm và dây chằng quá
 - PT006 Xe sedan Mỹ 1970s (5.8): Hình khối rất low-poly, thân xe phẳng và thiếu chi tiết; Mui vinyl không rõ, chỉ thấy kính và mui tối mờ, chưa thể hiện chất liệu vinyl; Màu xanh nhạt hơi nhạt và bệt, thiếu phản xạ và chiều sâu chất 
 - PT009 Xe buýt châu Âu (5.4): Chỉ có một kiểu xe hiện đại low-floor, không phân biệt được biến thể Na Uy 1970 và Ireland 2009; Thiết kế kiểu thập niên 2000 nên không đúng thời kỳ cho biến thể 1970; Hình khối thô, cửa là mảng đen p
@@ -272,38 +249,45 @@ Video có danh sách tài sản: 30/30 · ID trùng: 0 · tài sản thiếu fil
 - PT015 Xe điện New Orleans 1919 (5.8): Cần lấy điện (trolley pole) rất mảnh, chỉ thấy rõ ở một góc nhìn, thiếu dây điện trên cao; Hình khối thô, hộp phẳng; đầu toa gần như đen, thiếu chi tiết như đèn pha, cản, bậc lên xuống; Bogie và bánh 
 - FX007 Sóng biển & bọt (5.6): Sóng dạng dải ngang mịn như lớp sáp, thiếu đỉnh sóng và chuyển động vỡ sóng thực; Bọt trắng là các mảng phẳng, thiếu độ xốp và kết cấu bọt; Bãi cát có các mảng cát nổi lên giữa nước trông như lỗi, khô
 - FX008 Tia đèn hải đăng quét (5.8): Tháp rất đơn giản, thiếu chi tiết (không có sọc, ban công, cửa, lan can); Chùm sáng trông phẳng, giống hình nón 2D, thiếu cảm giác thể tích và bụi sương trong chùm; Đảo/đá nền mờ và dẹt, thiếu chất li
+- FX010 Diễn hoạt mật mã (5.6): Ký tự không xếp lại rõ ràng: chuyển cảnh từ đám ký tự sang chữ 'BẢN GIẢI MÃ' đột ngột, thiếu khung trung gian; Ký tự bay quá nhỏ và mờ, khó đọc là chữ cái hay mật mã; Chữ cuối nhỏ, giãn rộng, độ sáng 
+- FX011 Neon nhấp nháy (5.6): Biển neon chỉ là chữ HOTEL phẳng trên nền tối, không có khung ống neon hay chi tiết vật lý của biển; Quầng sáng đỏ hình elip phẳng, thiếu độ tỏa sáng tự nhiên và không chiếu sáng môi trường xung quanh
+- FX012 Đèn xoay cảnh sát (5.6): Thân xe/đèn là khối đen thô, khó nhận ra là xe cảnh sát hay đèn xoay, thiếu chi tiết; Chùm sáng đỏ/xanh dạng mảng phẳng, mép cứng, không có tia quét thể tích; Không có tường rõ ràng, ánh sáng chủ yếu 
+- FX013 Chớp flash máy ảnh (5.6): Cảnh nền chỉ là các khối hộp thô, không rõ chủ thể nên khó cảm nhận như ảnh chụp; Nguồn flash là một khối sáng nhỏ ở bên trái, hình dạng lạ, không giống đèn flash máy ảnh; Khung 2 gần như cháy trắng h
+- FX015 Hơi thở lạnh (5.8): Nhân vật rất thô, nhìn từ sau nên không thấy miệng; làn hơi bắt đầu từ cạnh đầu, không rõ phát ra từ miệng; Hơi thở là các đốm mờ mịn, thiếu độ xoáy và chi tiết khói; Chuyển động giữa các khung ít khá
+- FX017 Tách lớp sự thật/truyền thuyết (5.6): Ở khung 2 và 3, bên phải sepia chỉ là một mảng phẳng che phủ, không giữ lại bố cục cảnh nên giống tấm phủ hơn là tách đôi thật; Bên phải làm mất cả ngọn hải đăng và đảo ở các khung sau, nên so sánh mà
+- FX019 Chớp sáng xa trên trời (5.6): Tia chớp quá nhỏ, mảnh và mờ, chỉ xuất hiện ở 2 trong 4 khung; Đám mây là một khối mờ phẳng, thiếu chi tiết và độ sâu thể tích; Đường chân trời và núi là hình bóng thô, nửa dưới khung đen trống; Mây s
 
 ## Sẵn sàng theo video
 
 | Video | Vụ án | Tài sản | Đạt QA | Dùng chung | Đặc thù |
 |---|---|---|---|---|---|
-| KA01 | Thảm kịch đèo Dyatlov | 49 | 29 | 35 | 14 |
-| KA02 | Người đàn ông Somerton (Tamám Shud) | 54 | 29 | 47 | 7 |
-| KA03 | Người phụ nữ Isdal | 40 | 23 | 35 | 5 |
-| KA04 | Thảm án Hinterkaifeck | 52 | 30 | 46 | 6 |
-| KA05 | Kẻ sát nhân Zodiac | 51 | 32 | 49 | 2 |
-| KA06 | Kẻ cầm rìu New Orleans | 53 | 30 | 43 | 10 |
-| KA07 | Hai xác chết đeo mặt nạ chì | 39 | 19 | 31 | 8 |
-| KA08 | Tàu ma Mary Celeste | 43 | 21 | 33 | 10 |
-| KA09 | Ba người gác hải đăng Flannan | 53 | 26 | 43 | 10 |
-| KA10 | Quái nhân 21 khuôn mặt (Glico-Morinaga) | 50 | 27 | 44 | 6 |
-| KA11 | D.B. Cooper | 47 | 25 | 32 | 15 |
-| KA12 | Năm người hạt Yuba | 50 | 29 | 45 | 5 |
-| KA13 | Ai đã đặt Bella vào cây du? | 46 | 22 | 39 | 7 |
-| KA14 | Thuốc Tylenol tẩm độc Chicago | 46 | 25 | 39 | 7 |
-| KA15 | Sự biến mất của Louis Le Prince | 43 | 23 | 37 | 6 |
-| KA16 | Án rìu Villisca | 48 | 27 | 47 | 1 |
-| KA17 | Jack the Ripper | 49 | 25 | 44 | 5 |
-| KA18 | Thảm án Setagaya | 40 | 20 | 37 | 3 |
-| KA19 | Bóng ma Texarkana | 57 | 31 | 56 | 1 |
-| KA20 | Thảm án hồ Bodom | 45 | 25 | 40 | 5 |
-| KA21 | Peter Bergmann | 42 | 21 | 36 | 6 |
-| KA22 | Người canh chừng (The Watcher) | 40 | 23 | 38 | 2 |
-| KA23 | Ngôi nhà Amityville | 46 | 25 | 45 | 1 |
-| KA24 | Vụ Lizzie Borden | 45 | 27 | 44 | 1 |
-| KA25 | Người phụ nữ ở đồi cát (Lady of the Dunes) | 40 | 22 | 39 | 1 |
-| KA26 | Thược Dược Đen (Black Dahlia) | 49 | 29 | 48 | 1 |
-| KA27 | Đồ tể Cleveland | 40 | 21 | 39 | 1 |
-| KA28 | Quái vật Florence | 43 | 26 | 39 | 4 |
-| KA29 | Kẻ giết người hầu ở Austin | 38 | 22 | 38 | 0 |
-| KA30 | Cái chết của Mary Rogers | 46 | 23 | 43 | 3 |
+| KA01 | Thảm kịch đèo Dyatlov | 49 | 36 | 35 | 14 |
+| KA02 | Người đàn ông Somerton (Tamám Shud) | 54 | 34 | 47 | 7 |
+| KA03 | Người phụ nữ Isdal | 40 | 26 | 35 | 5 |
+| KA04 | Thảm án Hinterkaifeck | 52 | 36 | 46 | 6 |
+| KA05 | Kẻ sát nhân Zodiac | 51 | 36 | 49 | 2 |
+| KA06 | Kẻ cầm rìu New Orleans | 53 | 35 | 43 | 10 |
+| KA07 | Hai xác chết đeo mặt nạ chì | 39 | 23 | 31 | 8 |
+| KA08 | Tàu ma Mary Celeste | 43 | 25 | 33 | 10 |
+| KA09 | Ba người gác hải đăng Flannan | 53 | 31 | 43 | 10 |
+| KA10 | Quái nhân 21 khuôn mặt (Glico-Morinaga) | 50 | 31 | 44 | 6 |
+| KA11 | D.B. Cooper | 47 | 29 | 32 | 15 |
+| KA12 | Năm người hạt Yuba | 50 | 34 | 45 | 5 |
+| KA13 | Ai đã đặt Bella vào cây du? | 46 | 25 | 39 | 7 |
+| KA14 | Thuốc Tylenol tẩm độc Chicago | 46 | 27 | 39 | 7 |
+| KA15 | Sự biến mất của Louis Le Prince | 43 | 26 | 37 | 6 |
+| KA16 | Án rìu Villisca | 48 | 30 | 47 | 1 |
+| KA17 | Jack the Ripper | 49 | 29 | 44 | 5 |
+| KA18 | Thảm án Setagaya | 40 | 24 | 37 | 3 |
+| KA19 | Bóng ma Texarkana | 57 | 37 | 56 | 1 |
+| KA20 | Thảm án hồ Bodom | 45 | 28 | 40 | 5 |
+| KA21 | Peter Bergmann | 42 | 22 | 36 | 6 |
+| KA22 | Người canh chừng (The Watcher) | 40 | 25 | 38 | 2 |
+| KA23 | Ngôi nhà Amityville | 46 | 30 | 45 | 1 |
+| KA24 | Vụ Lizzie Borden | 45 | 31 | 44 | 1 |
+| KA25 | Người phụ nữ ở đồi cát (Lady of the Dunes) | 40 | 25 | 39 | 1 |
+| KA26 | Thược Dược Đen (Black Dahlia) | 49 | 32 | 48 | 1 |
+| KA27 | Đồ tể Cleveland | 40 | 24 | 39 | 1 |
+| KA28 | Quái vật Florence | 43 | 30 | 39 | 4 |
+| KA29 | Kẻ giết người hầu ở Austin | 38 | 25 | 38 | 0 |
+| KA30 | Cái chết của Mary Rogers | 46 | 29 | 43 | 3 |

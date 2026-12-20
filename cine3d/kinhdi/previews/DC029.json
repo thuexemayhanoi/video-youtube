@@ -1,0 +1,18 @@
+{
+ "id": "DC029",
+ "name": "Kèn trumpet & clarinet",
+ "buildMs": 92,
+ "tris": 5460,
+ "meshes": 45,
+ "size": [
+  22.09,
+  11.56,
+  13.08
+ ],
+ "times": [
+  0
+ ],
+ "ok": true,
+ "renderMs": 1785,
+ "errors": []
+}

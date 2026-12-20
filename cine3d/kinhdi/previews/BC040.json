@@ -1,0 +1,18 @@
+{
+ "id": "BC040",
+ "name": "Nội thất căn hộ Nhật Bản đêm 2000",
+ "buildMs": 77,
+ "tris": 402,
+ "meshes": 46,
+ "size": [
+  5.02,
+  2.4,
+  5.4
+ ],
+ "times": [
+  0
+ ],
+ "ok": true,
+ "renderMs": 1612,
+ "errors": []
+}

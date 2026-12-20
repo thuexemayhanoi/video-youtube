@@ -1,0 +1,18 @@
+{
+ "id": "DC038",
+ "name": "Áo mưa vải dầu treo móc",
+ "buildMs": 223,
+ "tris": 3500,
+ "meshes": 32,
+ "size": [
+  23.27,
+  4.65,
+  23.27
+ ],
+ "times": [
+  0
+ ],
+ "ok": true,
+ "renderMs": 1871,
+ "errors": []
+}

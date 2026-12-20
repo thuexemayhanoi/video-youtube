@@ -1,0 +1,18 @@
+{
+ "id": "DC040",
+ "name": "Thấu kính Fresnel hải đăng",
+ "buildMs": 83,
+ "tris": 11956,
+ "meshes": 42,
+ "size": [
+  58.14,
+  33.13,
+  41.69
+ ],
+ "times": [
+  0
+ ],
+ "ok": true,
+ "renderMs": 2289,
+ "errors": []
+}

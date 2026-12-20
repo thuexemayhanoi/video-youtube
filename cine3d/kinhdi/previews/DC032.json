@@ -1,0 +1,18 @@
+{
+ "id": "DC032",
+ "name": "Sổ tay nhỏ viết bút chì",
+ "buildMs": 197,
+ "tris": 2544,
+ "meshes": 33,
+ "size": [
+  10.52,
+  5.32,
+  8
+ ],
+ "times": [
+  0
+ ],
+ "ok": true,
+ "renderMs": 2119,
+ "errors": []
+}

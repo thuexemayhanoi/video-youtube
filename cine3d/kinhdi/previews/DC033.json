@@ -1,0 +1,18 @@
+{
+ "id": "DC033",
+ "name": "Chai rỗng & khăn tay gấp",
+ "buildMs": 98,
+ "tris": 7440,
+ "meshes": 20,
+ "size": [
+  8,
+  0.91,
+  8
+ ],
+ "times": [
+  0
+ ],
+ "ok": true,
+ "renderMs": 1904,
+ "errors": []
+}

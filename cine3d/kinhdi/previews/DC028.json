@@ -1,0 +1,18 @@
+{
+ "id": "DC028",
+ "name": "Máy hát quay tay 1919",
+ "buildMs": 292,
+ "tris": 2612,
+ "meshes": 29,
+ "size": [
+  27.93,
+  18.26,
+  25.54
+ ],
+ "times": [
+  0
+ ],
+ "ok": true,
+ "renderMs": 2111,
+ "errors": []
+}

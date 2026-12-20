@@ -1,0 +1,18 @@
+{
+ "id": "BC037",
+ "name": "Xưởng chế tạo máy quay phim 1888",
+ "buildMs": 81,
+ "tris": 1058,
+ "meshes": 47,
+ "size": [
+  12,
+  6,
+  8.5
+ ],
+ "times": [
+  0
+ ],
+ "ok": true,
+ "renderMs": 1488,
+ "errors": []
+}

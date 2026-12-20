@@ -1,0 +1,19 @@
+{
+ "id": "BC045",
+ "name": "Đồi cát Provincetown hoàng hôn",
+ "buildMs": 219,
+ "tris": 71614,
+ "meshes": 5,
+ "size": [
+  600,
+  600,
+  920
+ ],
+ "times": [
+  0,
+  2
+ ],
+ "ok": true,
+ "renderMs": 2052,
+ "errors": []
+}

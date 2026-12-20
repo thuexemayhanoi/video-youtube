@@ -1,0 +1,18 @@
+{
+ "id": "DC021",
+ "name": "Sách thơ & mẩu giấy 'Tamám Shud'",
+ "buildMs": 193,
+ "tris": 1280,
+ "meshes": 21,
+ "size": [
+  10.43,
+  5.55,
+  8.03
+ ],
+ "times": [
+  0
+ ],
+ "ok": true,
+ "renderMs": 1826,
+ "errors": []
+}

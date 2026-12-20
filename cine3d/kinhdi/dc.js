@@ -440,3 +440,318 @@ def('DC020', 'Vali da cổ', (K, P) => {
   const tag = P.mesh(new THREE.PlaneGeometry(.06, .035), P.paperMat(P.tex('lugtag', 128, 76, (g, w, h) => { g.fillStyle = '#d9c9a0'; g.fillRect(0, 0, w, h); P.hand(g, 'Hành lý', 10, 46, 24, '#222', 201); })), .12, .17, .21); tag.rotation.set(-.2, .3, .25); G.add(tag);
   return [G, { surface: 'floor', el: .3, az: .55, fit: .85 }];
 });
+
+// ======================================================================= LÔ 2 · DC021–DC040
+// mép giấy rách: alphaMap răng cưa
+const tornAlpha = (P, key, seed = 1) => P.tex('torn_' + key, 256, 128, (g, w, h) => { g.fillStyle = '#000'; g.fillRect(0, 0, w, h); g.fillStyle = '#fff'; g.beginPath();
+  let rr = seed * 9301 % 233280; const rnd = () => (rr = (rr * 9301 + 49297) % 233280) / 233280;
+  g.moveTo(6, 8 + rnd() * 6); for (let x = 6; x < w - 6; x += 6) g.lineTo(x, 4 + rnd() * 10); for (let y = 8; y < h - 8; y += 6) g.lineTo(w - 4 - rnd() * 10, y);
+  for (let x = w - 6; x > 6; x -= 6) g.lineTo(x, h - 4 - rnd() * 10); for (let y = h - 8; y > 8; y -= 6) g.lineTo(4 + rnd() * 10, y); g.closePath(); g.fill(); }, { srgb: false });
+
+def('DC021', "Sách thơ & mẩu giấy 'Tamám Shud'", (K, P) => {
+  const { THREE } = K, G = P.g();
+  const cover = P.tex('poetcover', 360, 512, (g, w, h) => { g.fillStyle = '#2b3a2c'; g.fillRect(0, 0, w, h); P.speck(g, w, h, 3000, 'rgba(0,0,0,.25)', 2, 3); P.blotch(g, w, h, 12, 'rgba(200,190,150,A)', 30, 120, .12, 4);
+    g.strokeStyle = '#b8964e'; g.lineWidth = 3; g.strokeRect(24, 24, w - 48, h - 48); g.strokeRect(32, 32, w - 64, h - 64);
+    g.fillStyle = '#c9a75a'; g.textAlign = 'center'; g.font = 'bold 34px "DejaVu Serif"'; g.fillText('THƠ CỔ', w / 2, 170); g.fillText('BA TƯ', w / 2, 214); g.font = 'italic 20px "DejaVu Serif"'; g.fillText('tuyển tập', w / 2, 260);
+    g.beginPath(); g.arc(w / 2, 340, 34, 0, 7); g.stroke(); for (let i = 0; i < 8; i++) { const a = i * TAU / 8; g.beginPath(); g.moveTo(w / 2 + Math.cos(a) * 14, 340 + Math.sin(a) * 14); g.lineTo(w / 2 + Math.cos(a) * 30, 340 + Math.sin(a) * 30); g.stroke(); }
+    P.edgeBurn(g, w, h, 'rgba(0,0,0,A)', .55); });
+  const bk = P.g(); const cm = new THREE.MeshStandardMaterial({ map: cover, roughness: .8 }), cloth = P.m('wood', '#26332a'), pages = P.tm('wood', P.tex('pageedge', 64, 64, (g, w, h) => { g.fillStyle = '#d9cba4'; g.fillRect(0, 0, w, h); for (let y = 0; y < h; y += 2) { g.fillStyle = `rgba(120,90,50,${.1 + (y * 37 % 10) / 60})`; g.fillRect(0, y, w, 1); } }), { rough: .9 });
+  bk.add(P.box(.14, .004, .2, [cloth, cloth, cm, cloth, cloth, cloth], 0, .026, 0)); bk.add(P.box(.14, .004, .2, cloth, 0, .002, 0)); bk.add(P.box(.134, .02, .194, pages, .002, .014, 0)); bk.add(P.cyl(.012, .012, .2, cloth, -.068, .014, 0, 12).rotateX(Math.PI / 2));
+  bk.rotation.y = .3; bk.position.set(-.04, 0, 0); G.add(bk);
+  const scrap = P.tex('tamamshud', 256, 128, (g, w, h) => { P.paperBase(g, w, h, { color: '#e4dcc4', age: .4, seed: 211, fibers: false }); g.fillStyle = '#1a1a1a'; g.font = 'italic 46px "Liberation Serif"'; g.textAlign = 'center'; g.fillText('Tamám Shud', w / 2, 80); });
+  const sm = new THREE.MeshStandardMaterial({ map: scrap, alphaMap: tornAlpha(P, 'ts', 3), alphaTest: .5, roughness: .9, side: THREE.DoubleSide, color: '#d6cfbf' });
+  const s = P.sheet(.07, .035, sm, { seed: 9, curl: .05, lift: .002, seg: 6 }); s.position.set(.1, 0, .07); s.rotation.y = -.25; G.add(s);
+  return [G, { surface: 'desk', el: .8, az: .35, fit: .85 }];
+});
+
+def('DC022', 'Bao thuốc & hộp diêm 1940s', (K, P) => {
+  const { THREE } = K, G = P.g();
+  const pack = P.tex('cigpack', 256, 360, (g, w, h) => { g.fillStyle = '#b9a77a'; g.fillRect(0, 0, w, h); g.fillStyle = '#6a1e1a'; g.fillRect(0, h * .3, w, h * .32); g.fillStyle = '#e8dcb8'; g.textAlign = 'center'; g.font = 'bold 38px "DejaVu Serif"'; g.fillText('No. 20', w / 2, h * .44);
+    g.font = '17px "DejaVu Serif"'; g.fillText('THUỐC LÁ THƯỢNG HẠNG', w / 2, h * .55); g.fillStyle = '#3a2a18'; g.font = 'italic 20px "DejaVu Serif"'; g.fillText('hai mươi điếu', w / 2, h * .8); g.strokeStyle = '#6a1e1a'; g.lineWidth = 4; g.strokeRect(10, 10, w - 20, h - 20); P.edgeBurn(g, w, h, 'rgba(60,40,10,A)', .35); });
+  const pm = new THREE.MeshStandardMaterial({ map: pack, roughness: .7 }), side = P.m('wood', '#a8966c');
+  // bao nằm ngửa, nắp mở lộ giấy bạc và 2 điếu
+  const pk = P.g(P.box(.055, .022, .085, [side, side, pm, side, side, side], 0, .011, 0)); pk.rotation.y = .3; pk.position.set(-.04, 0, 0); G.add(pk);
+  pk.add(P.box(.05, .004, .02, P.m('metal', '#c9c9c0', { rough: .35 }), 0, .023, -.033));
+  [-1, 1].forEach((s, i) => { const c = P.g(P.cyl(.0042, .0042, .07, P.m('cloth', '#efe9dc'), 0, 0, 0, 10), P.cyl(.0043, .0043, .02, P.m('cloth', '#c9a56a'), 0, -.025, 0, 10)); c.rotation.x = Math.PI / 2; c.position.set(s * .01, .027, -.035 - i * .012); pk.add(c); });
+  const mb = P.tex('matchbox', 256, 160, (g, w, h) => { g.fillStyle = '#d7c48a'; g.fillRect(0, 0, w, h); g.fillStyle = '#20304a'; g.beginPath(); g.arc(w * .5, h * .5, 46, 0, 7); g.fill(); g.fillStyle = '#d7c48a'; g.font = 'bold 30px "DejaVu Serif"'; g.textAlign = 'center'; g.fillText('DIÊM', w / 2, h * .56); P.edgeBurn(g, w, h, 'rgba(60,40,10,A)', .3); });
+  const strike = P.noiseTex('strike', '#5a3020', .35), mbm = new THREE.MeshStandardMaterial({ map: mb, roughness: .8 }), sm = new THREE.MeshStandardMaterial({ map: strike, roughness: 1 }), wm = P.m('wood', '#c9b089');
+  const box = P.g(); box.add(P.box(.036, .014, .052, [sm, sm, mbm, wm, wm, wm], 0, .007, 0));
+  const tray = P.g(P.box(.034, .002, .05, wm, 0, -.005, 0), P.box(.034, .012, .002, wm, 0, 0, .024), P.box(.034, .012, .002, wm, 0, 0, -.024), P.box(.002, .012, .05, wm, .016, 0, 0), P.box(.002, .012, .05, wm, -.016, 0, 0));
+  for (let i = 0; i < 9; i++) { const m = P.g(P.box(.002, .002, .042, P.m('wood', '#e0cfa8'), 0, 0, 0), P.mesh(new THREE.SphereGeometry(.0022, 6, 5), P.m('plastic', '#7a1a12'), 0, 0, .021)); m.scale.set(1, 1.3, 1); m.position.set(-.013 + i * .0032, .001 + (i % 2) * .002, 0); tray.add(m); }
+  tray.position.set(0, .008, .035); box.add(tray); box.position.set(.07, 0, .01); box.rotation.y = -.4; G.add(box);
+  const lone = P.g(P.box(.002, .002, .042, P.m('wood', '#e0cfa8')), P.mesh(new THREE.SphereGeometry(.0024, 6, 5), P.m('plastic', '#2a2018'), 0, 0, .021)); lone.position.set(.01, .0012, .07); lone.rotation.y = 1.1; G.add(lone);
+  return [G, { surface: 'desk', el: .7, az: .4, fit: .82 }];
+});
+
+def('DC023', 'Quần áo cắt nhãn & kéo nhỏ', (K, P) => {
+  const { THREE } = K, G = P.g();
+  const fab = P.tm('cloth', P.fabricTex('shirt', '#b8b2a2', 231, 2), { rough: .9 });
+  const body = P.rbox(.34, .03, .28, .012, fab, 0, .015, 0, 3); { const p = body.geometry.attributes.position; for (let i = 0; i < p.count; i++) if (p.getY(i) > 0) p.setY(i, p.getY(i) + Math.sin(p.getX(i) * 30) * .002 + Math.sin(p.getZ(i) * 21) * .0015); body.geometry.computeVertexNormals(); } G.add(body);
+  [-1, 1].forEach(s => { const sl = P.rbox(.09, .025, .2, .01, fab, s * .2, .012, .04, 3); sl.rotation.y = s * .5; G.add(sl); });
+  const collar = P.torus(.07, .014, fab, 0, .034, -.08, Math.PI * 1.3, 8, 24); collar.rotation.x = Math.PI / 2; collar.rotation.z = Math.PI * .85; collar.scale.set(1, 1, .5); G.add(collar);
+  const cut = P.tex('labelcut', 128, 64, (g, w, h) => { g.fillStyle = '#7c7666'; g.fillRect(0, 0, w, h); g.strokeStyle = '#efe9dc'; g.lineWidth = 2; for (let i = 0; i < 18; i++) { const x = 6 + i * 6.5; g.beginPath(); g.moveTo(x, 4); g.lineTo(x + (i % 3) - 1, 12 + (i % 4) * 2); g.stroke(); g.beginPath(); g.moveTo(x, h - 4); g.lineTo(x + 1, h - 12 - (i % 3) * 2); g.stroke(); } });
+  const lab = P.mesh(new THREE.PlaneGeometry(.04, .018), new THREE.MeshStandardMaterial({ map: cut, roughness: 1, side: THREE.DoubleSide }), 0, .032, -.03); lab.rotation.x = -Math.PI / 2; G.add(lab);
+  for (let i = 0; i < 4; i++) G.add(P.cyl(.005, .005, .003, P.m('plastic', '#e9e4d6'), 0, .031, .0 + i * .05, 12));
+  // kéo nhỏ (kéo cắt chỉ)
+  const sc = P.g(), steel = P.m('metal', '#b9bcc0', { rough: .25 }), dark = P.m('metal', '#2a2a2a', { rough: .5 });
+  [-1, 1].forEach(s => { const bl = P.mesh(new THREE.ConeGeometry(.006, .07, 4), steel, s * .003, .004, .035); bl.rotation.set(Math.PI / 2, 0, Math.PI / 4); bl.scale.set(1, 1, .3); sc.add(bl);
+    const ring = P.torus(.011, .0025, dark, s * .013, .004, -.012, TAU, 6, 18); ring.rotation.x = Math.PI / 2; sc.add(ring); const arm = P.box(.003, .003, .02, dark, s * .006, .004, -.002); arm.rotation.y = s * .4; sc.add(arm); });
+  sc.add(P.cyl(.0025, .0025, .005, steel, 0, .006, .004, 8)); sc.position.set(.22, 0, .12); sc.rotation.y = -.7; G.add(sc);
+  return [G, { surface: 'desk', el: .75, az: .3, fit: .85 }];
+});
+
+def('DC024', 'Hộ chiếu không ảnh & tóc giả', (K, P) => {
+  const { THREE } = K, G = P.g();
+  const pp = (col, seed, label) => P.tex('passport' + seed, 256, 360, (g, w, h) => { g.fillStyle = col; g.fillRect(0, 0, w, h); P.speck(g, w, h, 2000, 'rgba(0,0,0,.2)', 1.6, seed); g.fillStyle = 'rgba(214,190,120,.9)'; g.strokeStyle = 'rgba(214,190,120,.9)'; g.textAlign = 'center';
+    g.font = 'bold 24px "DejaVu Serif"'; g.fillText(label, w / 2, 70); g.lineWidth = 3; g.beginPath(); g.arc(w / 2, 175, 46, 0, 7); g.stroke(); g.beginPath(); for (let i = 0; i < 5; i++) { const a = -Math.PI / 2 + i * TAU / 5 * 2; g.lineTo(w / 2 + Math.cos(a) * 30, 175 + Math.sin(a) * 30); } g.closePath(); g.stroke();
+    g.font = 'bold 30px "DejaVu Serif"'; g.fillText('PASSPORT', w / 2, 290); P.edgeBurn(g, w, h, 'rgba(0,0,0,A)', .4); });
+  [['#5a1a22', 1, 'REPUBLIC'], ['#1a2a4a', 2, 'FEDERAL STATE'], ['#1f3a2a', 3, 'KINGDOM']].forEach(([c, sd, lb], i) => {
+    const m = new THREE.MeshStandardMaterial({ map: pp(c, sd, lb), roughness: .6 }), sideM = P.m('wood', c), pg = P.m('wood', '#e6dfcc');
+    const b = P.g(P.box(.088, .002, .125, [sideM, sideM, m, sideM, sideM, sideM], 0, .008, 0), P.box(.086, .006, .122, pg, .001, .004, 0), P.box(.088, .002, .125, sideM, 0, .001, 0));
+    b.position.set(-.1 + i * .045, i * .009, -.02 + i * .03); b.rotation.y = .2 - i * .25; G.add(b); });
+  // một cuốn mở: trang thông tin, ô ảnh để trống
+  const info = P.tex('ppinfo', 360, 256, (g, w, h) => { g.fillStyle = '#e4dccb'; g.fillRect(0, 0, w, h); g.strokeStyle = 'rgba(120,140,160,.25)'; for (let i = 0; i < 40; i++) { g.beginPath(); g.arc(w / 2, h / 2, 10 + i * 6, 0, 7); g.stroke(); }
+    g.strokeStyle = '#777'; g.setLineDash([4, 3]); g.strokeRect(20, 40, 100, 130); g.setLineDash([]); g.fillStyle = '#888'; g.font = '12px "DejaVu Sans"'; g.fillText('(không có ảnh)', 28, 110);
+    g.fillStyle = '#333'; g.font = '13px "DejaVu Sans Mono"'; ['Surname / Họ: — — —', 'Given names: — — —', 'Date of birth: 19 — —', 'Place: — — —'].forEach((t, i) => g.fillText(t, 140, 60 + i * 30)); g.fillStyle = 'rgba(40,40,40,.6)'; g.font = '14px "DejaVu Sans Mono"'; g.fillText('P<<XXX<<<<<<<<<<<<<<<<<<<<<<<<<<', 20, 220); g.fillText('0000000<0XXX0000000<<<<<<<<<<<<<', 20, 240); });
+  const op = P.sheet(.17, .12, P.paperMat(info), { seed: 24, curl: .02, lift: .006 }); op.position.set(.02, 0, .12); op.rotation.y = -.1; G.add(op);
+  G.add(P.box(.17, .004, .122, P.m('wood', '#1a2a4a'), .02, .002, .12).rotateY(-.1));
+  // tóc giả nâu
+  const hair = P.tex('wighair', 256, 256, (g, w, h) => { g.fillStyle = '#3a2416'; g.fillRect(0, 0, w, h); const r = K.rng(5); for (let i = 0; i < 1600; i++) { const x = r() * w; g.strokeStyle = `rgba(${90 + r() * 60},${60 + r() * 30},${30 + r() * 20},${.3 + r() * .4})`; g.lineWidth = 1; g.beginPath(); g.moveTo(x, 0); g.bezierCurveTo(x + 10, h * .3, x - 10, h * .6, x + (r() - .5) * 30, h); g.stroke(); } });
+  const hm = new THREE.MeshPhysicalMaterial({ map: hair, roughness: .55, sheen: .5, sheenColor: new THREE.Color('#a07050') });
+  const wig = P.mesh(new THREE.SphereGeometry(.09, 32, 20, 0, TAU, 0, Math.PI * .62), hm, .15, 0, -.06); { const p = wig.geometry.attributes.position, r = K.rng(2); for (let i = 0; i < p.count; i++) { const y = p.getY(i); const k = 1 + (1 - y / .09) * .25 + (r() - .5) * .03; p.setX(i, p.getX(i) * k); p.setZ(i, p.getZ(i) * k * .95); p.setY(i, y * .75); } wig.geometry.computeVertexNormals(); }
+  wig.position.y = -.015; G.add(wig);
+  return [G, { surface: 'desk', el: .65, az: .35, fit: .85 }];
+});
+
+def('DC025', 'Phiếu đăng ký khách sạn', (K, P) => {
+  const { THREE } = K, G = P.g();
+  const t = P.tex('hotelcard', 512, 340, (g, w, h) => { P.paperBase(g, w, h, { color: '#ece6d4', age: .35, seed: 251 }); g.fillStyle = '#2a2a2a'; g.font = 'bold 26px "DejaVu Serif"'; g.fillText('GUEST REGISTRATION', 24, 40); g.font = '14px "DejaVu Sans"'; g.fillText('Phiếu đăng ký lưu trú · No. 0117', 24, 62);
+    g.strokeStyle = 'rgba(40,40,40,.7)'; g.lineWidth = 1.2; [['Họ tên / Name', 110], ['Quốc tịch / Nationality', 160], ['Ngày đến / Arrival', 210], ['Phòng / Room', 260], ['Chữ ký / Signature', 310]].forEach(([l, y], i) => {
+      g.fillStyle = '#444'; g.font = '13px "DejaVu Sans"'; g.fillText(l, 24, y - 22); g.beginPath(); g.moveTo(24, y); g.lineTo(w - 24, y); g.stroke();
+      P.scribble(g, 40, y - 4, i === 3 ? 60 : 230 + i * 20, 1, 20, 'rgba(25,35,80,.75)', 252 + i); });
+    P.blotch(g, w, h, 4, 'rgba(25,35,80,A)', 20, 60, .2, 9); });
+  const c = P.sheet(.2, .133, P.paperMat(t), { seed: 25, wave: .1 }); c.rotation.y = .15; G.add(c);
+  const pen = P.g(P.cyl(.005, .006, .13, P.m('dark', '#1a1a1a'), 0, 0, 0, 12), P.cyl(.0055, .0055, .02, P.m('metal', '#c9b07a'), 0, .03, 0, 12), P.cone(.005, .015, P.m('metal', '#c9b07a'), 0, -.072, 0, 12)); pen.children[2].rotation.x = Math.PI;
+  pen.rotation.set(Math.PI / 2, 0, .9); pen.position.set(.09, .006, .07); G.add(pen);
+  const bell = P.g(P.lathe([[0, 0], [.03, 0], [.03, .004], [.026, .012], [.018, .026], [.006, .03], [0, .031]], P.m('metal', '#c8c2b0', { rough: .2 }), 24), P.cyl(.003, .003, .01, P.m('metal', '#999'), 0, .035, 0, 8));
+  bell.position.set(-.13, 0, -.07); G.add(bell);
+  const key = P.g(P.cyl(.003, .003, .05, P.m('metal', '#a8854a'), 0, 0, 0, 8).rotateZ(Math.PI / 2), P.rbox(.03, .006, .045, .01, P.m('wood', '#6a1e1a'), .04, 0, 0)); key.position.set(-.06, .004, .09); key.rotation.y = .5; G.add(key);
+  return [G, { surface: 'desk', el: .8, az: .2, fit: .9 }];
+});
+
+def('DC026', 'Chùm chìa khóa cũ', (K, P) => {
+  const { THREE } = K, G = P.g(), iron = P.tm('metal', P.rustTex('keys', '#45403a', .7), { rough: .7, metal: .8 }), brass = P.m('metal', '#a8854a', { rough: .4 });
+  const ring = P.torus(.035, .003, brass, 0, .003, 0, TAU, 8, 40); ring.rotation.x = Math.PI / 2; G.add(ring);
+  for (let i = 0; i < 5; i++) { const a = -.9 + i * .45, L = .07 + (i % 3) * .015, k = P.g();
+    const bow = P.torus(.011, .0028, iron, 0, 0, 0, TAU, 6, 16); bow.rotation.x = Math.PI / 2; k.add(bow);
+    k.add(P.cyl(.0028, .0028, L, iron, 0, 0, -.011 - L / 2, 8).rotateX(Math.PI / 2));
+    k.add(P.box(.004, .003, .003, iron, 0, 0, -.015)); k.add(P.box(.012 + (i % 2) * .004, .003, .008, iron, .007, 0, -.011 - L + .006)); k.add(P.box(.006, .003, .003, iron, .01, 0, -.011 - L + .012));
+    k.position.set(Math.cos(a) * .035, .004 + i * .0035, Math.sin(a) * .035); k.rotation.y = -a - Math.PI / 2 + (i - 2) * .08; G.add(k); }
+  return [G, { surface: 'desk', el: .85, az: .4, fit: .85 }];
+});
+
+def('DC027', 'Cửa sập gác mái & thang gỗ', (K, P) => {
+  const { THREE } = K, G = P.g(), wood = P.tm('wood', P.woodTex('attic', '#6a4a2c', '#2e1e10', { seed: 27, planks: 6 }), { rough: .8 }), iron = P.tm('metal', P.rustTex('hatch', '#2a2826', .5), { rough: .6, metal: .8 });
+  const H = 2.4, nf = m => { m.traverse(o => o.userData.noFit = true); return m; };
+  const plaster = P.tm('stone', P.wallTex('plaster'), { rough: 1, color: '#8a8478' });
+  // trần lớn có ô mở 0,6 × 1,0 (không tính vào khung)
+  const ceil = P.g(P.box(4, .06, 9, wood, -2.3, 0, 0), P.box(4, .06, 9, wood, 2.3, 0, 0), P.box(.6, .06, 4, wood, 0, 0, -2.5), P.box(.6, .06, 4, wood, 0, 0, 2.5));
+  ceil.position.y = H; G.add(nf(ceil));
+  // khung ô cửa + bên trong gác tối, có ánh lạnh hắt xuống
+  const frame = P.g(P.box(.68, .1, .06, wood, 0, -.02, -.53), P.box(.68, .1, .06, wood, 0, -.02, .53), P.box(.06, .1, 1.12, wood, -.33, -.02, 0), P.box(.06, .1, 1.12, wood, .33, -.02, 0)); frame.position.y = H; G.add(frame);
+  const attic = P.g(P.box(1.6, .02, 2, P.basic('#08080a'), 0, H + .7, 0)); [[-.8, 0], [.8, 0]].forEach(([x]) => attic.add(P.box(.02, .7, 2, P.m('wood', '#1c140c'), x, H + .35, 0))); attic.add(P.box(.08, .08, 2, P.m('wood', '#2a1c10'), 0, H + .55, 0)); G.add(nf(attic));
+  const shaft = new THREE.SpotLight('#9fb0d0', 4, 4, .6, .7, 2); shaft.position.set(.3, H + .65, -.4); shaft.target.position.set(0, 0, .4); G.add(shaft, shaft.target);
+  // nắp gỗ đai sắt, then cài, treo bản lề, mở rủ xuống
+  const door = P.g(P.box(.56, .035, .98, wood, .28, 0, 0)); door.add(P.box(.5, .012, .05, iron, .28, -.023, -.35)); door.add(P.box(.5, .012, .05, iron, .28, -.023, .35));
+  door.add(P.cyl(.008, .008, .12, iron, .5, -.03, .1, 8).rotateZ(Math.PI / 2)); door.add(P.box(.04, .02, .03, iron, .44, -.03, .1)); [-.35, .35].forEach(z => door.add(P.cyl(.012, .012, .06, iron, 0, 0, z, 8).rotateX(Math.PI / 2)));
+  door.position.set(-.3, H - .02, 0); door.rotation.z = -1.25; G.add(door);
+  // tường góc
+  const bw = P.mesh(new THREE.PlaneGeometry(9, H), plaster, 0, H / 2, -1.6); G.add(nf(bw)); const rw = P.mesh(new THREE.PlaneGeometry(9, H), plaster, 3.2, H / 2, 0); rw.rotation.y = -Math.PI / 2; G.add(nf(rw)); const lw = P.mesh(new THREE.PlaneGeometry(4, H), plaster, -1.9, H / 2, 0); lw.rotation.y = Math.PI / 2; G.add(nf(lw));
+  G.add(nf(P.box(6, .1, .02, wood, 0, .05, -1.59)));
+  // thang tựa mép ô cửa
+  const lad = P.g(); [-.2, .2].forEach(x => lad.add(P.box(.05, 2.55, .03, wood, x, 1.275, 0))); for (let i = 0; i < 8; i++) lad.add(P.cyl(.016, .016, .4, wood, 0, .28 + i * .29, 0, 8).rotateZ(Math.PI / 2));
+  lad.position.set(.05, 0, 1.0); lad.rotation.x = -.2; G.add(lad);
+  const bulb = new THREE.PointLight('#ffb870', 3.5, 7, 2); bulb.position.set(-1.5, 1.9, -1.2); G.add(bulb); G.add(nf(P.mesh(new THREE.SphereGeometry(.04, 10, 8), P.glow('#ffcf90', 3), -1.5, 1.9, -1.2)));
+  return [G, { surface: 'floor', backdrop: false, el: -.42, aimY: 1.55, az: .5, fit: 1.0, keyI: 1.8, keyDir: [.5, .6, .7] }];
+});
+
+def('DC028', 'Máy hát quay tay 1919', (K, P) => {
+  const { THREE } = K, G = P.g(), wood = P.tm('wood', P.woodTex('gramo', '#5a2a14', '#2a1006', { seed: 28 }), { rough: .35 }), brass = P.m('metal', '#c29a4e', { rough: .25 });
+  G.add(P.rbox(.32, .14, .32, .01, wood, 0, .07, 0)); G.add(P.box(.34, .02, .34, wood, 0, .145, 0)); G.add(P.box(.34, .015, .34, wood, 0, .007, 0));
+  const rec = P.tex('shellac', 256, 256, (g, w, h) => { g.fillStyle = '#0c0c0c'; g.beginPath(); g.arc(128, 128, 127, 0, 7); g.fill(); g.strokeStyle = 'rgba(255,255,255,.06)'; for (let r = 50; r < 126; r += 2) { g.beginPath(); g.arc(128, 128, r, 0, 7); g.stroke(); }
+    g.fillStyle = '#7a2a1e'; g.beginPath(); g.arc(128, 128, 42, 0, 7); g.fill(); g.fillStyle = '#e8d8a8'; g.font = 'bold 13px "DejaVu Serif"'; g.textAlign = 'center'; g.fillText('BẢN THU 1919', 128, 120); g.font = '10px "DejaVu Serif"'; g.fillText('78 vòng/phút', 128, 142); });
+  G.add(P.cyl(.13, .13, .012, P.m('cloth', '#3a1a12'), 0, .158, 0, 40)); const disc = P.mesh(new THREE.CircleGeometry(.125, 48), new THREE.MeshPhysicalMaterial({ map: rec, roughness: .25, clearcoat: .8 }), 0, .1655, 0); disc.rotation.x = -Math.PI / 2; G.add(disc);
+  G.add(P.cyl(.004, .004, .02, brass, 0, .17, 0, 8));
+  G.add(P.tube([[.14, .2, -.12], [.13, .22, -.05], [.07, .2, .03], [.05, .18, .05]], .006, brass, 16, 8)); G.add(P.cyl(.014, .014, .02, brass, .05, .175, .05, 16));
+  G.add(P.cyl(.015, .02, .06, brass, .14, .18, -.12, 12));
+  const horn = P.lathe([[.008, 0], [.012, .1], [.02, .2], [.04, .3], [.08, .38], [.15, .44], [.2, .46]], new THREE.MeshPhysicalMaterial({ color: '#c29a4e', metalness: 1, roughness: .25, side: THREE.DoubleSide }), 40);
+  horn.rotation.set(-1.2, 0, -.4); horn.position.set(.14, .2, -.12); G.add(horn);
+  const crank = P.g(P.cyl(.005, .005, .08, brass, 0, 0, 0, 8).rotateZ(Math.PI / 2), P.box(.01, .06, .01, brass, .04, -.03, 0), P.cyl(.008, .008, .03, wood, .055, -.06, 0, 8).rotateZ(Math.PI / 2)); crank.position.set(.2, .08, .05); G.add(crank);
+  return [G, { surface: 'desk', el: .3, az: .7, fit: .9 }];
+});
+
+def('DC029', 'Kèn trumpet & clarinet', (K, P) => {
+  const { THREE } = K, G = P.g(), brass = P.m('metal', '#b89048', { rough: .32 }), ebony = P.m('dark', '#111'), silver = P.m('metal', '#d0d0d0', { rough: .2 });
+  const tr = P.g(), r = .0055;
+  tr.add(P.sweep([[-.2, 0, 0], [.1, 0, 0], [.16, 0, 0], [.18, 0, .035], [.16, 0, .07], [.1, 0, .07], [-.05, 0, .07], [-.11, 0, .07], [-.13, 0, .035], [-.11, 0, 0]], () => r, brass, { n: 90, rs: 10, caps: false }));
+  const bell = P.lathe([[r, 0], [.007, .08], [.012, .13], [.025, .17], [.05, .2], [.06, .205]], new THREE.MeshPhysicalMaterial({ color: '#b89048', metalness: 1, roughness: .3, side: THREE.DoubleSide }), 32); bell.rotation.z = -Math.PI / 2; bell.position.set(-.12, 0, .07); tr.add(bell);
+  for (let i = 0; i < 3; i++) { tr.add(P.cyl(.009, .009, .07, brass, -.02 + i * .022, 0, .035, 16)); tr.add(P.cyl(.006, .006, .02, silver, -.02 + i * .022, .045, .035, 12)); tr.add(P.cyl(.009, .009, .004, silver, -.02 + i * .022, .056, .035, 16)); }
+  const mp = P.lathe([[0, 0], [.008, 0], [.01, .01], [.004, .03], [.0045, .05]], silver, 16); mp.rotation.z = Math.PI / 2; mp.position.set(-.2, 0, 0); tr.add(mp);
+  tr.rotation.set(0, .35, 0); tr.position.set(-.02, .0095, -.12); G.add(tr);
+  const cl = P.g(P.lathe([[0, 0], [.007, 0], [.0075, .52], [.012, .58], [.032, .63], [.034, .64], [0, .64]], ebony, 24)); for (let i = 0; i < 9; i++) { const t = P.torus(.0085, .0012, silver, 0, .1 + i * .05, 0, TAU, 4, 16); t.rotation.x = Math.PI / 2; cl.add(t); }
+  for (let i = 0; i < 6; i++) cl.add(P.box(.004, .02, .003, silver, .008, .15 + i * .06, 0));
+  cl.add(P.cyl(.006, .004, .05, P.m('plastic', '#1a1a1a'), 0, -.025, 0, 12)); cl.rotation.set(0, .15, -Math.PI / 2); cl.position.set(-.3, .009, .1); G.add(cl);
+  return [G, { surface: 'felt', el: .55, az: .3, fit: .85 }];
+});
+
+def('DC030', 'Bản nhạc in 1919', (K, P) => {
+  const G = P.g();
+  const cover = P.tex('sheetcover', 420, 560, (g, w, h) => { P.paperBase(g, w, h, { color: '#e2d6b6', age: .6, seed: 301 }); const cols = ['#b8442e', '#2e4a6a', '#d8a83a', '#1a1a1a'];
+    for (let i = 0; i < 9; i++) { g.fillStyle = cols[i % 4]; g.globalAlpha = .75; g.beginPath(); g.arc(w * (.2 + (i * .37) % .7), h * (.25 + (i * .23) % .45), 30 + (i * 17) % 60, 0, 7); g.fill(); }
+    g.globalAlpha = 1; for (let i = 0; i < 6; i++) { g.strokeStyle = '#1a1a1a'; g.lineWidth = 4; g.beginPath(); g.moveTo(0, h * .15 + i * 40); g.lineTo(w, h * .1 + i * 52); g.stroke(); }
+    g.filter = 'blur(3px)'; g.fillStyle = '#1a1a1a'; g.font = 'bold 40px "DejaVu Serif"'; g.textAlign = 'center'; g.fillText('KHÚC CA CUỐI', w / 2, h * .82); g.filter = 'none'; g.font = '18px "DejaVu Serif"'; g.fillText('dành cho dương cầm · 1919', w / 2, h * .9); });
+  const inner = P.tex('sheetinner', 420, 560, (g, w, h) => { P.paperBase(g, w, h, { color: '#e6dcc0', age: .5, seed: 302 }); const r = K.rng(303); g.strokeStyle = '#222'; g.fillStyle = '#111';
+    for (let s = 0; s < 8; s++) { const y0 = 60 + s * 62; g.lineWidth = 1; for (let l = 0; l < 5; l++) { g.beginPath(); g.moveTo(30, y0 + l * 7); g.lineTo(w - 30, y0 + l * 7); g.stroke(); }
+      for (let x = 60; x < w - 40; x += 22 + r() * 8) { const y = y0 + Math.floor(r() * 9) * 3.5; g.beginPath(); g.ellipse(x, y, 4.5, 3.2, -.4, 0, 7); g.fill(); g.beginPath(); g.moveTo(x + 4, y); g.lineTo(x + 4, y - 22); g.stroke(); }
+      g.beginPath(); g.moveTo(w - 30, y0); g.lineTo(w - 30, y0 + 28); g.stroke(); } });
+  const b = P.sheet(.21, .28, P.paperMat(inner), { seed: 32, wave: .2 }); b.position.set(.09, 0, .02); b.rotation.y = -.1; G.add(b);
+  const a = P.sheet(.21, .28, P.paperMat(cover), { seed: 31, wave: .2, lift: .004 }); a.position.set(-.06, 0, 0); a.rotation.y = .12; G.add(a);
+  return [G, { surface: 'desk', el: 1.0, az: .1, fit: .92 }];
+});
+
+def('DC031', 'Mặt nạ chì thô', (K, P) => {
+  const { THREE } = K, G = P.g();
+  const lead = P.tm('metal', P.tex('leadsheet', 256, 128, (g, w, h) => { g.fillStyle = '#6c6e70'; g.fillRect(0, 0, w, h); P.speck(g, w, h, 3000, 'rgba(0,0,0,.18)', 2, 4); P.speck(g, w, h, 1000, 'rgba(255,255,255,.1)', 2, 5); P.blotch(g, w, h, 14, 'rgba(40,40,40,A)', 10, 40, .3, 6);
+    g.strokeStyle = 'rgba(30,30,30,.5)'; const r = K.rng(8); for (let i = 0; i < 10; i++) { g.beginPath(); g.moveTo(r() * w, r() * h); g.lineTo(r() * w, r() * h); g.stroke(); } }), { rough: .75, metal: .6 });
+  // tấm chì cắt thô, hai lỗ mắt hình chữ nhật, mép gập
+  const mask = (seed) => { const r = K.rng(seed), sh = new THREE.Shape(); sh.moveTo(-.09, -.03); sh.lineTo(.09 + (r() - .5) * .006, -.032); sh.lineTo(.095, .03 + (r() - .5) * .006); sh.lineTo(-.088, .033); sh.closePath();
+    [-1, 1].forEach(s => { const hp = new THREE.Path(); const cx = s * .038; hp.moveTo(cx - .018, -.006); hp.lineTo(cx + .018, -.007); hp.lineTo(cx + .017, .009); hp.lineTo(cx - .017, .008); hp.closePath(); sh.holes.push(hp); });
+    const geo = new THREE.ExtrudeGeometry(sh, { depth: .002, bevelEnabled: false, curveSegments: 4 }); const p = geo.attributes.position;
+    for (let i = 0; i < p.count; i++) { const x = p.getX(i); p.setZ(i, p.getZ(i) - x * x * 2.5 + (r() - .5) * .0008); } geo.computeVertexNormals();
+    const uvs = geo.attributes.uv; for (let i = 0; i < uvs.count; i++) uvs.setXY(i, (p.getX(i) + .1) * 5, (p.getY(i) + .04) * 12);
+    const g = P.g(K.mesh(geo, lead)); g.add(P.box(.18, .006, .003, lead, 0, .034, -.002)); [-1, 1].forEach(s => { const e = P.torus(.003, .0012, P.m('metal', '#555'), s * .092, 0, -.02, TAU, 4, 8); g.add(e); }); return g; };
+  const m1 = mask(1); m1.rotation.x = -Math.PI / 2 + .05; m1.position.set(-.05, .012, 0); m1.rotation.z = .2; G.add(m1);
+  const m2 = mask(2); m2.rotation.x = -Math.PI / 2 - .05; m2.position.set(.07, .014, .08); m2.rotation.z = -.4; G.add(m2);
+  G.add(P.tube([[-.142, .006, .02], [-.2, .004, .06], [-.22, .003, .12], [-.18, .003, .16]], .0015, P.m('cloth', '#8a7a5a'), 12, 4));
+  return [G, { surface: 'grass', el: .7, az: .4, fit: .85, key: '#ffe0b0', light: { sunI: .45, fill: .2 } }];
+});
+
+def('DC032', 'Sổ tay nhỏ viết bút chì', (K, P) => {
+  const { THREE } = K, G = P.g();
+  const pg = (seed, words) => P.tex('pnote' + seed, 300, 420, (g, w, h) => { P.paperBase(g, w, h, { color: '#ece4cc', age: .35, seed }); P.ruled(g, w, h, 24, 50, 'rgba(90,120,170,.35)');
+    words.forEach((t, i) => P.hand(g, t, 34, 70 + i * 24, 18, 'rgba(70,70,70,.88)', seed + i, { font: '"DejaVu Sans"', slant: -.1 })); P.scribble(g, 34, 70 + words.length * 24, w - 70, 6, 24, 'rgba(70,70,70,.7)', seed + 50); });
+  G.add(P.box(.205, .006, .145, P.m('wood', '#2a3a4a'), 0, .003, 0));
+  const L = P.sheet(.1, .14, P.paperMat(pg(321, ['16/8', 'Hẹn 16:30', 'mang theo …', 'đợi tín hiệu'])), { seed: 32, curl: .02, lift: .0065 }); L.position.x = -.051; G.add(L);
+  const Rr = P.sheet(.1, .14, P.paperMat(pg(331, ['ghi nhớ:', '— không nói với ai'])), { seed: 33, curl: .02, lift: .0065 }); Rr.position.x = .051; G.add(Rr);
+  for (let i = 0; i < 9; i++) { const sp = P.torus(.005, .001, P.m('metal', '#999'), 0, .009, -.06 + i * .015, TAU, 4, 10); sp.rotation.y = Math.PI / 2; G.add(sp); }
+  const pencil = P.g(P.cyl(.0045, .0045, .12, P.m('plastic', '#c8a23a'), 0, 0, 0, 6), P.cone(.0045, .015, P.m('wood', '#d8b88a'), 0, -.0675, 0, 6), P.cone(.0015, .005, P.m('dark', '#222'), 0, -.073, 0, 6), P.cyl(.0047, .0047, .01, P.m('metal', '#b0a080'), 0, .065, 0, 8), P.cyl(.0045, .0045, .008, P.m('plastic', '#c26a6a'), 0, .074, 0, 8));
+  pencil.children[1].rotation.x = Math.PI; pencil.children[2].rotation.x = Math.PI; pencil.rotation.set(Math.PI / 2, 0, -.6); pencil.position.set(.12, .006, .09); G.add(pencil);
+  return [G, { surface: 'desk', el: .95, az: .15, fit: .9 }];
+});
+
+def('DC033', 'Chai rỗng & khăn tay gấp', (K, P) => {
+  const { THREE } = K, G = P.g();
+  const glass = new THREE.MeshPhysicalMaterial({ color: '#7fae8c', roughness: .05, transmission: .8, thickness: .006, ior: 1.5, transparent: true, opacity: .7, side: THREE.DoubleSide });
+  const b = P.lathe([[0, .001], [.035, .001], [.037, .01], [.037, .15], [.03, .18], [.014, .21], [.012, .25], [.014, .255], [.0125, .26]], glass, 32); b.rotation.z = Math.PI / 2; const bg = P.g(b); bg.position.set(.13, .037, .13); bg.rotation.y = .35; b.castShadow = false; G.add(bg);
+  const hkT = P.tex('hanky', 256, 256, (g, w, h) => { g.fillStyle = '#e9e6dc'; g.fillRect(0, 0, w, h); g.strokeStyle = 'rgba(150,140,120,.4)'; g.lineWidth = 3; g.strokeRect(14, 14, w - 28, h - 28); P.speck(g, w, h, 1200, 'rgba(0,0,0,.05)', 1.5, 3); });
+  const hk = P.tm('cloth', hkT, { rough: 1, color: '#a8a49a' });
+  [0, 1, 2, 3].forEach(i => { const s = P.rbox(.12 - i * .002, .003, .12 - i * .002, .0015, hk, -.09, .0015 + i * .0032, -.06); s.rotation.y = .15 + i * .02; G.add(s); });
+  return [G, { surface: 'grass', el: .5, az: .4, fit: .85, key: '#ffe0b0', light: { sunI: .45, fill: .2 } }];
+});
+
+def('DC034', 'La bàn trong hộp gỗ & hải đồ', (K, P) => {
+  const { THREE } = K, G = P.g();
+  const chart = P.tex('seachart', 800, 600, (g, w, h) => { P.paperBase(g, w, h, { color: '#dccf9e', age: .7, seed: 341 }); const r = K.rng(342);
+    g.fillStyle = 'rgba(160,140,90,.5)'; g.strokeStyle = '#4a3a20'; g.lineWidth = 2; g.beginPath(); g.moveTo(0, h * .2); for (let x = 0; x <= w * .45; x += 10) g.lineTo(x, h * .2 + Math.sin(x * .05) * 20 + r() * 12 + x * .4); g.lineTo(0, h); g.closePath(); g.fill(); g.stroke();
+    g.strokeStyle = 'rgba(60,60,100,.35)'; g.lineWidth = 1; for (let i = 0; i < 16; i++) { const a = i * TAU / 16; g.beginPath(); g.moveTo(w * .65, h * .5); g.lineTo(w * .65 + Math.cos(a) * 600, h * .5 + Math.sin(a) * 600); g.stroke(); }
+    g.beginPath(); g.arc(w * .65, h * .5, 70, 0, 7); g.stroke(); g.fillStyle = 'rgba(40,40,70,.7)'; g.font = '13px "DejaVu Serif"'; for (let i = 0; i < 40; i++) g.fillText(String(5 + Math.floor(r() * 60)), w * .45 + r() * w * .5, r() * h);
+    g.font = 'italic 26px "DejaVu Serif"'; g.fillStyle = '#3a2a18'; g.fillText('Hải đồ vùng biển phía Bắc', 30, 50); g.strokeStyle = '#3a2a18'; g.strokeRect(10, 10, w - 20, h - 20); });
+  G.add(P.sheet(.48, .36, P.paperMat(chart), { seed: 34, wave: .3, crumple: .05, seg: 16 }));
+  const wood = P.tm('wood', P.woodTex('compbox', '#6a3a1c', '#2a1408', { seed: 34, w: 256, h: 256 }), { rough: .35 }), brass = P.m('metal', '#c09a50', { rough: .3 });
+  const bx = P.g(); bx.add(P.box(.12, .02, .12, wood, 0, .01, 0)); [.055, -.055].forEach(z => bx.add(P.box(.12, .02, .01, wood, 0, .03, z))); [.055, -.055].forEach(x => bx.add(P.box(.01, .02, .12, wood, x, .03, 0)));
+  const lid = P.g(P.box(.12, .008, .12, wood, 0, 0, -.06)); lid.position.set(0, .04, -.06); lid.rotation.x = 1.9; bx.add(lid);
+  bx.add(P.cyl(.045, .045, .018, brass, 0, .028, 0, 32));
+  const rose = P.tex('compassrose', 256, 256, (g, w, h) => { g.fillStyle = '#efe6cc'; g.beginPath(); g.arc(128, 128, 126, 0, 7); g.fill(); g.strokeStyle = '#222'; for (let i = 0; i < 32; i++) { const a = i * TAU / 32, l = i % 4 ? 118 : 100; g.beginPath(); g.moveTo(128 + Math.cos(a) * 110, 128 + Math.sin(a) * 110); g.lineTo(128 + Math.cos(a) * l, 128 + Math.sin(a) * l); g.stroke(); }
+    [['#8a1a1a', -Math.PI / 2], ['#222', Math.PI / 2]].forEach(([c, a0]) => { g.fillStyle = c; g.beginPath(); g.moveTo(128 - 10, 128); g.lineTo(128 + Math.cos(a0) * 95, 128 + Math.sin(a0) * 95); g.lineTo(128 + 10, 128); g.closePath(); g.fill(); });
+    g.fillStyle = '#222'; g.font = 'bold 24px "DejaVu Serif"'; g.textAlign = 'center'; g.fillText('N', 128, 30); g.fillText('S', 128, 244); g.fillText('E', 236, 136); g.fillText('W', 20, 136); });
+  const face = P.mesh(new THREE.CircleGeometry(.04, 40), new THREE.MeshStandardMaterial({ map: rose, roughness: .5 }), 0, .0375, 0); face.rotation.x = -Math.PI / 2; face.rotation.z = .4; bx.add(face);
+  const gl = P.mesh(new THREE.SphereGeometry(.041, 24, 6, 0, TAU, 0, .4), new THREE.MeshPhysicalMaterial({ color: '#fff', roughness: 0, transparent: true, opacity: .12 }), 0, .02, 0); gl.castShadow = false; bx.add(gl);
+  bx.position.set(.06, 0, .03); bx.rotation.y = -.3; G.add(bx);
+  const div = P.g(P.box(.003, .003, .11, brass, -.006, 0, 0), P.box(.003, .003, .11, brass, .006, 0, 0)); div.children[0].rotation.y = .06; div.children[1].rotation.y = -.06; div.position.set(-.12, .004, -.04); div.rotation.y = .9; G.add(div);
+  return [G, { surface: 'deck', el: .85, az: .3, fit: .9 }];
+});
+
+def('DC035', 'Bánh lái tàu & dây thừng', (K, P) => {
+  const { THREE } = K, G = P.g(), wood = P.tm('wood', P.woodTex('wheel', '#6a4220', '#2e1a08', { seed: 35, w: 256, h: 256 }), { rough: .45 }), brass = P.m('metal', '#b8924a', { rough: .35 });
+  const wh = P.g(); wh.add(P.torus(.36, .028, wood, 0, 0, 0, TAU, 10, 48)); wh.add(P.torus(.2, .018, wood, 0, 0, 0, TAU, 8, 40)); wh.add(P.cyl(.07, .07, .09, wood, 0, 0, 0, 24).rotateX(Math.PI / 2)); wh.add(P.cyl(.045, .045, .1, brass, 0, 0, 0, 24).rotateX(Math.PI / 2));
+  for (let i = 0; i < 8; i++) { const a = i * TAU / 8, sp = P.g(P.lathe([[0, 0], [.018, 0], [.016, .3], [.022, .36], [.025, .4], [.02, .46], [.024, .5], [.016, .56], [0, .57]], wood, 12)); sp.rotation.z = a - Math.PI / 2; wh.add(sp); }
+  wh.position.set(0, .7, 0); wh.rotation.y = .5; G.add(wh);
+  G.add(P.box(.12, .7, .12, wood, -Math.sin(.5) * .1, .35, -Math.cos(.5) * .1));
+  const ropeT = P.tm('cloth', P.tex('ropetex', 64, 64, (g, w, h) => { g.fillStyle = '#a08a5a'; g.fillRect(0, 0, w, h); g.strokeStyle = 'rgba(60,45,20,.6)'; g.lineWidth = 3; for (let i = -64; i < 128; i += 10) { g.beginPath(); g.moveTo(i, 0); g.lineTo(i + 32, h); g.stroke(); } }), { rough: 1 }); ropeT.map.repeat.set(60, 1);
+  const pts = []; for (let i = 0; i <= 200; i++) { const t = i / 200, a = t * TAU * 4, rr = .06 + t * .1; pts.push([Math.cos(a) * rr + .42, .015 + (t * 7 % 1) * .002, Math.sin(a) * rr + .25]); }
+  pts.push([.62, .012, .32], [.78, .012, .5]); G.add(P.tube(pts, .012, ropeT, 400, 8));
+  return [G, { surface: 'deck', el: .3, az: .5, fit: .92, env: 'fog', key: '#ffd9a8', keyI: 2, bokeh: false }];
+});
+
+def('DC036', 'Nhật ký hải đăng / hàng hải', (K, P) => {
+  const { THREE } = K, G = P.g();
+  const page = (seed, first) => P.tex('logpage' + seed, 400, 540, (g, w, h) => { P.paperBase(g, w, h, { color: '#e2d4ac', age: .8, seed }); g.strokeStyle = 'rgba(90,60,30,.45)'; g.lineWidth = 1;
+    [60, 120, 200].forEach(x => { g.beginPath(); g.moveTo(x, 40); g.lineTo(x, h - 20); g.stroke(); }); for (let y = 70; y < h - 20; y += 26) { g.beginPath(); g.moveTo(16, y); g.lineTo(w - 16, y); g.stroke(); }
+    const ink = 'rgba(70,45,25,.9)'; if (first) P.hand(g, 'Giờ   Hướng   Gió    Ghi chú', 20, 60, 18, ink, seed + 1); else P.hand(g, 'Ngày 15 tháng 12', 20, 60, 20, ink, seed + 1);
+    for (let i = 0; i < 16; i++) { const y = 92 + i * 26; P.hand(g, String(i + 1).padStart(2, '0'), 22, y, 15, ink, seed + i * 3); P.hand(g, ['B', 'ĐB', 'Đ', 'TN', 'N'][i % 5], 72, y, 15, ink, seed + i * 3 + 1); P.hand(g, String(3 + i % 6), 140, y, 15, ink, seed + i * 3 + 2); P.scribble(g, 210, y - 3, w - 230, 1, 20, 'rgba(70,45,25,.75)', seed + i); } });
+  const lt = P.tm('wood', P.leatherTex('logbook', '#4a2a16'), { rough: .55 });
+  G.add(P.rbox(.42, .03, .29, .006, lt, 0, .015, 0));
+  [-1, 1].forEach(s => { G.add(P.box(.2, .014, .28, P.m('wood', '#d8c8a0'), s * .102, .037, 0)); const p = P.sheet(.2, .275, P.paperMat(page(360 + (s + 1), s < 0)), { seed: 36 + s, curl: .015, lift: .0445 + (s < 0 ? .0005 : 0) }); p.position.x = s * .103; G.add(p); });
+  G.add(P.box(.004, .012, .28, P.m('wood', '#7a6a50'), 0, .04, 0));
+  const quill = P.g(P.cyl(.003, .0015, .2, P.m('plastic', '#e8e0cc'), 0, 0, 0, 6)); quill.rotation.set(Math.PI / 2, 0, -.5); quill.position.set(.25, .01, .1); G.add(quill);
+  return [G, { surface: 'deck', el: .9, az: .2, fit: .9 }];
+});
+
+def('DC037', 'Thùng gỗ sồi đai sắt', (K, P) => {
+  const { THREE } = K, G = P.g(), staves = P.tm('wood', P.tex('staves', 512, 256, (g, w, h) => { const r = K.rng(37); for (let x = 0; x < w; x += 32) { g.fillStyle = `hsl(28,${35 + r() * 10}%,${22 + r() * 8}%)`; g.fillRect(x, 0, 32, h); g.fillStyle = 'rgba(0,0,0,.6)'; g.fillRect(x, 0, 2, h);
+    for (let i = 0; i < 20; i++) { g.strokeStyle = 'rgba(0,0,0,.15)'; g.beginPath(); g.moveTo(x + r() * 32, 0); g.lineTo(x + r() * 32, h); g.stroke(); } } P.blotch(g, w, h, 20, 'rgba(0,0,0,A)', 20, 80, .3, 3); }), { rough: .8 });
+  const iron = P.tm('metal', P.rustTex('hoop', '#2e2a26', .7), { rough: .6, metal: .7 }), top = P.tm('wood', P.woodTex('caplid', '#5a3a1e', '#2a180a', { w: 256, h: 256, seed: 37 }), { rough: .8 });
+  const barrel = () => { const b = P.g(), prof = [[0, 0]]; for (let i = 0; i <= 12; i++) { const t = i / 12; prof.push([.25 + Math.sin(t * Math.PI) * .05, t * .8]); } prof.push([0, .8]);
+    b.add(P.lathe(prof, staves, 32)); [.06, .2, .6, .74].forEach(y => { const rr = .25 + Math.sin(y / .8 * Math.PI) * .05 + .004; b.add(P.cyl(rr, rr, .035, iron, 0, y, 0, 32, true)); });
+    const c = P.mesh(new THREE.CircleGeometry(.245, 32), top, 0, .795, 0); c.rotation.x = -Math.PI / 2; b.add(c); return b; };
+  const b1 = barrel(); b1.position.set(-.31, 0, 0); const b2 = barrel(); b2.position.set(.31, 0, .02); const b4 = barrel(); b4.position.set(0, .8, -.04); G.add(b1, b2, b4);
+  const b3 = barrel(); b3.rotation.z = Math.PI / 2; b3.position.set(1.15, .3, .25); b3.rotation.y = .4; G.add(b3);
+  return [G, { surface: 'deck', el: .25, az: .55, fit: .9, keyI: 2.4 }];
+});
+
+def('DC038', 'Áo mưa vải dầu treo móc', (K, P) => {
+  const { THREE } = K, G = P.g(), wood = P.tm('wood', P.woodTex('pegrail', '#5a3a20', '#2a1808', { w: 256, h: 256, seed: 38 }), { rough: .6 });
+  G.add(P.box(1.0, .1, .025, wood, 0, 1.7, 0)); [-.33, 0, .33].forEach(x => { const p = P.cyl(.012, .016, .08, wood, x, 1.7, .05, 10); p.rotation.x = Math.PI / 2 - .3; G.add(p); G.add(P.mesh(new THREE.SphereGeometry(.017, 10, 8), wood, x, 1.712, .09)); });
+  const oil = new THREE.MeshPhysicalMaterial({ color: '#b08a2a', roughness: .38, clearcoat: .6, clearcoatRoughness: .3, map: P.noiseTex('oilskin', '#d8d0b0', .06) });
+  const coat = P.g(); const prof = [[0, 0], [.03, -.01], [.1, -.035], [.17, -.09], [.19, -.2], [.18, -.45], [.21, -.8], [.25, -1.0], [.24, -1.03], [0, -1.03]];
+  const body = P.lathe(prof, oil, 28); body.scale.set(1, 1, .55); { const p = body.geometry.attributes.position; for (let i = 0; i < p.count; i++) { const y = p.getY(i); p.setX(i, p.getX(i) + Math.sin(y * 18 + p.getZ(i) * 20) * .006); } body.geometry.computeVertexNormals(); } coat.add(body);
+  [-1, 1].forEach(s => coat.add(P.sweep([[s * .17, -.1, 0], [s * .22, -.3, .01], [s * .23, -.55, .02], [s * .22, -.65, .03]], t => .045 - t * .01, oil, { n: 16, rs: 12, caps: true })));
+  const col = P.torus(.08, .022, oil, 0, -.075, .005, TAU, 8, 20); col.rotation.x = Math.PI / 2 + .25; col.scale.set(1.15, .6, 1); coat.add(col); coat.add(P.cyl(.004, .004, .05, P.m('cloth', '#3a3020'), 0, -.02, .02, 6));
+  for (let i = 0; i < 4; i++) coat.add(P.cyl(.012, .012, .006, P.m('metal', '#3a3020'), 0, -.25 - i * .17, .118, 10).rotateX(Math.PI / 2));
+  coat.position.set(-.33, 1.72, .1); G.add(coat);
+  return [G, { surface: 'floor', wall: 'wood', sink: -.45, az: .3, el: .1, fit: .9, keyI: 2.4 }];
+});
+
+def('DC039', 'Ghế đổ cạnh bàn ăn', (K, P) => {
+  const { THREE } = K, G = P.g(), wood = P.tm('wood', P.woodTex('chairwood', '#5a3a1e', '#2a180a', { w: 256, h: 256, seed: 39 }), { rough: .6 });
+  const t = P.g(P.box(1.4, .05, .8, wood, 0, .75, 0)); [[-.62, -.32], [.62, -.32], [-.62, .32], [.62, .32]].forEach(([x, z]) => t.add(P.box(.06, .73, .06, wood, x, .365, z))); G.add(t);
+  const plate = (x, z) => { const p = P.g(P.lathe([[0, 0], [.1, 0], [.12, .012], [.125, .016], [0, .006]], P.m('plastic', '#ece8de'), 24)); const rim = P.torus(.115, .003, P.m('plastic', '#2e4a7a'), 0, .0145, 0, TAU, 4, 32); rim.rotation.x = Math.PI / 2; p.add(rim); p.position.set(x, .776, z); t.add(p); };
+  plate(-.35, .15); plate(.35, .15); plate(0, -.2);
+  const cup = P.g(P.cyl(.035, .03, .08, P.m('metal', '#8a8a88', { rough: .5 }), 0, .04, 0, 16), P.torus(.022, .005, P.m('metal', '#8a8a88', { rough: .5 }), .04, .04, 0, TAU, 6, 12)); cup.position.set(-.2, .775, .2); t.add(cup);
+  const ch = P.g(P.box(.44, .04, .42, wood, 0, .45, 0)); [[-.19, -.18], [.19, -.18], [-.19, .18], [.19, .18]].forEach(([x, z]) => ch.add(P.box(.04, .45, .04, wood, x, .225, z)));
+  [-.19, .19].forEach(x => ch.add(P.box(.04, .5, .04, wood, x, .72, -.18))); [.6, .78, .92].forEach(y => ch.add(P.box(.38, .05, .02, wood, 0, y, -.18)));
+  ch.rotation.set(-Math.PI / 2, 0, .4); ch.position.set(.35, .2, .75); G.add(ch);
+  return [G, { surface: 'floor', el: .35, az: .65, fit: .92, keyI: 2.4 }];
+});
+
+def('DC040', 'Thấu kính Fresnel hải đăng', (K, P) => {
+  const { THREE } = K, G = P.g(), brass = P.m('metal', '#a88a4a', { rough: .35 });
+  const glass = new THREE.MeshPhysicalMaterial({ color: '#dff0ea', roughness: .03, metalness: 0, transmission: .7, thickness: .03, ior: 1.5, transparent: true, opacity: .55, clearcoat: 1, side: THREE.DoubleSide });
+  const R = .5; for (let i = 0; i < 13; i++) { const y = -.62 + i * .1, rr = R * Math.sqrt(1 - (y / .9) ** 2) * (i > 4 && i < 8 ? .9 : 1); const ring = P.torus(rr, .035, glass, 0, .75 + y, 0, TAU, 6, 48); ring.rotation.x = Math.PI / 2; ring.scale.z = 1.8; ring.castShadow = false; G.add(ring); }
+  for (let i = 0; i < 8; i++) { const a = i * TAU / 8; G.add(P.tube([[Math.cos(a) * .4, .1, Math.sin(a) * .4], [Math.cos(a) * .53, .5, Math.sin(a) * .53], [Math.cos(a) * .53, .9, Math.sin(a) * .53], [Math.cos(a) * .38, 1.35, Math.sin(a) * .38]], .012, brass, 16, 6)); }
+  [.1, 1.35].forEach(y => { const t = P.torus(y < .5 ? .4 : .38, .025, brass, 0, y, 0, TAU, 8, 40); t.rotation.x = Math.PI / 2; G.add(t); });
+  G.add(P.cyl(.45, .5, .1, brass, 0, .05, 0, 32)); G.add(P.cone(.38, .2, brass, 0, 1.45, 0, 24));
+  const lamp = P.mesh(new THREE.SphereGeometry(.07, 16, 12), new THREE.MeshBasicMaterial({ color: '#fff2c8' }), 0, .75, 0); lamp.castShadow = false; G.add(lamp);
+  const L = new THREE.PointLight('#ffe2a0', 3, 6, 2); L.position.set(0, .75, 0); G.add(L);
+  return [G, { surface: 'steel', el: .15, az: .5, fit: .92, keyI: 1.5 }];
+});

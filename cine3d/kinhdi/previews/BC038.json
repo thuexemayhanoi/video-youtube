@@ -1,0 +1,19 @@
+{
+ "id": "BC038",
+ "name": "Phố đá lát sương mù thế kỷ 19 (London)",
+ "buildMs": 117,
+ "tris": 19046,
+ "meshes": 1338,
+ "size": [
+  600,
+  600,
+  600
+ ],
+ "times": [
+  0,
+  3
+ ],
+ "ok": true,
+ "renderMs": 2355,
+ "errors": []
+}

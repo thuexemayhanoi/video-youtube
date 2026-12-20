@@ -341,7 +341,7 @@
   ],
   "shared": true,
   "status": "built",
-  "self_check": "đã xem preview (987 tam giác, build 168 ms): gác mái: mái ván có khe, vì kèo, tia sáng gradient, kiện rơm, rương, ghế, bóng đèn trần, cửa sổ hồi; đã sửa tia sáng đặc, thay bụi rơm",
+  "self_check": "đã xem preview (987 tam giác, build 146 ms): gác mái: mái ván có khe, vì kèo, tia sáng gradient, kiện rơm, rương, ghế, bóng đèn trần, cửa sổ hồi; đã sửa tia sáng đặc, thay bụi rơm",
   "issues": [
    "tối, rơm sàn đơn giản"
   ]
@@ -467,6 +467,401 @@
   "self_check": "đã xem preview (50392 tam giác, build 118 ms): đồi Vintém Niterói đêm: cỏ cao, bụi, cây nhiệt đới, đèn thành phố xa, dãy núi; đã sửa mảnh đen trôi và loá mặt nước",
   "issues": [
    "vịnh nước bị đất che, đèn thành phố nhỏ"
+  ]
+ },
+ {
+  "id": "BC021",
+  "name": "Phố đô thị Mỹ 1930s–40s",
+  "desc": "Phố có biển neon, xe Ford và tường gạch ướt mưa.",
+  "path": "cine3d/kinhdi/bc.js#BC021",
+  "preview": "cine3d/kinhdi/previews/BC021.jpg",
+  "source": "procedural three.js (cine3d/kinhdi/lib/setkit.js; skyDome từ cine3d/engine/sets.js)",
+  "license": "MIT (mã dự án)",
+  "origin": "new",
+  "reuse_of": null,
+  "videos": [
+   "KA19",
+   "KA26",
+   "KA27"
+  ],
+  "shared": true,
+  "status": "built",
+  "self_check": "đã xem preview (13934 tam giác, build 183 ms): phố Mỹ 1940s đêm mưa: nhà gạch có thang thoát hiểm, biển neon HOTEL/DINER/DRUGS/BAR, mái hiên, đèn đường, xe Ford-style PT011, mưa, mặt đường ướt",
+  "issues": [
+   "biển neon vuông góc máy quay khó đọc"
+  ]
+ },
+ {
+  "id": "BC022",
+  "name": "Boong tàu buồm giữa biển sương",
+  "desc": "Boong gỗ của tàu hai cột buồm, buồm rách một phần, biển xám đặc sương.",
+  "path": "cine3d/kinhdi/bc.js#BC022",
+  "preview": "cine3d/kinhdi/previews/BC022.jpg",
+  "source": "procedural three.js (cine3d/kinhdi/lib/setkit.js; skyDome từ cine3d/engine/sets.js)",
+  "license": "MIT (mã dự án)",
+  "origin": "new",
+  "reuse_of": null,
+  "videos": [
+   "KA08"
+  ],
+  "shared": false,
+  "status": "built",
+  "self_check": "đã xem preview (18792 tam giác, build 99 ms): boong tàu buồm 2 cột: buồm rách (alpha), dây chằng, bánh lái, miệng hầm, thùng gỗ, biển xám sương; tàu bập bềnh theo times",
+  "issues": [
+   "bánh lái/ca-bin đơn giản"
+  ]
+ },
+ {
+  "id": "BC023",
+  "name": "Khoang thuyền trưởng",
+  "desc": "Cabin gỗ nhỏ có bàn hải đồ, giường tầng và đèn treo lắc lư.",
+  "path": "cine3d/kinhdi/bc.js#BC023",
+  "preview": "cine3d/kinhdi/previews/BC023.jpg",
+  "source": "procedural three.js (cine3d/kinhdi/lib/setkit.js; skyDome từ cine3d/engine/sets.js)",
+  "license": "MIT (mã dự án)",
+  "origin": "new",
+  "reuse_of": null,
+  "videos": [
+   "KA08"
+  ],
+  "shared": false,
+  "status": "built",
+  "self_check": "đã xem preview (874 tam giác, build 80 ms): khoang thuyền trưởng: cửa sổ đuôi tàu ánh xám, bàn hải đồ có hải đồ+thước+la bàn, giường gắn tường, rương, đèn dầu đung đưa (times)",
+  "issues": [
+   "giường nằm ngoài khung máy mặc định"
+  ]
+ },
+ {
+  "id": "BC024",
+  "name": "Đảo Eilean Mòr & hải đăng",
+  "desc": "Đảo đá dốc với ngọn hải đăng trắng và vách đá có bến đổ bộ phía tây.",
+  "path": "cine3d/kinhdi/bc.js#BC024",
+  "preview": "cine3d/kinhdi/previews/BC024.jpg",
+  "source": "procedural three.js (cine3d/kinhdi/lib/setkit.js; skyDome từ cine3d/engine/sets.js)",
+  "license": "MIT (mã dự án)",
+  "origin": "new",
+  "reuse_of": null,
+  "videos": [
+   "KA09"
+  ],
+  "shared": false,
+  "status": "built",
+  "self_check": "đã xem preview (79688 tam giác, build 161 ms): đảo Eilean Mòr vách đá dốc, đỉnh cỏ, hải đăng trắng + nhà giữ đèn, bến tây có bậc và cần cẩu, biển xám, sương; (set island của engine là kiểu nhiệt đới hoạt hình nên không dùng)",
+  "issues": [
+   "bến tây khuất ngoài khung mặc định"
+  ]
+ },
+ {
+  "id": "BC025",
+  "name": "Phòng trực hải đăng",
+  "desc": "Phòng ở có bếp lò, bàn ăn, móc áo, nối với cầu thang xoắn bằng đá.",
+  "path": "cine3d/kinhdi/bc.js#BC025",
+  "preview": "cine3d/kinhdi/previews/BC025.jpg",
+  "source": "procedural three.js (cine3d/kinhdi/lib/setkit.js; skyDome từ cine3d/engine/sets.js)",
+  "license": "MIT (mã dự án)",
+  "origin": "new",
+  "reuse_of": null,
+  "videos": [
+   "KA09"
+  ],
+  "shared": false,
+  "status": "built",
+  "self_check": "đã xem preview (1250 tam giác, build 74 ms): phòng trực hải đăng: bếp lò gang có lửa, bàn ăn, ghế đổ (trung tính), móc áo chỉ còn 1 áo dầu, chân cầu thang xoắn đá, cửa sổ, đèn dầu",
+  "issues": []
+ },
+ {
+  "id": "BC026",
+  "name": "Khe đường sắt Cleveland 1930s",
+  "desc": "Khe đất có đường ray, xung quanh là nhà máy và bụi cây, khói công nghiệp bao phủ.",
+  "path": "cine3d/kinhdi/bc.js#BC026",
+  "preview": "cine3d/kinhdi/previews/BC026.jpg",
+  "source": "procedural three.js (cine3d/kinhdi/lib/setkit.js; skyDome từ cine3d/engine/sets.js)",
+  "license": "MIT (mã dự án)",
+  "origin": "new",
+  "reuse_of": null,
+  "videos": [
+   "KA27"
+  ],
+  "shared": false,
+  "status": "built",
+  "self_check": "đã xem preview (41778 tam giác, build 122 ms): khe đường sắt Cleveland 1930s: 2 tuyến ray đá dăm, cột điện báo, sườn bụi cỏ, cây trụi, nhà máy gạch + ống khói, khói (billboard động), sương xám",
+  "issues": [
+   "sườn dốc màu sáng, khói nhà máy mờ"
+  ]
+ },
+ {
+  "id": "BC027",
+  "name": "Siêu thị Nhật 1984",
+  "desc": "Dãy kệ thấp sáng đèn huỳnh quang, biển giá viết tay, quầy kẹo.",
+  "path": "cine3d/kinhdi/bc.js#BC027",
+  "preview": "cine3d/kinhdi/previews/BC027.jpg",
+  "source": "procedural three.js (cine3d/kinhdi/lib/setkit.js; skyDome từ cine3d/engine/sets.js)",
+  "license": "MIT (mã dự án)",
+  "origin": "new",
+  "reuse_of": null,
+  "videos": [
+   "KA10"
+  ],
+  "shared": false,
+  "status": "built",
+  "self_check": "đã xem preview (908 tam giác, build 113 ms): siêu thị Nhật 1984: kệ thấp nhiều màu, đèn huỳnh quang, biển giá viết tay tiếng Nhật (特売 98円...), quầy kẹo + máy tính tiền, sàn gạch",
+  "issues": [
+   "hàng hoá dạng hộp đơn giản"
+  ]
+ },
+ {
+  "id": "BC028",
+  "name": "Phố dân cư Nhật đêm",
+  "desc": "Ngõ hẹp có cột điện, máy bán hàng tự động, biển hiệu sáng; dùng cho năm 1984 và 2000.",
+  "path": "cine3d/kinhdi/bc.js#BC028",
+  "preview": "cine3d/kinhdi/previews/BC028.jpg",
+  "source": "procedural three.js (cine3d/kinhdi/lib/setkit.js; skyDome từ cine3d/engine/sets.js)",
+  "license": "MIT (mã dự án)",
+  "origin": "new",
+  "reuse_of": null,
+  "videos": [
+   "KA10",
+   "KA18"
+  ],
+  "shared": true,
+  "status": "built",
+  "self_check": "đã xem preview (3350 tam giác, build 154 ms): hẻm dân cư Nhật đêm: tường block, nhà 2 tầng mái ngói, cột điện + dây chằng chịt, đèn đường trắng, máy bán hàng tự động sáng, biển たばこ",
+  "issues": [
+   "mặt nhà ít chi tiết"
+  ]
+ },
+ {
+  "id": "BC029",
+  "name": "Cabin máy bay 1971",
+  "desc": "Ghế bọc vải cam, vách nhựa be, lối đi hẹp dẫn tới cửa sau.",
+  "path": "cine3d/kinhdi/bc.js#BC029",
+  "preview": "cine3d/kinhdi/previews/BC029.jpg",
+  "source": "procedural three.js (cine3d/kinhdi/lib/setkit.js; skyDome từ cine3d/engine/sets.js)",
+  "license": "MIT (mã dự án)",
+  "origin": "new",
+  "reuse_of": null,
+  "videos": [
+   "KA11"
+  ],
+  "shared": false,
+  "status": "built",
+  "self_check": "đã xem preview (228 tam giác, build 135 ms): cabin máy bay 1971: thân ống be, hàng ghế 3–3 nệm cam, khoang hành lý, cửa sổ nhỏ, đèn trần, cửa sau cuối lối đi có biển EXIT",
+  "issues": [
+   "ghế dạng khối"
+  ]
+ },
+ {
+  "id": "BC030",
+  "name": "Đường băng mưa đêm 1971",
+  "desc": "Đường băng ướt phản chiếu đèn vàng, có xe tiếp nhiên liệu đứng xa.",
+  "path": "cine3d/kinhdi/bc.js#BC030",
+  "preview": "cine3d/kinhdi/previews/BC030.jpg",
+  "source": "procedural three.js (cine3d/kinhdi/lib/setkit.js; skyDome từ cine3d/engine/sets.js)",
+  "license": "MIT (mã dự án)",
+  "origin": "new",
+  "reuse_of": null,
+  "videos": [
+   "KA11"
+  ],
+  "shared": false,
+  "status": "built",
+  "self_check": "đã xem preview (9830 tam giác, build 172 ms): đường băng đêm mưa 1971: đèn biên vàng, đèn xanh đường lăn, vạch tim, xe bồn nhiên liệu xa có đèn, máy bay PT007, tháp điều khiển, mưa; đã sửa tối",
+  "issues": [
+   "mặt đường chưa phản chiếu đèn"
+  ]
+ },
+ {
+  "id": "BC031",
+  "name": "Bờ sông Hudson 1841",
+  "desc": "Bờ sông đá, bến phà gỗ, đồi cây xanh ở bờ Hoboken, sương sớm.",
+  "path": "cine3d/kinhdi/bc.js#BC031",
+  "preview": "cine3d/kinhdi/previews/BC031.jpg",
+  "source": "procedural three.js (cine3d/kinhdi/lib/setkit.js; skyDome từ cine3d/engine/sets.js)",
+  "license": "MIT (mã dự án)",
+  "origin": "new",
+  "reuse_of": null,
+  "videos": [
+   "KA30"
+  ],
+  "shared": false,
+  "status": "built",
+  "self_check": "đã xem preview (48314 tam giác, build 225 ms): bờ sông Hudson 1841 sương sớm: bờ đá, bến phà gỗ trên cọc, thuyền chèo, mặt sông, đồi cây Hoboken bên kia, sương",
+  "issues": [
+   "bờ đá tiền cảnh ít thấy trong khung mặc định"
+  ]
+ },
+ {
+  "id": "BC032",
+  "name": "Nhà thi đấu & bãi đỗ xe 1978",
+  "desc": "Nhà thi đấu đại học có bãi đỗ xe đêm và đèn cao áp.",
+  "path": "cine3d/kinhdi/bc.js#BC032",
+  "preview": "cine3d/kinhdi/previews/BC032.jpg",
+  "source": "procedural three.js (cine3d/kinhdi/lib/setkit.js; skyDome từ cine3d/engine/sets.js)",
+  "license": "MIT (mã dự án)",
+  "origin": "new",
+  "reuse_of": null,
+  "videos": [
+   "KA12"
+  ],
+  "shared": false,
+  "status": "built",
+  "self_check": "đã xem preview (11112 tam giác, build 154 ms): nhà thi đấu đại học 1978 mái vòm bê tông, biển FIELD HOUSE, cửa kính sáng, bãi đỗ vạch sơn, đèn cao áp natri, xe 1970s (PT006 + bóng xe)",
+  "issues": []
+ },
+ {
+  "id": "BC033",
+  "name": "Rừng Hagley & cây du",
+  "desc": "Rừng Anh với cây du già có hốc thân tối, lá rụng phủ đất.",
+  "path": "cine3d/kinhdi/bc.js#BC033",
+  "preview": "cine3d/kinhdi/previews/BC033.jpg",
+  "source": "procedural three.js (cine3d/kinhdi/lib/setkit.js; skyDome từ cine3d/engine/sets.js)",
+  "license": "MIT (mã dự án)",
+  "origin": "new",
+  "reuse_of": null,
+  "videos": [
+   "KA13"
+  ],
+  "shared": false,
+  "status": "built",
+  "self_check": "đã xem preview (32955 tam giác, build 181 ms): rừng Hagley: cây du già thân rỗng (hốc tối), rễ nổi, cây trụi, lá rụng instanced, bụi, sương chiều",
+  "issues": [
+   "cây du còn cách điệu"
+  ]
+ },
+ {
+  "id": "BC034",
+  "name": "Tường gạch phố cổ",
+  "desc": "Tường gạch đỏ sẫm loang ẩm, đủ chỗ để viết chữ phấn.",
+  "path": "cine3d/kinhdi/bc.js#BC034",
+  "preview": "cine3d/kinhdi/previews/BC034.jpg",
+  "source": "procedural three.js (cine3d/kinhdi/lib/setkit.js; skyDome từ cine3d/engine/sets.js)",
+  "license": "MIT (mã dự án)",
+  "origin": "new",
+  "reuse_of": null,
+  "videos": [
+   "KA13",
+   "KA17"
+  ],
+  "shared": true,
+  "status": "built",
+  "self_check": "đã xem preview (1688 tam giác, build 82 ms): tường gạch đỏ ẩm, vệt ẩm, ống thoát nước, cửa gỗ, cửa sổ chắn song, đèn gas gắn tường có quầng, vỉa hè ướt, mưa; mảng tường trống để viết phấn",
+  "issues": []
+ },
+ {
+  "id": "BC035",
+  "name": "Hiệu thuốc Mỹ 1982",
+  "desc": "Quầy thuốc có kệ lọ thuốc, sàn gạch vuông, đèn huỳnh quang.",
+  "path": "cine3d/kinhdi/bc.js#BC035",
+  "preview": "cine3d/kinhdi/previews/BC035.jpg",
+  "source": "procedural three.js (cine3d/kinhdi/lib/setkit.js; skyDome từ cine3d/engine/sets.js)",
+  "license": "MIT (mã dự án)",
+  "origin": "new",
+  "reuse_of": null,
+  "videos": [
+   "KA14"
+  ],
+  "shared": false,
+  "status": "built",
+  "self_check": "đã xem preview (372 tam giác, build 80 ms): hiệu thuốc Mỹ 1982: kệ thuốc sau quầy, biển PHARMACY Rx, quầy + máy tính tiền, giá giữa phòng, sàn gạch caro, đèn huỳnh quang",
+  "issues": []
+ },
+ {
+  "id": "BC036",
+  "name": "Ga & toa tàu đêm 1890",
+  "desc": "Sân ga Dijon có mái vòm sắt và toa hạng nhất bọc gỗ, rèm nhung.",
+  "path": "cine3d/kinhdi/bc.js#BC036",
+  "preview": "cine3d/kinhdi/previews/BC036.jpg",
+  "source": "procedural three.js (setkit.js) + toa/đầu máy từ cine3d/kinhdi/pt.js#PT002",
+  "license": "MIT (mã dự án)",
+  "origin": "new",
+  "reuse_of": null,
+  "videos": [
+   "KA15"
+  ],
+  "shared": false,
+  "status": "built",
+  "self_check": "đã xem preview (33572 tam giác, build 154 ms): ga Dijon 1890 đêm: sân ga lát đá, đèn gas, biển DIJON, ghế băng, mái vòm khung sắt kính, tàu hơi nước + toa gỗ PT002 cửa sổ sáng, sương",
+  "issues": [
+   "mái vòm tối, khó đọc"
+  ]
+ },
+ {
+  "id": "BC037",
+  "name": "Xưởng chế tạo máy quay 1888",
+  "desc": "Xưởng gạch có bàn thợ, bánh răng, ống kính và cửa sổ lớn nhìn ra vườn.",
+  "path": "cine3d/kinhdi/bc.js#BC037",
+  "preview": "cine3d/kinhdi/previews/BC037.jpg",
+  "source": "procedural three.js (cine3d/kinhdi/lib/setkit.js; skyDome từ cine3d/engine/sets.js)",
+  "license": "MIT (mã dự án)",
+  "origin": "new",
+  "reuse_of": null,
+  "videos": [
+   "KA15"
+  ],
+  "shared": false,
+  "status": "built",
+  "self_check": "đã xem preview (1058 tam giác, build 81 ms): xưởng máy quay 1888: tường gạch, cửa sổ lớn ra vườn (nắng chiếu đổ bóng), bàn thợ có bánh răng đồng, ống kính, hộp máy quay gỗ, dụng cụ treo tường, bản vẽ",
+  "issues": [
+   "ống kính nhỏ khó thấy"
+  ]
+ },
+ {
+  "id": "BC038",
+  "name": "Phố đá lát sương mù thế kỷ 19",
+  "desc": "Phố hẹp lát đá có đèn khí đốt, sương vàng, nhà gạch san sát.",
+  "path": "cine3d/kinhdi/bc.js#BC038",
+  "preview": "cine3d/kinhdi/previews/BC038.jpg",
+  "source": "procedural three.js (cine3d/kinhdi/lib/setkit.js; skyDome từ cine3d/engine/sets.js)",
+  "license": "MIT (mã dự án)",
+  "origin": "new",
+  "reuse_of": null,
+  "videos": [
+   "KA17",
+   "KA30"
+  ],
+  "shared": true,
+  "status": "built",
+  "self_check": "đã xem preview (19046 tam giác, build 117 ms): phố đá lát London thế kỷ 19: dãy nhà gạch 3 tầng cửa sổ khung trắng, cửa màu, ống khói, đèn gas, sương vàng dày, đá lát ướt",
+  "issues": []
+ },
+ {
+  "id": "BC039",
+  "name": "Nhà gỗ nông thôn Mỹ ngoại cảnh",
+  "desc": "Nhà gỗ hai tầng sơn trắng, có hiên trước và hàng rào thấp.",
+  "path": "cine3d/kinhdi/bc.js#BC039",
+  "preview": "cine3d/kinhdi/previews/BC039.jpg",
+  "source": "procedural three.js (cine3d/kinhdi/lib/setkit.js; skyDome từ cine3d/engine/sets.js)",
+  "license": "MIT (mã dự án)",
+  "origin": "new",
+  "reuse_of": null,
+  "videos": [
+   "KA16",
+   "KA24",
+   "KA29"
+  ],
+  "shared": true,
+  "status": "built",
+  "self_check": "đã xem preview (23543 tam giác, build 109 ms): nhà gỗ ván ngang 2 tầng Mỹ, hiên trước cột trắng, cửa chớp, hàng rào cọc trắng, hộp thư, cây, cỏ; opts.time='day' cho ban ngày (mặc định hoàng hôn)",
+  "issues": []
+ },
+ {
+  "id": "BC040",
+  "name": "Nội thất nhà Nhật đêm 2000",
+  "desc": "Phòng khách với bàn máy tính và tủ lạnh, chỉ có ánh màn hình hắt sáng.",
+  "path": "cine3d/kinhdi/bc.js#BC040",
+  "preview": "cine3d/kinhdi/previews/BC040.jpg",
+  "source": "procedural three.js (cine3d/kinhdi/lib/setkit.js; skyDome từ cine3d/engine/sets.js)",
+  "license": "MIT (mã dự án)",
+  "origin": "new",
+  "reuse_of": null,
+  "videos": [
+   "KA18"
+  ],
+  "shared": false,
+  "status": "built",
+  "self_check": "đã xem preview (402 tam giác, build 77 ms): căn hộ Nhật 2000 đêm: sàn gỗ + chiếu tatami, cửa shoji, bàn máy tính màn CRT phát sáng (nguồn sáng chính đổ bóng), tủ lạnh, bàn kotatsu, cửa sổ rèm",
+  "issues": [
+   "tủ lạnh sát mép khung"
   ]
  }
 ]

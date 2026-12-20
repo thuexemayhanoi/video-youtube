@@ -15,7 +15,9 @@ const sm = u => { u = clamp(u); return u * u * (3 - 2 * u); };
 // ------------------------------------------------------------------------------------------------ geometry
 // rings: [{y, rx, rz, x?, z?}] (thứ tự bất kỳ, sắp theo y). a=0 hướng +Z. arc: [a0,a1] → mảnh hở (áo choàng mở, tạp dề)
 const GEO = new Map();
+export let LOD = 1; export const setLOD = v => { LOD = v; };
 export function tube(rings, n = 20, { arc = null, cap = false, tile = .28 } = {}) {
+  n = Math.max(6, Math.round(n * LOD));
   // đường nối (seam) đặt ở sau lưng (a=π); cột seam nhân đôi để UV đúng, pháp tuyến hai bên seam được lấy trung bình
   const R = [...rings].sort((a, b) => a.y - b.y), m = R.length, open = !!arc, cols = n + 1;
   const pos = [], uv = [], idx = [];
@@ -62,7 +64,7 @@ export function M(K, kind, color, o = {}) {
   if (o.side) m.side = o.side; if (o.opacity != null) { m.transparent = true; m.opacity = o.opacity; m.depthWrite = o.opacity > .6; }
   if (o.rough != null && 'roughness' in m) m.roughness = o.rough;
   if (kind === 'hair' && 'clearcoat' in m) { m.clearcoat = 0; m.roughness = .62; m.sheen = .35; }
-  if (kind === 'cloth' && m.color) { const hsl = {}; m.color.getHSL(hsl); if (hsl.l > .74) m.color.setHSL(hsl.h, hsl.s, .74 + (hsl.l - .74) * .3); }
+  if (kind === 'cloth' && m.color) { const hsl = {}; m.color.getHSL(hsl); if (hsl.l > .62) m.color.setHSL(hsl.h, hsl.s, .62 + (hsl.l - .62) * .25); }
   if (kind === 'cloth' && 'sheen' in m) { m.sheen = o.sheen ?? (new THREE.Color(color).getHSL({}).l > .7 ? .12 : .35); m.sheenColor = new THREE.Color(color).lerp(new THREE.Color('#ffffff'), .25); m.sheenRoughness = .7; }
   MATS.set(key, m); return m;
 }
@@ -174,7 +176,8 @@ function head(H, skin) {
   // tai
   for (const sx of [1, -1]) { const e = addMeshTo(g, new THREE.SphereGeometry(.026, 10, 8), skin); e.position.set(sx * .075, .058, -.006); e.scale.set(.38, 1, .72); e.rotation.y = sx * .3; }
   // mũi
-  const nose = tube([W(.07, .007, .006, .092), W(.05, .01, .011, .098), W(.033, .014, .014, .1), W(.025, .012, .01, .097), W(.021, .004, .004, .094)], 10, { cap: true });
+  const nose = tube([W(.074, .008, .007, .091), W(.05, .011, .013, .099), W(.032, .016, .017, .103), W(.022, .015, .012, .099), W(.018, .006, .005, .095)], 10, { cap: true });
+  for (const sx of [1, -1]) { const al = addMeshTo(g, new THREE.SphereGeometry(.0075, 8, 6), skin); al.position.set(sx * .0115, .026, .097); al.scale.set(1, .8, .9); }
   H.parts.nose = addMeshTo(g, nose, skin);
   // mắt: tròng trắng + mống + đồng tử + mí trên (chớp/biểu cảm) + mí dưới
   const white = M(K, 'eye', '#e9e3da'), iris = M(K, 'pupil', P.eye), pup = M(K, 'pupil', '#0a0808');
@@ -182,20 +185,24 @@ function head(H, skin) {
   for (const sx of [1, -1]) {
     const e = piv(g, sx * .031, .068, .0795, 'eye');
     const ball = addMeshTo(e, new THREE.SphereGeometry(.0125, 14, 10), white); ball.castShadow = false;
-    const ir = addMeshTo(e, new THREE.CircleGeometry(.0062, 14), iris); ir.position.z = .0124; ir.castShadow = false;
-    const pp = addMeshTo(e, new THREE.CircleGeometry(.0028, 10), pup); pp.position.z = .0126; pp.castShadow = false;
+    const ir = addMeshTo(e, new THREE.CircleGeometry(.0071, 16), iris); ir.position.z = .0124; ir.castShadow = false;
+    const pp = addMeshTo(e, new THREE.CircleGeometry(.0032, 10), pup); pp.position.z = .0126; pp.castShadow = false;
     const lid = addMeshTo(e, new THREE.SphereGeometry(.0136, 14, 8, 0, TAU, 0, Math.PI / 2), skin); lid.castShadow = false;
     const low = addMeshTo(e, new THREE.SphereGeometry(.0134, 14, 6, 0, TAU, Math.PI * .57, Math.PI * .43), skin); low.castShadow = false;
-    const brow = addMeshTo(g, new THREE.BoxGeometry(.03, .004, .006), M(K, 'hair', '#' + new THREE.Color(P.hairColor).multiplyScalar(.7).getHexString())); brow.position.set(sx * .032, .092, .097); brow.rotation.y = sx * .18;
+    const brow = addMeshTo(g, new THREE.BoxGeometry(.034, .0075, .009), M(K, 'hair', '#' + new THREE.Color(P.hairColor).lerp(new THREE.Color('#1a1410'), .45).getHexString())); brow.position.set(sx * .032, .092, .097); brow.rotation.y = sx * .18;
+    const sock = addMeshTo(g, new THREE.TorusGeometry(.0148, .0042, 6, 16), M(K, 'skin', '#' + new THREE.Color(P.skin).multiplyScalar(.78).getHexString())); sock.position.set(sx * .031, .068, .087); sock.scale.set(1.05, .82, .5); sock.castShadow = false;
     H.eyes.push({ e, lid, ir, pp, brow, sx });
   }
   // miệng: đường môi + môi dưới + khoang mở
-  const lip = M(K, 'skin', '#' + new THREE.Color(P.skin).lerp(new THREE.Color(f ? '#a04848' : '#8a4a40'), f ? .25 : .14).getHexString());
+  const lip = M(K, 'skin', '#' + new THREE.Color(P.skin).lerp(new THREE.Color(f ? '#9a3a40' : '#84403a'), f ? .42 : .3).getHexString());
   H.mouth = piv(g, 0, .012, .094, 'mouth');
   H.mouthLine = addMeshTo(H.mouth, new THREE.TorusGeometry(.03, .0018, 4, 14, .95).rotateZ(-Math.PI / 2 - .475), M(K, 'dark', '#4a2420'));
   H.mouthLine.castShadow = false;
-  H.lipLow = addMeshTo(H.mouth, new THREE.SphereGeometry(.012, 10, 6), lip); H.lipLow.scale.set(1.35, .3, .35); H.lipLow.position.set(0, -.006, .0);
-  H.lipUp = H.lipLow;
+  H.lipLow = addMeshTo(H.mouth, new THREE.SphereGeometry(.012, 10, 6), lip); H.lipLow.scale.set(1.45, .42, .45); H.lipLow.position.set(0, -.006, .0);
+  H.lipUp = addMeshTo(H.mouth, new THREE.SphereGeometry(.012, 10, 6), lip); H.lipUp.scale.set(1.4, .3, .4); H.lipUp.position.set(0, .004, -.001);
+  if (P.age > 48) { const ln = M(K, 'skin', '#' + new THREE.Color(P.skin).multiplyScalar(.72).getHexString()), k = clamp((P.age - 48) / 25);
+    for (let i = 0; i < 2 + Math.round(k); i++) { const fl = addMeshTo(g, new THREE.TorusGeometry(.05, .0011 + k * .0006, 3, 16, 1.1).rotateZ(Math.PI / 2 - .55), ln); fl.position.set(0, .118 + i * .011 - .05, .099 - i * .002); fl.rotation.x = -.25; fl.castShadow = false; }
+    for (const sx of [1, -1]) { const nl = addMeshTo(g, new THREE.TorusGeometry(.03, .0013 + k * .0007, 3, 10, .9), ln); nl.position.set(sx * .005, .03, .095); nl.rotation.set(0, sx * .5, sx > 0 ? -1.2 : Math.PI + 1.2 - .9 + .9); nl.castShadow = false; } }
   H.mouthOpen = addMeshTo(H.mouth, new THREE.SphereGeometry(.012, 10, 8), M(K, 'dark', '#2a1210')); H.mouthOpen.scale.set(1.1, .1, .4); H.mouthOpen.position.z = .002;
 }
 function addMeshTo(parent, geo, mat) { const m = new THREE.Mesh(geo, mat); m.castShadow = true; m.receiveShadow = true; parent.add(m); return m; }
@@ -258,12 +265,12 @@ export function hair(H, style, color) {
 export function beard(H, type, color) {
   const { K } = H, mat = M(K, 'hair', color), sk = H.J.skull;
   const add = (geo, p, s, r) => { const m = addMeshTo(sk, geo, mat); if (p) m.position.set(...p); if (s) m.scale.set(...s); if (r) m.rotation.set(...r); return m; };
-  const must = (w = 1) => add(new THREE.CapsuleGeometry(.0055, .032 * w, 3, 8), [0, .024, .1], [1, 1, .7], [0, 0, Math.PI / 2]);
+  const must = (w = 1) => add(new THREE.CapsuleGeometry(.0078, .036 * w, 3, 8), [0, .023, .101], [1, 1, .8], [0, 0, Math.PI / 2]);
   if (type === 'moustache') { must(); return; }
   // vùng râu: trên = dưới môi (giữa) → má → tóc mai; dưới = cằm/hàm (full kéo dài xuống)
   const up = [[0, -.008], [.38, .0], [.62, .03], [1.1, .06], [1.75, .075]];
-  if (type === 'full') { hairShell(H, mat, { arc: [-1.78, 1.78], d: .01, d2: .016, upper: up, lowKeys: [[0, -.085], [.6, -.075], [1.2, -.03], [1.78, .0]], rows: 8, n: 26, chin: .5 }); must(1.15); }
-  else if (type === 'trim' || type === 'chin') { hairShell(H, mat, { arc: type === 'chin' ? [-.7, .7] : [-1.75, 1.75], d: .004, d2: .006, upper: type === 'chin' ? [[0, -.01], [.7, -.01]] : up, lowKeys: [[0, -.052], [.8, -.035], [1.3, -.005], [1.78, .01]], rows: 6, n: 22 }); if (type === 'trim') must(); }
+  if (type === 'full') { hairShell(H, mat, { arc: [-1.78, 1.78], d: .014, d2: .022, upper: up, lowKeys: [[0, -.085], [.6, -.075], [1.2, -.03], [1.78, .0]], rows: 8, n: 26, chin: .5 }); must(1.15); }
+  else if (type === 'trim' || type === 'chin') { hairShell(H, mat, { arc: type === 'chin' ? [-.7, .7] : [-1.75, 1.75], d: .008, d2: .01, upper: type === 'chin' ? [[0, -.01], [.7, -.01]] : up, lowKeys: [[0, -.052], [.8, -.035], [1.3, -.005], [1.78, .01]], rows: 6, n: 22 }); if (type === 'trim') must(); }
   else if (type === 'mutton' || type === 'sideburns') { for (const sg of [1, -1]) hairShell(H, mat, { arc: sg > 0 ? [type === 'mutton' ? .55 : 1.3, 1.78] : [-1.78, type === 'mutton' ? -.55 : -1.3], d: .007, upper: [[0, .03], [1.1, .065], [1.78, .085]], lowKeys: [[0, -.02], [1, -.025], [1.4, .0], [1.78, .03]], rows: 6, n: 10 }); if (type === 'mutton') must(1.1); }
 }
 
@@ -303,9 +310,9 @@ export function blink(root, t, expr) {
 export const JOINTS = ['hips', 'spine', 'chest', 'neck', 'head', 'shoulderL', 'shoulderR', 'elbowL', 'elbowR', 'wristL', 'wristR', 'fingersL', 'fingersR', 'hipL', 'hipR', 'kneeL', 'kneeR', 'ankleL', 'ankleR'];
 function restPose(P) {
   const h = clamp((P.age - 55) / 22), st = P.female ? .04 : 0;
-  return { hips: [0, 0, 0], spine: [.03 + h * .14, 0, 0], chest: [h * .12, 0, 0], neck: [h * .1, 0, 0], head: [-h * .22, 0, 0],
-    shoulderL: [.03, 0, .09 + st], shoulderR: [.03, 0, -.09 - st], elbowL: [-.14 - h * .2, 0, 0], elbowR: [-.14 - h * .2, 0, 0], wristL: [0, .2, -.06], wristR: [0, -.2, .06],
-    fingersL: [-.2, 0, 0], fingersR: [-.2, 0, 0], hipL: [-h * .1, 0, .015], hipR: [-h * .1, 0, -.015], kneeL: [h * .14, 0, 0], kneeR: [h * .14, 0, 0], ankleL: [-h * .04, .1, 0], ankleR: [-h * .04, -.1, 0] };
+  return { hips: [0, .07, -.045], spine: [.03 + h * .14, -.03, .035], chest: [h * .12, -.03, .02], neck: [h * .1, 0, 0], head: [-h * .22, 0, 0],
+    shoulderL: [.06, 0, .07 + st], shoulderR: [-.02, 0, -.085 - st], elbowL: [-.32 - h * .2, 0, 0], elbowR: [-.22 - h * .2, 0, 0], wristL: [0, .2, -.06], wristR: [0, -.2, .06],
+    fingersL: [-.35, 0, 0], fingersR: [-.3, 0, 0], hipL: [-h * .1 - .08, .12, .07], hipR: [-h * .1 + .02, -.05, -.04], kneeL: [h * .14 + .16, 0, 0], kneeR: [h * .14 + .02, 0, 0], ankleL: [-h * .04 - .08, .15, -.05], ankleR: [-h * .04, -.1, .03] };
 }
 // đặt góc tuyệt đối cho các khớp; khớp không nêu giữ nguyên. opts.add = cộng thêm vào tư thế nghỉ
 export function pose(root, P, { add = false } = {}) {
@@ -412,11 +419,12 @@ GARMENT.top = (H, L) => {
 };
 function collar(H, type, mat, d) {
   const { K } = H, nk = H.segs.neck.r;
+  if (H.collarTabs && type && type !== 'lapel' && type !== 'v' && type !== 'none') { H.collarTabs.forEach(m => m.visible = false); H.collarTabs = []; }
   if (type === 'turtle') addMesh(H, 'neck', tube(inflate(clip(nk, -.02, .065), .011), 18), mat);
   else if (type === 'crew' || type === 'v') addMesh(H, 'neck', new THREE.TorusGeometry(.064, .012, 6, 18), mat, [0, -.005, .0], [Math.PI / 2 + .1, 0, 0]);
   else if (type === 'shirt' || type === 'stand' || type === 'polo') {
     addMesh(H, 'neck', tube(inflate(clip(nk, -.02, type === 'stand' ? .055 : .022), .008), 18), mat);
-    if (type !== 'stand') for (const sx of [1, -1]) addMesh(H, 'chest', new THREE.BoxGeometry(.05, .045, .006), mat, [sx * .03, .205, .085], [-.5, sx * .45, sx * .5]);
+    if (type !== 'stand') for (const sx of [1, -1]) (H.collarTabs ||= []).push(addMesh(H, 'chest', new THREE.BoxGeometry(.05, .045, .006), mat, [sx * .03, .205, .085], [-.5, sx * .45, sx * .5]));
   }
   if (type === 'v') addMesh(H, 'chest', new THREE.ConeGeometry(.035, .09, 3), M(K, 'cloth', '#d9d4ca'), [0, .17, .098 + d], [Math.PI, 0, 0], [1, 1, .1]);
 }
@@ -460,7 +468,7 @@ GARMENT.skirt = (H, L) => {
 GARMENT.coat = (H, L) => {
   const mat = clothMat(H, L.c, L), d = L.d ?? .016;
   GARMENT.top(H, { ...L, d, s: L.s ?? .03, len: 'hip', collar: L.collar ?? 'lapel', open: L.vneck ?? ((L.collar ?? 'lapel') === 'lapel' ? 'v' : null), buttons: null });
-  const bot = { hip: -.16, thigh: -.33, knee: -.5, calf: -.68, ankle: -.82 }[L.len || 'knee'], rings = [], sc = 1 + (L.s ?? .04), fl = (L.flare ?? .09) * clamp(-bot / .6, .3, 1.15);
+  const bot = { hip: -.16, thigh: -.33, knee: -.5, calf: -.68, ankle: -.82 }[L.len || 'knee'], rings = [], sc = 1 + (L.s ?? .04), fl = (L.flare ?? .07) * .75 * clamp(-bot / .6, .3, 1.15);
   for (let i = 0; i <= 8; i++) { const u = i / 8, y = lerp(.02, bot, u), base = ringAt(H, 'pelvis', Math.max(y, -.07)), v = clamp((-.07 - y) / (-.07 - bot || 1));
     rings.push({ y, rx: base.rx * sc + d + .004 + v * fl, rz: base.rz * sc + d + .006 + v * fl * .9, z: (base.z || 0) * (1 - v) - .006 * v }); }
   const gap = L.open ? .32 : .05; const sk = addMesh(H, 'hips', tube(rings, 26, { arc: [gap, TAU - gap] }), mat.clone()); sk.material.side = THREE.DoubleSide; H.coatSkirt = sk;
@@ -487,7 +495,7 @@ GARMENT.apron = (H, L) => {
 GARMENT.cape = (H, L) => {
   const mat = M(H.K, L.kind || 'cloth', L.c, { side: THREE.DoubleSide }), rings = [];
   const bot = L.len === 'knee' ? -.75 : -.45;
-  const fl = L.flare ?? .06; rings.push({ y: .25, rx: .072, rz: .07, z: -.005 }, { y: .225, rx: .16, rz: .12, z: -.008 }, { y: .19, rx: .225, rz: .15, z: -.01 }, { y: .13, rx: .255, rz: .165, z: -.01 });
+  const fl = L.flare ?? .0; rings.push({ y: .25, rx: .072, rz: .07, z: -.005 }, { y: .225, rx: .16, rz: .12, z: -.008 }, { y: .19, rx: .225, rz: .15, z: -.01 }, { y: .13, rx: .255, rz: .165, z: -.01 });
   for (let i = 1; i <= 4; i++) { const u = i / 4; rings.push({ y: lerp(.13, bot, u), rx: .255 + fl * u, rz: .165 + fl * .7 * u, z: -.01 }); }
   addMesh(H, 'chest', tube(rings, 26, { arc: [.08, TAU - .08] }), mat);
 };
@@ -518,11 +526,11 @@ GARMENT.gloves = (H, L) => { const mat = M(H.K, 'cloth', L.c || '#f2f0ea'); for 
 // kính: 'round'|'big'|'sun'|'wire'
 GARMENT.glasses = (H, L) => {
   const sk = H.J.skull, fr = M(H.K, 'metal', L.c || (L.type === 'big' ? '#3a2b20' : '#2a2a2a'), { rough: .4 }), type = L.type || 'round';
-  const r = type === 'big' ? .02 : .015, th = type === 'big' ? .0025 : .0013;
+  const r = type === 'big' ? .02 : .016, th = type === 'big' ? .0042 : .0028;
   for (const sx of [1, -1]) { const ring = addMeshTo(sk, new THREE.TorusGeometry(r, th, 5, 18), fr); ring.position.set(sx * .032, .068, .107); ring.scale.set(1, type === 'sun' ? .8 : .85, 1); ring.castShadow = false;
     if (type === 'sun') { const lens = addMeshTo(sk, new THREE.CircleGeometry(r, 18), M(H.K, 'dark', '#0b0c0e')); lens.position.set(sx * .032, .068, .1065); lens.scale.y = .8; }
-    const tm = addMeshTo(sk, new THREE.BoxGeometry(.002, .002, .1), fr); tm.position.set(sx * (.032 + r), .07, .06); tm.rotation.y = sx * .08; }
-  const br = addMeshTo(sk, new THREE.BoxGeometry(.03 - r, .002, .002), fr); br.position.set(0, .072, .109);
+    const tm = addMeshTo(sk, new THREE.BoxGeometry(.003, .003, .1), fr); tm.position.set(sx * (.032 + r), .07, .06); tm.rotation.y = sx * .08; }
+  const br = addMeshTo(sk, new THREE.BoxGeometry(.034 - r, .003, .003), fr); br.position.set(0, .072, .109);
 };
 GARMENT.backpack = (H, L) => { const mat = M(H.K, 'cloth', L.c || '#5b5640'); const g = tube([{ y: -.2, rx: .13, rz: .06 }, { y: -.17, rx: .15, rz: .08 }, { y: .1, rx: .14, rz: .075 }, { y: .14, rx: .11, rz: .05 }], 16);
   addMesh(H, 'chest', g, mat, [0, .0, -.2]); for (const sx of [1, -1]) addMesh(H, 'chest', new THREE.BoxGeometry(.03, .3, .015), mat, [sx * .1, .05, .125], [-.15, 0, 0]);
@@ -544,12 +552,12 @@ GARMENT.mask = (H, L) => { const rr = H.headRings.filter(r => r.y <= .045 && r.y
 GARMENT.hat = (H, L) => hat(H, L.type, L.c, L);
 export function hat(H, type, c, L = {}) {
   const sk = H.J.skull, K = H.K, mat = M(K, L.kind || (type === 'boater' ? 'wood' : 'cloth'), c || '#2a2520'), Y = .135;
-  const g = new THREE.Group(); g.position.set(0, Y, .0); g.rotation.x = L.tilt ?? -.06; sk.add(g);
+  const g = new THREE.Group(); g.position.set(0, Y, .0); g.rotation.x = L.tilt ?? -.06; g.scale.setScalar(1.07); sk.add(g);
   const add = (geo, p, s, r, m = mat) => { const o = addMeshTo(g, geo, m); if (p) o.position.set(...p); if (s) o.scale.set(...s); if (r) o.rotation.set(...r); return o; };
   const band = c2 => M(K, 'cloth', c2 || '#141210');
   const crownR = [.088, .105];
   switch (type) {
-    case 'fedora': add(tube([{ y: -.005, rx: .087, rz: .105 }, { y: .06, rx: .082, rz: .098 }, { y: .085, rx: .07, rz: .08 }, { y: .092, rx: .03, rz: .03, z: .01 }, { y: .088, rx: .0, rz: .0 }], 20));
+    case 'fedora': add(tube([{ y: -.005, rx: .087, rz: .105 }, { y: .06, rx: .082, rz: .098 }, { y: .09, rx: .07, rz: .084 }, { y: .1, rx: .05, rz: .066 }, { y: .085, rx: .02, rz: .05 }, { y: .08, rx: .0, rz: .0 }], 20));
       add(new THREE.CylinderGeometry(1, 1, .006, 28), [0, -.002, -.005], [.17, 1, .19]); add(tube([{ y: .0, rx: .089, rz: .107 }, { y: .02, rx: .088, rz: .106 }], 20), null, null, null, band(L.band)); break;
     case 'homburg': case 'felt': add(tube([{ y: -.005, rx: .087, rz: .105 }, { y: .07, rx: .08, rz: .096 }, { y: .085, rx: .05, rz: .06 }, { y: .088, rx: 0, rz: 0 }], 20));
       add(new THREE.CylinderGeometry(1, 1, .006, 28), [0, -.002, -.005], [.135, 1, .15]); add(tube([{ y: .0, rx: .089, rz: .107 }, { y: .018, rx: .088, rz: .106 }], 20), null, null, null, band(L.band));

@@ -1,0 +1,19 @@
+{
+ "id": "BC039",
+ "name": "Nhà gỗ nông thôn Mỹ (ngoại cảnh)",
+ "buildMs": 109,
+ "tris": 23543,
+ "meshes": 76,
+ "size": [
+  600,
+  600,
+  600
+ ],
+ "times": [
+  0,
+  2
+ ],
+ "ok": true,
+ "renderMs": 2037,
+ "errors": []
+}

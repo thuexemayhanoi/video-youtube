@@ -1,0 +1,19 @@
+{
+ "id": "BC041",
+ "name": "Phố chính thị trấn nhỏ Mỹ (1880–1946)",
+ "buildMs": 163,
+ "tris": 20308,
+ "meshes": 740,
+ "size": [
+  600,
+  600,
+  600
+ ],
+ "times": [
+  0,
+  2
+ ],
+ "ok": true,
+ "renderMs": 3021,
+ "errors": []
+}

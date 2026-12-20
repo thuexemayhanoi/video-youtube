@@ -1,0 +1,19 @@
+{
+ "id": "BC044",
+ "name": "Ngôi nhà kiểu Dutch Colonial (cửa sổ \"đôi mắt\")",
+ "buildMs": 106,
+ "tris": 2815,
+ "meshes": 56,
+ "size": [
+  600,
+  600,
+  600
+ ],
+ "times": [
+  0,
+  3
+ ],
+ "ok": true,
+ "renderMs": 1728,
+ "errors": []
+}

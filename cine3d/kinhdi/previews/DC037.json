@@ -1,0 +1,18 @@
+{
+ "id": "DC037",
+ "name": "Thùng gỗ sồi đai sắt",
+ "buildMs": 223,
+ "tris": 5860,
+ "meshes": 40,
+ "size": [
+  69.9,
+  41,
+  52.92
+ ],
+ "times": [
+  0
+ ],
+ "ok": true,
+ "renderMs": 1346,
+ "errors": []
+}

@@ -1,0 +1,18 @@
+{
+ "id": "DC030",
+ "name": "Bản nhạc in 1919",
+ "buildMs": 183,
+ "tris": 1700,
+ "meshes": 18,
+ "size": [
+  15.07,
+  7.57,
+  8
+ ],
+ "times": [
+  0
+ ],
+ "ok": true,
+ "renderMs": 1402,
+ "errors": []
+}

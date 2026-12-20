@@ -1,0 +1,19 @@
+{
+ "id": "BC042",
+ "name": "Bãi biển Rosses Point (Ireland)",
+ "buildMs": 188,
+ "tris": 69502,
+ "meshes": 19,
+ "size": [
+  610,
+  600,
+  820
+ ],
+ "times": [
+  0,
+  3
+ ],
+ "ok": true,
+ "renderMs": 2550,
+ "errors": []
+}

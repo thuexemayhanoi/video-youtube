@@ -1,6 +1,6 @@
 {
  "title": "Asset Bible 320 · Kênh kinh dị (30 vụ án bí ẩn)",
- "updated": "2026-12-20 15:59 UTC",
+ "updated": "2026-12-20 16:04 UTC",
  "categories": {
   "NV": {
    "ten": "Nhân vật 3D",
@@ -1799,7 +1799,7 @@
     "tối, rơm sàn đơn giản"
    ],
    "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
-   "tu_kiem_tra": "đã xem preview (987 tam giác, build 168 ms): gác mái: mái ván có khe, vì kèo, tia sáng gradient, kiện rơm, rương, ghế, bóng đèn trần, cửa sổ hồi; đã sửa tia sáng đặc, thay bụi rơm"
+   "tu_kiem_tra": "đã xem preview (987 tam giác, build 146 ms): gác mái: mái ván có khe, vì kèo, tia sáng gradient, kiện rơm, rương, ghế, bóng đèn trần, cửa sổ hồi; đã sửa tia sáng đặc, thay bụi rơm"
   },
   {
    "id": "BC015",
@@ -1988,11 +1988,11 @@
    "hang_muc": "Bối cảnh 3D",
    "ten": "Phố đô thị Mỹ 1930s–40s",
    "mo_ta": "Phố có biển neon, xe Ford và tường gạch ướt mưa.",
-   "duong_dan": "",
-   "preview": "",
-   "nguon": "",
-   "giay_phep": "",
-   "nguon_goc": "",
+   "duong_dan": "cine3d/kinhdi/bc.js#BC021",
+   "preview": "cine3d/kinhdi/previews/BC021.jpg",
+   "nguon": "procedural three.js (cine3d/kinhdi/lib/setkit.js; skyDome từ cine3d/engine/sets.js)",
+   "giay_phep": "MIT (mã dự án)",
+   "nguon_goc": "Mới",
    "tai_su_dung_tu": "rooftops",
    "video_su_dung": [
     "KA19",
@@ -2000,400 +2000,426 @@
     "KA27"
    ],
    "dung_chung": true,
-   "trang_thai": "Chưa dựng",
+   "trang_thai": "Đã dựng, chờ QA",
    "diem_qa": null,
    "xep_loai": "",
-   "loi_can_sua": [],
+   "loi_can_sua": [
+    "biển neon vuông góc máy quay khó đọc"
+   ],
    "bang_chung_qa": "",
-   "tu_kiem_tra": ""
+   "tu_kiem_tra": "đã xem preview (13934 tam giác, build 183 ms): phố Mỹ 1940s đêm mưa: nhà gạch có thang thoát hiểm, biển neon HOTEL/DINER/DRUGS/BAR, mái hiên, đèn đường, xe Ford-style PT011, mưa, mặt đường ướt"
   },
   {
    "id": "BC022",
    "hang_muc": "Bối cảnh 3D",
    "ten": "Boong tàu buồm giữa biển sương",
    "mo_ta": "Boong gỗ của tàu hai cột buồm, buồm rách một phần, biển xám đặc sương.",
-   "duong_dan": "",
-   "preview": "",
-   "nguon": "",
-   "giay_phep": "",
-   "nguon_goc": "",
+   "duong_dan": "cine3d/kinhdi/bc.js#BC022",
+   "preview": "cine3d/kinhdi/previews/BC022.jpg",
+   "nguon": "procedural three.js (cine3d/kinhdi/lib/setkit.js; skyDome từ cine3d/engine/sets.js)",
+   "giay_phep": "MIT (mã dự án)",
+   "nguon_goc": "Mới",
    "tai_su_dung_tu": "island",
    "video_su_dung": [
     "KA08"
    ],
    "dung_chung": false,
-   "trang_thai": "Chưa dựng",
+   "trang_thai": "Đã dựng, chờ QA",
    "diem_qa": null,
    "xep_loai": "",
-   "loi_can_sua": [],
+   "loi_can_sua": [
+    "bánh lái/ca-bin đơn giản"
+   ],
    "bang_chung_qa": "",
-   "tu_kiem_tra": ""
+   "tu_kiem_tra": "đã xem preview (18792 tam giác, build 99 ms): boong tàu buồm 2 cột: buồm rách (alpha), dây chằng, bánh lái, miệng hầm, thùng gỗ, biển xám sương; tàu bập bềnh theo times"
   },
   {
    "id": "BC023",
    "hang_muc": "Bối cảnh 3D",
    "ten": "Khoang thuyền trưởng",
    "mo_ta": "Cabin gỗ nhỏ có bàn hải đồ, giường tầng và đèn treo lắc lư.",
-   "duong_dan": "",
-   "preview": "",
-   "nguon": "",
-   "giay_phep": "",
-   "nguon_goc": "",
+   "duong_dan": "cine3d/kinhdi/bc.js#BC023",
+   "preview": "cine3d/kinhdi/previews/BC023.jpg",
+   "nguon": "procedural three.js (cine3d/kinhdi/lib/setkit.js; skyDome từ cine3d/engine/sets.js)",
+   "giay_phep": "MIT (mã dự án)",
+   "nguon_goc": "Mới",
    "tai_su_dung_tu": "",
    "video_su_dung": [
     "KA08"
    ],
    "dung_chung": false,
-   "trang_thai": "Chưa dựng",
+   "trang_thai": "Đã dựng, chờ QA",
    "diem_qa": null,
    "xep_loai": "",
-   "loi_can_sua": [],
+   "loi_can_sua": [
+    "giường nằm ngoài khung máy mặc định"
+   ],
    "bang_chung_qa": "",
-   "tu_kiem_tra": ""
+   "tu_kiem_tra": "đã xem preview (874 tam giác, build 80 ms): khoang thuyền trưởng: cửa sổ đuôi tàu ánh xám, bàn hải đồ có hải đồ+thước+la bàn, giường gắn tường, rương, đèn dầu đung đưa (times)"
   },
   {
    "id": "BC024",
    "hang_muc": "Bối cảnh 3D",
    "ten": "Đảo Eilean Mòr & hải đăng",
    "mo_ta": "Đảo đá dốc với ngọn hải đăng trắng và vách đá có bến đổ bộ phía tây.",
-   "duong_dan": "",
-   "preview": "",
-   "nguon": "",
-   "giay_phep": "",
-   "nguon_goc": "",
+   "duong_dan": "cine3d/kinhdi/bc.js#BC024",
+   "preview": "cine3d/kinhdi/previews/BC024.jpg",
+   "nguon": "procedural three.js (cine3d/kinhdi/lib/setkit.js; skyDome từ cine3d/engine/sets.js)",
+   "giay_phep": "MIT (mã dự án)",
+   "nguon_goc": "Mới",
    "tai_su_dung_tu": "island",
    "video_su_dung": [
     "KA09"
    ],
    "dung_chung": false,
-   "trang_thai": "Chưa dựng",
+   "trang_thai": "Đã dựng, chờ QA",
    "diem_qa": null,
    "xep_loai": "",
-   "loi_can_sua": [],
+   "loi_can_sua": [
+    "bến tây khuất ngoài khung mặc định"
+   ],
    "bang_chung_qa": "",
-   "tu_kiem_tra": ""
+   "tu_kiem_tra": "đã xem preview (79688 tam giác, build 161 ms): đảo Eilean Mòr vách đá dốc, đỉnh cỏ, hải đăng trắng + nhà giữ đèn, bến tây có bậc và cần cẩu, biển xám, sương; (set island của engine là kiểu nhiệt đới hoạt hình nên không dùng)"
   },
   {
    "id": "BC025",
    "hang_muc": "Bối cảnh 3D",
    "ten": "Phòng trực hải đăng",
    "mo_ta": "Phòng ở có bếp lò, bàn ăn, móc áo, nối với cầu thang xoắn bằng đá.",
-   "duong_dan": "",
-   "preview": "",
-   "nguon": "",
-   "giay_phep": "",
-   "nguon_goc": "",
+   "duong_dan": "cine3d/kinhdi/bc.js#BC025",
+   "preview": "cine3d/kinhdi/previews/BC025.jpg",
+   "nguon": "procedural three.js (cine3d/kinhdi/lib/setkit.js; skyDome từ cine3d/engine/sets.js)",
+   "giay_phep": "MIT (mã dự án)",
+   "nguon_goc": "Mới",
    "tai_su_dung_tu": "",
    "video_su_dung": [
     "KA09"
    ],
    "dung_chung": false,
-   "trang_thai": "Chưa dựng",
+   "trang_thai": "Đã dựng, chờ QA",
    "diem_qa": null,
    "xep_loai": "",
    "loi_can_sua": [],
    "bang_chung_qa": "",
-   "tu_kiem_tra": ""
+   "tu_kiem_tra": "đã xem preview (1250 tam giác, build 74 ms): phòng trực hải đăng: bếp lò gang có lửa, bàn ăn, ghế đổ (trung tính), móc áo chỉ còn 1 áo dầu, chân cầu thang xoắn đá, cửa sổ, đèn dầu"
   },
   {
    "id": "BC026",
    "hang_muc": "Bối cảnh 3D",
    "ten": "Khe đường sắt Cleveland 1930s",
    "mo_ta": "Khe đất có đường ray, xung quanh là nhà máy và bụi cây, khói công nghiệp bao phủ.",
-   "duong_dan": "",
-   "preview": "",
-   "nguon": "",
-   "giay_phep": "",
-   "nguon_goc": "",
+   "duong_dan": "cine3d/kinhdi/bc.js#BC026",
+   "preview": "cine3d/kinhdi/previews/BC026.jpg",
+   "nguon": "procedural three.js (cine3d/kinhdi/lib/setkit.js; skyDome từ cine3d/engine/sets.js)",
+   "giay_phep": "MIT (mã dự án)",
+   "nguon_goc": "Mới",
    "tai_su_dung_tu": "",
    "video_su_dung": [
     "KA27"
    ],
    "dung_chung": false,
-   "trang_thai": "Chưa dựng",
+   "trang_thai": "Đã dựng, chờ QA",
    "diem_qa": null,
    "xep_loai": "",
-   "loi_can_sua": [],
+   "loi_can_sua": [
+    "sườn dốc màu sáng, khói nhà máy mờ"
+   ],
    "bang_chung_qa": "",
-   "tu_kiem_tra": ""
+   "tu_kiem_tra": "đã xem preview (41778 tam giác, build 122 ms): khe đường sắt Cleveland 1930s: 2 tuyến ray đá dăm, cột điện báo, sườn bụi cỏ, cây trụi, nhà máy gạch + ống khói, khói (billboard động), sương xám"
   },
   {
    "id": "BC027",
    "hang_muc": "Bối cảnh 3D",
    "ten": "Siêu thị Nhật 1984",
    "mo_ta": "Dãy kệ thấp sáng đèn huỳnh quang, biển giá viết tay, quầy kẹo.",
-   "duong_dan": "",
-   "preview": "",
-   "nguon": "",
-   "giay_phep": "",
-   "nguon_goc": "",
+   "duong_dan": "cine3d/kinhdi/bc.js#BC027",
+   "preview": "cine3d/kinhdi/previews/BC027.jpg",
+   "nguon": "procedural three.js (cine3d/kinhdi/lib/setkit.js; skyDome từ cine3d/engine/sets.js)",
+   "giay_phep": "MIT (mã dự án)",
+   "nguon_goc": "Mới",
    "tai_su_dung_tu": "",
    "video_su_dung": [
     "KA10"
    ],
    "dung_chung": false,
-   "trang_thai": "Chưa dựng",
+   "trang_thai": "Đã dựng, chờ QA",
    "diem_qa": null,
    "xep_loai": "",
-   "loi_can_sua": [],
+   "loi_can_sua": [
+    "hàng hoá dạng hộp đơn giản"
+   ],
    "bang_chung_qa": "",
-   "tu_kiem_tra": ""
+   "tu_kiem_tra": "đã xem preview (908 tam giác, build 113 ms): siêu thị Nhật 1984: kệ thấp nhiều màu, đèn huỳnh quang, biển giá viết tay tiếng Nhật (特売 98円...), quầy kẹo + máy tính tiền, sàn gạch"
   },
   {
    "id": "BC028",
    "hang_muc": "Bối cảnh 3D",
    "ten": "Phố dân cư Nhật đêm",
    "mo_ta": "Ngõ hẹp có cột điện, máy bán hàng tự động, biển hiệu sáng; dùng cho năm 1984 và 2000.",
-   "duong_dan": "",
-   "preview": "",
-   "nguon": "",
-   "giay_phep": "",
-   "nguon_goc": "",
+   "duong_dan": "cine3d/kinhdi/bc.js#BC028",
+   "preview": "cine3d/kinhdi/previews/BC028.jpg",
+   "nguon": "procedural three.js (cine3d/kinhdi/lib/setkit.js; skyDome từ cine3d/engine/sets.js)",
+   "giay_phep": "MIT (mã dự án)",
+   "nguon_goc": "Mới",
    "tai_su_dung_tu": "rooftops",
    "video_su_dung": [
     "KA10",
     "KA18"
    ],
    "dung_chung": true,
-   "trang_thai": "Chưa dựng",
+   "trang_thai": "Đã dựng, chờ QA",
    "diem_qa": null,
    "xep_loai": "",
-   "loi_can_sua": [],
+   "loi_can_sua": [
+    "mặt nhà ít chi tiết"
+   ],
    "bang_chung_qa": "",
-   "tu_kiem_tra": ""
+   "tu_kiem_tra": "đã xem preview (3350 tam giác, build 154 ms): hẻm dân cư Nhật đêm: tường block, nhà 2 tầng mái ngói, cột điện + dây chằng chịt, đèn đường trắng, máy bán hàng tự động sáng, biển たばこ"
   },
   {
    "id": "BC029",
    "hang_muc": "Bối cảnh 3D",
    "ten": "Cabin máy bay 1971",
    "mo_ta": "Ghế bọc vải cam, vách nhựa be, lối đi hẹp dẫn tới cửa sau.",
-   "duong_dan": "",
-   "preview": "",
-   "nguon": "",
-   "giay_phep": "",
-   "nguon_goc": "",
+   "duong_dan": "cine3d/kinhdi/bc.js#BC029",
+   "preview": "cine3d/kinhdi/previews/BC029.jpg",
+   "nguon": "procedural three.js (cine3d/kinhdi/lib/setkit.js; skyDome từ cine3d/engine/sets.js)",
+   "giay_phep": "MIT (mã dự án)",
+   "nguon_goc": "Mới",
    "tai_su_dung_tu": "",
    "video_su_dung": [
     "KA11"
    ],
    "dung_chung": false,
-   "trang_thai": "Chưa dựng",
+   "trang_thai": "Đã dựng, chờ QA",
    "diem_qa": null,
    "xep_loai": "",
-   "loi_can_sua": [],
+   "loi_can_sua": [
+    "ghế dạng khối"
+   ],
    "bang_chung_qa": "",
-   "tu_kiem_tra": ""
+   "tu_kiem_tra": "đã xem preview (228 tam giác, build 135 ms): cabin máy bay 1971: thân ống be, hàng ghế 3–3 nệm cam, khoang hành lý, cửa sổ nhỏ, đèn trần, cửa sau cuối lối đi có biển EXIT"
   },
   {
    "id": "BC030",
    "hang_muc": "Bối cảnh 3D",
    "ten": "Đường băng mưa đêm 1971",
    "mo_ta": "Đường băng ướt phản chiếu đèn vàng, có xe tiếp nhiên liệu đứng xa.",
-   "duong_dan": "",
-   "preview": "",
-   "nguon": "",
-   "giay_phep": "",
-   "nguon_goc": "",
+   "duong_dan": "cine3d/kinhdi/bc.js#BC030",
+   "preview": "cine3d/kinhdi/previews/BC030.jpg",
+   "nguon": "procedural three.js (cine3d/kinhdi/lib/setkit.js; skyDome từ cine3d/engine/sets.js)",
+   "giay_phep": "MIT (mã dự án)",
+   "nguon_goc": "Mới",
    "tai_su_dung_tu": "",
    "video_su_dung": [
     "KA11"
    ],
    "dung_chung": false,
-   "trang_thai": "Chưa dựng",
+   "trang_thai": "Đã dựng, chờ QA",
    "diem_qa": null,
    "xep_loai": "",
-   "loi_can_sua": [],
+   "loi_can_sua": [
+    "mặt đường chưa phản chiếu đèn"
+   ],
    "bang_chung_qa": "",
-   "tu_kiem_tra": ""
+   "tu_kiem_tra": "đã xem preview (9830 tam giác, build 172 ms): đường băng đêm mưa 1971: đèn biên vàng, đèn xanh đường lăn, vạch tim, xe bồn nhiên liệu xa có đèn, máy bay PT007, tháp điều khiển, mưa; đã sửa tối"
   },
   {
    "id": "BC031",
    "hang_muc": "Bối cảnh 3D",
    "ten": "Bờ sông Hudson 1841",
    "mo_ta": "Bờ sông đá, bến phà gỗ, đồi cây xanh ở bờ Hoboken, sương sớm.",
-   "duong_dan": "",
-   "preview": "",
-   "nguon": "",
-   "giay_phep": "",
-   "nguon_goc": "",
+   "duong_dan": "cine3d/kinhdi/bc.js#BC031",
+   "preview": "cine3d/kinhdi/previews/BC031.jpg",
+   "nguon": "procedural three.js (cine3d/kinhdi/lib/setkit.js; skyDome từ cine3d/engine/sets.js)",
+   "giay_phep": "MIT (mã dự án)",
+   "nguon_goc": "Mới",
    "tai_su_dung_tu": "",
    "video_su_dung": [
     "KA30"
    ],
    "dung_chung": false,
-   "trang_thai": "Chưa dựng",
+   "trang_thai": "Đã dựng, chờ QA",
    "diem_qa": null,
    "xep_loai": "",
-   "loi_can_sua": [],
+   "loi_can_sua": [
+    "bờ đá tiền cảnh ít thấy trong khung mặc định"
+   ],
    "bang_chung_qa": "",
-   "tu_kiem_tra": ""
+   "tu_kiem_tra": "đã xem preview (48314 tam giác, build 225 ms): bờ sông Hudson 1841 sương sớm: bờ đá, bến phà gỗ trên cọc, thuyền chèo, mặt sông, đồi cây Hoboken bên kia, sương"
   },
   {
    "id": "BC032",
    "hang_muc": "Bối cảnh 3D",
    "ten": "Nhà thi đấu & bãi đỗ xe 1978",
    "mo_ta": "Nhà thi đấu đại học có bãi đỗ xe đêm và đèn cao áp.",
-   "duong_dan": "",
-   "preview": "",
-   "nguon": "",
-   "giay_phep": "",
-   "nguon_goc": "",
+   "duong_dan": "cine3d/kinhdi/bc.js#BC032",
+   "preview": "cine3d/kinhdi/previews/BC032.jpg",
+   "nguon": "procedural three.js (cine3d/kinhdi/lib/setkit.js; skyDome từ cine3d/engine/sets.js)",
+   "giay_phep": "MIT (mã dự án)",
+   "nguon_goc": "Mới",
    "tai_su_dung_tu": "",
    "video_su_dung": [
     "KA12"
    ],
    "dung_chung": false,
-   "trang_thai": "Chưa dựng",
+   "trang_thai": "Đã dựng, chờ QA",
    "diem_qa": null,
    "xep_loai": "",
    "loi_can_sua": [],
    "bang_chung_qa": "",
-   "tu_kiem_tra": ""
+   "tu_kiem_tra": "đã xem preview (11112 tam giác, build 154 ms): nhà thi đấu đại học 1978 mái vòm bê tông, biển FIELD HOUSE, cửa kính sáng, bãi đỗ vạch sơn, đèn cao áp natri, xe 1970s (PT006 + bóng xe)"
   },
   {
    "id": "BC033",
    "hang_muc": "Bối cảnh 3D",
    "ten": "Rừng Hagley & cây du",
    "mo_ta": "Rừng Anh với cây du già có hốc thân tối, lá rụng phủ đất.",
-   "duong_dan": "",
-   "preview": "",
-   "nguon": "",
-   "giay_phep": "",
-   "nguon_goc": "",
+   "duong_dan": "cine3d/kinhdi/bc.js#BC033",
+   "preview": "cine3d/kinhdi/previews/BC033.jpg",
+   "nguon": "procedural three.js (cine3d/kinhdi/lib/setkit.js; skyDome từ cine3d/engine/sets.js)",
+   "giay_phep": "MIT (mã dự án)",
+   "nguon_goc": "Mới",
    "tai_su_dung_tu": "forest",
    "video_su_dung": [
     "KA13"
    ],
    "dung_chung": false,
-   "trang_thai": "Chưa dựng",
+   "trang_thai": "Đã dựng, chờ QA",
    "diem_qa": null,
    "xep_loai": "",
-   "loi_can_sua": [],
+   "loi_can_sua": [
+    "cây du còn cách điệu"
+   ],
    "bang_chung_qa": "",
-   "tu_kiem_tra": ""
+   "tu_kiem_tra": "đã xem preview (32955 tam giác, build 181 ms): rừng Hagley: cây du già thân rỗng (hốc tối), rễ nổi, cây trụi, lá rụng instanced, bụi, sương chiều"
   },
   {
    "id": "BC034",
    "hang_muc": "Bối cảnh 3D",
    "ten": "Tường gạch phố cổ",
    "mo_ta": "Tường gạch đỏ sẫm loang ẩm, đủ chỗ để viết chữ phấn.",
-   "duong_dan": "",
-   "preview": "",
-   "nguon": "",
-   "giay_phep": "",
-   "nguon_goc": "",
+   "duong_dan": "cine3d/kinhdi/bc.js#BC034",
+   "preview": "cine3d/kinhdi/previews/BC034.jpg",
+   "nguon": "procedural three.js (cine3d/kinhdi/lib/setkit.js; skyDome từ cine3d/engine/sets.js)",
+   "giay_phep": "MIT (mã dự án)",
+   "nguon_goc": "Mới",
    "tai_su_dung_tu": "",
    "video_su_dung": [
     "KA13",
     "KA17"
    ],
    "dung_chung": true,
-   "trang_thai": "Chưa dựng",
+   "trang_thai": "Đã dựng, chờ QA",
    "diem_qa": null,
    "xep_loai": "",
    "loi_can_sua": [],
    "bang_chung_qa": "",
-   "tu_kiem_tra": ""
+   "tu_kiem_tra": "đã xem preview (1688 tam giác, build 82 ms): tường gạch đỏ ẩm, vệt ẩm, ống thoát nước, cửa gỗ, cửa sổ chắn song, đèn gas gắn tường có quầng, vỉa hè ướt, mưa; mảng tường trống để viết phấn"
   },
   {
    "id": "BC035",
    "hang_muc": "Bối cảnh 3D",
    "ten": "Hiệu thuốc Mỹ 1982",
    "mo_ta": "Quầy thuốc có kệ lọ thuốc, sàn gạch vuông, đèn huỳnh quang.",
-   "duong_dan": "",
-   "preview": "",
-   "nguon": "",
-   "giay_phep": "",
-   "nguon_goc": "",
+   "duong_dan": "cine3d/kinhdi/bc.js#BC035",
+   "preview": "cine3d/kinhdi/previews/BC035.jpg",
+   "nguon": "procedural three.js (cine3d/kinhdi/lib/setkit.js; skyDome từ cine3d/engine/sets.js)",
+   "giay_phep": "MIT (mã dự án)",
+   "nguon_goc": "Mới",
    "tai_su_dung_tu": "",
    "video_su_dung": [
     "KA14"
    ],
    "dung_chung": false,
-   "trang_thai": "Chưa dựng",
+   "trang_thai": "Đã dựng, chờ QA",
    "diem_qa": null,
    "xep_loai": "",
    "loi_can_sua": [],
    "bang_chung_qa": "",
-   "tu_kiem_tra": ""
+   "tu_kiem_tra": "đã xem preview (372 tam giác, build 80 ms): hiệu thuốc Mỹ 1982: kệ thuốc sau quầy, biển PHARMACY Rx, quầy + máy tính tiền, giá giữa phòng, sàn gạch caro, đèn huỳnh quang"
   },
   {
    "id": "BC036",
    "hang_muc": "Bối cảnh 3D",
    "ten": "Ga & toa tàu đêm 1890",
    "mo_ta": "Sân ga Dijon có mái vòm sắt và toa hạng nhất bọc gỗ, rèm nhung.",
-   "duong_dan": "",
-   "preview": "",
-   "nguon": "",
-   "giay_phep": "",
-   "nguon_goc": "",
+   "duong_dan": "cine3d/kinhdi/bc.js#BC036",
+   "preview": "cine3d/kinhdi/previews/BC036.jpg",
+   "nguon": "procedural three.js (setkit.js) + toa/đầu máy từ cine3d/kinhdi/pt.js#PT002",
+   "giay_phep": "MIT (mã dự án)",
+   "nguon_goc": "Mới",
    "tai_su_dung_tu": "",
    "video_su_dung": [
     "KA15"
    ],
    "dung_chung": false,
-   "trang_thai": "Chưa dựng",
+   "trang_thai": "Đã dựng, chờ QA",
    "diem_qa": null,
    "xep_loai": "",
-   "loi_can_sua": [],
+   "loi_can_sua": [
+    "mái vòm tối, khó đọc"
+   ],
    "bang_chung_qa": "",
-   "tu_kiem_tra": ""
+   "tu_kiem_tra": "đã xem preview (33572 tam giác, build 154 ms): ga Dijon 1890 đêm: sân ga lát đá, đèn gas, biển DIJON, ghế băng, mái vòm khung sắt kính, tàu hơi nước + toa gỗ PT002 cửa sổ sáng, sương"
   },
   {
    "id": "BC037",
    "hang_muc": "Bối cảnh 3D",
    "ten": "Xưởng chế tạo máy quay 1888",
    "mo_ta": "Xưởng gạch có bàn thợ, bánh răng, ống kính và cửa sổ lớn nhìn ra vườn.",
-   "duong_dan": "",
-   "preview": "",
-   "nguon": "",
-   "giay_phep": "",
-   "nguon_goc": "",
+   "duong_dan": "cine3d/kinhdi/bc.js#BC037",
+   "preview": "cine3d/kinhdi/previews/BC037.jpg",
+   "nguon": "procedural three.js (cine3d/kinhdi/lib/setkit.js; skyDome từ cine3d/engine/sets.js)",
+   "giay_phep": "MIT (mã dự án)",
+   "nguon_goc": "Mới",
    "tai_su_dung_tu": "",
    "video_su_dung": [
     "KA15"
    ],
    "dung_chung": false,
-   "trang_thai": "Chưa dựng",
+   "trang_thai": "Đã dựng, chờ QA",
    "diem_qa": null,
    "xep_loai": "",
-   "loi_can_sua": [],
+   "loi_can_sua": [
+    "ống kính nhỏ khó thấy"
+   ],
    "bang_chung_qa": "",
-   "tu_kiem_tra": ""
+   "tu_kiem_tra": "đã xem preview (1058 tam giác, build 81 ms): xưởng máy quay 1888: tường gạch, cửa sổ lớn ra vườn (nắng chiếu đổ bóng), bàn thợ có bánh răng đồng, ống kính, hộp máy quay gỗ, dụng cụ treo tường, bản vẽ"
   },
   {
    "id": "BC038",
    "hang_muc": "Bối cảnh 3D",
    "ten": "Phố đá lát sương mù thế kỷ 19",
    "mo_ta": "Phố hẹp lát đá có đèn khí đốt, sương vàng, nhà gạch san sát.",
-   "duong_dan": "",
-   "preview": "",
-   "nguon": "",
-   "giay_phep": "",
-   "nguon_goc": "",
+   "duong_dan": "cine3d/kinhdi/bc.js#BC038",
+   "preview": "cine3d/kinhdi/previews/BC038.jpg",
+   "nguon": "procedural three.js (cine3d/kinhdi/lib/setkit.js; skyDome từ cine3d/engine/sets.js)",
+   "giay_phep": "MIT (mã dự án)",
+   "nguon_goc": "Mới",
    "tai_su_dung_tu": "rooftops",
    "video_su_dung": [
     "KA17",
     "KA30"
    ],
    "dung_chung": true,
-   "trang_thai": "Chưa dựng",
+   "trang_thai": "Đã dựng, chờ QA",
    "diem_qa": null,
    "xep_loai": "",
    "loi_can_sua": [],
    "bang_chung_qa": "",
-   "tu_kiem_tra": ""
+   "tu_kiem_tra": "đã xem preview (19046 tam giác, build 117 ms): phố đá lát London thế kỷ 19: dãy nhà gạch 3 tầng cửa sổ khung trắng, cửa màu, ống khói, đèn gas, sương vàng dày, đá lát ướt"
   },
   {
    "id": "BC039",
    "hang_muc": "Bối cảnh 3D",
    "ten": "Nhà gỗ nông thôn Mỹ ngoại cảnh",
    "mo_ta": "Nhà gỗ hai tầng sơn trắng, có hiên trước và hàng rào thấp.",
-   "duong_dan": "",
-   "preview": "",
-   "nguon": "",
-   "giay_phep": "",
-   "nguon_goc": "",
+   "duong_dan": "cine3d/kinhdi/bc.js#BC039",
+   "preview": "cine3d/kinhdi/previews/BC039.jpg",
+   "nguon": "procedural three.js (cine3d/kinhdi/lib/setkit.js; skyDome từ cine3d/engine/sets.js)",
+   "giay_phep": "MIT (mã dự án)",
+   "nguon_goc": "Mới",
    "tai_su_dung_tu": "",
    "video_su_dung": [
     "KA16",
@@ -2401,34 +2427,36 @@
     "KA29"
    ],
    "dung_chung": true,
-   "trang_thai": "Chưa dựng",
+   "trang_thai": "Đã dựng, chờ QA",
    "diem_qa": null,
    "xep_loai": "",
    "loi_can_sua": [],
    "bang_chung_qa": "",
-   "tu_kiem_tra": ""
+   "tu_kiem_tra": "đã xem preview (23543 tam giác, build 109 ms): nhà gỗ ván ngang 2 tầng Mỹ, hiên trước cột trắng, cửa chớp, hàng rào cọc trắng, hộp thư, cây, cỏ; opts.time='day' cho ban ngày (mặc định hoàng hôn)"
   },
   {
    "id": "BC040",
    "hang_muc": "Bối cảnh 3D",
    "ten": "Nội thất nhà Nhật đêm 2000",
    "mo_ta": "Phòng khách với bàn máy tính và tủ lạnh, chỉ có ánh màn hình hắt sáng.",
-   "duong_dan": "",
-   "preview": "",
-   "nguon": "",
-   "giay_phep": "",
-   "nguon_goc": "",
+   "duong_dan": "cine3d/kinhdi/bc.js#BC040",
+   "preview": "cine3d/kinhdi/previews/BC040.jpg",
+   "nguon": "procedural three.js (cine3d/kinhdi/lib/setkit.js; skyDome từ cine3d/engine/sets.js)",
+   "giay_phep": "MIT (mã dự án)",
+   "nguon_goc": "Mới",
    "tai_su_dung_tu": "apartment_night",
    "video_su_dung": [
     "KA18"
    ],
    "dung_chung": false,
-   "trang_thai": "Chưa dựng",
+   "trang_thai": "Đã dựng, chờ QA",
    "diem_qa": null,
    "xep_loai": "",
-   "loi_can_sua": [],
+   "loi_can_sua": [
+    "tủ lạnh sát mép khung"
+   ],
    "bang_chung_qa": "",
-   "tu_kiem_tra": ""
+   "tu_kiem_tra": "đã xem preview (402 tam giác, build 77 ms): căn hộ Nhật 2000 đêm: sàn gỗ + chiếu tatami, cửa shoji, bàn máy tính màn CRT phát sáng (nguồn sáng chính đổ bóng), tủ lạnh, bàn kotatsu, cửa sổ rèm"
   },
   {
    "id": "BC041",
@@ -2557,13 +2585,20 @@
     "KA01"
    ],
    "dung_chung": false,
-   "trang_thai": "Đã dựng, chờ QA",
-   "diem_qa": null,
-   "xep_loai": "",
+   "trang_thai": "Đạt QA",
+   "diem_qa": 5.2,
+   "xep_loai": "PASS BASIC",
    "loi_can_sua": [
+    "Mũ trùm chỉ thấy mờ ở mặt sau, mặt trước gần như không có mũ",
+    "Không thấy găng len, bàn tay để trơ",
+    "Khối áo thô, ít nếp vải và không có chất liệu vải bạt rõ",
+    "Người mẫu cứng, đầu trơ trụi, vai phồng không tự nhiên",
+    "Ánh sáng phẳng, thiếu chiều sâu và không khí bí ẩn điện ảnh",
+    "Chi tiết nhỏ (túi, thắt lưng) quá sơ sài",
+    "Chân quần và ủng thấp, tỷ lệ chân hơi ngắn so với thân",
     "vạt áo ngắn hơi phồng ở hông"
    ],
-   "bang_chung_qa": "",
+   "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
    "tu_kiem_tra": "đã xem preview: áo khoác vải bạt ô liu có mũ trùm sau gáy, túi, thắt lưng, quần len xám, găng len; mặc trên ma-nơ-canh nam, nhìn rõ trước/sau."
   },
   {
@@ -2581,11 +2616,19 @@
     "KA01"
    ],
    "dung_chung": false,
-   "trang_thai": "Đã dựng, chờ QA",
-   "diem_qa": null,
-   "xep_loai": "",
-   "loi_can_sua": [],
-   "bang_chung_qa": "",
+   "trang_thai": "Đạt QA",
+   "diem_qa": 5.4,
+   "xep_loai": "PASS BASIC",
+   "loi_can_sua": [
+    "Áo len gần như không có chi tiết len (không có đường gân, cổ áo, bo tay), trông như khối nhựa xám",
+    "Tất len không rõ: bàn chân hiện màu da ở mặt trước, tất không đủ nhận ra",
+    "Quần và áo cùng tông xám, thiếu tương phản chất liệu",
+    "Chiều dài tay áo và vai không tự nhiên, vai cứng và tách khối",
+    "Tư thế đứng cứng như T-pose, mặt người mẫu thiếu chi tiết",
+    "Ánh sáng phẳng, thiếu không khí bí ẩn điện ảnh, hình có nhiễu hạt",
+    "Có vẻ xuyên mesh nhẹ ở túi quần/thắt lưng phía sau"
+   ],
+   "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
    "tu_kiem_tra": "đã xem preview: áo len mỏng xám dệt kim, quần len, đi tất len (không giày) đúng mô tả; 2 góc rõ."
   },
   {
@@ -2603,11 +2646,19 @@
     "KA02"
    ],
    "dung_chung": false,
-   "trang_thai": "Đã dựng, chờ QA",
-   "diem_qa": null,
-   "xep_loai": "",
-   "loi_can_sua": [],
-   "bang_chung_qa": "",
+   "trang_thai": "Đạt QA",
+   "diem_qa": 5.6,
+   "xep_loai": "PASS BASIC",
+   "loi_can_sua": [
+    "Hình khối còn thô, người mẫu giống manequin đơn giản, tay chân cứng",
+    "Chất liệu len đan chỉ là noise, không thấy rõ họa tiết đan",
+    "Cà vạt đỏ nhỏ, cổ áo sơ mi mờ, ít chi tiết cổ áo/ve áo",
+    "Ánh sáng phẳng và tối, thiếu rim light điện ảnh",
+    "Quần ống thẳng đơn điệu, giày nhỏ, bị cắt sát đáy khung",
+    "Không thể hiện rõ việc nhãn bị cắt (vết cắt ở cổ áo/lót trong)",
+    "Vai áo phồng hơi lạ so với dáng suit 1948"
+   ],
+   "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
    "tu_kiem_tra": "đã xem preview: bộ suit vải tweed nâu nhạt 1948 hai khuy, sơ mi trắng, cà vạt đỏ, quần cùng màu, giày da; không nhãn mác."
   },
   {
@@ -2625,13 +2676,19 @@
     "KA02"
    ],
    "dung_chung": false,
-   "trang_thai": "Đã dựng, chờ QA",
-   "diem_qa": null,
-   "xep_loai": "",
+   "trang_thai": "Đạt QA",
+   "diem_qa": 5.6,
+   "xep_loai": "PASS BASIC",
    "loi_can_sua": [
+    "Khuy đồng quá nhỏ, khó thấy trong ánh sáng tối",
+    "Mũ có vành nhưng vành ngắn, giống mũ lưỡi trai thủy thủ hơn mũ cảnh sát Úc",
+    "Chất liệu vải phẳng, thiếu nếp gấp và chi tiết như túi, ve áo, thắt lưng",
+    "Tỷ lệ cứng, tay thẳng đơ, vai phồng lạ, chân quá thon",
+    "Ánh sáng phẳng, thiếu ánh sáng điện ảnh và độ tương phản, nhân vật hòa vào nền",
+    "Mặt trống trơn, không có nét",
     "thân áo hơi khối"
    ],
-   "bang_chung_qa": "",
+   "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
    "tu_kiem_tra": "đã xem preview: quân phục cảnh sát xanh đậm cổ đứng, 5 khuy đồng, túi ngực, thắt lưng, mũ kepi có huy hiệu."
   },
   {
@@ -2649,11 +2706,19 @@
     "KA03"
    ],
    "dung_chung": false,
-   "trang_thai": "Đã dựng, chờ QA",
-   "diem_qa": null,
-   "xep_loai": "",
-   "loi_can_sua": [],
-   "bang_chung_qa": "",
+   "trang_thai": "Đạt QA",
+   "diem_qa": 5.6,
+   "xep_loai": "PASS BASIC",
+   "loi_can_sua": [
+    "Không thấy khăn trùm đầu rõ ràng; chỉ có tóc giả sẫm trông như mũ bó",
+    "Mặt người mẫu có dải trắng như kính/băng che mắt, gây khó hiểu",
+    "Tay và bàn tay người mẫu quá đơn giản, tỷ lệ tay hơi dài",
+    "Dáng áo chưa thật sự chữ A, phần eo có chi tiết khuy hơi lạ",
+    "Chất liệu dạ phẳng, ít nếp vải và chi tiết",
+    "Ánh sáng phẳng, thiếu kịch tính điện ảnh; nền đơn điệu",
+    "Hình hơi nhỏ trong khung, nhiều khoảng trống"
+   ],
+   "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
    "tu_kiem_tra": "đã xem preview: áo khoác nữ dài gối màu nâu bò, ve áo, 4 khuy, khăn trùm đầu, bốt; ma-nơ-canh nữ."
   },
   {
@@ -2671,11 +2736,19 @@
     "KA04"
    ],
    "dung_chung": false,
-   "trang_thai": "Đã dựng, chờ QA",
-   "diem_qa": null,
-   "xep_loai": "",
-   "loi_can_sua": [],
-   "bang_chung_qa": "",
+   "trang_thai": "Đạt QA",
+   "diem_qa": 5.4,
+   "xep_loai": "PASS BASIC",
+   "loi_can_sua": [
+    "Hình khối rất thô, mannequin trơn, tay và đầu thiếu chi tiết",
+    "Không thấy rõ áo vải thô tay dài; tay trông như để trần nên thiếu lớp áo sơ mi",
+    "Chất liệu len, dạ và da thiếu texture, các màu nâu xám gần giống nhau",
+    "Ủng da quá nhỏ và bị tối, không rõ chi tiết",
+    "Mũ nỉ nhỏ như mũ bowler, thiếu nét đặc trưng Bavaria (vành, dải trang trí)",
+    "Ánh sáng phẳng và tối, thiếu rim light điện ảnh",
+    "Nhân vật nhỏ trong khung hình rộng, nhiều khoảng trống"
+   ],
+   "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
    "tu_kiem_tra": "đã xem preview: đồ nông dân Bavaria: gi-lê nâu 5 khuy, sơ mi sáng, quần nâu, ủng, mũ phớt nỉ."
   },
   {
@@ -2693,13 +2766,20 @@
     "KA04"
    ],
    "dung_chung": false,
-   "trang_thai": "Đã dựng, chờ QA",
-   "diem_qa": null,
-   "xep_loai": "",
+   "trang_thai": "Đạt QA",
+   "diem_qa": 5.6,
+   "xep_loai": "PASS BASIC",
    "loi_can_sua": [
+    "Hình khối rất thô, low-poly, thiếu chi tiết vải len (nếp gấp, họa tiết)",
+    "Khăn choàng chỉ là một khối nâu phẳng, không có độ rủ tự nhiên",
+    "Mặt người mẫu trống, tay và đầu nhỏ, tỷ lệ hơi cứng",
+    "Tạp dề trắng chói, cháy sáng ở mặt trước, thiếu chi tiết dây và viền",
+    "Dải thắt lưng mảnh trắng như vật nổi, không rõ là chất liệu gì",
+    "Ánh sáng nền phẳng, chưa tạo được không khí điện ảnh bí ẩn",
+    "Chân và giày gần như không thấy rõ",
     "khăn choàng vai dạng khối"
    ],
-   "bang_chung_qa": "",
+   "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
    "tu_kiem_tra": "đã xem preview: váy hầu gái đen dài, tạp dề trắng có yếm ôm theo váy, khăn choàng vai."
   },
   {
@@ -2719,13 +2799,20 @@
     "KA27"
    ],
    "dung_chung": true,
-   "trang_thai": "Đã dựng, chờ QA",
-   "diem_qa": null,
-   "xep_loai": "",
+   "trang_thai": "Đạt QA",
+   "diem_qa": 5.6,
+   "xep_loai": "PASS BASIC",
    "loi_can_sua": [
+    "Vest hai hàng khuy màu xám bị trench che gần hết, chỉ thấy một phần nhỏ với vài khuy",
+    "Hình khối thô, low-poly, vai phồng và tay áo cứng như ống",
+    "Mũ fedora nhỏ, vành phẳng, thiếu nếp lõm trên đỉnh nên giống mũ vành rộng hơn là fedora",
+    "Không có thắt lưng, ve áo và cổ áo trench chưa rõ, thiếu chi tiết đặc trưng",
+    "Chất liệu phẳng, chưa có texture vải hay nếp gấp",
+    "Ánh sáng phẳng, thiếu rim light điện ảnh và không khí bí ẩn",
+    "Người mẫu nhỏ trong khung hình rộng, bố cục thừa khoảng trống",
     "vạt măng tô hơi loe"
    ],
-   "bang_chung_qa": "",
+   "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
    "tu_kiem_tra": "đã xem preview: áo măng tô be hai hàng khuy dài gối, sơ mi, cà vạt, mũ fedora, quần xám."
   },
   {
@@ -2747,11 +2834,18 @@
     "KA25"
    ],
    "dung_chung": true,
-   "trang_thai": "Đã dựng, chờ QA",
-   "diem_qa": null,
-   "xep_loai": "",
-   "loi_can_sua": [],
-   "bang_chung_qa": "",
+   "trang_thai": "Đạt QA",
+   "diem_qa": 5.6,
+   "xep_loai": "PASS BASIC",
+   "loi_can_sua": [
+    "Cổ áo sơ mi nhọn không rõ, cà vạt trông như nơ/cravat trắng thay vì cà vạt mảnh",
+    "Chất liệu tweed chỉ là noise đồng màu, thiếu họa tiết herringbone/houndstooth",
+    "Ve áo khoác và khuy gần như không có, dáng áo hơi giống áo len/áo bông",
+    "Túi áo là mảng xám phẳng, vai phồng không tự nhiên",
+    "Ánh sáng phẳng, tối, ít tương phản điện ảnh, trang phục chìm vào nền",
+    "Người mẫu mặt trống, tư thế cứng, chân quần hơi thô"
+   ],
+   "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
    "tu_kiem_tra": "đã xem preview: áo khoác tweed nâu có túi, sơ mi + cà vạt, quần tối; vải hoa văn tweed rõ."
   },
   {
@@ -2769,11 +2863,19 @@
     "KA06"
    ],
    "dung_chung": false,
-   "trang_thai": "Đã dựng, chờ QA",
-   "diem_qa": null,
-   "xep_loai": "",
-   "loi_can_sua": [],
-   "bang_chung_qa": "",
+   "trang_thai": "Đạt QA",
+   "diem_qa": 5.6,
+   "xep_loai": "PASS BASIC",
+   "loi_can_sua": [
+    "Nơ đen không rõ, trông như cà vạt nhỏ trắng kèm hai dải đỏ giống vệt máu",
+    "Không thấy rõ quần dây đeo (suspenders), quần đen phẳng",
+    "Gilet sọc phẳng, thiếu chi tiết túi, cổ áo, đường may",
+    "Người mẫu cứng, tư thế đứng thẳng, tay cánh tay trắng bóng thiếu chất liệu",
+    "Ánh sáng phẳng, thiếu không khí điện ảnh bí ẩn",
+    "Mũ boater nhỏ, thiếu dải ruy băng rõ nét",
+    "Gilet không tay hở vai, tỷ lệ hơi lạ"
+   ],
+   "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
    "tu_kiem_tra": "đã xem preview: gi-lê kẻ sọc nâu-đỏ, sơ mi trắng, quần đen, mũ boater rơm — trang phục nhạc công jazz."
   },
   {
@@ -2792,13 +2894,19 @@
     "KA16"
    ],
    "dung_chung": true,
-   "trang_thai": "Đã dựng, chờ QA",
-   "diem_qa": null,
-   "xep_loai": "",
+   "trang_thai": "Đạt QA",
+   "diem_qa": 5.4,
+   "xep_loai": "PASS BASIC",
    "loi_can_sua": [
+    "Khối thô, thiếu chi tiết ren trên áo blouse, chỉ là bề mặt trắng phẳng",
+    "Tạp dề phẳng, thiếu nếp gấp, dây buộc và chất liệu vải",
+    "Cổ cao không rõ nét, thiếu cổ áo ren và tay áo phồng đặc trưng thập niên 1910",
+    "Đầu và mặt quá đơn giản, tư thế cứng đơ như tượng",
+    "Chân váy màu nâu phẳng, không có nếp vải; ánh sáng phẳng, phần áo trắng bị cháy sáng",
+    "Tỷ lệ hơi cứng, vai hẹp và tay dài",
     "blouse trắng sáng mạnh"
    ],
-   "bang_chung_qa": "",
+   "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
    "tu_kiem_tra": "đã xem preview: blouse trắng cổ đứng, váy dài nâu, tạp dề trắng (đã sửa xuyên mesh), tóc búi ma-nơ-canh nữ."
   },
   {
@@ -2816,13 +2924,19 @@
     "KA07"
    ],
    "dung_chung": false,
-   "trang_thai": "Đã dựng, chờ QA",
-   "diem_qa": null,
-   "xep_loai": "",
+   "trang_thai": "Đạt QA",
+   "diem_qa": 5.2,
+   "xep_loai": "PASS BASIC",
    "loi_can_sua": [
+    "Áo mưa trông như áo khoác trắng đục, chưa thấy độ trong mờ của nhựa nên không thấy rõ suit xám bên trong",
+    "Suit xám gần như không phân biệt được, chỉ thấy cà vạt đen",
+    "Hình khối thô, vai phồng và tay áo cứng như ống",
+    "Có hiện tượng xuyên mesh ở phần thân dưới và chân, nhìn thấy hộp mờ ở vùng bụng",
+    "Khuôn mặt và mô hình người mẫu quá đơn giản, không có chi tiết vải hay nếp gấp",
+    "Nền tối phẳng, ánh sáng đều thiếu kịch tính điện ảnh",
     "áo mưa nhựa sáng, phẳng"
    ],
-   "bang_chung_qa": "",
+   "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
    "tu_kiem_tra": "đã xem preview: suit xám, sơ mi, cà vạt mảnh, áo mưa nhựa mờ dài gối mở vạt (bán trong suốt 0,72)."
   },
   {
@@ -2840,11 +2954,19 @@
     "KA07"
    ],
    "dung_chung": false,
-   "trang_thai": "Đã dựng, chờ QA",
-   "diem_qa": null,
-   "xep_loai": "",
-   "loi_can_sua": [],
-   "bang_chung_qa": "",
+   "trang_thai": "Đạt QA",
+   "diem_qa": 5.6,
+   "xep_loai": "PASS BASIC",
+   "loi_can_sua": [
+    "Hình khối thô, người mẫu dạng mannequin thiếu chi tiết",
+    "Mũ kepi nhỏ và đơn giản, không có visor hay huy hiệu rõ ràng",
+    "Tay áo ngắn không rõ ràng, cánh tay trần có màu quá nhợt như nhựa",
+    "Thắt lưng da mảnh, không có khóa; túi áo và cúc áo chỉ mờ nhạt",
+    "Quần ống bó và ủng đen làm tỷ lệ chân hơi lạ, lộ khe hở ở đầu gối",
+    "Ánh sáng phẳng, thiếu không khí điện ảnh bí ẩn, nền trống",
+    "Ảnh bị nén, nhiễu hạt"
+   ],
+   "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
    "tu_kiem_tra": "đã xem preview: đồng phục kaki ngắn tay túi ngực, thắt lưng nâu, quần kaki, mũ kepi, bốt."
   },
   {
@@ -2863,13 +2985,20 @@
     "KA09"
    ],
    "dung_chung": true,
-   "trang_thai": "Đã dựng, chờ QA",
-   "diem_qa": null,
-   "xep_loai": "",
+   "trang_thai": "Đạt QA",
+   "diem_qa": 5.2,
+   "xep_loai": "PASS BASIC",
    "loi_can_sua": [
+    "Phần hông/quần bị hở, áo len cắt ngang tạo khe hở và lộ mesh giữa áo và quần",
+    "Quần bó, thiếu độ dày, không giống vải bạt (không có nếp gấp hay kết cấu)",
+    "Ủng quá nhỏ, gần như không nhìn thấy, không rõ là ủng thủy thủ",
+    "Mũ len trông như mũ bảo hiểm trơn, thiếu gân len và phần gập mép",
+    "Áo len thiếu kết cấu đan dày, vai phồng lạ, tay áo cứng",
+    "Tỷ lệ cơ thể hơi cứng, tư thế đứng thẳng đơ, mặt người mẫu trống",
+    "Ánh sáng phẳng, thiếu ánh sáng điện ảnh và độ sâu",
     "gấu áo sau răng cưa nhẹ"
    ],
-   "bang_chung_qa": "",
+   "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
    "tu_kiem_tra": "đã xem preview: áo len thủy thủ xanh đen dệt kim cổ lọ, quần vải sáng, mũ len, bốt."
   },
   {
@@ -2887,11 +3016,18 @@
     "KA08"
    ],
    "dung_chung": false,
-   "trang_thai": "Đã dựng, chờ QA",
-   "diem_qa": null,
-   "xep_loai": "",
-   "loi_can_sua": [],
-   "bang_chung_qa": "",
+   "trang_thai": "Đạt QA",
+   "diem_qa": 5.8,
+   "xep_loai": "PASS BASIC",
+   "loi_can_sua": [
+    "Ảnh quá tối, áo xanh đậm gần như lẫn vào nền, khó thấy chi tiết",
+    "Khuy đồng rất nhỏ, không nổi bật, khó nhận ra hai hàng khuy",
+    "Huy hiệu trên mũ nhỏ, mũ trông phẳng, thiếu lưỡi trai rõ ràng",
+    "Tư thế cứng kiểu chữ T, người mẫu thô, tay và mặt thiếu chi tiết",
+    "Vai phồng hơi quá, vải thiếu nếp gấp và chất liệu dạ",
+    "Quần và ủng chưa tách rõ khỏi nền tối"
+   ],
+   "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
    "tu_kiem_tra": "đã xem preview: áo khoác thuyền trưởng xanh đen hai hàng khuy đồng dài đùi, sơ mi, cà vạt mảnh, mũ lưỡi trai thuyền trưởng."
   },
   {
@@ -2909,13 +3045,19 @@
     "KA09"
    ],
    "dung_chung": false,
-   "trang_thai": "Đã dựng, chờ QA",
-   "diem_qa": null,
-   "xep_loai": "",
+   "trang_thai": "Đạt QA",
+   "diem_qa": 5.6,
+   "xep_loai": "PASS BASIC",
    "loi_can_sua": [
+    "Hình khối rất thô, áo như hình nón/chuông, thiếu nếp gấp và độ bóng đặc trưng của oilskin",
+    "Màu vàng nhạt/be, chưa đủ vàng sẫm như yêu cầu",
+    "Mũ sou'wester thiếu vành đuôi dài che gáy, trông giống mũ rộng vành thông thường",
+    "Tay áo phình cứng, vai nhô lên không tự nhiên, thiếu cổ áo và khuy lớn",
+    "Người mẫu cứng, mặt trống, ánh sáng phẳng, thiếu không khí bí ẩn",
+    "Cố định tư thế chữ A, không có chi tiết túi, đai hay khóa",
     "vạt áo loe rộng"
    ],
-   "bang_chung_qa": "",
+   "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
    "tu_kiem_tra": "đã xem preview: áo mưa dầu vàng dài gối, mũ sou'wester vành rộng, quần tối, ủng — đặc trưng gác hải đăng."
   },
   {
@@ -2934,11 +3076,18 @@
     "KA18"
    ],
    "dung_chung": true,
-   "trang_thai": "Đã dựng, chờ QA",
-   "diem_qa": null,
-   "xep_loai": "",
-   "loi_can_sua": [],
-   "bang_chung_qa": "",
+   "trang_thai": "Đạt QA",
+   "diem_qa": 5.6,
+   "xep_loai": "PASS BASIC",
+   "loi_can_sua": [
+    "Găng tay trắng không rõ: bàn tay trông như da trần, chưa đúng mô tả",
+    "Mũ nhỏ, vành không rõ, huy hiệu mũ mờ",
+    "Hình khối thô, vai và tay áo phồng không tự nhiên",
+    "Chất liệu vải phẳng, ít nếp gấp, chi tiết nút và thắt lưng nhỏ",
+    "Ánh sáng tối, phẳng, thiếu độ tương phản điện ảnh",
+    "Chân dài, tỷ lệ hơi cứng, tư thế đứng đơ"
+   ],
+   "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
    "tu_kiem_tra": "đã xem preview: đồng phục cảnh sát xanh dương, khuy kim loại, túi ngực, mũ kepi, găng trắng."
   },
   {
@@ -2956,11 +3105,19 @@
     "KA10"
    ],
    "dung_chung": false,
-   "trang_thai": "Đã dựng, chờ QA",
-   "diem_qa": null,
-   "xep_loai": "",
-   "loi_can_sua": [],
-   "bang_chung_qa": "",
+   "trang_thai": "Đạt QA",
+   "diem_qa": 5.2,
+   "xep_loai": "PASS BASIC",
+   "loi_can_sua": [
+    "Mũ lưỡi trai không rõ: trông như mũ đen tròn hoặc tóc, không có vành mũ",
+    "Quần không đủ ống rộng, ôm và hơi bó, kèm ủng cao không đúng mô tả",
+    "Khẩu trang nhỏ, màu trắng và khó nhận ra ở góc nhìn xa",
+    "Áo khoác gió thiếu chi tiết như khóa kéo, cổ áo, đường may, nếp gấp",
+    "Hình khối thô, vai phồng và tay cứng, không có nếp vải",
+    "Tư thế cứng như tượng, ánh sáng phẳng, chưa tạo không khí điện ảnh",
+    "Màu da và khuôn mặt thiếu chi tiết, bàn tay và bàn chân trắng đơn giản"
+   ],
+   "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
    "tu_kiem_tra": "đã xem preview: áo khoác xanh xám có túi, quần nâu, giày thể thao trắng, mũ lưỡi trai — đồ thường ngày 1984."
   },
   {
@@ -2978,11 +3135,19 @@
     "KA11"
    ],
    "dung_chung": false,
-   "trang_thai": "Đã dựng, chờ QA",
-   "diem_qa": null,
-   "xep_loai": "",
-   "loi_can_sua": [],
-   "bang_chung_qa": "",
+   "trang_thai": "Đạt QA",
+   "diem_qa": 5.4,
+   "xep_loai": "PASS BASIC",
+   "loi_can_sua": [
+    "Áo vest đen gần như không thấy, chỉ lộ quần đen; thân trên bị áo mưa be che hết",
+    "Kính râm trông như mắt kính tròn nhỏ, không rõ là kính râm",
+    "Cà vạt đen và sơ mi trắng rất nhỏ, thiếu chi tiết",
+    "Hình khối thô: vai phồng, tay áo cứng, đầu trọc như ma-nơ-canh",
+    "Ánh sáng phẳng, thiếu không khí điện ảnh và bí ẩn",
+    "Chất liệu vải không có nếp gấp hay kết cấu",
+    "Áo mưa thiếu đai lưng, cổ áo, cúc lớn đặc trưng"
+   ],
+   "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
    "tu_kiem_tra": "đã xem preview: vest đen, sơ mi trắng, cà vạt, áo mưa be dài gối mở vạt."
   },
   {
@@ -3000,11 +3165,18 @@
     "KA11"
    ],
    "dung_chung": false,
-   "trang_thai": "Đã dựng, chờ QA",
-   "diem_qa": null,
-   "xep_loai": "",
-   "loi_can_sua": [],
-   "bang_chung_qa": "",
+   "trang_thai": "Đạt QA",
+   "diem_qa": 5.4,
+   "xep_loai": "PASS BASIC",
+   "loi_can_sua": [
+    "Mũ nhỏ gần như không nhìn thấy, chỉ giống búi tóc nên thiếu phụ kiện đặc trưng của đồng phục tiếp viên",
+    "Thắt lưng rất mảnh, mờ, khó nhận ra",
+    "Người mẫu thô, tư thế cứng, mặt trống không đặc điểm",
+    "Thiếu chi tiết chất liệu như nếp vải, khăn quàng, phù hiệu, găng tay",
+    "Ánh sáng phẳng, thiếu kịch tính và không khí bí ẩn điện ảnh",
+    "Nhân vật nhỏ trong khung hình, nhiều khoảng trống"
+   ],
+   "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
    "tu_kiem_tra": "đã xem preview: váy đồng phục xanh dương cổ sơ mi, ngắn tay, thắt lưng mảnh, váy xòe dưới gối; ma-nơ-canh nữ."
   },
   {
@@ -3022,11 +3194,18 @@
     "KA12"
    ],
    "dung_chung": false,
-   "trang_thai": "Đã dựng, chờ QA",
-   "diem_qa": null,
-   "xep_loai": "",
-   "loi_can_sua": [],
-   "bang_chung_qa": "",
+   "trang_thai": "Đạt QA",
+   "diem_qa": 5.2,
+   "xep_loai": "PASS BASIC",
+   "loi_can_sua": [
+    "Không thấy viền lông trên mũ parka, mũ chỉ là khối trơn ở phía sau",
+    "Quần jeans ống thẳng, không có dáng ống loe đặc trưng 1978",
+    "Giày thể thao nhỏ, trắng, thiếu chi tiết",
+    "Mặt người mẫu trống, tay chân và vai thô, khối áo cứng",
+    "Ánh sáng phẳng, thiếu không khí điện ảnh bí ẩn, chất liệu vải đơn điệu",
+    "Thiếu chi tiết như khóa kéo, túi, dây rút"
+   ],
+   "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
    "tu_kiem_tra": "đã xem preview: áo parka xanh rêu có mũ trùm, quần jean, giày thể thao — thanh niên 1970s; dùng lại trong NV024 cùng 4 biến thể."
   },
   {
@@ -3044,11 +3223,18 @@
     "KA13"
    ],
    "dung_chung": false,
-   "trang_thai": "Đã dựng, chờ QA",
-   "diem_qa": null,
-   "xep_loai": "",
-   "loi_can_sua": [],
-   "bang_chung_qa": "",
+   "trang_thai": "Đạt QA",
+   "diem_qa": 5.6,
+   "xep_loai": "PASS BASIC",
+   "loi_can_sua": [
+    "Áo len cổ V không rõ, trông giống áo khoác có ve áo và cổ áo sơ mi",
+    "Chất liệu len thiếu họa tiết đan, bề mặt phẳng",
+    "Mũ vải nhỏ, hình khối thô",
+    "Người mẫu cứng, tư thế thẳng đơ, tay và chân đơn giản",
+    "Ánh sáng phẳng, thiếu độ tương phản điện ảnh và không khí bí ẩn",
+    "Nhân vật nhỏ trong khung hình, ít chi tiết nhìn thấy"
+   ],
+   "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
    "tu_kiem_tra": "đã xem preview: đồ thiếu niên: áo len nâu cổ sơ mi, quần soóc, tất cao, mũ lưỡi trai, trên ma-nơ-canh trẻ (kid)."
   },
   {
@@ -3066,11 +3252,18 @@
     "KA13"
    ],
    "dung_chung": false,
-   "trang_thai": "Đã dựng, chờ QA",
-   "diem_qa": null,
-   "xep_loai": "",
-   "loi_can_sua": [],
-   "bang_chung_qa": "",
+   "trang_thai": "Đạt QA",
+   "diem_qa": 5.6,
+   "xep_loai": "PASS BASIC",
+   "loi_can_sua": [
+    "Mũ custodian thiếu hình dạng vòm cao đặc trưng, trông giống mũ tròn phẳng",
+    "Áo choàng mưa quá cứng, dạng chuông thô, thiếu nếp vải và cổ/cape layer",
+    "Mặt và tay là hình khối trơn, ít chi tiết",
+    "Ánh sáng tối phẳng, thiếu rim light điện ảnh, trang phục lẫn vào nền",
+    "Chi tiết áo dạ bên trong (cúc, cổ cao, thắt lưng) quá nhỏ, khó thấy",
+    "Tư thế đứng cứng, tay thẳng đơn điệu"
+   ],
+   "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
    "tu_kiem_tra": "đã xem preview: đồng phục cảnh sát Anh 1940s: áo cổ đứng khuy bạc, áo choàng vai len đen (đã sửa phồng/bóng), mũ custodian."
   },
   {
@@ -3088,13 +3281,19 @@
     "KA14"
    ],
    "dung_chung": false,
-   "trang_thai": "Đã dựng, chờ QA",
-   "diem_qa": null,
-   "xep_loai": "",
+   "trang_thai": "Đạt QA",
+   "diem_qa": 5.4,
+   "xep_loai": "PASS BASIC",
    "loi_can_sua": [
+    "Thẻ tên trống gần như không nhìn thấy",
+    "Sơ mi họa tiết chỉ lộ nhỏ ở cổ, khó nhận ra",
+    "Áo blouse bị cháy sáng, mất chi tiết nếp vải, túi, khuy",
+    "Hình khối thô, mặt gần như trống, tay chân cứng",
+    "Phần chân và giày tối, ít chi tiết",
+    "Nền tối trống, ánh sáng phẳng, ít không khí bí ẩn",
     "áo trắng sáng mạnh"
    ],
-   "bang_chung_qa": "",
+   "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
    "tu_kiem_tra": "đã xem preview: blouse dược sĩ trắng dài, khăn cổ, ma-nơ-canh nữ tóc bob xám."
   },
   {
@@ -3114,11 +3313,18 @@
     "KA30"
    ],
    "dung_chung": true,
-   "trang_thai": "Đã dựng, chờ QA",
-   "diem_qa": null,
-   "xep_loai": "",
-   "loi_can_sua": [],
-   "bang_chung_qa": "",
+   "trang_thai": "Đạt QA",
+   "diem_qa": 5.8,
+   "xep_loai": "PASS BASIC",
+   "loi_can_sua": [
+    "Hình khối thô, người mẫu mannequin đơn giản, tay cứng và thẳng",
+    "Chi tiết gilet, cravat và găng tay mờ, khó phân biệt ở độ phân giải này",
+    "Chất liệu vải phẳng, thiếu nếp gấp, cổ áo và ve áo không rõ",
+    "Phần mũ chóp nhỏ, bị cắt sát mép trên khung hình",
+    "Nền tối phẳng, ánh sáng thiếu kịch tính, khó tách chủ thể khỏi nền",
+    "Găng tay trông như bàn tay trần màu sáng"
+   ],
+   "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
    "tu_kiem_tra": "đã xem preview: frock coat đen dài gối, cravat nâu, mũ chóp cao, quần tối."
   },
   {
@@ -3136,11 +3342,19 @@
     "KA17"
    ],
    "dung_chung": false,
-   "trang_thai": "Đã dựng, chờ QA",
-   "diem_qa": null,
-   "xep_loai": "",
-   "loi_can_sua": [],
-   "bang_chung_qa": "",
+   "trang_thai": "Đạt QA",
+   "diem_qa": 5.4,
+   "xep_loai": "PASS BASIC",
+   "loi_can_sua": [
+    "Mũ custodian thấp và bị cắt mất ở mép trên khung hình, chưa rõ dáng mũ cao đặc trưng",
+    "Không thấy rõ thắt lưng có đèn (bull's-eye lantern) ở hông",
+    "Chất liệu dạ phẳng, thiếu nếp vải và chi tiết",
+    "Cổ đứng chỉ là mảng trắng nhỏ, chưa rõ cổ áo",
+    "Người mẫu cứng, tay thẳng, đầu và mặt thô",
+    "Ánh sáng phẳng, thiếu không khí điện ảnh bí ẩn, nền xám trống",
+    "Áo dài quá hông giống bộ đồ liền, chưa giống áo dạ dài"
+   ],
+   "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
    "tu_kiem_tra": "đã xem preview: đồng phục bobby London 1888: áo cổ đứng xanh đen khuy kim loại, thắt lưng, mũ custodian."
   },
   {
@@ -3161,13 +3375,19 @@
     "KA30"
    ],
    "dung_chung": true,
-   "trang_thai": "Đã dựng, chờ QA",
-   "diem_qa": null,
-   "xep_loai": "",
+   "trang_thai": "Đạt QA",
+   "diem_qa": 5.3,
+   "xep_loai": "PASS BASIC",
    "loi_can_sua": [
+    "Không thấy bustle rõ ở góc nhìn sau, váy chỉ là hình chuông trơn",
+    "Mũ bonnet nhỏ và khó nhận ra, nhìn sau không có mũ",
+    "Khăn len là mảng màu be phẳng, thiếu nếp gấp và chất liệu",
+    "Cổ cao không rõ chi tiết, mặt người mẫu trống",
+    "Ánh sáng phẳng, thiếu kịch tính điện ảnh",
+    "Tư thế cứng, tay buông thẳng, hình khối thô",
     "khăn choàng dạng khối"
    ],
-   "bang_chung_qa": "",
+   "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
    "tu_kiem_tra": "đã xem preview: váy nữ thế kỷ 19 tím mận dài chạm đất có độn sau, áo 6 khuy, khăn choàng, mũ bonnet (đã sửa)."
   },
   {
@@ -3185,11 +3405,19 @@
     "KA20"
    ],
    "dung_chung": false,
-   "trang_thai": "Đã dựng, chờ QA",
-   "diem_qa": null,
-   "xep_loai": "",
-   "loi_can_sua": [],
-   "bang_chung_qa": "",
+   "trang_thai": "Cần sửa (FAIL)",
+   "diem_qa": 4.5,
+   "xep_loai": "FAIL",
+   "loi_can_sua": [
+    "Áo len không có họa tiết Bắc Âu (màu xanh xám trơn)",
+    "Không thấy áo gió bên ngoài rõ ràng",
+    "Quần dạ chỉ là ống màu nâu xám đơn giản, thiếu chất liệu",
+    "Hình khối thô, vai và tay áo phồng không tự nhiên",
+    "Người mẫu đứng cứng, mặt gần như không có chi tiết",
+    "Ánh sáng phẳng, thiếu không khí điện ảnh bí ẩn",
+    "Thiếu phụ kiện cắm trại đặc trưng (mũ len, khăn, ba lô)"
+   ],
+   "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
    "tu_kiem_tra": "đã xem preview: áo gió xanh nhạt, quần nâu, bốt — đồ cắm trại 1960; biến thể nữ áo len Bắc Âu dùng cho NV035."
   },
   {
@@ -3207,13 +3435,20 @@
     "KA21"
    ],
    "dung_chung": false,
-   "trang_thai": "Đã dựng, chờ QA",
-   "diem_qa": null,
-   "xep_loai": "",
+   "trang_thai": "Cần sửa (FAIL)",
+   "diem_qa": 4.5,
+   "xep_loai": "FAIL",
    "loi_can_sua": [
+    "Không có mũ lưỡi trai rõ ràng: đầu chỉ có tóc/mũ đen tròn, không thấy lưỡi mũ phía trước",
+    "Mặt sau đầu có mảng sáng lạ, giống lỗi mesh hoặc texture",
+    "Áo khoác đen gần như hòa vào nền tối, thiếu chi tiết như cổ áo, khuy, túi và nếp vải",
+    "Vai và tay áo phồng, dạng khối, tỷ lệ thân trên cứng và không tự nhiên",
+    "Giày da nhỏ và tối, khó nhận ra chất liệu bóng",
+    "Ánh sáng phẳng và tối, không có rim light để tách nhân vật khỏi nền",
+    "Tư thế đứng thẳng cứng như người mẫu mặc đồ, không có biểu cảm hay không khí bí ẩn",
     "toàn màu tối, ít chi tiết"
    ],
-   "bang_chung_qa": "",
+   "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
    "tu_kiem_tra": "đã xem preview: áo khoác tối, quần tối, mũ lưỡi trai — người lớn tuổi 2009."
   },
   {
@@ -3231,11 +3466,18 @@
     "KA28"
    ],
    "dung_chung": false,
-   "trang_thai": "Đã dựng, chờ QA",
-   "diem_qa": null,
-   "xep_loai": "",
-   "loi_can_sua": [],
-   "bang_chung_qa": "",
+   "trang_thai": "Đạt QA",
+   "diem_qa": 6.0,
+   "xep_loai": "PASS STANDARD",
+   "loi_can_sua": [
+    "Thắt lưng trắng không rõ, chỉ thấy dây đeo chéo trắng và dây thắt lưng đen nhỏ",
+    "Mũ kepi nhỏ, chi tiết huy hiệu thiếu",
+    "Sọc đỏ quần mỏng, khó thấy ở góc nhìn chính diện",
+    "Người mẫu cứng, tư thế đứng đơn điệu",
+    "Trang phục tối trên nền tối nên độ tương phản thấp, chi tiết vải ít",
+    "Dây trắng ở cổ và vai không rõ ràng"
+   ],
+   "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
    "tu_kiem_tra": "đã xem preview: đồng phục carabinieri: áo đen ve, dải chéo trắng, thắt lưng trắng, sọc đỏ ống quần (đã sửa), cầu vai bạc, mũ kepi viền đỏ."
   },
   {
@@ -3283,15 +3525,14 @@
    ],
    "dung_chung": true,
    "trang_thai": "Đạt QA",
-   "diem_qa": 6.6,
-   "xep_loai": "PASS STANDARD",
+   "diem_qa": 7.0,
+   "xep_loai": "PASS PRODUCTION",
    "loi_can_sua": [
-    "Ánh sáng khá phẳng, thiếu tương phản điện ảnh và không có vignette hay đổ bóng sâu cho không khí bí ẩn",
-    "Chữ trên giấy note và thẻ là nét giả, mờ, không đọc được; ảnh polaroid khá đơn giản và thiếu chi tiết",
-    "Chỉ đỏ mảnh, ít võng và ít bóng đổ; vài đinh ghim chưa nổi khối",
-    "Bề mặt bần lặp họa tiết, thiếu độ sâu và độ nhấp nhô",
-    "Bảng tựa vào tường, phần nền và sàn trống, thiếu bối cảnh",
-    "Ảnh và giấy phẳng như dán lên bảng, thiếu độ dày, góc cong và bóng đổ"
+    "Chỉ đỏ hơi mảnh và phẳng, thiếu độ võng và bóng đổ xuống mặt bần",
+    "Chữ trên giấy note và tờ ghi chú quá nhỏ, mờ, khó đọc",
+    "Ánh sáng khá đều, chưa tạo tương phản điện ảnh mạnh hoặc hiệu ứng đèn rọi",
+    "Các ảnh polaroid hơi giống nhau, ảnh nhà lặp lại",
+    "Tường nền tối và trống, ít chi tiết bối cảnh"
    ],
    "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
    "tu_kiem_tra": "đã xem preview: Bảng bần khung gỗ dựng tường; 4 ảnh phong cảnh viền trắng, 2 giấy note vàng, thẻ đánh máy, mẩu bản đồ khoanh đỏ; đinh ghim đỏ + 8 sợi chỉ đỏ võng nhẹ nối các điểm. Nhận ra ngay là bảng manh mối. · 3280 tam giác (gồm bề mặt preview), build 439 ms"
@@ -3341,16 +3582,16 @@
    ],
    "dung_chung": true,
    "trang_thai": "Đạt QA",
-   "diem_qa": 6.0,
+   "diem_qa": 6.3,
    "xep_loai": "PASS STANDARD",
    "loi_can_sua": [
     "Thiếu dây buộc như mô tả, chỉ có một nút tròn nhỏ",
-    "Giấy bên trong trông gần trắng/xanh nhạt, chưa ngả vàng",
-    "Bìa phẳng và thiếu độ dày, chưa có nếp gấp, sờn mép hay vết ố nên kém chân thực",
-    "Tem 'LƯU TRỮ' đỏ khá sạch, không cùng dòng chữ 'Hồ sơ' như mô tả (nhãn ghi 'HỒ SƠ VỤ VIỆC')",
-    "Bàn gỗ có nhiễu hạt và các dải texture bị lặp hoặc vỡ khối",
-    "Ánh sáng khá phẳng, ít kịch tính và chưa có vignette hay chiều sâu bí ẩn",
-    "Dấu tiếng Việt trên nhãn đặt hơi lệch (HỒ SƠ)",
+    "Giấy bên trong chỉ thấy mép, màu trắng xanh nhạt chứ chưa ngả vàng",
+    "Ánh sáng khá phẳng, chưa đủ không khí tối bí ẩn",
+    "Bìa kraft ít vân giấy và nếp nhăn, cạnh quá sạch",
+    "Dấu 'LƯU TRỮ' và nhãn quá sạch, in kỹ thuật số, thiếu độ cũ",
+    "Dấu chữ 'HỒ`SƠ' có dấu huyền bị lệch, chưa đúng font",
+    "Ảnh có nhiễu hạt, hơi mờ",
     "dây buộc mảnh, nhìn xa khó thấy"
    ],
    "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
@@ -3401,16 +3642,15 @@
    ],
    "dung_chung": true,
    "trang_thai": "Đạt QA",
-   "diem_qa": 5.6,
-   "xep_loai": "PASS BASIC",
+   "diem_qa": 6.6,
+   "xep_loai": "PASS STANDARD",
    "loi_can_sua": [
-    "Văn bản trên giấy bị lặp và chồng lên nhau, nhiều dòng đè lên nhau gây rối và trông như lỗi dựng",
-    "Kính lúp không có hiệu ứng phóng đại thật, vùng trong kính chỉ bị mờ/sáng trắng",
-    "Vành đồng không đủ xỉn và thiếu chi tiết kim loại, cán gỗ thô, tối và phẳng",
-    "Mặt bàn gỗ bị mờ, nhiễu hạt nhiều, thiếu chi tiết vân gỗ",
-    "Tờ giấy phẳng, không có độ dày, nếp nhăn hay viền cũ",
-    "Ánh sáng khá phẳng, ít kịch tính và chưa tạo được không khí bí ẩn",
-    "Bóng đổ của kính lúp lên giấy yếu, cảm giác vật thể chưa tiếp xúc rõ với giấy"
+    "Văn bản trên giấy lặp lại và chồng chéo lên nhau, nhìn thiếu tự nhiên",
+    "Vành đồng khá sáng và bóng, chưa đủ xỉn như mô tả",
+    "Kính lúp không phóng đại chữ, chỉ làm mờ nên thiếu thuyết phục",
+    "Cán gỗ hơi thô, ít chi tiết như vân gỗ hay mối nối",
+    "Ánh sáng khá phẳng và sáng, chưa đủ tối và bí ẩn",
+    "Tờ giấy phẳng, không có nếp nhăn hay mép rách"
    ],
    "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
    "tu_kiem_tra": "đã xem preview: Kính lúp vành đồng xỉn, thấu kính lồi trong suốt, cán gỗ tiện; đặt trên trang ghi chép viết tay đọc được. · 3572 tam giác (gồm bề mặt preview), build 211 ms"
@@ -3460,16 +3700,15 @@
    ],
    "dung_chung": true,
    "trang_thai": "Đạt QA",
-   "diem_qa": 6.4,
+   "diem_qa": 6.8,
    "xep_loai": "PASS STANDARD",
    "loi_can_sua": [
-    "Lamp appears to float or stand on a dark wood floor with no desk, so the proportions and scale are unclear",
-    "The shade is a flat, glossy green with a blown-out highlight on top and little detail on the metal",
-    "The brass base and stem are smooth and plain, with few worn or patina details",
-    "The warm light is mostly a bright patch on the paper below, and the light cast on the floor from the lamp is weak",
-    "The paper sheet is overexposed and glows unnaturally, and its text is unreadable",
-    "The floor shows noise and streaky texture; the background is a flat violet haze that lacks depth",
-    "The pull chain is a stiff rod rather than a chain, and it floats awkwardly beside the stem"
+    "Chao đèn xanh hơi phẳng, màu xanh bão hòa, thiếu độ bóng và phản chiếu thực tế",
+    "Ánh sáng từ đèn yếu, chưa đổ vệt sáng ấm rõ rệt lên mặt bàn hay tờ giấy",
+    "Tờ giấy nhỏ, chữ mờ, đặt hơi xa và không được đèn chiếu sáng",
+    "Mặt bàn gỗ bị kéo giãn, vân lặp, hơi nhiễu hạt",
+    "Dây kéo công tắc mảnh, chi tiết đế và chân đèn còn đơn giản",
+    "Bố cục hơi trống, đèn nhỏ so với khung hình"
    ],
    "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
    "tu_kiem_tra": "đã xem preview: Đèn banker chao thủy tinh xanh lục, thân + đế đồng, dây kéo, bóng sáng ấm chiếu vũng sáng lên tờ giấy. Bộ desk Poly Haven chỉ có đèn tay gập nên làm mới procedural. · 2636 tam giác (gồm bề mặt preview), build 279 ms"
@@ -3504,16 +3743,15 @@
    ],
    "dung_chung": true,
    "trang_thai": "Đạt QA",
-   "diem_qa": 5.8,
-   "xep_loai": "PASS BASIC",
+   "diem_qa": 6.2,
+   "xep_loai": "PASS STANDARD",
    "loi_can_sua": [
-    "Chùm sáng thể tích gần như không thấy, chỉ có một vệt sáng mờ trên sàn và không có tia sáng trong không khí",
-    "Hình khối đơn giản, ít chi tiết: thiếu kính/phản xạ ở đầu đèn, ít vít, đường nối và vân kim loại",
-    "Công tắc nhỏ, thô, bám vào thân như khối đen",
-    "Hướng chùm sáng trên sàn không khớp với hướng đầu đèn, chùm lệch lên phía trên",
-    "Ảnh bị nhiễu hạt nhiều, sàn gỗ mờ và thiếu chiều sâu",
-    "Chưa thể hiện rõ kiểu dáng theo thời kỳ, khó phân biệt với đèn pin 1940 hay 2014",
-    "Đèn nằm giữa khung hình, bố cục phẳng, thiếu khói bụi hay sương để tạo không khí bí ẩn",
+    "Chùm sáng thể tích yếu, chỉ thấy vệt sáng mờ trên sàn, không có tia sáng trong không khí",
+    "Đầu đèn không có thấu kính/phản xạ rõ nên nguồn sáng chỉ là một đốm chói",
+    "Công tắc nhỏ, thô, trông như khối đen gắn ngoài",
+    "Chi tiết kim loại còn đơn giản, thiếu vết xước và độ mòn",
+    "Hạt nhiễu (noise) khá nhiều, sàn gỗ hơi mờ",
+    "Không có dấu hiệu rõ nét của một thời kỳ cụ thể",
     "kiểu dáng chung 1940–1960, chưa có biến thể theo thời kỳ"
    ],
    "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
@@ -3547,12 +3785,11 @@
    "diem_qa": 6.6,
    "xep_loai": "PASS STANDARD",
    "loi_can_sua": [
-    "Ngọn lửa không rõ: phần lồng kính bị cháy sáng trắng đục, không thấy ngọn lửa vàng như mô tả",
-    "Quai sắt và khung dây quá mảnh, thiếu độ dày và chất liệu kim loại",
-    "Đế và nắp đồng đỏ khá trơn, ít chi tiết như ren, núm chỉnh bấc, vết gỉ",
-    "Nhiễu hạt (noise) khá nhiều trên nền",
-    "Sàn gạch lặp, nhạt, ít điểm nhấn bí ẩn như sương khói",
-    "Bóng đổ dưới đế hơi cứng và mờ, ánh sáng cam chưa đủ tương phản điện ảnh"
+    "Ngọn lửa bên trong gần như bị cháy sáng, không thấy rõ hình dạng ngọn lửa và bấc",
+    "Chụp kính bị bệt sáng, thiếu độ trong suốt và phản chiếu của kính",
+    "Khung quai và lồng sắt mảnh, chất liệu kim loại ít chi tiết",
+    "Đế và nắp đồng màu hồng phẳng, thiếu vết gỉ, xước, độ cũ",
+    "Nền sàn nhiễu hạt, vân gỗ mờ, bối cảnh còn đơn giản"
    ],
    "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
    "tu_kiem_tra": "đã xem preview: Đèn bão: bình dầu thiếc gỉ đỏ, bóng thủy tinh, lồng dây thép 4 thanh + 2 vòng, quai xách, ngọn lửa phát sáng có nhấp nháy (update), PointLight đổ bóng lồng lên sàn. · 4036 tam giác (gồm bề mặt preview), build 208 ms"
@@ -3589,16 +3826,15 @@
    ],
    "dung_chung": true,
    "trang_thai": "Đạt QA",
-   "diem_qa": 6.2,
+   "diem_qa": 6.3,
    "xep_loai": "PASS STANDARD",
    "loi_can_sua": [
-    "Thân máy là khối hộp đơn giản, thiếu thanh chữ (typebars), cần gạt xuống dòng và các chi tiết cơ khí đặc trưng",
-    "Tờ giấy bị cháy sáng (overexposed) và phát sáng quá mức, chữ gần như không đọc được",
-    "Phím nhỏ, bố cục 2 hàng thưa, chưa giống bàn phím máy đánh chữ cơ thật; thanh cách (space bar) tách rời và nhỏ",
-    "Trục lăn và thân máy tỷ lệ chưa hài hòa, trục lăn có vẻ nổi trên thân",
-    "Dây/cần kim loại nhỏ bên trái trục lăn trông vô nghĩa",
-    "Mặt bàn gỗ có vân sóng nhiễu hạt lặp, hơi giả; ánh sáng tối chưa tạo không khí bí ẩn mạnh",
-    "Chưa thể hiện biến thể theo giai đoạn 1912–1985",
+    "Thân máy quá thấp và phẳng, giống bàn phím hơn máy đánh chữ cơ; thiếu thanh chữ (type bars) và cần gạt xuống dòng",
+    "Bàn phím xếp lệch, phím nhỏ và thiếu chi tiết đế/vòng kim loại, phần phím có vẻ hơi lơ lửng",
+    "Thanh dài đen phía trước (thanh cách) tách rời, trông như vật trôi nổi",
+    "Đèn sáng chói ở trục lăn tạo vệt lóa, dây điện mảnh khó hiểu trong bối cảnh cơ khí",
+    "Chữ trên giấy nhỏ, mờ; giấy phẳng, thiếu độ cong quanh trục lăn",
+    "Thân đen thiếu chất liệu thép, ít vết xước hay độ mòn",
     "chỉ một biến thể (1920s–1950s), chưa có biến thể 1985"
    ],
    "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
@@ -3627,15 +3863,14 @@
    ],
    "dung_chung": true,
    "trang_thai": "Đạt QA",
-   "diem_qa": 5.8,
-   "xep_loai": "PASS BASIC",
+   "diem_qa": 6.3,
+   "xep_loai": "PASS STANDARD",
    "loi_can_sua": [
-    "Đĩa quay số phẳng và sáng trắng, thiếu lỗ ngón tay rõ ràng và không có số",
-    "Tổ hợp ống nghe và thân máy chưa thuyết phục: tay cầm mỏng, đế nhỏ, thân hình nêm, không có giá đỡ ống nghe",
-    "Dây xoắn ngắn, rời rạc, không nối với ống nghe hay thân máy",
-    "Đĩa quay số bị cháy sáng ở vùng phản xạ và có ánh sáng điểm gắt",
-    "Chất liệu bóng như nhựa hoặc kim loại, chưa giống bakelite, thiếu vết xước và bụi",
-    "Mặt bàn gỗ lặp họa tiết và hơi mờ, vật thể nhỏ trong khung hình, bố cục chưa tạo được không khí bí ẩn",
+    "Đĩa quay số thiếu các số 1, 2, 3 và lỗ số bị lệch, không đều",
+    "Thân máy hơi phẳng và vuông, bảng xám giữa thân nhìn kém bakelite",
+    "Dây xoắn nối ống nghe lệch, một đầu dây thẳng trôi ra bên phải không rõ nối vào đâu",
+    "Vật liệu bakelite thiếu độ bóng, phản chiếu yếu",
+    "Ánh sáng còn phẳng, chưa đủ bí ẩn điện ảnh; mặt bàn gỗ hơi nhiễu hạt",
     "chưa có vết xước/bụi trên bakelite"
    ],
    "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
@@ -3665,12 +3900,12 @@
    "diem_qa": 6.0,
    "xep_loai": "PASS STANDARD",
    "loi_can_sua": [
-    "Thiếu con lắc và cửa kính nên chưa rõ là đồng hồ quả lắc; ô chữ nhật dưới mặt đồng hồ là một tấm xám phẳng, không có chi tiết",
-    "Chữ số La Mã nhỏ và khó đọc, một số số có vẻ bị sai hoặc đảo",
-    "Vỏ gỗ ít chi tiết: không có phào chỉ, hoa văn hay vân gỗ rõ",
-    "Vật thể trông như lơ lửng, không có sàn hay tiếp xúc rõ với tường, bóng đổ lên tường hơi lệch",
-    "Nền sọc và các đốm bokeh hơi giả, nhiễu hạt mạnh làm mờ chi tiết",
-    "Ánh sáng khá phẳng, độ tương phản và không khí bí ẩn chưa đủ mạnh",
+    "Không có quả lắc nhìn thấy được, chỉ có tấm panel phẳng tối nên khó nhận ra là đồng hồ quả lắc",
+    "Mặt số La Mã nhỏ, chữ số mờ và một số chữ bị lệch hoặc ngược",
+    "Thân gỗ khá phẳng, ít chi tiết chạm khắc, thiếu gờ phào và chân đế đơn giản",
+    "Kim phút và kim giờ có độ dài tương tự nhau, khó phân biệt",
+    "Nền có các đốm bokeh và hạt nhiễu mạnh, hơi làm nhiễu chủ thể",
+    "Vật liệu gỗ thiếu độ phản chiếu và vân gỗ rõ",
     "quả lắc sau kính tối, khó thấy trong preview tĩnh"
    ],
    "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
@@ -3698,16 +3933,14 @@
    ],
    "dung_chung": true,
    "trang_thai": "Đạt QA",
-   "diem_qa": 6.3,
+   "diem_qa": 6.4,
    "xep_loai": "PASS STANDARD",
    "loi_can_sua": [
-    "Phong bì quá phẳng, giống tấm bìa/giấy cứng, thiếu nắp phong bì (flap), đường gấp và độ dày",
-    "Mặt phong bì có đốm loang và vài nét lạ, không có địa chỉ, tem hay dấu bưu điện nên khó nhận ra là phong bì",
-    "Nét chữ trên thư lặp lại, đều như răng cưa, thiếu biến thiên tự nhiên",
-    "Thư phẳng, chưa có nếp gấp rõ, mép giấy chưa nhăn hay cong",
-    "Ánh sáng khá phẳng, bóng đổ yếu nên giấy như dán lên mặt bàn, thiếu tương phản và không khí bí ẩn",
-    "Nhiễu hạt trên ảnh khá nhiều, màu giấy hơi đồng nhất",
-    "Bố cục lệch, vật thể nhỏ và chưa tạo điểm nhấn"
+    "Phong bì nhìn giống tấm bìa/phong bì dẹt, thiếu nắp gấp hình tam giác, đường dán và tem nên khó nhận ra ngay là phong bì",
+    "Nét chữ giả dạng răng cưa lặp lại, hơi đều và máy móc",
+    "Ánh sáng khá phẳng, thiếu tương phản điện ảnh và không khí bí ẩn tối",
+    "Họa tiết loang trên phong bì trông như bản đồ/vết bẩn, có vài ký hiệu lạ khó hiểu",
+    "Bóng đổ và độ dày giấy yếu, thư và phong bì chồng lên nhau hơi phẳng"
    ],
    "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
    "tu_kiem_tra": "đã xem preview: Phong bì ngả vàng có tem + dấu bưu điện, dòng địa chỉ viết tay, lá thư gấp 3 viết nguệch ngoạc không đọc được nội dung (đúng yêu cầu). · 1712 tam giác (gồm bề mặt preview), build 214 ms"
@@ -3729,16 +3962,15 @@
    ],
    "dung_chung": true,
    "trang_thai": "Đạt QA",
-   "diem_qa": 6.4,
+   "diem_qa": 6.6,
    "xep_loai": "PASS STANDARD",
    "loi_can_sua": [
-    "Ánh sáng khá phẳng, thiếu tương phản điện ảnh và không khí tối bí ẩn (thiếu vignette, đổ bóng nến/đèn)",
-    "Mực trông đen/xám than, chưa rõ màu xanh đen như mô tả",
-    "Giấy phẳng, ít nếp gấp, nhăn, ố hoặc cong mép nên trông như bản mô hình sạch",
-    "Ký hiệu in đều, giống font, thiếu nét viết tay không đều; có dòng chữ cái lặp kiểu bảng",
-    "Bố cục lưới lệch, khoảng cách dòng không đều và một số ký hiệu chồng lên nhau",
-    "Bút chì nằm đè lên mép giấy, hơi giống vật lơ lửng, cần có bóng tiếp xúc rõ hơn",
-    "Mặt bàn gỗ lặp vân, hơi nhiễu hạt, thiếu độ sâu"
+    "Ánh sáng khá phẳng, thiếu tương phản và không khí tối bí ẩn kiểu điện ảnh",
+    "Mực trông gần đen/xám, chưa rõ sắc xanh đen",
+    "Ký hiệu in đều như font máy, chưa có nét viết tay hay độ đậm nhạt không đều",
+    "Giấy sạch, thiếu nhăn, ố, mép rách; nếp gấp rất mờ",
+    "Bút chì/bút nằm đè lên góc tờ giấy hơi gượng, bóng đổ yếu",
+    "Khung hình hơi xa, chữ nhỏ khó đọc"
    ],
    "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
    "tu_kiem_tra": "đã xem preview: Tờ giấy gấp tư kín lưới 17×13 ký hiệu mực xanh đen: ký hiệu hình học + chữ cái lật ngược TỰ SÁNG TÁC (không chép mật mã vụ án), kèm bút. · 1484 tam giác (gồm bề mặt preview), build 191 ms"
@@ -3771,16 +4003,15 @@
    ],
    "dung_chung": true,
    "trang_thai": "Đạt QA",
-   "diem_qa": 6.4,
+   "diem_qa": 6.6,
    "xep_loai": "PASS STANDARD",
    "loi_can_sua": [
-    "Ánh sáng phẳng, thiếu tính điện ảnh tối và bí ẩn (key light yếu, không có rim light hay vignette rõ)",
-    "Chất liệu các-tông thiếu chi tiết: không có nếp gấp, mép sờn, vết bẩn hay sợi giấy",
-    "Nắp và thân hộp quá sạch, mép nắp quá thẳng và sắc, trông như khối CG",
-    "Băng đỏ in chữ bị lặp cắt ở cạnh nắp (chữ 'NIÊM PHONG ·' bị cắt đột ngột), băng dọc không bám theo mép hộp và thiếu nếp nhăn",
-    "Nền sàn nhòe, lặp họa tiết, không tạo được không gian hoặc bối cảnh",
-    "Thẻ số #0419 nhỏ, dây thẻ mảnh và treo sát, khó đọc; nhãn 'VẬT CHỨNG SỐ 27-B' có chữ viết tay quá mờ",
-    "Bóng đổ yếu, hộp thiếu độ tiếp xúc với mặt nền"
+    "Ánh sáng khá phẳng, thiếu tương phản điện ảnh và không khí bí ẩn",
+    "Hộp sạch và mới, thiếu dấu hiệu cũ như xước, ố, nhăn mép",
+    "Băng đỏ phẳng, không có nếp nhăn hay chỗ bong; chỗ dải băng dọc chồng lên băng ngang trông như miếng dán chồng lớp",
+    "Thẻ số #0419 nhỏ, chưa thấy rõ dây buộc và độ dày",
+    "Nền nhiễu hạt lặp lại, hơi giống mặt đường nhựa, thiếu bối cảnh",
+    "Nhãn viết tay phụ có chữ quá mờ"
    ],
    "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
    "tu_kiem_tra": "đã xem preview: Hộp các-tông nắp chụp, băng đỏ chữ \"VẬT CHỨNG · NIÊM PHONG\", nhãn \"VẬT CHỨNG SỐ 27-B\", thẻ treo #0419; không lộ vật bên trong. · 1252 tam giác (gồm bề mặt preview), build 142 ms"
@@ -3814,17 +4045,15 @@
    ],
    "dung_chung": true,
    "trang_thai": "Đạt QA",
-   "diem_qa": 5.8,
-   "xep_loai": "PASS BASIC",
+   "diem_qa": 6.4,
+   "xep_loai": "PASS STANDARD",
    "loi_can_sua": [
-    "Tờ báo không gấp đôi như mô tả, chỉ có một nếp gấp rất mờ",
-    "Giấy chưa ngả vàng đủ rõ, màu hơi nhạt và sạch",
-    "Tên báo bị cắt ở hai mép (E GREYHAVEN COUR...)",
-    "Tít lớn vẫn rõ nét, chưa mờ như yêu cầu",
-    "Cột chữ là các vạch giả, không có độ chi tiết khi nhìn gần",
-    "Ánh sáng phẳng, chưa có không khí điện ảnh tối, thiếu vignette",
-    "Bàn gỗ lặp họa tiết, giấy thiếu nếp nhăn và vết ố",
-    "Ảnh minh họa nhà quá đơn giản",
+    "Giấy chỉ hơi ngả vàng, thiếu vết ố, nếp gấp giữa và rách mép nên chưa thật sự cũ",
+    "Tít lớn rõ nét, chưa mờ như mô tả",
+    "Chữ thân bài lặp từ vô nghĩa, cột chữ thưa và đều",
+    "Ảnh minh họa phẳng, chỉ là ngôi nhà đơn giản",
+    "Ánh sáng khá phẳng, chưa tạo được không khí bí ẩn điện ảnh",
+    "Tờ báo trông như một tờ phẳng, chưa rõ dạng gấp đôi",
     "kiểu chữ chưa đổi theo thời kỳ (một mẫu chung)"
    ],
    "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
@@ -3875,15 +4104,14 @@
    ],
    "dung_chung": true,
    "trang_thai": "Đạt QA",
-   "diem_qa": 6.4,
+   "diem_qa": 6.6,
    "xep_loai": "PASS STANDARD",
    "loi_can_sua": [
-    "Nội dung ảnh quá phẳng, thiếu độ nhòe và nhiễu hạt phim nên chưa thật sự 'mờ'",
-    "Ảnh có màu (cây xanh/tím) ở một tấm, lệch yêu cầu đen trắng",
-    "Viền ảnh sạch, mới, thiếu vết cũ như xước, ố vàng, cong mép",
-    "Ánh sáng khá đều, thiếu độ tương phản và bóng đổ điện ảnh",
-    "Bố cục chồng ảnh hơi gọn, chưa tự nhiên",
-    "Chữ năm 1959 nhỏ, mờ và không rõ ràng"
+    "Nội dung ảnh quá đơn giản, dạng đồ họa phẳng, thiếu độ nhòe và hạt phim tự nhiên",
+    "Ảnh gần như không có độ cong, nếp gấp, vết xước hoặc dấu vân tay nên thiếu cảm giác cũ",
+    "Mặt bàn gỗ hơi đỏ, tương phản màu cao, giảm không khí bí ẩn tối",
+    "Ảnh dưới cùng có mũi tên/tháp nhỏ hơi khó hiểu, ảnh phụ có chút màu xanh tím lệch tông đen trắng",
+    "Ánh sáng khá phẳng, ít bóng đổ dưới ảnh"
    ],
    "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
    "tu_kiem_tra": "đã xem preview: Bốn ảnh đen trắng viền trắng (con đường, rừng thông, núi tuyết, biển + hải đăng), hạt nhiễu + vignette, không có khuôn mặt; đã sửa z-fighting với mặt bàn. · 1252 tam giác (gồm bề mặt preview), build 178 ms"
@@ -3903,18 +4131,15 @@
     "KA01"
    ],
    "dung_chung": false,
-   "trang_thai": "Cần sửa (FAIL)",
-   "diem_qa": 4.5,
-   "xep_loai": "FAIL",
+   "trang_thai": "Đạt QA",
+   "diem_qa": 6.4,
+   "xep_loai": "PASS STANDARD",
    "loi_can_sua": [
-    "Lều trông như tấm bạt mỏng gập lại, trôi nổi trên mặt tuyết, không có điểm tiếp xúc hay bóng đổ nên không chạm đất",
-    "Chỉ có hai cọc mảnh, cấu trúc không đủ để đỡ tấm bạt",
-    "Không thấy tuyết phủ lên lều; tuyết chỉ ở nền nên không đạt yêu cầu 'phủ tuyết một nửa'",
-    "Vết rạch từ bên trong thành các mảng tối nhỏ, phẳng, giống miếng dán hơn là vết rách; không có mép vải rách hay bung ra ngoài",
-    "Mặt bạt quá phẳng, họa tiết lặp rõ, thiếu nếp nhăn và độ dày của vải",
-    "Cạnh bạt bị cong lượn như tấm nhựa, không giống vải nặng",
-    "Nền tuyết mờ, như sương hoặc mây, nhìn như đang ở trên không",
-    "Ánh sáng phẳng, thiếu tương phản điện ảnh và không khí bí ẩn",
+    "Vết rạch trông như các khe đen nhỏ, chưa rõ là rách từ bên trong ra (thiếu mép vải bung ra ngoài)",
+    "Mảng tuyết bám trên lều giống các đốm tròn lặp lại, thiếu tự nhiên, giống hạt nhiễu",
+    "Chất liệu vải bạt khá phẳng, thiếu nếp nhăn và độ võng của vải",
+    "Lều chỉ lún nửa chừng trong tuyết, đường tiếp giáp giữa lều và tuyết hơi cứng",
+    "Dây chằng và cọc mảnh, chi tiết còn thô",
     "tuyết trên mái là lớp loang (decal) chứ không có độ dày thật"
    ],
    "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
@@ -3936,16 +4161,15 @@
    ],
    "dung_chung": false,
    "trang_thai": "Đạt QA",
-   "diem_qa": 5.6,
-   "xep_loai": "PASS BASIC",
+   "diem_qa": 6.0,
+   "xep_loai": "PASS STANDARD",
    "loi_can_sua": [
-    "Ván trượt quá mảnh và mỏng, giống que hoặc cành cây hơn là ván trượt",
-    "Dây da và chỗ đặt chân gần như không thấy, chỉ có một móc nhỏ",
-    "Phần đầu ván cong chưa rõ, thiếu độ dày và vân gỗ",
-    "Tuyết phẳng, đơn điệu, thiếu vết lún hoặc gò tuyết quanh chân ván",
-    "Ánh sáng phẳng, thiếu điểm nhấn điện ảnh và sương mù để tạo không khí bí ẩn",
-    "Vật thể nhỏ, nằm lệch trong khung hình, nền trống nhiều",
-    "Bóng đổ yếu, ván cắm vào tuyết chưa tự nhiên"
+    "Ván cắm nghiêng chưa rõ, chân ván nhìn như đứng trên mặt tuyết, không thấy phần ngập trong tuyết",
+    "Dây da và bộ gá chân quá nhỏ, khó thấy, thiếu chi tiết",
+    "Ván mỏng, phẳng, vân gỗ và độ cũ kỹ còn yếu",
+    "Không có gậy trượt và dây buộc rõ ràng",
+    "Tuyết hơi phẳng, bề mặt sáng đều, ánh sáng chưa tạo bóng đổ điện ảnh",
+    "Vật thể nhỏ ở giữa khung, bố cục hơi trống"
    ],
    "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
    "tu_kiem_tra": "đã xem preview: Nâng cấp sau QA: ván dày/rộng hơn, dựng chéo hình chữ X cắm vào ụ tuyết, dây da quai + gót và khóa kim loại rõ hơn; sửa lỗi mảng sáng hình vuông trên nền tuyết (drift/bóng). · 10832 tam giác (gồm bề mặt preview), build 221 ms"
@@ -3965,17 +4189,16 @@
     "KA01"
    ],
    "dung_chung": false,
-   "trang_thai": "Cần sửa (FAIL)",
-   "diem_qa": 3.8,
-   "xep_loai": "FAIL",
+   "trang_thai": "Đạt QA",
+   "diem_qa": 5.6,
+   "xep_loai": "PASS BASIC",
    "loi_can_sua": [
-    "Không nhận ra ủng valenki: chỉ thấy một ống trụ cao, các khối đá tròn và một vật giống quai chuông, không có hình dáng ủng",
-    "Các khối xám giống đá cuội hơn là ủng nỉ, thiếu cổ ủng, mũi ủng và đế",
-    "Tất len chỉ là hai mảnh trắng nhỏ, cong, rời rạc, giống sừng hoặc băng vải, không giống đôi tất",
-    "Không có yếu tố lều như vải lều hoặc đồ đạc, bối cảnh là nền sỏi trống",
-    "Chất liệu nỉ thiếu sợi và bề mặt mờ, ảnh nhiễu hạt nhiều",
-    "Bố cục lộn xộn, vật thể nhỏ ở giữa khung, tỷ lệ các vật không hợp lý",
-    "Ánh sáng phẳng, thiếu điểm nhấn điện ảnh",
+    "Ủng trông như ống cống/ống nhựa trơn, thiếu kết cấu nỉ dạ và độ dày mềm của valenki",
+    "Đôi ủng quá cao và cứng, mũi ủng phẳng, thiếu đường cong tự nhiên",
+    "Tất len quá phẳng như tấm vải, không có độ phồng hay họa tiết đan len rõ",
+    "Các mảng đỏ nhỏ trên tất trông như vết máu, dễ gây hiểu nhầm",
+    "Không thấy rõ bối cảnh lều, nền sau là tấm bìa phẳng",
+    "Nhiễu hạt nhiều, chi tiết bề mặt thấp",
     "bề mặt nỉ chưa có sợi lông tơ thật"
    ],
    "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
@@ -3997,15 +4220,15 @@
    ],
    "dung_chung": false,
    "trang_thai": "Đạt QA",
-   "diem_qa": 6.0,
+   "diem_qa": 6.2,
    "xep_loai": "PASS STANDARD",
    "loi_can_sua": [
-    "Máy ảnh nhìn rất đơn giản, thiếu chi tiết đặc trưng (kính ngắm, nút chụp, vòng chỉnh nét/khẩu độ, dây đeo)",
-    "Sổ bìa vải dạng hộp phẳng, thiếu gáy, mép giấy và độ dày trang; chất liệu vải chưa rõ",
-    "Mép kim loại phía dưới máy ảnh bị lệch, nhìn như xuyên hoặc dính vào cạnh sổ",
-    "Ánh sáng phẳng, thiếu điểm nhấn điện ảnh, vùng tối trên nền loang lổ, không khí bí ẩn còn yếu",
-    "Nền họa tiết lặp, độ tương phản thấp, chủ thể không nổi bật",
-    "Nhãn 'Nhật ký' trông như miếng dán phẳng, chữ nhỏ và mờ"
+    "Máy ảnh quá đơn giản, thiếu nút, vòng chỉnh và cửa sổ ngắm chi tiết nên chưa rõ nét máy ảnh Liên Xô",
+    "Nhãn sổ ghi 'Nhật ký' bằng tiếng Việt, chưa hợp bối cảnh Liên Xô (nên là tiếng Nga)",
+    "Bìa sổ phẳng, thiếu kết cấu vải và gáy sách",
+    "Ánh sáng phẳng, thiếu điểm nhấn điện ảnh và không khí bí ẩn",
+    "Máy ảnh dựa sát vào sổ, bố cục hơi gượng, có nguy cơ chạm mesh",
+    "Nền nhiễu hạt lặp lại, kích cỡ máy ảnh so với sổ hơi nhỏ"
    ],
    "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
    "tu_kiem_tra": "đã xem preview: Sổ nhật ký bìa vải xanh rêu có nhãn viết tay \"Nhật ký\" + máy ảnh ngắm khung 1950s (thân bọc da đen, nắp crom, ống kính, cửa sổ đo khoảng cách) — không ghi nhãn hiệu thật. · 7500 tam giác (gồm bề mặt preview), build 100 ms"
@@ -4026,15 +4249,15 @@
    ],
    "dung_chung": false,
    "trang_thai": "Đạt QA",
-   "diem_qa": 6.3,
+   "diem_qa": 6.2,
    "xep_loai": "PASS STANDARD",
    "loi_can_sua": [
-    "Hai gậy trượt đứng chụm vào nhau và lơ lửng, không có điểm tựa hay cắm xuống tuyết rõ ràng, trông thiếu thực tế",
-    "Vòng da (basket) quá nhỏ và mảnh, gần như không thấy; tay cầm và dây đeo không rõ",
-    "Ba lô khối hộp đơn giản, ít chi tiết vải (nếp gấp, khóa, đường may), chất liệu bạt chưa thuyết phục",
-    "Tuyết phẳng, nhạt và ít kết cấu; ba lô không để lại dấu lún hay bóng tiếp xúc rõ",
-    "Ánh sáng khá phẳng, chưa tạo được không khí bí ẩn điện ảnh; bầu trời sao hơi tách rời khỏi mặt đất",
-    "Tre thiếu độ chi tiết: đốt tre ít, màu đồng đều"
+    "Ba lô hơi nhỏ và khối hộp đơn giản, ít chi tiết vải (nếp gấp, khóa, đường may)",
+    "Gậy trượt quá dài so với ba lô, tỷ lệ chưa hợp lý",
+    "Hai gậy tựa nhau không có điểm tựa rõ, trông như đang lơ lửng",
+    "Vòng da gần tay cầm quá nhỏ, khó nhận ra; vòng chắn tuyết mảnh",
+    "Ánh sáng phẳng, thiếu kịch tính điện ảnh; nền tuyết trống và nhạt",
+    "Chất liệu bạt thiếu độ nhám và vết bẩn thời tiết"
    ],
    "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
    "tu_kiem_tra": "đã xem preview: Ba lô bạt xanh rêu (thân phồng, nắp, túi hông, quai da, khóa) + đôi gậy trượt tre có vòng da, đứng trong tuyết đêm. · 9676 tam giác (gồm bề mặt preview), build 103 ms"
@@ -4058,15 +4281,14 @@
    ],
    "dung_chung": true,
    "trang_thai": "Đạt QA",
-   "diem_qa": 6.6,
+   "diem_qa": 6.8,
    "xep_loai": "PASS STANDARD",
    "loi_can_sua": [
-    "Da quá mịn, thiếu vết sờn, trầy xước, nứt ở góc và mép như mô tả 'quai sờn'",
-    "Quai xách trông còn mới, chưa sờn",
-    "Khóa đồng nhỏ và phẳng, ít chi tiết như lỗ khóa, đinh tán, độ xỉn của đồng",
-    "Nhãn 'Hành lý' trông như tờ giấy dán phẳng, hơi nổi bật và hơi giả",
-    "Sàn gỗ lặp họa tiết, độ tương phản thấp, vali hơi chìm vào nền",
-    "Ánh sáng khá phẳng, thiếu ánh sáng chiếu cạnh để tạo không khí bí ẩn, nhiều nhiễu hạt",
+    "Quai da còn mới, chưa có dấu hiệu sờn như yêu cầu",
+    "Bề mặt da khá sạch, thiếu vết trầy xước và độ cũ",
+    "Khóa đồng nhỏ, hơi phẳng và ít chi tiết",
+    "Sàn gỗ và nền tối, độ tương phản thấp, vali hơi chìm",
+    "Nhãn ghi 'Hành lý' đơn giản, hơi phẳng và không rõ mục đích",
     "kích cỡ cố định, chưa có biến thể theo thời kỳ"
    ],
    "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
@@ -6865,11 +7087,18 @@
     "KA20"
    ],
    "dung_chung": true,
-   "trang_thai": "Đã dựng, chờ QA",
-   "diem_qa": null,
-   "xep_loai": "",
-   "loi_can_sua": [],
-   "bang_chung_qa": "",
+   "trang_thai": "Đạt QA",
+   "diem_qa": 6.3,
+   "xep_loai": "PASS STANDARD",
+   "loi_can_sua": [
+    "Không có khuôn mặt hay nhân vật nào để ánh cam hắt lên, nên chưa thể hiện được yêu cầu hắt sáng lên mặt",
+    "Tàn lửa rất mờ và thưa, khó thấy chuyển động giữa các khung",
+    "Ngọn lửa gần như giống hệt nhau ở bốn mốc thời gian, thiếu nhấp nháy rõ rệt",
+    "Lều và các khúc gỗ khá thô, hình khối đơn giản, vật liệu phẳng",
+    "Ánh sáng lên lều và mặt đất hơi phẳng, thiếu bóng đổ động theo lửa",
+    "Nhiễu hạt lớn làm cảnh hơi bẩn"
+   ],
+   "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
    "tu_kiem_tra": "đã xem 4 mốc: 4 tấm lửa shader cộng màu chập chờn, tàn lửa bay lên, khói mỏng, đèn điểm cam dao động hắt lên khúc gỗ/lều"
   },
   {
@@ -6888,11 +7117,18 @@
     "KA05"
    ],
    "dung_chung": true,
-   "trang_thai": "Đã dựng, chờ QA",
-   "diem_qa": null,
-   "xep_loai": "",
-   "loi_can_sua": [],
-   "bang_chung_qa": "",
+   "trang_thai": "Đạt QA",
+   "diem_qa": 5.6,
+   "xep_loai": "PASS BASIC",
+   "loi_can_sua": [
+    "Ký tự không xếp lại rõ ràng: chuyển cảnh từ đám ký tự sang chữ 'BẢN GIẢI MÃ' đột ngột, thiếu khung trung gian",
+    "Ký tự bay quá nhỏ và mờ, khó đọc là chữ cái hay mật mã",
+    "Chữ cuối nhỏ, giãn rộng, độ sáng yếu, phát sáng chưa rõ sắc xanh",
+    "Bố cục không ổn: tấm nền trắng đục phía dưới thừa và lệch hẳn khỏi hiệu ứng",
+    "Khung đầu gần như trống, các hạt cuối rải rác thưa thớt",
+    "Ánh sáng phẳng, thiếu chiều sâu điện ảnh"
+   ],
+   "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
    "tu_kiem_tra": "đã xem 4 mốc: ký hiệu mật mã phát sáng bay lên từ tờ giấy, xoay, rồi xếp thành dòng giải mã có dấu tiếng Việt (\"BẢN GIẢI MÃ\", đổi bằng opts.text)"
   },
   {
@@ -6912,11 +7148,18 @@
     "KA26"
    ],
    "dung_chung": true,
-   "trang_thai": "Đã dựng, chờ QA",
-   "diem_qa": null,
-   "xep_loai": "",
-   "loi_can_sua": [],
-   "bang_chung_qa": "",
+   "trang_thai": "Đạt QA",
+   "diem_qa": 5.6,
+   "xep_loai": "PASS BASIC",
+   "loi_can_sua": [
+    "Biển neon chỉ là chữ HOTEL phẳng trên nền tối, không có khung ống neon hay chi tiết vật lý của biển",
+    "Quầng sáng đỏ hình elip phẳng, thiếu độ tỏa sáng tự nhiên và không chiếu sáng môi trường xung quanh",
+    "Phản chiếu bị lật và méo thô, không giống mặt đường ướt, thiếu vệt nước, độ bóng và gợn sóng",
+    "Dải mặt đường là một băng xám phẳng, không có chi tiết hay bối cảnh phố",
+    "Chuyển động chớp tắt chỉ có hai trạng thái bật/tắt, thiếu nhấp nháy không đều hay chập chờn",
+    "Biển và phản chiếu lệch nhau, khoảng cách giữa chúng quá xa nên không khớp về vị trí"
+   ],
+   "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
    "tu_kiem_tra": "đã xem 4 mốc: biển neon chớp theo nhịp lỗi, quầng sáng + vệt phản chiếu lật ngược gợn sóng trên đường ướt (opts.text, opts.color)"
   },
   {
@@ -6943,13 +7186,19 @@
     "KA28"
    ],
    "dung_chung": true,
-   "trang_thai": "Đã dựng, chờ QA",
-   "diem_qa": null,
-   "xep_loai": "",
+   "trang_thai": "Đạt QA",
+   "diem_qa": 5.6,
+   "xep_loai": "PASS BASIC",
    "loi_can_sua": [
+    "Thân xe/đèn là khối đen thô, khó nhận ra là xe cảnh sát hay đèn xoay, thiếu chi tiết",
+    "Chùm sáng đỏ/xanh dạng mảng phẳng, mép cứng, không có tia quét thể tích",
+    "Không có tường rõ ràng, ánh sáng chủ yếu rơi lên cây low-poly",
+    "Hai đèn nhỏ trên nóc quá bé và không phát sáng mạnh, thiếu bloom",
+    "Cảnh quá tối, độ tương phản thấp, nền và mặt đất gần như hòa vào nhau",
+    "Không thể hiện được biến thể màu theo quốc gia",
     "thân xe tối giản"
    ],
-   "bang_chung_qa": "",
+   "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
    "tu_kiem_tra": "đã xem 4 mốc: 2 đèn xoay đỏ/xanh quét lên hàng cây và tường, bóng đổ chạy theo; opts.colors cho Nhật (đỏ/đỏ); xe là khối tối không huy hiệu"
   },
   {
@@ -6973,13 +7222,19 @@
     "KA27"
    ],
    "dung_chung": true,
-   "trang_thai": "Đã dựng, chờ QA",
-   "diem_qa": null,
-   "xep_loai": "",
+   "trang_thai": "Đạt QA",
+   "diem_qa": 5.6,
+   "xep_loai": "PASS BASIC",
    "loi_can_sua": [
+    "Cảnh nền chỉ là các khối hộp thô, không rõ chủ thể nên khó cảm nhận như ảnh chụp",
+    "Nguồn flash là một khối sáng nhỏ ở bên trái, hình dạng lạ, không giống đèn flash máy ảnh",
+    "Khung 2 gần như cháy trắng hoàn toàn, mất hết chi tiết, quá phẳng",
+    "Hạt nhiễu (grain) đều và nhạt, thiếu vignette và quầng sáng (bloom) điện ảnh",
+    "Chuyển tiếp từ chớp sang lóa mờ chưa mượt, thiếu tia sáng hoặc lens flare",
+    "Khung đầu quá tối, gần như không thấy được gì",
     "cảnh nền tối, máy ảnh khó nhận ra"
    ],
-   "bang_chung_qa": "",
+   "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
    "tu_kiem_tra": "đã xem 4 mốc: tối → lóe trắng (đèn điểm + lớp phủ trắng) → lóa giảm dần, tông xám mờ sau flash"
   },
   {
@@ -7006,13 +7261,18 @@
     "KA30"
    ],
    "dung_chung": true,
-   "trang_thai": "Đã dựng, chờ QA",
-   "diem_qa": null,
-   "xep_loai": "",
+   "trang_thai": "Đạt QA",
+   "diem_qa": 6.0,
+   "xep_loai": "PASS STANDARD",
    "loi_can_sua": [
+    "Ánh sáng dao động giữa các khung quá nhẹ, khó thấy sự lay động rõ rệt",
+    "Bóng đổ rung trên tường gần như không thấy, chủ yếu chỉ có bóng tĩnh của bàn",
+    "Vùng sáng ấm trên tường hẹp, đèn chưa tỏa sáng đủ mạnh",
+    "Cảnh khá tối và ít chi tiết, mô hình đèn và đồ vật còn thô",
+    "Bố cục nhỏ, đèn nằm xa khung hình nên hiệu ứng kém nổi bật",
     "chuyển động bóng tinh tế, cần xem video để thấy rõ"
    ],
-   "bang_chung_qa": "",
+   "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
    "tu_kiem_tra": "đã xem 4 mốc: đèn bão trên bàn, cường độ và vị trí nguồn sáng dao động → độ sáng tường/bóng chai đổi giữa các khung"
   },
   {
@@ -7033,13 +7293,18 @@
     "KA12"
    ],
    "dung_chung": true,
-   "trang_thai": "Đã dựng, chờ QA",
-   "diem_qa": null,
-   "xep_loai": "",
+   "trang_thai": "Đạt QA",
+   "diem_qa": 5.8,
+   "xep_loai": "PASS BASIC",
    "loi_can_sua": [
+    "Nhân vật rất thô, nhìn từ sau nên không thấy miệng; làn hơi bắt đầu từ cạnh đầu, không rõ phát ra từ miệng",
+    "Hơi thở là các đốm mờ mịn, thiếu độ xoáy và chi tiết khói",
+    "Chuyển động giữa các khung ít khác biệt, hơi thở chưa tan dần rõ rệt",
+    "Thân áo choàng là khối lớn phình, tỷ lệ không tự nhiên, cổ và đầu quá nhỏ",
+    "Hơi thở hơi đục và to hơn so với người, ánh sáng phẳng ít điện ảnh",
     "ma-nơ-canh khối đơn giản (nhân vật thật lấy từ NV)"
    ],
-   "bang_chung_qa": "",
+   "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
    "tu_kiem_tra": "đã xem 4 mốc: nhân vật minh họa trung tính (ma-nơ-canh, không danh tính) nhìn nghiêng, luồng hơi thở trắng phả ra theo chu kỳ, nền rừng tuyết"
   },
   {
@@ -7058,11 +7323,18 @@
     "KA17"
    ],
    "dung_chung": true,
-   "trang_thai": "Đã dựng, chờ QA",
-   "diem_qa": null,
-   "xep_loai": "",
-   "loi_can_sua": [],
-   "bang_chung_qa": "",
+   "trang_thai": "Cần sửa (FAIL)",
+   "diem_qa": 4.5,
+   "xep_loai": "FAIL",
+   "loi_can_sua": [
+    "Chữ trông như font in sạch, không phải nét phấn vẽ tay; thiếu kết cấu phấn, nét thô và độ trong không đều",
+    "Không thấy bụi phấn rơi ở bất kỳ mốc thời gian nào",
+    "Chữ hiện dần theo kiểu gõ chữ (typewriter), không có cảm giác nét phấn đang được vẽ",
+    "Chữ không bám theo bề mặt gạch, không bị khuyết ở khe vữa; trông như lớp phủ phẳng đặt lên tường",
+    "Tường gạch quá đều, mang tính họa tiết lặp lại, ánh sáng phẳng, thiếu không khí bí ẩn điện ảnh (không có vignette, bóng đổ hay ánh sáng xiên)",
+    "Có một vài hạt nhiễu nhỏ ở đầu chữ nhưng quá yếu, không đủ tạo cảm giác bụi phấn"
+   ],
+   "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
    "tu_kiem_tra": "đã xem 4 mốc: chữ phấn tiếng Việt có dấu hiện dần từ trái sang phải trên tường gạch, đầu phấn di chuyển, bụi phấn rơi (opts.text)"
   },
   {
@@ -7083,11 +7355,18 @@
     "KA23"
    ],
    "dung_chung": true,
-   "trang_thai": "Đã dựng, chờ QA",
-   "diem_qa": null,
-   "xep_loai": "",
-   "loi_can_sua": [],
-   "bang_chung_qa": "",
+   "trang_thai": "Đạt QA",
+   "diem_qa": 5.6,
+   "xep_loai": "PASS BASIC",
+   "loi_can_sua": [
+    "Ở khung 2 và 3, bên phải sepia chỉ là một mảng phẳng che phủ, không giữ lại bố cục cảnh nên giống tấm phủ hơn là tách đôi thật",
+    "Bên phải làm mất cả ngọn hải đăng và đảo ở các khung sau, nên so sánh màu với sepia không rõ",
+    "Nhãn 'SỰ THẬT' và 'TRUYỀN THUYẾT' ở khung 3 mờ, khó đọc; ở khung 4 nhãn nhỏ và phẳng",
+    "Đường chia thẳng, không có viền sáng, hạt phim hay vignette nên thiếu cảm giác điện ảnh",
+    "Cảnh nền thô: đảo phẳng, biển đơn sắc, không có chi tiết hay sương mù tạo bí ẩn",
+    "Ở khung 1 chưa thấy hiệu ứng, khung 2 chuyển quá đột ngột"
+   ],
+   "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
    "tu_kiem_tra": "đã xem 4 mốc: đường chia trượt từ phải vào giữa, nửa phải phủ sepia + hạt, nhãn \"SỰ THẬT\" / \"TRUYỀN THUYẾT\" hiện dần (lớp phủ dùng được trên mọi cảnh)"
   },
   {
@@ -7108,11 +7387,18 @@
     "KA25"
    ],
    "dung_chung": true,
-   "trang_thai": "Đã dựng, chờ QA",
-   "diem_qa": null,
-   "xep_loai": "",
-   "loi_can_sua": [],
-   "bang_chung_qa": "",
+   "trang_thai": "Đạt QA",
+   "diem_qa": 6.4,
+   "xep_loai": "PASS STANDARD",
+   "loi_can_sua": [
+    "Chuỗi xoắn bị cắt ở đỉnh khung hình, không thấy trọn vẹn",
+    "Nhãn dữ liệu (SNP, STR, mtDNA, Y-DNA) nhỏ, mờ, khó đọc và trôi nổi rời rạc",
+    "Sàn xám phẳng và mép sàn làm giảm không khí điện ảnh",
+    "Màu tím hồng pha xanh lam, lệch một chút so với yêu cầu xanh lam",
+    "Vòng quét mảnh, thiếu nổi bật, độ phát sáng (bloom) yếu",
+    "Các nút dữ liệu chưa rõ, chủ yếu là chữ nhãn"
+   ],
+   "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
    "tu_kiem_tra": "đã xem 4 mốc: chuỗi xoắn kép InstancedMesh phát sáng xoay, vòng quét chạy lên, nhãn A-T/G-C/STR/SNP bay quanh"
   },
   {
@@ -7132,11 +7418,17 @@
     "KA23"
    ],
    "dung_chung": true,
-   "trang_thai": "Đã dựng, chờ QA",
-   "diem_qa": null,
-   "xep_loai": "",
-   "loi_can_sua": [],
-   "bang_chung_qa": "",
+   "trang_thai": "Đạt QA",
+   "diem_qa": 5.6,
+   "xep_loai": "PASS BASIC",
+   "loi_can_sua": [
+    "Tia chớp quá nhỏ, mảnh và mờ, chỉ xuất hiện ở 2 trong 4 khung",
+    "Đám mây là một khối mờ phẳng, thiếu chi tiết và độ sâu thể tích",
+    "Đường chân trời và núi là hình bóng thô, nửa dưới khung đen trống",
+    "Mây sáng đều như đèn nền, chưa thể hiện rõ việc được tia chớp chiếu sáng",
+    "Tia chớp thiếu phân nhánh và độ lóe, chuyển động giữa các khung chưa rõ"
+   ],
+   "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
    "tu_kiem_tra": "đã xem 4 mốc: trời tối → cú chớp với tia sét gấp khúc, mây sáng lên theo khoảng cách, nhá lại rồi tắt dần; đồi đen viền chân trời"
   },
   {
@@ -7156,11 +7448,17 @@
     "KA30"
    ],
    "dung_chung": true,
-   "trang_thai": "Đã dựng, chờ QA",
-   "diem_qa": null,
-   "xep_loai": "",
-   "loi_can_sua": [],
-   "bang_chung_qa": "",
+   "trang_thai": "Đạt QA",
+   "diem_qa": 6.2,
+   "xep_loai": "PASS STANDARD",
+   "loi_can_sua": [
+    "Đốm cháy phim ở khung cuối quá lớn và trắng cháy, che mất cảnh, trông như vụ nổ hơn là đốm cháy",
+    "Độ rung khung hình giữa các mốc gần như không thấy, bố cục các khung gần giống nhau",
+    "Cảnh nền (hộp và trụ) mờ, khó đọc, độ tương phản thấp",
+    "Tốc độ khung không đều khó thể hiện qua ảnh tĩnh, chỉ có vài vệt xước dọc",
+    "Hạt phim và mưa xước hơi đồng đều, lặp lại"
+   ],
+   "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
    "tu_kiem_tra": "đã xem 4 mốc: độ sáng giật theo khung 18 fps, vệt xước dọc, đốm sáng, camera rung nhẹ, cuối cùng vết cháy phim lan (lỗ trắng viền cam, mép cháy nâu)"
   },
   {
@@ -7185,11 +7483,18 @@
     "KA23"
    ],
    "dung_chung": true,
-   "trang_thai": "Đã dựng, chờ QA",
-   "diem_qa": null,
-   "xep_loai": "",
-   "loi_can_sua": [],
-   "bang_chung_qa": "",
+   "trang_thai": "Đạt QA",
+   "diem_qa": 6.3,
+   "xep_loai": "PASS STANDARD",
+   "loi_can_sua": [
+    "Bóng người khá thấp và ít bị kéo dài/méo như yêu cầu, chủ yếu giống bóng đứng với váy/áo choàng hình tam giác",
+    "Bóng không liên kết rõ với nguồn sáng, hướng đổ không khớp với hộp và cột",
+    "Mép bóng cứng, thiếu độ mờ dần theo khoảng cách nên kém điện ảnh",
+    "Chuyển động giữa các khung chưa rõ, bóng trôi nhẹ và hơi cứng",
+    "Hộp và cột nhìn thô, chất liệu đơn giản; hộp ở khung 4 đổi sắc đột ngột",
+    "Bóng ở khung 3-4 chồng lên hộp trông hơi lệch lớp"
+   ],
+   "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
    "tu_kiem_tra": "đã xem 4 mốc: bóng người đội mũ mặc áo dài bước dọc tường (ma-nơ-canh vô hình chỉ đổ bóng, không lộ chủ thể), tay chân đánh nhịp"
   },
   {
@@ -7208,13 +7513,18 @@
     "KA30"
    ],
    "dung_chung": true,
-   "trang_thai": "Đã dựng, chờ QA",
-   "diem_qa": null,
-   "xep_loai": "",
+   "trang_thai": "Đạt QA",
+   "diem_qa": 6.2,
+   "xep_loai": "PASS STANDARD",
    "loi_can_sua": [
+    "Mặt nước khá phẳng và xám, gợn lăn tăn yếu, ít chi tiết sóng",
+    "Vệt phản chiếu trăng như cột sáng mờ, thiếu ánh lấp lánh và độ vỡ theo sóng",
+    "Các khung gần như giống nhau, chuyển động giữa các mốc thời gian khó thấy",
+    "Đường chân trời và cây ở xa rất mờ, mặt nước thiếu màu xanh đêm đồng bộ với bầu trời",
+    "Có nhiễu hạt, mặt nước hơi xám trung tính",
     "mặt nước hơi xám"
    ],
-   "bang_chung_qa": "",
+   "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
    "tu_kiem_tra": "đã xem 4 mốc: mặt hồ lưới dịch đỉnh gợn sóng, dải trăng lấp lánh thay đổi, trời sao, bờ cây đen"
   },
   {
@@ -7237,11 +7547,17 @@
     "KA30"
    ],
    "dung_chung": true,
-   "trang_thai": "Đã dựng, chờ QA",
-   "diem_qa": null,
-   "xep_loai": "",
-   "loi_can_sua": [],
-   "bang_chung_qa": "",
+   "trang_thai": "Đạt QA",
+   "diem_qa": 6.3,
+   "xep_loai": "PASS STANDARD",
+   "loi_can_sua": [
+    "Cảnh cột ở khung đầu quá phẳng, giống hình silhouette 2D, thiếu chiều sâu và chi tiết",
+    "Viền cháy chỉ xuất hiện ở khung 2, chưa thấy rõ giấy co lại hay lật trang",
+    "Khung 3 có lỗ cháy nhỏ và tia lửa rải rác nhưng nhìn rời rạc, chưa gắn với mép giấy",
+    "Cảnh mới (trụ xám và quả cầu vàng) đơn giản, thiếu liên kết với cảnh cũ",
+    "Màu nền xanh tối khá phẳng, ít khói hoặc ánh lửa tạo không khí"
+   ],
+   "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
    "tu_kiem_tra": "đã xem 4 mốc: ảnh cũ sepia cháy từ viền vào tâm (mép nâu, viền lửa cam, tàn bay) để lộ cảnh mới phía sau"
   },
   {
@@ -7261,11 +7577,17 @@
     "KA12"
    ],
    "dung_chung": true,
-   "trang_thai": "Đã dựng, chờ QA",
-   "diem_qa": null,
-   "xep_loai": "",
-   "loi_can_sua": [],
-   "bang_chung_qa": "",
+   "trang_thai": "Đạt QA",
+   "diem_qa": 6.3,
+   "xep_loai": "PASS STANDARD",
+   "loi_can_sua": [
+    "Hoa văn băng khá phẳng, giống nhiễu/noise, thiếu tinh thể hoặc nhánh băng dạng dendrite đặc trưng",
+    "Cảnh ngoài cửa sổ (cây thông low-poly) đơn giản, thô",
+    "Hướng lan của băng chưa rõ: ở khung 1 băng chỉ ở viền, các khung sau lấp đầy và khoảng trống co lại thành một vệt tối",
+    "Chuyển tiếp giữa các mốc thời gian hơi đột ngột, vệt trống cuối trông như vết mực chứ không phải kính trong",
+    "Thiếu hơi thở/ngưng tụ và phản chiếu ánh sáng trên kính nên thiếu chiều sâu điện ảnh"
+   ],
+   "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
    "tu_kiem_tra": "đã xem 4 mốc: băng giá lan từ khung vào giữa kính, hoa văn tinh thể, cảnh tuyết bên ngoài mờ dần"
   },
   {
@@ -7285,11 +7607,17 @@
     "KA28"
    ],
    "dung_chung": true,
-   "trang_thai": "Đã dựng, chờ QA",
-   "diem_qa": null,
-   "xep_loai": "",
-   "loi_can_sua": [],
-   "bang_chung_qa": "",
+   "trang_thai": "Đạt QA",
+   "diem_qa": 6.4,
+   "xep_loai": "PASS STANDARD",
+   "loi_can_sua": [
+    "Mặt đất phẳng, tối và gần như không có chi tiết nên phần dưới khung hình trống",
+    "Bầu trời ở khung 2 vẫn hồng tím, chưa có sắc cam đỏ rõ nên chuyển màu giữa các mốc hơi nhảy",
+    "Cây và nhà là khối đơn giản, silhouette thô, nhà thiếu chi tiết",
+    "Khung cuối quá tối, đường chân trời và núi gần như mất hẳn",
+    "Mặt trời ở khung đầu hơi bị cháy sáng cục bộ, chưa có glow hay tia sáng mềm"
+   ],
+   "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
    "tu_kiem_tra": "đã xem 4 mốc: bầu trời hoàng hôn cam → tím → đêm sao, mặt trời lặn, đèn cửa sổ bật lần lượt"
   },
   {
