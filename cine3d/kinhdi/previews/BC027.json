@@ -1,7 +1,7 @@
 {
  "id": "BC027",
  "name": "Siêu thị Nhật Bản 1984",
- "buildMs": 136,
+ "buildMs": 113,
  "tris": 908,
  "meshes": 84,
  "size": [
@@ -13,6 +13,6 @@
   0
  ],
  "ok": true,
- "renderMs": 3522,
+ "renderMs": 2691,
  "errors": []
 }

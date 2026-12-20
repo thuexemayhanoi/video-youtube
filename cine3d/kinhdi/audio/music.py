@@ -13,9 +13,9 @@ from dsp import SR, R, n_, db, norm, rms, bp, lp, hp, peak, resonate, white, pin
 
 HERE = os.path.dirname(os.path.abspath(__file__)); REPO = os.path.dirname(os.path.dirname(os.path.dirname(HERE)))
 ASSETS = {}
-def asset(i, desc, origin='new', reuse_of=None, title=''):
+def asset(i, desc, origin='new', reuse_of=None, title='', fixed_seam=False):
     def deco(fn):
-        ASSETS[i] = {'build': fn, 'desc': desc, 'loop': True, 'origin': origin, 'reuse_of': reuse_of, 'title': title}; return fn
+        ASSETS[i] = {'build': fn, 'desc': desc, 'loop': True, 'origin': origin, 'reuse_of': reuse_of, 'title': title, 'fixed_seam': fixed_seam}; return fn
     return deco
 
 class Bus:
@@ -214,7 +214,7 @@ def NH005():
     wind = np.stack([bp(pink(n, r), 300, 2500, 2, True) * curve(n, .2, r, .3, 1) for _ in range(2)], 1)
     for k, (root, qu) in enumerate(chords):   # soft low root drone under each chord
         P.add(pad([mtof(M(root) - 12), mtof(M(root))], 26, r, voices=2, detune=3, att=8, rel=8, kind='sine') * .35, k * 20 - 3, 1, 0)
-    out = P.verb('huge', .5) / (rms(P.x) + 1e-9) * .3 + F.verb('huge', .6) / (rms(F.x) + 1e-9) * .12 + C.verb('huge', .7) / (rms(C.x) + 1e-9) * .03 + wind / rms(wind) * .03
+    out = P.verb('huge', .5) / (rms(P.x) + 1e-9) * .3 + F.verb('huge', .6) / (rms(F.x) + 1e-9) * .12 + lp(C.verb('huge', .7), 7000, 4, circ=True) / (rms(C.x) + 1e-9) * .03 + wind / rms(wind) * .03
     return out
 
 
@@ -249,9 +249,9 @@ def NH006():
 
 
 # ================================================================== NH007
-@asset('NH007', 'Nhạc hộp kiểu cũ 64 s vòng lặp (3/4, La thứ, ~90 bpm): giai điệu tự sáng tác chơi trên răng lược kim loại (tổng hợp cộng tính, mỗi răng lệch ±20 cent), bè đệm hợp âm rải, cao độ trôi rất nhẹ như lò xo yếu dần; ở cuối chậm lại rồi tiếng lên dây cót lách cách nối về đầu.', title='nhạc hộp cũ')
+@asset('NH007', 'Nhạc hộp kiểu cũ 64 s vòng lặp (3/4, La thứ, ~90 bpm): giai điệu tự sáng tác chơi trên răng lược kim loại (tổng hợp cộng tính, mỗi răng lệch ±20 cent), bè đệm hợp âm rải, cao độ trôi rất nhẹ như lò xo yếu dần; ở cuối chậm lại rồi tiếng lên dây cót lách cách nối về đầu.', title='nhạc hộp cũ', fixed_seam=True)
 def NH007():
-    r = R(207); bpm = 90; bt = 60 / bpm; bars = 30; Lmus = bars * 3 * bt; L = 64.0
+    r = R(207); bpm = 90; bt = 60 / bpm; bars = 28; T0 = .3; Lmus = bars * 3 * bt; L = 64.0
     prog = [('A3', 'm'), ('E3', 'M'), ('A3', 'm'), ('D3', 'm'), ('F3', 'M'), ('E3', 'M'), ('A3', 'm'), ('E3', '7')]
     chords = [chord_tones(M(c), q) for c, q in prog]
     scale = [M('A3') % 12 + i for i in (0, 2, 3, 5, 7, 8, 11)]
@@ -264,8 +264,8 @@ def NH007():
     # time warp: last 3 bars slow down (ritardando)
     def tw(beat):
         b0 = (bars - 3) * 3
-        if beat <= b0: return beat * bt
-        x = beat - b0; return b0 * bt + bt * (x + .08 * x * x)
+        if beat <= b0: return T0 + beat * bt
+        x = beat - b0; return T0 + b0 * bt + bt * (x + .08 * x * x)
     B = Bus(L)
     for b, d, m in mel: B.add(tine(m, .5), tw(b), 1, r.uniform(-.2, .2))
     for bar in range(bars):
@@ -275,7 +275,7 @@ def NH007():
     end = tw(bars * 3) + 1.0
     # winding ratchet clicks between end of tune and loop start
     k = 0; tc = end
-    while tc < L - .2:
+    while tc < L + T0 - .08:   # wraps into the first .3 s, right before the tune restarts
         m = n_(.02); s = hp(r.standard_normal(m), 2500) * env_exp(m, .002) * .5
         B.add(s, tc, 1, .1); tc += .11 + .02 * r.random(); k += 1
     # slight pitch drift / wobble on the whole thing (spring)
@@ -343,7 +343,7 @@ def NH009():
     mel = gen_melody(r, bars, chords, scale, 3, cells, M('D4'), M('G5'), start=M('Bb4'), leap=.2, rest_p=.06)
     for b, d, m in mel:
         V.add(bowed(mtof(m), d * bt * 1.02 + .1, r, 'violin', vel=.55, att=.12, rel=.25, vib_depth=.005) * .28, b * bt, 1, .25)
-    out = H.x + V.x * 1.1 + Bp.x * .8
+    out = H.x + V.x * 1.2 + Bp.x * .45
     out = reverb(out, room('room'), .3, circ=True)
     out = bp(out, 120, 6500, 2, circ=True)
     n = len(out)
@@ -361,7 +361,7 @@ def NH010():
     for k, (root, qu) in enumerate(chords):
         fs = [mtof(m) for m in voice(chord_tones(M(root), qu), 48, 72)]
         P.add(pad(fs, 30, r, voices=2, detune=4, att=8, rel=8, kind='sine'), k * 24 - 3, 1, 0)
-        P.add(pad([mtof(M(root) - 12)], 30, r, voices=1, att=8, rel=8, kind='sine') * .5, k * 24 - 3, 1, 0)
+        P.add(pad([mtof(M(root) - 12)], 30, r, voices=1, att=8, rel=8, kind='sine') * .25, k * 24 - 3, 1, 0)
     Vb = Bus(L); scale = [M('E4') + i for i in (0, 2, 3, 5, 7, 8, 10, 12)]
     tv = 6.0; cur = 4
     while tv < L - 4:
@@ -369,9 +369,9 @@ def NH010():
             cur = int(np.clip(cur + r.choice([-2, -1, 1, 2]), 0, len(scale) - 1)); d = r.uniform(2.5, 4.5)
             f0 = vibrato(n_(d), mtof(scale[cur]), .006, 5.0, delay=.5, r=r)
             v = formant_voice(f0, len(f0), VOWELS[str(r.choice(['a', 'o']))], r, breath=.1)
-            v = v * adsr(len(v), .8, .3, .85, 1.2)
-            Vb.add(v * .25, tv, 1, r.uniform(-.4, .4)); tv += d * .95
+            v = v / (rms(v) + 1e-9) * adsr(len(v), .8, .3, .85, 1.2)
+            Vb.add(v * .05, tv, 1, r.uniform(-.4, .4)); tv += d * .95
         tv += r.uniform(6, 10)
-    wind = np.stack([bp(pink(n, r), 400, 3000, 2, True) * curve(n, .15, r, .2, 1) for _ in range(2)], 1)
-    out = P.verb('huge', .45) / (rms(P.x) + 1e-9) * .3 + Vb.verb('huge', .85, .25) / (rms(Vb.x) + 1e-9) * .1 + wind / rms(wind) * .035
+    wind = np.stack([bp(pink(n, r), 400, 3000, 2, True) * curve(n, .15, r, .45, .8) for _ in range(2)], 1)
+    out = P.verb('huge', .45) / (rms(P.x) + 1e-9) * .3 + Vb.verb('huge', .85, .25) / (rms(Vb.x) + 1e-9) * .16 + wind / rms(wind) * .025
     return out

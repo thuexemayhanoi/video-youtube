@@ -1,18 +1,18 @@
 {
  "id": "DC013",
  "name": "Tờ báo cũ",
- "buildMs": 188,
- "tris": 1636,
- "meshes": 17,
+ "buildMs": 220,
+ "tris": 1868,
+ "meshes": 19,
  "size": [
-  19.67,
-  9.85,
-  9.85
+  14.39,
+  7.27,
+  8
  ],
  "times": [
   0
  ],
  "ok": true,
- "renderMs": 1402,
+ "renderMs": 1576,
  "errors": []
 }

@@ -1,7 +1,7 @@
 {
  "id": "NV023",
  "name": "Tiếp viên hàng không 1971",
- "buildMs": 92,
+ "buildMs": 82,
  "tris": 12520,
  "meshes": 78,
  "size": [
@@ -14,6 +14,6 @@
   1
  ],
  "ok": true,
- "renderMs": 1667,
+ "renderMs": 1645,
  "errors": []
 }

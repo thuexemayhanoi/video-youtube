@@ -138,7 +138,7 @@ def main(ids):
         cat = i[:2]; mod = __import__('sfx' if cat == 'AT' else 'music'); spec = mod.ASSETS[i]; t0 = time.time()
         x = spec['build'](); seam = None
         x = hp(np.asarray(x, float), 25, 2, circ=spec.get('loop', True))   # trim inaudible sub-rumble
-        if spec.get('loop', True): x, seam = best_seam(x)
+        if spec.get('loop', True) and not spec.get('fixed_seam'): x, seam = best_seam(x)
         with tempfile.TemporaryDirectory() as tmp:
             x = master(x, cat, tmp); path = os.path.join(OUT, f'{i}.ogg'); I, TP, LRA = encode(x, cat, path, tmp)
         m = metrics(path, spec.get('loop', True)); m.update({'lufs': I, 'true_peak_dbtp': TP, 'lra': LRA, 'target_lufs': TARGET[cat],

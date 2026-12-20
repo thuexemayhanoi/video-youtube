@@ -62,5 +62,10 @@ Mọi tài sản đều dựng procedural bằng mã của dự án, tự sáng 
 | MIT (mã dự án), âm thanh thuộc dự án | procedural numpy (kinhdi/audio/music.py#NH003, dsp.py) | 1 | NH003 |
 | MIT (mã dự án), âm thanh thuộc dự án | procedural numpy (kinhdi/audio/music.py#NH004, dsp.py) | 1 | NH004 |
 | MIT (mã dự án), âm thanh thuộc dự án | procedural numpy (kinhdi/audio/music.py#NH005, dsp.py) | 1 | NH005 |
+| MIT (mã dự án), âm thanh thuộc dự án | procedural numpy (kinhdi/audio/music.py#NH006, dsp.py) | 1 | NH006 |
+| MIT (mã dự án), âm thanh thuộc dự án | procedural numpy (kinhdi/audio/music.py#NH007, dsp.py) | 1 | NH007 |
+| MIT (mã dự án), âm thanh thuộc dự án | procedural numpy (kinhdi/audio/music.py#NH008, dsp.py) | 1 | NH008 |
+| MIT (mã dự án), âm thanh thuộc dự án | procedural numpy (kinhdi/audio/music.py#NH009, dsp.py) | 1 | NH009 |
+| MIT (mã dự án), âm thanh thuộc dự án | procedural numpy (kinhdi/audio/music.py#NH010, dsp.py) | 1 | NH010 |
 
 Ghi chú an toàn nội dung: nhân vật là người minh họa trung tính (không tái hiện người thật), không thi thể, thương tích, máu, vũ khí tấn công hay cảnh gây án; chữ, mật mã, nhãn trên đồ vật là tự sáng tác, không logo/thương hiệu thật.

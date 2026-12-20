@@ -1,0 +1,21 @@
+{
+ "id": "FX018",
+ "name": "Hologram chuỗi xoắn kép ADN phát sáng xoay chậm",
+ "buildMs": 120,
+ "tris": 6538,
+ "meshes": 29,
+ "size": [
+  12,
+  4,
+  12
+ ],
+ "times": [
+  0,
+  1,
+  2,
+  3
+ ],
+ "ok": true,
+ "renderMs": 2941,
+ "errors": []
+}

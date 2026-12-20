@@ -263,18 +263,28 @@ def('DC012', 'Hộp chứng cứ niêm phong', (K, P) => {
 });
 
 def('DC013', 'Tờ báo cũ', (K, P) => {
-  const G = P.g();
-  const t = P.tex('newspaper', 800, 1040, (g, w, h) => { P.paperBase(g, w, h, { color: '#dcd2b6', age: .75, seed: 131 });
-    g.fillStyle = '#151515'; g.font = 'bold 54px "DejaVu Serif"'; g.textAlign = 'center'; g.fillText('THE GREYHAVEN COURIER', w / 2, 86); g.font = '18px "DejaVu Serif"'; g.fillText('— Ấn bản buổi sáng · Giá 5 xu —', w / 2, 116);
-    g.fillRect(30, 128, w - 60, 3); g.fillRect(30, 134, w - 60, 1);
-    g.globalAlpha = .82; g.font = 'bold 58px "Liberation Serif"'; g.fillText('BÍ ẨN CHƯA CÓ LỜI GIẢI', w / 2, 212); g.globalAlpha = 1; g.textAlign = 'left';
-    g.font = 'italic 24px "DejaVu Serif"'; g.fillStyle = '#333'; g.fillText('Cảnh sát vẫn chưa tìm ra manh mối mới', 40, 256);
-    g.fillStyle = '#555'; g.fillRect(40, 280, 340, 240); P.photo(g, 44, 284, 332, 232, 3, 132);
-    for (let c = 0; c < 4; c++) P.fakeText(g, 400 + (c % 2) * 190, c < 2 ? 286 : 560, 176, c < 2 ? 18 : 16, 13, 'rgba(25,25,25,.55)', 133 + c, .5);
-    P.fakeText(g, 40, 540, 340, 30, 13, 'rgba(25,25,25,.55)', 140, .5); for (let i = 0; i < 4; i++) g.fillRect(392 + i * 95, 280, 1, 700);
-    P.fold(g, w, h, false, .5); });
-  const s = P.sheet(.36, .47, P.paperMat(t), { seed: 13, wave: .4, crumple: .06, seg: 16 }); s.rotation.y = .12; G.add(s);
-  return [G, { surface: 'desk', el: 1.0, az: .05, fit: .95 }];
+  const { THREE } = K, G = P.g();
+  const W = ['thành phố', 'cảnh sát', 'nhân chứng', 'cho biết', 'đêm qua', 'tại khu', 'phố cũ', 'vẫn chưa', 'xác định', 'nguyên nhân', 'người dân', 'lo ngại', 'điều tra', 'tiếp tục', 'sáng nay', 'theo nguồn tin', 'gần bến cảng', 'không ai', 'nhìn thấy', 'lúc', 'giờ', 'văn phòng', 'báo chí', 'được biết'];
+  const col = (g, x, y, w, lines, seed, size = 12) => { const r = K.rng(seed); g.font = `${size}px "DejaVu Serif"`; g.fillStyle = 'rgba(25,22,18,.8)';
+    for (let i = 0; i < lines; i++) { let t = ''; while (g.measureText(t).width < w - 30) t += W[Math.floor(r() * W.length)] + ' '; if (r() < .08) { i++; continue; } g.fillText(t.trim(), x, y + i * (size + 3), w); } };
+  const t = P.tex('newspaper2', 800, 1040, (g, w, h) => { P.paperBase(g, w, h, { color: '#d3c39a', age: .9, seed: 131 });
+    g.fillStyle = '#151515'; g.font = 'bold 44px "DejaVu Serif"'; g.textAlign = 'center'; g.fillText('THE GREYHAVEN COURIER', w / 2, 80); g.font = '17px "DejaVu Serif"'; g.fillText('— Ấn bản buổi sáng · Giá 5 xu —', w / 2, 108);
+    g.fillRect(30, 122, w - 60, 3); g.fillRect(30, 128, w - 60, 1);
+    g.filter = 'blur(1.6px)'; g.globalAlpha = .8; g.font = 'bold 56px "Liberation Serif"'; g.fillText('BÍ ẨN CHƯA CÓ LỜI GIẢI', w / 2, 200); g.filter = 'none'; g.globalAlpha = 1; g.textAlign = 'left';
+    g.font = 'italic 23px "DejaVu Serif"'; g.fillStyle = '#333'; g.fillText('Cảnh sát vẫn chưa tìm ra manh mối mới', 40, 246);
+    g.fillStyle = '#555'; g.fillRect(40, 270, 340, 240); P.photo(g, 44, 274, 332, 232, 3, 132);
+    col(g, 400, 284, 180, 15, 133); col(g, 590, 284, 180, 15, 134); col(g, 40, 534, 340, 30, 135); col(g, 400, 534, 180, 30, 136); col(g, 590, 534, 180, 30, 137);
+    for (let i = 0; i < 3; i++) g.fillRect(390 + i * 0 + (i ? 195 : 0), 270, 1, 740);
+    P.blotch(g, w, h, 6, 'rgba(120,85,30,A)', 30, 110, .18, 138); P.fold(g, w, h, false, .5); P.edgeBurn(g, w, h, 'rgba(110,80,30,A)', .5); });
+  // gấp đôi: nửa trên (có măng-sét) nằm trên, mép gấp tròn ở dưới
+  const top = t.clone(); top.needsUpdate = true; top.repeat.set(1, .5); top.offset.set(0, .5);
+  const bot = t.clone(); bot.needsUpdate = true; bot.repeat.set(1, .5); bot.offset.set(0, 0);
+  const Wd = .36, Hd = .235;
+  const under = P.sheet(Wd, Hd, P.paperMat(bot), { seed: 12, wave: .2, seg: 10, lift: .0008 }); under.position.set(.006, 0, .004); under.rotation.y = .02; G.add(under);
+  const over = P.sheet(Wd, Hd, P.paperMat(top), { seed: 13, wave: .25, crumple: .04, seg: 16, lift: .006 }); G.add(over);
+  const fold = P.mesh(new THREE.CylinderGeometry(.0032, .0032, Wd, 16, 1, true, 0, Math.PI), P.paperMat(bot), 0, .0035, Hd / 2); fold.rotation.set(0, 0, Math.PI / 2); fold.rotation.x = Math.PI / 2; fold.rotation.order = 'YXZ'; G.add(fold);
+  G.rotation.y = .12;
+  return [G, { surface: 'desk', el: .85, az: .15, fit: .9 }];
 });
 
 def('DC014', 'Ảnh đen trắng mờ', (K, P) => {
@@ -326,8 +336,8 @@ def('DC015', 'Lều bạt rách 1959', (K, P) => {
   for (let i = 0; i < 8; i++) bumps.push([(r() - .5) * Lh * 1.6, (r() - .5) * 4, .6, .5, .08 + r() * .12]);
   G.add(P.drift(Lh + 4, Wd + 4.5, bumps, P.snowMat(), 72, 5));
   // lớp tuyết trên mái (ôm theo mái, dày dần về phía sau/phải)
-  const capA = P.tex('snowcapA', 256, 128, (g, w, h) => { g.fillStyle = '#000'; g.fillRect(0, 0, w, h); const rr = K.rng(77); for (let i = 0; i < 160; i++) { const x = w * Math.sqrt(rr()), y = h * (1 - Math.pow(rr(), 2) * .9), rad = 4 + rr() * 12 * (x / w); const gr = g.createRadialGradient(x, y, 0, x, y, rad); gr.addColorStop(0, 'rgba(255,255,255,1)'); gr.addColorStop(1, 'rgba(255,255,255,0)'); g.fillStyle = gr; g.fillRect(x - rad, y - rad, rad * 2, rad * 2); } }, { srgb: false });
-  const sm = new THREE.MeshStandardMaterial({ color: '#aeb6c4', roughness: .9, alphaMap: capA, alphaTest: .45, side: THREE.DoubleSide }); const cap = (s) => { const nx = 24, ny = 8, geo = new THREE.PlaneGeometry(1, 1, nx, ny), p = geo.attributes.position, uv = geo.attributes.uv;
+  const capA = P.tex('snowcapA', 256, 128, (g, w, h) => { g.fillStyle = '#000'; g.fillRect(0, 0, w, h); const rr = K.rng(77); for (let i = 0; i < 220; i++) { const x = w * Math.sqrt(rr()), y = h * (1 - Math.pow(rr(), 2) * .9), rad = 4 + rr() * 12 * (x / w); const gr = g.createRadialGradient(x, y, 0, x, y, rad); gr.addColorStop(0, 'rgba(255,255,255,1)'); gr.addColorStop(1, 'rgba(255,255,255,0)'); g.fillStyle = gr; g.fillRect(x - rad, y - rad, rad * 2, rad * 2); } }, { srgb: false });
+  const sm = new THREE.MeshStandardMaterial({ color: '#b4bcc9', roughness: .9, alphaMap: capA, transparent: true, depthWrite: false, opacity: .9, side: THREE.DoubleSide }); const cap = (s) => { const nx = 24, ny = 8, geo = new THREE.PlaneGeometry(1, 1, nx, ny), p = geo.attributes.position, uv = geo.attributes.uv;
     for (let i = 0; i < p.count; i++) { const u = .45 + uv.getX(i) * .55, v = .03 + (1 - uv.getY(i)) * .9, rY = ridgeY(u);
       let y = rY * (1 - v) - Math.sin(v * Math.PI) * .07 * (1 + Math.sin(u * 17) * .4); if (s < 0) y -= Math.sin(v * Math.PI) * .18 * Math.max(0, u - .5) * 2;
       const th = .02 * Math.min(1, (u - .45) * 8) * (s < 0 ? 1.4 : .6) + .006; p.setXYZ(i, (u - .5) * Lh, y + th, s * (v * Wd / 2 + Math.sin(v * Math.PI) * .05 + th * .6)); }
@@ -338,15 +348,15 @@ def('DC015', 'Lều bạt rách 1959', (K, P) => {
 
 def('DC016', 'Ván trượt tuyết gỗ', (K, P) => {
   const { THREE } = K, G = P.g(), wood = P.tm('wood', P.woodTex('ski', '#8a5a30', '#4a2a10', { seed: 16 }), { rough: .45 });
-  const ski = (seed) => { const geo = new THREE.BoxGeometry(.075, .018, 2, 1, 1, 40); const p = geo.attributes.position;
+  const ski = (seed) => { const geo = new THREE.BoxGeometry(.085, .026, 2, 2, 1, 40); const p = geo.attributes.position;
     for (let i = 0; i < p.count; i++) { const z = p.getZ(i); const t = (z + 1) / 2; let y = p.getY(i); if (t > .88) { const k = (t - .88) / .12; y += k * k * .14; p.setZ(i, z - k * k * .05); }
       const w = t > .9 ? 1 - (t - .9) * 4 : 1; p.setX(i, p.getX(i) * Math.max(.6, w)); p.setY(i, y + Math.sin(t * Math.PI) * .01); }
     geo.computeVertexNormals(); const s = P.g(K.mesh(geo, wood));
-    const leather = P.m('cloth', '#3a2416'); s.add(P.box(.09, .012, .09, leather, 0, .016, -.05)); s.add(P.torus(.045, .006, leather, 0, .03, -.12, Math.PI, 6, 16));
+    const leather = P.m('cloth', '#3a2416'); s.add(P.box(.1, .016, .11, leather, 0, .02, -.05)); const loop = P.torus(.05, .009, leather, 0, .02, -.04, Math.PI, 6, 16); loop.rotation.y = Math.PI / 2; s.add(loop); s.add(P.box(.012, .05, .02, leather, .05, .04, -.13)); s.add(P.box(.012, .05, .02, leather, -.05, .04, -.13)); s.add(P.tube([[.05, .06, -.13], [0, .075, -.17], [-.05, .06, -.13]], .006, leather, 8, 5));
     s.add(P.box(.08, .004, .05, P.m('metal', '#4a4a48'), 0, .012, .03)); return s; };
-  const a = ski(1), b = ski(2); a.rotation.set(-1.05, 0, .12); a.position.set(-.08, .65, 0); b.rotation.set(-1.1, .25, -.18); b.position.set(.12, .6, .05); G.add(a, b);
-  const snowM = P.m('ground', '#b9c3d2'); G.add(P.drift(2, 2, [[0, .05, .3, .25, .1], [.1, -.1, .2, .2, .07]], P.snowMat(), 32, 6));
-  return [G, { ...P.SNOW, el: .25, az: .9, fit: .9 }];
+  const a = ski(1), b = ski(2); a.rotation.set(-1.2, .45, 0); a.position.set(-.25, .62, 0); b.rotation.set(-1.15, -.4, 0); b.position.set(.22, .64, .06); G.add(a, b);
+  const snowM = P.m('ground', '#b9c3d2'); G.add(P.drift(3, 3, [[.08, .38, .3, .2, .13], [-.1, .45, .25, .2, .1], [0, .3, .5, .4, .05], [.5, -.4, .5, .4, .08]], P.snowMat(), 48, 6));
+  return [G, { ...P.SNOW, el: .22, az: .75, fit: .98, keyI: 2.2, keyDir: [-.5, .7, .7] }];
 });
 
 def('DC017', 'Ủng nỉ valenki & tất len', (K, P) => {

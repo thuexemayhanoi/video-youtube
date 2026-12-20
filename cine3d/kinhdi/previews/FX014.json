@@ -1,7 +1,7 @@
 {
  "id": "FX014",
  "name": "Ánh đèn dầu lay động, bóng rung trên tường",
- "buildMs": 138,
+ "buildMs": 87,
  "tris": 916,
  "meshes": 19,
  "size": [
@@ -10,12 +10,12 @@
   16
  ],
  "times": [
-  0,
-  0.33,
-  0.71,
-  1.12
+  1.57,
+  2,
+  2.77,
+  0.3
  ],
  "ok": true,
- "renderMs": 5225,
+ "renderMs": 2797,
  "errors": []
 }

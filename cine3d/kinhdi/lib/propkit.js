@@ -200,7 +200,7 @@ export function makePK(K) {
     const geo = new THREE.PlaneGeometry(w, d, seg, seg); geo.rotateX(-Math.PI / 2); const p = geo.attributes.position, r = rng(seed);
     for (let i = 0; i < p.count; i++) { const x = p.getX(i), z = p.getZ(i); let y = 0;
       for (const [bx, bz, rx, rz, h] of bumps) y = Math.max(y, h * Math.exp(-(((x - bx) / rx) ** 2 + ((z - bz) / rz) ** 2)));
-      const e = Math.min(1, (w / 2 - Math.abs(x)) / (w * .12), (d / 2 - Math.abs(z)) / (d * .12)); p.setY(i, Math.max(0, y * Math.max(0, e) + (r() - .5) * .004 * e) - .001); }
+      const e = Math.min(1, (w / 2 - Math.abs(x)) / (w * .12), (d / 2 - Math.abs(z)) / (d * .12)); const yy = y * Math.max(0, e) + (r() - .5) * .004 * e; p.setY(i, yy > .012 ? yy : yy - .06); }
     geo.computeVertexNormals(); const m = K.mesh(geo, mat); m.userData.noFit = true; return m;
   };
   P.torus = (R, r, mat, x = 0, y = 0, z = 0, arc = Math.PI * 2, rs = 8, ts = 32) => P.mesh(new THREE.TorusGeometry(R, r, rs, K.seg(ts), arc), mat, x, y, z);
@@ -274,7 +274,7 @@ export function makePK(K) {
     const kd = Math.max(R * 4, .9), keyDir = new THREE.Vector3(...(o.keyDir || [-.55, .9, .45])).normalize();
     const spot = new THREE.SpotLight(o.key || '#ffc58a', (o.keyI ?? 3) * kd * kd, kd * 4, Math.min(.9, Math.atan(R * 2.6 / kd) + .15), .65, 2);
     spot.position.copy(aim).addScaledVector(keyDir, kd); spot.target.position.copy(aim); spot.castShadow = true; spot.shadow.mapSize.set(1024, 1024);
-    spot.shadow.radius = 4; spot.shadow.bias = -.0003; spot.shadow.normalBias = .01; spot.shadow.camera.near = kd * .3; spot.shadow.camera.far = kd * 3;
+    spot.shadow.radius = 4; spot.shadow.bias = -.0003; spot.shadow.normalBias = .01; spot.shadow.camera.near = kd * .3; spot.shadow.camera.far = kd * 10;
     G.add(spot, spot.target);
     if (o.rim !== false) { const rim = new THREE.DirectionalLight(o.rimCol || '#8ea6ff', o.rimI ?? 1.1); rim.position.copy(aim).add(new THREE.Vector3(.6, .7, -1)); rim.target.position.copy(aim); G.add(rim, rim.target); }
     if (o.fill !== false) { const fl = new THREE.PointLight(o.fillCol || '#8a8a9a', (o.fillI ?? .25) * d * d * 4, d * 6, 2); fl.position.copy(pos).add(new THREE.Vector3(0, R, 0)); G.add(fl); }

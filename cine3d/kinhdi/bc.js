@@ -301,7 +301,7 @@ const BC014 = { name: 'Gác mái gỗ', build(K, o = {}) {
   for (const i of [5, 9]) { const z = -3 - L / 2 + (i + .5) * L / 16; const ray = plane(K, .35, 3.4, beamM, 0, 0, 0); ray.position.set(.55, 1.35, z); ray.rotation.set(0, Math.PI / 2, .62); ray.castShadow = false; G.add(ray); }
   // ô cửa nhỏ ở đầu hồi + bóng đèn trần treo dây
   const win = windowPane(K, .7, .55, { glow: '#c8d4e0', cols: 2, rows: 1 }); win.position.set(0, 1.55, -7.95); win.rotation.y = 0; G.add(win);
-  G.add(spotL('#c8d4ff', 6, 12, [0, 1.6, -8.4], [0, 0, -3], .6, { shadow: false }));
+  addLight(G, spotL('#c8d4ff', 6, 12, [0, 1.6, -8.4], [0, 0, -3], .6, { shadow: false }));
   const bl = bulb(K, '#ffd090', .035, .25); bl.position.set(-.4, Hr * .45 - .55, -2.6); G.add(bl); G.add(K.cyl(.004, .004, .55, K.mat('dark', '#111'), -.4, Hr * .45 - .27, -2.6, 4));
   G.add(pointL('#ffc880', 3.2, 7, [-.4, Hr * .45 - .62, -2.6], { shadow: true }));
   dirL(G, '#ffd8a0', 3.2, [6, 8, -3], { target: [0, 0, -3], ext: 7 }); hemi(G, '#6a5a44', '#1a120a', .2);
@@ -491,7 +491,7 @@ const BC023 = { name: 'Khoang thuyền trưởng tàu buồm', build(K, o = {}) 
   for (let i = 0; i < 5; i++) G.add(K.box(W, .12, .14, K.mat('wood', '#2e2014'), 0, H - .06, -D / 2 + .4 + i * .9)); // xà trần
   // cửa sổ lái (đuôi tàu) ánh sáng xám
   for (const x of [-1.1, 0, 1.1]) { const w = windowPane(K, .7, .5, { glow: '#9aa8b0', cols: 3, rows: 2 }); w.position.set(x, 1.35, -D / 2 + .02); G.add(w); }
-  G.add(spotL('#b8c4cc', 7, 8, [0, 1.5, -D / 2 - .6], [0, 0, .6], .9, { shadow: true }));
+  addLight(G, spotL('#b8c4cc', 7, 8, [0, 1.5, -D / 2 - .6], [0, 0, .6], .9, { shadow: true }));
   // bàn hải đồ + hải đồ + thước, la bàn
   const tb = table(K, { w: 1.5, d: .9, h: .78, color: '#3e2c1c' }); tb.position.set(.3, 0, -.6); G.add(tb);
   const chart = plane(K, 1.1, .75, new THREE.MeshStandardMaterial({ map: S.tex(K, 'chart', 256, 180, (g, w, h) => { g.fillStyle = '#cdbf98'; g.fillRect(0, 0, w, h); g.strokeStyle = 'rgba(60,50,30,.5)'; for (let i = 0; i < w; i += 22) { g.beginPath(); g.moveTo(i, 0); g.lineTo(i, h); g.stroke(); } for (let i = 0; i < h; i += 22) { g.beginPath(); g.moveTo(0, i); g.lineTo(w, i); g.stroke(); }
@@ -550,7 +550,7 @@ const BC025 = { name: 'Phòng trực hải đăng (bếp – phòng ăn)', build
   // chân cầu thang xoắn đá
   const stair = new THREE.Group(); stair.position.set(1.6, 0, -1.4); stair.add(K.cyl(.12, .12, H, stone, 0, H / 2, 0, 10)); for (let i = 0; i < 9; i++) { const s = K.box(.8, .07, .3, K.mat('stone', '#7a766c'), .4, .19 + i * .26, 0); s.geometry.translate(0, 0, 0); s.rotation.y = -i * .45; s.position.set(Math.cos(-i * .45) * .4, .19 + i * .26, -Math.sin(-i * .45) * .4); stair.add(s); } G.add(stair);
   // cửa sổ sâu + đèn dầu bàn
-  const win = windowPane(K, .8, 1.0, { glow: '#a8b4bc', cols: 2, rows: 3 }); win.position.set(.2, 1.5, -D / 2 + .02); G.add(win); G.add(spotL('#b8c4cc', 6, 8, [.2, 1.6, -D / 2 - .5], [.4, 0, .5], .8, { shadow: true }));
+  const win = windowPane(K, .8, 1.0, { glow: '#a8b4bc', cols: 2, rows: 3 }); win.position.set(.2, 1.5, -D / 2 + .02); G.add(win); addLight(G, spotL('#b8c4cc', 6, 8, [.2, 1.6, -D / 2 - .5], [.4, 0, .5], .8, { shadow: true }));
   const lamp = new THREE.Group(); lamp.position.set(.9, .78, -.1); lamp.add(K.cyl(.06, .07, .08, K.mat('metal', '#8a6a3a'), 0, .04, 0, 10)); lamp.add(K.cyl(.035, .05, .16, new THREE.MeshStandardMaterial({ color: '#fff0c8', emissive: '#ffb050', emissiveIntensity: .9, transparent: true, opacity: .8 }), 0, .16, 0, 10)); lamp.add(pointL('#ffb860', 2.2, 5, [0, .2, 0], { shadow: true })); G.add(lamp);
   hemi(G, '#6a7076', '#1a140e', .16);
   return finish(G, { view: { pos: [-1.6, 1.55, 2.0], aim: [.6, .9, -1.3], fov: 50 }, ownLights: true, aper: 7, atmo: atmo({ bg: '#000', envI: .1 }) });
@@ -559,7 +559,7 @@ const BC025 = { name: 'Phòng trực hải đăng (bếp – phòng ăn)', build
 const BC026 = { name: 'Khe đường sắt Cleveland 1930s', build(K, o = {}) {
   const G = new THREE.Group(); G.add(skyDome('#7a7c7a', '#a8a49a', '#5a5852', [.3, .25, -1], '#e8dcc0', .0));
   const cut = (x, z) => { const d = Math.abs(x); return d < 4 ? 0 : Math.min(9, (d - 4) * .9) + fbm2(x * .1, z * .1, 4) * 1.5 * Math.min(1, (d - 4) / 3); };
-  G.add(terrain(K, { size: 90, seg: 140, cz: -30, h: cut, mat: K.mat('ground', '#ffffff'), col: (x, z, y) => { const n = vnoise(x * .3, z * .3, 2) * .04; return y < .2 ? [.22 + n, .2 + n, .17] : [.3 + n, .29 + n, .2]; } }));
+  G.add(terrain(K, { size: 90, seg: 140, cz: -30, h: cut, mat: K.mat('ground', '#ffffff'), col: (x, z, y) => { const n = vnoise(x * .3, z * .3, 2) * .04; return y < .2 ? [.13 + n, .12 + n, .1] : [.15 + n, .15 + n, .09]; } }));
   // đá dăm + tà vẹt + ray (2 đường)
   for (const tx of [-1.6, 1.6]) { G.add(K.box(2.6, .2, 90, K.mat('stone', '#4a4640'), tx, .1, -30)); G.add(inst(K, new THREE.BoxGeometry(2.4, .12, .22), K.mat('wood', '#2e241c'), Array.from({ length: 150 }, (_, i) => ({ p: [tx, .24, 14 - i * .6] }))));
     for (const rx of [-.72, .72]) G.add(K.box(.07, .14, 90, K.mat('metal', '#5a4a3e', { rough: .5 }), tx + rx, .37, -30)); }
@@ -602,11 +602,11 @@ const BC027 = { name: 'Siêu thị Nhật Bản 1984', build(K, o = {}) {
   // đèn huỳnh quang dãy
   for (let i = 0; i < 4; i++) for (const x of [-3, 1, 5]) { const tl = tubeLight(K, { len: 1.8, color: '#eef4ff', I: i % 2 ? 2.2 : 2.6, dist: 7 }); tl.position.set(x, H - .04, -1 - i * 3.6); G.add(tl); }
   hemi(G, '#e8ecf0', '#8a8a80', .35); G.add(K.box(1.2, 2.1, .06, M.glow('#1a2228'), -5, 1.05, 2.9)); // cửa kính ra ngoài đêm
-  return finish(G, { view: { pos: [4.6, 1.6, 2.6], aim: [-1.5, 1.0, -8], fov: 48 }, ownLights: true, aper: 6, atmo: atmo({ bg: '#000', envI: .25 }) });
+  return finish(G, { view: { pos: [5.2, 1.75, 4.6], aim: [-1.5, 1.0, -8], fov: 48 }, ownLights: true, aper: 6, atmo: atmo({ bg: '#000', envI: .25 }) });
 } };
 
 const BC028 = { name: 'Phố dân cư Nhật Bản đêm', build(K, o = {}) {
-  const G = new THREE.Group(); G.add(night('#05070c', '#1a2030', '#060608', .2));
+  const G = new THREE.Group(); G.add(night('#05070c', '#1a2030', '#060608', .2, [.3, .4, 1]));
   G.add(floorPlane(K, 4.4, 70, M.wet(K, '#2c2c2e', T.noise(K, 'jpasph', '#2e2e30', 12, [3, 40]), .28)).translateZ(-22)); G.add(K.box(.12, .02, 70, K.mat('stone', '#d8d8c8'), -1.9, .01, -22)); G.add(K.box(.12, .02, 70, K.mat('stone', '#d8d8c8'), 1.9, .01, -22));
   // tường rào gạch block + nhà 2 tầng mái ngói
   const blk = M.std(K, 'stone', '#ffffff', { map: T.tiles(K, '#8a8a84', '#7a7a74', [6, 1], '#5a5a56') }); const tile = K.mat('stone', '#2a2e34');
@@ -620,18 +620,18 @@ const BC028 = { name: 'Phố dân cư Nhật Bản đêm', build(K, o = {}) {
   for (let i = 0; i < 5; i++) for (const dx of [-.7, -.25, .25, .7]) G.add(wire(K, [poleXs[i][0], 7.95, poleXs[i][1] + dx], [poleXs[i + 1][0], 7.95, poleXs[i + 1][1] + dx], .45, '#0c0c0c'));
   for (let i = 0; i < 6; i++) { const [px, pz] = poleXs[i]; const lm = new THREE.Group(); lm.position.set(px, 5.2, pz); lm.add(K.box(.8, .06, .08, K.mat('metal', '#4a4a4a'), -Math.sign(px) * .4, 0, 0)); lm.add(K.box(.5, .06, .16, M.glow('#e8f4ff', { tm: false }), -Math.sign(px) * .8, -.05, 0)); lm.add(spotL('#d8ecff', 9, 12, [-Math.sign(px) * .8, -.1, 0], [-Math.sign(px) * .8, -5, 0], 1.1, { shadow: i === 1 })); G.add(lm); G.add(lm.children[2].target); }
   // máy bán hàng tự động phát sáng
-  const vm = new THREE.Group(); vm.position.set(-1.65, 0, -5); vm.rotation.y = Math.PI / 2; vm.add(K.box(1.0, 1.8, .7, K.mat('plastic', '#d8dce0'), 0, .9, 0)); vm.add(plane(K, .86, .9, M.glow('#ffffff', { tm: false, map: S.tex(K, 'vend', 128, 128, (g, w, h) => { g.fillStyle = '#e8f0ff'; g.fillRect(0, 0, w, h); const c = ['#d03030', '#3060d0', '#30a050', '#e0a020', '#ffffff']; for (let j = 0; j < 3; j++) for (let i = 0; i < 6; i++) { g.fillStyle = c[(i + j) % 5]; g.fillRect(6 + i * 20, 10 + j * 40, 14, 28); } }) }), 0, 1.25, .36));
+  const vm = new THREE.Group(); vm.position.set(-1.6, 0, -5); vm.rotation.y = .75; vm.add(K.box(1.0, 1.8, .7, K.mat('plastic', '#d8dce0'), 0, .9, 0)); vm.add(plane(K, .86, .9, M.glow('#ffffff', { tm: false, map: S.tex(K, 'vend', 128, 128, (g, w, h) => { g.fillStyle = '#e8f0ff'; g.fillRect(0, 0, w, h); const c = ['#d03030', '#3060d0', '#30a050', '#e0a020', '#ffffff']; for (let j = 0; j < 3; j++) for (let i = 0; i < 6; i++) { g.fillStyle = c[(i + j) % 5]; g.fillRect(6 + i * 20, 10 + j * 40, 14, 28); } }) }), 0, 1.25, .36));
   vm.add(K.box(.5, .12, .05, K.mat('plastic', '#222'), 0, .35, .36)); vm.add(pointL('#e8f0ff', 3, 5, [0, 1.2, .9])); G.add(vm);
   // biển hiệu nhỏ sáng
   const sg = plane(K, .5, 1.4, M.glow('#ffffff', { tm: false, map: S.tex(K, 'jpvert', 64, 192, (g, w, h) => { g.fillStyle = '#f8f0d8'; g.fillRect(0, 0, w, h); g.fillStyle = '#b01010'; g.font = 'bold 48px "IPAGothic"'; g.textAlign = 'center'; for (const [k, ch] of ['た', 'ば', 'こ'].entries()) g.fillText(ch, w / 2, 52 + k * 58); }) }), 0, 0, 0); sg.position.set(2.3, 2.6, -14); sg.rotation.y = -Math.PI / 2; G.add(sg); G.add(pointL('#fff0d0', 1.5, 4, [2.0, 2.6, -14]));
   G.add(bushes(K, [[-2.2, 1.4, -10, .5, .8], [2.2, 1.4, -18, .6, .8], [-2.2, 1.4, -26, .4, .8]], '#2a3a24'));
-  hemi(G, '#2a3448', '#0a0a0c', .12);
+  hemi(G, '#3a4660', '#0a0a0c', .3);
   return finish(G, { view: { pos: [.7, 1.55, 6], aim: [-.4, 2.0, -16], fov: 46 }, ownLights: true, aper: 4, atmo: atmo({ fog: ['#0e1016', 10, 60], envI: .06 }) });
 } };
 
 const BC029 = { name: 'Cabin máy bay chở khách 1971', build(K, o = {}) {
   const G = new THREE.Group(), R = 1.95, L = 22; const beige = K.mat('plastic', '#d8ccb0', { rough: .6 });
-  const tube = new THREE.CylinderGeometry(R, R, L, 32, 1, true, Math.PI * .5 + .32, Math.PI * 2 - .64); tube.rotateX(Math.PI / 2); const shell = K.mesh(tube, new THREE.MeshStandardMaterial({ color: '#d8ccb0', roughness: .6, side: THREE.BackSide })); shell.position.set(0, 1.25, -L / 2 + 3); G.add(shell);
+  const tube = new THREE.CylinderGeometry(R, R, L, 32, 1, true, .32, Math.PI * 2 - .64); tube.rotateX(Math.PI / 2); const shell = K.mesh(tube, new THREE.MeshStandardMaterial({ color: '#d8ccb0', roughness: .6, side: THREE.BackSide })); shell.position.set(0, 1.25, -L / 2 + 3); G.add(shell);
   G.add(floorPlane(K, 3.4, L, M.std(K, 'cloth', '#ffffff', { map: T.noise(K, 'carpet', '#6a4a30', 18, [4, 20]) })).translateZ(-L / 2 + 3));
   G.add(floorPlane(K, .55, L, K.mat('cloth', '#8a3a24'), .005).translateZ(-L / 2 + 3));
   // ghế nệm cam theo hàng 3–3
@@ -649,9 +649,9 @@ const BC029 = { name: 'Cabin máy bay chở khách 1971', build(K, o = {}) {
 } };
 
 const BC030 = { name: 'Đường băng sân bay đêm mưa 1971', async build(K, o = {}) {
-  const G = new THREE.Group(); G.add(night('#04060a', '#151a24', '#050608', 0));
-  G.add(floorPlane(K, 400, 400, M.std(K, 'ground', '#1a1c18')).translateY(-.02));
-  G.add(floorPlane(K, 45, 600, M.wet(K, '#1e1e20', T.noise(K, 'rwy', '#242426', 10, [8, 90]), .12)).translateZ(-200));
+  const G = new THREE.Group(); G.add(night('#04060a', '#151a24', '#050608', 0, [.3, .3, 1]));
+  G.add(floorPlane(K, 400, 400, M.std(K, 'ground', '#2e3228')).translateY(-.02));
+  G.add(floorPlane(K, 45, 600, M.std(K, 'stone', '#ffffff', { map: T.noise(K, 'rwy', '#4a4a4e', 10, [8, 90]), rough: .3 })).translateZ(-200));
   const marks = []; for (let i = 0; i < 26; i++) marks.push({ p: [0, .005, 20 - i * 18], r: [-Math.PI / 2, 0, 0] }); G.add(inst(K, new THREE.PlaneGeometry(.9, 9), K.mat('plastic', '#d8d4c0'), marks, { cast: false }));
   // đèn biên đường băng (vàng/trắng) + đèn tiếp cận
   const edge = []; for (let i = 0; i < 60; i++) for (const sx of [-1, 1]) edge.push({ p: [sx * 23, .25, 30 - i * 10] });
@@ -661,13 +661,13 @@ const BC030 = { name: 'Đường băng sân bay đêm mưa 1971', async build(K,
   for (let i = 0; i < 4; i++) G.add(pointL('#ffc060', 6, 14, [i % 2 ? 23 : -23, 1, 10 - i * 20]));
   // xe bồn nhiên liệu xa + máy bay (PT007 nếu có)
   const tr = new THREE.Group(); tr.position.set(-34, 0, -60); tr.rotation.y = .6; tr.add(K.box(2.3, 2.2, 2.2, K.mat('metal', '#d8c030'), 0, 1.5, 3)); tr.add(K.cyl(1.1, 1.1, 6, K.mat('metal', '#c8c8c0', { rough: .3 }), 0, 1.6, -1.2, 16).rotateX(Math.PI / 2)); for (const z of [3, 0, -3]) for (const sx of [-1, 1]) tr.add(K.cyl(.45, .45, .3, K.mat('dark', '#111'), sx * 1.1, .45, z, 12).rotateZ(Math.PI / 2));
-  tr.add(spotL('#ffe0b0', 10, 30, [0, 1.6, 4.2], [0, 0, 18], .5, {})); tr.add(K.box(.3, .2, .05, M.glow('#ffffff', { tm: false }), .7, 1.4, 4.11)); tr.add(K.box(.3, .2, .05, M.glow('#ffffff', { tm: false }), -.7, 1.4, 4.11)); tr.add(K.box(.2, .15, .2, M.glow('#ff8020', { tm: false }), 0, 2.7, 3)); G.add(tr);
+  addLight(tr, spotL('#ffe0b0', 10, 30, [0, 1.6, 4.2], [0, 0, 18], .5, {})); tr.add(K.box(.3, .2, .05, M.glow('#ffffff', { tm: false }), .7, 1.4, 4.11)); tr.add(K.box(.3, .2, .05, M.glow('#ffffff', { tm: false }), -.7, 1.4, 4.11)); tr.add(K.box(.2, .15, .2, M.glow('#ff8020', { tm: false }), 0, 2.7, 3)); G.add(tr);
   if (o.plane !== false) { try { const pl = await K.get('PT007'); pl.object.position.set(14, 0, -95); pl.object.rotation.y = -.5; G.add(pl.object); } catch (e) { } }
   // tháp điều khiển xa
   const tw = new THREE.Group(); tw.position.set(80, 0, -160); tw.add(K.box(4, 24, 4, K.mat('stone', '#6a6a68'), 0, 12, 0)); tw.add(K.cyl(5, 4, 4, new THREE.MeshStandardMaterial({ color: '#203040', emissive: '#4a7a6a', emissiveIntensity: .6 }), 0, 26, 0, 8)); G.add(tw);
-  G.add(rainfall(K, { n: 2600, area: [26, 10, 30], c: [0, -.5, -8], speed: 11, op: .2, len: .35, slant: .3 }));
-  G.add(fogLayers(K, { n: 10, area: [120, 160], y: [1, 8], size: [40, 6], color: '#2a3038', op: .25, c: [0, -80] })); hemi(G, '#2a3242', '#060606', .12);
-  return finish(G, { view: { pos: [6, 1.7, 26], aim: [-4, 2.2, -60], fov: 42 }, ownLights: true, times: [0, 1.2], aper: 3, atmo: atmo({ fog: ['#0c0e12', 20, 230], envI: .06 }) });
+  G.add(rainfall(K, { n: 2000, area: [26, 10, 30], c: [0, -.5, -8], speed: 11, op: .13, len: .35, slant: .3 }));
+  G.add(fogLayers(K, { n: 10, area: [120, 160], y: [1, 8], size: [40, 6], color: '#2a3038', op: .25, c: [0, -80] })); hemi(G, '#4a5670', '#101010', .55); G.add(pointL('#ffd8a0', 30, 50, [14, 7, 12], {})); addLight(G, spotL('#ffe6c0', 40, 120, [40, 18, -60], [14, 0, -95], .45, { shadow: false })); addLight(G, spotL('#c8d8ff', 25, 90, [-20, 14, 10], [-4, 0, -30], .7, {}));
+  return finish(G, { view: { pos: [6, 1.7, 26], aim: [-4, 2.2, -60], fov: 42 }, ownLights: true, times: [0, 1.2], aper: 3, atmo: atmo({ fog: ['#1a2028', 20, 230], envI: .06 }) });
 } };
 
 export const ASSETS = { BC001, BC002, BC003, BC004, BC005, BC006, BC007, BC008, BC009, BC010, BC011, BC012, BC013, BC014, BC015, BC016, BC017, BC018, BC019, BC020,

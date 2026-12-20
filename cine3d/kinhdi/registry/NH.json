@@ -68,7 +68,7 @@
   ],
   "shared": true,
   "status": "built",
-  "self_check": "đo: -20.0 LUFS, TP -2.8 dBTP, 60.63 s, im lặng 0%, chênh mức đầu/cuối 2.04 dB (50 ms); chưa xem ảnh phổ",
+  "self_check": "đo: -19.9 LUFS, TP -4.2 dBTP, 60.63 s, im lặng 0%, chênh mức đầu/cuối 0.56 dB (50 ms); chưa xem ảnh phổ",
   "issues": []
  },
  {
@@ -132,7 +132,111 @@
   ],
   "shared": true,
   "status": "built",
-  "self_check": "đo: -20.0 LUFS, TP -7.5 dBTP, 80.0 s, im lặng 0%, chênh mức đầu/cuối 0.18 dB (50 ms); chưa xem ảnh phổ",
+  "self_check": "đo: -20.0 LUFS, TP -8.0 dBTP, 80.0 s, im lặng 0%, chênh mức đầu/cuối 0.14 dB (50 ms); chưa xem ảnh phổ",
+  "issues": []
+ },
+ {
+  "id": "NH006",
+  "name": "Biển cả u tịch",
+  "desc": "Ambient biển 96 s vòng lặp (Rê Dorian): cello hát những câu dài chậm, drone trầm Rê, sóng biển tổng hợp nhẹ ở lớp xa (nhịp ~9 s), chuông phao xa ngân vang, pad nhẹ — cho các vụ trên biển/hải đăng.",
+  "path": "cine3d/kinhdi/audio/out/NH006.ogg",
+  "preview": "cine3d/kinhdi/previews/NH006.png",
+  "source": "procedural numpy (kinhdi/audio/music.py#NH006, dsp.py)",
+  "license": "MIT (mã dự án), âm thanh thuộc dự án",
+  "origin": "new",
+  "reuse_of": null,
+  "videos": [
+   "KA02",
+   "KA08",
+   "KA09",
+   "KA21"
+  ],
+  "shared": true,
+  "status": "built",
+  "self_check": "đo: -20.0 LUFS, TP -7.5 dBTP, 96.0 s, im lặng 0%, chênh mức đầu/cuối 0.42 dB (50 ms); chưa xem ảnh phổ",
+  "issues": []
+ },
+ {
+  "id": "NH007",
+  "name": "Hộp nhạc méo",
+  "desc": "Nhạc hộp kiểu cũ 64 s vòng lặp (3/4, La thứ, ~90 bpm): giai điệu tự sáng tác chơi trên răng lược kim loại (tổng hợp cộng tính, mỗi răng lệch ±20 cent), bè đệm hợp âm rải, cao độ trôi rất nhẹ như lò xo yếu dần; ở cuối chậm lại rồi tiếng lên dây cót lách cách nối về đầu.",
+  "path": "cine3d/kinhdi/audio/out/NH007.ogg",
+  "preview": "cine3d/kinhdi/previews/NH007.png",
+  "source": "procedural numpy (kinhdi/audio/music.py#NH007, dsp.py)",
+  "license": "MIT (mã dự án), âm thanh thuộc dự án",
+  "origin": "new",
+  "reuse_of": null,
+  "videos": [
+   "KA04",
+   "KA22",
+   "KA23"
+  ],
+  "shared": true,
+  "status": "needs_fix",
+  "self_check": "đo: -19.9 LUFS, TP -5.7 dBTP, 64.0 s, im lặng 2%, chênh mức đầu/cuối 23.92 dB (50 ms); chưa xem ảnh phổ",
+  "issues": [
+   "chỉ số đo chưa đạt"
+  ]
+ },
+ {
+  "id": "NH008",
+  "name": "Synth thập niên 1980",
+  "desc": "Synth thập niên 80 77 s vòng lặp (100 bpm, La thứ, Am – F – Dm – E): arpeggio móc kép qua lọc cộng hưởng mở/đóng chậm, bass vuông móc đơn, pad saw lệch tông, trống tối giản (kick, snare nửa nhịp có reverb cổng, hi-hat khẽ) — tông điều tra lạnh, nhịp đều.",
+  "path": "cine3d/kinhdi/audio/out/NH008.ogg",
+  "preview": "cine3d/kinhdi/previews/NH008.png",
+  "source": "procedural numpy (kinhdi/audio/music.py#NH008, dsp.py)",
+  "license": "MIT (mã dự án), âm thanh thuộc dự án",
+  "origin": "new",
+  "reuse_of": null,
+  "videos": [
+   "KA05",
+   "KA10",
+   "KA14"
+  ],
+  "shared": true,
+  "status": "built",
+  "self_check": "đo: -20.0 LUFS, TP -5.3 dBTP, 76.8 s, im lặng 0%, chênh mức đầu/cuối 0.17 dB (50 ms); chưa xem ảnh phổ",
+  "issues": []
+ },
+ {
+  "id": "NH009",
+  "name": "Vĩ cầm Victorian",
+  "desc": "Nhạc thời Victoria 80 s vòng lặp (3/4, 72 bpm, Son thứ, Gm – Cm – D7 – Gm – E♭ – Cm – D – D7): đàn harmonium hơi thở ống bễ phồng/xẹp theo ô nhịp, violin chơi giai điệu tự sáng tác buồn, bass cello pizzicato nhẹ; xử lý thu âm cũ nhẹ (dải hẹp, rè, lạo xạo thưa).",
+  "path": "cine3d/kinhdi/audio/out/NH009.ogg",
+  "preview": "cine3d/kinhdi/previews/NH009.png",
+  "source": "procedural numpy (kinhdi/audio/music.py#NH009, dsp.py)",
+  "license": "MIT (mã dự án), âm thanh thuộc dự án",
+  "origin": "new",
+  "reuse_of": null,
+  "videos": [
+   "KA15",
+   "KA17",
+   "KA24",
+   "KA29",
+   "KA30"
+  ],
+  "shared": true,
+  "status": "built",
+  "self_check": "đo: -20.0 LUFS, TP -7.8 dBTP, 80.0 s, im lặng 0%, chênh mức đầu/cuối 0.04 dB (50 ms); chưa xem ảnh phổ",
+  "issues": []
+ },
+ {
+  "id": "NH010",
+  "name": "Ambient Bắc Âu",
+  "desc": "Ambient Bắc Âu 96 s vòng lặp (Mi Aeolian): pad sine/tam giác tối giản đổi hợp âm rất chậm (Em – Cmaj7 – Am(add9) – Bm7, 24 s mỗi hợp âm), giọng hát vocalise xa không lời (nguyên âm “a/o” tổng hợp formant, vibrato) chìm trong reverb rất lớn, gió lạnh nhẹ — cho núi tuyết, rừng phương Bắc.",
+  "path": "cine3d/kinhdi/audio/out/NH010.ogg",
+  "preview": "cine3d/kinhdi/previews/NH010.png",
+  "source": "procedural numpy (kinhdi/audio/music.py#NH010, dsp.py)",
+  "license": "MIT (mã dự án), âm thanh thuộc dự án",
+  "origin": "new",
+  "reuse_of": null,
+  "videos": [
+   "KA03",
+   "KA20"
+  ],
+  "shared": true,
+  "status": "built",
+  "self_check": "đo: -20.0 LUFS, TP -6.0 dBTP, 96.0 s, im lặng 0%, chênh mức đầu/cuối 0.1 dB (50 ms); chưa xem ảnh phổ",
   "issues": []
  }
 ]

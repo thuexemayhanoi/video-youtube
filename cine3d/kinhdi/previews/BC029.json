@@ -1,0 +1,18 @@
+{
+ "id": "BC029",
+ "name": "Cabin máy bay chở khách 1971",
+ "buildMs": 135,
+ "tris": 228,
+ "meshes": 15,
+ "size": [
+  3.9,
+  11.2,
+  30
+ ],
+ "times": [
+  0
+ ],
+ "ok": true,
+ "renderMs": 2506,
+ "errors": []
+}

@@ -1,9 +1,9 @@
 {
  "id": "FX012",
  "name": "Đèn xoay cảnh sát quét lên tường và cây (màu theo quốc gia)",
- "buildMs": 103,
- "tris": 1228,
- "meshes": 38,
+ "buildMs": 82,
+ "tris": 2084,
+ "meshes": 44,
  "size": [
   30,
   8,
@@ -16,6 +16,6 @@
   1.05
  ],
  "ok": true,
- "renderMs": 3362,
+ "renderMs": 2749,
  "errors": []
 }

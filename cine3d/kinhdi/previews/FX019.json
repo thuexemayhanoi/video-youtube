@@ -1,0 +1,21 @@
+{
+ "id": "FX019",
+ "name": "Chớp sáng xa ở chân trời, rọi sáng mây",
+ "buildMs": 84,
+ "tris": 162,
+ "meshes": 2,
+ "size": [
+  242.05,
+  72.55,
+  179.9
+ ],
+ "times": [
+  0.3,
+  0.85,
+  1,
+  2.8
+ ],
+ "ok": true,
+ "renderMs": 1698,
+ "errors": []
+}

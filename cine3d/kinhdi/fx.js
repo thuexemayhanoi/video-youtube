@@ -296,18 +296,18 @@ export const ASSETS = {
     const G = new THREE.Group(); hemi(G, '#1a2030', '#050505', .2);
     const wallT = plankTex('brick', '#2a1e1a', 'rgba(10,6,4,.8)', 24); wallT.repeat.set(3, 2);
     const wall = new THREE.Mesh(new THREE.PlaneGeometry(14, 8), new THREE.MeshStandardMaterial({ map: wallT, roughness: .9 })); wall.position.set(0, 4, -2.5); wall.receiveShadow = true; G.add(wall);
-    const road = new THREE.Mesh(new THREE.PlaneGeometry(14, 10), new THREE.MeshPhysicalMaterial({ color: '#0d0e10', roughness: .08, metalness: .3, clearcoat: 1 })); road.rotation.x = -Math.PI / 2; road.position.z = 2.5; G.add(road);
+    const road = new THREE.Mesh(new THREE.PlaneGeometry(14, 10), new THREE.MeshPhysicalMaterial({ color: '#060607', roughness: .08, metalness: .3, clearcoat: 1 })); road.rotation.x = -Math.PI / 2; road.position.z = 2.5; G.add(road);
     const word = o.text || 'HOTEL', color = o.color || '#ff3a5a';
     const tex = textTex(word, { w: 1024, h: 256, font: 'bold 170px "DejaVu Sans"', color: '#ffffff' });
     const sign = new THREE.Mesh(new THREE.PlaneGeometry(4, 1), new THREE.MeshBasicMaterial({ map: tex, color, transparent: true, blending: THREE.AdditiveBlending, depthWrite: false })); sign.position.set(0, 3.2, -2.45); G.add(sign);
     const halo = new THREE.Mesh(new THREE.PlaneGeometry(6, 2.2), new THREE.MeshBasicMaterial({ map: dotTex(), color, transparent: true, opacity: .4, blending: THREE.AdditiveBlending, depthWrite: false })); halo.position.set(0, 3.2, -2.44); G.add(halo);
-    G.add(bx(4.4, 1.3, .08, M('metal', '#151515'), 0, 3.2, -2.52));
+    G.add(bx(4.4, 1.3, .08, M('plastic', '#121212', { rough: .9 }), 0, 3.2, -2.52));
     // phản chiếu: bản lật ngược kéo dài, mờ dần (thủ thuật rẻ thay cho Reflector)
     const refl = new THREE.Mesh(new THREE.PlaneGeometry(4, 6), new THREE.ShaderMaterial({ transparent: true, depthWrite: false, blending: THREE.AdditiveBlending, uniforms: { map: { value: tex }, col: { value: new THREE.Color(color) }, k: { value: 1 }, time: { value: 0 } },
       vertexShader: 'varying vec2 vUv; void main(){ vUv = uv; gl_Position = projectionMatrix * modelViewMatrix * vec4(position,1.); }',
-      fragmentShader: 'varying vec2 vUv; uniform sampler2D map; uniform vec3 col; uniform float k, time; void main(){ vec2 uv = vec2(vUv.x + sin(vUv.y * 40. + time * 2.) * .004, fract(vUv.y * 1.)); float a = 0.; for (int i = 0; i < 6; i++){ a += texture2D(map, vec2(uv.x, clamp(1. - vUv.y * .9 - float(i) * .03, 0., 1.))).a; } a /= 6.; a *= smoothstep(1., .1, vUv.y) * .55 * k; gl_FragColor = vec4(col * a, 1.); }' }));
+      fragmentShader: 'varying vec2 vUv; uniform sampler2D map; uniform vec3 col; uniform float k, time; void main(){ float d = 1. - vUv.y; float x = vUv.x + sin(d * 60. + time * 3.) * .006 * d; float a = 0.; for (int i = 0; i < 7; i++){ float v = d * 1.5 - .12 + float(i - 3) * .025 * (.4 + d); a += texture2D(map, vec2(x + float(i - 3) * .003, clamp(v, 0., 1.))).a * step(0., v) * step(v, 1.); } a /= 7.; a *= smoothstep(.75, .1, d) * .7 * k; gl_FragColor = vec4(col * a, 1.); }' }));
     refl.rotation.x = -Math.PI / 2; refl.position.set(0, .01, .55); G.add(refl);
-    const pl = ptLight(G, color, 10, [0, 3, -1.5], 10, false);
+    const pl = ptLight(G, color, 10, [0, 2.4, -1.2], 10, false);
     const pattern = [1, 1, 0, 1, 0, 0, 1, 1, 1, 0, 1, 1, 1, 1, 0, 1];
     for (let i = 0; i < 6; i++) G.add(at(new THREE.Mesh(new THREE.CircleGeometry(.3 + i * .1, 16), new THREE.MeshPhysicalMaterial({ color: '#070809', roughness: .02, metalness: .2, clearcoat: 1 })), -3 + i * 1.3, .012, 1 + (i % 3) * .8));
     G.children.slice(-6).forEach(m => m.rotation.x = -Math.PI / 2);
@@ -320,9 +320,11 @@ export const ASSETS = {
     trees(G, 8, 2, { rx: [-9, 9], rz: [-3.6, -2.6], col: '#1c2a20' });
     const cols = o.colors || ['#ff1a1a', '#1a4aff'];                              // Mỹ: đỏ/xanh; Nhật: ['#ff1a1a','#ff1a1a']
     const bar = new THREE.Group(); bar.position.set(0, 1.5, 2.5); G.add(bar); bar.add(bx(1.2, .12, .3, M('plastic', '#111'), 0, -.1, 0));
-    const spots = cols.map((c, i) => { const s = new THREE.SpotLight(c, 120, 25, .35, .5, 1.4); s.castShadow = true; s.shadow.mapSize.set(512, 512); s.position.set(i ? .35 : -.35, 0, 0); bar.add(s); bar.add(s.target);
+    const spots = cols.map((c, i) => { const s = new THREE.SpotLight(c, 220, 25, .35, .5, 1.4); s.castShadow = true; s.shadow.mapSize.set(512, 512); s.position.set(i ? .35 : -.35, 0, 0); bar.add(s); bar.add(s.target);
       const bulb = new THREE.Mesh(new THREE.SphereGeometry(.13, 12, 8), lampM(c, 4)); bulb.position.copy(s.position); bar.add(bulb); return { s, bulb, ph: i * Math.PI }; });
-    const car = rbox(4.4, 1.0, 1.9, .2, M('plastic', '#0c0c0c', { rough: .3 }), 0, .7, 2.7); G.add(car);
+    const car = new THREE.Group(); car.add(rbox(4.4, .7, 1.8, .2, M('plastic', '#0c0c0c', { rough: .3 }), 0, .55, 0)); car.add(rbox(2.2, .55, 1.6, .2, M('plastic', '#0c0c0c', { rough: .3 }), -.2, 1.15, 0)); car.add(rbox(2.0, .4, 1.62, .1, glassM(), -.2, 1.15, 0));
+    for (const [x, z] of [[-1.4, .9], [1.4, .9], [-1.4, -.9], [1.4, -.9]]) car.add(cy(.34, .34, .22, M('plastic', '#090909', { rough: .9 }), x, .34, z, 16, 'z'));
+    car.position.set(0, 0, 2.5); G.add(car); bar.position.set(-.2, 1.5, 2.5);
     return { object: G, ownLights: true, env: 'none', view: { pos: [3.5, 1.8, 8], aim: [0, 1.6, -2], fov: 46 }, times: [0, .35, .7, 1.05],
       update(t) { for (const q of spots) { const a = t * 6 + q.ph; q.s.target.position.set(Math.sin(a) * 8, -.6, -Math.cos(a) * 8 - 2); const face = Math.max(0, -Math.cos(a)); q.bulb.material.emissiveIntensity = 1 + 5 * Math.pow(Math.max(0, Math.cos(a - 3.14)), 4); } } }; } },
 
@@ -352,13 +354,13 @@ export const ASSETS = {
     const glass = new THREE.Mesh(new THREE.SphereGeometry(.09, 16, 12), new THREE.MeshPhysicalMaterial({ color: '#fff4e0', roughness: .05, transmission: .9, transparent: true, opacity: .35 })); glass.scale.y = 1.4; glass.position.y = .26; lamp.add(glass);
     lamp.add(cy(.05, .05, .05, M('metal', '#3a3020'), 0, .4, 0, 12)); for (const s of [-1, 1]) lamp.add(tube([s * .1, .1, 0], [s * .1, .44, 0], .006, M('metal', '#3a3020'), 4));
     const flame = new THREE.Mesh(new THREE.SphereGeometry(.022, 10, 8), lampM('#ffb050', 5)); flame.scale.y = 2.4; flame.position.y = .26; lamp.add(flame); G.add(lamp);
-    const L = ptLight(G, '#ffa850', 9, [.4, 1.12, -.5], 9, true); L.shadow.mapSize.set(1024, 1024);
+    const L = ptLight(G, '#ffa850', 9, [.4, 1.1, -.5], 9, true); L.shadow.mapSize.set(1024, 1024);
     // vật đổ bóng: chai, sách, ly
     G.add(cy(.05, .06, .32, new THREE.MeshPhysicalMaterial({ color: '#2a4a30', roughness: .1, transmission: .3 }), .0, 1.0, -.55, 12)); G.add(cy(.015, .02, .1, M('wood', '#3a2a1c'), .0, 1.2, -.55, 8));
     G.add(bx(.3, .08, .22, M('cloth', '#5a2a1c'), -.4, .88, -.45)); G.add(bx(.28, .06, .2, M('cloth', '#2a3a4a'), -.42, .95, -.47)); G.add(cy(.04, .03, .1, M('metal', '#8a8a8a', { rough: .3 }), .75, .89, -.4, 12));
     setShadow(G);
-    return { object: G, ownLights: true, env: 'none', view: { pos: [.2, 1.3, 2.2], aim: [0, 1.05, -1], fov: 44 }, times: [0, .33, .71, 1.12],
-      update(t) { const f = .8 + .14 * Math.sin(t * 13) * Math.sin(t * 5.1) + .06 * Math.sin(t * 29); L.intensity = 9 * f; L.position.set(.4 + Math.sin(t * 7) * .035, 1.12 + Math.sin(t * 11) * .01, -.5 + Math.cos(t * 6) * .03); flame.scale.set(1 + .1 * Math.sin(t * 20), 2.2 + .5 * f, 1); flame.position.x = Math.sin(t * 9) * .006; } }; } },
+    return { object: G, ownLights: true, env: 'none', view: { pos: [.2, 1.3, 2.2], aim: [0, 1.05, -1], fov: 44 }, times: [1.57, 2.0, 2.77, .3],
+      update(t) { const f = .78 + .3 * Math.sin(t * 13) * Math.sin(t * 5.1) + .1 * Math.sin(t * 29); L.intensity = 11 * f; L.position.set(.4 + Math.sin(t * 7) * .08, 1.1 + Math.sin(t * 11) * .02, -.5 + Math.cos(t * 6) * .06); flame.scale.set(1 + .1 * Math.sin(t * 20), 2.2 + .5 * f, 1); flame.position.x = Math.sin(t * 9) * .006; } }; } },
 
   // ------------------------------------------------------------- FX015 hơi thở lạnh
   FX015: { name: 'Hơi thở lạnh phả ra trong trời giá', build(K, o = {}) {
@@ -368,13 +370,13 @@ export const ASSETS = {
     const fig = new THREE.Group(); fig.position.set(0, 0, 0);
     const coat = M('cloth', '#2a2e36'), skin = M('skin', '#a88a74');
     fig.add(cy(.3, .38, 1.0, coat, 0, 1.0, 0, 16)); const sh = new THREE.Mesh(new THREE.SphereGeometry(.34, 18, 12), coat); sh.scale.set(1.2, .5, .75); sh.position.y = 1.5; fig.add(sh);
-    const head = new THREE.Mesh(new THREE.SphereGeometry(.12, 18, 14), skin); head.scale.set(.9, 1.1, 1); head.position.set(0, 1.72, 0); fig.add(head);
+    const head = new THREE.Mesh(new THREE.SphereGeometry(.12, 18, 14), skin); head.scale.set(.9, 1.1, 1); head.position.set(0, 1.72, 0); fig.add(head); fig.add(at(new THREE.Mesh(new THREE.SphereGeometry(.025, 8, 6), skin), 0, 1.7, .115));
     const hat = new THREE.Mesh(new THREE.SphereGeometry(.125, 16, 10, 0, Math.PI * 2, 0, Math.PI / 1.8), M('cloth', '#5a2a24')); hat.position.set(0, 1.75, 0); fig.add(hat);
     const scarf = new THREE.Mesh(new THREE.TorusGeometry(.1, .05, 8, 16), M('cloth', '#6a6a5a')); scarf.rotation.x = Math.PI / 2; scarf.position.y = 1.58; fig.add(scarf);
     fig.rotation.y = Math.PI / 2 - .25; setShadow(fig); G.add(fig);
     const breath = plume({ origin: [.12, 1.67, .03], n: 24, rise: .08, spread: .08, grow: 4, size: .09, wind: [.55, .02, -.1], color: '#eef2f6', life: 1.6, opacity: .7, seed: 3 });
     G.add(breath.group); trees(G, 10, 8, { rz: [-12, -5], snow: true });
-    return { object: G, ownLights: true, env: 'night', view: { pos: [.9, 1.65, 1.6], aim: [.25, 1.62, 0], fov: 38 }, times: [0, .5, 1.1, 1.9],
+    return { object: G, ownLights: true, env: 'night', view: { pos: [.35, 1.72, 1.35], aim: [.35, 1.64, 0], fov: 36 }, times: [.15, .5, 1.0, 1.6],
       update(t, c) { const cyc = t % 3.2; breath.group.visible = true; const inBreath = cyc < 1.6; breath.update(cyc); breath.group.children.forEach(s => { if (!inBreath) s.material.opacity *= Math.max(0, 1 - (cyc - 1.6) / 1.2); });
         if (c && c.scene) { c.scene.fog = new THREE.Fog('#2c3442', 4, 20); c.scene.background = new THREE.Color('#2c3442'); } } }; } },
 
@@ -388,9 +390,9 @@ export const ASSETS = {
     const wall = new THREE.Mesh(new THREE.PlaneGeometry(6, 3), new THREE.MeshStandardMaterial({ map: bt, roughness: .95 })); wall.position.set(0, 1.5, 0); G.add(wall);
     G.add(flat(new THREE.Mesh(new THREE.PlaneGeometry(10, 6), M('ground', '#2a2622'))));
     const text = o.text || 'AI ĐÃ ĐƯA BELLA VÀO CÂY DU?';
-    const tc = document.createElement('canvas'); tc.width = 2048; tc.height = 256; { const g = tc.getContext('2d'); g.font = 'bold 120px "DejaVu Sans"'; g.textBaseline = 'middle'; g.fillStyle = '#fff'; g.fillText(text, 40, 128);
+    const tc = document.createElement('canvas'); tc.width = 2048; tc.height = 256; { const g = tc.getContext('2d'); g.font = 'bold 100px "DejaVu Sans"'; g.textBaseline = 'middle'; g.fillStyle = '#fff'; g.fillText(text, 40, 128);
       const id = g.getImageData(0, 0, 2048, 256), r = rng(3); for (let i = 0; i < id.data.length; i += 4) if (r() < .35) id.data[i + 3] *= .35; g.putImageData(id, 0, 0); }
-    const tt = new THREE.CanvasTexture(tc); const textW = (() => { const g = tc.getContext('2d'); g.font = 'bold 120px "DejaVu Sans"'; return (g.measureText(text).width + 40) / 2048; })();
+    const tt = new THREE.CanvasTexture(tc); const textW = (() => { const g = tc.getContext('2d'); g.font = 'bold 100px "DejaVu Sans"'; return (g.measureText(text).width + 40) / 2048; })();
     const chalk = new THREE.Mesh(new THREE.PlaneGeometry(5.4, .68), new THREE.ShaderMaterial({ transparent: true, depthWrite: false, uniforms: { map: { value: tt }, prog: { value: 0 } },
       vertexShader: 'varying vec2 vUv; void main(){ vUv = uv; gl_Position = projectionMatrix * modelViewMatrix * vec4(position,1.); }',
       fragmentShader: 'varying vec2 vUv; uniform sampler2D map; uniform float prog; float h(vec2 p){ return fract(sin(dot(p, vec2(12.9898,78.233)))*43758.5453); } void main(){ float a = texture2D(map, vUv).a; float edge = prog + (h(vec2(floor(vUv.y * 40.), 1.)) - .5) * .01; a *= step(vUv.x, edge); a *= .75 + .25 * h(floor(vUv * vec2(900., 120.))); gl_FragColor = vec4(vec3(.93,.93,.9), a * .92); }' }));
@@ -415,7 +417,7 @@ export const ASSETS = {
     const labelL = textTex('SỰ THẬT', { w: 512, h: 128, font: 'bold 64px "DejaVu Sans"', color: '#eaf6ee', bg: 'rgba(20,90,60,.85)' }), labelR = textTex('TRUYỀN THUYẾT', { w: 512, h: 128, font: 'bold 56px "DejaVu Sans"', color: '#2a1a08', bg: 'rgba(230,190,110,.9)' });
     const ov = overlay(`uniform float split, lab; uniform sampler2D tl, tr;
       void main(){ vec4 o = vec4(0.); float right = step(split, vUv.x);
-        o = vec4(vec3(.62,.44,.24), right * .62);                                                      // phủ màu sepia nửa phải
+        o = vec4(vec3(.66,.47,.25), right * .42);                                                      // phủ màu sepia nửa phải
         float line = smoothstep(.003, .0, abs(vUv.x - split)); o = mix(o, vec4(1.,1.,1.,1.), line * .9);
         vec2 a = (vUv - vec2(.06, .82)) / vec2(.24, .08); if (a.x > 0. && a.x < 1. && a.y > 0. && a.y < 1.) { vec4 t = texture2D(tl, a); o = mix(o, vec4(t.rgb, 1.), t.a * lab); }
         vec2 b = (vUv - vec2(split + .05, .82)) / vec2(.28, .08); if (b.x > 0. && b.x < 1. && b.y > 0. && b.y < 1.) { vec4 t = texture2D(tr, b); o = mix(o, vec4(t.rgb, 1.), t.a * lab); }
@@ -427,7 +429,7 @@ export const ASSETS = {
   // ------------------------------------------------------------- FX018 hologram ADN
   FX018: { name: 'Hologram chuỗi xoắn kép ADN phát sáng xoay chậm', build(K, o = {}) {
     const G = new THREE.Group(); hemi(G, '#102030', '#020306', .25);
-    const floor = new THREE.Mesh(new THREE.PlaneGeometry(12, 12), new THREE.MeshPhysicalMaterial({ color: '#05080c', roughness: .15, metalness: .5 })); floor.rotation.x = -Math.PI / 2; G.add(floor);
+    const floor = new THREE.Mesh(new THREE.PlaneGeometry(60, 60), new THREE.MeshPhysicalMaterial({ color: '#020305', roughness: .15, metalness: .5 })); floor.rotation.x = -Math.PI / 2; G.add(floor);
     const helix = new THREE.Group(); helix.position.y = 1.6; G.add(helix);
     const N = 44, H = 2.8, R = .42, sg = new THREE.SphereGeometry(.045, 10, 8);
     const mA = new THREE.MeshBasicMaterial({ color: '#5fd0ff', transparent: true, opacity: .9, blending: THREE.AdditiveBlending, depthWrite: false }), mB = new THREE.MeshBasicMaterial({ color: '#9f7bff', transparent: true, opacity: .9, blending: THREE.AdditiveBlending, depthWrite: false });
@@ -452,7 +454,7 @@ export const ASSETS = {
   FX019: { name: 'Chớp sáng xa ở chân trời, rọi sáng mây', build(K, o = {}) {
     const G = new THREE.Group(); const hm = hemi(G, '#1a2234', '#06070a', .25);
     const hills = new THREE.Mesh(new THREE.PlaneGeometry(200, 60, 80, 1), M('ground', '#07090c')); const hp = hills.geometry.attributes.position; for (let i = 0; i < hp.count; i++) if (hp.getY(i) > 0) hp.setY(i, 2 + noise1(hp.getX(i) * .08, 3) * 4 + noise1(hp.getX(i) * .3, 4)); hills.position.set(0, -2, -60); G.add(hills);
-    const ground = new THREE.Mesh(new THREE.PlaneGeometry(200, 120), M('ground', '#0a0c10')); ground.rotation.x = -Math.PI / 2; G.add(ground);
+    const ground = new THREE.Mesh(new THREE.PlaneGeometry(200, 120), M('ground', '#040506')); ground.rotation.x = -Math.PI / 2; G.add(ground);
     const clouds = new THREE.Group(), r = rng(4), CM = []; for (let i = 0; i < 40; i++) { const m = new THREE.SpriteMaterial({ map: puffTex(), color: '#2a3040', transparent: true, opacity: .9, depthWrite: false }); const s = new THREE.Sprite(m); const sc = 18 + r() * 25; s.scale.set(sc * 1.8, sc * .6, 1); s.position.set(-90 + r() * 180, 16 + r() * 14, -80 - r() * 40); clouds.add(s); CM.push({ m, d: Math.abs(s.position.x - 20) }); } G.add(clouds);
     // tia chớp: đường gấp khúc ngẫu nhiên (tạo lại cho mỗi cú chớp)
     const bolt = new THREE.Group(); G.add(bolt); const bm = new THREE.LineBasicMaterial({ color: '#e8f0ff', transparent: true, opacity: 1 });
@@ -463,7 +465,7 @@ export const ASSETS = {
     const strikes = [[.8, 1], [2.75, 2], [5.2, 3]];
     return { object: G, ownLights: true, env: 'night', view: { pos: [0, 2, 10], aim: [5, 10, -60], fov: 50 }, times: [.3, .85, 1.0, 2.8],
       update(t, c) { let f = 0, seed = 0; for (const [s, sd] of strikes) { const u = t - s; if (u >= 0 && u < .6) { const v = u < .05 ? 1 : u < .12 ? .3 : u < .17 ? .9 : Math.exp(-(u - .17) * 10) * .6; if (v > f) { f = v; seed = sd; } } }
-        bolt.visible = f > .5; if (seed) mkBolt(seed); bm.opacity = f; flashL.intensity = f * 9000; hm.intensity = .25 + f * .6;
+        bolt.visible = f > .5; if (seed) mkBolt(seed); bm.opacity = f; flashL.intensity = f * 3500; hm.intensity = .25 + f * .6;
         for (const q of CM) q.m.color.set('#2a3040').lerp(new THREE.Color('#b8c4e8'), f * Math.max(0, 1 - q.d / 120));
         if (c && c.scene) { const sky = new THREE.Color('#0c1018').lerp(new THREE.Color('#3a4868'), f * .7); c.scene.background = sky; c.scene.fog = new THREE.Fog(sky, 60, 220); } } }; } },
 
@@ -474,16 +476,18 @@ export const ASSETS = {
     const ov = overlay(`uniform float burn;
       void main(){ float fr = floor(time * 18.); vec2 uv = vUv;
         float fl = .25 * hash(vec2(fr, 3.)) + .1 * sin(time * 50.);                                      // độ sáng giật
-        float g = hash(uv * vec2(640., 360.) + fr) - .5;
+        float g = hash(floor(uv * vec2(640., 360.)) + vec2(fr * 3.7, fr)) - .5;
         float sc = 0.; for (int i = 0; i < 4; i++){ float fi = float(i); float x = hash(vec2(fr * .21 + fi * 1.3, fi)); sc += step(.5, hash(vec2(fr + fi, 9.))) * smoothstep(.002, .0, abs(uv.x - x)); }
         float spots = 0.; for (int i = 0; i < 3; i++){ float fi = float(i); vec2 c = vec2(hash(vec2(fr, fi)), hash(vec2(fi, fr))); float r = .01 + .05 * hash(vec2(fr * fi, 2.)); vec2 d = uv - c; d.x *= aspect;
           spots += step(.8, hash(vec2(fr, fi + 20.))) * smoothstep(r, r * .3, length(d) + fbm(uv * 30. + fi) * .02); }
         vec2 d = uv - .5; d.x *= aspect; float vig = smoothstep(.35, .95, length(d));
-        float b = burn * smoothstep(.6, .0, length((uv - vec2(.7, .4)) * vec2(aspect, 1.)) - burn * .6 + fbm(uv * 8.) * .2);    // vết cháy phim lan
+        vec2 bc = (uv - vec2(.68, .42)) * vec2(aspect, 1.); float bv = length(bc) + (fbm(uv * 9.) - .5) * .16; float br = burn * .55;
+        float hole = smoothstep(br, br - .02, bv) * step(.001, burn); float ring = smoothstep(br + .035, br, bv) * (1. - hole) * step(.001, burn); float chr = smoothstep(br + .13, br + .03, bv) * (1. - hole - ring) * step(.001, burn);
         vec3 col = vec3(1.,.96,.88); float a = clamp(abs(g) * .3 + sc * .6 + vig * .7 + max(fl, 0.) * .5, 0., 1.);
         col = mix(col * step(0., fl) + vec3(.05,.04,.03) * (1. - step(0., fl)), vec3(1.,.97,.9), sc);
         col = mix(col, vec3(.05,.03,.02), vig);
-        vec4 o = vec4(col, a); o = mix(o, vec4(1., .95, .8, .95), spots * .9); o = mix(o, vec4(vec3(1.,.6,.2) * (1. - b) + vec3(.05) * b, 1.), smoothstep(.0, .2, b));
+        vec4 o = vec4(col, a); o = mix(o, vec4(1., .95, .8, .95), spots * .9);
+        o = mix(o, vec4(.22, .1, .03, .85), chr); o = mix(o, vec4(1., .5, .12, 1.), ring); o = mix(o, vec4(1., .98, .92, 1.), hole);
         gl_FragColor = o; }`, { burn: { value: 0 } }); G.add(ov);
     let cam0;
     return { object: G, ownLights: true, env: 'studio', view: { pos: [0, 1.6, 3.5], aim: [0, 1.3, -2], fov: 42 }, times: [0, .44, 1.06, 2.2],

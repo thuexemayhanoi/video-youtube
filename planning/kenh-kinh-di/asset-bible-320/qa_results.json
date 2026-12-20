@@ -3947,5 +3947,1220 @@
     ]
    }
   }
+ },
+ "FX001": {
+  "score": 6.3,
+  "band": "PASS STANDARD",
+  "issues": [
+   "Tuyết rơi gần như thẳng/lộn xộn, chưa thấy rõ hướng bay ngang theo gió",
+   "Hạt khá đồng đều về kích thước, thiếu lớp xa/gần và motion blur để tạo chiều sâu",
+   "Lều đen dạng khối thô, đứng trơ trội, thiếu tuyết bám và tương tác với bão",
+   "Nền cây mờ phẳng, tương phản thấp, chưa có sương gió thổi mạnh",
+   "Các khung thời gian khá giống nhau, khó thấy độ đặc thay đổi"
+  ],
+  "evidence": {
+   "checked_by": "planning/kenh-kinh-di/asset-bible-320/tools/qa_score.py",
+   "method": "render preview + kiểm tra tự động + Claude vision",
+   "preview": "cine3d/kinhdi/previews/FX001.jpg",
+   "sha1": "4e3d3f22b9891fd9",
+   "image": {
+    "w": 960,
+    "h": 540,
+    "mean": 0.48,
+    "std": 0.261,
+    "p95": 0.773
+   },
+   "render_meta": {
+    "tris": 6032,
+    "meshes": 212,
+    "buildMs": 119,
+    "renderMs": 1977
+   },
+   "vision": {
+    "model": "claude-sonnet-5-5",
+    "rubric": "v1",
+    "score": 6.3,
+    "recognizable": true,
+    "safety_ok": true,
+    "period_ok": true,
+    "issues": [
+     "Tuyết rơi gần như thẳng/lộn xộn, chưa thấy rõ hướng bay ngang theo gió",
+     "Hạt khá đồng đều về kích thước, thiếu lớp xa/gần và motion blur để tạo chiều sâu",
+     "Lều đen dạng khối thô, đứng trơ trội, thiếu tuyết bám và tương tác với bão",
+     "Nền cây mờ phẳng, tương phản thấp, chưa có sương gió thổi mạnh",
+     "Các khung thời gian khá giống nhau, khó thấy độ đặc thay đổi"
+    ],
+    "strengths": [
+     "Hạt tuyết dày, nhận ra ngay là bão tuyết",
+     "Tông xanh lam tối lạnh tạo không khí bí ẩn",
+     "Có độ mờ chiều sâu (bokeh) ở các hạt gần camera",
+     "Bố cục rõ ràng, lều làm điểm nhấn trung tâm",
+     "Không có lỗi kỹ thuật nặng"
+    ]
+   }
+  }
+ },
+ "FX002": {
+  "score": 6.4,
+  "band": "PASS STANDARD",
+  "issues": [
+   "Sương hơi mờ phẳng, ít thấy khối thể tích và tia sáng (god rays) quanh đèn",
+   "Nền và mặt đường quá đơn giản, thiếu chi tiết tạo chiều sâu",
+   "Chuyển động giữa các khung khó nhận ra, sương trông như các lớp mờ",
+   "Chưa thấy biến thể vàng cho London trong contact sheet",
+   "Đèn đường ít tạo quầng sáng và không chiếu sáng sương xung quanh"
+  ],
+  "evidence": {
+   "checked_by": "planning/kenh-kinh-di/asset-bible-320/tools/qa_score.py",
+   "method": "render preview + kiểm tra tự động + Claude vision",
+   "preview": "cine3d/kinhdi/previews/FX002.jpg",
+   "sha1": "361f7818ddcb3575",
+   "image": {
+    "w": 960,
+    "h": 540,
+    "mean": 0.419,
+    "std": 0.158,
+    "p95": 0.588
+   },
+   "render_meta": {
+    "tris": 378,
+    "meshes": 9,
+    "buildMs": 70,
+    "renderMs": 2119
+   },
+   "vision": {
+    "model": "claude-sonnet-5-5",
+    "rubric": "v1",
+    "score": 6.4,
+    "recognizable": true,
+    "safety_ok": true,
+    "period_ok": true,
+    "issues": [
+     "Sương hơi mờ phẳng, ít thấy khối thể tích và tia sáng (god rays) quanh đèn",
+     "Nền và mặt đường quá đơn giản, thiếu chi tiết tạo chiều sâu",
+     "Chuyển động giữa các khung khó nhận ra, sương trông như các lớp mờ",
+     "Chưa thấy biến thể vàng cho London trong contact sheet",
+     "Đèn đường ít tạo quầng sáng và không chiếu sáng sương xung quanh"
+    ],
+    "strengths": [
+     "Tông xám lạnh đúng mô tả, không khí bí ẩn",
+     "Các khung khác nhau cho thấy sương trôi tự nhiên",
+     "Đèn đường làm điểm nhấn tạo độ sâu",
+     "Bố cục sạch, không có lỗi kỹ thuật nặng",
+     "Có hạt nhiễu phim tạo cảm giác điện ảnh"
+    ]
+   }
+  }
+ },
+ "FX003": {
+  "score": 6.3,
+  "band": "PASS STANDARD",
+  "issues": [
+   "Vignette khá nhẹ, tối viền chưa đủ rõ ở các góc",
+   "Hạt phim dạng nhiễu tĩnh đồng đều, hơi giống nhiễu số hơn hạt film",
+   "Vết xước dọc chỉ là một đường mảnh, ít biến đổi giữa các khung",
+   "Thiếu hiệu ứng nhấp nháy độ sáng và bụi/đốm để tăng cảm giác tư liệu cũ",
+   "Cảnh nền (ghế, khung tranh) phẳng, chi tiết thấp"
+  ],
+  "evidence": {
+   "checked_by": "planning/kenh-kinh-di/asset-bible-320/tools/qa_score.py",
+   "method": "render preview + kiểm tra tự động + Claude vision",
+   "preview": "cine3d/kinhdi/previews/FX003.jpg",
+   "sha1": "ba166f0698469cee",
+   "image": {
+    "w": 960,
+    "h": 540,
+    "mean": 0.388,
+    "std": 0.144,
+    "p95": 0.588
+   },
+   "render_meta": {
+    "tris": 90,
+    "meshes": 10,
+    "buildMs": 68,
+    "renderMs": 1771
+   },
+   "vision": {
+    "model": "claude-sonnet-5-5",
+    "rubric": "v1",
+    "score": 6.3,
+    "recognizable": true,
+    "safety_ok": true,
+    "period_ok": true,
+    "issues": [
+     "Vignette khá nhẹ, tối viền chưa đủ rõ ở các góc",
+     "Hạt phim dạng nhiễu tĩnh đồng đều, hơi giống nhiễu số hơn hạt film",
+     "Vết xước dọc chỉ là một đường mảnh, ít biến đổi giữa các khung",
+     "Thiếu hiệu ứng nhấp nháy độ sáng và bụi/đốm để tăng cảm giác tư liệu cũ",
+     "Cảnh nền (ghế, khung tranh) phẳng, chi tiết thấp"
+    ],
+    "strengths": [
+     "Hạt phim phủ đều, tạo cảm giác tư liệu cũ rõ ràng",
+     "Vết xước dọc di chuyển vị trí giữa các khung thể hiện chuyển động",
+     "Tông màu xám nâu ngả cũ phù hợp phong cách bí ẩn",
+     "Nội dung cảnh nền đơn giản, không ảnh hưởng an toàn và nhìn rõ hiệu ứng"
+    ]
+   }
+  }
+ },
+ "FX004": {
+  "score": 6.4,
+  "band": "PASS STANDARD",
+  "issues": [
+   "Hạt bụi nhỏ, đều và hơi giống nhiễu/tuyết, ít đa dạng kích thước và độ sáng",
+   "Chùm sáng khá phẳng, thiếu khói/sương volumetric và độ mờ dần tự nhiên",
+   "Hộp ở góc khung trông thô, ít chi tiết, chưa góp phần tạo bối cảnh bí ẩn",
+   "Chuyển động giữa các mốc thời gian khó nhận ra, ít hạt bắt sáng lấp lánh hoặc hạt gần camera mờ nét"
+  ],
+  "evidence": {
+   "checked_by": "planning/kenh-kinh-di/asset-bible-320/tools/qa_score.py",
+   "method": "render preview + kiểm tra tự động + Claude vision",
+   "preview": "cine3d/kinhdi/previews/FX004.jpg",
+   "sha1": "95d11b3b1c1ef99b",
+   "image": {
+    "w": 960,
+    "h": 540,
+    "mean": 0.238,
+    "std": 0.201,
+    "p95": 0.612
+   },
+   "render_meta": {
+    "tris": 78,
+    "meshes": 6,
+    "buildMs": 72,
+    "renderMs": 1697
+   },
+   "vision": {
+    "model": "claude-sonnet-5-5",
+    "rubric": "v1",
+    "score": 6.4,
+    "recognizable": true,
+    "safety_ok": true,
+    "period_ok": true,
+    "issues": [
+     "Hạt bụi nhỏ, đều và hơi giống nhiễu/tuyết, ít đa dạng kích thước và độ sáng",
+     "Chùm sáng khá phẳng, thiếu khói/sương volumetric và độ mờ dần tự nhiên",
+     "Hộp ở góc khung trông thô, ít chi tiết, chưa góp phần tạo bối cảnh bí ẩn",
+     "Chuyển động giữa các mốc thời gian khó nhận ra, ít hạt bắt sáng lấp lánh hoặc hạt gần camera mờ nét"
+    ],
+    "strengths": [
+     "Chùm sáng xiên từ ô cửa sáng rõ, đúng mô tả",
+     "Tương phản tối sáng điện ảnh, không khí bí ẩn tốt",
+     "Hạt bụi phân bố trong chùm sáng và sáng hơn nền, tạo cảm giác lơ lửng",
+     "Bố cục và khung hình ổn định, nhất quán giữa các mốc"
+    ]
+   }
+  }
+ },
+ "FX005": {
+  "score": 6.2,
+  "band": "PASS STANDARD",
+  "issues": [
+   "Dấu chân nhỏ, mờ, độ tương phản thấp nên khó đọc ở khung hình rộng",
+   "Dấu chân trông như các vệt tròn phẳng, chưa có độ lún, bóng đổ hay gờ tuyết",
+   "Hạt tuyết rơi thưa, to nhỏ không đều, vài đốm sáng bokeh quá lớn",
+   "Sự thay đổi giữa các mốc thời gian chưa rõ: chuỗi hiện dần và độ mờ phủ khá giống nhau",
+   "Nền trống, thiếu chiều sâu và chi tiết bề mặt tuyết"
+  ],
+  "evidence": {
+   "checked_by": "planning/kenh-kinh-di/asset-bible-320/tools/qa_score.py",
+   "method": "render preview + kiểm tra tự động + Claude vision",
+   "preview": "cine3d/kinhdi/previews/FX005.jpg",
+   "sha1": "ae2b5da88bcd3c95",
+   "image": {
+    "w": 960,
+    "h": 540,
+    "mean": 0.618,
+    "std": 0.216,
+    "p95": 0.761
+   },
+   "render_meta": {
+    "tris": 1500,
+    "meshes": 99,
+    "buildMs": 83,
+    "renderMs": 1649
+   },
+   "vision": {
+    "model": "claude-sonnet-5-5",
+    "rubric": "v1",
+    "score": 6.2,
+    "recognizable": true,
+    "safety_ok": true,
+    "period_ok": true,
+    "issues": [
+     "Dấu chân nhỏ, mờ, độ tương phản thấp nên khó đọc ở khung hình rộng",
+     "Dấu chân trông như các vệt tròn phẳng, chưa có độ lún, bóng đổ hay gờ tuyết",
+     "Hạt tuyết rơi thưa, to nhỏ không đều, vài đốm sáng bokeh quá lớn",
+     "Sự thay đổi giữa các mốc thời gian chưa rõ: chuỗi hiện dần và độ mờ phủ khá giống nhau",
+     "Nền trống, thiếu chiều sâu và chi tiết bề mặt tuyết"
+    ],
+    "strengths": [
+     "Nhận ra được chuỗi dấu chân kéo dài vào xa trong tuyết",
+     "Bảng màu xanh xám lạnh tạo không khí bí ẩn",
+     "Các mốc thời gian cho thấy dấu chân mờ dần dưới tuyết",
+     "Bố cục có phối cảnh dẫn mắt, không có yếu tố vi phạm an toàn"
+    ]
+   }
+  }
+ },
+ "FX006": {
+  "score": 6.0,
+  "band": "PASS STANDARD",
+  "issues": [
+   "Giọt nước trên kính trông như bong bóng/vòng tròn nhỏ, chưa có vệt chảy dài rõ ràng",
+   "Mặt nền phía dưới phẳng, tối, thiếu chi tiết và phản chiếu ướt",
+   "Các nguồn sáng bokeh là chấm tròn cứng, thiếu độ nhòe qua kính mưa",
+   "Bốn mốc thời gian gần như giống nhau, chuyển động khó đọc qua ảnh tĩnh",
+   "Mưa quá đồng đều, thiếu lớp xa gần và độ sâu"
+  ],
+  "evidence": {
+   "checked_by": "planning/kenh-kinh-di/asset-bible-320/tools/qa_score.py",
+   "method": "render preview + kiểm tra tự động + Claude vision",
+   "preview": "cine3d/kinhdi/previews/FX006.jpg",
+   "sha1": "e69804604532b09b",
+   "image": {
+    "w": 960,
+    "h": 540,
+    "mean": 0.117,
+    "std": 0.099,
+    "p95": 0.282
+   },
+   "render_meta": {
+    "tris": 1012,
+    "meshes": 16,
+    "buildMs": 113,
+    "renderMs": 2290
+   },
+   "vision": {
+    "model": "claude-sonnet-5-5",
+    "rubric": "v1",
+    "score": 6.0,
+    "recognizable": true,
+    "safety_ok": true,
+    "period_ok": true,
+    "issues": [
+     "Giọt nước trên kính trông như bong bóng/vòng tròn nhỏ, chưa có vệt chảy dài rõ ràng",
+     "Mặt nền phía dưới phẳng, tối, thiếu chi tiết và phản chiếu ướt",
+     "Các nguồn sáng bokeh là chấm tròn cứng, thiếu độ nhòe qua kính mưa",
+     "Bốn mốc thời gian gần như giống nhau, chuyển động khó đọc qua ảnh tĩnh",
+     "Mưa quá đồng đều, thiếu lớp xa gần và độ sâu"
+    ],
+    "strengths": [
+     "Mưa xiên rõ ràng, nhiều lớp độ dài và độ sáng khác nhau",
+     "Tông xanh lạnh tối cùng đèn vàng ấm tạo không khí đêm bí ẩn",
+     "Có các giọt đọng trên kính làm tăng cảm giác nhìn qua cửa kính",
+     "Bố cục sạch, an toàn, dễ dùng làm lớp overlay"
+    ]
+   }
+  }
+ },
+ "FX007": {
+  "score": 5.6,
+  "band": "PASS BASIC",
+  "issues": [
+   "Sóng dạng dải ngang mịn như lớp sáp, thiếu đỉnh sóng và chuyển động vỡ sóng thực",
+   "Bọt trắng là các mảng phẳng, thiếu độ xốp và kết cấu bọt",
+   "Bãi cát có các mảng cát nổi lên giữa nước trông như lỗi, không giống thủy triều tự nhiên",
+   "Hai khối đá thô, nhìn như vật đặt rời, không có bọt hay nước bao quanh",
+   "Chói sáng trắng gắt ở giữa, đường phản chiếu dọc bất tự nhiên",
+   "Các mốc thời gian thay đổi ít, chuyển động sóng vỗ lên bờ chưa rõ"
+  ],
+  "evidence": {
+   "checked_by": "planning/kenh-kinh-di/asset-bible-320/tools/qa_score.py",
+   "method": "render preview + kiểm tra tự động + Claude vision",
+   "preview": "cine3d/kinhdi/previews/FX007.jpg",
+   "sha1": "e2e9a81c469b4320",
+   "image": {
+    "w": 960,
+    "h": 540,
+    "mean": 0.584,
+    "std": 0.217,
+    "p95": 0.867
+   },
+   "render_meta": {
+    "tris": 22760,
+    "meshes": 5,
+    "buildMs": 108,
+    "renderMs": 2068
+   },
+   "vision": {
+    "model": "claude-sonnet-5-5",
+    "rubric": "v1",
+    "score": 5.6,
+    "recognizable": true,
+    "safety_ok": true,
+    "period_ok": true,
+    "issues": [
+     "Sóng dạng dải ngang mịn như lớp sáp, thiếu đỉnh sóng và chuyển động vỡ sóng thực",
+     "Bọt trắng là các mảng phẳng, thiếu độ xốp và kết cấu bọt",
+     "Bãi cát có các mảng cát nổi lên giữa nước trông như lỗi, không giống thủy triều tự nhiên",
+     "Hai khối đá thô, nhìn như vật đặt rời, không có bọt hay nước bao quanh",
+     "Chói sáng trắng gắt ở giữa, đường phản chiếu dọc bất tự nhiên",
+     "Các mốc thời gian thay đổi ít, chuyển động sóng vỗ lên bờ chưa rõ"
+    ],
+    "strengths": [
+     "Nhận ra được bối cảnh bờ biển với bọt trắng ở mép nước",
+     "Tông màu xanh xám lạnh, sương mù tạo không khí bí ẩn",
+     "Có sự thay đổi mực nước giữa các khung, gợi sóng tiến lùi",
+     "Bố cục ổn, không có yếu tố nhạy cảm"
+    ]
+   }
+  }
+ },
+ "FX008": {
+  "score": 5.8,
+  "band": "PASS BASIC",
+  "issues": [
+   "Tháp rất đơn giản, thiếu chi tiết (không có sọc, ban công, cửa, lan can)",
+   "Chùm sáng trông phẳng, giống hình nón 2D, thiếu cảm giác thể tích và bụi sương trong chùm",
+   "Đảo/đá nền mờ và dẹt, thiếu chất liệu, không có sóng biển",
+   "Sương mù nền yếu, bầu trời trống, thiếu không khí bí ẩn",
+   "Khung 1 hai chùm lệch nhau, khung 3 có chùm không đối xứng, chuyển động quay hơi khó đọc",
+   "Không có halo hoặc glow quanh đèn, tháp trắng bệt không có ánh sáng phản chiếu"
+  ],
+  "evidence": {
+   "checked_by": "planning/kenh-kinh-di/asset-bible-320/tools/qa_score.py",
+   "method": "render preview + kiểm tra tự động + Claude vision",
+   "preview": "cine3d/kinhdi/previews/FX008.jpg",
+   "sha1": "b1b7b1cb453a14fa",
+   "image": {
+    "w": 960,
+    "h": 540,
+    "mean": 0.144,
+    "std": 0.161,
+    "p95": 0.612
+   },
+   "render_meta": {
+    "tris": 10616,
+    "meshes": 9,
+    "buildMs": 103,
+    "renderMs": 2315
+   },
+   "vision": {
+    "model": "claude-sonnet-5-5",
+    "rubric": "v1",
+    "score": 5.8,
+    "recognizable": true,
+    "safety_ok": true,
+    "period_ok": true,
+    "issues": [
+     "Tháp rất đơn giản, thiếu chi tiết (không có sọc, ban công, cửa, lan can)",
+     "Chùm sáng trông phẳng, giống hình nón 2D, thiếu cảm giác thể tích và bụi sương trong chùm",
+     "Đảo/đá nền mờ và dẹt, thiếu chất liệu, không có sóng biển",
+     "Sương mù nền yếu, bầu trời trống, thiếu không khí bí ẩn",
+     "Khung 1 hai chùm lệch nhau, khung 3 có chùm không đối xứng, chuyển động quay hơi khó đọc",
+     "Không có halo hoặc glow quanh đèn, tháp trắng bệt không có ánh sáng phản chiếu"
+    ],
+    "strengths": [
+     "Nhận ra ngay là hải đăng có chùm sáng quét",
+     "Các mốc thời gian thể hiện rõ chuyển động quay và khung tắt đột ngột",
+     "Tông xanh đen tối phù hợp phong cách điện ảnh bí ẩn",
+     "Tương phản tốt giữa tháp sáng và nền tối",
+     "Không có vấn đề về an toàn hay thời kỳ"
+    ]
+   }
+  }
+ },
+ "PT001": {
+  "score": 6.0,
+  "band": "PASS STANDARD",
+  "issues": [
+   "Bánh xe có gai nhọn trông như bánh nan hoa, chưa rõ là bánh xích tuyết",
+   "Hình khối còn thô, ít chi tiết cơ khí (cản, gương, đèn, khung gầm)",
+   "Bạt phủ phẳng, thiếu nếp gấp và độ bẩn/mòn của vật liệu",
+   "Nền tối đơn điệu, chưa có sương mù hay ánh sáng nhấn tạo không khí bí ẩn",
+   "Ca bin phía sau thùng có kiểu dáng lạ, tỷ lệ chưa đúng với xe tải Liên Xô thật"
+  ],
+  "evidence": {
+   "checked_by": "planning/kenh-kinh-di/asset-bible-320/tools/qa_score.py",
+   "method": "render preview + kiểm tra tự động + Claude vision",
+   "preview": "cine3d/kinhdi/previews/PT001.jpg",
+   "sha1": "317ee441d37e00b4",
+   "image": {
+    "w": 1920,
+    "h": 540,
+    "mean": 0.164,
+    "std": 0.123,
+    "p95": 0.345
+   },
+   "render_meta": {
+    "tris": 8976,
+    "meshes": 157,
+    "buildMs": 98,
+    "renderMs": 1771
+   },
+   "vision": {
+    "model": "claude-sonnet-5-5",
+    "rubric": "v1",
+    "score": 6.0,
+    "recognizable": true,
+    "safety_ok": true,
+    "period_ok": true,
+    "issues": [
+     "Bánh xe có gai nhọn trông như bánh nan hoa, chưa rõ là bánh xích tuyết",
+     "Hình khối còn thô, ít chi tiết cơ khí (cản, gương, đèn, khung gầm)",
+     "Bạt phủ phẳng, thiếu nếp gấp và độ bẩn/mòn của vật liệu",
+     "Nền tối đơn điệu, chưa có sương mù hay ánh sáng nhấn tạo không khí bí ẩn",
+     "Ca bin phía sau thùng có kiểu dáng lạ, tỷ lệ chưa đúng với xe tải Liên Xô thật"
+    ],
+    "strengths": [
+     "Màu ô liu quân sự đúng mô tả",
+     "Thùng bạt có khung vòm rõ ràng",
+     "Hai góc nhìn trước và sau thể hiện tốt hình khối",
+     "Cấu hình sáu bánh hợp với xe tải quân sự thập niên 1950",
+     "Có bóng đổ và khung hình tối theo phong cách điện ảnh"
+    ]
+   }
+  }
+ },
+ "PT002": {
+  "score": 6.4,
+  "band": "PASS STANDARD",
+  "issues": [
+   "Hai biến thể châu Âu 1890 và Úc 1948 trông khá giống nhau, chỉ khác nhẹ ở tỷ lệ và buồng lái",
+   "Tender và buồng lái dạng khối hộp thô, ít chi tiết như ống, van, tay biên",
+   "Khói phẳng, mờ và hơi giống sprite",
+   "Toa gỗ khá đơn giản, thiếu chi tiết cửa và bậc lên xuống",
+   "Nền và đường ray tối, ít sương hay khói để tăng không khí bí ẩn"
+  ],
+  "evidence": {
+   "checked_by": "planning/kenh-kinh-di/asset-bible-320/tools/qa_score.py",
+   "method": "render preview + kiểm tra tự động + Claude vision",
+   "preview": "cine3d/kinhdi/previews/PT002.jpg",
+   "sha1": "721647ac146f66fe",
+   "image": {
+    "w": 1920,
+    "h": 540,
+    "mean": 0.151,
+    "std": 0.126,
+    "p95": 0.38
+   },
+   "render_meta": {
+    "tris": 30004,
+    "meshes": 459,
+    "buildMs": 103,
+    "renderMs": 1850
+   },
+   "vision": {
+    "model": "claude-sonnet-5-5",
+    "rubric": "v1",
+    "score": 6.4,
+    "recognizable": true,
+    "safety_ok": true,
+    "period_ok": true,
+    "issues": [
+     "Hai biến thể châu Âu 1890 và Úc 1948 trông khá giống nhau, chỉ khác nhẹ ở tỷ lệ và buồng lái",
+     "Tender và buồng lái dạng khối hộp thô, ít chi tiết như ống, van, tay biên",
+     "Khói phẳng, mờ và hơi giống sprite",
+     "Toa gỗ khá đơn giản, thiếu chi tiết cửa và bậc lên xuống",
+     "Nền và đường ray tối, ít sương hay khói để tăng không khí bí ẩn"
+    ],
+    "strengths": [
+     "Nhận ra ngay là đầu máy hơi nước đen kéo toa gỗ",
+     "Tỷ lệ nồi hơi, ống khói và bánh xe hợp lý",
+     "Chi tiết đồng thau vàng và đèn pha tạo điểm nhấn",
+     "Ánh sáng tối, điện ảnh, hợp phong cách kênh",
+     "Toa gỗ màu nâu đỏ có cửa sổ sáng, tương phản tốt với đầu máy",
+     "Có hai góc nhìn để dùng cho hai bối cảnh"
+    ]
+   }
+  }
+ },
+ "PT003": {
+  "score": 6.2,
+  "band": "PASS STANDARD",
+  "issues": [
+   "Mô tả yêu cầu hai cột buồm nhưng chỉ thấy rõ một cột chính, cột thứ hai mờ hoặc khuất",
+   "Buồm màu trắng ngà, chưa xám như mô tả",
+   "Buồm phẳng, thiếu nếp vải và độ phồng gió",
+   "Dây buồm mảnh, thưa, thiếu chi tiết",
+   "Thân tàu thấp, ít chi tiết gỗ, chỉ có một đường sọc trắng",
+   "Mặt biển phẳng, thiếu sóng, phản chiếu sáng chỉ ở một khung",
+   "Khung hình cắt mất đỉnh cột buồm"
+  ],
+  "evidence": {
+   "checked_by": "planning/kenh-kinh-di/asset-bible-320/tools/qa_score.py",
+   "method": "render preview + kiểm tra tự động + Claude vision",
+   "preview": "cine3d/kinhdi/previews/PT003.jpg",
+   "sha1": "016e68f35cb9c61b",
+   "image": {
+    "w": 1920,
+    "h": 540,
+    "mean": 0.519,
+    "std": 0.164,
+    "p95": 0.671
+   },
+   "render_meta": {
+    "tris": 23738,
+    "meshes": 40,
+    "buildMs": 121,
+    "renderMs": 2060
+   },
+   "vision": {
+    "model": "claude-sonnet-5-5",
+    "rubric": "v1",
+    "score": 6.2,
+    "recognizable": true,
+    "safety_ok": true,
+    "period_ok": true,
+    "issues": [
+     "Mô tả yêu cầu hai cột buồm nhưng chỉ thấy rõ một cột chính, cột thứ hai mờ hoặc khuất",
+     "Buồm màu trắng ngà, chưa xám như mô tả",
+     "Buồm phẳng, thiếu nếp vải và độ phồng gió",
+     "Dây buồm mảnh, thưa, thiếu chi tiết",
+     "Thân tàu thấp, ít chi tiết gỗ, chỉ có một đường sọc trắng",
+     "Mặt biển phẳng, thiếu sóng, phản chiếu sáng chỉ ở một khung",
+     "Khung hình cắt mất đỉnh cột buồm"
+    ],
+    "strengths": [
+     "Hình dáng brigantine gồm buồm vuông và buồm tam giác phía mũi khá nhận ra",
+     "Thân sơn đen đúng mô tả",
+     "Sương mù và ánh sáng xám lạnh tạo không khí bí ẩn",
+     "Có hai góc nhìn khác nhau để kiểm tra mô hình",
+     "Tỷ lệ tổng thể hợp lý và phù hợp thế kỷ 19"
+    ]
+   }
+  }
+ },
+ "PT004": {
+  "score": 5.6,
+  "band": "PASS BASIC",
+  "issues": [
+   "Thân tàu trông như tấm phẳng nổi trên mặt nước, đáy lơ lửng, không có đường nước và bọt sóng",
+   "Thượng tầng và boong khá thô, ít chi tiết như lan can, xuồng cứu sinh, tời hàng",
+   "Cột buồm và dây chằng quá mảnh, dây lơ lửng thiếu logic, một cột kết thúc ở khoảng không",
+   "Mặt biển phẳng, vệt phản chiếu sáng ở khung trái trông như vệt vá",
+   "Không thấy hầm hàng hay thiết bị tiếp tế rõ ràng, ống khói đơn giản",
+   "Khói là mảng mờ chưa có thể tích"
+  ],
+  "evidence": {
+   "checked_by": "planning/kenh-kinh-di/asset-bible-320/tools/qa_score.py",
+   "method": "render preview + kiểm tra tự động + Claude vision",
+   "preview": "cine3d/kinhdi/previews/PT004.jpg",
+   "sha1": "084404c7a3c044b8",
+   "image": {
+    "w": 1920,
+    "h": 540,
+    "mean": 0.441,
+    "std": 0.198,
+    "p95": 0.651
+   },
+   "render_meta": {
+    "tris": 22922,
+    "meshes": 33,
+    "buildMs": 103,
+    "renderMs": 2044
+   },
+   "vision": {
+    "model": "claude-sonnet-5-5",
+    "rubric": "v1",
+    "score": 5.6,
+    "recognizable": true,
+    "safety_ok": true,
+    "period_ok": true,
+    "issues": [
+     "Thân tàu trông như tấm phẳng nổi trên mặt nước, đáy lơ lửng, không có đường nước và bọt sóng",
+     "Thượng tầng và boong khá thô, ít chi tiết như lan can, xuồng cứu sinh, tời hàng",
+     "Cột buồm và dây chằng quá mảnh, dây lơ lửng thiếu logic, một cột kết thúc ở khoảng không",
+     "Mặt biển phẳng, vệt phản chiếu sáng ở khung trái trông như vệt vá",
+     "Không thấy hầm hàng hay thiết bị tiếp tế rõ ràng, ống khói đơn giản",
+     "Khói là mảng mờ chưa có thể tích"
+    ],
+    "strengths": [
+     "Nhận ra ngay tàu hơi nước nhỏ có ống khói đen và boong gỗ",
+     "Bảng màu xám lạnh, sương mù tạo không khí bí ẩn điện ảnh",
+     "Có hai góc nhìn cho thấy tỷ lệ tổng thể hợp lý",
+     "Khói đen từ ống khói và các ô cửa tròn tạo nét đặc trưng thời kỳ",
+     "Thiết kế phù hợp tàu tiếp tế đầu thế kỷ 20, không có yếu tố vi phạm an toàn"
+    ]
+   }
+  }
+ },
+ "PT005": {
+  "score": 6.3,
+  "band": "PASS STANDARD",
+  "issues": [
+   "Vây đuôi thấp, nhỏ, chưa đủ nổi bật như xe Mỹ thập niên 1960",
+   "Thân xe thiếu chi tiết, bề mặt phẳng, chất liệu sơn trắng chưa có độ bóng",
+   "Đèn pha tròn nhỏ, lưới tản nhiệt đơn giản",
+   "Ánh sáng khá phẳng, ít không khí bí ẩn điện ảnh, nền trống",
+   "Kính xe mờ đục, không có nội thất"
+  ],
+  "evidence": {
+   "checked_by": "planning/kenh-kinh-di/asset-bible-320/tools/qa_score.py",
+   "method": "render preview + kiểm tra tự động + Claude vision",
+   "preview": "cine3d/kinhdi/previews/PT005.jpg",
+   "sha1": "36b9d3e2e42675fa",
+   "image": {
+    "w": 1920,
+    "h": 540,
+    "mean": 0.267,
+    "std": 0.245,
+    "p95": 0.839
+   },
+   "render_meta": {
+    "tris": 10344,
+    "meshes": 64,
+    "buildMs": 87,
+    "renderMs": 1482
+   },
+   "vision": {
+    "model": "claude-sonnet-5-5",
+    "rubric": "v1",
+    "score": 6.3,
+    "recognizable": true,
+    "safety_ok": true,
+    "period_ok": true,
+    "issues": [
+     "Vây đuôi thấp, nhỏ, chưa đủ nổi bật như xe Mỹ thập niên 1960",
+     "Thân xe thiếu chi tiết, bề mặt phẳng, chất liệu sơn trắng chưa có độ bóng",
+     "Đèn pha tròn nhỏ, lưới tản nhiệt đơn giản",
+     "Ánh sáng khá phẳng, ít không khí bí ẩn điện ảnh, nền trống",
+     "Kính xe mờ đục, không có nội thất"
+    ],
+    "strengths": [
+     "Dáng sedan dài, thấp, đúng phong cách xe Mỹ 1960s",
+     "Có đèn pha tròn đôi, cản chrome và lưới tản nhiệt rõ ràng",
+     "Bánh xe có mâm chrome và lốp viền trắng đúng thời kỳ",
+     "Hai góc nhìn trước và sau thể hiện rõ tỷ lệ tổng thể",
+     "Không có logo thật hay nội dung vi phạm an toàn"
+    ]
+   }
+  }
+ },
+ "PT006": {
+  "score": 5.8,
+  "band": "PASS BASIC",
+  "issues": [
+   "Hình khối rất low-poly, thân xe phẳng và thiếu chi tiết",
+   "Mui vinyl không rõ, chỉ thấy kính và mui tối mờ, chưa thể hiện chất liệu vinyl",
+   "Màu xanh nhạt hơi nhạt và bệt, thiếu phản xạ và chiều sâu chất liệu",
+   "Bánh xe và hốc bánh đơn giản, lốp thiếu chi tiết",
+   "Ánh sáng phẳng, chưa có không khí bí ẩn điện ảnh rõ rệt, nền xám trống",
+   "Thiếu chi tiết như tay nắm cửa, gương, biển số, viền chrome"
+  ],
+  "evidence": {
+   "checked_by": "planning/kenh-kinh-di/asset-bible-320/tools/qa_score.py",
+   "method": "render preview + kiểm tra tự động + Claude vision",
+   "preview": "cine3d/kinhdi/previews/PT006.jpg",
+   "sha1": "e384a0fe7890a252",
+   "image": {
+    "w": 1920,
+    "h": 540,
+    "mean": 0.22,
+    "std": 0.199,
+    "p95": 0.706
+   },
+   "render_meta": {
+    "tris": 6246,
+    "meshes": 41,
+    "buildMs": 88,
+    "renderMs": 1602
+   },
+   "vision": {
+    "model": "claude-sonnet-5-5",
+    "rubric": "v1",
+    "score": 5.8,
+    "recognizable": true,
+    "safety_ok": true,
+    "period_ok": true,
+    "issues": [
+     "Hình khối rất low-poly, thân xe phẳng và thiếu chi tiết",
+     "Mui vinyl không rõ, chỉ thấy kính và mui tối mờ, chưa thể hiện chất liệu vinyl",
+     "Màu xanh nhạt hơi nhạt và bệt, thiếu phản xạ và chiều sâu chất liệu",
+     "Bánh xe và hốc bánh đơn giản, lốp thiếu chi tiết",
+     "Ánh sáng phẳng, chưa có không khí bí ẩn điện ảnh rõ rệt, nền xám trống",
+     "Thiếu chi tiết như tay nắm cửa, gương, biển số, viền chrome"
+    ],
+    "strengths": [
+     "Dáng sedan hai cửa vuông vức kiểu Mỹ thập niên 1970 nhận ra được",
+     "Có hai góc nhìn trước và sau thể hiện rõ hình khối",
+     "Lưới tản nhiệt, đèn pha, cản chrome và đèn hậu đỏ là các chi tiết đặc trưng",
+     "Nền tối và bóng đổ nhẹ tạo không khí phù hợp, không có logo thật"
+    ]
+   }
+  }
+ },
+ "PT007": {
+  "score": 6.2,
+  "band": "PASS STANDARD",
+  "issues": [
+   "Cầu thang sau chỉ thấy mờ nhạt ở góc nhìn phải, khó nhận ra là đang thả xuống",
+   "Động cơ thứ ba ở giữa đuôi (cửa hút gió chữ S) không rõ ràng, nhìn chỉ thấy hai động cơ bên thân",
+   "Cánh quá mỏng và phẳng, thiếu chi tiết như flap hay động cơ phụ",
+   "Phần mũi và buồng lái thô, kính lái ít chi tiết",
+   "Sơn hãng hư cấu chỉ là một sọc xanh mỏng, chưa có tên hay logo hư cấu",
+   "Mặt đất tối đơn điệu, có vài vệt sáng và chấm xanh lạc lõng",
+   "Vùng sáng bloom hơi chói trên thân máy bay làm mất chi tiết"
+  ],
+  "evidence": {
+   "checked_by": "planning/kenh-kinh-di/asset-bible-320/tools/qa_score.py",
+   "method": "render preview + kiểm tra tự động + Claude vision",
+   "preview": "cine3d/kinhdi/previews/PT007.jpg",
+   "sha1": "4c95c6228618f2a8",
+   "image": {
+    "w": 1920,
+    "h": 540,
+    "mean": 0.274,
+    "std": 0.218,
+    "p95": 0.831
+   },
+   "render_meta": {
+    "tris": 8240,
+    "meshes": 73,
+    "buildMs": 90,
+    "renderMs": 1872
+   },
+   "vision": {
+    "model": "claude-sonnet-5-5",
+    "rubric": "v1",
+    "score": 6.2,
+    "recognizable": true,
+    "safety_ok": true,
+    "period_ok": true,
+    "issues": [
+     "Cầu thang sau chỉ thấy mờ nhạt ở góc nhìn phải, khó nhận ra là đang thả xuống",
+     "Động cơ thứ ba ở giữa đuôi (cửa hút gió chữ S) không rõ ràng, nhìn chỉ thấy hai động cơ bên thân",
+     "Cánh quá mỏng và phẳng, thiếu chi tiết như flap hay động cơ phụ",
+     "Phần mũi và buồng lái thô, kính lái ít chi tiết",
+     "Sơn hãng hư cấu chỉ là một sọc xanh mỏng, chưa có tên hay logo hư cấu",
+     "Mặt đất tối đơn điệu, có vài vệt sáng và chấm xanh lạc lõng",
+     "Vùng sáng bloom hơi chói trên thân máy bay làm mất chi tiết"
+    ],
+    "strengths": [
+     "Silhouette máy bay phản lực đuôi chữ T kiểu thập niên 60-70 nhận ra ngay",
+     "Tỷ lệ thân dài, cánh cụp sau hợp lý",
+     "Hai góc nhìn cho thấy rõ cấu hình tổng thể",
+     "Hàng cửa sổ và sọc thân tạo chi tiết đặc trưng",
+     "Bối cảnh tối, ánh sáng viền tạo không khí bí ẩn",
+     "Không có logo thật hay nội dung nhạy cảm"
+    ]
+   }
+  }
+ },
+ "PT008": {
+  "score": 6.3,
+  "band": "PASS STANDARD",
+  "issues": [
+   "Mô hình low-poly khá thô, ít chi tiết như tay nắm cửa, gương chiếu hậu, biển số",
+   "Đèn đỏ trên nóc là khối phẳng, không có độ phát sáng hay thấu kính",
+   "Không có chữ hay huy hiệu cảnh sát Nhật nên đặc trưng quốc gia còn yếu",
+   "Nền xám phẳng, thiếu khói hoặc sương để tạo không khí bí ẩn",
+   "Kính xe và bánh xe đơn giản, ít phản chiếu"
+  ],
+  "evidence": {
+   "checked_by": "planning/kenh-kinh-di/asset-bible-320/tools/qa_score.py",
+   "method": "render preview + kiểm tra tự động + Claude vision",
+   "preview": "cine3d/kinhdi/previews/PT008.jpg",
+   "sha1": "cd6ec9e2b65f1a5f",
+   "image": {
+    "w": 1920,
+    "h": 540,
+    "mean": 0.213,
+    "std": 0.187,
+    "p95": 0.788
+   },
+   "render_meta": {
+    "tris": 6572,
+    "meshes": 46,
+    "buildMs": 92,
+    "renderMs": 1485
+   },
+   "vision": {
+    "model": "claude-sonnet-5-5",
+    "rubric": "v1",
+    "score": 6.3,
+    "recognizable": true,
+    "safety_ok": true,
+    "period_ok": true,
+    "issues": [
+     "Mô hình low-poly khá thô, ít chi tiết như tay nắm cửa, gương chiếu hậu, biển số",
+     "Đèn đỏ trên nóc là khối phẳng, không có độ phát sáng hay thấu kính",
+     "Không có chữ hay huy hiệu cảnh sát Nhật nên đặc trưng quốc gia còn yếu",
+     "Nền xám phẳng, thiếu khói hoặc sương để tạo không khí bí ẩn",
+     "Kính xe và bánh xe đơn giản, ít phản chiếu"
+    ],
+    "strengths": [
+     "Sơn trắng đen kiểu Nhật nhận ra ngay",
+     "Dáng sedan vuông vức hợp thập niên 80-90",
+     "Tỷ lệ thân xe hợp lý, nhìn được cả mặt trước lẫn sau",
+     "Ánh sáng tối điện ảnh, tương phản tốt",
+     "Có lưới tản nhiệt, cản trước và đèn hậu đỏ",
+     "Không vi phạm an toàn, không có logo thật"
+    ]
+   }
+  }
+ },
+ "PT009": {
+  "score": 5.4,
+  "band": "PASS BASIC",
+  "issues": [
+   "Chỉ có một kiểu xe hiện đại low-floor, không phân biệt được biến thể Na Uy 1970 và Ireland 2009",
+   "Thiết kế kiểu thập niên 2000 nên không đúng thời kỳ cho biến thể 1970",
+   "Hình khối thô, cửa là mảng đen phẳng, thiếu chi tiết như gương chiếu hậu, tay nắm, biển số",
+   "Bảng điểm đến phát sáng quá chói, bị cháy sáng",
+   "Bánh xe nhỏ, thiếu chi tiết; kính đen đặc không có phản chiếu",
+   "Không có dấu hiệu quốc gia nào (màu sơn, biển số, kiểu chữ)"
+  ],
+  "evidence": {
+   "checked_by": "planning/kenh-kinh-di/asset-bible-320/tools/qa_score.py",
+   "method": "render preview + kiểm tra tự động + Claude vision",
+   "preview": "cine3d/kinhdi/previews/PT009.jpg",
+   "sha1": "62b10f8b02fefc1b",
+   "image": {
+    "w": 1920,
+    "h": 540,
+    "mean": 0.173,
+    "std": 0.159,
+    "p95": 0.361
+   },
+   "render_meta": {
+    "tris": 5476,
+    "meshes": 34,
+    "buildMs": 113,
+    "renderMs": 1845
+   },
+   "vision": {
+    "model": "claude-sonnet-5-5",
+    "rubric": "v1",
+    "score": 5.4,
+    "recognizable": true,
+    "safety_ok": true,
+    "period_ok": false,
+    "issues": [
+     "Chỉ có một kiểu xe hiện đại low-floor, không phân biệt được biến thể Na Uy 1970 và Ireland 2009",
+     "Thiết kế kiểu thập niên 2000 nên không đúng thời kỳ cho biến thể 1970",
+     "Hình khối thô, cửa là mảng đen phẳng, thiếu chi tiết như gương chiếu hậu, tay nắm, biển số",
+     "Bảng điểm đến phát sáng quá chói, bị cháy sáng",
+     "Bánh xe nhỏ, thiếu chi tiết; kính đen đặc không có phản chiếu",
+     "Không có dấu hiệu quốc gia nào (màu sơn, biển số, kiểu chữ)"
+    ],
+    "strengths": [
+     "Nhận ra ngay là xe buýt một tầng",
+     "Tỷ lệ thân xe hợp lý, có hai góc nhìn trước và sau",
+     "Bố cục sạch, nền tối tạo không khí điện ảnh",
+     "Màu đỏ kèm sọc trắng và mái trắng rõ nét",
+     "Không có vấn đề an toàn hay logo thật"
+    ]
+   }
+  }
+ },
+ "PT010": {
+  "score": 5.6,
+  "band": "PASS BASIC",
+  "issues": [
+   "Ngựa rất thô: thân hình trụ, chân gầy như que, đầu thiếu tự nhiên",
+   "Tỷ lệ ngựa so với xe chưa hợp lý, ngựa hơi nhỏ ở góc nhìn bên phải",
+   "Mui đen nhỏ, hình khối đơn giản, ít chi tiết như đèn lồng, ghế, dây cương",
+   "Ánh sáng phẳng và tối, thiếu rim light tạo không khí bí ẩn; nền xám trống",
+   "Dây kéo và càng xe mảnh, kết nối ngựa với xe chưa rõ ràng",
+   "Nhiễu hạt và độ phân giải thấp làm mất chi tiết"
+  ],
+  "evidence": {
+   "checked_by": "planning/kenh-kinh-di/asset-bible-320/tools/qa_score.py",
+   "method": "render preview + kiểm tra tự động + Claude vision",
+   "preview": "cine3d/kinhdi/previews/PT010.jpg",
+   "sha1": "b0fb43de3076d94f",
+   "image": {
+    "w": 1920,
+    "h": 540,
+    "mean": 0.135,
+    "std": 0.092,
+    "p95": 0.271
+   },
+   "render_meta": {
+    "tris": 9736,
+    "meshes": 127,
+    "buildMs": 104,
+    "renderMs": 2105
+   },
+   "vision": {
+    "model": "claude-sonnet-5-5",
+    "rubric": "v1",
+    "score": 5.6,
+    "recognizable": true,
+    "safety_ok": true,
+    "period_ok": true,
+    "issues": [
+     "Ngựa rất thô: thân hình trụ, chân gầy như que, đầu thiếu tự nhiên",
+     "Tỷ lệ ngựa so với xe chưa hợp lý, ngựa hơi nhỏ ở góc nhìn bên phải",
+     "Mui đen nhỏ, hình khối đơn giản, ít chi tiết như đèn lồng, ghế, dây cương",
+     "Ánh sáng phẳng và tối, thiếu rim light tạo không khí bí ẩn; nền xám trống",
+     "Dây kéo và càng xe mảnh, kết nối ngựa với xe chưa rõ ràng",
+     "Nhiễu hạt và độ phân giải thấp làm mất chi tiết"
+    ],
+    "strengths": [
+     "Nhận ra ngay xe ngựa bốn bánh có mui đen và một ngựa kéo",
+     "Bánh xe có nan hoa, kích thước bánh trước/sau khác nhau đúng kiểu thế kỷ 19",
+     "Hai góc nhìn giúp thấy rõ tổng thể",
+     "Tông màu tối phù hợp phong cách phim tài liệu bí ẩn",
+     "Có đèn lồng nhỏ hai bên làm chi tiết đặc trưng"
+    ]
+   }
+  }
+ },
+ "PT011": {
+  "score": 6.0,
+  "band": "PASS STANDARD",
+  "issues": [
+   "Biến thể xe cảnh sát không rõ: không có đèn hiệu trên nóc, không có sọc hay huy hiệu",
+   "Thân xe quá tối, mất chi tiết ở phần thân và kính",
+   "Hình khối hơi góc cạnh, chưa thật sự bo tròn như mô tả",
+   "Cửa sổ và nóc xe thô, phần đuôi giống hộp",
+   "Phần chắn bùn lớn chưa đủ nổi bật"
+  ],
+  "evidence": {
+   "checked_by": "planning/kenh-kinh-di/asset-bible-320/tools/qa_score.py",
+   "method": "render preview + kiểm tra tự động + Claude vision",
+   "preview": "cine3d/kinhdi/previews/PT011.jpg",
+   "sha1": "2fc45275ecbeb693",
+   "image": {
+    "w": 1920,
+    "h": 540,
+    "mean": 0.177,
+    "std": 0.132,
+    "p95": 0.333
+   },
+   "render_meta": {
+    "tris": 10612,
+    "meshes": 58,
+    "buildMs": 155,
+    "renderMs": 2213
+   },
+   "vision": {
+    "model": "claude-sonnet-5-5",
+    "rubric": "v1",
+    "score": 6.0,
+    "recognizable": true,
+    "safety_ok": true,
+    "period_ok": true,
+    "issues": [
+     "Biến thể xe cảnh sát không rõ: không có đèn hiệu trên nóc, không có sọc hay huy hiệu",
+     "Thân xe quá tối, mất chi tiết ở phần thân và kính",
+     "Hình khối hơi góc cạnh, chưa thật sự bo tròn như mô tả",
+     "Cửa sổ và nóc xe thô, phần đuôi giống hộp",
+     "Phần chắn bùn lớn chưa đủ nổi bật"
+    ],
+    "strengths": [
+     "Dáng sedan đen thập niên 1940 nhận ra được với chắn bùn, bánh lốp viền trắng và cản chrome",
+     "Ánh sáng điện ảnh tối, có đèn pha và vệt sáng tạo không khí bí ẩn",
+     "Hai góc nhìn trước và sau cho thấy rõ cấu trúc xe",
+     "Lưới tản nhiệt dọc và đèn hậu đỏ là chi tiết đặc trưng",
+     "Không có logo hay nội dung nhạy cảm"
+    ]
+   }
+  }
+ },
+ "PT012": {
+  "score": 5.3,
+  "band": "PASS BASIC",
+  "issues": [
+   "Hình khối quá thô, low-poly, thân góc cạnh chứ không tròn như mô tả",
+   "Không giống rõ Fiat 500/600, thiếu lưới tản nhiệt và đặc trưng nhận diện",
+   "Mặt đường trông như sàn phẳng, không phải đường đất; thiếu bụi, vết bánh",
+   "Bánh xe nhỏ, lún sâu vào thân, tỷ lệ gầm xe không hợp lý",
+   "Cửa sổ bên và chi tiết cửa, tay nắm, gương còn thiếu",
+   "Chất liệu sơn phẳng, thiếu phản chiếu; ánh sáng chưa tạo không khí bí ẩn rõ rệt"
+  ],
+  "evidence": {
+   "checked_by": "planning/kenh-kinh-di/asset-bible-320/tools/qa_score.py",
+   "method": "render preview + kiểm tra tự động + Claude vision",
+   "preview": "cine3d/kinhdi/previews/PT012.jpg",
+   "sha1": "9f33a5145e98d9b2",
+   "image": {
+    "w": 1920,
+    "h": 540,
+    "mean": 0.354,
+    "std": 0.24,
+    "p95": 0.796
+   },
+   "render_meta": {
+    "tris": 6852,
+    "meshes": 40,
+    "buildMs": 120,
+    "renderMs": 2292
+   },
+   "vision": {
+    "model": "claude-sonnet-5-5",
+    "rubric": "v1",
+    "score": 5.3,
+    "recognizable": true,
+    "safety_ok": true,
+    "period_ok": true,
+    "issues": [
+     "Hình khối quá thô, low-poly, thân góc cạnh chứ không tròn như mô tả",
+     "Không giống rõ Fiat 500/600, thiếu lưới tản nhiệt và đặc trưng nhận diện",
+     "Mặt đường trông như sàn phẳng, không phải đường đất; thiếu bụi, vết bánh",
+     "Bánh xe nhỏ, lún sâu vào thân, tỷ lệ gầm xe không hợp lý",
+     "Cửa sổ bên và chi tiết cửa, tay nắm, gương còn thiếu",
+     "Chất liệu sơn phẳng, thiếu phản chiếu; ánh sáng chưa tạo không khí bí ẩn rõ rệt"
+    ],
+    "strengths": [
+     "Màu be đúng yêu cầu",
+     "Dáng xe nhỏ gọn kiểu thập niên 70, đèn pha tròn và cản chrome",
+     "Đèn hậu đỏ và cản sau rõ ràng, hai góc nhìn đầy đủ",
+     "Nền tối, ánh sáng tương phản tạo chút không khí điện ảnh",
+     "Không có logo thật hay nội dung nhạy cảm"
+    ]
+   }
+  }
+ },
+ "PT013": {
+  "score": 6.3,
+  "band": "PASS STANDARD",
+  "issues": [
+   "Giỏ trước trông như hộp phẳng, thiếu chi tiết đan và không gắn chắc vào ghi đông",
+   "Ghi đông ở góc nhìn trái quá nhỏ, gần như không thấy",
+   "Khung xe mảnh, thiếu chi tiết như bàn đạp, xích, phanh, đèn",
+   "Ánh sáng khá phẳng, nền xám thiếu chiều sâu và khói sương bí ẩn",
+   "Hai góc nhìn có bánh trước và bánh sau chênh tỷ lệ do phối cảnh"
+  ],
+  "evidence": {
+   "checked_by": "planning/kenh-kinh-di/asset-bible-320/tools/qa_score.py",
+   "method": "render preview + kiểm tra tự động + Claude vision",
+   "preview": "cine3d/kinhdi/previews/PT013.jpg",
+   "sha1": "434537473beef386",
+   "image": {
+    "w": 1920,
+    "h": 540,
+    "mean": 0.212,
+    "std": 0.138,
+    "p95": 0.396
+   },
+   "render_meta": {
+    "tris": 3992,
+    "meshes": 99,
+    "buildMs": 104,
+    "renderMs": 3125
+   },
+   "vision": {
+    "model": "claude-sonnet-5-5",
+    "rubric": "v1",
+    "score": 6.3,
+    "recognizable": true,
+    "safety_ok": true,
+    "period_ok": true,
+    "issues": [
+     "Giỏ trước trông như hộp phẳng, thiếu chi tiết đan và không gắn chắc vào ghi đông",
+     "Ghi đông ở góc nhìn trái quá nhỏ, gần như không thấy",
+     "Khung xe mảnh, thiếu chi tiết như bàn đạp, xích, phanh, đèn",
+     "Ánh sáng khá phẳng, nền xám thiếu chiều sâu và khói sương bí ẩn",
+     "Hai góc nhìn có bánh trước và bánh sau chênh tỷ lệ do phối cảnh"
+    ],
+    "strengths": [
+     "Nhận ra ngay xe đạp cổ khung thép đen kiểu thập niên 1940–60",
+     "Bánh xe nan hoa dày, chắn bùn cong và chân chống tạo cảm giác thuyết phục",
+     "Có giỏ trước đúng mô tả",
+     "Nền tối, bóng đổ nhẹ phù hợp phong cách điện ảnh",
+     "Hai góc nhìn giúp quan sát rõ hình khối"
+    ]
+   }
+  }
+ },
+ "PT014": {
+  "score": 5.6,
+  "band": "PASS BASIC",
+  "issues": [
+   "Ngựa quá thô: thân hình ống, chân mảnh như que, đầu thiếu tự nhiên",
+   "Tỷ lệ ngựa so với xe kém, ngựa nhỏ và không đủ sức kéo",
+   "Càng xe nối với ngựa chưa thuyết phục, dây kéo/yên cương sơ sài",
+   "Đống rơm là khối nhẵn kem, thiếu kết cấu rơm; chỉ có vài sợi rơm lẻ",
+   "Ánh sáng phẳng, nền xám trống, thiếu không khí bí ẩn điện ảnh (sương, ánh sáng cạnh)",
+   "Thùng xe và gỗ ít chi tiết, màu gỗ thiếu cũ kỹ, không có nét đặc trưng Bavaria"
+  ],
+  "evidence": {
+   "checked_by": "planning/kenh-kinh-di/asset-bible-320/tools/qa_score.py",
+   "method": "render preview + kiểm tra tự động + Claude vision",
+   "preview": "cine3d/kinhdi/previews/PT014.jpg",
+   "sha1": "2e4143a89c74ef8a",
+   "image": {
+    "w": 1920,
+    "h": 540,
+    "mean": 0.186,
+    "std": 0.145,
+    "p95": 0.404
+   },
+   "render_meta": {
+    "tris": 7920,
+    "meshes": 90,
+    "buildMs": 175,
+    "renderMs": 3076
+   },
+   "vision": {
+    "model": "claude-sonnet-5-5",
+    "rubric": "v1",
+    "score": 5.6,
+    "recognizable": true,
+    "safety_ok": true,
+    "period_ok": true,
+    "issues": [
+     "Ngựa quá thô: thân hình ống, chân mảnh như que, đầu thiếu tự nhiên",
+     "Tỷ lệ ngựa so với xe kém, ngựa nhỏ và không đủ sức kéo",
+     "Càng xe nối với ngựa chưa thuyết phục, dây kéo/yên cương sơ sài",
+     "Đống rơm là khối nhẵn kem, thiếu kết cấu rơm; chỉ có vài sợi rơm lẻ",
+     "Ánh sáng phẳng, nền xám trống, thiếu không khí bí ẩn điện ảnh (sương, ánh sáng cạnh)",
+     "Thùng xe và gỗ ít chi tiết, màu gỗ thiếu cũ kỹ, không có nét đặc trưng Bavaria"
+    ],
+    "strengths": [
+     "Nhận ra rõ xe gỗ hai bánh chở rơm do ngựa kéo",
+     "Bánh xe nan hoa có chi tiết tốt và đúng thời kỳ",
+     "Hai góc nhìn cho thấy rõ hình khối tổng thể",
+     "Nền tối, bóng đổ nhẹ tạo không khí cơ bản"
+    ]
+   }
+  }
+ },
+ "PT015": {
+  "score": 5.8,
+  "band": "PASS BASIC",
+  "issues": [
+   "Cần lấy điện (trolley pole) rất mảnh, chỉ thấy rõ ở một góc nhìn, thiếu dây điện trên cao",
+   "Hình khối thô, hộp phẳng; đầu toa gần như đen, thiếu chi tiết như đèn pha, cản, bậc lên xuống",
+   "Bogie và bánh xe nhỏ, sơ sài, toa trông hơi nổi so với đường ray",
+   "Mặt đường nền lặp họa tiết, không giống mặt phố lát; đường ray mờ",
+   "Ánh sáng phẳng, thiếu điểm nhấn điện ảnh và sương mù tạo bí ẩn",
+   "Cửa sổ trống đen, không có nội thất hay ghế"
+  ],
+  "evidence": {
+   "checked_by": "planning/kenh-kinh-di/asset-bible-320/tools/qa_score.py",
+   "method": "render preview + kiểm tra tự động + Claude vision",
+   "preview": "cine3d/kinhdi/previews/PT015.jpg",
+   "sha1": "43d0252e7a820f98",
+   "image": {
+    "w": 1920,
+    "h": 540,
+    "mean": 0.176,
+    "std": 0.159,
+    "p95": 0.412
+   },
+   "render_meta": {
+    "tris": 8986,
+    "meshes": 99,
+    "buildMs": 90,
+    "renderMs": 1691
+   },
+   "vision": {
+    "model": "claude-sonnet-5-5",
+    "rubric": "v1",
+    "score": 5.8,
+    "recognizable": true,
+    "safety_ok": true,
+    "period_ok": true,
+    "issues": [
+     "Cần lấy điện (trolley pole) rất mảnh, chỉ thấy rõ ở một góc nhìn, thiếu dây điện trên cao",
+     "Hình khối thô, hộp phẳng; đầu toa gần như đen, thiếu chi tiết như đèn pha, cản, bậc lên xuống",
+     "Bogie và bánh xe nhỏ, sơ sài, toa trông hơi nổi so với đường ray",
+     "Mặt đường nền lặp họa tiết, không giống mặt phố lát; đường ray mờ",
+     "Ánh sáng phẳng, thiếu điểm nhấn điện ảnh và sương mù tạo bí ẩn",
+     "Cửa sổ trống đen, không có nội thất hay ghế"
+    ],
+    "strengths": [
+     "Nhận ra là toa xe điện cổ với màu xanh lá, kem và dải đỏ đúng tông",
+     "Dãy cửa sổ và mái clerestory đúng đặc trưng xe điện New Orleans",
+     "Bố cục hai góc nhìn rõ ràng, nền tối hợp phong cách bí ẩn",
+     "Tỷ lệ toa dài hợp lý, không có nội dung vi phạm an toàn"
+    ]
+   }
+  }
  }
 }

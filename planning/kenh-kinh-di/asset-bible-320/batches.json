@@ -19,5 +19,10 @@
   "lo": "3 (BC001–BC020)",
   "t": "2026-12-20 15:53",
   "noi_dung": "20 bối cảnh + setkit.js; QA âm thanh siết lại (thông số ≤6,5 + Claude đọc phổ, trần 7,5)"
+ },
+ {
+  "lo": "4 (PT001–PT015, FX001–FX005)",
+  "t": "2026-12-20 15:55",
+  "noi_dung": "15 phương tiện + 5 hiệu ứng, ptkit.js"
  }
 ]

@@ -1,0 +1,21 @@
+{
+ "id": "FX020",
+ "name": "Nhấp nháy máy chiếu cổ: rung khung, đốm cháy, tốc độ không đều",
+ "buildMs": 69,
+ "tris": 86,
+ "meshes": 6,
+ "size": [
+  16,
+  8.5,
+  16
+ ],
+ "times": [
+  0,
+  0.44,
+  1.06,
+  2.2
+ ],
+ "ok": true,
+ "renderMs": 1827,
+ "errors": []
+}

@@ -1,6 +1,6 @@
 {
  "title": "Asset Bible 320 · Kênh kinh dị (30 vụ án bí ẩn)",
- "updated": "2026-12-20 15:53 UTC",
+ "updated": "2026-12-20 15:55 UTC",
  "categories": {
   "NV": {
    "ten": "Nhân vật 3D",
@@ -4967,11 +4967,17 @@
     "KA01"
    ],
    "dung_chung": false,
-   "trang_thai": "Đã dựng, chờ QA",
-   "diem_qa": null,
-   "xep_loai": "",
-   "loi_can_sua": [],
-   "bang_chung_qa": "",
+   "trang_thai": "Đạt QA",
+   "diem_qa": 6.0,
+   "xep_loai": "PASS STANDARD",
+   "loi_can_sua": [
+    "Bánh xe có gai nhọn trông như bánh nan hoa, chưa rõ là bánh xích tuyết",
+    "Hình khối còn thô, ít chi tiết cơ khí (cản, gương, đèn, khung gầm)",
+    "Bạt phủ phẳng, thiếu nếp gấp và độ bẩn/mòn của vật liệu",
+    "Nền tối đơn điệu, chưa có sương mù hay ánh sáng nhấn tạo không khí bí ẩn",
+    "Ca bin phía sau thùng có kiểu dáng lạ, tỷ lệ chưa đúng với xe tải Liên Xô thật"
+   ],
+   "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
    "tu_kiem_tra": "đã xem preview 2 góc: cabin ô liu, nắp ca-pô, lưới tản nhiệt dọc, thùng bạt vòm có sườn, 6 bánh xích chống trượt; 8 976 tam giác"
   },
   {
@@ -4990,13 +4996,18 @@
     "KA15"
    ],
    "dung_chung": true,
-   "trang_thai": "Đã dựng, chờ QA",
-   "diem_qa": null,
-   "xep_loai": "",
+   "trang_thai": "Đạt QA",
+   "diem_qa": 6.4,
+   "xep_loai": "PASS STANDARD",
    "loi_can_sua": [
+    "Hai biến thể châu Âu 1890 và Úc 1948 trông khá giống nhau, chỉ khác nhẹ ở tỷ lệ và buồng lái",
+    "Tender và buồng lái dạng khối hộp thô, ít chi tiết như ống, van, tay biên",
+    "Khói phẳng, mờ và hơi giống sprite",
+    "Toa gỗ khá đơn giản, thiếu chi tiết cửa và bậc lên xuống",
+    "Nền và đường ray tối, ít sương hay khói để tăng không khí bí ẩn",
     "toa than là khối đen trơn, ít chi tiết"
    ],
-   "bang_chung_qa": "",
+   "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
    "tu_kiem_tra": "đã xem preview: đầu máy hơi nước (nồi hơi, vòm, đai đồng, ống khói, bánh dẫn + thanh truyền), toa than, toa gỗ cửa sổ sáng, khói + hơi nước động; biến thể opts.variant=\"au\" xanh + gạt trâu; 30 004 tam giác"
   },
   {
@@ -5014,11 +5025,19 @@
     "KA08"
    ],
    "dung_chung": false,
-   "trang_thai": "Đã dựng, chờ QA",
-   "diem_qa": null,
-   "xep_loai": "",
-   "loi_can_sua": [],
-   "bang_chung_qa": "",
+   "trang_thai": "Đạt QA",
+   "diem_qa": 6.2,
+   "xep_loai": "PASS STANDARD",
+   "loi_can_sua": [
+    "Mô tả yêu cầu hai cột buồm nhưng chỉ thấy rõ một cột chính, cột thứ hai mờ hoặc khuất",
+    "Buồm màu trắng ngà, chưa xám như mô tả",
+    "Buồm phẳng, thiếu nếp vải và độ phồng gió",
+    "Dây buồm mảnh, thưa, thiếu chi tiết",
+    "Thân tàu thấp, ít chi tiết gỗ, chỉ có một đường sọc trắng",
+    "Mặt biển phẳng, thiếu sóng, phản chiếu sáng chỉ ở một khung",
+    "Khung hình cắt mất đỉnh cột buồm"
+   ],
+   "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
    "tu_kiem_tra": "đã xem preview: brigantine thân đen sọc mớn nước, boong ván, 2 cột buồm, 4 buồm vuông + buồm gaff + buồm tam giác, dây chằng; biển động + sương; 23 738 tam giác"
   },
   {
@@ -5036,11 +5055,18 @@
     "KA09"
    ],
    "dung_chung": false,
-   "trang_thai": "Đã dựng, chờ QA",
-   "diem_qa": null,
-   "xep_loai": "",
-   "loi_can_sua": [],
-   "bang_chung_qa": "",
+   "trang_thai": "Đạt QA",
+   "diem_qa": 5.6,
+   "xep_loai": "PASS BASIC",
+   "loi_can_sua": [
+    "Thân tàu trông như tấm phẳng nổi trên mặt nước, đáy lơ lửng, không có đường nước và bọt sóng",
+    "Thượng tầng và boong khá thô, ít chi tiết như lan can, xuồng cứu sinh, tời hàng",
+    "Cột buồm và dây chằng quá mảnh, dây lơ lửng thiếu logic, một cột kết thúc ở khoảng không",
+    "Mặt biển phẳng, vệt phản chiếu sáng ở khung trái trông như vệt vá",
+    "Không thấy hầm hàng hay thiết bị tiếp tế rõ ràng, ống khói đơn giản",
+    "Khói là mảng mờ chưa có thể tích"
+   ],
+   "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
    "tu_kiem_tra": "đã xem preview: tàu tiếp tế hơi nước thân đen đáy đỏ, cabin trắng, ống khói đen viền, xuồng cứu sinh, khói đen bay; 22 922 tam giác"
   },
   {
@@ -5058,13 +5084,18 @@
     "KA05"
    ],
    "dung_chung": false,
-   "trang_thai": "Đã dựng, chờ QA",
-   "diem_qa": null,
-   "xep_loai": "",
+   "trang_thai": "Đạt QA",
+   "diem_qa": 6.3,
+   "xep_loai": "PASS STANDARD",
    "loi_can_sua": [
+    "Vây đuôi thấp, nhỏ, chưa đủ nổi bật như xe Mỹ thập niên 1960",
+    "Thân xe thiếu chi tiết, bề mặt phẳng, chất liệu sơn trắng chưa có độ bóng",
+    "Đèn pha tròn nhỏ, lưới tản nhiệt đơn giản",
+    "Ánh sáng khá phẳng, ít không khí bí ẩn điện ảnh, nền trống",
+    "Kính xe mờ đục, không có nội thất",
     "thân hơi vuông khối, ít đường cong"
    ],
-   "bang_chung_qa": "",
+   "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
    "tu_kiem_tra": "đã xem preview: sedan Mỹ 1960s trắng có vây đuôi, viền crôm, cản crôm, đèn tròn đôi; 10 344 tam giác"
   },
   {
@@ -5084,11 +5115,18 @@
     "KA25"
    ],
    "dung_chung": true,
-   "trang_thai": "Đã dựng, chờ QA",
-   "diem_qa": null,
-   "xep_loai": "",
-   "loi_can_sua": [],
-   "bang_chung_qa": "",
+   "trang_thai": "Đạt QA",
+   "diem_qa": 5.8,
+   "xep_loai": "PASS BASIC",
+   "loi_can_sua": [
+    "Hình khối rất low-poly, thân xe phẳng và thiếu chi tiết",
+    "Mui vinyl không rõ, chỉ thấy kính và mui tối mờ, chưa thể hiện chất liệu vinyl",
+    "Màu xanh nhạt hơi nhạt và bệt, thiếu phản xạ và chiều sâu chất liệu",
+    "Bánh xe và hốc bánh đơn giản, lốp thiếu chi tiết",
+    "Ánh sáng phẳng, chưa có không khí bí ẩn điện ảnh rõ rệt, nền xám trống",
+    "Thiếu chi tiết như tay nắm cửa, gương, biển số, viền chrome"
+   ],
+   "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
    "tu_kiem_tra": "đã xem preview: coupe/sedan 1970s xanh nhạt mui vinyl xanh đậm, đèn chữ nhật, cản crôm; 6 246 tam giác"
   },
   {
@@ -5106,11 +5144,19 @@
     "KA11"
    ],
    "dung_chung": false,
-   "trang_thai": "Đã dựng, chờ QA",
-   "diem_qa": null,
-   "xep_loai": "",
-   "loi_can_sua": [],
-   "bang_chung_qa": "",
+   "trang_thai": "Đạt QA",
+   "diem_qa": 6.2,
+   "xep_loai": "PASS STANDARD",
+   "loi_can_sua": [
+    "Cầu thang sau chỉ thấy mờ nhạt ở góc nhìn phải, khó nhận ra là đang thả xuống",
+    "Động cơ thứ ba ở giữa đuôi (cửa hút gió chữ S) không rõ ràng, nhìn chỉ thấy hai động cơ bên thân",
+    "Cánh quá mỏng và phẳng, thiếu chi tiết như flap hay động cơ phụ",
+    "Phần mũi và buồng lái thô, kính lái ít chi tiết",
+    "Sơn hãng hư cấu chỉ là một sọc xanh mỏng, chưa có tên hay logo hư cấu",
+    "Mặt đất tối đơn điệu, có vài vệt sáng và chấm xanh lạc lõng",
+    "Vùng sáng bloom hơi chói trên thân máy bay làm mất chi tiết"
+   ],
+   "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
    "tu_kiem_tra": "đã xem preview: máy bay 3 động cơ đuôi chữ T, cánh xuôi, cầu thang sau mở, sơn hãng hư cấu (sọc teal/cam, không logo thật), đèn beacon nhấp nháy; 8 240 tam giác"
   },
   {
@@ -5129,11 +5175,17 @@
     "KA18"
    ],
    "dung_chung": true,
-   "trang_thai": "Đã dựng, chờ QA",
-   "diem_qa": null,
-   "xep_loai": "",
-   "loi_can_sua": [],
-   "bang_chung_qa": "",
+   "trang_thai": "Đạt QA",
+   "diem_qa": 6.3,
+   "xep_loai": "PASS STANDARD",
+   "loi_can_sua": [
+    "Mô hình low-poly khá thô, ít chi tiết như tay nắm cửa, gương chiếu hậu, biển số",
+    "Đèn đỏ trên nóc là khối phẳng, không có độ phát sáng hay thấu kính",
+    "Không có chữ hay huy hiệu cảnh sát Nhật nên đặc trưng quốc gia còn yếu",
+    "Nền xám phẳng, thiếu khói hoặc sương để tạo không khí bí ẩn",
+    "Kính xe và bánh xe đơn giản, ít phản chiếu"
+   ],
+   "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
    "tu_kiem_tra": "đã xem preview: xe cảnh sát kiểu Nhật trắng/đen, đèn mui đỏ nhấp nháy, biển số trống, không chữ/huy hiệu thật; 6 572 tam giác"
   },
   {
@@ -5152,13 +5204,19 @@
     "KA21"
    ],
    "dung_chung": true,
-   "trang_thai": "Đã dựng, chờ QA",
-   "diem_qa": null,
-   "xep_loai": "",
+   "trang_thai": "Đạt QA",
+   "diem_qa": 5.4,
+   "xep_loai": "PASS BASIC",
    "loi_can_sua": [
+    "Chỉ có một kiểu xe hiện đại low-floor, không phân biệt được biến thể Na Uy 1970 và Ireland 2009",
+    "Thiết kế kiểu thập niên 2000 nên không đúng thời kỳ cho biến thể 1970",
+    "Hình khối thô, cửa là mảng đen phẳng, thiếu chi tiết như gương chiếu hậu, tay nắm, biển số",
+    "Bảng điểm đến phát sáng quá chói, bị cháy sáng",
+    "Bánh xe nhỏ, thiếu chi tiết; kính đen đặc không có phản chiếu",
+    "Không có dấu hiệu quốc gia nào (màu sơn, biển số, kiểu chữ)",
     "bản 1970 trông hơi hiện đại (thân hộp phẳng)"
    ],
-   "bang_chung_qa": "",
+   "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
    "tu_kiem_tra": "đã xem preview: xe buýt châu Âu đỏ/kem 1970 (variant \"ie\" trắng/xanh 2009), cửa sổ dải, cửa gấp; 5 476 tam giác"
   },
   {
@@ -5181,14 +5239,20 @@
     "KA30"
    ],
    "dung_chung": true,
-   "trang_thai": "Đã dựng, chờ QA",
-   "diem_qa": null,
-   "xep_loai": "",
+   "trang_thai": "Đạt QA",
+   "diem_qa": 5.6,
+   "xep_loai": "PASS BASIC",
    "loi_can_sua": [
+    "Ngựa rất thô: thân hình trụ, chân gầy như que, đầu thiếu tự nhiên",
+    "Tỷ lệ ngựa so với xe chưa hợp lý, ngựa hơi nhỏ ở góc nhìn bên phải",
+    "Mui đen nhỏ, hình khối đơn giản, ít chi tiết như đèn lồng, ghế, dây cương",
+    "Ánh sáng phẳng và tối, thiếu rim light tạo không khí bí ẩn; nền xám trống",
+    "Dây kéo và càng xe mảnh, kết nối ngựa với xe chưa rõ ràng",
+    "Nhiễu hạt và độ phân giải thấp làm mất chi tiết",
     "ngựa cách điệu, hơi giống đồ chơi gỗ",
     "thùng sau còn khối"
    ],
-   "bang_chung_qa": "",
+   "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
    "tu_kiem_tra": "đã xem preview: xe ngựa buggy TK19 mui gấp, ghế lái, đèn lồng, 4 bánh nan gỗ, càng + ngựa dáng tiện (lathe) có bước đi; 9 736 tam giác"
   },
   {
@@ -5209,11 +5273,17 @@
     "KA27"
    ],
    "dung_chung": true,
-   "trang_thai": "Đã dựng, chờ QA",
-   "diem_qa": null,
-   "xep_loai": "",
-   "loi_can_sua": [],
-   "bang_chung_qa": "",
+   "trang_thai": "Đạt QA",
+   "diem_qa": 6.0,
+   "xep_loai": "PASS STANDARD",
+   "loi_can_sua": [
+    "Biến thể xe cảnh sát không rõ: không có đèn hiệu trên nóc, không có sọc hay huy hiệu",
+    "Thân xe quá tối, mất chi tiết ở phần thân và kính",
+    "Hình khối hơi góc cạnh, chưa thật sự bo tròn như mô tả",
+    "Cửa sổ và nóc xe thô, phần đuôi giống hộp",
+    "Phần chắn bùn lớn chưa đủ nổi bật"
+   ],
+   "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
    "tu_kiem_tra": "đã xem preview: Ford 1940s thân tròn, chắn bùn rời, bậc lên xuống, lưới tản nhiệt dọc, đèn pha trên chắn bùn, lốp trắng viền; opts.police = cửa trắng + còi đỏ, không huy hiệu; 10 612 tam giác"
   },
   {
@@ -5231,13 +5301,19 @@
     "KA28"
    ],
    "dung_chung": false,
-   "trang_thai": "Đã dựng, chờ QA",
-   "diem_qa": null,
-   "xep_loai": "",
+   "trang_thai": "Đạt QA",
+   "diem_qa": 5.3,
+   "xep_loai": "PASS BASIC",
    "loi_can_sua": [
+    "Hình khối quá thô, low-poly, thân góc cạnh chứ không tròn như mô tả",
+    "Không giống rõ Fiat 500/600, thiếu lưới tản nhiệt và đặc trưng nhận diện",
+    "Mặt đường trông như sàn phẳng, không phải đường đất; thiếu bụi, vết bánh",
+    "Bánh xe nhỏ, lún sâu vào thân, tỷ lệ gầm xe không hợp lý",
+    "Cửa sổ bên và chi tiết cửa, tay nắm, gương còn thiếu",
+    "Chất liệu sơn phẳng, thiếu phản chiếu; ánh sáng chưa tạo không khí bí ẩn rõ rệt",
     "chưa thật tròn như nguyên mẫu, hơi khối"
    ],
-   "bang_chung_qa": "",
+   "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
    "tu_kiem_tra": "đã xem preview: Fiat nhỏ 1970s màu be, thân tròn, mui vải, khe tản nhiệt sau; 6 852 tam giác"
   },
   {
@@ -5256,11 +5332,17 @@
     "KA20"
    ],
    "dung_chung": true,
-   "trang_thai": "Đã dựng, chờ QA",
-   "diem_qa": null,
-   "xep_loai": "",
-   "loi_can_sua": [],
-   "bang_chung_qa": "",
+   "trang_thai": "Đạt QA",
+   "diem_qa": 6.3,
+   "xep_loai": "PASS STANDARD",
+   "loi_can_sua": [
+    "Giỏ trước trông như hộp phẳng, thiếu chi tiết đan và không gắn chắc vào ghi đông",
+    "Ghi đông ở góc nhìn trái quá nhỏ, gần như không thấy",
+    "Khung xe mảnh, thiếu chi tiết như bàn đạp, xích, phanh, đèn",
+    "Ánh sáng khá phẳng, nền xám thiếu chiều sâu và khói sương bí ẩn",
+    "Hai góc nhìn có bánh trước và bánh sau chênh tỷ lệ do phối cảnh"
+   ],
+   "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
    "tu_kiem_tra": "đã xem preview: xe đạp cổ khung thép, bánh 32 nan, yên da, giỏ mây, chắn bùn; 3 992 tam giác"
   },
   {
@@ -5278,13 +5360,19 @@
     "KA04"
    ],
    "dung_chung": false,
-   "trang_thai": "Đã dựng, chờ QA",
-   "diem_qa": null,
-   "xep_loai": "",
+   "trang_thai": "Đạt QA",
+   "diem_qa": 5.6,
+   "xep_loai": "PASS BASIC",
    "loi_can_sua": [
+    "Ngựa quá thô: thân hình ống, chân mảnh như que, đầu thiếu tự nhiên",
+    "Tỷ lệ ngựa so với xe kém, ngựa nhỏ và không đủ sức kéo",
+    "Càng xe nối với ngựa chưa thuyết phục, dây kéo/yên cương sơ sài",
+    "Đống rơm là khối nhẵn kem, thiếu kết cấu rơm; chỉ có vài sợi rơm lẻ",
+    "Ánh sáng phẳng, nền xám trống, thiếu không khí bí ẩn điện ảnh (sương, ánh sáng cạnh)",
+    "Thùng xe và gỗ ít chi tiết, màu gỗ thiếu cũ kỹ, không có nét đặc trưng Bavaria",
     "ngựa cách điệu (dùng chung với PT010)"
    ],
-   "bang_chung_qa": "",
+   "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
    "tu_kiem_tra": "đã xem preview: xe kéo nông trại ván gỗ chở đống rơm mịn có sợi, 2 bánh lớn, càng + ngựa; 7 920 tam giác"
   },
   {
@@ -5302,13 +5390,19 @@
     "KA06"
    ],
    "dung_chung": false,
-   "trang_thai": "Đã dựng, chờ QA",
-   "diem_qa": null,
-   "xep_loai": "",
+   "trang_thai": "Đạt QA",
+   "diem_qa": 5.8,
+   "xep_loai": "PASS BASIC",
    "loi_can_sua": [
+    "Cần lấy điện (trolley pole) rất mảnh, chỉ thấy rõ ở một góc nhìn, thiếu dây điện trên cao",
+    "Hình khối thô, hộp phẳng; đầu toa gần như đen, thiếu chi tiết như đèn pha, cản, bậc lên xuống",
+    "Bogie và bánh xe nhỏ, sơ sài, toa trông hơi nổi so với đường ray",
+    "Mặt đường nền lặp họa tiết, không giống mặt phố lát; đường ray mờ",
+    "Ánh sáng phẳng, thiếu điểm nhấn điện ảnh và sương mù tạo bí ẩn",
+    "Cửa sổ trống đen, không có nội thất hay ghế",
     "đầu xe hơi trơn"
    ],
-   "bang_chung_qa": "",
+   "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
    "tu_kiem_tra": "đã xem preview: xe điện mặt đất New Orleans 1919 xanh/kem/đỏ, mái monitor, cần lấy điện + dây trên cao, giá chuyển hướng, đường ray lát đá; 8 986 tam giác"
   },
   {
@@ -6110,11 +6204,17 @@
     "KA12"
    ],
    "dung_chung": true,
-   "trang_thai": "Đã dựng, chờ QA",
-   "diem_qa": null,
-   "xep_loai": "",
-   "loi_can_sua": [],
-   "bang_chung_qa": "",
+   "trang_thai": "Đạt QA",
+   "diem_qa": 6.3,
+   "xep_loai": "PASS STANDARD",
+   "loi_can_sua": [
+    "Tuyết rơi gần như thẳng/lộn xộn, chưa thấy rõ hướng bay ngang theo gió",
+    "Hạt khá đồng đều về kích thước, thiếu lớp xa/gần và motion blur để tạo chiều sâu",
+    "Lều đen dạng khối thô, đứng trơ trội, thiếu tuyết bám và tương tác với bão",
+    "Nền cây mờ phẳng, tương phản thấp, chưa có sương gió thổi mạnh",
+    "Các khung thời gian khá giống nhau, khó thấy độ đặc thay đổi"
+   ],
+   "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
    "tu_kiem_tra": "đã xem contact sheet 4 mốc: bông tuyết gần/xa bay ngang theo gió, sương gió lùa trôi, rừng thông phủ tuyết; mật độ opts.density"
   },
   {
@@ -6138,11 +6238,17 @@
     "KA30"
    ],
    "dung_chung": true,
-   "trang_thai": "Đã dựng, chờ QA",
-   "diem_qa": null,
-   "xep_loai": "",
-   "loi_can_sua": [],
-   "bang_chung_qa": "",
+   "trang_thai": "Đạt QA",
+   "diem_qa": 6.4,
+   "xep_loai": "PASS STANDARD",
+   "loi_can_sua": [
+    "Sương hơi mờ phẳng, ít thấy khối thể tích và tia sáng (god rays) quanh đèn",
+    "Nền và mặt đường quá đơn giản, thiếu chi tiết tạo chiều sâu",
+    "Chuyển động giữa các khung khó nhận ra, sương trông như các lớp mờ",
+    "Chưa thấy biến thể vàng cho London trong contact sheet",
+    "Đèn đường ít tạo quầng sáng và không chiếu sáng sương xung quanh"
+   ],
+   "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
    "tu_kiem_tra": "đã xem 4 mốc: các mảng sương lớn trôi ngang chậm quanh cột đèn đường; opts.variant=\"london\" ngả vàng"
   },
   {
@@ -6189,11 +6295,17 @@
     "KA30"
    ],
    "dung_chung": true,
-   "trang_thai": "Đã dựng, chờ QA",
-   "diem_qa": null,
-   "xep_loai": "",
-   "loi_can_sua": [],
-   "bang_chung_qa": "",
+   "trang_thai": "Đạt QA",
+   "diem_qa": 6.3,
+   "xep_loai": "PASS STANDARD",
+   "loi_can_sua": [
+    "Vignette khá nhẹ, tối viền chưa đủ rõ ở các góc",
+    "Hạt phim dạng nhiễu tĩnh đồng đều, hơi giống nhiễu số hơn hạt film",
+    "Vết xước dọc chỉ là một đường mảnh, ít biến đổi giữa các khung",
+    "Thiếu hiệu ứng nhấp nháy độ sáng và bụi/đốm để tăng cảm giác tư liệu cũ",
+    "Cảnh nền (ghế, khung tranh) phẳng, chi tiết thấp"
+   ],
+   "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
    "tu_kiem_tra": "đã xem 4 mốc: hạt phim đổi mỗi khung 24 fps, vệt xước dọc xuất hiện/biến mất, đốm bụi, tối viền; lớp phủ clip-space dùng được mọi cảnh (opts.strength)"
   },
   {
@@ -6240,11 +6352,16 @@
     "KA30"
    ],
    "dung_chung": true,
-   "trang_thai": "Đã dựng, chờ QA",
-   "diem_qa": null,
-   "xep_loai": "",
-   "loi_can_sua": [],
-   "bang_chung_qa": "",
+   "trang_thai": "Đạt QA",
+   "diem_qa": 6.4,
+   "xep_loai": "PASS STANDARD",
+   "loi_can_sua": [
+    "Hạt bụi nhỏ, đều và hơi giống nhiễu/tuyết, ít đa dạng kích thước và độ sáng",
+    "Chùm sáng khá phẳng, thiếu khói/sương volumetric và độ mờ dần tự nhiên",
+    "Hộp ở góc khung trông thô, ít chi tiết, chưa góp phần tạo bối cảnh bí ẩn",
+    "Chuyển động giữa các mốc thời gian khó nhận ra, ít hạt bắt sáng lấp lánh hoặc hạt gần camera mờ nét"
+   ],
+   "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
    "tu_kiem_tra": "đã xem 4 mốc: chùm sáng xiên từ cửa sổ, hạt bụi chỉ sáng khi nằm trong nón sáng, lấp lánh + trôi chậm"
   },
   {
@@ -6264,13 +6381,18 @@
     "KA12"
    ],
    "dung_chung": true,
-   "trang_thai": "Đã dựng, chờ QA",
-   "diem_qa": null,
-   "xep_loai": "",
+   "trang_thai": "Đạt QA",
+   "diem_qa": 6.2,
+   "xep_loai": "PASS STANDARD",
    "loi_can_sua": [
+    "Dấu chân nhỏ, mờ, độ tương phản thấp nên khó đọc ở khung hình rộng",
+    "Dấu chân trông như các vệt tròn phẳng, chưa có độ lún, bóng đổ hay gờ tuyết",
+    "Hạt tuyết rơi thưa, to nhỏ không đều, vài đốm sáng bokeh quá lớn",
+    "Sự thay đổi giữa các mốc thời gian chưa rõ: chuỗi hiện dần và độ mờ phủ khá giống nhau",
+    "Nền trống, thiếu chiều sâu và chi tiết bề mặt tuyết",
     "nền tuyết phẳng, ít gợn"
    ],
-   "bang_chung_qa": "",
+   "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
    "tu_kiem_tra": "đã xem 4 mốc: dấu giày hiện lần lượt thành vệt đi, rồi bị tuyết rơi phủ mờ dần"
   },
   {
@@ -6293,11 +6415,17 @@
     "KA26"
    ],
    "dung_chung": true,
-   "trang_thai": "Đã dựng, chờ QA",
-   "diem_qa": null,
-   "xep_loai": "",
-   "loi_can_sua": [],
-   "bang_chung_qa": "",
+   "trang_thai": "Đạt QA",
+   "diem_qa": 6.0,
+   "xep_loai": "PASS STANDARD",
+   "loi_can_sua": [
+    "Giọt nước trên kính trông như bong bóng/vòng tròn nhỏ, chưa có vệt chảy dài rõ ràng",
+    "Mặt nền phía dưới phẳng, tối, thiếu chi tiết và phản chiếu ướt",
+    "Các nguồn sáng bokeh là chấm tròn cứng, thiếu độ nhòe qua kính mưa",
+    "Bốn mốc thời gian gần như giống nhau, chuyển động khó đọc qua ảnh tĩnh",
+    "Mưa quá đồng đều, thiếu lớp xa gần và độ sâu"
+   ],
+   "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
    "tu_kiem_tra": "đã xem 4 mốc: vệt mưa xiên rơi, bắn tóe sát đất, giọt nước + vệt chảy trên kính phía trước camera, đèn đường nhòe xa"
   },
   {
@@ -6319,11 +6447,18 @@
     "KA25"
    ],
    "dung_chung": true,
-   "trang_thai": "Đã dựng, chờ QA",
-   "diem_qa": null,
-   "xep_loai": "",
-   "loi_can_sua": [],
-   "bang_chung_qa": "",
+   "trang_thai": "Đạt QA",
+   "diem_qa": 5.6,
+   "xep_loai": "PASS BASIC",
+   "loi_can_sua": [
+    "Sóng dạng dải ngang mịn như lớp sáp, thiếu đỉnh sóng và chuyển động vỡ sóng thực",
+    "Bọt trắng là các mảng phẳng, thiếu độ xốp và kết cấu bọt",
+    "Bãi cát có các mảng cát nổi lên giữa nước trông như lỗi, không giống thủy triều tự nhiên",
+    "Hai khối đá thô, nhìn như vật đặt rời, không có bọt hay nước bao quanh",
+    "Chói sáng trắng gắt ở giữa, đường phản chiếu dọc bất tự nhiên",
+    "Các mốc thời gian thay đổi ít, chuyển động sóng vỗ lên bờ chưa rõ"
+   ],
+   "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
    "tu_kiem_tra": "đã xem 4 mốc: sóng chạy vào bờ, ngọn sóng trắng theo độ dốc, dải bọt ren tiến lùi trên cát, đá ven bờ"
   },
   {
@@ -6341,11 +6476,18 @@
     "KA09"
    ],
    "dung_chung": false,
-   "trang_thai": "Đã dựng, chờ QA",
-   "diem_qa": null,
-   "xep_loai": "",
-   "loi_can_sua": [],
-   "bang_chung_qa": "",
+   "trang_thai": "Đạt QA",
+   "diem_qa": 5.8,
+   "xep_loai": "PASS BASIC",
+   "loi_can_sua": [
+    "Tháp rất đơn giản, thiếu chi tiết (không có sọc, ban công, cửa, lan can)",
+    "Chùm sáng trông phẳng, giống hình nón 2D, thiếu cảm giác thể tích và bụi sương trong chùm",
+    "Đảo/đá nền mờ và dẹt, thiếu chất liệu, không có sóng biển",
+    "Sương mù nền yếu, bầu trời trống, thiếu không khí bí ẩn",
+    "Khung 1 hai chùm lệch nhau, khung 3 có chùm không đối xứng, chuyển động quay hơi khó đọc",
+    "Không có halo hoặc glow quanh đèn, tháp trắng bệt không có ánh sáng phản chiếu"
+   ],
+   "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
    "tu_kiem_tra": "đã xem 4 mốc: hai tia đèn hải đăng quét vòng trong sương, khung cuối đèn tắt đột ngột (opts.offAt)"
   },
   {
@@ -8013,7 +8155,7 @@
    "xep_loai": "",
    "loi_can_sua": [],
    "bang_chung_qa": "",
-   "tu_kiem_tra": "đo: -20.0 LUFS, TP -2.8 dBTP, 60.63 s, im lặng 0%, chênh mức đầu/cuối 2.04 dB (50 ms); chưa xem ảnh phổ"
+   "tu_kiem_tra": "đo: -19.9 LUFS, TP -4.2 dBTP, 60.63 s, im lặng 0%, chênh mức đầu/cuối 0.56 dB (50 ms); chưa xem ảnh phổ"
   },
   {
    "id": "NH003",
@@ -8089,18 +8231,18 @@
    "xep_loai": "",
    "loi_can_sua": [],
    "bang_chung_qa": "",
-   "tu_kiem_tra": "đo: -20.0 LUFS, TP -7.5 dBTP, 80.0 s, im lặng 0%, chênh mức đầu/cuối 0.18 dB (50 ms); chưa xem ảnh phổ"
+   "tu_kiem_tra": "đo: -20.0 LUFS, TP -8.0 dBTP, 80.0 s, im lặng 0%, chênh mức đầu/cuối 0.14 dB (50 ms); chưa xem ảnh phổ"
   },
   {
    "id": "NH006",
    "hang_muc": "Nhạc nền",
    "ten": "Biển cả u tịch",
-   "mo_ta": "Cello dài hòa cùng sóng tổng hợp và chuông phao, gợi cảm giác cô độc giữa biển.",
-   "duong_dan": "",
-   "preview": "",
-   "nguon": "",
-   "giay_phep": "",
-   "nguon_goc": "",
+   "mo_ta": "Ambient biển 96 s vòng lặp (Rê Dorian): cello hát những câu dài chậm, drone trầm Rê, sóng biển tổng hợp nhẹ ở lớp xa (nhịp ~9 s), chuông phao xa ngân vang, pad nhẹ — cho các vụ trên biển/hải đăng.",
+   "duong_dan": "cine3d/kinhdi/audio/out/NH006.ogg",
+   "preview": "cine3d/kinhdi/previews/NH006.png",
+   "nguon": "procedural numpy (kinhdi/audio/music.py#NH006, dsp.py)",
+   "giay_phep": "MIT (mã dự án), âm thanh thuộc dự án",
+   "nguon_goc": "Mới",
    "tai_su_dung_tu": "ACE-Step track 5",
    "video_su_dung": [
     "KA02",
@@ -8109,23 +8251,23 @@
     "KA21"
    ],
    "dung_chung": true,
-   "trang_thai": "Chưa dựng",
+   "trang_thai": "Đã dựng, chờ QA",
    "diem_qa": null,
    "xep_loai": "",
    "loi_can_sua": [],
    "bang_chung_qa": "",
-   "tu_kiem_tra": ""
+   "tu_kiem_tra": "đo: -20.0 LUFS, TP -7.5 dBTP, 96.0 s, im lặng 0%, chênh mức đầu/cuối 0.42 dB (50 ms); chưa xem ảnh phổ"
   },
   {
    "id": "NH007",
    "hang_muc": "Nhạc nền",
    "ten": "Hộp nhạc méo",
-   "mo_ta": "Giai điệu hộp nhạc lệch tông và chậm dần, gây rợn nhẹ.",
-   "duong_dan": "",
-   "preview": "",
-   "nguon": "",
-   "giay_phep": "",
-   "nguon_goc": "",
+   "mo_ta": "Nhạc hộp kiểu cũ 64 s vòng lặp (3/4, La thứ, ~90 bpm): giai điệu tự sáng tác chơi trên răng lược kim loại (tổng hợp cộng tính, mỗi răng lệch ±20 cent), bè đệm hợp âm rải, cao độ trôi rất nhẹ như lò xo yếu dần; ở cuối chậm lại rồi tiếng lên dây cót lách cách nối về đầu.",
+   "duong_dan": "cine3d/kinhdi/audio/out/NH007.ogg",
+   "preview": "cine3d/kinhdi/previews/NH007.png",
+   "nguon": "procedural numpy (kinhdi/audio/music.py#NH007, dsp.py)",
+   "giay_phep": "MIT (mã dự án), âm thanh thuộc dự án",
+   "nguon_goc": "Mới",
    "tai_su_dung_tu": "",
    "video_su_dung": [
     "KA04",
@@ -8133,23 +8275,25 @@
     "KA23"
    ],
    "dung_chung": true,
-   "trang_thai": "Chưa dựng",
+   "trang_thai": "Đã dựng, chờ QA",
    "diem_qa": null,
    "xep_loai": "",
-   "loi_can_sua": [],
+   "loi_can_sua": [
+    "chỉ số đo chưa đạt"
+   ],
    "bang_chung_qa": "",
-   "tu_kiem_tra": ""
+   "tu_kiem_tra": "đo: -19.9 LUFS, TP -5.7 dBTP, 64.0 s, im lặng 2%, chênh mức đầu/cuối 23.92 dB (50 ms); chưa xem ảnh phổ"
   },
   {
    "id": "NH008",
    "hang_muc": "Nhạc nền",
    "ten": "Synth thập niên 1980",
-   "mo_ta": "Synth analog arpeggio tối với drum machine thưa.",
-   "duong_dan": "",
-   "preview": "",
-   "nguon": "",
-   "giay_phep": "",
-   "nguon_goc": "",
+   "mo_ta": "Synth thập niên 80 77 s vòng lặp (100 bpm, La thứ, Am – F – Dm – E): arpeggio móc kép qua lọc cộng hưởng mở/đóng chậm, bass vuông móc đơn, pad saw lệch tông, trống tối giản (kick, snare nửa nhịp có reverb cổng, hi-hat khẽ) — tông điều tra lạnh, nhịp đều.",
+   "duong_dan": "cine3d/kinhdi/audio/out/NH008.ogg",
+   "preview": "cine3d/kinhdi/previews/NH008.png",
+   "nguon": "procedural numpy (kinhdi/audio/music.py#NH008, dsp.py)",
+   "giay_phep": "MIT (mã dự án), âm thanh thuộc dự án",
+   "nguon_goc": "Mới",
    "tai_su_dung_tu": "",
    "video_su_dung": [
     "KA05",
@@ -8157,23 +8301,23 @@
     "KA14"
    ],
    "dung_chung": true,
-   "trang_thai": "Chưa dựng",
+   "trang_thai": "Đã dựng, chờ QA",
    "diem_qa": null,
    "xep_loai": "",
    "loi_can_sua": [],
    "bang_chung_qa": "",
-   "tu_kiem_tra": ""
+   "tu_kiem_tra": "đo: -20.0 LUFS, TP -5.3 dBTP, 76.8 s, im lặng 0%, chênh mức đầu/cuối 0.17 dB (50 ms); chưa xem ảnh phổ"
   },
   {
    "id": "NH009",
    "hang_muc": "Nhạc nền",
    "ten": "Vĩ cầm Victorian",
-   "mo_ta": "Vĩ cầm và harmonium chậm rãi mang màu sắc thế kỷ 19, kèm tiếng lạo xạo đĩa.",
-   "duong_dan": "",
-   "preview": "",
-   "nguon": "",
-   "giay_phep": "",
-   "nguon_goc": "",
+   "mo_ta": "Nhạc thời Victoria 80 s vòng lặp (3/4, 72 bpm, Son thứ, Gm – Cm – D7 – Gm – E♭ – Cm – D – D7): đàn harmonium hơi thở ống bễ phồng/xẹp theo ô nhịp, violin chơi giai điệu tự sáng tác buồn, bass cello pizzicato nhẹ; xử lý thu âm cũ nhẹ (dải hẹp, rè, lạo xạo thưa).",
+   "duong_dan": "cine3d/kinhdi/audio/out/NH009.ogg",
+   "preview": "cine3d/kinhdi/previews/NH009.png",
+   "nguon": "procedural numpy (kinhdi/audio/music.py#NH009, dsp.py)",
+   "giay_phep": "MIT (mã dự án), âm thanh thuộc dự án",
+   "nguon_goc": "Mới",
    "tai_su_dung_tu": "",
    "video_su_dung": [
     "KA15",
@@ -8183,35 +8327,35 @@
     "KA30"
    ],
    "dung_chung": true,
-   "trang_thai": "Chưa dựng",
+   "trang_thai": "Đã dựng, chờ QA",
    "diem_qa": null,
    "xep_loai": "",
    "loi_can_sua": [],
    "bang_chung_qa": "",
-   "tu_kiem_tra": ""
+   "tu_kiem_tra": "đo: -20.0 LUFS, TP -7.8 dBTP, 80.0 s, im lặng 0%, chênh mức đầu/cuối 0.04 dB (50 ms); chưa xem ảnh phổ"
   },
   {
    "id": "NH010",
    "hang_muc": "Nhạc nền",
    "ten": "Ambient Bắc Âu",
-   "mo_ta": "Pad lạnh tối giản, giọng hát vocalise xa và tiếng gió nhẹ.",
-   "duong_dan": "",
-   "preview": "",
-   "nguon": "",
-   "giay_phep": "",
-   "nguon_goc": "",
+   "mo_ta": "Ambient Bắc Âu 96 s vòng lặp (Mi Aeolian): pad sine/tam giác tối giản đổi hợp âm rất chậm (Em – Cmaj7 – Am(add9) – Bm7, 24 s mỗi hợp âm), giọng hát vocalise xa không lời (nguyên âm “a/o” tổng hợp formant, vibrato) chìm trong reverb rất lớn, gió lạnh nhẹ — cho núi tuyết, rừng phương Bắc.",
+   "duong_dan": "cine3d/kinhdi/audio/out/NH010.ogg",
+   "preview": "cine3d/kinhdi/previews/NH010.png",
+   "nguon": "procedural numpy (kinhdi/audio/music.py#NH010, dsp.py)",
+   "giay_phep": "MIT (mã dự án), âm thanh thuộc dự án",
+   "nguon_goc": "Mới",
    "tai_su_dung_tu": "",
    "video_su_dung": [
     "KA03",
     "KA20"
    ],
    "dung_chung": true,
-   "trang_thai": "Chưa dựng",
+   "trang_thai": "Đã dựng, chờ QA",
    "diem_qa": null,
    "xep_loai": "",
    "loi_can_sua": [],
    "bang_chung_qa": "",
-   "tu_kiem_tra": ""
+   "tu_kiem_tra": "đo: -20.0 LUFS, TP -6.0 dBTP, 96.0 s, im lặng 0%, chênh mức đầu/cuối 0.1 dB (50 ms); chưa xem ảnh phổ"
   },
   {
    "id": "DH001",

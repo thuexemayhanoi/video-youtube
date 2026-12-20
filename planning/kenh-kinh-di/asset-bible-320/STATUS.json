@@ -61,13 +61,14 @@
    "ten": "Phương tiện",
    "ke_hoach": 15,
    "da_dung": 15,
-   "dat_qa": 0,
-   "diem_tb": null,
+   "dat_qa": 15,
+   "diem_tb": 5.92,
    "moi": 15,
    "tai_su_dung": 0,
    "dieu_chinh": 0,
    "bands": {
-    "—": 15
+    "PASS STANDARD": 8,
+    "PASS BASIC": 7
    }
   },
   "HC": {
@@ -87,13 +88,15 @@
    "ten": "Hiệu ứng hình ảnh",
    "ke_hoach": 25,
    "da_dung": 8,
-   "dat_qa": 0,
-   "diem_tb": null,
+   "dat_qa": 8,
+   "diem_tb": 6.12,
    "moi": 6,
    "tai_su_dung": 0,
    "dieu_chinh": 2,
    "bands": {
-    "—": 25
+    "PASS STANDARD": 6,
+    "PASS BASIC": 2,
+    "—": 17
    }
   },
   "AT": {
@@ -113,10 +116,10 @@
   "NH": {
    "ten": "Nhạc nền",
    "ke_hoach": 10,
-   "da_dung": 5,
+   "da_dung": 10,
    "dat_qa": 0,
    "diem_tb": null,
-   "moi": 4,
+   "moi": 9,
    "tai_su_dung": 0,
    "dieu_chinh": 1,
    "bands": {
@@ -139,9 +142,9 @@
  },
  "total": {
   "ke_hoach": 320,
-  "da_dung": 103,
-  "dat_qa": 73,
-  "moi": 78,
+  "da_dung": 108,
+  "dat_qa": 96,
+  "moi": 83,
   "tai_su_dung": 0,
   "dieu_chinh": 25
  }

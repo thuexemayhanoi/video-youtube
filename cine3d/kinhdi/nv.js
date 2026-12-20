@@ -6,7 +6,7 @@ import { OUTFIT } from './tp.js';
 
 // spec nhân vật: thân + trang phục (tên OUTFIT hoặc mảng lớp) + đạo cụ + tư thế
 export const CAST = {
-  NV001: { sex: 'f', age: 38, skin: SKIN.fair, hair: 'bob', hairColor: HAIR.chestnut, outfit: 'narrator', expr: 'calm', seed: 3 },
+  NV001: { sex: 'f', age: 38, skin: SKIN.fair, hair: 'bob', hairColor: HAIR.chestnut, outfit: 'narrator', glasses: 'wire', expr: 'calm', seed: 3 },
   NV002: { sex: 'm', age: 21, build: .9, height: 1.79, skin: SKIN.light, hair: 'crop', hairColor: HAIR.brown, outfit: 'climberM', props: [['backpack']], seed: 4 },
   NV003: { sex: 'f', age: 20, skin: SKIN.light, hair: 'braid', hairColor: HAIR.blond, outfit: 'TP001f', seed: 5 },
   NV004: { sex: 'm', age: 47, build: 1.1, skin: SKIN.fair, hair: 'under-hat', hairColor: HAIR.brown, beard: 'moustache', outfit: 'searcher', hold: { R: ['pole', [0, -.02, 0], [0, 0, 0]] }, poseAdd: { shoulderR: [-.35, 0, -.05], elbowR: [-.55, 0, 0] }, seed: 6 },
