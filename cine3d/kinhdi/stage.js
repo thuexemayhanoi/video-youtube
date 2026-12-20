@@ -1,0 +1,41 @@
+// Trang preview 1 tài sản: /kinhdi/preview.html?asset=NV001&w=960&h=540 → window.READY, window.render(t), window.META
+import * as THREE from 'three';
+import { setupRenderer, lightRig } from '../engine/looks.js';
+import { makePost } from '../engine/post.js';
+import { K, LOOK, moduleOf } from './lib/kit.js';
+
+const Q = new URLSearchParams(location.search);
+const W = +(Q.get('w') || 960), H = +(Q.get('h') || 540), ID = Q.get('asset');
+const ENVS = {
+  studio: { bg: '#15171c', fog: ['#15171c', 12, 40], light: { sun: 0xfff1dd, sunI: 2.2, sunDir: [4, 7, 5], fill: .45, sky: 0x8a96aa, ground: 0x1a1612, rim: 0x9fb4ff, rimI: 1.2 } },
+  night:  { bg: '#070a12', fog: ['#0b0f1a', 6, 34], light: { sun: 0x9fb0d8, sunI: .9, sunDir: [-5, 8, 3], fill: .22, sky: 0x334466, ground: 0x0a0a0c, rim: 0x7090ff, rimI: .9 } },
+  fog:    { bg: '#8d939a', fog: ['#8d939a', 3, 26], light: { sun: 0xe8ecf0, sunI: 1.1, sunDir: [3, 9, 2], fill: .8, sky: 0xc8d0d8, ground: 0x3a3a38, rim: 0xffffff, rimI: .3 } },
+  day:    { bg: '#9fb4c8', fog: ['#9fb4c8', 30, 140], light: { sun: 0xfff0d8, sunI: 2.6, sunDir: [6, 10, 4], fill: .6, sky: 0xbfd6ff, ground: 0x5a4a3a } },
+  none:   { bg: '#000000', fog: null, light: { fill: .3, sunI: .5 } },
+};
+
+async function main() {
+  const M = await moduleOf(ID); const A = M.ASSETS[ID]; if (!A) throw new Error('chưa có tài sản ' + ID);
+  const t0 = performance.now();
+  const B = await A.build(K, {});
+  const canvas = document.createElement('canvas'); canvas.width = W; canvas.height = H; document.getElementById('stage').appendChild(canvas);
+  const renderer = new THREE.WebGLRenderer({ canvas, antialias: false, preserveDrawingBuffer: true }); renderer.setPixelRatio(1); renderer.setSize(W, H, false);
+  const scene = new THREE.Scene(); setupRenderer(renderer, scene, LOOK);
+  const E = ENVS[B.env || 'studio'];
+  scene.background = new THREE.Color(E.bg); if (E.fog) scene.fog = new THREE.Fog(...E.fog);
+  if (!B.ownLights) lightRig(scene, LOOK, { ...E.light, ...(B.light || {}) });
+  scene.add(B.object);
+  // tự canh khung nếu tài sản không khai báo view
+  const box = new THREE.Box3().setFromObject(B.object), size = box.getSize(new THREE.Vector3()), ctr = box.getCenter(new THREE.Vector3());
+  const camera = new THREE.PerspectiveCamera(B.view?.fov || 35, W / H, .02, 2000);
+  if (B.view) { camera.position.set(...B.view.pos); camera.lookAt(new THREE.Vector3(...B.view.aim)); }
+  else { const r = Math.max(size.x, size.y * 1.3, size.z) * 1.6 + .3; camera.position.set(ctr.x + r * .55, ctr.y + size.y * .25, ctr.z + r); camera.lookAt(ctr); }
+  if (B.floor !== false && !B.view) { const f = new THREE.Mesh(new THREE.CircleGeometry(Math.max(size.x, size.z) * 2 + 2, 48), K.mat('ground', '#1e1f22')); f.rotation.x = -Math.PI / 2; f.position.y = box.min.y - .001; f.receiveShadow = true; scene.add(f); }
+  const post = makePost(renderer, scene, camera, W, H, LOOK);
+  const aim = B.view ? new THREE.Vector3(...B.view.aim) : ctr; post.sp.focus = camera.position.distanceTo(aim); post.sp.aper = B.aper ?? 8;
+  let tris = 0, meshes = 0; B.object.traverse(o => { if (o.isMesh) { meshes++; const g = o.geometry; tris += (g.index ? g.index.count : g.attributes.position.count) / 3; } });
+  window.META = { id: ID, name: A.name, buildMs: Math.round(performance.now() - t0), tris: Math.round(tris), meshes, size: size.toArray().map(v => +v.toFixed(2)), times: B.times || [0] };
+  window.render = t => { if (B.update) B.update(t, { camera, scene }); post.grade.uniforms.time && (post.grade.uniforms.time.value = t); post.comp.render(); };
+  window.render((B.times || [0])[0]); window.READY = true;
+}
+main().catch(e => { console.error(e); window.ERROR = String(e && e.stack || e); });

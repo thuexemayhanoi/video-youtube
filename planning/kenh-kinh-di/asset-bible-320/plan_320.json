@@ -1,0 +1,4541 @@
+{
+ "videos": {
+  "KA01": {
+   "needs": "Cần đèo tuyết Ural về đêm, chiếc lều bị rạch từ bên trong, dấu chân trên tuyết và rừng tuyết tùng với lửa trại đã tàn. Âm thanh gồm bão tuyết, gió núi và bước chân lún tuyết; không dựng thi thể.",
+   "key_scenes": [
+    "Nhóm leo núi dựng lều trên sườn dốc lúc chạng vạng",
+    "Chiếc lều rách bay phần phật trong bão đêm",
+    "Chuỗi dấu chân dẫn xuống bìa rừng tuyết tùng",
+    "Bàn hồ sơ so sánh các giả thuyết với kết luận lở tuyết 2020–2021"
+   ]
+  },
+  "KA02": {
+   "needs": "Cần bãi biển Somerton năm 1948, phòng gửi hành lý ở ga tàu, vali, sách thơ và mẩu giấy 'Tamám Shud' cùng dòng mật mã 3D. Âm thanh gồm sóng biển, còi tàu và tiếng giấy sột soạt; kết bằng phần giải mã danh tính qua ADN năm 2022.",
+   "key_scenes": [
+    "Bãi biển buổi sớm với dấu vết trên cát, không dựng thi thể",
+    "Vali không nhãn trong phòng gửi đồ của ga tàu",
+    "Mẩu giấy 'Tamám Shud' và dòng mật mã phát sáng",
+    "Phòng thí nghiệm ADN và sơ đồ phả hệ dẫn tới cú twist danh tính"
+   ]
+  },
+  "KA03": {
+   "needs": "Cần thung lũng đá Isdal, khách sạn Bergen năm 1970, chiếc vali ở ga tàu với hộ chiếu giả và tóc giả, cùng bản đồ lộ trình nhiều khách sạn. Không khí lạnh kiểu Bắc Âu, có tiếng gió rừng; không tả vết bỏng.",
+   "key_scenes": [
+    "Thung lũng đá và rừng bạch dương phủ sương",
+    "Người phụ nữ quay lưng kéo vali qua sảnh khách sạn",
+    "Vali mở ra với hộ chiếu, tóc giả và quần áo đã bị gỡ nhãn",
+    "Bản đồ lộ trình nối các khách sạn ở châu Âu"
+   ]
+  },
+  "KA04": {
+   "needs": "Cần trang trại Bavaria thập niên 1920 trong tuyết, dấu chân đi từ rừng tới mà không quay ra, gác mái gỗ tối và đèn dầu. Âm thanh gồm bước chân trên sàn gác, cửa kẽo kẹt và gió đông; tuyệt đối không dựng cảnh gây án.",
+   "key_scenes": [
+    "Dấu chân trên tuyết đi từ bìa rừng tới trang trại",
+    "Người nông dân rọi đèn lên cửa sập gác mái",
+    "Bóng tối trải dài trên gác mái gỗ",
+    "Sơ đồ mặt bằng trang trại và dòng thời gian những ngày trước vụ án"
+   ]
+  },
+  "KA05": {
+   "needs": "Cần phố San Francisco về đêm năm 1969, con đường vắng có xe đậu, tòa soạn báo nhận thư và mật mã Z340 được diễn hoạt bằng 3D. Âm thanh gồm máy đánh chữ, chuông điện thoại và còi cảnh sát; không nêu tên nghi phạm.",
+   "key_scenes": [
+    "Phong bì gửi tới tòa soạn được mở dưới đèn bàn",
+    "Ký tự mật mã bay lên và tự sắp xếp thành bản giải năm 2020",
+    "Xe cảnh sát rọi đèn trên con đường vắng",
+    "Bản đồ đánh dấu các địa điểm khu vực vịnh"
+   ]
+  },
+  "KA06": {
+   "needs": "Cần phố French Quarter năm 1919 với ban công sắt, phòng khách có máy hát, nhạc công jazz và lá thư in trên báo. Nhạc jazz 1919 tự sáng tác vang khắp thành phố; không dựng cảnh tấn công.",
+   "key_scenes": [
+    "Trang báo đăng lá thư hẹn đêm 19/3/1919",
+    "Nhạc công thổi kèn trên ban công",
+    "Mọi ô cửa sổ đều sáng đèn, nhạc jazz vang suốt đêm",
+    "Cư dân khóa cửa và vặn máy hát"
+   ]
+  },
+  "KA07": {
+   "needs": "Cần đồi Vintém ở Niterói về đêm, hai mặt nạ chì, áo mưa, sổ tay ghi giờ hẹn và lệnh uống viên nang. Âm thanh gồm côn trùng đêm nhiệt đới và gió đồi; không dựng thi thể.",
+   "key_scenes": [
+    "Hai bóng người leo đồi lúc chạng vạng",
+    "Mặt nạ chì đặt trên cỏ dưới ánh đèn pin",
+    "Trang sổ tay với dòng chữ hẹn giờ được phóng to",
+    "Cảnh sát ghi chép bên dải dây phong tỏa"
+   ]
+  },
+  "KA08": {
+   "needs": "Cần tàu buồm năm 1872 trôi dạt trong sương, khoang thuyền trưởng còn nguyên đồ đạc, nhật ký hàng hải và thùng hàng. Âm thanh gồm sóng, gỗ kẽo kẹt và buồm phần phật; nội dung an toàn quảng cáo.",
+   "key_scenes": [
+    "Con tàu trống không hiện ra trong sương mù",
+    "Boong tàu với dây thừng thả lỏng và giá xuồng cứu sinh bỏ trống",
+    "Khoang thuyền trưởng với nhật ký mở và la bàn",
+    "Hải đồ thể hiện hải trình và các giả thuyết"
+   ]
+  },
+  "KA09": {
+   "needs": "Cần đảo Eilean Mòr với ngọn hải đăng đã tắt đèn, phòng trực, chiếc áo mưa còn treo trên móc và cuốn nhật ký. Âm thanh gồm sóng lớn đập vách đá và gió; có khung so sánh tách rõ sự thật với truyền thuyết.",
+   "key_scenes": [
+    "Thuyền tiếp tế tới đảo nhưng hải đăng không có ánh đèn",
+    "Người gác leo cầu thang xoắn với đèn bão",
+    "Chiếc áo mưa đơn độc trên móc",
+    "Sóng lớn trùm lên bến phía tây, minh họa giả thuyết"
+   ]
+  },
+  "KA10": {
+   "needs": "Cần siêu thị Nhật năm 1984, hộp kẹo không thương hiệu có nhãn cảnh báo, phố đêm Kansai và tòa soạn nhận thư chế giễu. Âm thanh gồm tiếng siêu thị, còi cảnh sát và synth thập niên 1980; không hướng dẫn cách đầu độc.",
+   "key_scenes": [
+    "Kệ kẹo trong siêu thị dưới ánh đèn huỳnh quang",
+    "Nhãn cảnh báo dán trên các hộp kẹo",
+    "Cảnh sát Nhật đọc lá thư chế giễu",
+    "Bản đồ cuộc truy đuổi ở Osaka và Kobe"
+   ]
+  },
+  "KA11": {
+   "needs": "Cần cabin Boeing 727 năm 1971, đường băng đêm mưa, túi tiền, dù và cửa sau máy bay mở trong mưa gió. Âm thanh gồm động cơ phản lực và gió rít ở cửa sau.",
+   "key_scenes": [
+    "Hành khách đeo kính râm đưa phong bì cho tiếp viên",
+    "Máy bay đỗ trên đường băng mưa chờ tiền chuộc",
+    "Cửa sau mở ra, một bóng người nhảy vào màn đêm",
+    "Sơ đồ đường bay và vùng có thể đã nhảy dù"
+   ]
+  },
+  "KA12": {
+   "needs": "Cần bãi đỗ xe sau trận bóng rổ năm 1978, chiếc sedan lăn bánh lên núi tuyết Sierra và rừng đêm. Giọng kể tôn trọng, nhạc piano thưa, tiếng gió tuyết.",
+   "key_scenes": [
+    "Năm người rời nhà thi đấu ra bãi đỗ xe",
+    "Đèn pha xe trên đường núi phủ tuyết",
+    "Chiếc xe bị bỏ lại trong tuyết dưới ánh đèn pin",
+    "Bản đồ địa hình tuyến đường"
+   ]
+  },
+  "KA13": {
+   "needs": "Cần rừng Hagley năm 1943 với hốc cây du, bức tường gạch có dòng chữ phấn và các cậu bé thời chiến. Âm thanh gồm tiếng cú, gió rừng và tiếng phấn cào trên tường; hợp làm Shorts.",
+   "key_scenes": [
+    "Bốn cậu bé đi xuyên rừng",
+    "Hốc cây du tối om, không dựng bộ xương",
+    "Dòng chữ phấn hiện dần trên tường gạch",
+    "Cảnh sát Anh ghi chép, nhà báo chụp ảnh"
+   ]
+  },
+  "KA14": {
+   "needs": "Cần hiệu thuốc Mỹ năm 1982, lọ thuốc trắng không nhãn hiệu, niêm phong nhôm và infographic giải thích sự ra đời của niêm phong an toàn. Âm thanh gồm còi cảnh sát và tiếng máy tính tiền; không mô tả cách tẩm độc.",
+   "key_scenes": [
+    "Dược sĩ xếp lọ thuốc lên kệ",
+    "Trang báo với tít cảnh báo toàn quốc",
+    "Lọ thuốc được thu hồi khỏi kệ",
+    "Infographic các lớp niêm phong an toàn"
+   ]
+  },
+  "KA15": {
+   "needs": "Cần xưởng chế tạo máy quay năm 1888, ga và toa tàu đêm Dijon–Paris, máy quay gỗ và cuộn phim. Âm thanh gồm tiếng tàu hơi nước và máy quay quay tay, nhạc thế kỷ 19.",
+   "key_scenes": [
+    "Nhà phát minh chỉnh máy quay gỗ trong xưởng",
+    "Hành khách bước lên toa tàu đêm với vali",
+    "Toa tàu trống khi tàu tới Paris",
+    "Dải phim chiếu với hiệu ứng nhấp nháy"
+   ]
+  },
+  "KA16": {
+   "needs": "Cần ngôi nhà gỗ ở Iowa năm 1912, những tấm gương phủ vải, gác mái và đèn dầu. Kể hoàn toàn bằng không gian; tuyệt đối không dựng cảnh gây án.",
+   "key_scenes": [
+    "Phố chính thị trấn nhỏ lúc hoàng hôn",
+    "Ngôi nhà gỗ tối dưới ánh đèn đường",
+    "Tấm gương phủ vải trắng trong ánh đèn dầu",
+    "Sơ đồ mặt bằng ngôi nhà"
+   ]
+  },
+  "KA17": {
+   "needs": "Cần phố Whitechapel năm 1888 với sương mù, đèn khí đốt và cảnh sát London tuần tra, lá thư 'From Hell' và bức tường có chữ phấn. Không tả vết thương.",
+   "key_scenes": [
+    "Cảnh sát tuần tra con phố sương mù với đèn bullseye",
+    "Lá thư 'From Hell' trên bàn hồ sơ",
+    "Bản đồ Whitechapel đánh dấu các địa điểm",
+    "Bảng so sánh sự thật với các giả thuyết"
+   ]
+  },
+  "KA18": {
+   "needs": "Cần ngôi nhà Nhật về đêm năm 2000 với máy tính CRT và tủ lạnh, xe cảnh sát và hình ADN. Cách kể cực kỳ tiết chế, nhạc piano thưa.",
+   "key_scenes": [
+    "Ngôi nhà tối bên rìa công viên",
+    "Màn hình CRT sáng trong căn phòng trống",
+    "Túi vật chứng và chuỗi ADN",
+    "Sơ đồ mặt bằng ngôi nhà"
+   ]
+  },
+  "KA19": {
+   "needs": "Cần thị trấn Mỹ năm 1946 lúc hoàng hôn, người dân khóa cửa, con đường vắng có xe đậu và tòa soạn. Mọi cảnh đều tự dựng 3D, không dùng hình ảnh từ phim.",
+   "key_scenes": [
+    "Mặt trời lặn trên phố chính",
+    "Người dân khóa cửa và kéo rèm",
+    "Xe cảnh sát tuần tra con đường vắng",
+    "Bản đồ các địa điểm"
+   ]
+  },
+  "KA20": {
+   "needs": "Cần rừng ven hồ Bodom đêm hè năm 1960, chiếc lều sụp và lửa trại. Phần cuối là phòng xử án, nêu rõ phán quyết trắng án năm 2005.",
+   "key_scenes": [
+    "Bốn thiếu niên ngồi quanh lửa trại bên hồ",
+    "Chiếc lều sụp lúc rạng sáng, không có người trong khung hình",
+    "Phân tích ADN năm 2004",
+    "Phòng xử án và thẻ phán quyết trắng án"
+   ]
+  },
+  "KA21": {
+   "needs": "Cần thị trấn Sligo năm 2009 với khách sạn, bến xe và bãi biển Rosses Point, cùng các túi đồ đạc bị vứt dần. Tránh suy diễn về cái chết, chỉ bám theo kết luận pháp y.",
+   "key_scenes": [
+    "Người đàn ông quay lưng xách túi nilon đi trên phố",
+    "Quần áo đã bị cắt nhãn trong phòng khách sạn",
+    "Bãi biển lúc bình minh",
+    "Bản đồ lộ trình nhiều ngày"
+   ]
+  },
+  "KA22": {
+   "needs": "Cần ngôi nhà ngoại ô Mỹ năm 2014 với hộp thư và những lá thư in. Không nêu địa chỉ hay tên gia đình, không dùng cảnh phim Netflix.",
+   "key_scenes": [
+    "Hộp thư trước nhà lúc chạng vạng",
+    "Bàn tay mở phong bì",
+    "Bóng người phản chiếu trên cửa sổ, chỉ mang tính gợi ý",
+    "Gia đình khóa cửa"
+   ]
+  },
+  "KA23": {
+   "needs": "Cần ngôi nhà Amityville với ô cửa sổ hình con mắt và xe cảnh sát năm 1974. Tách rõ phần vụ án đã xử với phần truyền thuyết ma ám.",
+   "key_scenes": [
+    "Ngôi nhà về đêm với hai ô cửa sổ sáng",
+    "Phòng xử án và thẻ phán quyết",
+    "Gia đình mới dọn đến rồi rời đi",
+    "Bảng so sánh sự thật với truyền thuyết"
+   ]
+  },
+  "KA24": {
+   "needs": "Cần ngôi nhà ở Fall River năm 1892, lò bếp gang, phòng xử án và xe ngựa. Không gán tội cho người đã được tuyên trắng án.",
+   "key_scenes": [
+    "Ngôi nhà gỗ vào trưa hè",
+    "Lò bếp gang trong gian bếp",
+    "Phòng xử án tuyên trắng án",
+    "Sơ đồ mặt bằng và dòng thời gian"
+   ]
+  },
+  "KA25": {
+   "needs": "Cần đồi cát Provincetown, phòng thí nghiệm ADN năm 2022 và sơ đồ phả hệ. Cần kiểm tra lại tình trạng vụ án trước khi sản xuất.",
+   "key_scenes": [
+    "Đồi cát lộng gió lúc hoàng hôn",
+    "Kỹ thuật viên dùng pipet trong phòng thí nghiệm ADN",
+    "Cây phả hệ sáng dần cho tới khi lộ ra tên",
+    "Thẻ trạng thái vụ án"
+   ]
+  },
+  "KA26": {
+   "needs": "Cần phố Los Angeles năm 1947 với đèn neon, tòa soạn nhận gói bưu kiện và đèn flash máy ảnh báo chí. Tuyệt đối không dựng thi thể.",
+   "key_scenes": [
+    "Phố neon trong đêm mưa",
+    "Gói bưu kiện đặt trên bàn tòa soạn",
+    "Phóng viên chạy vào tòa soạn",
+    "Điều tra viên đọc hồ sơ"
+   ]
+  },
+  "KA27": {
+   "needs": "Cần khe đường sắt công nghiệp Cleveland thập niên 1930 và phố đô thị, chỉ kể qua tư liệu điều tra.",
+   "key_scenes": [
+    "Khe đường sắt trong sương khói",
+    "Điều tra viên với huy hiệu và sổ tay",
+    "Bản đồ đánh dấu các địa điểm",
+    "Phòng thẩm vấn trống"
+   ]
+  },
+  "KA28": {
+   "needs": "Cần vùng đồi Tuscany về đêm, con đường vắng có xe Fiat đậu và cảnh sát Ý. Các phán quyết pháp lý phải được nêu chính xác.",
+   "key_scenes": [
+    "Đồi nho dưới ánh trăng",
+    "Đèn xe cảnh sát trên con đường đất",
+    "Phòng xử án",
+    "Bản đồ các địa điểm trong 17 năm"
+   ]
+  },
+  "KA29": {
+   "needs": "Cần thị trấn Austin những năm 1884–1885, nhà gỗ, đèn dầu và xe ngựa. Tư liệu ít nên dựa vào bản đồ và báo cũ.",
+   "key_scenes": [
+    "Phố chính thị trấn với xe ngựa",
+    "Nhà gỗ trong ánh đèn dầu",
+    "Trang báo cũ",
+    "Bản đồ các địa điểm"
+   ]
+  },
+  "KA30": {
+   "needs": "Cần New York năm 1841 với phố đá lát, bờ sông Hudson và người viết dùng bút lông. Góc kể văn học, nhạc vĩ cầm thế kỷ 19, ít máu me.",
+   "key_scenes": [
+    "Phố đá lát với đèn khí đốt",
+    "Bờ sông Hudson và bến phà",
+    "Trang báo năm 1841",
+    "Người viết ngồi soạn truyện trinh thám"
+   ]
+  }
+ },
+ "assets": [
+  {
+   "id": "NV001",
+   "name": "Nhà nghiên cứu dẫn chuyện",
+   "desc": "Người trưởng thành hiện đại, trung tính, mặc áo len xám, đeo kính, xuất hiện tại bàn hồ sơ trong mọi tập.",
+   "videos": [
+    "KA01",
+    "KA02",
+    "KA03",
+    "KA04",
+    "KA05",
+    "KA06",
+    "KA07",
+    "KA08",
+    "KA09",
+    "KA10",
+    "KA11",
+    "KA12",
+    "KA13",
+    "KA14",
+    "KA15",
+    "KA16",
+    "KA17",
+    "KA18",
+    "KA19",
+    "KA20",
+    "KA21",
+    "KA22",
+    "KA23",
+    "KA24",
+    "KA25",
+    "KA26",
+    "KA27",
+    "KA28",
+    "KA29",
+    "KA30"
+   ],
+   "shared": true,
+   "reuse": null
+  },
+  {
+   "id": "NV002",
+   "name": "Người leo núi nam Liên Xô 1959",
+   "desc": "Sinh viên nam khoảng 20 tuổi, dáng gầy, tóc ngắn, mặc áo len dày, mang ba lô vải.",
+   "videos": [
+    "KA01"
+   ],
+   "shared": false,
+   "reuse": null
+  },
+  {
+   "id": "NV003",
+   "name": "Người leo núi nữ Liên Xô 1959",
+   "desc": "Sinh viên nữ khoảng 20 tuổi, tóc tết, đội mũ len, mặc áo khoác trượt tuyết.",
+   "videos": [
+    "KA01"
+   ],
+   "shared": false,
+   "reuse": null
+  },
+  {
+   "id": "NV004",
+   "name": "Nhân viên tìm kiếm Liên Xô",
+   "desc": "Nam trung niên, đội mũ lông có vành tai, mặc áo bông, cầm gậy dò tuyết.",
+   "videos": [
+    "KA01"
+   ],
+   "shared": false,
+   "reuse": null
+  },
+  {
+   "id": "NV005",
+   "name": "Cảnh sát Nam Úc 1948",
+   "desc": "Nam khoảng 40 tuổi, mặc quân phục cảnh sát Úc thập niên 1940, dáng chắc nịch.",
+   "videos": [
+    "KA02"
+   ],
+   "shared": false,
+   "reuse": null
+  },
+  {
+   "id": "NV006",
+   "name": "Nhân chứng bãi biển Úc 1948",
+   "desc": "Cặp đôi trung niên dạo biển, mặc trang phục thường ngày thập niên 1940.",
+   "videos": [
+    "KA02"
+   ],
+   "shared": false,
+   "reuse": null
+  },
+  {
+   "id": "NV007",
+   "name": "Du khách nữ bí ẩn 1970",
+   "desc": "Phụ nữ khoảng 30 tuổi, chỉ thấy bóng lưng, đội tóc giả màu sẫm, kéo vali; không lộ mặt.",
+   "videos": [
+    "KA03"
+   ],
+   "shared": false,
+   "reuse": null
+  },
+  {
+   "id": "NV008",
+   "name": "Điều tra viên Na Uy 1970",
+   "desc": "Nam trung niên, mặc áo khoác dạ xám, đội mũ len, cầm sổ tay.",
+   "videos": [
+    "KA03"
+   ],
+   "shared": false,
+   "reuse": null
+  },
+  {
+   "id": "NV009",
+   "name": "Nông dân Bavaria 1920s",
+   "desc": "Nam lớn tuổi, râu rậm, mặc áo vải thô, đội mũ nỉ, cầm đèn dầu.",
+   "videos": [
+    "KA04"
+   ],
+   "shared": false,
+   "reuse": null
+  },
+  {
+   "id": "NV010",
+   "name": "Người hầu gái Bavaria 1920s",
+   "desc": "Phụ nữ trẻ, tóc búi, mặc váy tạp dề, mang túi hành lý nhỏ.",
+   "videos": [
+    "KA04"
+   ],
+   "shared": false,
+   "reuse": null
+  },
+  {
+   "id": "NV011",
+   "name": "Thám tử Mỹ 1960s–70s",
+   "desc": "Nam khoảng 45 tuổi, tóc chải gọn, mặc áo khoác, thắt cà vạt mảnh, dáng mệt mỏi.",
+   "videos": [
+    "KA05",
+    "KA11",
+    "KA12"
+   ],
+   "shared": true,
+   "reuse": null
+  },
+  {
+   "id": "NV012",
+   "name": "Phóng viên tòa soạn Mỹ",
+   "desc": "Nữ khoảng 30 tuổi, xắn tay áo sơ mi, kẹp bút chì sau tai; trang phục đổi theo thập niên 1940–60.",
+   "videos": [
+    "KA05",
+    "KA19",
+    "KA26"
+   ],
+   "shared": true,
+   "reuse": null
+  },
+  {
+   "id": "NV013",
+   "name": "Nhạc công jazz New Orleans 1919",
+   "desc": "Nam da màu trẻ, mặc gilet, thắt nơ, đội mũ boater, cầm kèn trumpet.",
+   "videos": [
+    "KA06"
+   ],
+   "shared": false,
+   "reuse": null
+  },
+  {
+   "id": "NV014",
+   "name": "Cư dân nữ New Orleans 1919",
+   "desc": "Phụ nữ trung niên, mặc váy dài thập niên 1910, đứng bên cửa sổ.",
+   "videos": [
+    "KA06"
+   ],
+   "shared": false,
+   "reuse": null
+  },
+  {
+   "id": "NV015",
+   "name": "Kỹ thuật viên điện tử Brazil 1966",
+   "desc": "Nam khoảng 30 tuổi, chỉ thấy bóng dáng từ xa, mặc suit và khoác áo mưa.",
+   "videos": [
+    "KA07"
+   ],
+   "shared": false,
+   "reuse": null
+  },
+  {
+   "id": "NV016",
+   "name": "Cảnh sát Brazil 1966",
+   "desc": "Nam trung niên, mặc đồng phục kaki thập niên 1960, đội mũ kepi.",
+   "videos": [
+    "KA07"
+   ],
+   "shared": false,
+   "reuse": null
+  },
+  {
+   "id": "NV017",
+   "name": "Thủy thủ thế kỷ 19",
+   "desc": "Nam rắn rỏi, râu quai nón, mặc áo len và áo dầu, đội mũ len.",
+   "videos": [
+    "KA08",
+    "KA09"
+   ],
+   "shared": true,
+   "reuse": null
+  },
+  {
+   "id": "NV018",
+   "name": "Thuyền trưởng tàu buồm 1872",
+   "desc": "Nam khoảng 40 tuổi, râu tỉa gọn, mặc áo khoác hai hàng khuy màu xanh đậm.",
+   "videos": [
+    "KA08"
+   ],
+   "shared": false,
+   "reuse": null
+  },
+  {
+   "id": "NV019",
+   "name": "Người gác hải đăng Scotland 1900",
+   "desc": "Nam ở nhiều độ tuổi (dùng 3 biến thể), mặc áo len, khoác áo mưa dầu.",
+   "videos": [
+    "KA09"
+   ],
+   "shared": false,
+   "reuse": null
+  },
+  {
+   "id": "NV020",
+   "name": "Cảnh sát Nhật 1980s–2000",
+   "desc": "Nam khoảng 35 tuổi, mặc đồng phục xanh, đeo găng trắng, dáng nghiêm.",
+   "videos": [
+    "KA10",
+    "KA18"
+   ],
+   "shared": true,
+   "reuse": null
+  },
+  {
+   "id": "NV021",
+   "name": "Người mua sắm Nhật 1984",
+   "desc": "Phụ nữ nội trợ khoảng 40 tuổi, tóc uốn, xách giỏ đi chợ.",
+   "videos": [
+    "KA10"
+   ],
+   "shared": false,
+   "reuse": null
+  },
+  {
+   "id": "NV022",
+   "name": "Hành khách đeo kính râm 1971",
+   "desc": "Nam trung niên, mặc vest tối màu, đeo kính râm, khoác áo mưa; chỉ dựng theo vai trò, không theo chân dung người thật.",
+   "videos": [
+    "KA11"
+   ],
+   "shared": false,
+   "reuse": null
+  },
+  {
+   "id": "NV023",
+   "name": "Tiếp viên hàng không 1971",
+   "desc": "Phụ nữ trẻ, mặc đồng phục tiếp viên thập niên 1970, tóc búi.",
+   "videos": [
+    "KA11"
+   ],
+   "shared": false,
+   "reuse": null
+  },
+  {
+   "id": "NV024",
+   "name": "Thanh niên Mỹ 1978",
+   "desc": "Nam khoảng 25–30 tuổi, mặc áo khoác parka và quần jeans (dùng 5 biến thể).",
+   "videos": [
+    "KA12"
+   ],
+   "shared": false,
+   "reuse": null
+  },
+  {
+   "id": "NV025",
+   "name": "Cậu bé Anh 1943",
+   "desc": "Cậu bé 12–14 tuổi, mặc quần soóc, áo len, đội mũ lưỡi trai vải.",
+   "videos": [
+    "KA13"
+   ],
+   "shared": false,
+   "reuse": null
+  },
+  {
+   "id": "NV026",
+   "name": "Cảnh sát Anh thời chiến",
+   "desc": "Nam trung niên, mặc đồng phục cảnh sát Anh thập niên 1940 và áo choàng.",
+   "videos": [
+    "KA13"
+   ],
+   "shared": false,
+   "reuse": null
+  },
+  {
+   "id": "NV027",
+   "name": "Dược sĩ Mỹ 1982",
+   "desc": "Nữ khoảng 50 tuổi, mặc blouse trắng, đeo kính gọng to.",
+   "videos": [
+    "KA14"
+   ],
+   "shared": false,
+   "reuse": null
+  },
+  {
+   "id": "NV028",
+   "name": "Điều tra viên Mỹ 1970s–2020s",
+   "desc": "Nữ khoảng 40 tuổi, mặc blazer, đeo thẻ ngành; trang phục đổi theo thời kỳ.",
+   "videos": [
+    "KA12",
+    "KA14",
+    "KA23",
+    "KA25"
+   ],
+   "shared": true,
+   "reuse": null
+  },
+  {
+   "id": "NV029",
+   "name": "Nhà phát minh Pháp 1890",
+   "desc": "Nam khoảng 50 tuổi, râu rậm, mặc áo frock coat, dáng cao.",
+   "videos": [
+    "KA15"
+   ],
+   "shared": false,
+   "reuse": null
+  },
+  {
+   "id": "NV030",
+   "name": "Thị dân nam thế kỷ 19",
+   "desc": "Nam trưởng thành, đội mũ chóp, mặc áo khoác dài, dùng làm người qua đường hoặc hành khách.",
+   "videos": [
+    "KA15",
+    "KA24",
+    "KA30"
+   ],
+   "shared": true,
+   "reuse": null
+  },
+  {
+   "id": "NV031",
+   "name": "Cảnh sát London 1888",
+   "desc": "Nam khoảng 30 tuổi, mặc đồng phục bobby, đội mũ custodian cao.",
+   "videos": [
+    "KA17"
+   ],
+   "shared": false,
+   "reuse": null
+  },
+  {
+   "id": "NV032",
+   "name": "Thị dân nữ thế kỷ 19",
+   "desc": "Phụ nữ trẻ, mặc váy dài, đội mũ bonnet, khoác khăn len.",
+   "videos": [
+    "KA17",
+    "KA24",
+    "KA30"
+   ],
+   "shared": true,
+   "reuse": null
+  },
+  {
+   "id": "NV033",
+   "name": "Cư dân thị trấn Mỹ 1880s–1910s",
+   "desc": "Nam và nữ trung niên mặc đồ lao động, dùng làm người dân thị trấn.",
+   "videos": [
+    "KA16",
+    "KA24",
+    "KA29"
+   ],
+   "shared": true,
+   "reuse": null
+  },
+  {
+   "id": "NV034",
+   "name": "Điều tra viên Mỹ thập niên 1940",
+   "desc": "Nam khoảng 40 tuổi, mặc vest, đội mũ fedora, cầm sổ tay, mặt nghiêm.",
+   "videos": [
+    "KA19",
+    "KA26",
+    "KA27"
+   ],
+   "shared": true,
+   "reuse": null
+  },
+  {
+   "id": "NV035",
+   "name": "Thiếu niên cắm trại Phần Lan 1960",
+   "desc": "Thiếu niên nam và nữ khoảng 15–18 tuổi, mặc áo len, dáng tự nhiên.",
+   "videos": [
+    "KA20"
+   ],
+   "shared": false,
+   "reuse": null
+  },
+  {
+   "id": "NV036",
+   "name": "Cảnh sát Phần Lan 1960",
+   "desc": "Nam trung niên, mặc đồng phục tối màu, đội mũ kepi.",
+   "videos": [
+    "KA20"
+   ],
+   "shared": false,
+   "reuse": null
+  },
+  {
+   "id": "NV037",
+   "name": "Người đàn ông lớn tuổi Sligo 2009",
+   "desc": "Nam khoảng 60 tuổi, chỉ thấy bóng lưng, đội mũ lưỡi trai, xách túi nilon.",
+   "videos": [
+    "KA21"
+   ],
+   "shared": false,
+   "reuse": null
+  },
+  {
+   "id": "NV038",
+   "name": "Gia đình Mỹ chuyển nhà",
+   "desc": "Cha mẹ và hai con dạng bóng mờ, không lộ mặt; trang phục đổi theo năm 1975 hoặc 2014.",
+   "videos": [
+    "KA22",
+    "KA23"
+   ],
+   "shared": true,
+   "reuse": null
+  },
+  {
+   "id": "NV039",
+   "name": "Nhà khoa học phả hệ ADN 2022",
+   "desc": "Nữ khoảng 35 tuổi, mặc áo lab, đeo găng tay xanh, tóc buộc.",
+   "videos": [
+    "KA02",
+    "KA25"
+   ],
+   "shared": true,
+   "reuse": null
+  },
+  {
+   "id": "NV040",
+   "name": "Cảnh sát Ý 1970s–80s",
+   "desc": "Nam khoảng 40 tuổi, mặc đồng phục carabinieri đen có sọc đỏ.",
+   "videos": [
+    "KA28"
+   ],
+   "shared": false,
+   "reuse": null
+  },
+  {
+   "id": "BC001",
+   "name": "Bàn điều tra hồ sơ",
+   "desc": "Bàn gỗ tối màu với đèn bàn, giấy tờ và hộp hồ sơ, ánh sáng ấm, đặt trong phòng tối.",
+   "videos": [
+    "KA01",
+    "KA02",
+    "KA03",
+    "KA04",
+    "KA05",
+    "KA06",
+    "KA07",
+    "KA08",
+    "KA09",
+    "KA10",
+    "KA11",
+    "KA12",
+    "KA13",
+    "KA14",
+    "KA15",
+    "KA16",
+    "KA17",
+    "KA18",
+    "KA19",
+    "KA20",
+    "KA21",
+    "KA22",
+    "KA23",
+    "KA24",
+    "KA25",
+    "KA26",
+    "KA27",
+    "KA28",
+    "KA29",
+    "KA30"
+   ],
+   "shared": true,
+   "reuse": "desk"
+  },
+  {
+   "id": "BC002",
+   "name": "Phòng lưu trữ hồ sơ",
+   "desc": "Dãy kệ kim loại xếp hộp các-tông đánh số, đèn huỳnh quang nhấp nháy, bụi lơ lửng.",
+   "videos": [
+    "KA01",
+    "KA02",
+    "KA03",
+    "KA04",
+    "KA05",
+    "KA06",
+    "KA07",
+    "KA08",
+    "KA09",
+    "KA10",
+    "KA11",
+    "KA12",
+    "KA13",
+    "KA14",
+    "KA15",
+    "KA16",
+    "KA17",
+    "KA18",
+    "KA19",
+    "KA20",
+    "KA21",
+    "KA22",
+    "KA23",
+    "KA24",
+    "KA25",
+    "KA26",
+    "KA27",
+    "KA28",
+    "KA29",
+    "KA30"
+   ],
+   "shared": true,
+   "reuse": null
+  },
+  {
+   "id": "BC003",
+   "name": "Phòng thẩm vấn",
+   "desc": "Phòng tường xám có bàn kim loại, hai ghế và một bóng đèn treo; nội thất thay theo thời kỳ.",
+   "videos": [
+    "KA05",
+    "KA10",
+    "KA14",
+    "KA20",
+    "KA23",
+    "KA24",
+    "KA26",
+    "KA27",
+    "KA28"
+   ],
+   "shared": true,
+   "reuse": null
+  },
+  {
+   "id": "BC004",
+   "name": "Tòa soạn báo",
+   "desc": "Phòng lớn đặt nhiều bàn, máy đánh chữ, chồng báo và đèn treo; trang trí đổi theo các giai đoạn 1841–1984.",
+   "videos": [
+    "KA05",
+    "KA06",
+    "KA10",
+    "KA11",
+    "KA14",
+    "KA17",
+    "KA19",
+    "KA26",
+    "KA30"
+   ],
+   "shared": true,
+   "reuse": "desk"
+  },
+  {
+   "id": "BC005",
+   "name": "Sườn đèo tuyết Ural đêm",
+   "desc": "Sườn núi trọc phủ tuyết, gió thổi bụi tuyết, trời đêm xanh đen, phía xa là rặng tuyết tùng.",
+   "videos": [
+    "KA01"
+   ],
+   "shared": false,
+   "reuse": null
+  },
+  {
+   "id": "BC006",
+   "name": "Bìa rừng tuyết tùng & lửa trại tàn",
+   "desc": "Rừng tuyết tùng phủ tuyết dày, dưới gốc cây lớn còn đống lửa đã tàn.",
+   "videos": [
+    "KA01"
+   ],
+   "shared": false,
+   "reuse": "forest"
+  },
+  {
+   "id": "BC007",
+   "name": "Rừng núi Mỹ đêm mưa/tuyết",
+   "desc": "Rừng thông Tây Bắc Mỹ, có thể đổi giữa mưa và tuyết, kèm con đường đất ngoằn ngoèo.",
+   "videos": [
+    "KA11",
+    "KA12"
+   ],
+   "shared": true,
+   "reuse": "forest"
+  },
+  {
+   "id": "BC008",
+   "name": "Bãi biển Somerton 1948",
+   "desc": "Bãi cát dài có bờ kè đá, nước biển xám, buổi sớm âm u.",
+   "videos": [
+    "KA02"
+   ],
+   "shared": false,
+   "reuse": "island"
+  },
+  {
+   "id": "BC009",
+   "name": "Đồi Tuscany đêm",
+   "desc": "Đồi nho và hàng bách thẳng tắp dưới ánh trăng, có lối đất nhỏ chạy qua.",
+   "videos": [
+    "KA28"
+   ],
+   "shared": false,
+   "reuse": "meadow"
+  },
+  {
+   "id": "BC010",
+   "name": "Thung lũng Isdal",
+   "desc": "Thung lũng đá dốc với bạch dương và rêu xám, sương lạnh phủ thấp.",
+   "videos": [
+    "KA03"
+   ],
+   "shared": false,
+   "reuse": "forest"
+  },
+  {
+   "id": "BC011",
+   "name": "Phòng khách sạn châu Âu",
+   "desc": "Phòng khách sạn nhỏ có giường đơn, đèn ngủ, rèm dày; nội thất đổi theo năm 1970 hoặc 2009.",
+   "videos": [
+    "KA03",
+    "KA21"
+   ],
+   "shared": true,
+   "reuse": "apartment_night"
+  },
+  {
+   "id": "BC012",
+   "name": "Phòng gửi hành lý ga tàu",
+   "desc": "Quầy gỗ phía trước, kệ xếp vali gắn thẻ số, ánh đèn vàng.",
+   "videos": [
+    "KA02",
+    "KA03",
+    "KA21"
+   ],
+   "shared": true,
+   "reuse": null
+  },
+  {
+   "id": "BC013",
+   "name": "Trang trại Bavaria 1920s",
+   "desc": "Nhà ở và chuồng gia súc nối liền, mái dốc, sân phủ tuyết, nằm sát rừng.",
+   "videos": [
+    "KA04"
+   ],
+   "shared": false,
+   "reuse": null
+  },
+  {
+   "id": "BC014",
+   "name": "Gác mái gỗ",
+   "desc": "Gác mái có xà gỗ thô, rơm khô, tia sáng lọt qua khe ván.",
+   "videos": [
+    "KA04",
+    "KA16"
+   ],
+   "shared": true,
+   "reuse": null
+  },
+  {
+   "id": "BC015",
+   "name": "Rừng ven hồ Phần Lan",
+   "desc": "Rừng thông bên bờ hồ phẳng lặng, trời đêm hè trắng mờ.",
+   "videos": [
+    "KA20"
+   ],
+   "shared": false,
+   "reuse": "forest"
+  },
+  {
+   "id": "BC016",
+   "name": "Con đường đất vắng có xe đậu",
+   "desc": "Con đường đất ven đồi, một chiếc xe đậu, đèn pha mờ chiếu ra; xe đổi theo thời kỳ.",
+   "videos": [
+    "KA05",
+    "KA19",
+    "KA28"
+   ],
+   "shared": true,
+   "reuse": "meadow"
+  },
+  {
+   "id": "BC017",
+   "name": "Phố San Francisco đêm 1969",
+   "desc": "Phố dốc với nhà Victorian, đèn đường cam và sương biển.",
+   "videos": [
+    "KA05"
+   ],
+   "shared": false,
+   "reuse": "rooftops"
+  },
+  {
+   "id": "BC018",
+   "name": "Phố French Quarter 1919",
+   "desc": "Phố có ban công sắt uốn, đèn khí đốt, mặt đường đá ướt.",
+   "videos": [
+    "KA06"
+   ],
+   "shared": false,
+   "reuse": "rooftops"
+  },
+  {
+   "id": "BC019",
+   "name": "Phòng khách nhà gỗ cổ",
+   "desc": "Phòng khách cuối thế kỷ 19 đến đầu thế kỷ 20 với ghế bọc nhung, giấy dán tường hoa và đèn dầu.",
+   "videos": [
+    "KA06",
+    "KA16",
+    "KA24",
+    "KA29"
+   ],
+   "shared": true,
+   "reuse": null
+  },
+  {
+   "id": "BC020",
+   "name": "Đồi Vintém đêm",
+   "desc": "Đồi cỏ bụi nhiệt đới, xa xa là ánh đèn thành phố Niterói và vịnh.",
+   "videos": [
+    "KA07"
+   ],
+   "shared": false,
+   "reuse": "meadow"
+  },
+  {
+   "id": "BC021",
+   "name": "Phố đô thị Mỹ 1930s–40s",
+   "desc": "Phố có biển neon, xe Ford và tường gạch ướt mưa.",
+   "videos": [
+    "KA19",
+    "KA26",
+    "KA27"
+   ],
+   "shared": true,
+   "reuse": "rooftops"
+  },
+  {
+   "id": "BC022",
+   "name": "Boong tàu buồm giữa biển sương",
+   "desc": "Boong gỗ của tàu hai cột buồm, buồm rách một phần, biển xám đặc sương.",
+   "videos": [
+    "KA08"
+   ],
+   "shared": false,
+   "reuse": "island"
+  },
+  {
+   "id": "BC023",
+   "name": "Khoang thuyền trưởng",
+   "desc": "Cabin gỗ nhỏ có bàn hải đồ, giường tầng và đèn treo lắc lư.",
+   "videos": [
+    "KA08"
+   ],
+   "shared": false,
+   "reuse": null
+  },
+  {
+   "id": "BC024",
+   "name": "Đảo Eilean Mòr & hải đăng",
+   "desc": "Đảo đá dốc với ngọn hải đăng trắng và vách đá có bến đổ bộ phía tây.",
+   "videos": [
+    "KA09"
+   ],
+   "shared": false,
+   "reuse": "island"
+  },
+  {
+   "id": "BC025",
+   "name": "Phòng trực hải đăng",
+   "desc": "Phòng ở có bếp lò, bàn ăn, móc áo, nối với cầu thang xoắn bằng đá.",
+   "videos": [
+    "KA09"
+   ],
+   "shared": false,
+   "reuse": null
+  },
+  {
+   "id": "BC026",
+   "name": "Khe đường sắt Cleveland 1930s",
+   "desc": "Khe đất có đường ray, xung quanh là nhà máy và bụi cây, khói công nghiệp bao phủ.",
+   "videos": [
+    "KA27"
+   ],
+   "shared": false,
+   "reuse": null
+  },
+  {
+   "id": "BC027",
+   "name": "Siêu thị Nhật 1984",
+   "desc": "Dãy kệ thấp sáng đèn huỳnh quang, biển giá viết tay, quầy kẹo.",
+   "videos": [
+    "KA10"
+   ],
+   "shared": false,
+   "reuse": null
+  },
+  {
+   "id": "BC028",
+   "name": "Phố dân cư Nhật đêm",
+   "desc": "Ngõ hẹp có cột điện, máy bán hàng tự động, biển hiệu sáng; dùng cho năm 1984 và 2000.",
+   "videos": [
+    "KA10",
+    "KA18"
+   ],
+   "shared": true,
+   "reuse": "rooftops"
+  },
+  {
+   "id": "BC029",
+   "name": "Cabin máy bay 1971",
+   "desc": "Ghế bọc vải cam, vách nhựa be, lối đi hẹp dẫn tới cửa sau.",
+   "videos": [
+    "KA11"
+   ],
+   "shared": false,
+   "reuse": null
+  },
+  {
+   "id": "BC030",
+   "name": "Đường băng mưa đêm 1971",
+   "desc": "Đường băng ướt phản chiếu đèn vàng, có xe tiếp nhiên liệu đứng xa.",
+   "videos": [
+    "KA11"
+   ],
+   "shared": false,
+   "reuse": null
+  },
+  {
+   "id": "BC031",
+   "name": "Bờ sông Hudson 1841",
+   "desc": "Bờ sông đá, bến phà gỗ, đồi cây xanh ở bờ Hoboken, sương sớm.",
+   "videos": [
+    "KA30"
+   ],
+   "shared": false,
+   "reuse": null
+  },
+  {
+   "id": "BC032",
+   "name": "Nhà thi đấu & bãi đỗ xe 1978",
+   "desc": "Nhà thi đấu đại học có bãi đỗ xe đêm và đèn cao áp.",
+   "videos": [
+    "KA12"
+   ],
+   "shared": false,
+   "reuse": null
+  },
+  {
+   "id": "BC033",
+   "name": "Rừng Hagley & cây du",
+   "desc": "Rừng Anh với cây du già có hốc thân tối, lá rụng phủ đất.",
+   "videos": [
+    "KA13"
+   ],
+   "shared": false,
+   "reuse": "forest"
+  },
+  {
+   "id": "BC034",
+   "name": "Tường gạch phố cổ",
+   "desc": "Tường gạch đỏ sẫm loang ẩm, đủ chỗ để viết chữ phấn.",
+   "videos": [
+    "KA13",
+    "KA17"
+   ],
+   "shared": true,
+   "reuse": null
+  },
+  {
+   "id": "BC035",
+   "name": "Hiệu thuốc Mỹ 1982",
+   "desc": "Quầy thuốc có kệ lọ thuốc, sàn gạch vuông, đèn huỳnh quang.",
+   "videos": [
+    "KA14"
+   ],
+   "shared": false,
+   "reuse": null
+  },
+  {
+   "id": "BC036",
+   "name": "Ga & toa tàu đêm 1890",
+   "desc": "Sân ga Dijon có mái vòm sắt và toa hạng nhất bọc gỗ, rèm nhung.",
+   "videos": [
+    "KA15"
+   ],
+   "shared": false,
+   "reuse": null
+  },
+  {
+   "id": "BC037",
+   "name": "Xưởng chế tạo máy quay 1888",
+   "desc": "Xưởng gạch có bàn thợ, bánh răng, ống kính và cửa sổ lớn nhìn ra vườn.",
+   "videos": [
+    "KA15"
+   ],
+   "shared": false,
+   "reuse": null
+  },
+  {
+   "id": "BC038",
+   "name": "Phố đá lát sương mù thế kỷ 19",
+   "desc": "Phố hẹp lát đá có đèn khí đốt, sương vàng, nhà gạch san sát.",
+   "videos": [
+    "KA17",
+    "KA30"
+   ],
+   "shared": true,
+   "reuse": "rooftops"
+  },
+  {
+   "id": "BC039",
+   "name": "Nhà gỗ nông thôn Mỹ ngoại cảnh",
+   "desc": "Nhà gỗ hai tầng sơn trắng, có hiên trước và hàng rào thấp.",
+   "videos": [
+    "KA16",
+    "KA24",
+    "KA29"
+   ],
+   "shared": true,
+   "reuse": null
+  },
+  {
+   "id": "BC040",
+   "name": "Nội thất nhà Nhật đêm 2000",
+   "desc": "Phòng khách với bàn máy tính và tủ lạnh, chỉ có ánh màn hình hắt sáng.",
+   "videos": [
+    "KA18"
+   ],
+   "shared": false,
+   "reuse": "apartment_night"
+  },
+  {
+   "id": "BC041",
+   "name": "Phố chính thị trấn nhỏ Mỹ",
+   "desc": "Phố một dãy cửa hàng gạch và gỗ, đường đất hoặc nhựa thay theo các giai đoạn 1880–1946.",
+   "videos": [
+    "KA16",
+    "KA19",
+    "KA29"
+   ],
+   "shared": true,
+   "reuse": null
+  },
+  {
+   "id": "BC042",
+   "name": "Bãi biển Rosses Point",
+   "desc": "Bãi biển Ireland vắng người, có núi đá xa và trời xám bạc.",
+   "videos": [
+    "KA21"
+   ],
+   "shared": false,
+   "reuse": "island"
+  },
+  {
+   "id": "BC043",
+   "name": "Nhà ngoại ô Mỹ 2014",
+   "desc": "Ngôi nhà lớn có cửa sổ kính, bãi cỏ và hàng cây; không có số nhà.",
+   "videos": [
+    "KA22"
+   ],
+   "shared": false,
+   "reuse": "apartment_night"
+  },
+  {
+   "id": "BC044",
+   "name": "Ngôi nhà Amityville",
+   "desc": "Nhà kiểu Dutch Colonial với hai ô cửa sổ hình quạt trên mái giống đôi mắt.",
+   "videos": [
+    "KA23"
+   ],
+   "shared": false,
+   "reuse": null
+  },
+  {
+   "id": "BC045",
+   "name": "Đồi cát Provincetown",
+   "desc": "Đồi cát phủ cỏ biển, gió thổi cát và hoàng hôn trên vịnh.",
+   "videos": [
+    "KA25"
+   ],
+   "shared": false,
+   "reuse": "meadow"
+  },
+  {
+   "id": "TP001",
+   "name": "Áo trượt tuyết Liên Xô 1959",
+   "desc": "Áo khoác vải bạt có mũ trùm, quần len, găng len.",
+   "videos": [
+    "KA01"
+   ],
+   "shared": false,
+   "reuse": null
+  },
+  {
+   "id": "TP002",
+   "name": "Đồ len mỏng đi tất",
+   "desc": "Áo len mỏng, quần nỉ và tất len, không đi giày.",
+   "videos": [
+    "KA01"
+   ],
+   "shared": false,
+   "reuse": null
+  },
+  {
+   "id": "TP003",
+   "name": "Suit Úc 1948 không nhãn",
+   "desc": "Bộ suit len xám nâu, áo len đan, cà vạt đỏ, toàn bộ nhãn đã bị cắt.",
+   "videos": [
+    "KA02"
+   ],
+   "shared": false,
+   "reuse": null
+  },
+  {
+   "id": "TP004",
+   "name": "Quân phục cảnh sát Úc 1940s",
+   "desc": "Áo khoác xanh đậm có khuy đồng và mũ có vành.",
+   "videos": [
+    "KA02"
+   ],
+   "shared": false,
+   "reuse": null
+  },
+  {
+   "id": "TP005",
+   "name": "Áo khoác nữ châu Âu 1970",
+   "desc": "Áo dạ dáng chữ A, khăn trùm đầu, đi kèm tóc giả màu sẫm.",
+   "videos": [
+    "KA03"
+   ],
+   "shared": false,
+   "reuse": null
+  },
+  {
+   "id": "TP006",
+   "name": "Đồ nông dân Bavaria 1920s",
+   "desc": "Áo vải thô, gilet len, quần dạ, ủng da và mũ nỉ.",
+   "videos": [
+    "KA04"
+   ],
+   "shared": false,
+   "reuse": null
+  },
+  {
+   "id": "TP007",
+   "name": "Váy hầu gái Đức 1920s",
+   "desc": "Váy len dài màu tối, tạp dề trắng và khăn choàng.",
+   "videos": [
+    "KA04"
+   ],
+   "shared": false,
+   "reuse": null
+  },
+  {
+   "id": "TP008",
+   "name": "Vest & fedora Mỹ 1940s",
+   "desc": "Vest hai hàng khuy màu xám, mũ fedora nỉ, áo trench.",
+   "videos": [
+    "KA19",
+    "KA26",
+    "KA27"
+   ],
+   "shared": true,
+   "reuse": null
+  },
+  {
+   "id": "TP009",
+   "name": "Đồ thám tử Mỹ 1960s–70s",
+   "desc": "Áo khoác vải tweed, sơ mi cổ nhọn, cà vạt mảnh.",
+   "videos": [
+    "KA05",
+    "KA11",
+    "KA12",
+    "KA23",
+    "KA25"
+   ],
+   "shared": true,
+   "reuse": null
+  },
+  {
+   "id": "TP010",
+   "name": "Đồ nhạc công jazz 1919",
+   "desc": "Gilet sọc, nơ đen, mũ boater rơm, quần dây đeo.",
+   "videos": [
+    "KA06"
+   ],
+   "shared": false,
+   "reuse": null
+  },
+  {
+   "id": "TP011",
+   "name": "Váy phụ nữ Mỹ 1910s",
+   "desc": "Váy dài cổ cao, áo blouse ren và tạp dề vải.",
+   "videos": [
+    "KA06",
+    "KA16"
+   ],
+   "shared": true,
+   "reuse": null
+  },
+  {
+   "id": "TP012",
+   "name": "Suit & áo mưa Brazil 1966",
+   "desc": "Suit mỏng màu xám và áo mưa nhựa trong mờ.",
+   "videos": [
+    "KA07"
+   ],
+   "shared": false,
+   "reuse": null
+  },
+  {
+   "id": "TP013",
+   "name": "Đồng phục cảnh sát Brazil 1960s",
+   "desc": "Áo kaki ngắn tay, mũ kepi, thắt lưng da.",
+   "videos": [
+    "KA07"
+   ],
+   "shared": false,
+   "reuse": null
+  },
+  {
+   "id": "TP014",
+   "name": "Đồ thủy thủ thế kỷ 19",
+   "desc": "Áo len dày, quần vải bạt, mũ len và ủng.",
+   "videos": [
+    "KA08",
+    "KA09"
+   ],
+   "shared": true,
+   "reuse": null
+  },
+  {
+   "id": "TP015",
+   "name": "Áo thuyền trưởng 1870s",
+   "desc": "Áo khoác dạ xanh đậm hai hàng khuy đồng, mũ lưỡi trai thủy thủ.",
+   "videos": [
+    "KA08"
+   ],
+   "shared": false,
+   "reuse": null
+  },
+  {
+   "id": "TP016",
+   "name": "Áo mưa dầu gác hải đăng",
+   "desc": "Áo oilskin màu vàng sẫm, mũ sou'wester.",
+   "videos": [
+    "KA09"
+   ],
+   "shared": false,
+   "reuse": null
+  },
+  {
+   "id": "TP017",
+   "name": "Đồng phục cảnh sát Nhật",
+   "desc": "Áo xanh dương, mũ có vành và găng trắng, dùng cho năm 1984 và 2000.",
+   "videos": [
+    "KA10",
+    "KA18"
+   ],
+   "shared": true,
+   "reuse": null
+  },
+  {
+   "id": "TP018",
+   "name": "Đồ thường ngày Nhật 1984",
+   "desc": "Áo khoác gió, quần ống rộng, mũ lưỡi trai, đeo khẩu trang vải.",
+   "videos": [
+    "KA10"
+   ],
+   "shared": false,
+   "reuse": null
+  },
+  {
+   "id": "TP019",
+   "name": "Vest đen & áo mưa 1971",
+   "desc": "Vest đen, sơ mi trắng, cà vạt đen, áo mưa be và kính râm.",
+   "videos": [
+    "KA11"
+   ],
+   "shared": false,
+   "reuse": null
+  },
+  {
+   "id": "TP020",
+   "name": "Đồng phục tiếp viên 1971",
+   "desc": "Váy liền màu xanh có thắt lưng và mũ nhỏ.",
+   "videos": [
+    "KA11"
+   ],
+   "shared": false,
+   "reuse": null
+  },
+  {
+   "id": "TP021",
+   "name": "Parka & jeans Mỹ 1978",
+   "desc": "Áo parka có viền lông, quần jeans ống loe, giày thể thao.",
+   "videos": [
+    "KA12"
+   ],
+   "shared": false,
+   "reuse": null
+  },
+  {
+   "id": "TP022",
+   "name": "Đồ trẻ em Anh 1940s",
+   "desc": "Quần soóc len, áo len cổ V, tất cao và mũ vải.",
+   "videos": [
+    "KA13"
+   ],
+   "shared": false,
+   "reuse": null
+  },
+  {
+   "id": "TP023",
+   "name": "Đồng phục cảnh sát Anh 1940s",
+   "desc": "Áo dạ đen, mũ custodian và áo choàng mưa.",
+   "videos": [
+    "KA13"
+   ],
+   "shared": false,
+   "reuse": null
+  },
+  {
+   "id": "TP024",
+   "name": "Blouse dược sĩ 1980s",
+   "desc": "Áo blouse trắng, sơ mi họa tiết bên trong, đeo thẻ tên trống.",
+   "videos": [
+    "KA14"
+   ],
+   "shared": false,
+   "reuse": null
+  },
+  {
+   "id": "TP025",
+   "name": "Frock coat & mũ chóp",
+   "desc": "Áo frock coat đen, gilet, mũ chóp và găng tay của nam giới thế kỷ 19.",
+   "videos": [
+    "KA15",
+    "KA24",
+    "KA30"
+   ],
+   "shared": true,
+   "reuse": null
+  },
+  {
+   "id": "TP026",
+   "name": "Đồng phục bobby London 1888",
+   "desc": "Áo dạ xanh đen cổ đứng, mũ custodian và thắt lưng có đèn.",
+   "videos": [
+    "KA17"
+   ],
+   "shared": false,
+   "reuse": null
+  },
+  {
+   "id": "TP027",
+   "name": "Váy nữ thế kỷ 19",
+   "desc": "Váy dài có bustle, áo cổ cao, mũ bonnet và khăn len.",
+   "videos": [
+    "KA17",
+    "KA24",
+    "KA29",
+    "KA30"
+   ],
+   "shared": true,
+   "reuse": null
+  },
+  {
+   "id": "TP028",
+   "name": "Đồ cắm trại Phần Lan 1960",
+   "desc": "Áo len họa tiết Bắc Âu, quần dạ và áo gió.",
+   "videos": [
+    "KA20"
+   ],
+   "shared": false,
+   "reuse": null
+  },
+  {
+   "id": "TP029",
+   "name": "Áo khoác tối & mũ lưỡi trai 2009",
+   "desc": "Áo khoác đen, quần tối màu, mũ lưỡi trai và giày da.",
+   "videos": [
+    "KA21"
+   ],
+   "shared": false,
+   "reuse": null
+  },
+  {
+   "id": "TP030",
+   "name": "Đồng phục carabinieri 1970s",
+   "desc": "Áo đen có sọc đỏ dọc quần, mũ kepi và thắt lưng trắng.",
+   "videos": [
+    "KA28"
+   ],
+   "shared": false,
+   "reuse": null
+  },
+  {
+   "id": "DC001",
+   "name": "Bảng ghim manh mối",
+   "desc": "Bảng bần ghim ảnh, giấy note và chỉ đỏ nối các điểm.",
+   "videos": [
+    "KA01",
+    "KA02",
+    "KA03",
+    "KA04",
+    "KA05",
+    "KA06",
+    "KA07",
+    "KA08",
+    "KA09",
+    "KA10",
+    "KA11",
+    "KA12",
+    "KA13",
+    "KA14",
+    "KA15",
+    "KA16",
+    "KA17",
+    "KA18",
+    "KA19",
+    "KA20",
+    "KA21",
+    "KA22",
+    "KA23",
+    "KA24",
+    "KA25",
+    "KA26",
+    "KA27",
+    "KA28",
+    "KA29",
+    "KA30"
+   ],
+   "shared": true,
+   "reuse": null
+  },
+  {
+   "id": "DC002",
+   "name": "Tập hồ sơ giấy kraft",
+   "desc": "Bìa hồ sơ nâu có dây buộc và tem 'Hồ sơ', bên trong là giấy ngả vàng.",
+   "videos": [
+    "KA01",
+    "KA02",
+    "KA03",
+    "KA04",
+    "KA05",
+    "KA06",
+    "KA07",
+    "KA08",
+    "KA09",
+    "KA10",
+    "KA11",
+    "KA12",
+    "KA13",
+    "KA14",
+    "KA15",
+    "KA16",
+    "KA17",
+    "KA18",
+    "KA19",
+    "KA20",
+    "KA21",
+    "KA22",
+    "KA23",
+    "KA24",
+    "KA25",
+    "KA26",
+    "KA27",
+    "KA28",
+    "KA29",
+    "KA30"
+   ],
+   "shared": true,
+   "reuse": null
+  },
+  {
+   "id": "DC003",
+   "name": "Kính lúp",
+   "desc": "Kính lúp tròn cán gỗ, vành đồng hơi xỉn.",
+   "videos": [
+    "KA01",
+    "KA02",
+    "KA03",
+    "KA04",
+    "KA05",
+    "KA06",
+    "KA07",
+    "KA08",
+    "KA09",
+    "KA10",
+    "KA11",
+    "KA12",
+    "KA13",
+    "KA14",
+    "KA15",
+    "KA16",
+    "KA17",
+    "KA18",
+    "KA19",
+    "KA20",
+    "KA21",
+    "KA22",
+    "KA23",
+    "KA24",
+    "KA25",
+    "KA26",
+    "KA27",
+    "KA28",
+    "KA29",
+    "KA30"
+   ],
+   "shared": true,
+   "reuse": null
+  },
+  {
+   "id": "DC004",
+   "name": "Đèn bàn cổ",
+   "desc": "Đèn bàn kiểu banker có chao xanh lục và chân đồng, ánh sáng ấm.",
+   "videos": [
+    "KA01",
+    "KA02",
+    "KA03",
+    "KA04",
+    "KA05",
+    "KA06",
+    "KA07",
+    "KA08",
+    "KA09",
+    "KA10",
+    "KA11",
+    "KA12",
+    "KA13",
+    "KA14",
+    "KA15",
+    "KA16",
+    "KA17",
+    "KA18",
+    "KA19",
+    "KA20",
+    "KA21",
+    "KA22",
+    "KA23",
+    "KA24",
+    "KA25",
+    "KA26",
+    "KA27",
+    "KA28",
+    "KA29",
+    "KA30"
+   ],
+   "shared": true,
+   "reuse": "desk"
+  },
+  {
+   "id": "DC005",
+   "name": "Đèn pin",
+   "desc": "Đèn pin kim loại, kiểu dáng đổi theo thời kỳ 1940–2014, tạo chùm sáng thể tích.",
+   "videos": [
+    "KA01",
+    "KA04",
+    "KA07",
+    "KA09",
+    "KA12",
+    "KA13",
+    "KA16",
+    "KA18",
+    "KA19",
+    "KA20",
+    "KA22",
+    "KA23",
+    "KA25",
+    "KA27",
+    "KA28"
+   ],
+   "shared": true,
+   "reuse": null
+  },
+  {
+   "id": "DC006",
+   "name": "Đèn bão dầu",
+   "desc": "Đèn dầu có lồng kính và quai sắt, ngọn lửa vàng.",
+   "videos": [
+    "KA04",
+    "KA06",
+    "KA08",
+    "KA09",
+    "KA15",
+    "KA16",
+    "KA17",
+    "KA24",
+    "KA29",
+    "KA30"
+   ],
+   "shared": true,
+   "reuse": null
+  },
+  {
+   "id": "DC007",
+   "name": "Máy đánh chữ",
+   "desc": "Máy đánh chữ cơ thân thép đen, phím tròn; các biến thể cho giai đoạn 1912–1985.",
+   "videos": [
+    "KA02",
+    "KA03",
+    "KA05",
+    "KA06",
+    "KA10",
+    "KA11",
+    "KA12",
+    "KA13",
+    "KA14",
+    "KA16",
+    "KA19",
+    "KA20",
+    "KA23",
+    "KA25",
+    "KA26",
+    "KA27",
+    "KA28"
+   ],
+   "shared": true,
+   "reuse": null
+  },
+  {
+   "id": "DC008",
+   "name": "Điện thoại quay số",
+   "desc": "Điện thoại bàn bằng bakelite đen có đĩa quay số.",
+   "videos": [
+    "KA05",
+    "KA10",
+    "KA11",
+    "KA12",
+    "KA14",
+    "KA19",
+    "KA23",
+    "KA26"
+   ],
+   "shared": true,
+   "reuse": null
+  },
+  {
+   "id": "DC009",
+   "name": "Đồng hồ treo tường",
+   "desc": "Đồng hồ quả lắc vỏ gỗ, mặt số La Mã.",
+   "videos": [
+    "KA04",
+    "KA06",
+    "KA09",
+    "KA15",
+    "KA16",
+    "KA24"
+   ],
+   "shared": true,
+   "reuse": null
+  },
+  {
+   "id": "DC010",
+   "name": "Phong bì & thư nặc danh",
+   "desc": "Phong bì giấy và lá thư viết tay hoặc in, nét chữ không đọc rõ nội dung.",
+   "videos": [
+    "KA05",
+    "KA06",
+    "KA10",
+    "KA14",
+    "KA17",
+    "KA22",
+    "KA26"
+   ],
+   "shared": true,
+   "reuse": null
+  },
+  {
+   "id": "DC011",
+   "name": "Tờ mật mã viết tay",
+   "desc": "Tờ giấy kín ký hiệu và chữ cái xếp thành lưới, mực xanh đen.",
+   "videos": [
+    "KA02",
+    "KA05"
+   ],
+   "shared": true,
+   "reuse": null
+  },
+  {
+   "id": "DC012",
+   "name": "Hộp chứng cứ niêm phong",
+   "desc": "Hộp các-tông dán băng đỏ, có thẻ số; không lộ vật bên trong.",
+   "videos": [
+    "KA04",
+    "KA12",
+    "KA16",
+    "KA17",
+    "KA18",
+    "KA19",
+    "KA20",
+    "KA24",
+    "KA25",
+    "KA26",
+    "KA27",
+    "KA28",
+    "KA29"
+   ],
+   "shared": true,
+   "reuse": null
+  },
+  {
+   "id": "DC013",
+   "name": "Tờ báo cũ",
+   "desc": "Tờ báo gấp đôi ngả vàng, tít lớn mờ; kiểu chữ đổi theo thời kỳ.",
+   "videos": [
+    "KA02",
+    "KA05",
+    "KA06",
+    "KA11",
+    "KA13",
+    "KA14",
+    "KA16",
+    "KA17",
+    "KA19",
+    "KA24",
+    "KA26",
+    "KA27",
+    "KA29",
+    "KA30"
+   ],
+   "shared": true,
+   "reuse": null
+  },
+  {
+   "id": "DC014",
+   "name": "Ảnh đen trắng mờ",
+   "desc": "Ảnh in giấy có viền trắng, nội dung là phong cảnh hoặc nhòe, không có khuôn mặt thật.",
+   "videos": [
+    "KA01",
+    "KA02",
+    "KA03",
+    "KA04",
+    "KA05",
+    "KA06",
+    "KA07",
+    "KA08",
+    "KA09",
+    "KA10",
+    "KA11",
+    "KA12",
+    "KA13",
+    "KA14",
+    "KA15",
+    "KA16",
+    "KA17",
+    "KA18",
+    "KA19",
+    "KA20",
+    "KA21",
+    "KA22",
+    "KA23",
+    "KA24",
+    "KA25",
+    "KA26",
+    "KA27",
+    "KA28",
+    "KA29",
+    "KA30"
+   ],
+   "shared": true,
+   "reuse": null
+  },
+  {
+   "id": "DC015",
+   "name": "Lều bạt rách",
+   "desc": "Lều vải bạt dài màu xám, có vết rạch dọc từ bên trong, phủ tuyết một nửa.",
+   "videos": [
+    "KA01"
+   ],
+   "shared": false,
+   "reuse": null
+  },
+  {
+   "id": "DC016",
+   "name": "Ván trượt tuyết gỗ",
+   "desc": "Đôi ván trượt gỗ dài có dây da, cắm nghiêng trong tuyết.",
+   "videos": [
+    "KA01"
+   ],
+   "shared": false,
+   "reuse": null
+  },
+  {
+   "id": "DC017",
+   "name": "Ủng nỉ & tất len",
+   "desc": "Ủng valenki bằng nỉ xám nằm cạnh đôi tất len bị bỏ lại trong lều.",
+   "videos": [
+    "KA01"
+   ],
+   "shared": false,
+   "reuse": null
+  },
+  {
+   "id": "DC018",
+   "name": "Nhật ký & máy ảnh Liên Xô",
+   "desc": "Sổ bìa vải và máy ảnh ngắm khung kim loại của thập niên 1950.",
+   "videos": [
+    "KA01"
+   ],
+   "shared": false,
+   "reuse": null
+  },
+  {
+   "id": "DC019",
+   "name": "Ba lô vải & gậy trượt",
+   "desc": "Ba lô bạt màu xanh rêu và gậy trượt tre có vòng da.",
+   "videos": [
+    "KA01"
+   ],
+   "shared": false,
+   "reuse": null
+  },
+  {
+   "id": "DC020",
+   "name": "Vali da cổ",
+   "desc": "Vali da nâu có khóa đồng và quai sờn; kích cỡ đổi theo thời kỳ.",
+   "videos": [
+    "KA02",
+    "KA03",
+    "KA15",
+    "KA21"
+   ],
+   "shared": true,
+   "reuse": null
+  },
+  {
+   "id": "DC021",
+   "name": "Sách thơ & mẩu giấy 'Tamám Shud'",
+   "desc": "Cuốn thơ bìa cứng cũ và mẩu giấy in nhỏ bị xé có chữ 'Tamám Shud'.",
+   "videos": [
+    "KA02"
+   ],
+   "shared": false,
+   "reuse": null
+  },
+  {
+   "id": "DC022",
+   "name": "Bao thuốc & hộp diêm 1940s",
+   "desc": "Bao thuốc lá giấy không nhãn hiệu thật và hộp diêm gỗ.",
+   "videos": [
+    "KA02"
+   ],
+   "shared": false,
+   "reuse": null
+  },
+  {
+   "id": "DC023",
+   "name": "Quần áo cắt nhãn & kéo",
+   "desc": "Cổ áo có đường cắt mất nhãn, đặt cạnh chiếc kéo nhỏ.",
+   "videos": [
+    "KA02",
+    "KA03",
+    "KA21"
+   ],
+   "shared": true,
+   "reuse": null
+  },
+  {
+   "id": "DC024",
+   "name": "Hộ chiếu giả & tóc giả",
+   "desc": "Ba cuốn hộ chiếu châu Âu năm 1970 không có ảnh và một bộ tóc giả nâu.",
+   "videos": [
+    "KA03"
+   ],
+   "shared": false,
+   "reuse": null
+  },
+  {
+   "id": "DC025",
+   "name": "Phiếu đăng ký khách sạn",
+   "desc": "Phiếu giấy viết tay có ô tên và ngày, chữ bị làm mờ.",
+   "videos": [
+    "KA03",
+    "KA21"
+   ],
+   "shared": true,
+   "reuse": null
+  },
+  {
+   "id": "DC026",
+   "name": "Chùm chìa khóa cũ",
+   "desc": "Chùm chìa khóa sắt rỉ trên vòng đồng.",
+   "videos": [
+    "KA04",
+    "KA16",
+    "KA23"
+   ],
+   "shared": true,
+   "reuse": null
+  },
+  {
+   "id": "DC027",
+   "name": "Cửa sập gác mái",
+   "desc": "Cửa ván gỗ có then sắt, thang gỗ dựng bên dưới.",
+   "videos": [
+    "KA04",
+    "KA16"
+   ],
+   "shared": true,
+   "reuse": null
+  },
+  {
+   "id": "DC028",
+   "name": "Máy hát 1919",
+   "desc": "Máy hát quay tay có loa kèn đồng và đĩa than shellac.",
+   "videos": [
+    "KA06"
+   ],
+   "shared": false,
+   "reuse": null
+  },
+  {
+   "id": "DC029",
+   "name": "Kèn trumpet & clarinet",
+   "desc": "Kèn đồng hơi xỉn và clarinet gỗ đen đặt trên giá.",
+   "videos": [
+    "KA06"
+   ],
+   "shared": false,
+   "reuse": null
+  },
+  {
+   "id": "DC030",
+   "name": "Bản nhạc in 1919",
+   "desc": "Tờ nhạc in bìa minh họa trừu tượng, tên bài được làm mờ.",
+   "videos": [
+    "KA06"
+   ],
+   "shared": false,
+   "reuse": null
+  },
+  {
+   "id": "DC031",
+   "name": "Mặt nạ chì",
+   "desc": "Tấm chì xám thô được cắt vừa mắt, mép uốn thủ công, có dây buộc.",
+   "videos": [
+    "KA07"
+   ],
+   "shared": false,
+   "reuse": null
+  },
+  {
+   "id": "DC032",
+   "name": "Sổ tay nhỏ viết tay",
+   "desc": "Sổ tay bìa mềm, trang giấy kẻ dòng có chữ viết bút chì.",
+   "videos": [
+    "KA07",
+    "KA13",
+    "KA15"
+   ],
+   "shared": true,
+   "reuse": null
+  },
+  {
+   "id": "DC033",
+   "name": "Chai nước rỗng & khăn tay",
+   "desc": "Chai thủy tinh rỗng và khăn tay vải trắng gấp gọn.",
+   "videos": [
+    "KA07"
+   ],
+   "shared": false,
+   "reuse": null
+  },
+  {
+   "id": "DC034",
+   "name": "La bàn & hải đồ",
+   "desc": "La bàn đồng trong hộp gỗ, đặt trên hải đồ giấy vàng.",
+   "videos": [
+    "KA08",
+    "KA09"
+   ],
+   "shared": true,
+   "reuse": null
+  },
+  {
+   "id": "DC035",
+   "name": "Bánh lái tàu & dây thừng",
+   "desc": "Bánh lái gỗ tám nan và cuộn dây gai thả lỏng.",
+   "videos": [
+    "KA08"
+   ],
+   "shared": false,
+   "reuse": null
+  },
+  {
+   "id": "DC036",
+   "name": "Nhật ký hàng hải",
+   "desc": "Sổ bìa da dày, trang mở có chữ viết mực sắt.",
+   "videos": [
+    "KA08",
+    "KA09"
+   ],
+   "shared": true,
+   "reuse": null
+  },
+  {
+   "id": "DC037",
+   "name": "Thùng gỗ chở hàng",
+   "desc": "Thùng gỗ sồi đai sắt xếp chồng trong khoang hàng.",
+   "videos": [
+    "KA08"
+   ],
+   "shared": false,
+   "reuse": null
+  },
+  {
+   "id": "DC038",
+   "name": "Áo mưa treo trên móc",
+   "desc": "Một chiếc áo oilskin đơn độc trên hàng móc gỗ, bên cạnh là hai móc trống.",
+   "videos": [
+    "KA09"
+   ],
+   "shared": false,
+   "reuse": null
+  },
+  {
+   "id": "DC039",
+   "name": "Ghế lật đổ (truyền thuyết)",
+   "desc": "Ghế gỗ nằm nghiêng cạnh bàn ăn; chỉ dùng khi đã gắn nhãn là chi tiết truyền thuyết.",
+   "videos": [
+    "KA09"
+   ],
+   "shared": false,
+   "reuse": null
+  },
+  {
+   "id": "DC040",
+   "name": "Thấu kính Fresnel",
+   "desc": "Cụm thấu kính thủy tinh nhiều vòng, khung đồng, đặt trên đỉnh hải đăng.",
+   "videos": [
+    "KA09"
+   ],
+   "shared": false,
+   "reuse": null
+  },
+  {
+   "id": "DC041",
+   "name": "Hộp kẹo không thương hiệu",
+   "desc": "Hộp kẹo giấy màu đỏ vàng phong cách năm 1984, không có logo thật.",
+   "videos": [
+    "KA10"
+   ],
+   "shared": false,
+   "reuse": null
+  },
+  {
+   "id": "DC042",
+   "name": "Nhãn cảnh báo",
+   "desc": "Nhãn dán giấy trắng có chữ cảnh báo tiếng Nhật in đỏ.",
+   "videos": [
+    "KA10"
+   ],
+   "shared": false,
+   "reuse": null
+  },
+  {
+   "id": "DC043",
+   "name": "Cassette & máy ghi âm",
+   "desc": "Máy ghi âm cassette bạc và băng nhựa trong của thập niên 1980.",
+   "videos": [
+    "KA10"
+   ],
+   "shared": false,
+   "reuse": null
+  },
+  {
+   "id": "DC044",
+   "name": "Dù nhảy",
+   "desc": "Túi dù vải ô liu có dây đai, đặt trên ghế máy bay.",
+   "videos": [
+    "KA11"
+   ],
+   "shared": false,
+   "reuse": null
+  },
+  {
+   "id": "DC045",
+   "name": "Túi tiền & tờ 20 USD",
+   "desc": "Túi vải trắng buộc dây và xấp tiền 20 USD đời 1969 được làm mờ số seri.",
+   "videos": [
+    "KA11"
+   ],
+   "shared": false,
+   "reuse": null
+  },
+  {
+   "id": "DC046",
+   "name": "Cà vạt kẹp",
+   "desc": "Cà vạt đen có kẹp ngọc trai giả, đặt trên khay chứng cứ.",
+   "videos": [
+    "KA11"
+   ],
+   "shared": false,
+   "reuse": null
+  },
+  {
+   "id": "DC047",
+   "name": "Vé bóng rổ 1978",
+   "desc": "Vé giấy in chữ đỏ có cuống xé, tên đội được làm mờ.",
+   "videos": [
+    "KA12"
+   ],
+   "shared": false,
+   "reuse": null
+  },
+  {
+   "id": "DC048",
+   "name": "Vỏ kẹo & hộp sữa",
+   "desc": "Vỏ thanh kẹo và hộp sữa giấy rỗng trên ghế xe.",
+   "videos": [
+    "KA12"
+   ],
+   "shared": false,
+   "reuse": null
+  },
+  {
+   "id": "DC049",
+   "name": "Giày nữ đế crepe & nhẫn",
+   "desc": "Chiếc giày da đế crepe và nhẫn vàng mảnh trong khay chứng cứ.",
+   "videos": [
+    "KA13"
+   ],
+   "shared": false,
+   "reuse": null
+  },
+  {
+   "id": "DC050",
+   "name": "Viên phấn trắng",
+   "desc": "Viên phấn mòn đầu nằm trên bậu tường.",
+   "videos": [
+    "KA13",
+    "KA17"
+   ],
+   "shared": true,
+   "reuse": null
+  },
+  {
+   "id": "DC051",
+   "name": "Lọ thuốc trắng không nhãn",
+   "desc": "Lọ nhựa trắng nắp vặn với nhãn trống, đúng kiểu năm 1982.",
+   "videos": [
+    "KA14"
+   ],
+   "shared": false,
+   "reuse": null
+  },
+  {
+   "id": "DC052",
+   "name": "Niêm phong nhôm & màng co",
+   "desc": "Màng nhôm ép miệng lọ và vòng màng co nhựa trong.",
+   "videos": [
+    "KA14"
+   ],
+   "shared": false,
+   "reuse": null
+  },
+  {
+   "id": "DC053",
+   "name": "Viên nang trên khay",
+   "desc": "Vài viên nang hai màu trên khay inox, chỉ để minh họa.",
+   "videos": [
+    "KA07",
+    "KA14"
+   ],
+   "shared": true,
+   "reuse": null
+  },
+  {
+   "id": "DC054",
+   "name": "Máy quay gỗ 1888",
+   "desc": "Máy quay hộp gỗ gụ một ống kính, có tay quay đồng, đặt trên chân ba gỗ.",
+   "videos": [
+    "KA15"
+   ],
+   "shared": false,
+   "reuse": null
+  },
+  {
+   "id": "DC055",
+   "name": "Cuộn phim giấy",
+   "desc": "Cuộn phim giấy nền dải nâu và dải phim có các khung hình nhỏ.",
+   "videos": [
+    "KA15"
+   ],
+   "shared": false,
+   "reuse": null
+  },
+  {
+   "id": "DC056",
+   "name": "Gương phủ vải",
+   "desc": "Gương khung gỗ chạm, phủ tấm vải trắng rủ xuống.",
+   "videos": [
+    "KA16"
+   ],
+   "shared": false,
+   "reuse": null
+  },
+  {
+   "id": "DC057",
+   "name": "Bộ bát đĩa cổ",
+   "desc": "Đĩa sứ trắng viền xanh và cốc thiếc trên bàn gỗ.",
+   "videos": [
+    "KA09",
+    "KA16",
+    "KA24"
+   ],
+   "shared": true,
+   "reuse": null
+  },
+  {
+   "id": "DC058",
+   "name": "Lá thư 'From Hell'",
+   "desc": "Tờ giấy nhàu viết mực nâu đen, nét chữ nguệch ngoạc; chỉ có giấy, không kèm vật gì khác.",
+   "videos": [
+    "KA17"
+   ],
+   "shared": false,
+   "reuse": null
+  },
+  {
+   "id": "DC059",
+   "name": "Còi & đèn bullseye",
+   "desc": "Còi cảnh sát bằng đồng và đèn bullseye bằng thiếc có thấu kính lồi.",
+   "videos": [
+    "KA17"
+   ],
+   "shared": false,
+   "reuse": null
+  },
+  {
+   "id": "DC060",
+   "name": "Máy tính CRT 2000",
+   "desc": "Máy tính vỏ be, màn hình CRT và bàn phím, chuột bi.",
+   "videos": [
+    "KA18"
+   ],
+   "shared": false,
+   "reuse": null
+  },
+  {
+   "id": "DC061",
+   "name": "Túi vật chứng ADN",
+   "desc": "Túi nhựa trong có dải niêm phong đỏ và thẻ mã vạch.",
+   "videos": [
+    "KA02",
+    "KA18",
+    "KA20",
+    "KA25"
+   ],
+   "shared": true,
+   "reuse": null
+  },
+  {
+   "id": "DC062",
+   "name": "Biển giới nghiêm & then cửa",
+   "desc": "Tấm bìa viết tay dán ở cửa cùng then cài sắt mới lắp.",
+   "videos": [
+    "KA19"
+   ],
+   "shared": false,
+   "reuse": null
+  },
+  {
+   "id": "DC063",
+   "name": "Lều cắm trại sụp",
+   "desc": "Lều vải nhỏ màu vàng nâu đổ xuống một bên, cọc bung, không có người.",
+   "videos": [
+    "KA20"
+   ],
+   "shared": false,
+   "reuse": null
+  },
+  {
+   "id": "DC064",
+   "name": "Túi nilon đồ đạc",
+   "desc": "Túi nilon tím đựng quần áo gấp, đặt cạnh thùng rác kim loại.",
+   "videos": [
+    "KA21"
+   ],
+   "shared": false,
+   "reuse": null
+  },
+  {
+   "id": "DC065",
+   "name": "Vé xe buýt & tem",
+   "desc": "Vé xe buýt Ireland năm 2009 và mấy con tem thư.",
+   "videos": [
+    "KA21"
+   ],
+   "shared": false,
+   "reuse": null
+  },
+  {
+   "id": "DC066",
+   "name": "Hộp thư ngoại ô",
+   "desc": "Hộp thư kim loại đen trên cột gỗ, cờ đỏ dựng lên, không có số nhà.",
+   "videos": [
+    "KA22"
+   ],
+   "shared": false,
+   "reuse": null
+  },
+  {
+   "id": "DC067",
+   "name": "Giá nến đồng",
+   "desc": "Giá nến ba nhánh bằng đồng, nến sáp trắng chảy dở.",
+   "videos": [
+    "KA23",
+    "KA24",
+    "KA30"
+   ],
+   "shared": true,
+   "reuse": null
+  },
+  {
+   "id": "DC068",
+   "name": "Lò bếp gang 1890s",
+   "desc": "Bếp gang đen có cửa lò và ống khói, lửa đỏ lập lòe.",
+   "videos": [
+    "KA24"
+   ],
+   "shared": false,
+   "reuse": null
+  },
+  {
+   "id": "DC069",
+   "name": "Bộ thiết bị phả hệ ADN",
+   "desc": "Máy giải trình tự trắng, giá ống nghiệm và pipet trong phòng lab sáng.",
+   "videos": [
+    "KA02",
+    "KA25"
+   ],
+   "shared": true,
+   "reuse": null
+  },
+  {
+   "id": "DC070",
+   "name": "Gói bưu kiện gửi báo",
+   "desc": "Gói giấy nâu buộc dây, chữ dán cắt từ báo, đặt trên bàn tòa soạn.",
+   "videos": [
+    "KA26"
+   ],
+   "shared": false,
+   "reuse": null
+  },
+  {
+   "id": "DC071",
+   "name": "Huy hiệu cảnh sát 1930s–40s",
+   "desc": "Huy hiệu kim loại hình khiên trong ví da, số hiệu được làm mờ.",
+   "videos": [
+    "KA19",
+    "KA26",
+    "KA27"
+   ],
+   "shared": true,
+   "reuse": null
+  },
+  {
+   "id": "DC072",
+   "name": "Máy ảnh báo chí có flash",
+   "desc": "Máy ảnh Speed Graphic có đèn flash dạng chảo bạc.",
+   "videos": [
+    "KA13",
+    "KA19",
+    "KA26",
+    "KA27",
+    "KA28"
+   ],
+   "shared": true,
+   "reuse": null
+  },
+  {
+   "id": "DC073",
+   "name": "Bút lông ngỗng & lọ mực",
+   "desc": "Bút lông ngỗng cắm trong lọ mực thủy tinh, kèm giấy thấm.",
+   "videos": [
+    "KA29",
+    "KA30"
+   ],
+   "shared": true,
+   "reuse": null
+  },
+  {
+   "id": "DC074",
+   "name": "Truyện trinh thám & bản thảo",
+   "desc": "Tạp chí văn học năm 1842 và chồng bản thảo viết tay.",
+   "videos": [
+    "KA30"
+   ],
+   "shared": false,
+   "reuse": null
+  },
+  {
+   "id": "DC075",
+   "name": "Đèn đường khí đốt",
+   "desc": "Cột đèn gang có lồng kính, ánh lửa vàng nhạt trong sương.",
+   "videos": [
+    "KA15",
+    "KA17",
+    "KA30"
+   ],
+   "shared": true,
+   "reuse": null
+  },
+  {
+   "id": "PT001",
+   "name": "Xe tải Liên Xô 1950s",
+   "desc": "Xe tải quân sự màu ô liu có thùng bạt, bánh xích tuyết.",
+   "videos": [
+    "KA01"
+   ],
+   "shared": false,
+   "reuse": null
+  },
+  {
+   "id": "PT002",
+   "name": "Tàu hỏa hơi nước",
+   "desc": "Đầu máy hơi nước đen kéo các toa gỗ; biến thể châu Âu năm 1890 và Úc năm 1948.",
+   "videos": [
+    "KA02",
+    "KA15"
+   ],
+   "shared": true,
+   "reuse": null
+  },
+  {
+   "id": "PT003",
+   "name": "Tàu buồm brigantine 1872",
+   "desc": "Tàu gỗ hai cột buồm, thân sơn đen, buồm vải xám.",
+   "videos": [
+    "KA08"
+   ],
+   "shared": false,
+   "reuse": null
+  },
+  {
+   "id": "PT004",
+   "name": "Tàu tiếp tế hơi nước 1900",
+   "desc": "Tàu hơi nước nhỏ có ống khói đen và boong gỗ, dùng tiếp tế hải đăng.",
+   "videos": [
+    "KA09"
+   ],
+   "shared": false,
+   "reuse": null
+  },
+  {
+   "id": "PT005",
+   "name": "Xe sedan Mỹ 1960s",
+   "desc": "Sedan dài màu trắng có vây đuôi, đèn pha tròn.",
+   "videos": [
+    "KA05"
+   ],
+   "shared": false,
+   "reuse": null
+  },
+  {
+   "id": "PT006",
+   "name": "Xe sedan Mỹ 1970s",
+   "desc": "Sedan hai cửa màu xanh nhạt, thân vuông, mui vinyl.",
+   "videos": [
+    "KA12",
+    "KA23",
+    "KA25"
+   ],
+   "shared": true,
+   "reuse": null
+  },
+  {
+   "id": "PT007",
+   "name": "Máy bay ba động cơ 1971",
+   "desc": "Máy bay phản lực ba động cơ đặt ở đuôi, có cầu thang sau thả xuống, sơn hãng hư cấu.",
+   "videos": [
+    "KA11"
+   ],
+   "shared": false,
+   "reuse": null
+  },
+  {
+   "id": "PT008",
+   "name": "Xe cảnh sát Nhật",
+   "desc": "Sedan sơn trắng đen, đèn đỏ trên nóc, kiểu thập niên 1980–2000.",
+   "videos": [
+    "KA10",
+    "KA18"
+   ],
+   "shared": true,
+   "reuse": null
+  },
+  {
+   "id": "PT009",
+   "name": "Xe buýt châu Âu",
+   "desc": "Xe buýt một tầng; biến thể Na Uy năm 1970 và Ireland năm 2009.",
+   "videos": [
+    "KA03",
+    "KA21"
+   ],
+   "shared": true,
+   "reuse": null
+  },
+  {
+   "id": "PT010",
+   "name": "Xe ngựa thế kỷ 19",
+   "desc": "Xe ngựa bốn bánh có mui đen, một ngựa kéo.",
+   "videos": [
+    "KA15",
+    "KA16",
+    "KA17",
+    "KA24",
+    "KA29",
+    "KA30"
+   ],
+   "shared": true,
+   "reuse": null
+  },
+  {
+   "id": "PT011",
+   "name": "Xe Ford 1940s",
+   "desc": "Sedan đen bo tròn, chắn bùn lớn, có biến thể xe cảnh sát.",
+   "videos": [
+    "KA02",
+    "KA19",
+    "KA26",
+    "KA27"
+   ],
+   "shared": true,
+   "reuse": null
+  },
+  {
+   "id": "PT012",
+   "name": "Xe Fiat nhỏ 1970s",
+   "desc": "Xe Fiat nhỏ màu be, thân tròn, đậu trên đường đất.",
+   "videos": [
+    "KA28"
+   ],
+   "shared": false,
+   "reuse": null
+  },
+  {
+   "id": "PT013",
+   "name": "Xe đạp cổ",
+   "desc": "Xe đạp khung thép đen có giỏ trước, dùng cho bối cảnh thập niên 1940–60.",
+   "videos": [
+    "KA13",
+    "KA20"
+   ],
+   "shared": true,
+   "reuse": null
+  },
+  {
+   "id": "PT014",
+   "name": "Xe kéo nông trại Bavaria",
+   "desc": "Xe gỗ hai bánh do ngựa kéo, chở rơm.",
+   "videos": [
+    "KA04"
+   ],
+   "shared": false,
+   "reuse": null
+  },
+  {
+   "id": "PT015",
+   "name": "Xe điện New Orleans 1919",
+   "desc": "Toa xe điện gỗ sơn xanh có cần lấy điện, chạy trên đường ray phố.",
+   "videos": [
+    "KA06"
+   ],
+   "shared": false,
+   "reuse": null
+  },
+  {
+   "id": "HC001",
+   "name": "Ngồi đọc hồ sơ",
+   "desc": "Nhân vật ngồi dưới đèn bàn, lật trang chậm rãi, thỉnh thoảng dừng lại suy nghĩ.",
+   "videos": [
+    "KA01",
+    "KA02",
+    "KA03",
+    "KA04",
+    "KA05",
+    "KA06",
+    "KA07",
+    "KA08",
+    "KA09",
+    "KA10",
+    "KA11",
+    "KA12",
+    "KA13",
+    "KA14",
+    "KA15",
+    "KA16",
+    "KA17",
+    "KA18",
+    "KA19",
+    "KA20",
+    "KA21",
+    "KA22",
+    "KA23",
+    "KA24",
+    "KA25",
+    "KA26",
+    "KA27",
+    "KA28",
+    "KA29",
+    "KA30"
+   ],
+   "shared": true,
+   "reuse": null
+  },
+  {
+   "id": "HC002",
+   "name": "Ghim manh mối lên bảng",
+   "desc": "Nhân vật ghim ảnh lên bảng rồi kéo chỉ đỏ nối các điểm.",
+   "videos": [
+    "KA01",
+    "KA02",
+    "KA03",
+    "KA04",
+    "KA05",
+    "KA06",
+    "KA07",
+    "KA08",
+    "KA09",
+    "KA10",
+    "KA11",
+    "KA12",
+    "KA13",
+    "KA14",
+    "KA15",
+    "KA16",
+    "KA17",
+    "KA18",
+    "KA19",
+    "KA20",
+    "KA21",
+    "KA22",
+    "KA23",
+    "KA24",
+    "KA25",
+    "KA26",
+    "KA27",
+    "KA28",
+    "KA29",
+    "KA30"
+   ],
+   "shared": true,
+   "reuse": null
+  },
+  {
+   "id": "HC003",
+   "name": "Đi bộ trong tuyết ngược gió",
+   "desc": "Bước nặng nề, người cúi về phía trước, tay che mặt trước gió tuyết.",
+   "videos": [
+    "KA01",
+    "KA04",
+    "KA12"
+   ],
+   "shared": true,
+   "reuse": null
+  },
+  {
+   "id": "HC004",
+   "name": "Rọi đèn pin trong bóng tối",
+   "desc": "Nhân vật quét chùm đèn chậm qua lại, dừng ở một chi tiết.",
+   "videos": [
+    "KA01",
+    "KA04",
+    "KA07",
+    "KA09",
+    "KA12",
+    "KA13",
+    "KA16",
+    "KA18",
+    "KA19",
+    "KA20",
+    "KA22",
+    "KA23",
+    "KA25",
+    "KA27",
+    "KA28"
+   ],
+   "shared": true,
+   "reuse": null
+  },
+  {
+   "id": "HC005",
+   "name": "Dựng lều & trượt tuyết",
+   "desc": "Nhóm người căng lều trên dốc rồi trượt tuyết nối hàng.",
+   "videos": [
+    "KA01"
+   ],
+   "shared": false,
+   "reuse": null
+  },
+  {
+   "id": "HC006",
+   "name": "Đứng nhìn ra biển",
+   "desc": "Nhân vật đứng quay lưng nhìn biển, áo bay trong gió.",
+   "videos": [
+    "KA02",
+    "KA09",
+    "KA21",
+    "KA25"
+   ],
+   "shared": true,
+   "reuse": null
+  },
+  {
+   "id": "HC007",
+   "name": "Kéo vali qua sảnh",
+   "desc": "Nhân vật bước nhanh, kéo hoặc xách vali, ngoái nhìn ra sau.",
+   "videos": [
+    "KA02",
+    "KA03",
+    "KA21"
+   ],
+   "shared": true,
+   "reuse": null
+  },
+  {
+   "id": "HC008",
+   "name": "Gõ máy đánh chữ",
+   "desc": "Hai tay gõ dồn dập rồi gạt cần xuống dòng.",
+   "videos": [
+    "KA05",
+    "KA06",
+    "KA10",
+    "KA13",
+    "KA14",
+    "KA19",
+    "KA26",
+    "KA27"
+   ],
+   "shared": true,
+   "reuse": null
+  },
+  {
+   "id": "HC009",
+   "name": "Mở phong bì đọc thư",
+   "desc": "Nhân vật xé phong bì, rút thư ra, ánh mắt đanh lại.",
+   "videos": [
+    "KA05",
+    "KA06",
+    "KA10",
+    "KA14",
+    "KA17",
+    "KA22",
+    "KA26"
+   ],
+   "shared": true,
+   "reuse": null
+  },
+  {
+   "id": "HC010",
+   "name": "Chơi nhạc jazz",
+   "desc": "Nhạc công thổi kèn, người lắc nhẹ theo nhịp, chân gõ sàn.",
+   "videos": [
+    "KA06"
+   ],
+   "shared": false,
+   "reuse": null
+  },
+  {
+   "id": "HC011",
+   "name": "Hai người leo đồi đêm",
+   "desc": "Hai bóng người leo dốc cỏ, một người cầm giấy xem đường.",
+   "videos": [
+    "KA07"
+   ],
+   "shared": false,
+   "reuse": null
+  },
+  {
+   "id": "HC012",
+   "name": "Kéo dây buồm",
+   "desc": "Thủy thủ kéo dây theo nhịp, chân trụ vững trên boong chòng chành.",
+   "videos": [
+    "KA08"
+   ],
+   "shared": false,
+   "reuse": null
+  },
+  {
+   "id": "HC013",
+   "name": "Leo cầu thang xoắn",
+   "desc": "Nhân vật cầm đèn bão leo cầu thang đá, bóng xoay theo vòng thang.",
+   "videos": [
+    "KA09"
+   ],
+   "shared": false,
+   "reuse": null
+  },
+  {
+   "id": "HC014",
+   "name": "Lấy hàng trên kệ",
+   "desc": "Người mua đẩy xe, với tay lấy món hàng trên kệ.",
+   "videos": [
+    "KA10",
+    "KA14"
+   ],
+   "shared": true,
+   "reuse": null
+  },
+  {
+   "id": "HC015",
+   "name": "Đưa phong bì trên máy bay",
+   "desc": "Hành khách ngồi yên, đưa phong bì cho tiếp viên đi ngang.",
+   "videos": [
+    "KA11"
+   ],
+   "shared": false,
+   "reuse": null
+  },
+  {
+   "id": "HC016",
+   "name": "Nhảy dù đêm (bóng xa)",
+   "desc": "Một bóng người bước xuống cầu thang sau máy bay rồi biến vào mưa tối.",
+   "videos": [
+    "KA11"
+   ],
+   "shared": false,
+   "reuse": null
+  },
+  {
+   "id": "HC017",
+   "name": "Lái xe đêm",
+   "desc": "Nhìn từ sau, hai tay cầm vô lăng, đèn pha lướt qua kính.",
+   "videos": [
+    "KA05",
+    "KA12",
+    "KA19",
+    "KA28"
+   ],
+   "shared": true,
+   "reuse": null
+  },
+  {
+   "id": "HC018",
+   "name": "Trẻ em đi qua rừng",
+   "desc": "Nhóm trẻ chen nhau đi, một em chỉ tay về phía hốc cây.",
+   "videos": [
+    "KA13"
+   ],
+   "shared": false,
+   "reuse": null
+  },
+  {
+   "id": "HC019",
+   "name": "Xếp thuốc lên kệ",
+   "desc": "Dược sĩ xếp lọ thuốc lên kệ rồi dừng lại kiểm tra một lọ.",
+   "videos": [
+    "KA14"
+   ],
+   "shared": false,
+   "reuse": null
+  },
+  {
+   "id": "HC020",
+   "name": "Bước lên tàu hỏa",
+   "desc": "Hành khách xách vali bước lên bậc toa, ngả mũ chào.",
+   "videos": [
+    "KA02",
+    "KA15"
+   ],
+   "shared": true,
+   "reuse": null
+  },
+  {
+   "id": "HC021",
+   "name": "Tuần tra phố sương",
+   "desc": "Cảnh sát bước chậm, nâng đèn soi vào các ngõ.",
+   "videos": [
+    "KA06",
+    "KA17",
+    "KA30"
+   ],
+   "shared": true,
+   "reuse": null
+  },
+  {
+   "id": "HC022",
+   "name": "Khóa cửa kéo rèm",
+   "desc": "Nhân vật cài then, kéo rèm kín rồi lùi khỏi cửa sổ.",
+   "videos": [
+    "KA06",
+    "KA16",
+    "KA19",
+    "KA22"
+   ],
+   "shared": true,
+   "reuse": null
+  },
+  {
+   "id": "HC023",
+   "name": "Ngồi quanh lửa trại",
+   "desc": "Nhóm người ngồi xếp bằng hơ tay, trò chuyện nhẹ nhàng.",
+   "videos": [
+    "KA01",
+    "KA20"
+   ],
+   "shared": true,
+   "reuse": null
+  },
+  {
+   "id": "HC024",
+   "name": "Vứt túi đồ",
+   "desc": "Người đàn ông quay lưng thả túi nilon vào thùng rác rồi bước đi.",
+   "videos": [
+    "KA21"
+   ],
+   "shared": false,
+   "reuse": null
+  },
+  {
+   "id": "HC025",
+   "name": "Nhìn qua cửa sổ",
+   "desc": "Nhân vật vén rèm nhìn ra ngoài, mặt chìm trong bóng tối.",
+   "videos": [
+    "KA04",
+    "KA18",
+    "KA22",
+    "KA23"
+   ],
+   "shared": true,
+   "reuse": null
+  },
+  {
+   "id": "HC026",
+   "name": "Đứng nghe phán quyết",
+   "desc": "Bị cáo hoặc khán giả đứng dậy trong phòng xử, căng thẳng chờ đợi.",
+   "videos": [
+    "KA20",
+    "KA23",
+    "KA24",
+    "KA28"
+   ],
+   "shared": true,
+   "reuse": null
+  },
+  {
+   "id": "HC027",
+   "name": "Pipet ADN",
+   "desc": "Kỹ thuật viên nhỏ mẫu vào ống, nhìn lên màn hình kết quả.",
+   "videos": [
+    "KA02",
+    "KA18",
+    "KA20",
+    "KA25"
+   ],
+   "shared": true,
+   "reuse": null
+  },
+  {
+   "id": "HC028",
+   "name": "Phóng viên chạy vào tòa soạn",
+   "desc": "Phóng viên đẩy cửa, chạy giữa các bàn, giơ cao tờ giấy.",
+   "videos": [
+    "KA05",
+    "KA19",
+    "KA26"
+   ],
+   "shared": true,
+   "reuse": null
+  },
+  {
+   "id": "HC029",
+   "name": "Ghi chép sau dây phong tỏa",
+   "desc": "Cảnh sát đứng sau dây phong tỏa ghi sổ; hiện trường nằm ngoài khung hình.",
+   "videos": [
+    "KA02",
+    "KA03",
+    "KA07",
+    "KA13",
+    "KA16",
+    "KA21",
+    "KA26",
+    "KA27",
+    "KA29"
+   ],
+   "shared": true,
+   "reuse": null
+  },
+  {
+   "id": "HC030",
+   "name": "Viết bằng bút lông",
+   "desc": "Người viết chấm mực rồi viết nhanh, dừng lại đọc lại trang.",
+   "videos": [
+    "KA30"
+   ],
+   "shared": false,
+   "reuse": null
+  },
+  {
+   "id": "FX001",
+   "name": "Bão tuyết hạt",
+   "desc": "Hệ hạt tuyết dày bay ngang theo gió, độ đặc thay đổi được.",
+   "videos": [
+    "KA01",
+    "KA04",
+    "KA12"
+   ],
+   "shared": true,
+   "reuse": null
+  },
+  {
+   "id": "FX002",
+   "name": "Sương mù thể tích",
+   "desc": "Sương xám lạnh trôi chậm; có biến thể vàng cho London.",
+   "videos": [
+    "KA08",
+    "KA09",
+    "KA13",
+    "KA15",
+    "KA17",
+    "KA21",
+    "KA30"
+   ],
+   "shared": true,
+   "reuse": null
+  },
+  {
+   "id": "FX003",
+   "name": "Hạt phim & vignette lưu trữ",
+   "desc": "Lớp phủ hạt phim, xước nhẹ và tối viền, tạo cảm giác tư liệu cũ.",
+   "videos": [
+    "KA01",
+    "KA02",
+    "KA03",
+    "KA04",
+    "KA05",
+    "KA06",
+    "KA07",
+    "KA08",
+    "KA09",
+    "KA10",
+    "KA11",
+    "KA12",
+    "KA13",
+    "KA14",
+    "KA15",
+    "KA16",
+    "KA17",
+    "KA18",
+    "KA19",
+    "KA20",
+    "KA21",
+    "KA22",
+    "KA23",
+    "KA24",
+    "KA25",
+    "KA26",
+    "KA27",
+    "KA28",
+    "KA29",
+    "KA30"
+   ],
+   "shared": true,
+   "reuse": null
+  },
+  {
+   "id": "FX004",
+   "name": "Bụi trong tia sáng",
+   "desc": "Hạt bụi lơ lửng trong chùm sáng xiên.",
+   "videos": [
+    "KA01",
+    "KA02",
+    "KA03",
+    "KA04",
+    "KA05",
+    "KA06",
+    "KA07",
+    "KA08",
+    "KA09",
+    "KA10",
+    "KA11",
+    "KA12",
+    "KA13",
+    "KA14",
+    "KA15",
+    "KA16",
+    "KA17",
+    "KA18",
+    "KA19",
+    "KA20",
+    "KA21",
+    "KA22",
+    "KA23",
+    "KA24",
+    "KA25",
+    "KA26",
+    "KA27",
+    "KA28",
+    "KA29",
+    "KA30"
+   ],
+   "shared": true,
+   "reuse": null
+  },
+  {
+   "id": "FX005",
+   "name": "Dấu chân lún tuyết",
+   "desc": "Decal dấu chân hiện dần theo chuỗi rồi bị tuyết phủ mờ.",
+   "videos": [
+    "KA01",
+    "KA04",
+    "KA12"
+   ],
+   "shared": true,
+   "reuse": null
+  },
+  {
+   "id": "FX006",
+   "name": "Mưa đêm & giọt trên kính",
+   "desc": "Mưa xiên kèm giọt nước chảy trên kính xe hoặc cửa sổ.",
+   "videos": [
+    "KA05",
+    "KA06",
+    "KA11",
+    "KA19",
+    "KA22",
+    "KA26"
+   ],
+   "shared": true,
+   "reuse": null
+  },
+  {
+   "id": "FX007",
+   "name": "Sóng biển & bọt",
+   "desc": "Mặt biển mô phỏng sóng vỗ, bọt trắng tràn lên bờ.",
+   "videos": [
+    "KA02",
+    "KA08",
+    "KA09",
+    "KA21",
+    "KA25"
+   ],
+   "shared": true,
+   "reuse": "island"
+  },
+  {
+   "id": "FX008",
+   "name": "Tia đèn hải đăng quét",
+   "desc": "Chùm sáng thể tích xoay quanh tháp đèn, có thể cho tắt đột ngột.",
+   "videos": [
+    "KA09"
+   ],
+   "shared": false,
+   "reuse": "island"
+  },
+  {
+   "id": "FX009",
+   "name": "Ánh lửa trại",
+   "desc": "Lửa nhỏ có tàn bay, hắt ánh cam lên các khuôn mặt.",
+   "videos": [
+    "KA01",
+    "KA20"
+   ],
+   "shared": true,
+   "reuse": null
+  },
+  {
+   "id": "FX010",
+   "name": "Diễn hoạt mật mã",
+   "desc": "Ký tự bay lên, xoay và xếp lại thành bản giải, phát sáng trắng xanh.",
+   "videos": [
+    "KA02",
+    "KA05"
+   ],
+   "shared": true,
+   "reuse": null
+  },
+  {
+   "id": "FX011",
+   "name": "Neon nhấp nháy",
+   "desc": "Biển neon chớp tắt, phản chiếu trên mặt đường ướt.",
+   "videos": [
+    "KA05",
+    "KA10",
+    "KA26"
+   ],
+   "shared": true,
+   "reuse": null
+  },
+  {
+   "id": "FX012",
+   "name": "Đèn xoay cảnh sát",
+   "desc": "Ánh đỏ xanh quét lên tường và cây; màu đổi theo quốc gia.",
+   "videos": [
+    "KA05",
+    "KA10",
+    "KA12",
+    "KA14",
+    "KA18",
+    "KA19",
+    "KA22",
+    "KA23",
+    "KA25",
+    "KA28"
+   ],
+   "shared": true,
+   "reuse": null
+  },
+  {
+   "id": "FX013",
+   "name": "Chớp flash máy ảnh",
+   "desc": "Chớp trắng ngắn rồi lóa mờ, phủ màu đen trắng.",
+   "videos": [
+    "KA02",
+    "KA03",
+    "KA07",
+    "KA13",
+    "KA19",
+    "KA26",
+    "KA27"
+   ],
+   "shared": true,
+   "reuse": null
+  },
+  {
+   "id": "FX014",
+   "name": "Ánh đèn dầu lay động",
+   "desc": "Nguồn sáng ấm dao động nhẹ, đổ bóng rung trên tường.",
+   "videos": [
+    "KA04",
+    "KA06",
+    "KA08",
+    "KA09",
+    "KA15",
+    "KA16",
+    "KA17",
+    "KA24",
+    "KA29",
+    "KA30"
+   ],
+   "shared": true,
+   "reuse": "meadow"
+  },
+  {
+   "id": "FX015",
+   "name": "Hơi thở lạnh",
+   "desc": "Làn hơi trắng phả ra từ miệng nhân vật trong trời lạnh.",
+   "videos": [
+    "KA01",
+    "KA04",
+    "KA09",
+    "KA12"
+   ],
+   "shared": true,
+   "reuse": null
+  },
+  {
+   "id": "FX016",
+   "name": "Chữ phấn hiện dần",
+   "desc": "Nét phấn trắng tự vẽ lên tường gạch, bụi phấn rơi nhẹ.",
+   "videos": [
+    "KA13",
+    "KA17"
+   ],
+   "shared": true,
+   "reuse": null
+  },
+  {
+   "id": "FX017",
+   "name": "Tách lớp sự thật/truyền thuyết",
+   "desc": "Màn hình tách đôi: bên trái giữ màu, bên phải chuyển sepia có nhãn 'truyền thuyết'.",
+   "videos": [
+    "KA08",
+    "KA09",
+    "KA19",
+    "KA23"
+   ],
+   "shared": true,
+   "reuse": null
+  },
+  {
+   "id": "FX018",
+   "name": "Hologram chuỗi ADN",
+   "desc": "Chuỗi xoắn kép phát sáng xanh lam xoay chậm, có các nút dữ liệu.",
+   "videos": [
+    "KA02",
+    "KA18",
+    "KA20",
+    "KA25"
+   ],
+   "shared": true,
+   "reuse": null
+  },
+  {
+   "id": "FX019",
+   "name": "Chớp sáng xa trên trời",
+   "desc": "Vệt chớp sáng ở chân trời, chiếu sáng mây trong chốc lát.",
+   "videos": [
+    "KA07",
+    "KA11",
+    "KA23"
+   ],
+   "shared": true,
+   "reuse": null
+  },
+  {
+   "id": "FX020",
+   "name": "Nhấp nháy máy chiếu cổ",
+   "desc": "Khung hình rung, đốm cháy phim và tốc độ khung không đều.",
+   "videos": [
+    "KA06",
+    "KA15",
+    "KA30"
+   ],
+   "shared": true,
+   "reuse": null
+  },
+  {
+   "id": "FX021",
+   "name": "Bóng người dài trên tường",
+   "desc": "Bóng đổ méo kéo dài trên tường hoặc sàn, không lộ chủ thể.",
+   "videos": [
+    "KA04",
+    "KA06",
+    "KA16",
+    "KA17",
+    "KA18",
+    "KA19",
+    "KA22",
+    "KA23"
+   ],
+   "shared": true,
+   "reuse": null
+  },
+  {
+   "id": "FX022",
+   "name": "Mặt nước gợn đêm",
+   "desc": "Mặt hồ hoặc sông phản chiếu ánh trăng, gợn lăn tăn.",
+   "videos": [
+    "KA20",
+    "KA30"
+   ],
+   "shared": true,
+   "reuse": null
+  },
+  {
+   "id": "FX023",
+   "name": "Chuyển cảnh giấy cũ cháy viền",
+   "desc": "Khung hình co lại như trang giấy, viền xém nâu, lật sang cảnh mới.",
+   "videos": [
+    "KA03",
+    "KA24",
+    "KA27",
+    "KA28",
+    "KA29",
+    "KA30"
+   ],
+   "shared": true,
+   "reuse": null
+  },
+  {
+   "id": "FX024",
+   "name": "Băng giá trên kính",
+   "desc": "Hoa văn băng giá lan dần trên kính cửa sổ.",
+   "videos": [
+    "KA01",
+    "KA04",
+    "KA12"
+   ],
+   "shared": true,
+   "reuse": null
+  },
+  {
+   "id": "FX025",
+   "name": "Hoàng hôn chuyển đêm",
+   "desc": "Bầu trời chuyển từ cam đỏ sang xanh đen bằng time-lapse.",
+   "videos": [
+    "KA19",
+    "KA21",
+    "KA28"
+   ],
+   "shared": true,
+   "reuse": null
+  },
+  {
+   "id": "AT001",
+   "name": "Gió núi gào",
+   "desc": "Tiếng gió tầng thấp ù ù, có cơn giật, dùng noise lọc band-pass.",
+   "videos": [
+    "KA01",
+    "KA04",
+    "KA09",
+    "KA12"
+   ],
+   "shared": true,
+   "reuse": "procedural_sfx:wind"
+  },
+  {
+   "id": "AT002",
+   "name": "Bão tuyết rít",
+   "desc": "Tiếng gió rít cao xen hạt tuyết quất, dùng noise trắng điều biến.",
+   "videos": [
+    "KA01",
+    "KA04",
+    "KA12"
+   ],
+   "shared": true,
+   "reuse": "procedural_sfx:wind"
+  },
+  {
+   "id": "AT003",
+   "name": "Bước chân trên tuyết",
+   "desc": "Tiếng tuyết kêu lạo xạo có nhịp, mỗi bước nghe hơi nén.",
+   "videos": [
+    "KA01",
+    "KA04",
+    "KA12"
+   ],
+   "shared": true,
+   "reuse": "procedural_sfx:footsteps"
+  },
+  {
+   "id": "AT004",
+   "name": "Sàn gỗ kẽo kẹt",
+   "desc": "Tiếng bước chậm trên ván gỗ với tiếng cót két kéo dài.",
+   "videos": [
+    "KA04",
+    "KA09",
+    "KA16",
+    "KA18",
+    "KA22",
+    "KA23",
+    "KA24",
+    "KA29"
+   ],
+   "shared": true,
+   "reuse": "procedural_sfx:wood_creak"
+  },
+  {
+   "id": "AT005",
+   "name": "Sóng vỗ bờ",
+   "desc": "Sóng dâng rồi rút, bọt sủi xì xào.",
+   "videos": [
+    "KA02",
+    "KA09",
+    "KA21",
+    "KA25"
+   ],
+   "shared": true,
+   "reuse": "procedural_sfx:waves"
+  },
+  {
+   "id": "AT006",
+   "name": "Thân tàu gỗ & sóng mạn",
+   "desc": "Tiếng gỗ thân tàu rên khẽ cùng nước vỗ mạn trầm.",
+   "videos": [
+    "KA08"
+   ],
+   "shared": false,
+   "reuse": "procedural_sfx:wood_creak"
+  },
+  {
+   "id": "AT007",
+   "name": "Buồm phần phật",
+   "desc": "Tiếng vải buồm đập gió từng cơn, dây thừng rung.",
+   "videos": [
+    "KA08"
+   ],
+   "shared": false,
+   "reuse": null
+  },
+  {
+   "id": "AT008",
+   "name": "Đồng hồ tích tắc",
+   "desc": "Nhịp tích tắc khô của quả lắc, tốc độ chỉnh được.",
+   "videos": [
+    "KA01",
+    "KA02",
+    "KA03",
+    "KA04",
+    "KA05",
+    "KA06",
+    "KA07",
+    "KA08",
+    "KA09",
+    "KA10",
+    "KA11",
+    "KA12",
+    "KA13",
+    "KA14",
+    "KA15",
+    "KA16",
+    "KA17",
+    "KA18",
+    "KA19",
+    "KA20",
+    "KA21",
+    "KA22",
+    "KA23",
+    "KA24",
+    "KA25",
+    "KA26",
+    "KA27",
+    "KA28",
+    "KA29",
+    "KA30"
+   ],
+   "shared": true,
+   "reuse": "procedural_sfx:clock"
+  },
+  {
+   "id": "AT009",
+   "name": "Máy đánh chữ",
+   "desc": "Tiếng phím gõ lách cách, chuông cuối dòng và cần gạt.",
+   "videos": [
+    "KA02",
+    "KA03",
+    "KA05",
+    "KA06",
+    "KA10",
+    "KA13",
+    "KA14",
+    "KA19",
+    "KA26",
+    "KA27"
+   ],
+   "shared": true,
+   "reuse": null
+  },
+  {
+   "id": "AT010",
+   "name": "Giấy sột soạt",
+   "desc": "Tiếng lật trang và tiếng giấy cọ xát.",
+   "videos": [
+    "KA01",
+    "KA02",
+    "KA03",
+    "KA04",
+    "KA05",
+    "KA06",
+    "KA07",
+    "KA08",
+    "KA09",
+    "KA10",
+    "KA11",
+    "KA12",
+    "KA13",
+    "KA14",
+    "KA15",
+    "KA16",
+    "KA17",
+    "KA18",
+    "KA19",
+    "KA20",
+    "KA21",
+    "KA22",
+    "KA23",
+    "KA24",
+    "KA25",
+    "KA26",
+    "KA27",
+    "KA28",
+    "KA29",
+    "KA30"
+   ],
+   "shared": true,
+   "reuse": "procedural_sfx:paper"
+  },
+  {
+   "id": "AT011",
+   "name": "Ù trầm sub-bass",
+   "desc": "Tiếng ù sine 40–60Hz phồng lên từ từ, tạo cảm giác bất an.",
+   "videos": [
+    "KA01",
+    "KA02",
+    "KA03",
+    "KA04",
+    "KA05",
+    "KA06",
+    "KA07",
+    "KA08",
+    "KA09",
+    "KA10",
+    "KA11",
+    "KA12",
+    "KA13",
+    "KA14",
+    "KA15",
+    "KA16",
+    "KA17",
+    "KA18",
+    "KA19",
+    "KA20",
+    "KA21",
+    "KA22",
+    "KA23",
+    "KA24",
+    "KA25",
+    "KA26",
+    "KA27",
+    "KA28",
+    "KA29",
+    "KA30"
+   ],
+   "shared": true,
+   "reuse": "procedural_sfx:drone"
+  },
+  {
+   "id": "AT012",
+   "name": "Mưa trên mái",
+   "desc": "Tiếng mưa đều trên mái và kính, thỉnh thoảng có giọt nhỏ từ máng.",
+   "videos": [
+    "KA05",
+    "KA06",
+    "KA11",
+    "KA19",
+    "KA22",
+    "KA26"
+   ],
+   "shared": true,
+   "reuse": "procedural_sfx:rain"
+  },
+  {
+   "id": "AT013",
+   "name": "Gió rừng xào xạc",
+   "desc": "Tiếng lá và cành va nhau trong gió nhẹ.",
+   "videos": [
+    "KA03",
+    "KA07",
+    "KA13",
+    "KA20",
+    "KA28"
+   ],
+   "shared": true,
+   "reuse": "procedural_sfx:wind"
+  },
+  {
+   "id": "AT014",
+   "name": "Côn trùng đêm",
+   "desc": "Tiếng dế và ve kêu liên tục, dùng sine điều biến nhanh.",
+   "videos": [
+    "KA07",
+    "KA19",
+    "KA20",
+    "KA28",
+    "KA29"
+   ],
+   "shared": true,
+   "reuse": "procedural_sfx:insects"
+  },
+  {
+   "id": "AT015",
+   "name": "Tàu hơi nước & ray",
+   "desc": "Tiếng piston phì phò, bánh sắt gõ ray và còi hơi.",
+   "videos": [
+    "KA02",
+    "KA15"
+   ],
+   "shared": true,
+   "reuse": null
+  },
+  {
+   "id": "AT016",
+   "name": "Cabin phản lực",
+   "desc": "Tiếng động cơ ù đều kèm tiếng rít cao xa.",
+   "videos": [
+    "KA11"
+   ],
+   "shared": false,
+   "reuse": null
+  },
+  {
+   "id": "AT017",
+   "name": "Gió rít cửa máy bay",
+   "desc": "Luồng gió gầm mạnh với áp suất dao động khi cửa sau mở.",
+   "videos": [
+    "KA11"
+   ],
+   "shared": false,
+   "reuse": "procedural_sfx:wind"
+  },
+  {
+   "id": "AT018",
+   "name": "Chuông điện thoại quay số",
+   "desc": "Tiếng chuông cơ reng đôi lặp lại.",
+   "videos": [
+    "KA05",
+    "KA10",
+    "KA12",
+    "KA14",
+    "KA19",
+    "KA23",
+    "KA26"
+   ],
+   "shared": true,
+   "reuse": null
+  },
+  {
+   "id": "AT019",
+   "name": "Siêu thị & máy tính tiền",
+   "desc": "Tiếng ồn nền đông người, tiếng máy tính tiền ting và xe đẩy lạch cạch.",
+   "videos": [
+    "KA10",
+    "KA14"
+   ],
+   "shared": true,
+   "reuse": null
+  },
+  {
+   "id": "AT020",
+   "name": "Còi cảnh sát hiện đại",
+   "desc": "Còi hú lên xuống xa dần, có hiệu ứng Doppler.",
+   "videos": [
+    "KA05",
+    "KA10",
+    "KA14",
+    "KA18",
+    "KA19",
+    "KA22",
+    "KA28"
+   ],
+   "shared": true,
+   "reuse": null
+  },
+  {
+   "id": "AT021",
+   "name": "Còi thổi cảnh sát 1888",
+   "desc": "Tiếng còi đồng thổi dài, vang trong ngõ hẹp.",
+   "videos": [
+    "KA17"
+   ],
+   "shared": false,
+   "reuse": null
+  },
+  {
+   "id": "AT022",
+   "name": "Vó ngựa & bánh xe gỗ",
+   "desc": "Tiếng vó ngựa gõ trên đá lát và bánh gỗ lăn lọc cọc.",
+   "videos": [
+    "KA15",
+    "KA17",
+    "KA24",
+    "KA29",
+    "KA30"
+   ],
+   "shared": true,
+   "reuse": "procedural_sfx:footsteps"
+  },
+  {
+   "id": "AT023",
+   "name": "Cửa kẽo kẹt mở",
+   "desc": "Tiếng bản lề rỉ rít chậm, kết thúc bằng tiếng gỗ chạm nhẹ.",
+   "videos": [
+    "KA04",
+    "KA09",
+    "KA16",
+    "KA22",
+    "KA23",
+    "KA24"
+   ],
+   "shared": true,
+   "reuse": "procedural_sfx:door"
+  },
+  {
+   "id": "AT024",
+   "name": "Còi sương mù & chuông phao",
+   "desc": "Tiếng còi trầm dài xa xăm xen tiếng chuông phao leng keng.",
+   "videos": [
+    "KA08",
+    "KA09",
+    "KA30"
+   ],
+   "shared": true,
+   "reuse": null
+  },
+  {
+   "id": "AT025",
+   "name": "Gió cát đồi cát",
+   "desc": "Tiếng cát lăn rào rào trên mặt đồi cùng gió biển.",
+   "videos": [
+    "KA02",
+    "KA25"
+   ],
+   "shared": true,
+   "reuse": "procedural_sfx:wind"
+  },
+  {
+   "id": "AT026",
+   "name": "Cú & quạ",
+   "desc": "Tiếng cú kêu hai nhịp xa và tiếng quạ kêu khàn.",
+   "videos": [
+    "KA04",
+    "KA13",
+    "KA16"
+   ],
+   "shared": true,
+   "reuse": "procedural_sfx:birds"
+  },
+  {
+   "id": "AT027",
+   "name": "Lửa trại lách tách",
+   "desc": "Tiếng củi nổ lách tách cùng lửa cháy xì xào.",
+   "videos": [
+    "KA01",
+    "KA20"
+   ],
+   "shared": true,
+   "reuse": "procedural_sfx:fire"
+  },
+  {
+   "id": "AT028",
+   "name": "Nước sông chảy",
+   "desc": "Tiếng nước róc rách đều và sóng nhỏ vỗ bờ.",
+   "videos": [
+    "KA20",
+    "KA30"
+   ],
+   "shared": true,
+   "reuse": "procedural_sfx:water"
+  },
+  {
+   "id": "AT029",
+   "name": "Máy quay quay tay",
+   "desc": "Tiếng bánh răng lạch cạch theo nhịp tay quay.",
+   "videos": [
+    "KA15"
+   ],
+   "shared": false,
+   "reuse": null
+  },
+  {
+   "id": "AT030",
+   "name": "Khóa cửa & then cài",
+   "desc": "Tiếng chìa xoay cạch và then sắt trượt khóa.",
+   "videos": [
+    "KA06",
+    "KA16",
+    "KA19",
+    "KA22"
+   ],
+   "shared": true,
+   "reuse": "procedural_sfx:door"
+  },
+  {
+   "id": "AT031",
+   "name": "Động cơ ô tô xa",
+   "desc": "Tiếng máy nổ trầm tiến lại gần rồi xa dần, lốp nghiến sỏi.",
+   "videos": [
+    "KA05",
+    "KA12",
+    "KA19",
+    "KA23",
+    "KA28"
+   ],
+   "shared": true,
+   "reuse": null
+  },
+  {
+   "id": "AT032",
+   "name": "Đám đông phố đêm",
+   "desc": "Tiếng rì rầm nhiều người nói xa, xen tiếng cười và bước chân.",
+   "videos": [
+    "KA06",
+    "KA10",
+    "KA17",
+    "KA26"
+   ],
+   "shared": true,
+   "reuse": null
+  },
+  {
+   "id": "AT033",
+   "name": "Máy tính CRT",
+   "desc": "Tiếng ù cao tần của màn hình CRT, tiếng ổ cứng và phím gõ.",
+   "videos": [
+    "KA18"
+   ],
+   "shared": false,
+   "reuse": null
+  },
+  {
+   "id": "AT034",
+   "name": "Xé phong bì",
+   "desc": "Tiếng giấy xé roạt ngắn rồi tiếng thư rút ra.",
+   "videos": [
+    "KA05",
+    "KA06",
+    "KA10",
+    "KA17",
+    "KA22",
+    "KA26"
+   ],
+   "shared": true,
+   "reuse": "procedural_sfx:paper"
+  },
+  {
+   "id": "AT035",
+   "name": "Búa thẩm phán & phòng xử",
+   "desc": "Tiếng búa gỗ gõ hai lần, vang trong phòng lớn và lặng dần.",
+   "videos": [
+    "KA20",
+    "KA23",
+    "KA24",
+    "KA28"
+   ],
+   "shared": true,
+   "reuse": null
+  },
+  {
+   "id": "NH001",
+   "name": "Drone chủ đề kênh",
+   "desc": "Drone ambient tối với pad trầm và chuông xa, nhịp chậm, làm chủ đề chung của kênh.",
+   "videos": [
+    "KA01",
+    "KA02",
+    "KA03",
+    "KA04",
+    "KA05",
+    "KA06",
+    "KA07",
+    "KA08",
+    "KA09",
+    "KA10",
+    "KA11",
+    "KA12",
+    "KA13",
+    "KA14",
+    "KA15",
+    "KA16",
+    "KA17",
+    "KA18",
+    "KA19",
+    "KA20",
+    "KA21",
+    "KA22",
+    "KA23",
+    "KA24",
+    "KA25",
+    "KA26",
+    "KA27",
+    "KA28",
+    "KA29",
+    "KA30"
+   ],
+   "shared": true,
+   "reuse": "ACE-Step track 1"
+  },
+  {
+   "id": "NH002",
+   "name": "Piano thưa u buồn",
+   "desc": "Piano nốt rời rạc, reverb dài, giọng thứ, dành cho các đoạn tưởng niệm.",
+   "videos": [
+    "KA04",
+    "KA12",
+    "KA13",
+    "KA16",
+    "KA18",
+    "KA20",
+    "KA21",
+    "KA25"
+   ],
+   "shared": true,
+   "reuse": "ACE-Step track 2"
+  },
+  {
+   "id": "NH003",
+   "name": "Jazz 1919 tự sáng tác",
+   "desc": "Jazz New Orleans gồm kèn trumpet, clarinet, banjo và trống snare, thu kiểu đĩa cổ.",
+   "videos": [
+    "KA06"
+   ],
+   "shared": false,
+   "reuse": null
+  },
+  {
+   "id": "NH004",
+   "name": "Dây trầm điều tra",
+   "desc": "Bè dây cello ostinato căng thẳng với pulse đều, dùng cho phân đoạn truy đuổi.",
+   "videos": [
+    "KA05",
+    "KA07",
+    "KA10",
+    "KA11",
+    "KA14",
+    "KA19",
+    "KA26",
+    "KA27",
+    "KA28"
+   ],
+   "shared": true,
+   "reuse": "ACE-Step track 3"
+  },
+  {
+   "id": "NH005",
+   "name": "Ambient băng giá",
+   "desc": "Pad lạnh, tiếng sáo gió và chuông kim loại mỏng, gợi núi tuyết.",
+   "videos": [
+    "KA01",
+    "KA04",
+    "KA12"
+   ],
+   "shared": true,
+   "reuse": "ACE-Step track 4"
+  },
+  {
+   "id": "NH006",
+   "name": "Biển cả u tịch",
+   "desc": "Cello dài hòa cùng sóng tổng hợp và chuông phao, gợi cảm giác cô độc giữa biển.",
+   "videos": [
+    "KA02",
+    "KA08",
+    "KA09",
+    "KA21"
+   ],
+   "shared": true,
+   "reuse": "ACE-Step track 5"
+  },
+  {
+   "id": "NH007",
+   "name": "Hộp nhạc méo",
+   "desc": "Giai điệu hộp nhạc lệch tông và chậm dần, gây rợn nhẹ.",
+   "videos": [
+    "KA04",
+    "KA22",
+    "KA23"
+   ],
+   "shared": true,
+   "reuse": null
+  },
+  {
+   "id": "NH008",
+   "name": "Synth thập niên 1980",
+   "desc": "Synth analog arpeggio tối với drum machine thưa.",
+   "videos": [
+    "KA05",
+    "KA10",
+    "KA14"
+   ],
+   "shared": true,
+   "reuse": null
+  },
+  {
+   "id": "NH009",
+   "name": "Vĩ cầm Victorian",
+   "desc": "Vĩ cầm và harmonium chậm rãi mang màu sắc thế kỷ 19, kèm tiếng lạo xạo đĩa.",
+   "videos": [
+    "KA15",
+    "KA17",
+    "KA24",
+    "KA29",
+    "KA30"
+   ],
+   "shared": true,
+   "reuse": null
+  },
+  {
+   "id": "NH010",
+   "name": "Ambient Bắc Âu",
+   "desc": "Pad lạnh tối giản, giọng hát vocalise xa và tiếng gió nhẹ.",
+   "videos": [
+    "KA03",
+    "KA20"
+   ],
+   "shared": true,
+   "reuse": null
+  },
+  {
+   "id": "DH001",
+   "name": "Bản đồ thế giới định vị",
+   "desc": "Quả địa cầu tối màu, zoom vào quốc gia rồi tới thành phố, ghim đỏ đánh dấu.",
+   "videos": [
+    "KA01",
+    "KA02",
+    "KA03",
+    "KA04",
+    "KA05",
+    "KA06",
+    "KA07",
+    "KA08",
+    "KA09",
+    "KA10",
+    "KA11",
+    "KA12",
+    "KA13",
+    "KA14",
+    "KA15",
+    "KA16",
+    "KA17",
+    "KA18",
+    "KA19",
+    "KA20",
+    "KA21",
+    "KA22",
+    "KA23",
+    "KA24",
+    "KA25",
+    "KA26",
+    "KA27",
+    "KA28",
+    "KA29",
+    "KA30"
+   ],
+   "shared": true,
+   "reuse": null
+  },
+  {
+   "id": "DH002",
+   "name": "Thẻ hồ sơ vụ án",
+   "desc": "Thẻ giấy kraft ghi tên vụ, năm, quốc gia và loại vụ án, đóng dấu đỏ.",
+   "videos": [
+    "KA01",
+    "KA02",
+    "KA03",
+    "KA04",
+    "KA05",
+    "KA06",
+    "KA07",
+    "KA08",
+    "KA09",
+    "KA10",
+    "KA11",
+    "KA12",
+    "KA13",
+    "KA14",
+    "KA15",
+    "KA16",
+    "KA17",
+    "KA18",
+    "KA19",
+    "KA20",
+    "KA21",
+    "KA22",
+    "KA23",
+    "KA24",
+    "KA25",
+    "KA26",
+    "KA27",
+    "KA28",
+    "KA29",
+    "KA30"
+   ],
+   "shared": true,
+   "reuse": null
+  },
+  {
+   "id": "DH003",
+   "name": "Dòng thời gian",
+   "desc": "Trục ngang có mốc ngày giờ, các thẻ sự kiện bật lên theo thứ tự.",
+   "videos": [
+    "KA01",
+    "KA02",
+    "KA03",
+    "KA04",
+    "KA05",
+    "KA06",
+    "KA07",
+    "KA08",
+    "KA09",
+    "KA10",
+    "KA11",
+    "KA12",
+    "KA13",
+    "KA14",
+    "KA15",
+    "KA16",
+    "KA17",
+    "KA18",
+    "KA19",
+    "KA20",
+    "KA21",
+    "KA22",
+    "KA23",
+    "KA24",
+    "KA25",
+    "KA26",
+    "KA27",
+    "KA28",
+    "KA29",
+    "KA30"
+   ],
+   "shared": true,
+   "reuse": null
+  },
+  {
+   "id": "DH004",
+   "name": "Thẻ trạng thái pháp lý",
+   "desc": "Thẻ ghi trạng thái vụ án và phán quyết đến giữa năm 2026, kèm dòng lưu ý về giả thuyết.",
+   "videos": [
+    "KA01",
+    "KA02",
+    "KA03",
+    "KA04",
+    "KA05",
+    "KA06",
+    "KA07",
+    "KA08",
+    "KA09",
+    "KA10",
+    "KA11",
+    "KA12",
+    "KA13",
+    "KA14",
+    "KA15",
+    "KA16",
+    "KA17",
+    "KA18",
+    "KA19",
+    "KA20",
+    "KA21",
+    "KA22",
+    "KA23",
+    "KA24",
+    "KA25",
+    "KA26",
+    "KA27",
+    "KA28",
+    "KA29",
+    "KA30"
+   ],
+   "shared": true,
+   "reuse": null
+  },
+  {
+   "id": "DH005",
+   "name": "Bản đồ địa hình núi",
+   "desc": "Bản đồ đường đồng mức 3D với tuyến đi bằng nét đứt và các điểm mốc.",
+   "videos": [
+    "KA01",
+    "KA12"
+   ],
+   "shared": true,
+   "reuse": null
+  },
+  {
+   "id": "DH006",
+   "name": "Sơ đồ mặt bằng nhà",
+   "desc": "Bản vẽ blueprint trắng trên nền xanh đen, các phòng sáng lần lượt.",
+   "videos": [
+    "KA04",
+    "KA16",
+    "KA18",
+    "KA22",
+    "KA23",
+    "KA24"
+   ],
+   "shared": true,
+   "reuse": null
+  },
+  {
+   "id": "DH007",
+   "name": "Bảng mật mã 3D",
+   "desc": "Lưới ký tự nổi khối, có highlight theo từng bước giải.",
+   "videos": [
+    "KA02",
+    "KA05",
+    "KA10"
+   ],
+   "shared": true,
+   "reuse": null
+  },
+  {
+   "id": "DH008",
+   "name": "Bản đồ lộ trình nhiều điểm",
+   "desc": "Bản đồ cổ với các đường nối điểm dừng, kèm nhãn ngày.",
+   "videos": [
+    "KA03",
+    "KA07",
+    "KA11",
+    "KA15",
+    "KA21"
+   ],
+   "shared": true,
+   "reuse": null
+  },
+  {
+   "id": "DH009",
+   "name": "Khung sự thật vs truyền thuyết",
+   "desc": "Hai cột: bên trái có dấu tích xanh cho sự thật, bên phải có dấu hỏi vàng cho truyền thuyết.",
+   "videos": [
+    "KA08",
+    "KA09",
+    "KA13",
+    "KA17",
+    "KA19",
+    "KA23"
+   ],
+   "shared": true,
+   "reuse": null
+  },
+  {
+   "id": "DH010",
+   "name": "Bản đồ điểm sự kiện",
+   "desc": "Bản đồ thành phố theo thời kỳ, các chấm hiện theo thứ tự thời gian.",
+   "videos": [
+    "KA05",
+    "KA06",
+    "KA17",
+    "KA19",
+    "KA27",
+    "KA28",
+    "KA29"
+   ],
+   "shared": true,
+   "reuse": null
+  },
+  {
+   "id": "DH011",
+   "name": "Trang báo tít động",
+   "desc": "Trang báo xoay vào khung hình, tít lớn thay theo thời kỳ.",
+   "videos": [
+    "KA06",
+    "KA10",
+    "KA14",
+    "KA26",
+    "KA30"
+   ],
+   "shared": true,
+   "reuse": null
+  },
+  {
+   "id": "DH012",
+   "name": "Cây phả hệ ADN",
+   "desc": "Sơ đồ cây gia đình có các nhánh sáng dần, hội tụ về một tên ẩn.",
+   "videos": [
+    "KA02",
+    "KA25"
+   ],
+   "shared": true,
+   "reuse": null
+  },
+  {
+   "id": "DH013",
+   "name": "Sơ đồ đường bay & vùng nhảy dù",
+   "desc": "Tuyến bay Seattle–Reno kèm vùng elip có thể đã nhảy dù trên nền địa hình.",
+   "videos": [
+    "KA11"
+   ],
+   "shared": false,
+   "reuse": null
+  },
+  {
+   "id": "DH014",
+   "name": "Hải đồ & sơ đồ tàu",
+   "desc": "Hải đồ cũ có tuyến trôi dạt, kèm mặt cắt con tàu hoặc ngọn hải đăng.",
+   "videos": [
+    "KA08",
+    "KA09"
+   ],
+   "shared": true,
+   "reuse": null
+  },
+  {
+   "id": "DH015",
+   "name": "Infographic niêm phong an toàn",
+   "desc": "Lọ thuốc tách lớp, minh họa nắp, màng nhôm và màng co cùng mốc năm áp dụng.",
+   "videos": [
+    "KA14"
+   ],
+   "shared": false,
+   "reuse": null
+  }
+ ],
+ "_source": "Phân tích nhu cầu KA01–KA30 bằng Claude Opus 5.5 (API, 2026-12-20) từ matrix-30-vu-an.json; danh sách gốc để dựng, cột thực tế nằm ở cine3d/kinhdi/registry/*.json"
+}
