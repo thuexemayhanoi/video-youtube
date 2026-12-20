@@ -1,7 +1,7 @@
 {
  "id": "NV008",
  "name": "Điều tra viên Na Uy 1970",
- "buildMs": 100,
+ "buildMs": 87,
  "tris": 19138,
  "meshes": 117,
  "size": [
@@ -14,6 +14,6 @@
   1
  ],
  "ok": true,
- "renderMs": 2173,
+ "renderMs": 1939,
  "errors": []
 }

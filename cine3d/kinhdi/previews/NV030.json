@@ -1,7 +1,7 @@
 {
  "id": "NV030",
  "name": "Thị dân nam thế kỷ 19",
- "buildMs": 93,
+ "buildMs": 82,
  "tris": 18712,
  "meshes": 124,
  "size": [
@@ -14,6 +14,6 @@
   1
  ],
  "ok": true,
- "renderMs": 2139,
+ "renderMs": 1870,
  "errors": []
 }

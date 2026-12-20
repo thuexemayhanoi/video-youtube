@@ -1,0 +1,21 @@
+{
+ "id": "HC022",
+ "name": "Khóa cửa kéo rèm",
+ "buildMs": 87,
+ "tris": 13284,
+ "meshes": 83,
+ "size": [
+  16,
+  6.01,
+  16
+ ],
+ "times": [
+  0,
+  1.5,
+  3,
+  4.5
+ ],
+ "ok": true,
+ "renderMs": 2573,
+ "errors": []
+}

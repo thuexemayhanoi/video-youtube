@@ -1,12 +1,12 @@
 {
  "id": "HC020",
  "name": "Bước lên tàu hỏa",
- "buildMs": 90,
- "tris": 20268,
- "meshes": 144,
+ "buildMs": 100,
+ "tris": 20492,
+ "meshes": 154,
  "size": [
   16,
-  3.02,
+  3.2,
   16
  ],
  "times": [
@@ -16,6 +16,6 @@
   3.75
  ],
  "ok": true,
- "renderMs": 3157,
+ "renderMs": 2640,
  "errors": []
 }

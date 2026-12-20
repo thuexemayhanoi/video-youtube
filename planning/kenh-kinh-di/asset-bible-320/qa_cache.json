@@ -8169,5 +8169,232 @@
    "Có dấu bấm lỗ và dấu validated làm vé thêm chân thực",
    "Không có logo thật hay nội dung nhạy cảm"
   ]
+ },
+ "NV003:c8198d1d753f207d:v1": {
+  "score": 4.6,
+  "recognizable": false,
+  "safety_ok": true,
+  "period_ok": true,
+  "issues": [
+   "Không thấy tóc tết; mũ len che kín đầu nên không thể hiện được đặc điểm tóc",
+   "Khuôn mặt trông trung tính/nam tính, khó nhận ra là nữ sinh viên 20 tuổi",
+   "Cận cảnh bị xuyên mesh: cổ áo và vai có các mảnh hình học nhô ra, hở cổ",
+   "Vai áo khoác góc cạnh, cổ không khớp với thân, áo trông như giáp",
+   "Áo khoác trượt tuyết thiếu chi tiết: không có khóa kéo, mũ trùm, túi hay dây đai rõ ràng",
+   "Tỷ lệ cơ thể cứng và đơn giản, tư thế đứng thẳng đơ, tay thõng",
+   "Nền xám trống, thiếu bối cảnh núi tuyết và ánh sáng điện ảnh có chiều sâu",
+   "Cảnh toàn thân quá nhỏ trong khung hình, chi tiết khó đọc"
+  ],
+  "strengths": [
+   "Mũ len đỏ có bông là chi tiết dễ nhận ra, hợp phong cách thập niên 1950",
+   "Tông màu ô liu và xám trầm hợp không khí bí ẩn",
+   "Có hai khung toàn cảnh và cận cảnh để kiểm tra mô hình",
+   "Không vi phạm an toàn, không có logo hay máu"
+  ]
+ },
+ "NV015:8c3b9f86c8d8ded0:v1": {
+  "score": 5.6,
+  "recognizable": true,
+  "safety_ok": true,
+  "period_ok": true,
+  "issues": [
+   "Hình khối rất thô, low-poly; mặt và tay đơn giản, thiếu chi tiết",
+   "Mũ có dạng đĩa kỳ lạ, núm nhô lên trên chóp mũ trông không tự nhiên",
+   "Áo khoác trông giống áo măng tô hơn áo mưa, thiếu chất liệu bóng hoặc nếp gấp của áo mưa",
+   "Cận cảnh: cổ áo và cà vạt bị xuyên mesh nhẹ, vai vuông cứng",
+   "Ánh sáng phẳng, thiếu tương phản điện ảnh và không khí bí ẩn; nền tối đơn điệu",
+   "Nhân vật ở khung xa còn khá rõ mặt, chưa hoàn toàn là bóng dáng như yêu cầu",
+   "Thiếu nét đặc trưng kỹ thuật viên điện tử (không có phụ kiện)"
+  ],
+  "strengths": [
+   "Nhận ra nam trung niên mặc suit, cà vạt và áo khoác dài, đội mũ",
+   "Tỷ lệ cơ thể tương đối hợp lý ở khung toàn thân",
+   "Trang phục thập niên 1960 phù hợp, không vi phạm an toàn",
+   "Bố cục hai khung (xa và cận) hữu ích; tông màu be nổi bật trên nền tối"
+  ]
+ },
+ "NV019:5e3d79aae98f365e:v1": {
+  "score": 5.6,
+  "recognizable": true,
+  "safety_ok": true,
+  "period_ok": true,
+  "issues": [
+   "Áo mưa dầu dạng khối thô, thiếu nếp gấp và độ bóng đặc trưng của vải dầu",
+   "Chỉ thấy 1 người mặc áo len (kem), 2 người còn lại gần như giống hệt nhau, biến thể độ tuổi chưa rõ",
+   "Mũ sou'wester của một nhân vật trông như mũ lính/mũ rộng vành, chưa đúng kiểu thợ biển",
+   "Khuôn mặt và râu đơn giản, ít chi tiết; cận cảnh thấy cạnh vai và cổ áo răng cưa/lỗi mesh",
+   "Bối cảnh tối trống, không có yếu tố hải đăng hay biển nên thiếu không khí",
+   "Ánh sáng phẳng, ít ánh sáng điện ảnh và độ tương phản"
+  ],
+  "strengths": [
+   "Ba nhân vật nam có tỷ lệ cơ thể hợp lý, đứng rõ ràng",
+   "Màu vàng áo mưa dầu nhận diện được, hợp trang phục người gác hải đăng",
+   "Có áo len kem, quần và ủng thời kỳ phù hợp",
+   "Khung cận cảnh thể hiện được râu và mũ rộng vành",
+   "Nội dung an toàn, không có logo hay yếu tố nhạy cảm"
+  ]
+ },
+ "NV024:f95be7b88fcb43a2:v1": {
+  "score": 5.8,
+  "recognizable": true,
+  "safety_ok": true,
+  "period_ok": true,
+  "issues": [
+   "Áo khoác trông giống áo khoác/blazer dài hơn là parka, thiếu mũ lông và túi đặc trưng của parka",
+   "Hình khối còn thô, các mảng áo ở cận cảnh có cạnh gãy và vài sợi/mảnh nhô ra lạ",
+   "Cả 5 nhân vật đứng thẳng cứng như nhau, tư thế đơ, ít đa dạng",
+   "Quần jeans ít chi tiết chất liệu, khó thấy đường may",
+   "Ánh sáng khá phẳng, nền tối trống, chưa có không khí bí ẩn rõ rệt",
+   "Nhân vật bên phải cận cảnh bị cắt khung, trông không giống 25–30 tuổi lắm (mặt hơi non/hoạt hình)"
+  ],
+  "strengths": [
+   "Có đủ 5 biến thể khác nhau về màu áo, tóc và màu da",
+   "Kiểu áo len caro và màu đất hợp phong cách thập niên 70",
+   "Tỷ lệ cơ thể hợp lý, bố cục hàng ngang rõ ràng",
+   "Cận cảnh khuôn mặt có biểu cảm và chi tiết tóc tốt",
+   "Không vi phạm an toàn, không logo"
+  ]
+ },
+ "NV035:dbda3850523e7084:v1": {
+  "score": 5.6,
+  "recognizable": true,
+  "safety_ok": true,
+  "period_ok": true,
+  "issues": [
+   "Cả hai nhân vật gần như giống hệt nhau (mũ đỏ, mặt, dáng), khó phân biệt nam và nữ",
+   "Tuổi 15–18 chưa rõ, mặt trông như người lớn, hơi cứng",
+   "Tư thế đứng thẳng đơ như manequin, chưa tự nhiên",
+   "Cận cảnh khuôn mặt thô, ít chi tiết, không có tóc",
+   "Nền tối trống, thiếu bối cảnh cắm trại và không khí bí ẩn",
+   "Cổ áo len hơi rối ở cận cảnh, tỷ lệ vai và áo khoác lớn"
+  ],
+  "strengths": [
+   "Áo len họa tiết Bắc Âu (hình thoi, sọc) đúng chất Phần Lan thập niên 1960",
+   "Bảng màu đỏ, xanh lá, xanh dương hài hòa, mũ len đỏ nổi bật",
+   "Ánh sáng tối điện ảnh, có cảnh toàn và cận cảnh",
+   "Không có yếu tố vi phạm an toàn"
+  ]
+ },
+ "NV037:676baabacaf688b6:v1": {
+  "score": 5.6,
+  "recognizable": true,
+  "safety_ok": true,
+  "period_ok": true,
+  "issues": [
+   "Mũ trông giống mũ bowler/mũ tròn có núm chứ không phải mũ lưỡi trai; lưỡi mũ là thanh mỏng lạ, như kính",
+   "Túi nilon chỉ là khối trắng tròn, nhỏ, khó nhận ra là túi nilon",
+   "Khung phải là cận cảnh nghiêng mặt/profile, lệch yêu cầu chỉ thấy bóng lưng",
+   "Mặt và tai hoạt hình thô, không thể hiện rõ tuổi 60 (chỉ có tóc bạc)",
+   "Ánh sáng phẳng, thiếu rim light; nền và mặt đất trống, ít không khí",
+   "Hình khối cơ thể đơn giản, quần áo không có chi tiết chất liệu"
+  ],
+  "strengths": [
+   "Cảnh bên trái thấy rõ bóng lưng người đàn ông mặc đồ tối đứng một mình",
+   "Tỷ lệ cơ thể tổng thể hợp lý, dáng đứng tự nhiên",
+   "Tông màu tối, lạnh phù hợp phong cách bí ẩn",
+   "Tóc mai bạc gợi tuổi lớn, trang phục kín đáo hợp thời kỳ"
+  ]
+ },
+ "NV038:ba2ba1f9e52f2eda:v1": {
+  "score": 5.6,
+  "recognizable": true,
+  "safety_ok": true,
+  "period_ok": true,
+  "issues": [
+   "Ảnh cận cảnh bên phải lộ khuôn mặt với mắt và miệng, trái yêu cầu không lộ mặt",
+   "Hình khối thô, low-poly, vai và tay cứng",
+   "Trang phục khó nhận ra là năm 1975 hay 2014 vì quá tối và ít chi tiết",
+   "Cảnh quá tối ở cận cảnh, mất chi tiết và độ tương phản",
+   "Tư thế đứng thẳng cứng, các nhân vật giống hệt nhau",
+   "Cha và mẹ khó phân biệt, chỉ có váy giúp nhận ra mẹ và con gái"
+  ],
+  "strengths": [
+   "Bố cục bốn người xếp hàng cha mẹ hai con dễ nhận ra theo chiều cao",
+   "Cảnh toàn có dạng bóng mờ trong sương, không khí bí ẩn phù hợp",
+   "Tông màu xám xanh điện ảnh nhất quán",
+   "Không có yếu tố vi phạm an toàn",
+   "Tỷ lệ chiều cao gia đình hợp lý"
+  ]
+ },
+ "TP012:073c0624b1ee221e:v1": {
+  "score": 4.6,
+  "recognizable": false,
+  "safety_ok": true,
+  "period_ok": true,
+  "issues": [
+   "Áo mưa màu be đục, không trong mờ như mô tả; không thấy chất liệu nhựa bóng hay phản chiếu",
+   "Không thấy rõ suit xám mỏng bên trong; áo khoác che gần hết nên phần suit không đọc được",
+   "Người mẫu quá đơn giản, tỷ lệ cứng, tay chân như ống, mặt trống",
+   "Ánh sáng phẳng, thiếu điểm nhấn điện ảnh và độ sâu; nhân vật nhỏ trong khung",
+   "Thiếu chi tiết đặc trưng Brazil 1966 ngoài mũ phớt và cà vạt"
+  ],
+  "strengths": [
+   "Bố cục hai góc nhìn trước và sau rõ ràng",
+   "Mũ phớt và dáng áo dài gợi phong cách thập niên 60",
+   "Nền tối tạo không khí bí ẩn, không vi phạm an toàn",
+   "Không có lỗi xuyên mesh hay vật trôi nổi"
+  ]
+ },
+ "TP018:1c542a3a8a6f99ad:v1": {
+  "score": 5.3,
+  "recognizable": true,
+  "safety_ok": true,
+  "period_ok": true,
+  "issues": [
+   "Mũ lưỡi trai nhỏ, trông giống mũ beanie hơn, không rõ phần lưỡi",
+   "Khẩu trang vải khó nhận ra ở góc nhìn chính diện, mặt gần như không có chi tiết",
+   "Quần không thực sự ống rộng, trông khá bó và thẳng",
+   "Áo khoác gió thiếu chi tiết như khóa kéo, cổ áo, túi; chất liệu phẳng, trông như khối nhựa",
+   "Tay và bàn tay thô, bàn tay tối màu lạ",
+   "Ánh sáng phẳng, thiếu độ tương phản và không khí điện ảnh bí ẩn",
+   "Hình ảnh nhỏ và người mẫu chiếm ít khung hình, độ phân giải thấp"
+  ],
+  "strengths": [
+   "Bố cục hai góc nhìn trước và sau hữu ích để kiểm tra",
+   "Tỷ lệ cơ thể hợp lý, tư thế đứng tự nhiên",
+   "Bảng màu xanh xám và nâu trầm hợp phong cách đời thường Nhật thập niên 80",
+   "Nền tối sạch, không lỗi xuyên mesh hay vật trôi nổi"
+  ]
+ },
+ "TP021:9704a7b801da49f1:v1": {
+  "score": 5.6,
+  "recognizable": true,
+  "safety_ok": true,
+  "period_ok": true,
+  "issues": [
+   "Viền lông trên mũ parka không rõ, mũ trông như mũ vải trơn",
+   "Quần jeans gần như ống đứng, không thấy rõ độ loe ở gấu quần",
+   "Giày thể thao chỉ là khối trắng thô, thiếu chi tiết",
+   "Hình khối cơ thể và tay thô, đầu trọc kiểu manequin, tay hơi cứng",
+   "Ánh sáng phẳng, thiếu ánh sáng điện ảnh và độ tương phản, nhân vật nhỏ trong khung",
+   "Chất liệu vải thiếu chi tiết như đường may, túi, khóa kéo"
+  ],
+  "strengths": [
+   "Parka xanh olive dài và áo sơ mi caro 70s đúng tinh thần thời kỳ",
+   "Hai góc nhìn trước và sau thể hiện rõ mũ trùm và dáng áo",
+   "Tỷ lệ cơ thể hợp lý, tư thế đứng tự nhiên",
+   "Nền tối tạo không khí bí ẩn, không có vấn đề an toàn hay logo"
+  ]
+ },
+ "TP028:add8b8a79448fbda:v1": {
+  "score": 5.8,
+  "recognizable": true,
+  "safety_ok": true,
+  "period_ok": true,
+  "issues": [
+   "Người mẫu rất nhỏ trong khung hình, chi tiết khó đọc",
+   "Họa tiết áo len Bắc Âu nhỏ, chỉ thấy rõ ở phần ngực",
+   "Quần dạ phẳng, thiếu kết cấu vải và nếp gấp",
+   "Ánh sáng phẳng, thiếu chiều sâu điện ảnh và ánh sáng viền",
+   "Khối áo gió thô, tay áo hơi cứng",
+   "Bố cục hai góc nhìn lãng phí không gian, nền trống"
+  ],
+  "strengths": [
+   "Nhận ra đủ ba món: áo len họa tiết, quần dạ, áo gió",
+   "Phối màu xanh lục, đỏ và nâu phù hợp đồ cắm trại thập niên 1960",
+   "Có góc nhìn trước và sau để xem trang phục",
+   "Không có yếu tố vi phạm an toàn",
+   "Nền tối mang không khí bí ẩn"
+  ]
  }
 }

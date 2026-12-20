@@ -1,7 +1,7 @@
 {
  "id": "NV025",
  "name": "Cậu bé Anh 1943",
- "buildMs": 94,
+ "buildMs": 83,
  "tris": 15640,
  "meshes": 95,
  "size": [
@@ -14,6 +14,6 @@
   1
  ],
  "ok": true,
- "renderMs": 2179,
+ "renderMs": 1722,
  "errors": []
 }

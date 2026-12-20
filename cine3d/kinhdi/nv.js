@@ -117,5 +117,4 @@ const NAMES = {
   NV036: 'Cảnh sát Phần Lan 1960', NV037: 'Người đàn ông lớn tuổi Sligo 2009', NV038: 'Gia đình Mỹ chuyển nhà', NV039: 'Nhà khoa học phả hệ ADN 2022', NV040: 'Cảnh sát Ý 1970s–80s',
 };
 const ENV = { NV003: 'fog', NV004: 'fog', NV002: 'fog', NV038: 'fog', NV007: 'studio' };
-ASSETS.NV099 = { name: 'debug mặt', build: K => showChars(K, globalThis.DBGSPEC || { sex: 'm', age: 30, skin: SKIN.light, hair: 'short', outfit: 'TP018', seed: 5 }, { view: { pos: [.35, 1.6, 1.1], aim: [0, 1.55, 0], fov: 30 }, times: [0] }) };
 for (const id in CAST) ASSETS[id] = { name: NAMES[id], build: (K) => showChars(K, CAST[id], { env: ENV[id] }) };

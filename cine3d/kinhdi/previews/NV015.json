@@ -1,7 +1,7 @@
 {
  "id": "NV015",
  "name": "Kỹ thuật viên điện tử Brazil 1966",
- "buildMs": 105,
+ "buildMs": 83,
  "tris": 19936,
  "meshes": 128,
  "size": [
@@ -14,6 +14,6 @@
   1
  ],
  "ok": true,
- "renderMs": 1967,
+ "renderMs": 1728,
  "errors": []
 }

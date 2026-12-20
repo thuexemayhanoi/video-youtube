@@ -1,18 +1,18 @@
 {
  "id": "BC014",
  "name": "Gác mái gỗ",
- "buildMs": 146,
- "tris": 987,
- "meshes": 73,
+ "buildMs": 92,
+ "tris": 2209,
+ "meshes": 105,
  "size": [
   6.02,
   6.41,
-  13.04
+  13.41
  ],
  "times": [
   0
  ],
  "ok": true,
- "renderMs": 3380,
+ "renderMs": 2584,
  "errors": []
 }

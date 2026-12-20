@@ -1,0 +1,21 @@
+{
+ "id": "HC030",
+ "name": "Viết bằng bút lông",
+ "buildMs": 91,
+ "tris": 19356,
+ "meshes": 136,
+ "size": [
+  16,
+  6.01,
+  16
+ ],
+ "times": [
+  0,
+  1.5,
+  3,
+  4.5
+ ],
+ "ok": true,
+ "renderMs": 3195,
+ "errors": []
+}

@@ -263,24 +263,24 @@ A.HC015 = { name: 'Đưa phong bì trên máy bay', build(K) {
 
 A.HC016 = { name: 'Nhảy dù đêm (bóng xa)', build(K) {
   const root = stage(K, { wall: false, floorC: '#15171a' }), plane = new THREE.Group(); root.add(plane);
-  plane.add(cyl(K, 1.0, 1.0, 9, 'metal', '#3a3d42', [0, 2.6, -5], [Math.PI / 2, 0, 0], 20));
-  const tail = new THREE.Mesh(new THREE.ConeGeometry(1.0, 3, 20), mat(K, 'metal', '#34373c')); tail.rotation.x = -Math.PI / 2; tail.position.set(0, 2.6, 1.0); plane.add(tail);
-  plane.add(box(K, .2, 1.8, 1.6, 'metal', '#2e3135', [0, 3.9, .3]), box(K, .7, .04, 2.6, 'metal', '#55595f', [0, 1.05, 1.6], [-.68, 0, 0]));
-  plane.add(box(K, 4.2, .08, 1.1, 'metal', '#34373c', [0, 3.05, 1.5]), box(K, 15, .14, 2.4, 'metal', '#3a3d42', [0, 2.1, -6.2]));
+  plane.add(cyl(K, 1.0, 1.0, 9, 'plastic', '#3a3d42', [0, 2.6, -5], [Math.PI / 2, 0, 0], 20));
+  const tail = new THREE.Mesh(new THREE.ConeGeometry(1.0, 3, 20), mat(K, 'plastic', '#34373c')); tail.rotation.x = -Math.PI / 2; tail.position.set(0, 2.6, 1.0); plane.add(tail);
+  plane.add(box(K, .2, 1.8, 1.6, 'plastic', '#2e3135', [0, 3.9, .3]), box(K, .7, .04, 2.6, 'plastic', '#55595f', [0, 1.05, 1.6], [-.68, 0, 0]));
+  plane.add(box(K, 4.2, .08, 1.1, 'plastic', '#34373c', [0, 3.05, 1.5]), box(K, 8, .14, 2.4, 'plastic', '#3a3d42', [0, 2.1, -6.2]));
   for (let i = 0; i < 16; i++) plane.add(box(K, .02, .16, .2, 'emissive', '#e8c890', [1.0, 2.85, -9.2 + i * .55]));
-  for (const sx of [1, -1]) plane.add(cyl(K, .38, .38, 1.6, 'metal', '#2f3236', [sx * 1.35, 3.0, -.9], [Math.PI / 2, 0, 0], 14));
+  for (const sx of [1, -1]) plane.add(cyl(K, .38, .38, 1.6, 'plastic', '#2f3236', [sx * 1.35, 3.0, -.9], [Math.PI / 2, 0, 0], 14));
   const a = actor(K, 'NV022'); root.add(a); const sil = new THREE.MeshStandardMaterial({ color: '#101215', roughness: 1 }); a.traverse(o => { if (o.isMesh) o.material = sil; });
   const rain = particles(K, { n: 1600, box: [8, 6, 8], vel: [-.3, -7, 0], size: .02, c: '#9fb0c0', opacity: .6, center: [0, 3, 0] }); root.add(rain);
-  const rl = new THREE.PointLight('#ff4030', 1.2, 6); rl.position.set(0, 3.2, 1.6); root.add(rl);
+  const moon = new THREE.DirectionalLight('#8fa6d0', 1.1); moon.position.set(6, 8, 4); root.add(moon); const rl = new THREE.PointLight('#ff4030', 1.2, 6); rl.position.set(0, 3.2, 1.6); root.add(rl);
   return clip({ object: root, env: 'night', view: { pos: [8.5, 1.4, 3.2], aim: [0, 2.0, -1.6], fov: 40 } }, 4, (u, t) => {
     const k = u / 4; a.position.set(0, Math.max(0, 2.0 - k * 2.6 * Math.tan(.68)), .7 + k * 2.6);
     pose(C(a), walkPose(C(a), u, { stride: .6 })); a.visible = k < .92; rl.intensity = Math.sin(t * 6) > .6 ? 1.2 : .18; rain.userData.update(t); }); } };
 
 A.HC017 = { name: 'Lái xe đêm', build(K) {
   const root = new THREE.Group(), a = actor(K, 'NV015'); hideSkirts(a); a.position.set(0, .05, 0); root.add(a);
-  root.add(box(K, .55, .14, .55, 'cloth', '#2a2522', [0, .48, -.02]), box(K, .55, .72, .12, 'cloth', '#2a2522', [0, .9, -.33], [-.12, 0, 0]), box(K, 1.6, .3, .5, 'plastic', '#1c1d20', [.3, .92, .78]));
-  for (const x of [-.55, 1.15]) root.add(box(K, .06, .75, .06, 'plastic', '#16171a', [x, 1.38, 1.15], [-.6, 0, 0])); root.add(box(K, 1.8, .07, .07, 'plastic', '#16171a', [.3, 1.7, 1.38]), box(K, 1.8, 1.4, .05, 'plastic', '#0d0e10', [.3, .7, .98]));
-  root.add(box(K, 1.7, .05, 1.6, 'metal', '#2a2d33', [.3, 1.0, 1.85]));
+  root.add(box(K, .55, .14, .55, 'cloth', '#2a2522', [0, .48, -.02]), box(K, .55, .72, .12, 'cloth', '#2a2522', [0, .9, -.33], [-.12, 0, 0]), box(K, 1.6, .3, .5, 'cloth', '#0c0d0f', [.3, .92, .78]));
+  for (const x of [-.55, 1.15]) root.add(box(K, .06, .75, .06, 'plastic', '#16171a', [x, 1.38, 1.15], [-.6, 0, 0])); root.add(box(K, 1.8, .07, .07, 'plastic', '#16171a', [.3, 1.7, 1.38]), box(K, 1.8, .5, .05, 'plastic', '#0d0e10', [.3, .55, .98]));
+  root.add(box(K, 1.7, .05, 1.4, 'plastic', '#121418', [.3, .86, 1.75]));
   const road = new THREE.Mesh(new THREE.PlaneGeometry(9, 60), mat(K, 'ground', '#1c1d1f')); road.rotation.x = -Math.PI / 2; road.position.set(.3, -.02, 31); root.add(road);
   const dashes = []; for (let i = 0; i < 16; i++) { const d = box(K, .12, .01, 1.2, 'paper', '#d8d4c4', [-.6, .0, 3 + i * 3.4]); root.add(d); dashes.push(d); }
   const posts = []; for (let i = 0; i < 12; i++) { const p = box(K, .08, .8, .08, 'paper', '#c9c4b2', [3.6, .4, 3 + i * 4.5333]); root.add(p); posts.push(p); }
@@ -318,8 +318,9 @@ A.HC019 = { name: 'Xếp thuốc lên kệ', build(K) {
 
 A.HC020 = { name: 'Bước lên tàu hỏa', build(K) {
   const root = stage(K, { wall: false, floorC: '#4a4744' }), a = actor(K, 'NV034', { hold: { L: ['suitcase', [0, .02, 0], [0, Math.PI / 2, 0]] }, poseAdd: {} }); root.add(a);
-  const car = new THREE.Group(); car.position.set(0, 0, -1.05); root.add(car); car.add(box(K, 6, 2.6, .1, 'metal', '#2f3b33', [0, 1.7, 0]), box(K, 6, .3, .1, 'metal', '#c8b070', [0, 2.2, .06]), box(K, .9, 2.0, .06, 'plastic', '#111', [0, 1.4, .05]));
-  for (const x of [-2, 2]) car.add(box(K, 1.0, .6, .05, 'glass', '#a9c2d0', [x, 2.0, .06]));
+  const car = new THREE.Group(); car.position.set(0, 0, -1.05); root.add(car); car.add(box(K, 6, 2.6, .1, 'plastic', '#3c5446', [0, 1.7, 0]), box(K, 6, .12, .1, 'plastic', '#c8b070', [0, 1.45, .06]), box(K, 6, .25, .3, 'plastic', '#2a2c2e', [0, 3.05, -.05]), box(K, .9, 2.0, .06, 'emissive', '#6a5232', [0, 1.4, .05]), box(K, 1.02, 2.08, .04, 'plastic', '#1e2320', [0, 1.4, .03]));
+  for (const x of [-2.2, -1.2, 1.2, 2.2]) car.add(box(K, .75, .55, .05, 'emissive', '#c9a66a', [x, 2.05, .06]), box(K, .82, .62, .04, 'plastic', '#1e2320', [x, 2.05, .04]));
+  for (const x of [-2.2, 2.2]) car.add(cyl(K, .38, .38, .12, 'metal', '#1c1d1f', [x, .45, .05], [Math.PI / 2, 0, 0], 16));
   for (let i = 0; i < 3; i++) root.add(box(K, .9, .05, .3, 'metal', '#585c60', [0, .2 + i * .22, -.45 - i * .2]));
   const base = straight(HH(a).base), tip = addPose(base, { shoulderR: [-2.4, 0, .45], elbowR: [-1.4, 0, 0], head: [.05, .3, 0], neck: [0, .2, 0] });
   return clip({ object: root, env: 'fog', view: { pos: [2.2, 1.5, 2.4], aim: [0, 1.2, -.4], fov: 40 } }, 5, (u, t) => {
@@ -332,7 +333,7 @@ A.HC020 = { name: 'Bước lên tàu hỏa', build(K) {
 A.HC021 = { name: 'Tuần tra phố sương', build(K) {
   const root = stage(K, { wall: false, floorC: '#2e2d2b', ground: 'stone' }), a = actor(K, 'NV031', { hold: { R: ['lantern', [0, -.02, .02], [0, 0, 0], { intensity: 2.4 }] } }); a.rotation.y = Math.PI / 2 + .25; root.add(a);
   const posts = [], walls = [];
-  for (let i = 0; i < 4; i++) { const g = new THREE.Group(); g.add(cyl(K, .05, .07, 3, 'metal', '#1d1f21', [0, 1.5, 0], null, 10), box(K, .25, .32, .25, 'emissive', '#ffe3a0', [0, 3.1, 0])); const L = new THREE.PointLight('#ffcf80', 2, 5, 1.6); L.position.y = 3.0; g.add(L); g.position.z = -1.4; root.add(g); posts.push(g); }
+  for (let i = 0; i < 4; i++) { const g = new THREE.Group(); g.add(cyl(K, .05, .07, 2.4, 'plastic', '#1d1f21', [0, 1.2, 0], null, 10), box(K, .22, .3, .22, 'emissive', '#ffe3a0', [0, 2.52, 0]), new THREE.Mesh(new THREE.ConeGeometry(.2, .14, 4), mat(K, 'plastic', '#1d1f21'))); g.children[2].position.y = 2.74; g.children[2].rotation.y = Math.PI / 4; const L = new THREE.PointLight('#ffcf80', 2.2, 5, 1.6); L.position.y = 2.4; g.add(L); g.position.z = -1.4; root.add(g); posts.push(g); }
   for (let i = 0; i < 6; i++) { const w = box(K, 1.4, 3.6 + (i % 3) * .5, .5, 'stone', i % 2 ? '#3d3833' : '#45403a', [0, 1.8, -2.2]); root.add(w); walls.push(w); }
   return clip({ object: root, env: 'fog', view: { pos: [.9, 1.5, 3.2], aim: [0, 1.25, -.5], fov: 40 } }, 3, (u, t) => {
     let P = walkPose(C(a), u / 1.5, { stride: .7, swing: .5 }); const raise = pulse(t % 9, 3, 8, 9);
@@ -343,14 +344,14 @@ A.HC022 = { name: 'Khóa cửa kéo rèm', build(K) {
   const root = stage(K, { wallC: '#2b2420', floorC: '#3d3026' }), a = actor(K, 'NV010', { hold: null }); a.rotation.y = Math.PI; root.add(a);
   root.add(box(K, 4, 2.8, .1, 'wood', '#5a4a3c', [0, 1.4, -.65]), box(K, .85, 2.0, .05, 'wood', '#3a2a1e', [-.65, 1.0, -.58]), box(K, .9, 1.0, .02, 'emissive', '#2a4060', [.75, 1.45, -.59]));
   const bolt = box(K, .14, .03, .03, 'metal', '#a89a70', [-.33, 1.1, -.54]); root.add(bolt);
-  const cL = box(K, .5, 1.25, .03, 'cloth', '#6a2a2a', [.5, 1.45, -.52]), cR = box(K, .5, 1.25, .03, 'cloth', '#6a2a2a', [1.0, 1.45, -.52]); root.add(cL, cR);
+  const cL = box(K, .5, 1.25, .03, 'cloth', '#6a2a2a', [.1, 1.45, -.52]), cR = box(K, .5, 1.25, .03, 'cloth', '#6a2a2a', [1.4, 1.45, -.52]); root.add(box(K, 1.5, .04, .05, 'wood', '#2a1e14', [.75, 2.1, -.53])); root.add(cL, cR);
   const moon = new THREE.PointLight('#8fb0ff', 1.4, 4); moon.position.set(.75, 1.5, -1.2); root.add(moon);
   const base = straight(HH(a).base), lock = addPose(base, { shoulderR: [-1.4, 0, -.45], elbowR: [-.6, 0, 0], head: [.1, .3, 0], chest: [0, .3, 0] });
   const pullC = addPose(base, { shoulderL: [-1.6, 0, .55], elbowL: [-.3, 0, 0], shoulderR: [-1.6, 0, -.55], elbowR: [-.3, 0, 0], chest: [0, -.25, 0] });
   return clip({ object: root, env: 'night', view: { pos: [1.2, 1.5, 2.2], aim: [.1, 1.2, -.4], fov: 40 } }, 6, (u, t) => {
     a.position.set(u < 2.2 ? -.25 : u < 2.6 ? -.25 + (u - 2.2) / .4 * .97 : u < 4.6 ? .72 : .72 - (u - 4.6) / 1.4 * .97, 0, u > 4.6 ? (u - 4.6) / 1.4 * .5 : 0);
     pose(C(a), idlePose(C(a), t, keyPose([[0, base], [.6, lock], [1.6, lock], [2.2, base], [2.8, pullC], [4.0, pullC], [4.6, base], [6, base]], u))); blink(C(a), t, 'worried');
-    bolt.position.x = -.33 + .08 * sm(cl((u - 1.0) / .5)) * (u < 5.8 ? 1 : 0); const c = sm(cl((u - 3.0) / 1.0)) * (u < 5.9 ? 1 : 0); cL.position.x = .5 + c * .2; cR.position.x = 1.0 - c * .2; }); } };
+    bolt.position.x = -.33 + .08 * sm(cl((u - 1.0) / .5)) * (u < 5.8 ? 1 : 0); const c = sm(cl((u - 3.0) / 1.0)) * (u < 5.9 ? 1 : 0); cL.position.x = .1 + c * .4; cR.position.x = 1.4 - c * .4; }); } };
 
 A.HC023 = { name: 'Ngồi quanh lửa trại', build(K) {
   const root = stage(K, { wall: false, floorC: '#232a1e' }), ppl = [actor(K, 'NV035', {}, 0), actor(K, 'NV035', {}, 1), actor(K, 'NV002')];
@@ -359,14 +360,14 @@ A.HC023 = { name: 'Ngồi quanh lửa trại', build(K) {
   const flames = []; for (let i = 0; i < 5; i++) { const f = new THREE.Mesh(new THREE.ConeGeometry(.09 - i * .01, .35 - i * .03, 8), new THREE.MeshBasicMaterial({ color: i % 2 ? '#ffb040' : '#ff7a20', transparent: true, opacity: .85 })); f.position.set(Math.sin(i * 2.4) * .06, .2, Math.cos(i * 2.4) * .06); root.add(f); flames.push(f); }
   const fire = new THREE.PointLight('#ff9a40', 3, 6, 1.5); fire.position.y = .4; fire.castShadow = true; root.add(fire);
   const ss = ppl.map(g => addPose(crossP(g), { shoulderL: [-1.05, 0, -.15], shoulderR: [-1.05, 0, .15], elbowL: [-.55, 0, 0], elbowR: [-.55, 0, 0], wristL: [-.6, 0, 0], wristR: [-.6, 0, 0] }));
-  return clip({ object: root, env: 'night', view: { pos: [1.7, 1.25, 2.4], aim: [0, .45, 0], fov: 42 } }, 4, (u, t) => {
+  return clip({ object: root, env: 'night', view: { pos: [2.4, 2.3, 2.7], aim: [0, .35, 0], fov: 40 } }, 4, (u, t) => {
     ppl.forEach((g, i) => { const talk = pulse((t + i * 1.4) % 4, .5, 2.5, 4); const P = addPose(lookAt(ss[i], Math.sin(t * .5 + i * 2) * .35, .1), { wristL: [Math.sin(t * 2 + i) * .1, 0, 0] });
       pose(C(g), idlePose(C(g), t + i, P)); blink(C(g), t + i, talk > .3 ? 'talk' : 'calm'); });
     flames.forEach((f, i) => { f.scale.y = .8 + .35 * Math.sin(t * 9 + i * 1.7) * Math.sin(t * 5.3 + i); f.rotation.z = Math.sin(t * 4 + i) * .1; }); fire.intensity = 2.6 + Math.sin(t * 11) * .4 + Math.sin(t * 6.7) * .3; }); } };
 
 A.HC024 = { name: 'Vứt túi đồ', build(K) {
   const root = stage(K, { wallC: '#25282c', floorC: '#3a3c3e', ground: 'stone' }), a = actor(K, 'NV037'); root.add(a);
-  const bin = new THREE.Group(); bin.position.set(.1, 0, -.5); bin.add(cyl(K, .25, .22, .8, 'metal', '#3c4a3e', [0, .4, 0], null, 18)); const lid = cyl(K, .27, .27, .04, 'metal', '#2f3b31', [0, .82, 0], null, 18); bin.add(lid); root.add(bin);
+  const bin = new THREE.Group(); bin.position.set(.1, 0, -.5); bin.add(cyl(K, .25, .22, .8, 'plastic', '#3c4a3e', [0, .4, 0], null, 18)); const lid = cyl(K, .27, .27, .04, 'plastic', '#2f3b31', [0, .82, 0], null, 18); bin.add(lid); root.add(bin);
   const H = HH(a), bag = H.J.holdR.children[0], fall = bag ? bag.clone() : prop(K, 'bag'); fall.visible = false; root.add(fall);
   return clip({ object: root, env: 'night', view: { pos: [1.9, 1.35, 2.3], aim: [0, .9, -.3], fov: 40 } }, 6, (u, t) => {
     let P, x;
@@ -414,12 +415,12 @@ A.HC028 = { name: 'Phóng viên chạy vào tòa soạn', build(K) {
     pose(C(a), P); blink(C(a), t, 'focused'); desks.forEach((d, i) => d.position.z = -6 + ((Math.floor(i / 2) * 2.2 + t * 2.6) % 8.8)); }); } };
 
 A.HC029 = { name: 'Ghi chép sau dây phong tỏa', build(K) {
-  const root = stage(K, { wall: false, floorC: '#3a3a38', ground: 'stone' }), a = actor(K, 'NV036', { hold: { L: ['notebook', [0, -.02, .03], [-1.2, 0, 0]], R: ['pen', [0, -.03, .02], [.6, 0, 0]] } }); root.add(a);
+  const root = stage(K, { wall: false, floorC: '#3a3a38', ground: 'stone' }), a = actor(K, 'NV036', { hold: { L: ['notebook', [0, -.04, .03], [Math.PI / 2, 0, 0]], R: ['pen', [0, -.03, .02], [.6, 0, 0]] } }); root.add(a);
   const tapeMat = new THREE.MeshStandardMaterial({ color: '#ffffff', roughness: .6, side: THREE.DoubleSide, map: K.canvasTex('hc029tape', 256, 32, (g, w, h) => { g.fillStyle = '#e8c020'; g.fillRect(0, 0, w, h); g.fillStyle = '#151515'; for (let x = -32; x < w; x += 32) { g.beginPath(); g.moveTo(x, h); g.lineTo(x + 16, 0); g.lineTo(x + 28, 0); g.lineTo(x + 12, h); g.fill(); } }, { repeat: 1 }) });
   for (const x of [-1.6, 1.6]) root.add(cyl(K, .03, .03, 1.0, 'metal', '#b04020', [x, .5, .55], null, 8));
   const tape = new THREE.Mesh(new THREE.PlaneGeometry(3.2, .07, 16, 1), tapeMat); tape.position.set(0, .95, .55); root.add(tape); const tp = tape.geometry.attributes.position, t0 = tp.array.slice();
-  const base = addPose(straight(HH(a).base), { shoulderL: [-.85, 0, -.2], elbowL: [-1.1, 0, 0], shoulderR: [-.75, 0, .3], elbowR: [-1.2, 0, 0], neck: [.3, 0, 0], head: [.25, 0, 0] }), up = addPose(base, { neck: [-.3, 0, 0], head: [-.35, -.4, 0] });
-  return clip({ object: root, env: 'fog', view: { pos: [.7, 1.4, 2.6], aim: [0, 1.15, 0], fov: 36 } }, 5, (u, t) => {
+  const base = addPose(straight(HH(a).base), { shoulderL: [-.62, 0, -.08], elbowL: [-1.0, 0, 0], wristL: [.5, 0, 0], shoulderR: [-.6, 0, .22], elbowR: [-1.05, 0, 0], wristR: [.4, 0, 0], neck: [.3, 0, 0], head: [.25, 0, 0] }), up = addPose(base, { neck: [-.3, 0, 0], head: [-.35, -.4, 0] });
+  return clip({ object: root, env: 'fog', view: { pos: [.85, 1.35, 3.0], aim: [0, 1.12, 0], fov: 38 } }, 5, (u, t) => {
     const w = u < 3 ? Math.sin(u * 14) * .06 : 0; pose(C(a), idlePose(C(a), t, addPose(keyPose([[0, base], [3, base], [3.5, up], [4.5, up], [5, base]], u), { wristR: [w, w * .5, 0], elbowR: [w * .4, 0, 0] }))); blink(C(a), t, 'focused');
     for (let i = 0; i < tp.count; i++) { const x = t0[i * 3]; tp.array[i * 3 + 2] = Math.sin(x * 2 + t * 3) * .02; tp.array[i * 3 + 1] = t0[i * 3 + 1] - (1 - Math.pow(x / 1.6, 2)) * .06; } tp.needsUpdate = true; }); } };
 

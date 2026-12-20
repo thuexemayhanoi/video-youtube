@@ -1,14 +1,14 @@
 # CHECKPOINT · Asset Bible 320
 
-Cập nhật 2026-12-20 16:26 UTC · nhánh `kenh-kinh-di/asset-bible-320` (tạo từ `kenh-kinh-di/matrix-30-vu-an`). Sinh bởi `tools/build_bible.py`.
+Cập nhật 2026-12-20 16:30 UTC · nhánh `kenh-kinh-di/asset-bible-320` (tạo từ `kenh-kinh-di/matrix-30-vu-an`). Sinh bởi `tools/build_bible.py`.
 
-**Tổng: 290/320 đã dựng · 286/320 đạt QA ≥ 5 · video có ánh xạ: 30/30.**
+**Tổng: 290/320 đã dựng · 288/320 đạt QA ≥ 5 · video có ánh xạ: 30/30.**
 
 | Hạng mục | Kế hoạch | Đã dựng | Đạt QA | Còn thiếu (ID) |
 |---|---|---|---|---|
-| NV Nhân vật 3D | 40 | 40 | 38 | NV015, NV024 |
+| NV Nhân vật 3D | 40 | 40 | 39 | NV003 |
 | BC Bối cảnh 3D | 45 | 45 | 45 | — |
-| TP Trang phục | 30 | 30 | 28 | TP018, TP028 |
+| TP Trang phục | 30 | 30 | 29 | TP012 |
 | DC Đạo cụ, đồ vật | 75 | 75 | 75 | — |
 | PT Phương tiện | 15 | 15 | 15 | — |
 | HC Hoạt cảnh nhân vật | 30 | 0 | 0 | HC001, HC002, HC003, HC004, HC005, HC006, HC007, HC008, HC009, HC010 … |
@@ -35,6 +35,7 @@ Cập nhật 2026-12-20 16:26 UTC · nhánh `kenh-kinh-di/asset-bible-320` (tạ
 | 11 (sửa FX016, nâng BC023/026/036) | 2026-12-20 16:22 | chữ phấn vẽ tay + bụi phấn; giường tầng rõ; sườn đồi ô-liu + nhà máy; mái vòm ga Dijon |  |
 | 12 (DC061–DC075, sửa DC056) | 2026-12-20 16:24 | 15 đạo cụ cuối; gương đứng khung chạm, vải rủ |  |
 | 13 (sửa DC065) | 2026-12-20 16:26 | vé xe buýt Ireland 2009 + tem ÉIRE hư cấu |  |
+| 14 (sửa NV015/NV024/TP018/TP028) | 2026-12-20 16:30 | trench coat + fedora; parka viền lông + denim; khẩu trang + mũ lưỡi trai; áo len Bắc Âu + áo gió |  |
 
 ## Tiếp tục từ đây (phiên mới)
 

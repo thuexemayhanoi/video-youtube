@@ -1,0 +1,21 @@
+{
+ "id": "HC023",
+ "name": "Ngồi quanh lửa trại",
+ "buildMs": 109,
+ "tris": 49244,
+ "meshes": 298,
+ "size": [
+  16,
+  1.87,
+  16
+ ],
+ "times": [
+  0,
+  1,
+  2,
+  3
+ ],
+ "ok": true,
+ "renderMs": 3158,
+ "errors": []
+}

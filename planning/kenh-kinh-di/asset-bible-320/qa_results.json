@@ -10755,8 +10755,8 @@
    "render_meta": {
     "tris": 16536,
     "meshes": 102,
-    "buildMs": 107,
-    "renderMs": 2004
+    "buildMs": 98,
+    "renderMs": 1935
    },
    "vision": {
     "model": "claude-sonnet-5-5",
@@ -10810,8 +10810,8 @@
    "render_meta": {
     "tris": 16040,
     "meshes": 97,
-    "buildMs": 95,
-    "renderMs": 1916
+    "buildMs": 88,
+    "renderMs": 1848
    },
    "vision": {
     "model": "claude-sonnet-5-5",
@@ -10839,21 +10839,23 @@
   }
  },
  "NV003": {
-  "score": 5.3,
-  "band": "PASS BASIC",
+  "score": 4.5,
+  "band": "FAIL",
   "issues": [
-   "Không thấy tóc tết do mũ che hết và không có góc nhìn từ sau",
-   "Khuôn mặt thiếu nữ tính, trông trung tính và giống ma-nơ-canh",
-   "Áo khoác khối thô, ít chi tiết như khóa kéo, cổ áo, nếp vải",
-   "Vai và tay áo có hình khối lạ, có dấu hiệu mesh chồng lên nhau ở cổ và vai",
-   "Nhân vật nhỏ trong khung toàn thân, nền trống, ánh sáng phẳng và thiếu kịch tính",
-   "Tư thế đứng cứng, tay buông thẳng, giày và tay quá đơn giản"
+   "Không thấy tóc tết; mũ len che kín đầu nên không thể hiện được đặc điểm tóc",
+   "Khuôn mặt trông trung tính/nam tính, khó nhận ra là nữ sinh viên 20 tuổi",
+   "Cận cảnh bị xuyên mesh: cổ áo và vai có các mảnh hình học nhô ra, hở cổ",
+   "Vai áo khoác góc cạnh, cổ không khớp với thân, áo trông như giáp",
+   "Áo khoác trượt tuyết thiếu chi tiết: không có khóa kéo, mũ trùm, túi hay dây đai rõ ràng",
+   "Tỷ lệ cơ thể cứng và đơn giản, tư thế đứng thẳng đơ, tay thõng",
+   "Nền xám trống, thiếu bối cảnh núi tuyết và ánh sáng điện ảnh có chiều sâu",
+   "Cảnh toàn thân quá nhỏ trong khung hình, chi tiết khó đọc"
   ],
   "evidence": {
    "checked_by": "planning/kenh-kinh-di/asset-bible-320/tools/qa_score.py",
    "method": "render preview + kiểm tra tự động + Claude vision",
    "preview": "cine3d/kinhdi/previews/NV003.jpg",
-   "sha1": "144b91e66b5dc1c3",
+   "sha1": "c8198d1d753f207d",
    "image": {
     "w": 1920,
     "h": 540,
@@ -10864,30 +10866,31 @@
    "render_meta": {
     "tris": 22114,
     "meshes": 132,
-    "buildMs": 93,
-    "renderMs": 2114
+    "buildMs": 90,
+    "renderMs": 2022
    },
    "vision": {
     "model": "claude-sonnet-5-5",
     "rubric": "v1",
-    "score": 5.3,
-    "recognizable": true,
+    "score": 4.6,
+    "recognizable": false,
     "safety_ok": true,
     "period_ok": true,
     "issues": [
-     "Không thấy tóc tết do mũ che hết và không có góc nhìn từ sau",
-     "Khuôn mặt thiếu nữ tính, trông trung tính và giống ma-nơ-canh",
-     "Áo khoác khối thô, ít chi tiết như khóa kéo, cổ áo, nếp vải",
-     "Vai và tay áo có hình khối lạ, có dấu hiệu mesh chồng lên nhau ở cổ và vai",
-     "Nhân vật nhỏ trong khung toàn thân, nền trống, ánh sáng phẳng và thiếu kịch tính",
-     "Tư thế đứng cứng, tay buông thẳng, giày và tay quá đơn giản"
+     "Không thấy tóc tết; mũ len che kín đầu nên không thể hiện được đặc điểm tóc",
+     "Khuôn mặt trông trung tính/nam tính, khó nhận ra là nữ sinh viên 20 tuổi",
+     "Cận cảnh bị xuyên mesh: cổ áo và vai có các mảnh hình học nhô ra, hở cổ",
+     "Vai áo khoác góc cạnh, cổ không khớp với thân, áo trông như giáp",
+     "Áo khoác trượt tuyết thiếu chi tiết: không có khóa kéo, mũ trùm, túi hay dây đai rõ ràng",
+     "Tỷ lệ cơ thể cứng và đơn giản, tư thế đứng thẳng đơ, tay thõng",
+     "Nền xám trống, thiếu bối cảnh núi tuyết và ánh sáng điện ảnh có chiều sâu",
+     "Cảnh toàn thân quá nhỏ trong khung hình, chi tiết khó đọc"
     ],
     "strengths": [
-     "Mũ len đỏ có bông nổi bật, dễ nhận ra",
-     "Màu áo khoác xanh ô liu và quần tối hợp phong cách thập niên 1950",
-     "Bối cảnh tối, tông lạnh hợp không khí bí ẩn",
-     "Có cả khung toàn thân và cận mặt để xem tài sản",
-     "Tỷ lệ cơ thể tương đối hợp lý, không có nội dung nhạy cảm"
+     "Mũ len đỏ có bông là chi tiết dễ nhận ra, hợp phong cách thập niên 1950",
+     "Tông màu ô liu và xám trầm hợp không khí bí ẩn",
+     "Có hai khung toàn cảnh và cận cảnh để kiểm tra mô hình",
+     "Không vi phạm an toàn, không có logo hay máu"
     ]
    }
   }
@@ -10919,8 +10922,8 @@
    "render_meta": {
     "tris": 17938,
     "meshes": 118,
-    "buildMs": 90,
-    "renderMs": 2158
+    "buildMs": 93,
+    "renderMs": 2039
    },
    "vision": {
     "model": "claude-sonnet-5-5",
@@ -10975,7 +10978,7 @@
     "tris": 17418,
     "meshes": 113,
     "buildMs": 91,
-    "renderMs": 1952
+    "renderMs": 1750
    },
    "vision": {
     "model": "claude-sonnet-5-5",
@@ -11028,8 +11031,8 @@
    "render_meta": {
     "tris": 24676,
     "meshes": 167,
-    "buildMs": 141,
-    "renderMs": 2169
+    "buildMs": 95,
+    "renderMs": 1850
    },
    "vision": {
     "model": "claude-sonnet-5-5",
@@ -11082,8 +11085,8 @@
    "render_meta": {
     "tris": 14056,
     "meshes": 90,
-    "buildMs": 89,
-    "renderMs": 1873
+    "buildMs": 86,
+    "renderMs": 1743
    },
    "vision": {
     "model": "claude-sonnet-5-5",
@@ -11135,8 +11138,8 @@
    "render_meta": {
     "tris": 19138,
     "meshes": 117,
-    "buildMs": 100,
-    "renderMs": 2173
+    "buildMs": 87,
+    "renderMs": 1939
    },
    "vision": {
     "model": "claude-sonnet-5-5",
@@ -11189,8 +11192,8 @@
    "render_meta": {
     "tris": 15992,
     "meshes": 112,
-    "buildMs": 103,
-    "renderMs": 2648
+    "buildMs": 89,
+    "renderMs": 2308
    },
    "vision": {
     "model": "claude-sonnet-5-5",
@@ -11243,8 +11246,8 @@
    "render_meta": {
     "tris": 13308,
     "meshes": 78,
-    "buildMs": 88,
-    "renderMs": 1893
+    "buildMs": 83,
+    "renderMs": 1715
    },
    "vision": {
     "model": "claude-sonnet-5-5",
@@ -11297,8 +11300,8 @@
    "render_meta": {
     "tris": 16192,
     "meshes": 99,
-    "buildMs": 99,
-    "renderMs": 2107
+    "buildMs": 92,
+    "renderMs": 1917
    },
    "vision": {
     "model": "claude-sonnet-5-5",
@@ -11350,8 +11353,8 @@
    "render_meta": {
     "tris": 13764,
     "meshes": 90,
-    "buildMs": 87,
-    "renderMs": 1769
+    "buildMs": 79,
+    "renderMs": 1555
    },
    "vision": {
     "model": "claude-sonnet-5-5",
@@ -11403,8 +11406,8 @@
    "render_meta": {
     "tris": 14984,
     "meshes": 104,
-    "buildMs": 94,
-    "renderMs": 1978
+    "buildMs": 81,
+    "renderMs": 1708
    },
    "vision": {
     "model": "claude-sonnet-5-5",
@@ -11458,8 +11461,8 @@
    "render_meta": {
     "tris": 12552,
     "meshes": 73,
-    "buildMs": 96,
-    "renderMs": 2070
+    "buildMs": 79,
+    "renderMs": 1827
    },
    "vision": {
     "model": "claude-sonnet-5-5",
@@ -11488,54 +11491,56 @@
   }
  },
  "NV015": {
-  "score": 4.5,
-  "band": "FAIL",
+  "score": 5.6,
+  "band": "PASS BASIC",
   "issues": [
-   "Trang phục là áo choàng trắng giống áo blouse phòng thí nghiệm, không thấy suit và áo mưa như mô tả",
-   "Không rõ là kỹ thuật viên điện tử Brazil 1966, thiếu chi tiết nhận diện (cà vạt, cổ áo, mũ mưa, dụng cụ điện tử)",
-   "Áo trắng sáng làm mất chất bóng dáng, không tạo được silhouette bí ẩn",
-   "Cận cảnh đầu bên phải có khối thô, vai phồng, có vật phẳng lạ ở ngực trông như xuyên mesh",
-   "Tóc dạng khối cứng, tai và mặt đơn giản, tỷ lệ đầu và vai chưa tự nhiên",
-   "Nền trống, thiếu bối cảnh và chiều sâu, sàn phẳng"
+   "Hình khối rất thô, low-poly; mặt và tay đơn giản, thiếu chi tiết",
+   "Mũ có dạng đĩa kỳ lạ, núm nhô lên trên chóp mũ trông không tự nhiên",
+   "Áo khoác trông giống áo măng tô hơn áo mưa, thiếu chất liệu bóng hoặc nếp gấp của áo mưa",
+   "Cận cảnh: cổ áo và cà vạt bị xuyên mesh nhẹ, vai vuông cứng",
+   "Ánh sáng phẳng, thiếu tương phản điện ảnh và không khí bí ẩn; nền tối đơn điệu",
+   "Nhân vật ở khung xa còn khá rõ mặt, chưa hoàn toàn là bóng dáng như yêu cầu",
+   "Thiếu nét đặc trưng kỹ thuật viên điện tử (không có phụ kiện)"
   ],
   "evidence": {
    "checked_by": "planning/kenh-kinh-di/asset-bible-320/tools/qa_score.py",
    "method": "render preview + kiểm tra tự động + Claude vision",
    "preview": "cine3d/kinhdi/previews/NV015.jpg",
-   "sha1": "51b92bb05c4fd95d",
+   "sha1": "8c3b9f86c8d8ded0",
    "image": {
     "w": 1920,
     "h": 540,
-    "mean": 0.203,
+    "mean": 0.209,
     "std": 0.17,
-    "p95": 0.675
+    "p95": 0.627
    },
    "render_meta": {
-    "tris": 19344,
-    "meshes": 116,
-    "buildMs": 92,
-    "renderMs": 2280
+    "tris": 19936,
+    "meshes": 128,
+    "buildMs": 83,
+    "renderMs": 1728
    },
    "vision": {
     "model": "claude-sonnet-5-5",
     "rubric": "v1",
-    "score": 4.8,
-    "recognizable": false,
+    "score": 5.6,
+    "recognizable": true,
     "safety_ok": true,
-    "period_ok": false,
+    "period_ok": true,
     "issues": [
-     "Trang phục là áo choàng trắng giống áo blouse phòng thí nghiệm, không thấy suit và áo mưa như mô tả",
-     "Không rõ là kỹ thuật viên điện tử Brazil 1966, thiếu chi tiết nhận diện (cà vạt, cổ áo, mũ mưa, dụng cụ điện tử)",
-     "Áo trắng sáng làm mất chất bóng dáng, không tạo được silhouette bí ẩn",
-     "Cận cảnh đầu bên phải có khối thô, vai phồng, có vật phẳng lạ ở ngực trông như xuyên mesh",
-     "Tóc dạng khối cứng, tai và mặt đơn giản, tỷ lệ đầu và vai chưa tự nhiên",
-     "Nền trống, thiếu bối cảnh và chiều sâu, sàn phẳng"
+     "Hình khối rất thô, low-poly; mặt và tay đơn giản, thiếu chi tiết",
+     "Mũ có dạng đĩa kỳ lạ, núm nhô lên trên chóp mũ trông không tự nhiên",
+     "Áo khoác trông giống áo măng tô hơn áo mưa, thiếu chất liệu bóng hoặc nếp gấp của áo mưa",
+     "Cận cảnh: cổ áo và cà vạt bị xuyên mesh nhẹ, vai vuông cứng",
+     "Ánh sáng phẳng, thiếu tương phản điện ảnh và không khí bí ẩn; nền tối đơn điệu",
+     "Nhân vật ở khung xa còn khá rõ mặt, chưa hoàn toàn là bóng dáng như yêu cầu",
+     "Thiếu nét đặc trưng kỹ thuật viên điện tử (không có phụ kiện)"
     ],
     "strengths": [
-     "Tông màu tối điện ảnh, nền u ám tạo không khí huyền bí",
-     "Cảnh xa thể hiện người đứng quay lưng, phù hợp ý tưởng bóng dáng từ xa",
-     "Tỷ lệ toàn thân ở cảnh xa tương đối hợp lý",
-     "Không có nội dung vi phạm an toàn"
+     "Nhận ra nam trung niên mặc suit, cà vạt và áo khoác dài, đội mũ",
+     "Tỷ lệ cơ thể tương đối hợp lý ở khung toàn thân",
+     "Trang phục thập niên 1960 phù hợp, không vi phạm an toàn",
+     "Bố cục hai khung (xa và cận) hữu ích; tông màu be nổi bật trên nền tối"
     ]
    }
   }
@@ -11567,8 +11572,8 @@
    "render_meta": {
     "tris": 12626,
     "meshes": 89,
-    "buildMs": 91,
-    "renderMs": 1916
+    "buildMs": 84,
+    "renderMs": 1578
    },
    "vision": {
     "model": "claude-sonnet-5-5",
@@ -11623,8 +11628,8 @@
    "render_meta": {
     "tris": 13854,
     "meshes": 82,
-    "buildMs": 99,
-    "renderMs": 2107
+    "buildMs": 81,
+    "renderMs": 1853
    },
    "vision": {
     "model": "claude-sonnet-5-5",
@@ -11679,8 +11684,8 @@
    "render_meta": {
     "tris": 17098,
     "meshes": 111,
-    "buildMs": 85,
-    "renderMs": 1820
+    "buildMs": 81,
+    "renderMs": 1723
    },
    "vision": {
     "model": "claude-sonnet-5-5",
@@ -11712,31 +11717,30 @@
   "score": 5.6,
   "band": "PASS BASIC",
   "issues": [
-   "Áo mưa dầu màu vàng nâu dạng khối trơn, thiếu nếp gấp, độ bóng và chi tiết như khuy, cổ áo, dây",
-   "Áo len chỉ là khối trắng kem, không có kết cấu đan hoặc họa tiết",
-   "Ba biến thể chưa khác nhau rõ về độ tuổi; chỉ có râu và tóc khác nhau, một nhân vật đội mũ lưỡi trai đen và không mặc áo mưa",
-   "Cận cảnh vai và cổ áo bị răng cưa, mesh lộ viền, phần vai phồng cứng",
-   "Mũ rộng vành giống mũ cao bồi hoặc mũ kiểm lâm hơn là mũ sou'wester",
-   "Nền đen trống, không có yếu tố hải đăng hay biển, ánh sáng phẳng thiếu không khí bí ẩn",
-   "Các nhân vật đứng thẳng cứng, tư thế giống nhau"
+   "Áo mưa dầu dạng khối thô, thiếu nếp gấp và độ bóng đặc trưng của vải dầu",
+   "Chỉ thấy 1 người mặc áo len (kem), 2 người còn lại gần như giống hệt nhau, biến thể độ tuổi chưa rõ",
+   "Mũ sou'wester của một nhân vật trông như mũ lính/mũ rộng vành, chưa đúng kiểu thợ biển",
+   "Khuôn mặt và râu đơn giản, ít chi tiết; cận cảnh thấy cạnh vai và cổ áo răng cưa/lỗi mesh",
+   "Bối cảnh tối trống, không có yếu tố hải đăng hay biển nên thiếu không khí",
+   "Ánh sáng phẳng, ít ánh sáng điện ảnh và độ tương phản"
   ],
   "evidence": {
    "checked_by": "planning/kenh-kinh-di/asset-bible-320/tools/qa_score.py",
    "method": "render preview + kiểm tra tự động + Claude vision",
    "preview": "cine3d/kinhdi/previews/NV019.jpg",
-   "sha1": "e2b12b6fe9c91fb7",
+   "sha1": "5e3d79aae98f365e",
    "image": {
     "w": 1920,
     "h": 540,
     "mean": 0.253,
-    "std": 0.217,
+    "std": 0.216,
     "p95": 0.741
    },
    "render_meta": {
-    "tris": 43654,
-    "meshes": 280,
-    "buildMs": 97,
-    "renderMs": 2173
+    "tris": 43678,
+    "meshes": 282,
+    "buildMs": 99,
+    "renderMs": 2073
    },
    "vision": {
     "model": "claude-sonnet-5-5",
@@ -11746,20 +11750,19 @@
     "safety_ok": true,
     "period_ok": true,
     "issues": [
-     "Áo mưa dầu màu vàng nâu dạng khối trơn, thiếu nếp gấp, độ bóng và chi tiết như khuy, cổ áo, dây",
-     "Áo len chỉ là khối trắng kem, không có kết cấu đan hoặc họa tiết",
-     "Ba biến thể chưa khác nhau rõ về độ tuổi; chỉ có râu và tóc khác nhau, một nhân vật đội mũ lưỡi trai đen và không mặc áo mưa",
-     "Cận cảnh vai và cổ áo bị răng cưa, mesh lộ viền, phần vai phồng cứng",
-     "Mũ rộng vành giống mũ cao bồi hoặc mũ kiểm lâm hơn là mũ sou'wester",
-     "Nền đen trống, không có yếu tố hải đăng hay biển, ánh sáng phẳng thiếu không khí bí ẩn",
-     "Các nhân vật đứng thẳng cứng, tư thế giống nhau"
+     "Áo mưa dầu dạng khối thô, thiếu nếp gấp và độ bóng đặc trưng của vải dầu",
+     "Chỉ thấy 1 người mặc áo len (kem), 2 người còn lại gần như giống hệt nhau, biến thể độ tuổi chưa rõ",
+     "Mũ sou'wester của một nhân vật trông như mũ lính/mũ rộng vành, chưa đúng kiểu thợ biển",
+     "Khuôn mặt và râu đơn giản, ít chi tiết; cận cảnh thấy cạnh vai và cổ áo răng cưa/lỗi mesh",
+     "Bối cảnh tối trống, không có yếu tố hải đăng hay biển nên thiếu không khí",
+     "Ánh sáng phẳng, ít ánh sáng điện ảnh và độ tương phản"
     ],
     "strengths": [
-     "Nhận ra được nam giới mặc áo mưa dầu khoác ngoài áo len",
-     "Tông màu vàng dầu nổi bật trên nền tối",
-     "Cận cảnh khuôn mặt có râu, mắt và ria mép tạo được tính cách",
-     "Tỷ lệ cơ thể hợp lý, đúng phong cách thời kỳ 1900",
-     "Bố cục hai khung gồm toàn cảnh và cận cảnh rõ ràng"
+     "Ba nhân vật nam có tỷ lệ cơ thể hợp lý, đứng rõ ràng",
+     "Màu vàng áo mưa dầu nhận diện được, hợp trang phục người gác hải đăng",
+     "Có áo len kem, quần và ủng thời kỳ phù hợp",
+     "Khung cận cảnh thể hiện được râu và mũ rộng vành",
+     "Nội dung an toàn, không có logo hay yếu tố nhạy cảm"
     ]
    }
   }
@@ -11790,8 +11793,8 @@
    "render_meta": {
     "tris": 13698,
     "meshes": 97,
-    "buildMs": 86,
-    "renderMs": 1719
+    "buildMs": 81,
+    "renderMs": 1565
    },
    "vision": {
     "model": "claude-sonnet-5-5",
@@ -11845,7 +11848,7 @@
     "tris": 19220,
     "meshes": 134,
     "buildMs": 90,
-    "renderMs": 2151
+    "renderMs": 2031
    },
    "vision": {
     "model": "claude-sonnet-5-5",
@@ -11898,8 +11901,8 @@
    "render_meta": {
     "tris": 20152,
     "meshes": 129,
-    "buildMs": 93,
-    "renderMs": 1900
+    "buildMs": 89,
+    "renderMs": 1772
    },
    "vision": {
     "model": "claude-sonnet-5-5",
@@ -11953,8 +11956,8 @@
    "render_meta": {
     "tris": 13168,
     "meshes": 83,
-    "buildMs": 89,
-    "renderMs": 1734
+    "buildMs": 79,
+    "renderMs": 1570
    },
    "vision": {
     "model": "claude-sonnet-5-5",
@@ -11983,57 +11986,55 @@
   }
  },
  "NV024": {
-  "score": 4.5,
-  "band": "FAIL",
+  "score": 5.8,
+  "band": "PASS BASIC",
   "issues": [
-   "Không có áo parka rõ ràng: các nhân vật mặc áo len, áo cardigan hoặc áo khoác ngắn, không có mũ lông hay dáng parka dài",
-   "Quần jeans có nhưng giống nhau, chưa có chi tiết đặc trưng",
-   "Tư thế đứng cứng như tượng, các nhân vật xếp hàng giống nhau",
-   "Vai và tay áo thô, có khối góc cạnh, lộ đường nối ở cận cảnh",
-   "Khuôn mặt hoạt hình, ít chi tiết, trông giống nhân vật game hơn là thanh niên 1978",
-   "Ánh sáng phẳng, nền đen trống, chưa có không khí bí ẩn điện ảnh",
-   "Một số nhân vật trông lớn tuổi hoặc không rõ độ tuổi 25–30"
+   "Áo khoác trông giống áo khoác/blazer dài hơn là parka, thiếu mũ lông và túi đặc trưng của parka",
+   "Hình khối còn thô, các mảng áo ở cận cảnh có cạnh gãy và vài sợi/mảnh nhô ra lạ",
+   "Cả 5 nhân vật đứng thẳng cứng như nhau, tư thế đơ, ít đa dạng",
+   "Quần jeans ít chi tiết chất liệu, khó thấy đường may",
+   "Ánh sáng khá phẳng, nền tối trống, chưa có không khí bí ẩn rõ rệt",
+   "Nhân vật bên phải cận cảnh bị cắt khung, trông không giống 25–30 tuổi lắm (mặt hơi non/hoạt hình)"
   ],
   "evidence": {
    "checked_by": "planning/kenh-kinh-di/asset-bible-320/tools/qa_score.py",
    "method": "render preview + kiểm tra tự động + Claude vision",
    "preview": "cine3d/kinhdi/previews/NV024.jpg",
-   "sha1": "0e4dcf1bc9240d0b",
+   "sha1": "f95be7b88fcb43a2",
    "image": {
     "w": 1920,
     "h": 540,
-    "mean": 0.238,
-    "std": 0.176,
-    "p95": 0.624
+    "mean": 0.248,
+    "std": 0.19,
+    "p95": 0.667
    },
    "render_meta": {
-    "tris": 58098,
-    "meshes": 502,
-    "buildMs": 151,
-    "renderMs": 3029
+    "tris": 47363,
+    "meshes": 600,
+    "buildMs": 112,
+    "renderMs": 1990
    },
    "vision": {
     "model": "claude-sonnet-5-5",
     "rubric": "v1",
-    "score": 4.8,
-    "recognizable": false,
+    "score": 5.8,
+    "recognizable": true,
     "safety_ok": true,
     "period_ok": true,
     "issues": [
-     "Không có áo parka rõ ràng: các nhân vật mặc áo len, áo cardigan hoặc áo khoác ngắn, không có mũ lông hay dáng parka dài",
-     "Quần jeans có nhưng giống nhau, chưa có chi tiết đặc trưng",
-     "Tư thế đứng cứng như tượng, các nhân vật xếp hàng giống nhau",
-     "Vai và tay áo thô, có khối góc cạnh, lộ đường nối ở cận cảnh",
-     "Khuôn mặt hoạt hình, ít chi tiết, trông giống nhân vật game hơn là thanh niên 1978",
-     "Ánh sáng phẳng, nền đen trống, chưa có không khí bí ẩn điện ảnh",
-     "Một số nhân vật trông lớn tuổi hoặc không rõ độ tuổi 25–30"
+     "Áo khoác trông giống áo khoác/blazer dài hơn là parka, thiếu mũ lông và túi đặc trưng của parka",
+     "Hình khối còn thô, các mảng áo ở cận cảnh có cạnh gãy và vài sợi/mảnh nhô ra lạ",
+     "Cả 5 nhân vật đứng thẳng cứng như nhau, tư thế đơ, ít đa dạng",
+     "Quần jeans ít chi tiết chất liệu, khó thấy đường may",
+     "Ánh sáng khá phẳng, nền tối trống, chưa có không khí bí ẩn rõ rệt",
+     "Nhân vật bên phải cận cảnh bị cắt khung, trông không giống 25–30 tuổi lắm (mặt hơi non/hoạt hình)"
     ],
     "strengths": [
-     "Có 5 biến thể rõ về màu áo, tông da và kiểu tóc",
-     "Tỷ lệ cơ thể tương đối hợp lý",
-     "Họa tiết kẻ caro và áo len gợi phong cách thập niên 70",
-     "Không có vấn đề an toàn hay logo",
-     "Cận cảnh cho thấy chất liệu vải có chút chi tiết"
+     "Có đủ 5 biến thể khác nhau về màu áo, tóc và màu da",
+     "Kiểu áo len caro và màu đất hợp phong cách thập niên 70",
+     "Tỷ lệ cơ thể hợp lý, bố cục hàng ngang rõ ràng",
+     "Cận cảnh khuôn mặt có biểu cảm và chi tiết tóc tốt",
+     "Không vi phạm an toàn, không logo"
     ]
    }
   }
@@ -12065,8 +12066,8 @@
    "render_meta": {
     "tris": 15640,
     "meshes": 95,
-    "buildMs": 94,
-    "renderMs": 2179
+    "buildMs": 83,
+    "renderMs": 1722
    },
    "vision": {
     "model": "claude-sonnet-5-5",
@@ -12120,8 +12121,8 @@
    "render_meta": {
     "tris": 16810,
     "meshes": 107,
-    "buildMs": 111,
-    "renderMs": 2548
+    "buildMs": 84,
+    "renderMs": 1769
    },
    "vision": {
     "model": "claude-sonnet-5-5",
@@ -12174,8 +12175,8 @@
    "render_meta": {
     "tris": 17048,
     "meshes": 109,
-    "buildMs": 102,
-    "renderMs": 2146
+    "buildMs": 100,
+    "renderMs": 1955
    },
    "vision": {
     "model": "claude-sonnet-5-5",
@@ -12231,8 +12232,8 @@
    "render_meta": {
     "tris": 16376,
     "meshes": 100,
-    "buildMs": 92,
-    "renderMs": 2009
+    "buildMs": 79,
+    "renderMs": 1709
    },
    "vision": {
     "model": "claude-sonnet-5-5",
@@ -12286,8 +12287,8 @@
    "render_meta": {
     "tris": 19060,
     "meshes": 119,
-    "buildMs": 92,
-    "renderMs": 1962
+    "buildMs": 83,
+    "renderMs": 1738
    },
    "vision": {
     "model": "claude-sonnet-5-5",
@@ -12340,8 +12341,8 @@
    "render_meta": {
     "tris": 18712,
     "meshes": 124,
-    "buildMs": 93,
-    "renderMs": 2139
+    "buildMs": 82,
+    "renderMs": 1870
    },
    "vision": {
     "model": "claude-sonnet-5-5",
@@ -12393,8 +12394,8 @@
    "render_meta": {
     "tris": 16526,
     "meshes": 107,
-    "buildMs": 93,
-    "renderMs": 2009
+    "buildMs": 91,
+    "renderMs": 1662
    },
    "vision": {
     "model": "claude-sonnet-5-5",
@@ -12447,8 +12448,8 @@
    "render_meta": {
     "tris": 14026,
     "meshes": 83,
-    "buildMs": 98,
-    "renderMs": 2425
+    "buildMs": 79,
+    "renderMs": 1718
    },
    "vision": {
     "model": "claude-sonnet-5-5",
@@ -12500,8 +12501,8 @@
    "render_meta": {
     "tris": 28242,
     "meshes": 171,
-    "buildMs": 133,
-    "renderMs": 2171
+    "buildMs": 93,
+    "renderMs": 1936
    },
    "vision": {
     "model": "claude-sonnet-5-5",
@@ -12556,8 +12557,8 @@
    "render_meta": {
     "tris": 20072,
     "meshes": 133,
-    "buildMs": 101,
-    "renderMs": 2278
+    "buildMs": 86,
+    "renderMs": 2058
    },
    "vision": {
     "model": "claude-sonnet-5-5",
@@ -12587,56 +12588,53 @@
   }
  },
  "NV035": {
-  "score": 5.2,
+  "score": 5.6,
   "band": "PASS BASIC",
   "issues": [
-   "Cả hai nhân vật trông giống người trưởng thành hoặc manikin, chưa rõ độ tuổi 15–18",
-   "Nhân vật nữ không rõ nét (không có tóc dài hay nét nữ tính), giới tính khó phân biệt",
-   "Cận cảnh nhân vật nam bị xuyên mesh ở cổ áo và vai, viền cắt lởm chởm lộ rõ",
-   "Khuôn mặt thô, biểu cảm đơ, tỷ lệ đầu thân chưa tự nhiên",
-   "Áo len nam chỉ là khối màu xám xanh trơn, thiếu họa tiết và chất liệu len",
-   "Dáng đứng cứng như tượng, hai người đứng song song, thiếu tương tác",
-   "Bối cảnh trống, không có yếu tố cắm trại (lều, lửa, rừng) và ánh sáng phẳng, thiếu không khí bí ẩn"
+   "Cả hai nhân vật gần như giống hệt nhau (mũ đỏ, mặt, dáng), khó phân biệt nam và nữ",
+   "Tuổi 15–18 chưa rõ, mặt trông như người lớn, hơi cứng",
+   "Tư thế đứng thẳng đơ như manequin, chưa tự nhiên",
+   "Cận cảnh khuôn mặt thô, ít chi tiết, không có tóc",
+   "Nền tối trống, thiếu bối cảnh cắm trại và không khí bí ẩn",
+   "Cổ áo len hơi rối ở cận cảnh, tỷ lệ vai và áo khoác lớn"
   ],
   "evidence": {
    "checked_by": "planning/kenh-kinh-di/asset-bible-320/tools/qa_score.py",
    "method": "render preview + kiểm tra tự động + Claude vision",
    "preview": "cine3d/kinhdi/previews/NV035.jpg",
-   "sha1": "ff9384bf72e6134e",
+   "sha1": "dbda3850523e7084",
    "image": {
     "w": 1920,
     "h": 540,
-    "mean": 0.211,
+    "mean": 0.217,
     "std": 0.177,
-    "p95": 0.655
+    "p95": 0.647
    },
    "render_meta": {
-    "tris": 32762,
-    "meshes": 189,
-    "buildMs": 103,
-    "renderMs": 2086
+    "tris": 33188,
+    "meshes": 193,
+    "buildMs": 91,
+    "renderMs": 1888
    },
    "vision": {
     "model": "claude-sonnet-5-5",
     "rubric": "v1",
-    "score": 5.2,
+    "score": 5.6,
     "recognizable": true,
     "safety_ok": true,
     "period_ok": true,
     "issues": [
-     "Cả hai nhân vật trông giống người trưởng thành hoặc manikin, chưa rõ độ tuổi 15–18",
-     "Nhân vật nữ không rõ nét (không có tóc dài hay nét nữ tính), giới tính khó phân biệt",
-     "Cận cảnh nhân vật nam bị xuyên mesh ở cổ áo và vai, viền cắt lởm chởm lộ rõ",
-     "Khuôn mặt thô, biểu cảm đơ, tỷ lệ đầu thân chưa tự nhiên",
-     "Áo len nam chỉ là khối màu xám xanh trơn, thiếu họa tiết và chất liệu len",
-     "Dáng đứng cứng như tượng, hai người đứng song song, thiếu tương tác",
-     "Bối cảnh trống, không có yếu tố cắm trại (lều, lửa, rừng) và ánh sáng phẳng, thiếu không khí bí ẩn"
+     "Cả hai nhân vật gần như giống hệt nhau (mũ đỏ, mặt, dáng), khó phân biệt nam và nữ",
+     "Tuổi 15–18 chưa rõ, mặt trông như người lớn, hơi cứng",
+     "Tư thế đứng thẳng đơ như manequin, chưa tự nhiên",
+     "Cận cảnh khuôn mặt thô, ít chi tiết, không có tóc",
+     "Nền tối trống, thiếu bối cảnh cắm trại và không khí bí ẩn",
+     "Cổ áo len hơi rối ở cận cảnh, tỷ lệ vai và áo khoác lớn"
     ],
     "strengths": [
-     "Có đủ một nam và một nữ mặc áo len đúng mô tả",
-     "Áo len họa tiết Bắc Âu (Nordic) của nhân vật nữ cùng mũ len đỏ hợp phong cách Phần Lan",
-     "Trang phục kín đáo, quần và ủng tối màu hợp thời kỳ 1960",
-     "Nền tối điện ảnh, bố cục hai khung (toàn cảnh và cận cảnh) hữu ích",
+     "Áo len họa tiết Bắc Âu (hình thoi, sọc) đúng chất Phần Lan thập niên 1960",
+     "Bảng màu đỏ, xanh lá, xanh dương hài hòa, mũ len đỏ nổi bật",
+     "Ánh sáng tối điện ảnh, có cảnh toàn và cận cảnh",
      "Không có yếu tố vi phạm an toàn"
     ]
    }
@@ -12668,8 +12666,8 @@
    "render_meta": {
     "tris": 16034,
     "meshes": 110,
-    "buildMs": 91,
-    "renderMs": 1870
+    "buildMs": 80,
+    "renderMs": 1737
    },
    "vision": {
     "model": "claude-sonnet-5-5",
@@ -12700,18 +12698,18 @@
   "score": 5.6,
   "band": "PASS BASIC",
   "issues": [
-   "Túi nilon nhỏ như quả cầu trắng, khó nhận ra là túi xách",
-   "Mũ lưỡi trai thô: chỉ là mũ tròn đen, lưỡi mũ mỏng nhô ra sau gáy ở cận cảnh",
-   "Cận cảnh bên hông là mặt nghiêng, không phải bóng lưng như yêu cầu",
-   "Khuôn mặt và tai dạng hình khối đơn giản, kiểu hoạt hình, thiếu nét tuổi 60",
-   "Cảnh toàn dáng người hơi nhỏ, chi tiết quần áo ít, nền tối phẳng",
-   "Tỷ lệ cổ và vai ở cận cảnh hơi lạ, cổ áo thô"
+   "Mũ trông giống mũ bowler/mũ tròn có núm chứ không phải mũ lưỡi trai; lưỡi mũ là thanh mỏng lạ, như kính",
+   "Túi nilon chỉ là khối trắng tròn, nhỏ, khó nhận ra là túi nilon",
+   "Khung phải là cận cảnh nghiêng mặt/profile, lệch yêu cầu chỉ thấy bóng lưng",
+   "Mặt và tai hoạt hình thô, không thể hiện rõ tuổi 60 (chỉ có tóc bạc)",
+   "Ánh sáng phẳng, thiếu rim light; nền và mặt đất trống, ít không khí",
+   "Hình khối cơ thể đơn giản, quần áo không có chi tiết chất liệu"
   ],
   "evidence": {
    "checked_by": "planning/kenh-kinh-di/asset-bible-320/tools/qa_score.py",
    "method": "render preview + kiểm tra tự động + Claude vision",
    "preview": "cine3d/kinhdi/previews/NV037.jpg",
-   "sha1": "ee2f9c6d9919a470",
+   "sha1": "676baabacaf688b6",
    "image": {
     "w": 1920,
     "h": 540,
@@ -12720,10 +12718,10 @@
     "p95": 0.294
    },
    "render_meta": {
-    "tris": 16714,
-    "meshes": 102,
-    "buildMs": 94,
-    "renderMs": 2123
+    "tris": 16810,
+    "meshes": 103,
+    "buildMs": 87,
+    "renderMs": 2008
    },
    "vision": {
     "model": "claude-sonnet-5-5",
@@ -12733,18 +12731,18 @@
     "safety_ok": true,
     "period_ok": true,
     "issues": [
-     "Túi nilon nhỏ như quả cầu trắng, khó nhận ra là túi xách",
-     "Mũ lưỡi trai thô: chỉ là mũ tròn đen, lưỡi mũ mỏng nhô ra sau gáy ở cận cảnh",
-     "Cận cảnh bên hông là mặt nghiêng, không phải bóng lưng như yêu cầu",
-     "Khuôn mặt và tai dạng hình khối đơn giản, kiểu hoạt hình, thiếu nét tuổi 60",
-     "Cảnh toàn dáng người hơi nhỏ, chi tiết quần áo ít, nền tối phẳng",
-     "Tỷ lệ cổ và vai ở cận cảnh hơi lạ, cổ áo thô"
+     "Mũ trông giống mũ bowler/mũ tròn có núm chứ không phải mũ lưỡi trai; lưỡi mũ là thanh mỏng lạ, như kính",
+     "Túi nilon chỉ là khối trắng tròn, nhỏ, khó nhận ra là túi nilon",
+     "Khung phải là cận cảnh nghiêng mặt/profile, lệch yêu cầu chỉ thấy bóng lưng",
+     "Mặt và tai hoạt hình thô, không thể hiện rõ tuổi 60 (chỉ có tóc bạc)",
+     "Ánh sáng phẳng, thiếu rim light; nền và mặt đất trống, ít không khí",
+     "Hình khối cơ thể đơn giản, quần áo không có chi tiết chất liệu"
     ],
     "strengths": [
-     "Cảnh toàn thấy rõ bóng lưng người đàn ông mặc đồ đen, tư thế đứng tự nhiên",
-     "Bầu không khí tối, bí ẩn, phù hợp phong cách điện ảnh",
-     "Tóc bạc hai bên thái dương gợi người lớn tuổi",
-     "Không có yếu tố vi phạm an toàn, trang phục hợp thời kỳ"
+     "Cảnh bên trái thấy rõ bóng lưng người đàn ông mặc đồ tối đứng một mình",
+     "Tỷ lệ cơ thể tổng thể hợp lý, dáng đứng tự nhiên",
+     "Tông màu tối, lạnh phù hợp phong cách bí ẩn",
+     "Tóc mai bạc gợi tuổi lớn, trang phục kín đáo hợp thời kỳ"
     ]
    }
   }
@@ -12753,17 +12751,18 @@
   "score": 5.6,
   "band": "PASS BASIC",
   "issues": [
-   "Cận cảnh bên phải lộ khuôn mặt với mắt và miệng, trái với yêu cầu không lộ mặt",
-   "Hình khối thô, các góc cạnh low-poly lộ rõ ở bờ vai và cổ áo",
-   "Ảnh quá tối và thiếu tương phản, khó đọc trang phục nên khó xác định rõ năm 1975 hay 2014",
-   "Bốn nhân vật đứng thẳng cứng như hình nộm, tư thế đơn điệu, không có tương tác gia đình",
-   "Hai nhân vật người lớn gần như giống hệt nhau, khó phân biệt cha và mẹ ở cảnh xa"
+   "Ảnh cận cảnh bên phải lộ khuôn mặt với mắt và miệng, trái yêu cầu không lộ mặt",
+   "Hình khối thô, low-poly, vai và tay cứng",
+   "Trang phục khó nhận ra là năm 1975 hay 2014 vì quá tối và ít chi tiết",
+   "Cảnh quá tối ở cận cảnh, mất chi tiết và độ tương phản",
+   "Tư thế đứng thẳng cứng, các nhân vật giống hệt nhau",
+   "Cha và mẹ khó phân biệt, chỉ có váy giúp nhận ra mẹ và con gái"
   ],
   "evidence": {
    "checked_by": "planning/kenh-kinh-di/asset-bible-320/tools/qa_score.py",
    "method": "render preview + kiểm tra tự động + Claude vision",
    "preview": "cine3d/kinhdi/previews/NV038.jpg",
-   "sha1": "dad6e1221a930eb8",
+   "sha1": "ba2ba1f9e52f2eda",
    "image": {
     "w": 1920,
     "h": 540,
@@ -12772,10 +12771,10 @@
     "p95": 0.463
    },
    "render_meta": {
-    "tris": 39996,
+    "tris": 32460,
     "meshes": 312,
-    "buildMs": 100,
-    "renderMs": 1593
+    "buildMs": 103,
+    "renderMs": 1638
    },
    "vision": {
     "model": "claude-sonnet-5-5",
@@ -12785,17 +12784,19 @@
     "safety_ok": true,
     "period_ok": true,
     "issues": [
-     "Cận cảnh bên phải lộ khuôn mặt với mắt và miệng, trái với yêu cầu không lộ mặt",
-     "Hình khối thô, các góc cạnh low-poly lộ rõ ở bờ vai và cổ áo",
-     "Ảnh quá tối và thiếu tương phản, khó đọc trang phục nên khó xác định rõ năm 1975 hay 2014",
-     "Bốn nhân vật đứng thẳng cứng như hình nộm, tư thế đơn điệu, không có tương tác gia đình",
-     "Hai nhân vật người lớn gần như giống hệt nhau, khó phân biệt cha và mẹ ở cảnh xa"
+     "Ảnh cận cảnh bên phải lộ khuôn mặt với mắt và miệng, trái yêu cầu không lộ mặt",
+     "Hình khối thô, low-poly, vai và tay cứng",
+     "Trang phục khó nhận ra là năm 1975 hay 2014 vì quá tối và ít chi tiết",
+     "Cảnh quá tối ở cận cảnh, mất chi tiết và độ tương phản",
+     "Tư thế đứng thẳng cứng, các nhân vật giống hệt nhau",
+     "Cha và mẹ khó phân biệt, chỉ có váy giúp nhận ra mẹ và con gái"
     ],
     "strengths": [
-     "Cảnh xa thể hiện rõ gia đình 4 người gồm cha mẹ và hai con với tỷ lệ chiều cao hợp lý",
-     "Bóng mờ trong sương tạo không khí bí ẩn điện ảnh",
-     "Bố cục hai khung tương phản giữa cảnh toàn và cận cảnh, có letterbox",
-     "Váy của người mẹ và bé gái gợi trang phục cổ điển, không có logo hay yếu tố nhạy cảm"
+     "Bố cục bốn người xếp hàng cha mẹ hai con dễ nhận ra theo chiều cao",
+     "Cảnh toàn có dạng bóng mờ trong sương, không khí bí ẩn phù hợp",
+     "Tông màu xám xanh điện ảnh nhất quán",
+     "Không có yếu tố vi phạm an toàn",
+     "Tỷ lệ chiều cao gia đình hợp lý"
     ]
    }
   }
@@ -12827,8 +12828,8 @@
    "render_meta": {
     "tris": 17556,
     "meshes": 112,
-    "buildMs": 93,
-    "renderMs": 1929
+    "buildMs": 89,
+    "renderMs": 1892
    },
    "vision": {
     "model": "claude-sonnet-5-5",
@@ -12882,8 +12883,8 @@
    "render_meta": {
     "tris": 16334,
     "meshes": 116,
-    "buildMs": 95,
-    "renderMs": 2278
+    "buildMs": 92,
+    "renderMs": 1919
    },
    "vision": {
     "model": "claude-sonnet-5-5",
@@ -14308,55 +14309,52 @@
   }
  },
  "TP012": {
-  "score": 5.2,
-  "band": "PASS BASIC",
+  "score": 4.5,
+  "band": "FAIL",
   "issues": [
-   "Áo mưa trắng đục, giống áo blouse phòng thí nghiệm hơn là nhựa trong mờ; thiếu độ bóng và độ xuyên thấu",
-   "Suit xám bên trong gần như không nhìn thấy; chỉ thấy cà vạt và quần xám nhạt",
-   "Hình khối thô, vai và tay áo vuông cứng, có vết cắt hình chữ nhật ở phần thân dưới trông như lỗi mesh",
-   "Người mẫu nhỏ trong khung, ít chi tiết như cổ áo, nút, đường may",
-   "Ánh sáng phẳng, thiếu ánh sáng điện ảnh và bóng đổ rõ; nền hơi trống",
-   "Chưa có chi tiết đặc trưng thập niên 1960 như ve áo bản hẹp"
+   "Áo mưa màu be đục, không trong mờ như mô tả; không thấy chất liệu nhựa bóng hay phản chiếu",
+   "Không thấy rõ suit xám mỏng bên trong; áo khoác che gần hết nên phần suit không đọc được",
+   "Người mẫu quá đơn giản, tỷ lệ cứng, tay chân như ống, mặt trống",
+   "Ánh sáng phẳng, thiếu điểm nhấn điện ảnh và độ sâu; nhân vật nhỏ trong khung",
+   "Thiếu chi tiết đặc trưng Brazil 1966 ngoài mũ phớt và cà vạt"
   ],
   "evidence": {
    "checked_by": "planning/kenh-kinh-di/asset-bible-320/tools/qa_score.py",
    "method": "render preview + kiểm tra tự động + Claude vision",
    "preview": "cine3d/kinhdi/previews/TP012.jpg",
-   "sha1": "e37726ea403c49b9",
+   "sha1": "073c0624b1ee221e",
    "image": {
     "w": 1920,
     "h": 540,
-    "mean": 0.197,
-    "std": 0.132,
-    "p95": 0.529
+    "mean": 0.192,
+    "std": 0.115,
+    "p95": 0.494
    },
    "render_meta": {
-    "tris": 18560,
-    "meshes": 115,
-    "buildMs": 113,
-    "renderMs": 2220
+    "tris": 19448,
+    "meshes": 126,
+    "buildMs": 91,
+    "renderMs": 1868
    },
    "vision": {
     "model": "claude-sonnet-5-5",
     "rubric": "v1",
-    "score": 5.2,
-    "recognizable": true,
+    "score": 4.6,
+    "recognizable": false,
     "safety_ok": true,
     "period_ok": true,
     "issues": [
-     "Áo mưa trắng đục, giống áo blouse phòng thí nghiệm hơn là nhựa trong mờ; thiếu độ bóng và độ xuyên thấu",
-     "Suit xám bên trong gần như không nhìn thấy; chỉ thấy cà vạt và quần xám nhạt",
-     "Hình khối thô, vai và tay áo vuông cứng, có vết cắt hình chữ nhật ở phần thân dưới trông như lỗi mesh",
-     "Người mẫu nhỏ trong khung, ít chi tiết như cổ áo, nút, đường may",
-     "Ánh sáng phẳng, thiếu ánh sáng điện ảnh và bóng đổ rõ; nền hơi trống",
-     "Chưa có chi tiết đặc trưng thập niên 1960 như ve áo bản hẹp"
+     "Áo mưa màu be đục, không trong mờ như mô tả; không thấy chất liệu nhựa bóng hay phản chiếu",
+     "Không thấy rõ suit xám mỏng bên trong; áo khoác che gần hết nên phần suit không đọc được",
+     "Người mẫu quá đơn giản, tỷ lệ cứng, tay chân như ống, mặt trống",
+     "Ánh sáng phẳng, thiếu điểm nhấn điện ảnh và độ sâu; nhân vật nhỏ trong khung",
+     "Thiếu chi tiết đặc trưng Brazil 1966 ngoài mũ phớt và cà vạt"
     ],
     "strengths": [
-     "Có hai góc nhìn trước và sau giúp kiểm tra trang phục",
-     "Tỷ lệ cơ thể tương đối hợp lý, tư thế đứng tự nhiên",
-     "Nền tối bí ẩn phù hợp phong cách kênh",
-     "Có cà vạt và giày da tối màu hợp phong cách trang phục công sở",
-     "Không có yếu tố vi phạm an toàn"
+     "Bố cục hai góc nhìn trước và sau rõ ràng",
+     "Mũ phớt và dáng áo dài gợi phong cách thập niên 60",
+     "Nền tối tạo không khí bí ẩn, không vi phạm an toàn",
+     "Không có lỗi xuyên mesh hay vật trôi nổi"
     ]
    }
   }
@@ -14628,22 +14626,22 @@
   }
  },
  "TP018": {
-  "score": 4.5,
-  "band": "FAIL",
+  "score": 5.3,
+  "band": "PASS BASIC",
   "issues": [
-   "Không thấy khẩu trang vải rõ ràng trên mặt người mẫu",
-   "Mũ lưỡi trai không rõ, chỉ giống mũ tròn/tóc đen nhỏ, không có lưỡi trai",
-   "Áo trông giống áo cổ đứng/áo len màu xanh xám, chưa rõ là áo khoác gió (thiếu khóa kéo, mũ, đường may)",
-   "Quần không rộng, ống khá hẹp nên sai mô tả quần ống rộng",
-   "Người mẫu quá nhỏ trong khung, chi tiết khó đọc",
-   "Hình khối thô, thiếu chất liệu và nếp vải",
-   "Ánh sáng phẳng, tối, ít không khí điện ảnh bí ẩn"
+   "Mũ lưỡi trai nhỏ, trông giống mũ beanie hơn, không rõ phần lưỡi",
+   "Khẩu trang vải khó nhận ra ở góc nhìn chính diện, mặt gần như không có chi tiết",
+   "Quần không thực sự ống rộng, trông khá bó và thẳng",
+   "Áo khoác gió thiếu chi tiết như khóa kéo, cổ áo, túi; chất liệu phẳng, trông như khối nhựa",
+   "Tay và bàn tay thô, bàn tay tối màu lạ",
+   "Ánh sáng phẳng, thiếu độ tương phản và không khí điện ảnh bí ẩn",
+   "Hình ảnh nhỏ và người mẫu chiếm ít khung hình, độ phân giải thấp"
   ],
   "evidence": {
    "checked_by": "planning/kenh-kinh-di/asset-bible-320/tools/qa_score.py",
    "method": "render preview + kiểm tra tự động + Claude vision",
    "preview": "cine3d/kinhdi/previews/TP018.jpg",
-   "sha1": "c101181aae821417",
+   "sha1": "1c542a3a8a6f99ad",
    "image": {
     "w": 1920,
     "h": 540,
@@ -14652,32 +14650,32 @@
     "p95": 0.318
    },
    "render_meta": {
-    "tris": 15794,
-    "meshes": 95,
-    "buildMs": 93,
-    "renderMs": 2051
+    "tris": 16514,
+    "meshes": 98,
+    "buildMs": 89,
+    "renderMs": 1855
    },
    "vision": {
     "model": "claude-sonnet-5-5",
     "rubric": "v1",
-    "score": 4.6,
-    "recognizable": false,
+    "score": 5.3,
+    "recognizable": true,
     "safety_ok": true,
     "period_ok": true,
     "issues": [
-     "Không thấy khẩu trang vải rõ ràng trên mặt người mẫu",
-     "Mũ lưỡi trai không rõ, chỉ giống mũ tròn/tóc đen nhỏ, không có lưỡi trai",
-     "Áo trông giống áo cổ đứng/áo len màu xanh xám, chưa rõ là áo khoác gió (thiếu khóa kéo, mũ, đường may)",
-     "Quần không rộng, ống khá hẹp nên sai mô tả quần ống rộng",
-     "Người mẫu quá nhỏ trong khung, chi tiết khó đọc",
-     "Hình khối thô, thiếu chất liệu và nếp vải",
-     "Ánh sáng phẳng, tối, ít không khí điện ảnh bí ẩn"
+     "Mũ lưỡi trai nhỏ, trông giống mũ beanie hơn, không rõ phần lưỡi",
+     "Khẩu trang vải khó nhận ra ở góc nhìn chính diện, mặt gần như không có chi tiết",
+     "Quần không thực sự ống rộng, trông khá bó và thẳng",
+     "Áo khoác gió thiếu chi tiết như khóa kéo, cổ áo, túi; chất liệu phẳng, trông như khối nhựa",
+     "Tay và bàn tay thô, bàn tay tối màu lạ",
+     "Ánh sáng phẳng, thiếu độ tương phản và không khí điện ảnh bí ẩn",
+     "Hình ảnh nhỏ và người mẫu chiếm ít khung hình, độ phân giải thấp"
     ],
     "strengths": [
      "Bố cục hai góc nhìn trước và sau hữu ích để kiểm tra",
-     "Tỷ lệ cơ thể tương đối tự nhiên",
-     "Màu xanh xám trầm phù hợp phong cách thường ngày thập niên 80",
-     "Không có lỗi kỹ thuật nặng hay vi phạm an toàn"
+     "Tỷ lệ cơ thể hợp lý, tư thế đứng tự nhiên",
+     "Bảng màu xanh xám và nâu trầm hợp phong cách đời thường Nhật thập niên 80",
+     "Nền tối sạch, không lỗi xuyên mesh hay vật trôi nổi"
     ]
    }
   }
@@ -14792,54 +14790,54 @@
   }
  },
  "TP021": {
-  "score": 5.4,
+  "score": 5.6,
   "band": "PASS BASIC",
   "issues": [
-   "Viền lông ở mũ parka gần như không thấy rõ, chỉ có mũ trơn",
-   "Quần jeans không có ống loe rõ rệt, gần như ống thẳng",
-   "Giày thể thao là khối trắng thô, thiếu chi tiết",
-   "Người mẫu cứng, vai vuông và tay thô, tư thế như đứng nghiêm",
-   "Chất liệu vải phẳng, thiếu nếp gấp, khóa kéo, túi và đường may",
-   "Nhân vật nhỏ trong khung, ánh sáng phẳng, thiếu không khí điện ảnh bí ẩn"
+   "Viền lông trên mũ parka không rõ, mũ trông như mũ vải trơn",
+   "Quần jeans gần như ống đứng, không thấy rõ độ loe ở gấu quần",
+   "Giày thể thao chỉ là khối trắng thô, thiếu chi tiết",
+   "Hình khối cơ thể và tay thô, đầu trọc kiểu manequin, tay hơi cứng",
+   "Ánh sáng phẳng, thiếu ánh sáng điện ảnh và độ tương phản, nhân vật nhỏ trong khung",
+   "Chất liệu vải thiếu chi tiết như đường may, túi, khóa kéo"
   ],
   "evidence": {
    "checked_by": "planning/kenh-kinh-di/asset-bible-320/tools/qa_score.py",
    "method": "render preview + kiểm tra tự động + Claude vision",
    "preview": "cine3d/kinhdi/previews/TP021.jpg",
-   "sha1": "54aef08e4c0d9cca",
+   "sha1": "9704a7b801da49f1",
    "image": {
     "w": 1920,
     "h": 540,
-    "mean": 0.183,
-    "std": 0.092,
-    "p95": 0.329
+    "mean": 0.184,
+    "std": 0.094,
+    "p95": 0.333
    },
    "render_meta": {
-    "tris": 15880,
-    "meshes": 96,
+    "tris": 16688,
+    "meshes": 107,
     "buildMs": 92,
-    "renderMs": 2133
+    "renderMs": 2045
    },
    "vision": {
     "model": "claude-sonnet-5-5",
     "rubric": "v1",
-    "score": 5.4,
+    "score": 5.6,
     "recognizable": true,
     "safety_ok": true,
     "period_ok": true,
     "issues": [
-     "Viền lông ở mũ parka gần như không thấy rõ, chỉ có mũ trơn",
-     "Quần jeans không có ống loe rõ rệt, gần như ống thẳng",
-     "Giày thể thao là khối trắng thô, thiếu chi tiết",
-     "Người mẫu cứng, vai vuông và tay thô, tư thế như đứng nghiêm",
-     "Chất liệu vải phẳng, thiếu nếp gấp, khóa kéo, túi và đường may",
-     "Nhân vật nhỏ trong khung, ánh sáng phẳng, thiếu không khí điện ảnh bí ẩn"
+     "Viền lông trên mũ parka không rõ, mũ trông như mũ vải trơn",
+     "Quần jeans gần như ống đứng, không thấy rõ độ loe ở gấu quần",
+     "Giày thể thao chỉ là khối trắng thô, thiếu chi tiết",
+     "Hình khối cơ thể và tay thô, đầu trọc kiểu manequin, tay hơi cứng",
+     "Ánh sáng phẳng, thiếu ánh sáng điện ảnh và độ tương phản, nhân vật nhỏ trong khung",
+     "Chất liệu vải thiếu chi tiết như đường may, túi, khóa kéo"
     ],
     "strengths": [
-     "Hai góc nhìn trước và sau thể hiện rõ trang phục",
-     "Parka xanh olive dài qua hông, có mũ, đúng tinh thần thập niên 70",
-     "Quần jeans xanh và giày trắng dễ nhận biết",
-     "Nền tối sạch, không có lỗi kỹ thuật nặng, an toàn nội dung"
+     "Parka xanh olive dài và áo sơ mi caro 70s đúng tinh thần thời kỳ",
+     "Hai góc nhìn trước và sau thể hiện rõ mũ trùm và dáng áo",
+     "Tỷ lệ cơ thể hợp lý, tư thế đứng tự nhiên",
+     "Nền tối tạo không khí bí ẩn, không có vấn đề an toàn hay logo"
     ]
    }
   }
@@ -15167,54 +15165,55 @@
   }
  },
  "TP028": {
-  "score": 4.5,
-  "band": "FAIL",
+  "score": 5.8,
+  "band": "PASS BASIC",
   "issues": [
-   "Áo len không có họa tiết Bắc Âu rõ ràng, chỉ là màu xanh nhạt trơn",
-   "Không thấy áo gió bên ngoài, thiếu lớp trang phục theo mô tả",
-   "Quần dạ chỉ là hai khối nâu xám phẳng, không thấy chất liệu len dạ",
-   "Người mẫu cứng, tay thẳng và dáng đứng như hình nộm",
-   "Ánh sáng phẳng, thiếu chiều sâu điện ảnh, trang phục nhìn mờ nhạt",
-   "Thiếu phụ kiện cắm trại đặc trưng như mũ len, khăn, ba lô"
+   "Người mẫu rất nhỏ trong khung hình, chi tiết khó đọc",
+   "Họa tiết áo len Bắc Âu nhỏ, chỉ thấy rõ ở phần ngực",
+   "Quần dạ phẳng, thiếu kết cấu vải và nếp gấp",
+   "Ánh sáng phẳng, thiếu chiều sâu điện ảnh và ánh sáng viền",
+   "Khối áo gió thô, tay áo hơi cứng",
+   "Bố cục hai góc nhìn lãng phí không gian, nền trống"
   ],
   "evidence": {
    "checked_by": "planning/kenh-kinh-di/asset-bible-320/tools/qa_score.py",
    "method": "render preview + kiểm tra tự động + Claude vision",
    "preview": "cine3d/kinhdi/previews/TP028.jpg",
-   "sha1": "5ff51359f851520b",
+   "sha1": "add8b8a79448fbda",
    "image": {
     "w": 1920,
     "h": 540,
-    "mean": 0.185,
-    "std": 0.1,
-    "p95": 0.314
+    "mean": 0.183,
+    "std": 0.092,
+    "p95": 0.322
    },
    "render_meta": {
-    "tris": 15708,
-    "meshes": 92,
-    "buildMs": 89,
-    "renderMs": 2185
+    "tris": 16134,
+    "meshes": 96,
+    "buildMs": 91,
+    "renderMs": 2037
    },
    "vision": {
     "model": "claude-sonnet-5-5",
     "rubric": "v1",
-    "score": 4.6,
-    "recognizable": false,
+    "score": 5.8,
+    "recognizable": true,
     "safety_ok": true,
     "period_ok": true,
     "issues": [
-     "Áo len không có họa tiết Bắc Âu rõ ràng, chỉ là màu xanh nhạt trơn",
-     "Không thấy áo gió bên ngoài, thiếu lớp trang phục theo mô tả",
-     "Quần dạ chỉ là hai khối nâu xám phẳng, không thấy chất liệu len dạ",
-     "Người mẫu cứng, tay thẳng và dáng đứng như hình nộm",
-     "Ánh sáng phẳng, thiếu chiều sâu điện ảnh, trang phục nhìn mờ nhạt",
-     "Thiếu phụ kiện cắm trại đặc trưng như mũ len, khăn, ba lô"
+     "Người mẫu rất nhỏ trong khung hình, chi tiết khó đọc",
+     "Họa tiết áo len Bắc Âu nhỏ, chỉ thấy rõ ở phần ngực",
+     "Quần dạ phẳng, thiếu kết cấu vải và nếp gấp",
+     "Ánh sáng phẳng, thiếu chiều sâu điện ảnh và ánh sáng viền",
+     "Khối áo gió thô, tay áo hơi cứng",
+     "Bố cục hai góc nhìn lãng phí không gian, nền trống"
     ],
     "strengths": [
-     "Hiển thị cả mặt trước và mặt sau để dễ kiểm tra",
-     "Tỷ lệ cơ thể hợp lý",
-     "Nền tối phù hợp phong cách bí ẩn",
-     "Không có vấn đề an toàn hay logo"
+     "Nhận ra đủ ba món: áo len họa tiết, quần dạ, áo gió",
+     "Phối màu xanh lục, đỏ và nâu phù hợp đồ cắm trại thập niên 1960",
+     "Có góc nhìn trước và sau để xem trang phục",
+     "Không có yếu tố vi phạm an toàn",
+     "Nền tối mang không khí bí ẩn"
     ]
    }
   }

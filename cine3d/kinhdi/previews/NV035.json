@@ -1,7 +1,7 @@
 {
  "id": "NV035",
  "name": "Thiếu niên cắm trại Phần Lan 1960",
- "buildMs": 134,
+ "buildMs": 91,
  "tris": 33188,
  "meshes": 193,
  "size": [
@@ -14,6 +14,6 @@
   1
  ],
  "ok": true,
- "renderMs": 2229,
+ "renderMs": 1888,
  "errors": []
 }

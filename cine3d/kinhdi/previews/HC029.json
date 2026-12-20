@@ -1,0 +1,21 @@
+{
+ "id": "HC029",
+ "name": "Ghi chép sau dây phong tỏa",
+ "buildMs": 98,
+ "tris": 16106,
+ "meshes": 115,
+ "size": [
+  16,
+  1.82,
+  16
+ ],
+ "times": [
+  0,
+  1.25,
+  2.5,
+  3.75
+ ],
+ "ok": true,
+ "renderMs": 2305,
+ "errors": []
+}

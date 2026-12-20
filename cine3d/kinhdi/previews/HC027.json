@@ -1,0 +1,21 @@
+{
+ "id": "HC027",
+ "name": "Pipet ADN",
+ "buildMs": 93,
+ "tris": 17924,
+ "meshes": 127,
+ "size": [
+  16,
+  6.01,
+  16
+ ],
+ "times": [
+  0,
+  1.25,
+  2.5,
+  3.75
+ ],
+ "ok": true,
+ "renderMs": 3263,
+ "errors": []
+}

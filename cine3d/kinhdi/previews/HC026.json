@@ -1,0 +1,21 @@
+{
+ "id": "HC026",
+ "name": "Đứng nghe phán quyết",
+ "buildMs": 109,
+ "tris": 16240,
+ "meshes": 103,
+ "size": [
+  16,
+  6.01,
+  16
+ ],
+ "times": [
+  0,
+  1.5,
+  3,
+  4.5
+ ],
+ "ok": true,
+ "renderMs": 2537,
+ "errors": []
+}

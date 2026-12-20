@@ -1,7 +1,7 @@
 {
  "id": "NV004",
  "name": "Nhân viên tìm kiếm Liên Xô",
- "buildMs": 90,
+ "buildMs": 93,
  "tris": 17938,
  "meshes": 118,
  "size": [
@@ -14,6 +14,6 @@
   1
  ],
  "ok": true,
- "renderMs": 2158,
+ "renderMs": 2039,
  "errors": []
 }

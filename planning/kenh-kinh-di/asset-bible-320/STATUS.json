@@ -4,14 +4,14 @@
    "ten": "Nhân vật 3D",
    "ke_hoach": 40,
    "da_dung": 40,
-   "dat_qa": 38,
-   "diem_tb": 5.52,
+   "dat_qa": 39,
+   "diem_tb": 5.57,
    "moi": 40,
    "tai_su_dung": 0,
    "dieu_chinh": 0,
    "bands": {
-    "PASS BASIC": 37,
-    "FAIL": 2,
+    "PASS BASIC": 38,
+    "FAIL": 1,
     "PASS STANDARD": 1
    }
   },
@@ -34,14 +34,14 @@
    "ten": "Trang phục",
    "ke_hoach": 30,
    "da_dung": 30,
-   "dat_qa": 28,
-   "diem_tb": 5.45,
+   "dat_qa": 29,
+   "diem_tb": 5.51,
    "moi": 30,
    "tai_su_dung": 0,
    "dieu_chinh": 0,
    "bands": {
-    "PASS BASIC": 27,
-    "FAIL": 2,
+    "PASS BASIC": 28,
+    "FAIL": 1,
     "PASS STANDARD": 1
    }
   },
@@ -148,7 +148,7 @@
  "total": {
   "ke_hoach": 320,
   "da_dung": 290,
-  "dat_qa": 286,
+  "dat_qa": 288,
   "moi": 263,
   "tai_su_dung": 0,
   "dieu_chinh": 27

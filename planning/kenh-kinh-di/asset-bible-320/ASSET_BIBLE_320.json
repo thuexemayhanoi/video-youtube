@@ -1,6 +1,6 @@
 {
  "title": "Asset Bible 320 · Kênh kinh dị (30 vụ án bí ẩn)",
- "updated": "2026-12-20 16:26 UTC",
+ "updated": "2026-12-20 16:30 UTC",
  "categories": {
   "NV": {
    "ten": "Nhân vật 3D",
@@ -150,16 +150,18 @@
     "KA01"
    ],
    "dung_chung": false,
-   "trang_thai": "Đạt QA",
-   "diem_qa": 5.3,
-   "xep_loai": "PASS BASIC",
+   "trang_thai": "Cần sửa (FAIL)",
+   "diem_qa": 4.5,
+   "xep_loai": "FAIL",
    "loi_can_sua": [
-    "Không thấy tóc tết do mũ che hết và không có góc nhìn từ sau",
-    "Khuôn mặt thiếu nữ tính, trông trung tính và giống ma-nơ-canh",
-    "Áo khoác khối thô, ít chi tiết như khóa kéo, cổ áo, nếp vải",
-    "Vai và tay áo có hình khối lạ, có dấu hiệu mesh chồng lên nhau ở cổ và vai",
-    "Nhân vật nhỏ trong khung toàn thân, nền trống, ánh sáng phẳng và thiếu kịch tính",
-    "Tư thế đứng cứng, tay buông thẳng, giày và tay quá đơn giản",
+    "Không thấy tóc tết; mũ len che kín đầu nên không thể hiện được đặc điểm tóc",
+    "Khuôn mặt trông trung tính/nam tính, khó nhận ra là nữ sinh viên 20 tuổi",
+    "Cận cảnh bị xuyên mesh: cổ áo và vai có các mảnh hình học nhô ra, hở cổ",
+    "Vai áo khoác góc cạnh, cổ không khớp với thân, áo trông như giáp",
+    "Áo khoác trượt tuyết thiếu chi tiết: không có khóa kéo, mũ trùm, túi hay dây đai rõ ràng",
+    "Tỷ lệ cơ thể cứng và đơn giản, tư thế đứng thẳng đơ, tay thõng",
+    "Nền xám trống, thiếu bối cảnh núi tuyết và ánh sáng điện ảnh có chiều sâu",
+    "Cảnh toàn thân quá nhỏ trong khung hình, chi tiết khó đọc",
     "vạt áo khoác ngắn hơi phồng ở hông"
    ],
    "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
@@ -512,16 +514,17 @@
     "KA07"
    ],
    "dung_chung": false,
-   "trang_thai": "Cần sửa (FAIL)",
-   "diem_qa": 4.5,
-   "xep_loai": "FAIL",
+   "trang_thai": "Đạt QA",
+   "diem_qa": 5.6,
+   "xep_loai": "PASS BASIC",
    "loi_can_sua": [
-    "Trang phục là áo choàng trắng giống áo blouse phòng thí nghiệm, không thấy suit và áo mưa như mô tả",
-    "Không rõ là kỹ thuật viên điện tử Brazil 1966, thiếu chi tiết nhận diện (cà vạt, cổ áo, mũ mưa, dụng cụ điện tử)",
-    "Áo trắng sáng làm mất chất bóng dáng, không tạo được silhouette bí ẩn",
-    "Cận cảnh đầu bên phải có khối thô, vai phồng, có vật phẳng lạ ở ngực trông như xuyên mesh",
-    "Tóc dạng khối cứng, tai và mặt đơn giản, tỷ lệ đầu và vai chưa tự nhiên",
-    "Nền trống, thiếu bối cảnh và chiều sâu, sàn phẳng",
+    "Hình khối rất thô, low-poly; mặt và tay đơn giản, thiếu chi tiết",
+    "Mũ có dạng đĩa kỳ lạ, núm nhô lên trên chóp mũ trông không tự nhiên",
+    "Áo khoác trông giống áo măng tô hơn áo mưa, thiếu chất liệu bóng hoặc nếp gấp của áo mưa",
+    "Cận cảnh: cổ áo và cà vạt bị xuyên mesh nhẹ, vai vuông cứng",
+    "Ánh sáng phẳng, thiếu tương phản điện ảnh và không khí bí ẩn; nền tối đơn điệu",
+    "Nhân vật ở khung xa còn khá rõ mặt, chưa hoàn toàn là bóng dáng như yêu cầu",
+    "Thiếu nét đặc trưng kỹ thuật viên điện tử (không có phụ kiện)",
     "áo mưa màu sáng hơi phẳng"
    ],
    "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
@@ -639,13 +642,12 @@
    "diem_qa": 5.6,
    "xep_loai": "PASS BASIC",
    "loi_can_sua": [
-    "Áo mưa dầu màu vàng nâu dạng khối trơn, thiếu nếp gấp, độ bóng và chi tiết như khuy, cổ áo, dây",
-    "Áo len chỉ là khối trắng kem, không có kết cấu đan hoặc họa tiết",
-    "Ba biến thể chưa khác nhau rõ về độ tuổi; chỉ có râu và tóc khác nhau, một nhân vật đội mũ lưỡi trai đen và không mặc áo mưa",
-    "Cận cảnh vai và cổ áo bị răng cưa, mesh lộ viền, phần vai phồng cứng",
-    "Mũ rộng vành giống mũ cao bồi hoặc mũ kiểm lâm hơn là mũ sou'wester",
-    "Nền đen trống, không có yếu tố hải đăng hay biển, ánh sáng phẳng thiếu không khí bí ẩn",
-    "Các nhân vật đứng thẳng cứng, tư thế giống nhau",
+    "Áo mưa dầu dạng khối thô, thiếu nếp gấp và độ bóng đặc trưng của vải dầu",
+    "Chỉ thấy 1 người mặc áo len (kem), 2 người còn lại gần như giống hệt nhau, biến thể độ tuổi chưa rõ",
+    "Mũ sou'wester của một nhân vật trông như mũ lính/mũ rộng vành, chưa đúng kiểu thợ biển",
+    "Khuôn mặt và râu đơn giản, ít chi tiết; cận cảnh thấy cạnh vai và cổ áo răng cưa/lỗi mesh",
+    "Bối cảnh tối trống, không có yếu tố hải đăng hay biển nên thiếu không khí",
+    "Ánh sáng phẳng, ít ánh sáng điện ảnh và độ tương phản",
     "áo mưa dầu xẻ trước loe rộng"
    ],
    "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
@@ -785,17 +787,16 @@
     "KA12"
    ],
    "dung_chung": false,
-   "trang_thai": "Cần sửa (FAIL)",
-   "diem_qa": 4.5,
-   "xep_loai": "FAIL",
+   "trang_thai": "Đạt QA",
+   "diem_qa": 5.8,
+   "xep_loai": "PASS BASIC",
    "loi_can_sua": [
-    "Không có áo parka rõ ràng: các nhân vật mặc áo len, áo cardigan hoặc áo khoác ngắn, không có mũ lông hay dáng parka dài",
-    "Quần jeans có nhưng giống nhau, chưa có chi tiết đặc trưng",
-    "Tư thế đứng cứng như tượng, các nhân vật xếp hàng giống nhau",
-    "Vai và tay áo thô, có khối góc cạnh, lộ đường nối ở cận cảnh",
-    "Khuôn mặt hoạt hình, ít chi tiết, trông giống nhân vật game hơn là thanh niên 1978",
-    "Ánh sáng phẳng, nền đen trống, chưa có không khí bí ẩn điện ảnh",
-    "Một số nhân vật trông lớn tuổi hoặc không rõ độ tuổi 25–30",
+    "Áo khoác trông giống áo khoác/blazer dài hơn là parka, thiếu mũ lông và túi đặc trưng của parka",
+    "Hình khối còn thô, các mảng áo ở cận cảnh có cạnh gãy và vài sợi/mảnh nhô ra lạ",
+    "Cả 5 nhân vật đứng thẳng cứng như nhau, tư thế đơ, ít đa dạng",
+    "Quần jeans ít chi tiết chất liệu, khó thấy đường may",
+    "Ánh sáng khá phẳng, nền tối trống, chưa có không khí bí ẩn rõ rệt",
+    "Nhân vật bên phải cận cảnh bị cắt khung, trông không giống 25–30 tuổi lắm (mặt hơi non/hoạt hình)",
     "LOD 0,4 cho nhóm 5 người (58k tam giác)"
    ],
    "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
@@ -1127,16 +1128,15 @@
    ],
    "dung_chung": false,
    "trang_thai": "Đạt QA",
-   "diem_qa": 5.2,
+   "diem_qa": 5.6,
    "xep_loai": "PASS BASIC",
    "loi_can_sua": [
-    "Cả hai nhân vật trông giống người trưởng thành hoặc manikin, chưa rõ độ tuổi 15–18",
-    "Nhân vật nữ không rõ nét (không có tóc dài hay nét nữ tính), giới tính khó phân biệt",
-    "Cận cảnh nhân vật nam bị xuyên mesh ở cổ áo và vai, viền cắt lởm chởm lộ rõ",
-    "Khuôn mặt thô, biểu cảm đơ, tỷ lệ đầu thân chưa tự nhiên",
-    "Áo len nam chỉ là khối màu xám xanh trơn, thiếu họa tiết và chất liệu len",
-    "Dáng đứng cứng như tượng, hai người đứng song song, thiếu tương tác",
-    "Bối cảnh trống, không có yếu tố cắm trại (lều, lửa, rừng) và ánh sáng phẳng, thiếu không khí bí ẩn"
+    "Cả hai nhân vật gần như giống hệt nhau (mũ đỏ, mặt, dáng), khó phân biệt nam và nữ",
+    "Tuổi 15–18 chưa rõ, mặt trông như người lớn, hơi cứng",
+    "Tư thế đứng thẳng đơ như manequin, chưa tự nhiên",
+    "Cận cảnh khuôn mặt thô, ít chi tiết, không có tóc",
+    "Nền tối trống, thiếu bối cảnh cắm trại và không khí bí ẩn",
+    "Cổ áo len hơi rối ở cận cảnh, tỷ lệ vai và áo khoác lớn"
    ],
    "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
    "tu_kiem_tra": "đã xem preview: cặp thiếu niên Phần Lan 1960 đi cắm trại: nam áo gió xanh nhạt, nữ áo len hoa văn Bắc Âu, mũ len đỏ, tóc tết vàng. | v2 (sau giám định): preview = toàn thân 3/4 chừa đầu dưới letterbox + cận đầu–vai; mặt có hốc mắt, mống mắt to hơn, lông mày đậm, môi trên/dưới, cánh mũi, nếp lão hóa >48 tuổi; râu/ria dày hơn; kính gọng dày; mũ to hơn 7%, fedora có nếp lõm; tư thế contrapposto, khuỷu gập nhẹ; áo trắng giảm cháy; cổ sơ mi ẩn khi có cổ đứng."
@@ -1190,12 +1190,12 @@
    "diem_qa": 5.6,
    "xep_loai": "PASS BASIC",
    "loi_can_sua": [
-    "Túi nilon nhỏ như quả cầu trắng, khó nhận ra là túi xách",
-    "Mũ lưỡi trai thô: chỉ là mũ tròn đen, lưỡi mũ mỏng nhô ra sau gáy ở cận cảnh",
-    "Cận cảnh bên hông là mặt nghiêng, không phải bóng lưng như yêu cầu",
-    "Khuôn mặt và tai dạng hình khối đơn giản, kiểu hoạt hình, thiếu nét tuổi 60",
-    "Cảnh toàn dáng người hơi nhỏ, chi tiết quần áo ít, nền tối phẳng",
-    "Tỷ lệ cổ và vai ở cận cảnh hơi lạ, cổ áo thô"
+    "Mũ trông giống mũ bowler/mũ tròn có núm chứ không phải mũ lưỡi trai; lưỡi mũ là thanh mỏng lạ, như kính",
+    "Túi nilon chỉ là khối trắng tròn, nhỏ, khó nhận ra là túi nilon",
+    "Khung phải là cận cảnh nghiêng mặt/profile, lệch yêu cầu chỉ thấy bóng lưng",
+    "Mặt và tai hoạt hình thô, không thể hiện rõ tuổi 60 (chỉ có tóc bạc)",
+    "Ánh sáng phẳng, thiếu rim light; nền và mặt đất trống, ít không khí",
+    "Hình khối cơ thể đơn giản, quần áo không có chi tiết chất liệu"
    ],
    "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
    "tu_kiem_tra": "đã xem preview: đàn ông lớn tuổi ~61 nhìn từ sau, áo khoác tối, mũ lưỡi trai, xách túi nilon; tóc bạc dưới mũ. | v2 (sau giám định): preview = toàn thân 3/4 chừa đầu dưới letterbox + cận đầu–vai; mặt có hốc mắt, mống mắt to hơn, lông mày đậm, môi trên/dưới, cánh mũi, nếp lão hóa >48 tuổi; râu/ria dày hơn; kính gọng dày; mũ to hơn 7%, fedora có nếp lõm; tư thế contrapposto, khuỷu gập nhẹ; áo trắng giảm cháy; cổ sơ mi ẩn khi có cổ đứng."
@@ -1220,11 +1220,12 @@
    "diem_qa": 5.6,
    "xep_loai": "PASS BASIC",
    "loi_can_sua": [
-    "Cận cảnh bên phải lộ khuôn mặt với mắt và miệng, trái với yêu cầu không lộ mặt",
-    "Hình khối thô, các góc cạnh low-poly lộ rõ ở bờ vai và cổ áo",
-    "Ảnh quá tối và thiếu tương phản, khó đọc trang phục nên khó xác định rõ năm 1975 hay 2014",
-    "Bốn nhân vật đứng thẳng cứng như hình nộm, tư thế đơn điệu, không có tương tác gia đình",
-    "Hai nhân vật người lớn gần như giống hệt nhau, khó phân biệt cha và mẹ ở cảnh xa"
+    "Ảnh cận cảnh bên phải lộ khuôn mặt với mắt và miệng, trái yêu cầu không lộ mặt",
+    "Hình khối thô, low-poly, vai và tay cứng",
+    "Trang phục khó nhận ra là năm 1975 hay 2014 vì quá tối và ít chi tiết",
+    "Cảnh quá tối ở cận cảnh, mất chi tiết và độ tương phản",
+    "Tư thế đứng thẳng cứng, các nhân vật giống hệt nhau",
+    "Cha và mẹ khó phân biệt, chỉ có váy giúp nhận ra mẹ và con gái"
    ],
    "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
    "tu_kiem_tra": "đã xem preview: gia đình 4 người dạng bóng đen (silhouette) trong sương — bố, mẹ, 2 con; minh họa trung tính không lộ danh tính. | v2 (sau giám định): preview = toàn thân 3/4 chừa đầu dưới letterbox + cận đầu–vai; mặt có hốc mắt, mống mắt to hơn, lông mày đậm, môi trên/dưới, cánh mũi, nếp lão hóa >48 tuổi; râu/ria dày hơn; kính gọng dày; mũ to hơn 7%, fedora có nếp lõm; tư thế contrapposto, khuỷu gập nhẹ; áo trắng giảm cháy; cổ sơ mi ẩn khi có cổ đứng."
@@ -3065,16 +3066,15 @@
     "KA07"
    ],
    "dung_chung": false,
-   "trang_thai": "Đạt QA",
-   "diem_qa": 5.2,
-   "xep_loai": "PASS BASIC",
+   "trang_thai": "Cần sửa (FAIL)",
+   "diem_qa": 4.5,
+   "xep_loai": "FAIL",
    "loi_can_sua": [
-    "Áo mưa trắng đục, giống áo blouse phòng thí nghiệm hơn là nhựa trong mờ; thiếu độ bóng và độ xuyên thấu",
-    "Suit xám bên trong gần như không nhìn thấy; chỉ thấy cà vạt và quần xám nhạt",
-    "Hình khối thô, vai và tay áo vuông cứng, có vết cắt hình chữ nhật ở phần thân dưới trông như lỗi mesh",
-    "Người mẫu nhỏ trong khung, ít chi tiết như cổ áo, nút, đường may",
-    "Ánh sáng phẳng, thiếu ánh sáng điện ảnh và bóng đổ rõ; nền hơi trống",
-    "Chưa có chi tiết đặc trưng thập niên 1960 như ve áo bản hẹp",
+    "Áo mưa màu be đục, không trong mờ như mô tả; không thấy chất liệu nhựa bóng hay phản chiếu",
+    "Không thấy rõ suit xám mỏng bên trong; áo khoác che gần hết nên phần suit không đọc được",
+    "Người mẫu quá đơn giản, tỷ lệ cứng, tay chân như ống, mặt trống",
+    "Ánh sáng phẳng, thiếu điểm nhấn điện ảnh và độ sâu; nhân vật nhỏ trong khung",
+    "Thiếu chi tiết đặc trưng Brazil 1966 ngoài mũ phớt và cà vạt",
     "áo mưa nhựa sáng, phẳng"
    ],
    "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
@@ -3244,17 +3244,17 @@
     "KA10"
    ],
    "dung_chung": false,
-   "trang_thai": "Cần sửa (FAIL)",
-   "diem_qa": 4.5,
-   "xep_loai": "FAIL",
+   "trang_thai": "Đạt QA",
+   "diem_qa": 5.3,
+   "xep_loai": "PASS BASIC",
    "loi_can_sua": [
-    "Không thấy khẩu trang vải rõ ràng trên mặt người mẫu",
-    "Mũ lưỡi trai không rõ, chỉ giống mũ tròn/tóc đen nhỏ, không có lưỡi trai",
-    "Áo trông giống áo cổ đứng/áo len màu xanh xám, chưa rõ là áo khoác gió (thiếu khóa kéo, mũ, đường may)",
-    "Quần không rộng, ống khá hẹp nên sai mô tả quần ống rộng",
-    "Người mẫu quá nhỏ trong khung, chi tiết khó đọc",
-    "Hình khối thô, thiếu chất liệu và nếp vải",
-    "Ánh sáng phẳng, tối, ít không khí điện ảnh bí ẩn"
+    "Mũ lưỡi trai nhỏ, trông giống mũ beanie hơn, không rõ phần lưỡi",
+    "Khẩu trang vải khó nhận ra ở góc nhìn chính diện, mặt gần như không có chi tiết",
+    "Quần không thực sự ống rộng, trông khá bó và thẳng",
+    "Áo khoác gió thiếu chi tiết như khóa kéo, cổ áo, túi; chất liệu phẳng, trông như khối nhựa",
+    "Tay và bàn tay thô, bàn tay tối màu lạ",
+    "Ánh sáng phẳng, thiếu độ tương phản và không khí điện ảnh bí ẩn",
+    "Hình ảnh nhỏ và người mẫu chiếm ít khung hình, độ phân giải thấp"
    ],
    "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
    "tu_kiem_tra": "đã xem preview: áo khoác xanh xám có túi, quần nâu, giày thể thao trắng, mũ lưỡi trai — đồ thường ngày 1984. | v2: khung toàn thân chừa đầu, DOF tắt; áo trắng giảm cháy; cổ sơ mi không lộ dưới cổ đứng; áo choàng/vạt áo bớt loe hình chuông; tư thế contrapposto."
@@ -3334,15 +3334,15 @@
    ],
    "dung_chung": false,
    "trang_thai": "Đạt QA",
-   "diem_qa": 5.4,
+   "diem_qa": 5.6,
    "xep_loai": "PASS BASIC",
    "loi_can_sua": [
-    "Viền lông ở mũ parka gần như không thấy rõ, chỉ có mũ trơn",
-    "Quần jeans không có ống loe rõ rệt, gần như ống thẳng",
-    "Giày thể thao là khối trắng thô, thiếu chi tiết",
-    "Người mẫu cứng, vai vuông và tay thô, tư thế như đứng nghiêm",
-    "Chất liệu vải phẳng, thiếu nếp gấp, khóa kéo, túi và đường may",
-    "Nhân vật nhỏ trong khung, ánh sáng phẳng, thiếu không khí điện ảnh bí ẩn"
+    "Viền lông trên mũ parka không rõ, mũ trông như mũ vải trơn",
+    "Quần jeans gần như ống đứng, không thấy rõ độ loe ở gấu quần",
+    "Giày thể thao chỉ là khối trắng thô, thiếu chi tiết",
+    "Hình khối cơ thể và tay thô, đầu trọc kiểu manequin, tay hơi cứng",
+    "Ánh sáng phẳng, thiếu ánh sáng điện ảnh và độ tương phản, nhân vật nhỏ trong khung",
+    "Chất liệu vải thiếu chi tiết như đường may, túi, khóa kéo"
    ],
    "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
    "tu_kiem_tra": "đã xem preview: áo parka xanh rêu có mũ trùm, quần jean, giày thể thao — thanh niên 1970s; dùng lại trong NV024 cùng 4 biến thể. | v2: khung toàn thân chừa đầu, DOF tắt; áo trắng giảm cháy; cổ sơ mi không lộ dưới cổ đứng; áo choàng/vạt áo bớt loe hình chuông; tư thế contrapposto."
@@ -3543,16 +3543,16 @@
     "KA20"
    ],
    "dung_chung": false,
-   "trang_thai": "Cần sửa (FAIL)",
-   "diem_qa": 4.5,
-   "xep_loai": "FAIL",
+   "trang_thai": "Đạt QA",
+   "diem_qa": 5.8,
+   "xep_loai": "PASS BASIC",
    "loi_can_sua": [
-    "Áo len không có họa tiết Bắc Âu rõ ràng, chỉ là màu xanh nhạt trơn",
-    "Không thấy áo gió bên ngoài, thiếu lớp trang phục theo mô tả",
-    "Quần dạ chỉ là hai khối nâu xám phẳng, không thấy chất liệu len dạ",
-    "Người mẫu cứng, tay thẳng và dáng đứng như hình nộm",
-    "Ánh sáng phẳng, thiếu chiều sâu điện ảnh, trang phục nhìn mờ nhạt",
-    "Thiếu phụ kiện cắm trại đặc trưng như mũ len, khăn, ba lô"
+    "Người mẫu rất nhỏ trong khung hình, chi tiết khó đọc",
+    "Họa tiết áo len Bắc Âu nhỏ, chỉ thấy rõ ở phần ngực",
+    "Quần dạ phẳng, thiếu kết cấu vải và nếp gấp",
+    "Ánh sáng phẳng, thiếu chiều sâu điện ảnh và ánh sáng viền",
+    "Khối áo gió thô, tay áo hơi cứng",
+    "Bố cục hai góc nhìn lãng phí không gian, nền trống"
    ],
    "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
    "tu_kiem_tra": "đã xem preview: áo gió xanh nhạt, quần nâu, bốt — đồ cắm trại 1960; biến thể nữ áo len Bắc Âu dùng cho NV035. | v2: khung toàn thân chừa đầu, DOF tắt; áo trắng giảm cháy; cổ sơ mi không lộ dưới cổ đứng; áo choàng/vạt áo bớt loe hình chuông; tư thế contrapposto."

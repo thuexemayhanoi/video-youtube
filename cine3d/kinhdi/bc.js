@@ -312,34 +312,43 @@ const BC013 = { name: 'Trang trại Bavaria 1920s', build(K, o = {}) {
 } };
 
 const BC014 = { name: 'Gác mái gỗ', build(K, o = {}) {
-  const G = new THREE.Group(), L = 10, Wd = 6, Hr = 3.4; const plank = M.std(K, 'wood', '#ffffff', { map: T.planks(K, '#4a3624', [6, 1], { n: 14 }) });
-  G.add(floorPlane(K, Wd, L, M.std(K, 'wood', '#ffffff', { map: T.planks(K, '#3e2c1e', [3, 5]) })).translateZ(-3));
-  // hai mái nghiêng có khe ván để tia sáng lọt vào
-  const slope = Math.atan2(Hr, Wd / 2), len = Math.hypot(Hr, Wd / 2);
-  for (const sx of [-1, 1]) { const n = 16; for (let i = 0; i < n; i++) { if (sx > 0 && (i === 5 || i === 9 || i === 12)) continue; const b = K.box(.6, .03, L / n - .015, plank, 0, 0, 0); b.position.set(sx * Wd / 4, Hr / 2, -3 - L / 2 + (i + .5) * L / n); b.scale.x = len / .6; b.rotation.z = -sx * slope; G.add(b); } }
-  // xà gỗ thô (vì kèo)
-  const beam = K.mat('wood', '#3a2818'); for (let i = 0; i < 6; i++) { const z = -3 - L / 2 + .5 + i * 1.8; for (const sx of [-1, 1]) { const b = K.box(.14, len, .14, beam, sx * Wd / 4 - sx * .08, Hr / 2 - .08, z); b.rotation.z = sx * (Math.PI / 2 - slope); G.add(b); } G.add(K.box(Wd * .62, .14, .14, beam, 0, Hr * .45, z)); }
-  G.add(K.box(.16, .16, L, beam, 0, Hr - .1, -3));
+  const G = new THREE.Group(), L = 10, Wd = 6, Hr = 3.4; const plank = M.std(K, 'wood', '#ffffff', { map: T.planks(K, '#7a5a3a', [6, 1], { n: 14 }) });
+  G.add(floorPlane(K, Wd, L, M.std(K, 'wood', '#ffffff', { map: T.planks(K, '#6a4c30', [3, 5]) })).translateZ(-3));
+  // hai mái nghiêng có khe ván (bên phải) để nắng chiều lọt vào
+  const slope = Math.atan2(Hr, Wd / 2), len = Math.hypot(Hr, Wd / 2), gaps = [4, 7, 10, 13];
+  for (const sx of [-1, 1]) { const n = 16; for (let i = 0; i < n; i++) { if (sx > 0 && gaps.includes(i)) continue; const b = K.box(.6, .03, L / n - .015, plank, 0, 0, 0); b.position.set(sx * Wd / 4, Hr / 2, -3 - L / 2 + (i + .5) * L / n); b.scale.x = len / .6; b.rotation.z = -sx * slope; G.add(b); } }
+  // vì kèo gỗ đẽo tay: vân thô, lệch nhẹ, chốt gỗ
+  const beam = M.std(K, 'wood', '#ffffff', { map: T.planks(K, '#5a3e26', [1, 1], { n: 3 }) }), rr = K.rng(14);
+  for (let i = 0; i < 6; i++) { const z = -3 - L / 2 + .5 + i * 1.8; for (const sx of [-1, 1]) { const b = K.box(.16, len, .16, beam, sx * Wd / 4 - sx * .08, Hr / 2 - .08, z); b.rotation.z = sx * (Math.PI / 2 - slope) + (rr() - .5) * .02; G.add(b); } G.add(K.box(Wd * .62, .16, .16, beam, 0, Hr * .45, z + (rr() - .5) * .04)); for (const sx of [-1, 1]) G.add(K.cyl(.03, .03, .2, K.mat('wood', '#3a2414'), sx * Wd * .29, Hr * .45, z, 6).rotateX(Math.PI / 2)); }
+  G.add(K.box(.18, .18, L, beam, 0, Hr - .1, -3));
   const gw = gableWall(K, Wd, Hr, plank); gw.position.set(0, 0, -7.98); G.add(gw);
-  // rơm khô + rương + đồ cũ
-  const bales = [[-1.6, -4.2, .2], [-1.65, -5.2, -.1], [-1.6, -4.7, .1, 1], [1.5, -6.6, .4], [-.2, -7.2, 1.2]].map(([x, z, ry, up]) => ({ p: [x, .21 + (up ? .42 : 0), z], r: [0, ry, 0], s: [1.0, .42, .5] }));
-  G.add(inst(K, new THREE.BoxGeometry(1, 1, 1), M.std(K, 'cloth', '#ffffff', { map: T.noise(K, 'hay', '#8a7448', 40, [2, 1]) }), bales));
-  G.add(grass(K, scatter(260, 3, r => [(r() - .5) * 4, 0, -1.5 - r() * 6.5, .5 + r() * .4]), '#6a5a34', .14));
-  const chest = K.box(.9, .55, .5, K.mat('wood', '#4a2e1c'), 1.2, .275, -4.6); chest.rotation.y = -.3; G.add(chest);
-  const chair1 = chair(K, { color: '#3a2a1a' }); chair1.position.set(-1.3, 0, -6); chair1.rotation.set(0, .8, 0); G.add(chair1);
-  // tia sáng qua khe ván: dải mờ dần (gradient alpha), không cộng sáng
+  // kiện rơm buộc dây + đống rơm rời + rơm vương trên sàn
+  const hay = M.std(K, 'cloth', '#ffffff', { map: S.tex(K, 'hay2', 128, 128, (g, w, h) => { g.fillStyle = '#a08850'; g.fillRect(0, 0, w, h); const r = K.rng(5); for (let k = 0; k < 900; k++) { const x = r() * w, y = r() * h, l = 6 + r() * 16, a = (r() - .5) * .8; g.strokeStyle = `rgba(${200 + r() * 50 | 0},${170 + r() * 50 | 0},${90 + r() * 40 | 0},${.4 + r() * .5})`; g.lineWidth = 1; g.beginPath(); g.moveTo(x, y); g.lineTo(x + Math.cos(a) * l, y + Math.sin(a) * l); g.stroke(); } for (let k = 0; k < 300; k++) { g.fillStyle = 'rgba(60,40,20,.3)'; g.fillRect(r() * w, r() * h, 2, 2); } }) });
+  const bales = [[-1.6, -4.2, .2], [-1.65, -5.25, -.1], [-1.6, -4.7, .1, 1], [1.55, -6.6, .4], [1.5, -6.55, .3, 1]].map(([x, z, ry, up]) => ({ p: [x, .23 + (up ? .46 : 0), z], r: [0, ry, 0], s: [1.0, .45, .52] }));
+  G.add(inst(K, new THREE.BoxGeometry(1, 1, 1, 3, 2, 2), hay, bales)); G.add(inst(K, new THREE.BoxGeometry(1, 1, 1), K.mat('cloth', '#3a2c1c'), bales.flatMap(bb => [-.25, .25].map(dx => ({ p: [bb.p[0] + Math.cos(bb.r[1]) * dx, bb.p[1], bb.p[2] - Math.sin(bb.r[1]) * dx], r: bb.r, s: [.025, .46, .53] })))));
+  const pileG = new THREE.SphereGeometry(1, 20, 10, 0, Math.PI * 2, 0, Math.PI / 2); { const pp = pileG.attributes.position; for (let i = 0; i < pp.count; i++) { const x = pp.getX(i), y = pp.getY(i), z = pp.getZ(i), n = vnoise(x * 3 + 7, z * 3, 2) * .25; pp.setXYZ(i, x * (1 + n), y * (.8 + n), z * (1 + n)); } pileG.computeVertexNormals(); }
+  const pile = new THREE.Mesh(pileG, hay); pile.scale.set(1.1, .55, .9); pile.position.set(-.3, 0, -7.0); pile.castShadow = pile.receiveShadow = true; G.add(pile);
+  const straw = []; const r2 = K.rng(9); for (let k = 0; k < 500; k++) { const near = r2() < .6, cx = near ? -1.5 : (r2() - .5) * 3, cz = near ? -4.7 : -3 - r2() * 4.8; straw.push({ p: [cx + (r2() - .5) * 1.6, .006, cz + (r2() - .5) * 1.8], r: [0, r2() * 6.3, 0], s: [.6 + r2() * .8, 1, 1] }); }
+  G.add(inst(K, new THREE.BoxGeometry(.2, .006, .008), K.mat('cloth', '#c8a860'), straw, { cast: false }));
+  // rương nắp vòm đai sắt + thùng gỗ ván + đèn bão đặt trên rương
+  const chest = new THREE.Group(); chest.position.set(1.2, 0, -4.6); chest.rotation.y = -.3; const cw = M.std(K, 'wood', '#ffffff', { map: T.planks(K, '#6a3e22', [1, 1], { n: 4 }) }); chest.add(K.box(.9, .45, .5, cw, 0, .225, 0));
+  const lid = new THREE.Mesh(new THREE.CylinderGeometry(.25, .25, .9, 16, 1, false, 0, Math.PI), cw); lid.rotation.z = Math.PI / 2; lid.position.y = .45; chest.add(lid); for (const x of [-.3, .3]) { chest.add(K.box(.05, .46, .52, K.mat('metal', '#2a2a2a'), x, .23, 0)); const band = new THREE.Mesh(new THREE.TorusGeometry(.255, .018, 4, 16, Math.PI), K.mat('metal', '#2a2a2a')); band.rotation.y = Math.PI / 2; band.position.set(x, .45, 0); chest.add(band); } chest.add(K.box(.1, .12, .02, K.mat('metal', '#8a6a30'), 0, .4, .26)); G.add(chest);
+  const crate = new THREE.Group(); crate.position.set(-.9, 0, -6.2); crate.rotation.y = .5; const cm = M.std(K, 'wood', '#ffffff', { map: T.planks(K, '#8a6a44', [1, 1], { n: 5 }) }); crate.add(K.box(.6, .55, .6, cm, 0, .275, 0)); for (const y of [.03, .52]) for (const z of [-.31, .31]) crate.add(K.box(.62, .06, .02, K.mat('wood', '#5a4028'), 0, y, z)); G.add(crate);
+  const chair1 = chair(K, { color: '#5a4028' }); chair1.position.set(-1.3, 0, -6.4); chair1.rotation.set(0, .8, 0); G.add(chair1);
+  const lant = new THREE.Group(); lant.position.set(1.3, .68, -4.55); lant.add(K.cyl(.07, .08, .03, K.mat('metal', '#3a3a3a'), 0, 0, 0, 10)); lant.add(K.cyl(.055, .055, .16, new THREE.MeshPhysicalMaterial({ color: '#fff0d0', roughness: .1, transmission: .6, transparent: true }), 0, .1, 0, 10)); lant.add(K.cyl(.06, .04, .05, K.mat('metal', '#3a3a3a'), 0, .2, 0, 10)); const lb = bulb(K, '#ffb050', .015, .3); lb.position.y = .09; lant.add(lb); lant.add(pointL('#ffb060', 3.5, 6, [0, .12, 0], { shadow: true, decay: 1.6 })); G.add(lant);
+  // tia nắng qua khe ván: dải gradient rõ + vệt sáng trên sàn
   const rayTex = S.tex(K, 'rayGrad', 64, 256, (g, w, h) => { const gr = g.createLinearGradient(0, 0, 0, h); gr.addColorStop(0, 'rgba(255,230,190,.9)'); gr.addColorStop(1, 'rgba(255,230,190,0)'); g.fillStyle = gr; g.fillRect(0, 0, w, h);
     const gx = g.createLinearGradient(0, 0, w, 0); gx.addColorStop(0, 'rgba(0,0,0,1)'); gx.addColorStop(.5, 'rgba(0,0,0,0)'); gx.addColorStop(1, 'rgba(0,0,0,1)'); g.globalCompositeOperation = 'destination-out'; g.fillStyle = gx; g.fillRect(0, 0, w, h); });
-  const beamM = M.glow('#ffe2b0', { op: .16, map: rayTex, side: THREE.DoubleSide, fog: false });
-  for (const i of [5, 9]) { const z = -3 - L / 2 + (i + .5) * L / 16; const ray = plane(K, .35, 3.4, beamM, 0, 0, 0); ray.position.set(.55, 1.35, z); ray.rotation.set(0, Math.PI / 2, .62); ray.castShadow = false; G.add(ray); }
-  // ô cửa nhỏ ở đầu hồi + bóng đèn trần treo dây
-  const win = windowPane(K, .7, .55, { glow: '#c8d4e0', cols: 2, rows: 1 }); win.position.set(0, 1.55, -7.95); win.rotation.y = 0; G.add(win);
-  addLight(G, spotL('#c8d4ff', 6, 12, [0, 1.6, -8.4], [0, 0, -3], .6, { shadow: false }));
-  const bl = bulb(K, '#ffd090', .035, .25); bl.position.set(-.4, Hr * .45 - .55, -2.6); G.add(bl); G.add(K.cyl(.004, .004, .55, K.mat('dark', '#111'), -.4, Hr * .45 - .27, -2.6, 4));
-  G.add(pointL('#ffc880', 3.2, 7, [-.4, Hr * .45 - .62, -2.6], { shadow: true }));
-  dirL(G, '#ffd8a0', 3.2, [6, 8, -3], { target: [0, 0, -3], ext: 7 }); hemi(G, '#6a5a44', '#1a120a', .2);
+  const beamM = M.glow('#ffe2b0', { op: .3, map: rayTex, side: THREE.DoubleSide, fog: false });
+  const spotTex = S.tex(K, 'floorSpot', 64, 64, (g, w, h) => { const gr = g.createRadialGradient(32, 32, 2, 32, 32, 31); gr.addColorStop(0, 'rgba(255,220,170,.8)'); gr.addColorStop(1, 'rgba(255,220,170,0)'); g.fillStyle = gr; g.fillRect(0, 0, w, h); });
+  for (const i of gaps) { const z = -3 - L / 2 + (i + .5) * L / 16; const ray = plane(K, .5, 3.6, beamM, 0, 0, 0); ray.position.set(.4, 1.4, z); ray.rotation.set(0, Math.PI / 2, .62); ray.castShadow = false; G.add(ray);
+    const fs = plane(K, 1.4, .5, M.glow('#ffe0b0', { op: .5, map: spotTex, fog: false }), -.75, .012, z, -Math.PI / 2); G.add(fs); }
+  // ô cửa nhỏ ở đầu hồi
+  const win = windowPane(K, .7, .55, { glow: '#c8d4e0', cols: 2, rows: 1 }); win.position.set(0, 1.55, -7.95); G.add(win);
+  addLight(G, spotL('#c8d4ff', 8, 12, [0, 1.6, -8.4], [0, 0, -3], .6, { shadow: false }));
+  dirL(G, '#ffd8a0', 4.5, [6, 8, -3], { target: [0, 0, -3], ext: 7 }); hemi(G, '#9a8a70', '#3a2a1a', .5);
   G.add(motes(K, { n: 500, area: [4, 2.6, 7], c: [0, 1.4, -3.5], size: .016, op: .55 }));
-  return finish(G, { view: { pos: [-.7, 1.5, 1.4], aim: [.3, 1.05, -6], fov: 50 }, ownLights: true, aper: 6, atmo: atmo({ bg: '#000', fog: ['#0e0a06', 7, 18], envI: .1 }) });
+  return finish(G, { view: { pos: [-.7, 1.5, 1.4], aim: [.2, 1.0, -6], fov: 52 }, ownLights: true, aper: 6, atmo: atmo({ bg: '#000', fog: ['#1a140c', 8, 20], envI: .2 }) });
 } };
 
 const BC015 = { name: 'Rừng ven hồ Phần Lan (đêm hè trắng)', build(K, o = {}) {
