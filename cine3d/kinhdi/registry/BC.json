@@ -529,9 +529,10 @@
   ],
   "shared": false,
   "status": "built",
-  "self_check": "đã xem preview (874 tam giác, build 80 ms): khoang thuyền trưởng: cửa sổ đuôi tàu ánh xám, bàn hải đồ có hải đồ+thước+la bàn, giường gắn tường, rương, đèn dầu đung đưa (times)",
+  "self_check": "đã xem preview (1358 tam giác, build 110 ms): SỬA FAIL QA: giường tầng hai tầng gỗ sồi sáng ở trung cảnh trái (đệm, gối, chăn, thành chắn có chốt, cột, thang, rèm nửa kéo) + đèn vách riêng; vách ván sáng hơn, đèn dầu treo đung đưa mạnh hơn, hemi .42; bàn hải đồ, cửa sổ lái đuôi tàu, rương, phong vũ biểu",
   "issues": [
-   "giường nằm ngoài khung máy mặc định"
+   "hải đồ hơi cháy sáng dưới đèn treo",
+   "ghế bị bàn che"
   ]
  },
  {
@@ -587,9 +588,9 @@
   ],
   "shared": false,
   "status": "built",
-  "self_check": "đã xem preview (41778 tam giác, build 122 ms): khe đường sắt Cleveland 1930s: 2 tuyến ray đá dăm, cột điện báo, sườn bụi cỏ, cây trụi, nhà máy gạch + ống khói, khói (billboard động), sương xám",
+  "self_check": "đã xem preview (41778 tam giác, build 138 ms): NÂNG CẤP: sườn khe đường sắt màu ô-liu/bùn tối (hết trắng như tuyết), fill giảm; nhà máy gạch dời ra mép khe không lơ lửng, góc máy rộng thấy ống khói + khói công nghiệp đen trôi; hai tuyến ray, cột điện báo, cây trơ cành",
   "issues": [
-   "sườn dốc màu sáng, khói nhà máy mờ"
+   "bụi rậm trông giống đá"
   ]
  },
  {
@@ -783,9 +784,10 @@
   ],
   "shared": false,
   "status": "built",
-  "self_check": "đã xem preview (33572 tam giác, build 154 ms): ga Dijon 1890 đêm: sân ga lát đá, đèn gas, biển DIJON, ghế băng, mái vòm khung sắt kính, tàu hơi nước + toa gỗ PT002 cửa sổ sáng, sương",
+  "self_check": "đã xem preview (35664 tam giác, build 170 ms): NÂNG CẤP: mái vòm khung sắt đọc rõ nhờ 5 đèn hồ quang treo + trăng xuyên kính; tường nhà ga đá bên trái có cửa vòm sáng; đèn gas sân ga mạnh hơn; tàu hơi nước PT002 nhả khói",
   "issues": [
-   "mái vòm tối, khó đọc"
+   "vách kính bên phải phẳng",
+   "cửa sổ tường ga nhìn xiên nên mỏng"
   ]
  },
  {

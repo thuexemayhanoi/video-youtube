@@ -3117,54 +3117,55 @@
   }
  },
  "BC026": {
-  "score": 5.8,
-  "band": "PASS BASIC",
+  "score": 6.4,
+  "band": "PASS STANDARD",
   "issues": [
-   "Nhà máy chỉ là một khối hộp lớn lơ lửng trên đỉnh dốc, không có ống khói hay chi tiết công nghiệp",
-   "Không thấy bụi cây, thảm thực vật nghèo nàn",
-   "Khói công nghiệp gần như không có, chỉ có nền trời xám phẳng",
-   "Đồi cỏ và đá lặp lại, chất liệu đơn điệu",
-   "Khối nhà trông trôi nổi, tiếp xúc với đồi không thuyết phục",
-   "Ảnh stereo song song, bố cục lặp lại hai nửa"
+   "Khói công nghiệp chưa dày, chỉ có vài vệt mờ nhỏ gần ống khói nên chưa bao phủ không gian",
+   "Nhà máy ít chi tiết, khối hộp đơn giản, thiếu cửa sổ và công trình phụ",
+   "Bụi cây hầu hết là cây trụi thô, thiếu bụi rậm thấp",
+   "Sườn đồi lặp họa tiết, đá lặp lại và mặt cỏ phẳng",
+   "Đường ray hơi sạch, không có đá dăm hay cỏ dại hai bên",
+   "Ảnh preview ở dạng stereo cạnh nhau, hơi nhiễu hạt"
   ],
   "evidence": {
    "checked_by": "planning/kenh-kinh-di/asset-bible-320/tools/qa_score.py",
    "method": "render preview + kiểm tra tự động + Claude vision",
    "preview": "cine3d/kinhdi/previews/BC026.jpg",
-   "sha1": "f32a10665ff5bb0b",
+   "sha1": "8c65254112241a49",
    "image": {
     "w": 1920,
     "h": 540,
-    "mean": 0.232,
-    "std": 0.201,
-    "p95": 0.745
+    "mean": 0.307,
+    "std": 0.244,
+    "p95": 0.761
    },
    "render_meta": {
     "tris": 41778,
     "meshes": 56,
-    "buildMs": 142,
-    "renderMs": 2484
+    "buildMs": 138,
+    "renderMs": 2534
    },
    "vision": {
     "model": "claude-sonnet-5-5",
     "rubric": "v1",
-    "score": 5.8,
+    "score": 6.4,
     "recognizable": true,
     "safety_ok": true,
     "period_ok": true,
     "issues": [
-     "Nhà máy chỉ là một khối hộp lớn lơ lửng trên đỉnh dốc, không có ống khói hay chi tiết công nghiệp",
-     "Không thấy bụi cây, thảm thực vật nghèo nàn",
-     "Khói công nghiệp gần như không có, chỉ có nền trời xám phẳng",
-     "Đồi cỏ và đá lặp lại, chất liệu đơn điệu",
-     "Khối nhà trông trôi nổi, tiếp xúc với đồi không thuyết phục",
-     "Ảnh stereo song song, bố cục lặp lại hai nửa"
+     "Khói công nghiệp chưa dày, chỉ có vài vệt mờ nhỏ gần ống khói nên chưa bao phủ không gian",
+     "Nhà máy ít chi tiết, khối hộp đơn giản, thiếu cửa sổ và công trình phụ",
+     "Bụi cây hầu hết là cây trụi thô, thiếu bụi rậm thấp",
+     "Sườn đồi lặp họa tiết, đá lặp lại và mặt cỏ phẳng",
+     "Đường ray hơi sạch, không có đá dăm hay cỏ dại hai bên",
+     "Ảnh preview ở dạng stereo cạnh nhau, hơi nhiễu hạt"
     ],
     "strengths": [
-     "Đường ray và tà vẹt có phối cảnh dẫn mắt tốt",
-     "Cột điện/điện báo phù hợp thập niên 1930",
-     "Tông màu xám xanh tối tạo không khí u ám, bí ẩn",
-     "Địa hình khe đất hai bên sườn dốc nhận ra được"
+     "Bố cục một điểm tụ dọc theo đường ray tạo chiều sâu mạnh",
+     "Ánh sáng ngược và sương mù tạo không khí u ám bí ẩn đúng phong cách điện ảnh",
+     "Cột điện, dây điện và ống khói gợi đúng bối cảnh công nghiệp thập niên 1930",
+     "Khe đất hai bên dốc rõ, đường ray có tà vẹt đều",
+     "Tông màu xám xanh trầm nhất quán"
     ]
    }
   }
@@ -3654,55 +3655,55 @@
   }
  },
  "BC036": {
-  "score": 5.8,
-  "band": "PASS BASIC",
+  "score": 6.2,
+  "band": "PASS STANDARD",
   "issues": [
-   "Mái vòm sắt gần như không nhìn thấy do quá tối, chỉ còn các đường cong mờ",
-   "Toa hạng nhất nhỏ, ở xa, không thấy rõ ốp gỗ và rèm nhung",
-   "Đầu máy hơi nước thô, khó đọc hình khối",
-   "Ảnh quá tối, vùng bên phải gần như đen trống",
-   "Sương khói dạng dải phẳng, hơi giả",
-   "Chi tiết sàn và băng ghế còn đơn giản"
+   "Không thấy toa hạng nhất bọc gỗ và rèm nhung như mô tả, chỉ có đầu máy hơi nước ở xa",
+   "Mái vòm sắt chỉ là khung lưới mảnh, thiếu chi tiết kết cấu và độ dày",
+   "Tường gạch bên trái phẳng, chất liệu đơn điệu, ít chi tiết",
+   "Đầu máy nhỏ, mờ, nằm sâu trong sương nên khó đọc chi tiết",
+   "Hai khung hình trái/phải gần như giống nhau, không thể hiện chuyển động",
+   "Biển hiệu ga và cửa chưa có chi tiết rõ"
   ],
   "evidence": {
    "checked_by": "planning/kenh-kinh-di/asset-bible-320/tools/qa_score.py",
    "method": "render preview + kiểm tra tự động + Claude vision",
    "preview": "cine3d/kinhdi/previews/BC036.jpg",
-   "sha1": "d0f00005a33db83a",
+   "sha1": "892316320614eebe",
    "image": {
     "w": 1920,
     "h": 540,
-    "mean": 0.101,
-    "std": 0.111,
-    "p95": 0.357
+    "mean": 0.184,
+    "std": 0.117,
+    "p95": 0.384
    },
    "render_meta": {
-    "tris": 33572,
-    "meshes": 560,
-    "buildMs": 161,
-    "renderMs": 3576
+    "tris": 35664,
+    "meshes": 601,
+    "buildMs": 170,
+    "renderMs": 4712
    },
    "vision": {
     "model": "claude-sonnet-5-5",
     "rubric": "v1",
-    "score": 5.8,
+    "score": 6.2,
     "recognizable": true,
     "safety_ok": true,
     "period_ok": true,
     "issues": [
-     "Mái vòm sắt gần như không nhìn thấy do quá tối, chỉ còn các đường cong mờ",
-     "Toa hạng nhất nhỏ, ở xa, không thấy rõ ốp gỗ và rèm nhung",
-     "Đầu máy hơi nước thô, khó đọc hình khối",
-     "Ảnh quá tối, vùng bên phải gần như đen trống",
-     "Sương khói dạng dải phẳng, hơi giả",
-     "Chi tiết sàn và băng ghế còn đơn giản"
+     "Không thấy toa hạng nhất bọc gỗ và rèm nhung như mô tả, chỉ có đầu máy hơi nước ở xa",
+     "Mái vòm sắt chỉ là khung lưới mảnh, thiếu chi tiết kết cấu và độ dày",
+     "Tường gạch bên trái phẳng, chất liệu đơn điệu, ít chi tiết",
+     "Đầu máy nhỏ, mờ, nằm sâu trong sương nên khó đọc chi tiết",
+     "Hai khung hình trái/phải gần như giống nhau, không thể hiện chuyển động",
+     "Biển hiệu ga và cửa chưa có chi tiết rõ"
     ],
     "strengths": [
-     "Đèn gas cột cao ấm áp tạo điểm nhấn điện ảnh",
-     "Không khí đêm bí ẩn với khói hơi nước và sương",
-     "Vạch an toàn sân ga dẫn mắt tốt về phía đầu máy",
-     "Dải đèn lặp lại tạo chiều sâu",
-     "Phong cách thời kỳ thế kỷ 19 hợp lý, không có yếu tố vi phạm an toàn"
+     "Không khí đêm sương bí ẩn, ánh sáng tối điện ảnh",
+     "Đèn gas đường phố có quầng sáng ấm đẹp",
+     "Khói hơi nước từ đầu máy tạo cảm giác sống động",
+     "Sàn lát gạch có lưới và vạch an toàn tạo chiều sâu phối cảnh",
+     "Bầu trời sao qua mái vòm, đúng phong cách thế kỷ 19"
     ]
    }
   }
@@ -8143,8 +8144,8 @@
    "render_meta": {
     "tris": 6032,
     "meshes": 212,
-    "buildMs": 119,
-    "renderMs": 1977
+    "buildMs": 106,
+    "renderMs": 2253
    },
    "vision": {
     "model": "claude-sonnet-5-5",
@@ -8195,8 +8196,8 @@
    "render_meta": {
     "tris": 378,
     "meshes": 9,
-    "buildMs": 70,
-    "renderMs": 2119
+    "buildMs": 105,
+    "renderMs": 2868
    },
    "vision": {
     "model": "claude-sonnet-5-5",
@@ -8226,29 +8227,29 @@
   "score": 6.3,
   "band": "PASS STANDARD",
   "issues": [
-   "Vignette khá nhẹ, tối viền chưa đủ rõ ở các góc",
-   "Hạt phim dạng nhiễu tĩnh đồng đều, hơi giống nhiễu số hơn hạt film",
-   "Vết xước dọc chỉ là một đường mảnh, ít biến đổi giữa các khung",
-   "Thiếu hiệu ứng nhấp nháy độ sáng và bụi/đốm để tăng cảm giác tư liệu cũ",
-   "Cảnh nền (ghế, khung tranh) phẳng, chi tiết thấp"
+   "Vignette tối viền khá yếu, các góc chưa tối rõ nên hiệu ứng lưu trữ chưa mạnh",
+   "Vết xước chỉ là vài đường dọc mảnh, thưa và lặp lại, thiếu bụi, đốm và nhấp nháy",
+   "Hạt phim dạng nhiễu mịn đều, hơi giống vải dệt, ít thay đổi giữa các khung",
+   "Chuyển động giữa các mốc thời gian khó nhận ra, chưa có flicker hay rung khung",
+   "Cảnh nền (ghế, tranh trắng) đơn giản, ánh sáng phẳng nên thiếu không khí bí ẩn"
   ],
   "evidence": {
    "checked_by": "planning/kenh-kinh-di/asset-bible-320/tools/qa_score.py",
    "method": "render preview + kiểm tra tự động + Claude vision",
    "preview": "cine3d/kinhdi/previews/FX003.jpg",
-   "sha1": "ba166f0698469cee",
+   "sha1": "4ce195d7c7abde72",
    "image": {
     "w": 960,
     "h": 540,
-    "mean": 0.388,
-    "std": 0.144,
-    "p95": 0.588
+    "mean": 0.375,
+    "std": 0.142,
+    "p95": 0.569
    },
    "render_meta": {
     "tris": 90,
     "meshes": 10,
-    "buildMs": 68,
-    "renderMs": 1771
+    "buildMs": 72,
+    "renderMs": 1872
    },
    "vision": {
     "model": "claude-sonnet-5-5",
@@ -8258,17 +8259,17 @@
     "safety_ok": true,
     "period_ok": true,
     "issues": [
-     "Vignette khá nhẹ, tối viền chưa đủ rõ ở các góc",
-     "Hạt phim dạng nhiễu tĩnh đồng đều, hơi giống nhiễu số hơn hạt film",
-     "Vết xước dọc chỉ là một đường mảnh, ít biến đổi giữa các khung",
-     "Thiếu hiệu ứng nhấp nháy độ sáng và bụi/đốm để tăng cảm giác tư liệu cũ",
-     "Cảnh nền (ghế, khung tranh) phẳng, chi tiết thấp"
+     "Vignette tối viền khá yếu, các góc chưa tối rõ nên hiệu ứng lưu trữ chưa mạnh",
+     "Vết xước chỉ là vài đường dọc mảnh, thưa và lặp lại, thiếu bụi, đốm và nhấp nháy",
+     "Hạt phim dạng nhiễu mịn đều, hơi giống vải dệt, ít thay đổi giữa các khung",
+     "Chuyển động giữa các mốc thời gian khó nhận ra, chưa có flicker hay rung khung",
+     "Cảnh nền (ghế, tranh trắng) đơn giản, ánh sáng phẳng nên thiếu không khí bí ẩn"
     ],
     "strengths": [
-     "Hạt phim phủ đều, tạo cảm giác tư liệu cũ rõ ràng",
-     "Vết xước dọc di chuyển vị trí giữa các khung thể hiện chuyển động",
-     "Tông màu xám nâu ngả cũ phù hợp phong cách bí ẩn",
-     "Nội dung cảnh nền đơn giản, không ảnh hưởng an toàn và nhìn rõ hiệu ứng"
+     "Nhận ra ngay lớp phủ hạt phim lên cảnh, tạo cảm giác tư liệu cũ",
+     "Tông màu xám nâu khử bão hòa hợp phong cách lưu trữ",
+     "Vết xước dọc xuất hiện ở vị trí khác nhau giữa các khung, gợi chuyển động",
+     "Không có nội dung nhạy cảm, bố cục rõ ràng, chủ thể vẫn đọc được qua lớp hạt"
     ]
    }
   }
@@ -8297,8 +8298,8 @@
    "render_meta": {
     "tris": 78,
     "meshes": 6,
-    "buildMs": 72,
-    "renderMs": 1697
+    "buildMs": 78,
+    "renderMs": 1933
    },
    "vision": {
     "model": "claude-sonnet-5-5",
@@ -8323,52 +8324,53 @@
   }
  },
  "FX005": {
-  "score": 6.2,
+  "score": 6.3,
   "band": "PASS STANDARD",
   "issues": [
-   "Dấu chân nhỏ, mờ, độ tương phản thấp nên khó đọc ở khung hình rộng",
-   "Dấu chân trông như các vệt tròn phẳng, chưa có độ lún, bóng đổ hay gờ tuyết",
-   "Hạt tuyết rơi thưa, to nhỏ không đều, vài đốm sáng bokeh quá lớn",
-   "Sự thay đổi giữa các mốc thời gian chưa rõ: chuỗi hiện dần và độ mờ phủ khá giống nhau",
-   "Nền trống, thiếu chiều sâu và chi tiết bề mặt tuyết"
+   "Dấu chân nhỏ và thưa, khó đọc ở khung đầu",
+   "Hình dạng dấu chân hơi giống hình elip, thiếu chi tiết gót và mũi giày",
+   "Nền tuyết phẳng và ít chi tiết, thiếu độ sâu và bóng đổ của vết lún",
+   "Hạt tuyết rơi đều, một vài hạt sáng chói gây nhiễu",
+   "Khung cuối gần như mất hết dấu chân nên khó thấy giai đoạn bị phủ dần"
   ],
   "evidence": {
    "checked_by": "planning/kenh-kinh-di/asset-bible-320/tools/qa_score.py",
    "method": "render preview + kiểm tra tự động + Claude vision",
    "preview": "cine3d/kinhdi/previews/FX005.jpg",
-   "sha1": "ae2b5da88bcd3c95",
+   "sha1": "67362b921793b801",
    "image": {
     "w": 960,
     "h": 540,
-    "mean": 0.618,
-    "std": 0.216,
+    "mean": 0.617,
+    "std": 0.217,
     "p95": 0.761
    },
    "render_meta": {
     "tris": 1500,
     "meshes": 99,
-    "buildMs": 83,
-    "renderMs": 1649
+    "buildMs": 94,
+    "renderMs": 1853
    },
    "vision": {
     "model": "claude-sonnet-5-5",
     "rubric": "v1",
-    "score": 6.2,
+    "score": 6.3,
     "recognizable": true,
     "safety_ok": true,
     "period_ok": true,
     "issues": [
-     "Dấu chân nhỏ, mờ, độ tương phản thấp nên khó đọc ở khung hình rộng",
-     "Dấu chân trông như các vệt tròn phẳng, chưa có độ lún, bóng đổ hay gờ tuyết",
-     "Hạt tuyết rơi thưa, to nhỏ không đều, vài đốm sáng bokeh quá lớn",
-     "Sự thay đổi giữa các mốc thời gian chưa rõ: chuỗi hiện dần và độ mờ phủ khá giống nhau",
-     "Nền trống, thiếu chiều sâu và chi tiết bề mặt tuyết"
+     "Dấu chân nhỏ và thưa, khó đọc ở khung đầu",
+     "Hình dạng dấu chân hơi giống hình elip, thiếu chi tiết gót và mũi giày",
+     "Nền tuyết phẳng và ít chi tiết, thiếu độ sâu và bóng đổ của vết lún",
+     "Hạt tuyết rơi đều, một vài hạt sáng chói gây nhiễu",
+     "Khung cuối gần như mất hết dấu chân nên khó thấy giai đoạn bị phủ dần"
     ],
     "strengths": [
-     "Nhận ra được chuỗi dấu chân kéo dài vào xa trong tuyết",
-     "Bảng màu xanh xám lạnh tạo không khí bí ẩn",
-     "Các mốc thời gian cho thấy dấu chân mờ dần dưới tuyết",
-     "Bố cục có phối cảnh dẫn mắt, không có yếu tố vi phạm an toàn"
+     "Thể hiện rõ chuỗi dấu chân hiện dần rồi mờ đi theo các mốc thời gian",
+     "Tông màu lạnh xanh xám tạo không khí bí ẩn và điện ảnh",
+     "Hiệu ứng tuyết rơi và sương mù tạo chiều sâu",
+     "Dấu chân dẫn mắt vào xa theo phối cảnh",
+     "Bố cục sạch và an toàn, dùng được làm cảnh chuyển hoặc lớp phủ"
     ]
    }
   }
@@ -8398,8 +8400,8 @@
    "render_meta": {
     "tris": 1012,
     "meshes": 16,
-    "buildMs": 113,
-    "renderMs": 2290
+    "buildMs": 91,
+    "renderMs": 1992
    },
    "vision": {
     "model": "claude-sonnet-5-5",
@@ -8450,8 +8452,8 @@
    "render_meta": {
     "tris": 22760,
     "meshes": 5,
-    "buildMs": 108,
-    "renderMs": 2068
+    "buildMs": 95,
+    "renderMs": 1945
    },
    "vision": {
     "model": "claude-sonnet-5-5",
@@ -8503,8 +8505,8 @@
    "render_meta": {
     "tris": 10616,
     "meshes": 9,
-    "buildMs": 103,
-    "renderMs": 2315
+    "buildMs": 79,
+    "renderMs": 2096
    },
    "vision": {
     "model": "claude-sonnet-5-5",
@@ -8532,55 +8534,53 @@
   }
  },
  "FX009": {
-  "score": 6.3,
+  "score": 6.4,
   "band": "PASS STANDARD",
   "issues": [
-   "Không có khuôn mặt hay nhân vật nào để ánh cam hắt lên, nên chưa thể hiện được yêu cầu hắt sáng lên mặt",
-   "Tàn lửa rất mờ và thưa, khó thấy chuyển động giữa các khung",
-   "Ngọn lửa gần như giống hệt nhau ở bốn mốc thời gian, thiếu nhấp nháy rõ rệt",
-   "Lều và các khúc gỗ khá thô, hình khối đơn giản, vật liệu phẳng",
-   "Ánh sáng lên lều và mặt đất hơi phẳng, thiếu bóng đổ động theo lửa",
-   "Nhiễu hạt lớn làm cảnh hơi bẩn"
+   "Không có khuôn mặt/nhân vật nên không thấy ánh cam hắt lên mặt người",
+   "Tàn lửa rất nhỏ và mờ, khó thấy chuyển động giữa các mốc thời gian",
+   "Các khung gần như giống hệt nhau, ngọn lửa thiếu biến đổi rõ rệt",
+   "Lều và khúc gỗ dạng khối thô, ánh sáng cam hắt lên chúng yếu",
+   "Vòng đá quanh lửa hơi nhỏ và thiếu chi tiết"
   ],
   "evidence": {
    "checked_by": "planning/kenh-kinh-di/asset-bible-320/tools/qa_score.py",
    "method": "render preview + kiểm tra tự động + Claude vision",
    "preview": "cine3d/kinhdi/previews/FX009.jpg",
-   "sha1": "f971ff8e7063a484",
+   "sha1": "2bf460e3320a01d8",
    "image": {
     "w": 960,
     "h": 540,
-    "mean": 0.167,
-    "std": 0.171,
-    "p95": 0.494
+    "mean": 0.168,
+    "std": 0.172,
+    "p95": 0.498
    },
    "render_meta": {
     "tris": 1940,
     "meshes": 94,
-    "buildMs": 89,
-    "renderMs": 1935
+    "buildMs": 109,
+    "renderMs": 2496
    },
    "vision": {
     "model": "claude-sonnet-5-5",
     "rubric": "v1",
-    "score": 6.3,
+    "score": 6.4,
     "recognizable": true,
     "safety_ok": true,
     "period_ok": true,
     "issues": [
-     "Không có khuôn mặt hay nhân vật nào để ánh cam hắt lên, nên chưa thể hiện được yêu cầu hắt sáng lên mặt",
-     "Tàn lửa rất mờ và thưa, khó thấy chuyển động giữa các khung",
-     "Ngọn lửa gần như giống hệt nhau ở bốn mốc thời gian, thiếu nhấp nháy rõ rệt",
-     "Lều và các khúc gỗ khá thô, hình khối đơn giản, vật liệu phẳng",
-     "Ánh sáng lên lều và mặt đất hơi phẳng, thiếu bóng đổ động theo lửa",
-     "Nhiễu hạt lớn làm cảnh hơi bẩn"
+     "Không có khuôn mặt/nhân vật nên không thấy ánh cam hắt lên mặt người",
+     "Tàn lửa rất nhỏ và mờ, khó thấy chuyển động giữa các mốc thời gian",
+     "Các khung gần như giống hệt nhau, ngọn lửa thiếu biến đổi rõ rệt",
+     "Lều và khúc gỗ dạng khối thô, ánh sáng cam hắt lên chúng yếu",
+     "Vòng đá quanh lửa hơi nhỏ và thiếu chi tiết"
     ],
     "strengths": [
-     "Đống lửa trại với củi xếp hình nón và vòng đá được nhận ra ngay",
-     "Quầng sáng cam ấm tương phản mạnh với nền tối, tạo không khí bí ẩn",
-     "Bố cục có chiều sâu với lều, khúc gỗ và khoảng tối bao quanh",
-     "Có khói và tàn lửa li ti bay lên phía trên",
-     "Không có yếu tố vi phạm an toàn hay sai thời kỳ"
+     "Nhận ra ngay lửa trại với củi xếp và vòng đá",
+     "Ánh sáng cam ấm tương phản mạnh với nền tối, không khí bí ẩn",
+     "Có quầng sáng và hạt tàn bay nhẹ tạo chiều sâu",
+     "Bố cục có lều và khúc gỗ tạo bối cảnh cắm trại",
+     "Bóng đổ và nền đất hợp lý"
     ]
    }
   }
@@ -8611,8 +8611,8 @@
    "render_meta": {
     "tris": 14,
     "meshes": 2,
-    "buildMs": 78,
-    "renderMs": 1652
+    "buildMs": 130,
+    "renderMs": 1752
    },
    "vision": {
     "model": "claude-sonnet-5-5",
@@ -8664,8 +8664,8 @@
    "render_meta": {
     "tris": 118,
     "meshes": 12,
-    "buildMs": 105,
-    "renderMs": 2484
+    "buildMs": 83,
+    "renderMs": 1749
    },
    "vision": {
     "model": "claude-sonnet-5-5",
@@ -8718,8 +8718,8 @@
    "render_meta": {
     "tris": 2084,
     "meshes": 44,
-    "buildMs": 82,
-    "renderMs": 2749
+    "buildMs": 109,
+    "renderMs": 2114
    },
    "vision": {
     "model": "claude-sonnet-5-5",
@@ -8771,8 +8771,8 @@
    "render_meta": {
     "tris": 576,
     "meshes": 10,
-    "buildMs": 116,
-    "renderMs": 3473
+    "buildMs": 78,
+    "renderMs": 2151
    },
    "vision": {
     "model": "claude-sonnet-5-5",
@@ -8824,8 +8824,8 @@
    "render_meta": {
     "tris": 916,
     "meshes": 19,
-    "buildMs": 87,
-    "renderMs": 2797
+    "buildMs": 77,
+    "renderMs": 2852
    },
    "vision": {
     "model": "claude-sonnet-5-5",
@@ -8876,8 +8876,8 @@
    "render_meta": {
     "tris": 2770,
     "meshes": 77,
-    "buildMs": 209,
-    "renderMs": 2902
+    "buildMs": 75,
+    "renderMs": 1864
    },
    "vision": {
     "model": "claude-sonnet-5-5",
@@ -8903,54 +8903,54 @@
   }
  },
  "FX016": {
-  "score": 4.5,
-  "band": "FAIL",
+  "score": 6.3,
+  "band": "PASS STANDARD",
   "issues": [
-   "Chữ trông như font in sạch, không phải nét phấn vẽ tay; thiếu kết cấu phấn, nét thô và độ trong không đều",
-   "Không thấy bụi phấn rơi ở bất kỳ mốc thời gian nào",
-   "Chữ hiện dần theo kiểu gõ chữ (typewriter), không có cảm giác nét phấn đang được vẽ",
-   "Chữ không bám theo bề mặt gạch, không bị khuyết ở khe vữa; trông như lớp phủ phẳng đặt lên tường",
-   "Tường gạch quá đều, mang tính họa tiết lặp lại, ánh sáng phẳng, thiếu không khí bí ẩn điện ảnh (không có vignette, bóng đổ hay ánh sáng xiên)",
-   "Có một vài hạt nhiễu nhỏ ở đầu chữ nhưng quá yếu, không đủ tạo cảm giác bụi phấn"
+   "Chữ nhỏ, nằm lệch sát mép trái và chiếm ít diện tích tường",
+   "Nét chữ là font sạch, không giống nét phấn vẽ tay; thiếu độ xù xì, đậm nhạt",
+   "Bụi phấn rơi gần như không thấy rõ",
+   "Ánh sáng tường phẳng, ít bóng đổ và ít điểm nhấn điện ảnh",
+   "Gạch lặp đều, thiếu vết bẩn và độ mòn",
+   "Dấu tiếng Việt ở các khung giữa bị vỡ (AI, VÀO`) khi chữ đang hiện"
   ],
   "evidence": {
    "checked_by": "planning/kenh-kinh-di/asset-bible-320/tools/qa_score.py",
    "method": "render preview + kiểm tra tự động + Claude vision",
    "preview": "cine3d/kinhdi/previews/FX016.jpg",
-   "sha1": "02718d5d338fa28a",
+   "sha1": "46a13a53b9e236e0",
    "image": {
     "w": 960,
     "h": 540,
-    "mean": 0.245,
-    "std": 0.113,
-    "p95": 0.341
+    "mean": 0.238,
+    "std": 0.104,
+    "p95": 0.337
    },
    "render_meta": {
     "tris": 38,
     "meshes": 4,
-    "buildMs": 107,
-    "renderMs": 1796
+    "buildMs": 123,
+    "renderMs": 1812
    },
    "vision": {
     "model": "claude-sonnet-5-5",
     "rubric": "v1",
-    "score": 4.6,
-    "recognizable": false,
+    "score": 6.3,
+    "recognizable": true,
     "safety_ok": true,
     "period_ok": true,
     "issues": [
-     "Chữ trông như font in sạch, không phải nét phấn vẽ tay; thiếu kết cấu phấn, nét thô và độ trong không đều",
-     "Không thấy bụi phấn rơi ở bất kỳ mốc thời gian nào",
-     "Chữ hiện dần theo kiểu gõ chữ (typewriter), không có cảm giác nét phấn đang được vẽ",
-     "Chữ không bám theo bề mặt gạch, không bị khuyết ở khe vữa; trông như lớp phủ phẳng đặt lên tường",
-     "Tường gạch quá đều, mang tính họa tiết lặp lại, ánh sáng phẳng, thiếu không khí bí ẩn điện ảnh (không có vignette, bóng đổ hay ánh sáng xiên)",
-     "Có một vài hạt nhiễu nhỏ ở đầu chữ nhưng quá yếu, không đủ tạo cảm giác bụi phấn"
+     "Chữ nhỏ, nằm lệch sát mép trái và chiếm ít diện tích tường",
+     "Nét chữ là font sạch, không giống nét phấn vẽ tay; thiếu độ xù xì, đậm nhạt",
+     "Bụi phấn rơi gần như không thấy rõ",
+     "Ánh sáng tường phẳng, ít bóng đổ và ít điểm nhấn điện ảnh",
+     "Gạch lặp đều, thiếu vết bẩn và độ mòn",
+     "Dấu tiếng Việt ở các khung giữa bị vỡ (AI, VÀO`) khi chữ đang hiện"
     ],
     "strengths": [
-     "Contact sheet thể hiện rõ tiến trình chữ xuất hiện qua 4 mốc thời gian",
-     "Tường gạch có phối cảnh nghiêng và tông đỏ nâu tối phù hợp tông phim bí ẩn",
-     "Chữ trắng tương phản tốt, dễ đọc",
-     "Nội dung an toàn, không có logo hay yếu tố vi phạm"
+     "Chữ hiện dần theo từng mốc, đọc được câu tiếng Việt hoàn chỉnh ở khung cuối",
+     "Tường gạch đỏ sẫm tạo không khí tối, bí ẩn",
+     "Tương phản chữ trắng trên gạch tốt, dễ đọc",
+     "Có vệt bụi phấn nhẹ quanh chữ"
     ]
    }
   }
@@ -8981,8 +8981,8 @@
    "render_meta": {
     "tris": 5358,
     "meshes": 7,
-    "buildMs": 133,
-    "renderMs": 2547
+    "buildMs": 81,
+    "renderMs": 2090
    },
    "vision": {
     "model": "claude-sonnet-5-5",
@@ -9012,30 +9012,30 @@
   "score": 6.4,
   "band": "PASS STANDARD",
   "issues": [
-   "Chuỗi xoắn bị cắt ở đỉnh khung hình, không thấy trọn vẹn",
-   "Nhãn dữ liệu (SNP, STR, mtDNA, Y-DNA) nhỏ, mờ, khó đọc và trôi nổi rời rạc",
-   "Sàn xám phẳng và mép sàn làm giảm không khí điện ảnh",
-   "Màu tím hồng pha xanh lam, lệch một chút so với yêu cầu xanh lam",
-   "Vòng quét mảnh, thiếu nổi bật, độ phát sáng (bloom) yếu",
-   "Các nút dữ liệu chưa rõ, chủ yếu là chữ nhãn"
+   "Nền có dải xám phẳng chia đôi khung hình, trông như lỗi dựng và làm giảm không khí điện ảnh",
+   "Nhãn dữ liệu (SNP, STR, mtDNA, Y-STR) nhỏ, mờ, rải rác, một số bị chuồng lên chuỗi xoắn nên khó đọc",
+   "Chuỗi ADN bị cắt ở mép trên và dưới khung, không thấy toàn bộ",
+   "Vòng tròn quét (ring) mảnh, yếu, không đồng đều giữa các khung",
+   "Màu chủ đạo pha tím/hồng nhiều, hơi lệch so với yêu cầu xanh lam",
+   "Các nút dữ liệu còn đơn giản, chưa có kết nối hay đường dẫn tới nhãn"
   ],
   "evidence": {
    "checked_by": "planning/kenh-kinh-di/asset-bible-320/tools/qa_score.py",
    "method": "render preview + kiểm tra tự động + Claude vision",
    "preview": "cine3d/kinhdi/previews/FX018.jpg",
-   "sha1": "30bd9eedf8d41d55",
+   "sha1": "e66f572071f783d9",
    "image": {
     "w": 960,
     "h": 540,
-    "mean": 0.128,
-    "std": 0.163,
-    "p95": 0.486
+    "mean": 0.155,
+    "std": 0.167,
+    "p95": 0.502
    },
    "render_meta": {
     "tris": 6538,
     "meshes": 29,
-    "buildMs": 120,
-    "renderMs": 2941
+    "buildMs": 84,
+    "renderMs": 1702
    },
    "vision": {
     "model": "claude-sonnet-5-5",
@@ -9045,19 +9045,19 @@
     "safety_ok": true,
     "period_ok": true,
     "issues": [
-     "Chuỗi xoắn bị cắt ở đỉnh khung hình, không thấy trọn vẹn",
-     "Nhãn dữ liệu (SNP, STR, mtDNA, Y-DNA) nhỏ, mờ, khó đọc và trôi nổi rời rạc",
-     "Sàn xám phẳng và mép sàn làm giảm không khí điện ảnh",
-     "Màu tím hồng pha xanh lam, lệch một chút so với yêu cầu xanh lam",
-     "Vòng quét mảnh, thiếu nổi bật, độ phát sáng (bloom) yếu",
-     "Các nút dữ liệu chưa rõ, chủ yếu là chữ nhãn"
+     "Nền có dải xám phẳng chia đôi khung hình, trông như lỗi dựng và làm giảm không khí điện ảnh",
+     "Nhãn dữ liệu (SNP, STR, mtDNA, Y-STR) nhỏ, mờ, rải rác, một số bị chuồng lên chuỗi xoắn nên khó đọc",
+     "Chuỗi ADN bị cắt ở mép trên và dưới khung, không thấy toàn bộ",
+     "Vòng tròn quét (ring) mảnh, yếu, không đồng đều giữa các khung",
+     "Màu chủ đạo pha tím/hồng nhiều, hơi lệch so với yêu cầu xanh lam",
+     "Các nút dữ liệu còn đơn giản, chưa có kết nối hay đường dẫn tới nhãn"
     ],
     "strengths": [
-     "Chuỗi xoắn kép nhận ra ngay, cấu trúc cặp bazơ rõ ràng",
-     "Phát sáng xanh lam trên nền tối, có quầng sáng tạo hiệu ứng hologram",
-     "Các khung cho thấy xoay và nhãn thay đổi vị trí, thể hiện chuyển động",
-     "Vòng quét và nhãn G-C, A-T tạo cảm giác khoa học",
-     "Không có vấn đề an toàn hay thời kỳ"
+     "Nhận ra ngay chuỗi xoắn kép ADN phát sáng kiểu hologram",
+     "Các cặp bazơ và nút cầu rõ ràng, cấu trúc xoắn đều",
+     "Có chuyển động xoay và vòng quét thay đổi giữa các mốc thời gian",
+     "Nền tối với quầng sáng xanh tạo cảm giác khoa học bí ẩn",
+     "Nhãn G-C, A-T phù hợp chủ đề pháp y/di truyền"
     ]
    }
   }
@@ -9087,8 +9087,8 @@
    "render_meta": {
     "tris": 162,
     "meshes": 2,
-    "buildMs": 81,
-    "renderMs": 1915
+    "buildMs": 77,
+    "renderMs": 1755
    },
    "vision": {
     "model": "claude-sonnet-5-5",
@@ -9139,8 +9139,8 @@
    "render_meta": {
     "tris": 86,
     "meshes": 6,
-    "buildMs": 69,
-    "renderMs": 1827
+    "buildMs": 83,
+    "renderMs": 1940
    },
    "vision": {
     "model": "claude-sonnet-5-5",
@@ -9192,8 +9192,8 @@
    "render_meta": {
     "tris": 2076,
     "meshes": 13,
-    "buildMs": 74,
-    "renderMs": 1801
+    "buildMs": 75,
+    "renderMs": 1938
    },
    "vision": {
     "model": "claude-sonnet-5-5",
@@ -9245,8 +9245,8 @@
    "render_meta": {
     "tris": 54472,
     "meshes": 124,
-    "buildMs": 154,
-    "renderMs": 2500
+    "buildMs": 106,
+    "renderMs": 2152
    },
    "vision": {
     "model": "claude-sonnet-5-5",
@@ -9296,8 +9296,8 @@
    "render_meta": {
     "tris": 482,
     "meshes": 5,
-    "buildMs": 125,
-    "renderMs": 2624
+    "buildMs": 85,
+    "renderMs": 1955
    },
    "vision": {
     "model": "claude-sonnet-5-5",
@@ -9347,8 +9347,8 @@
    "render_meta": {
     "tris": 1766,
     "meshes": 108,
-    "buildMs": 121,
-    "renderMs": 3519
+    "buildMs": 86,
+    "renderMs": 2024
    },
    "vision": {
     "model": "claude-sonnet-5-5",
@@ -9399,8 +9399,8 @@
    "render_meta": {
     "tris": 2738,
     "meshes": 91,
-    "buildMs": 87,
-    "renderMs": 1733
+    "buildMs": 80,
+    "renderMs": 1846
    },
    "vision": {
     "model": "claude-sonnet-5-5",

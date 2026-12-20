@@ -20,14 +20,14 @@
    "ke_hoach": 45,
    "da_dung": 45,
    "dat_qa": 45,
-   "diem_tb": 6.2,
+   "diem_tb": 6.23,
    "moi": 44,
    "tai_su_dung": 0,
    "dieu_chinh": 1,
    "bands": {
-    "PASS STANDARD": 34,
+    "PASS STANDARD": 36,
     "PASS PRODUCTION": 1,
-    "PASS BASIC": 10
+    "PASS BASIC": 8
    }
   },
   "TP": {
@@ -93,15 +93,14 @@
    "ten": "Hiệu ứng hình ảnh",
    "ke_hoach": 25,
    "da_dung": 25,
-   "dat_qa": 24,
-   "diem_tb": 5.97,
+   "dat_qa": 25,
+   "diem_tb": 6.05,
    "moi": 21,
    "tai_su_dung": 0,
    "dieu_chinh": 4,
    "bands": {
-    "PASS STANDARD": 15,
-    "PASS BASIC": 9,
-    "FAIL": 1
+    "PASS STANDARD": 16,
+    "PASS BASIC": 9
    }
   },
   "AT": {
@@ -151,7 +150,7 @@
  "total": {
   "ke_hoach": 320,
   "da_dung": 275,
-  "dat_qa": 269,
+  "dat_qa": 270,
   "moi": 248,
   "tai_su_dung": 0,
   "dieu_chinh": 27

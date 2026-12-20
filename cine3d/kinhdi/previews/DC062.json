@@ -1,18 +1,18 @@
 {
  "id": "DC062",
  "name": "Biển giờ giới nghiêm viết tay & chốt cửa mới",
- "buildMs": 328,
- "tris": 1802,
- "meshes": 29,
+ "buildMs": 322,
+ "tris": 1814,
+ "meshes": 30,
  "size": [
-  20.21,
-  2.88,
-  20.21
+  20.23,
+  2.66,
+  20.23
  ],
  "times": [
   0
  ],
  "ok": true,
- "renderMs": 1702,
+ "renderMs": 1715,
  "errors": []
 }

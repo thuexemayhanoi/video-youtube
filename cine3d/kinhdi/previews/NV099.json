@@ -1,18 +1,21 @@
 {
  "id": "NV099",
  "name": "debug mặt",
- "buildMs": 96,
- "tris": 17298,
- "meshes": 99,
+ "buildMs": 97,
+ "tris": 20552,
+ "meshes": 152,
  "size": [
   16,
   6.01,
   16
  ],
  "times": [
-  0
+  0,
+  1
  ],
  "ok": true,
- "renderMs": 1697,
- "errors": []
+ "renderMs": 1985,
+ "errors": [
+  "[[\"SphereGeometry@skull\",3400],[\"BufferGeometry@skull\",1364],[\"SphereGeometry@eye\",1232],[\"BufferGeometry@hips\",1136],[\"SphereGeometry@chest\",1088],[\"BufferGeometry@shoulderL\",720],[\"BufferGeometry@shoulderR\",720],[\"BufferGeometry@chest\",720],[\"BufferGeometry@elbowL\",600],[\"BufferGeometry@elbowR\",600],[\"BufferGeometry@kneeL\",600],[\"BufferGeometry@kneeR\",600],[\"SphereGeometry@neck\",576],[\"SphereGeometry@elbowL\",504]]"
+ ]
 }

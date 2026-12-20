@@ -1,7 +1,7 @@
 {
  "id": "DC065",
  "name": "Vé xe buýt 2009 & tem",
- "buildMs": 179,
+ "buildMs": 174,
  "tris": 1220,
  "meshes": 20,
  "size": [
@@ -13,6 +13,6 @@
   0
  ],
  "ok": true,
- "renderMs": 1531,
+ "renderMs": 1318,
  "errors": []
 }

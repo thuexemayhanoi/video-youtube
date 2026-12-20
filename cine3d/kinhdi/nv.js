@@ -1,7 +1,7 @@
 // NV001–NV040 · nhân vật 3D minh họa trung tính (không tái hiện người thật). Dựng trên rig kinhdi/lib/human.js,
 // mặc trang phục theo lớp từ tp.js (OUTFIT) → nhiều nhân vật là biến thể tham số của cùng rig + cùng lớp áo.
 import * as THREE from 'three';
-import { setLOD, makeHuman, dress, pose, idlePose, blink, setExpr, prop, holdProp, stageFloor, backdrop, SKIN, HAIR, restOf, addPose } from './lib/human.js';
+import { setLOD, lodSpheres, makeHuman, dress, pose, idlePose, blink, setExpr, prop, holdProp, stageFloor, backdrop, SKIN, HAIR, restOf, addPose } from './lib/human.js';
 import { OUTFIT } from './tp.js';
 
 // spec nhân vật: thân + trang phục (tên OUTFIT hoặc mảng lớp) + đạo cụ + tư thế
@@ -22,7 +22,7 @@ export const CAST = {
   NV012: { sex: 'f', age: 30, skin: SKIN.fair, hair: 'bunLow', hairColor: HAIR.auburn, outfit: 'reporter', pencil: true, expr: 'focused', seed: 15 },
   NV013: { sex: 'm', age: 24, skin: SKIN.brown, hair: 'crop', hairColor: HAIR.black, outfit: 'TP010', hold: { R: ['trumpet', [0, -.02, .02], [1.3, 0, 0]] }, poseAdd: { shoulderR: [-.25, 0, 0], elbowR: [-.9, 0, 0] }, seed: 16 },
   NV014: { sex: 'f', age: 46, skin: SKIN.medium, hair: 'bun', hairColor: HAIR.dark, outfit: 'TP011', expr: 'worried', seed: 17 },
-  NV015: { sex: 'm', age: 31, skin: SKIN.olive, hair: 'combed', hairColor: HAIR.black, outfit: 'TP012', backOnly: true, seed: 18 },
+  NV015: { sex: 'm', age: 31, skin: SKIN.olive, hair: 'under-hat', hairColor: HAIR.black, beard: 'moustache', outfit: 'TP012', seed: 18 },
   NV016: { sex: 'm', age: 48, build: 1.12, skin: SKIN.tan, hair: 'under-hat', hairColor: HAIR.black, beard: 'moustache', outfit: 'TP013', seed: 19, expr: 'focused' },
   NV017: { sex: 'm', age: 36, build: 1.12, skin: SKIN.fair, hair: 'under-hat', hairColor: HAIR.chestnut, beard: 'full', outfit: 'TP014', seed: 20 },
   NV018: { sex: 'm', age: 40, skin: SKIN.light, hair: 'under-hat', hairColor: HAIR.brown, beard: 'trim', outfit: 'TP015', expr: 'focused', seed: 21 },
@@ -87,7 +87,7 @@ export function showChars(K, spec, o = {}) {
   const root = new THREE.Group(), list = spec.group || [spec], chars = [];
   setLOD(list.length >= 5 ? .4 : list.length === 4 ? .55 : list.length === 3 ? .8 : 1);
   for (const s of list) { const c = buildChar(K, { ...s, silhouette: spec.silhouette || s.silhouette }); const g = new THREE.Group(); g.add(c); g.position.x = s.x || 0; g.userData.ry = s.ry || 0; root.add(g); chars.push(c); }
-  setLOD(1);
+  lodSpheres(root); setLOD(1);
   root.add(stageFloor(K, { c: o.floor || '#2a2b2e' }), backdrop(K, { c: o.wall || '#1d2026' }));
   const wide = spec.wide, back = spec.backOnly, times = o.times || [0, 1];
   // mốc 0: toàn thân 3/4 (chừa ≥10% trên đầu sau letterbox); mốc 1: cận đầu–vai 3/4

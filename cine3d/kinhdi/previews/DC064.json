@@ -1,18 +1,18 @@
 {
  "id": "DC064",
  "name": "Túi nilon tím đựng quần áo & thùng rác kim loại",
- "buildMs": 84,
- "tris": 3086,
+ "buildMs": 81,
+ "tris": 3022,
  "meshes": 27,
  "size": [
-  20.16,
-  2.77,
-  20.16
+  19.75,
+  2.72,
+  19.75
  ],
  "times": [
   0
  ],
  "ok": true,
- "renderMs": 1671,
+ "renderMs": 1371,
  "errors": []
 }

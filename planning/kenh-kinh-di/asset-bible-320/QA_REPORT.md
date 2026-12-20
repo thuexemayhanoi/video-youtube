@@ -1,6 +1,6 @@
 # QA REPORT · Asset Bible 320
 
-Cập nhật: 2026-12-20 16:19 UTC. Sinh tự động bởi `tools/build_bible.py` từ `qa_results.json` (chấm bởi `tools/qa_score.py`).
+Cập nhật: 2026-12-20 16:22 UTC. Sinh tự động bởi `tools/build_bible.py` từ `qa_results.json` (chấm bởi `tools/qa_score.py`).
 
 Thang điểm: <5 FAIL (bắt buộc sửa) · 5–5,9 PASS BASIC · 6–6,9 PASS STANDARD · 7–7,9 PASS PRODUCTION · 8–10 PASS PREMIUM.
 
@@ -11,16 +11,16 @@ Bằng chứng: tài sản hình được render preview thật (`cine3d/kinhdi/
 | Hạng mục | Kế hoạch | Đã dựng | Đạt ≥5 | Điểm TB | Mới | Tái sử dụng | Điều chỉnh | Phân bố |
 |---|---|---|---|---|---|---|---|---|
 | NV Nhân vật 3D | 40 | 40 | 38 | 5.52 | 40 | 0 | 0 | FAIL: 2, PASS BASIC: 37, PASS STANDARD: 1 |
-| BC Bối cảnh 3D | 45 | 45 | 45 | 6.2 | 44 | 0 | 1 | PASS BASIC: 10, PASS PRODUCTION: 1, PASS STANDARD: 34 |
+| BC Bối cảnh 3D | 45 | 45 | 45 | 6.23 | 44 | 0 | 1 | PASS BASIC: 8, PASS PRODUCTION: 1, PASS STANDARD: 36 |
 | TP Trang phục | 30 | 30 | 28 | 5.45 | 30 | 0 | 0 | FAIL: 2, PASS BASIC: 27, PASS STANDARD: 1 |
 | DC Đạo cụ, đồ vật | 75 | 60 | 59 | 6.14 | 60 | 0 | 0 | FAIL: 1, PASS BASIC: 16, PASS PRODUCTION: 1, PASS STANDARD: 42, —: 15 |
 | PT Phương tiện | 15 | 15 | 15 | 5.92 | 15 | 0 | 0 | PASS BASIC: 7, PASS STANDARD: 8 |
 | HC Hoạt cảnh nhân vật | 30 | 0 | 0 | — | 0 | 0 | 0 | —: 30 |
-| FX Hiệu ứng hình ảnh | 25 | 25 | 24 | 5.97 | 21 | 0 | 4 | FAIL: 1, PASS BASIC: 9, PASS STANDARD: 15 |
+| FX Hiệu ứng hình ảnh | 25 | 25 | 25 | 6.05 | 21 | 0 | 4 | PASS BASIC: 9, PASS STANDARD: 16 |
 | AT Hiệu ứng âm thanh | 35 | 35 | 35 | 6.77 | 14 | 0 | 21 | PASS PRODUCTION: 9, PASS STANDARD: 26 |
 | NH Nhạc nền | 10 | 10 | 10 | 6.92 | 9 | 0 | 1 | PASS PRODUCTION: 5, PASS STANDARD: 5 |
 | DH Đồ họa, bản đồ, hồ sơ | 15 | 15 | 15 | 6.64 | 15 | 0 | 0 | PASS BASIC: 1, PASS PRODUCTION: 6, PASS STANDARD: 8 |
-| **Tổng** | **320** | **275** | **269** | | 248 | 0 | 27 | |
+| **Tổng** | **320** | **275** | **270** | | 248 | 0 | 27 | |
 
 Video có danh sách tài sản: 30/30 · ID trùng: 0 · tài sản thiếu file: 0
 
@@ -76,7 +76,6 @@ Video có danh sách tài sản: 30/30 · ID trùng: 0 · tài sản thiếu fil
 - HC028 Phóng viên chạy vào tòa soạn — Chưa dựng: 
 - HC029 Ghi chép sau dây phong tỏa — Chưa dựng: 
 - HC030 Viết bằng bút lông — Chưa dựng: 
-- FX016 Chữ phấn hiện dần — Cần sửa (FAIL) · 4.5: Chữ trông như font in sạch, không phải nét phấn vẽ tay; thiếu kết cấu phấn, nét thô và độ trong không đều; Không thấy bụi phấn rơi ở bất kỳ mốc thời gian nào; Chữ hiện dần theo kiểu gõ chữ (typewriter
 
 ## Cần nâng cấp (PASS BASIC, 5–5,9)
 
@@ -121,11 +120,9 @@ Video có danh sách tài sản: 30/30 · ID trùng: 0 · tài sản thiếu fil
 - BC022 Boong tàu buồm giữa biển sương (5.6): Buồm là tấm phẳng như tấm ván, thiếu độ cong và nếp gấp nên không giống vải buồm; Vết rách là các mảng trắng nhọn, có vẻ như lỗ hổng hình học chứ không phải vải rách; Cột buồm thứ hai nhỏ, bị che nên 
 - BC024 Đảo Eilean Mòr & hải đăng (5.8): Không thấy bến đổ bộ phía tây như mô tả; Vách đá mờ, texture bị nhòe và lặp, thiếu chi tiết đá nứt; Hải đăng và nhà phụ khá nhỏ, đơn giản, thiếu chi tiết như đèn, lan can, cửa sổ; Mặt biển phẳng, tối,
 - BC025 Phòng trực hải đăng (5.8): Cầu thang xoắn làm bằng gỗ, các bậc lơ lửng không có trụ giữa rõ ràng, không giống cầu thang đá như mô tả; Không thấy móc áo trong khung hình; Ảnh quá tối, nhiều chi tiết và chất liệu tường, sàn bị ch
-- BC026 Khe đường sắt Cleveland 1930s (5.8): Nhà máy chỉ là một khối hộp lớn lơ lửng trên đỉnh dốc, không có ống khói hay chi tiết công nghiệp; Không thấy bụi cây, thảm thực vật nghèo nàn; Khói công nghiệp gần như không có, chỉ có nền trời xám p
 - BC030 Đường băng mưa đêm 1971 (5.8): Không thấy rõ xe tiếp nhiên liệu đứng xa, chỉ có một vật mờ nhỏ bên trái; Mặt đường băng không ướt rõ, thiếu phản chiếu đèn vàng trên mặt đường; Máy bay nhỏ và chi tiết thô, nằm ở mép đường băng; Mặt 
 - BC031 Bờ sông Hudson 1841 (5.6): Không có bờ sông đá rõ ràng, chỉ thấy mặt nước phẳng và bến gỗ; Bến phà trông giống cầu tàu đơn giản, thiếu chi tiết như nhà chờ, cọc neo, dây thừng; Đồi cây Hoboken khá mờ, cây dạng khối tròn lặp lại
 - BC035 Hiệu thuốc Mỹ 1982 (5.8): Ánh sáng sáng và phẳng, thiếu không khí tối bí ẩn kiểu điện ảnh; Lọ thuốc là các khối hộp màu thô, không giống lọ thuốc thật và màu quá sặc sỡ; Quầy dược phía sau trống, mờ nhạt, không có chi tiết như
-- BC036 Ga & toa tàu đêm 1890 (5.8): Mái vòm sắt gần như không nhìn thấy do quá tối, chỉ còn các đường cong mờ; Toa hạng nhất nhỏ, ở xa, không thấy rõ ốp gỗ và rèm nhung; Đầu máy hơi nước thô, khó đọc hình khối; Ảnh quá tối, vùng bên phả
 - BC037 Xưởng chế tạo máy quay 1888 (5.6): Cửa sổ lớn chỉ hiển thị màu trắng cháy sáng, không thấy khu vườn bên ngoài; Thiếu bánh răng rõ ràng trên bàn, các vật nhỏ trên bàn khó nhận diện; Ống kính chỉ là một chi tiết đồng nhỏ, máy quay là khố
 - TP001 Áo trượt tuyết Liên Xô 1959 (5.4): Hình khối rất thô, người mẫu dạng manequin đơn giản; Mũ trùm chỉ thấy rõ ở góc nhìn sau, mặt trước gần như không có; Găng len không rõ, bàn tay nhỏ và thiếu chi tiết; Không có nếp vải, đường may, khóa
 - TP002 Đồ len mỏng đi tất (5.3): Hình khối rất thô, người mẫu dạng mannequin thiếu chi tiết; Tất len gần như không phân biệt được với bàn chân trần, chân màu da nhạt nên có thể bị hiểu là đi chân trần; Áo len thiếu kết cấu len, không
@@ -204,11 +201,11 @@ Video có danh sách tài sản: 30/30 · ID trùng: 0 · tài sản thiếu fil
 | KA10 | Quái nhân 21 khuôn mặt (Glico-Morinaga) | 50 | 44 | 44 | 6 |
 | KA11 | D.B. Cooper | 47 | 43 | 32 | 15 |
 | KA12 | Năm người hạt Yuba | 50 | 44 | 45 | 5 |
-| KA13 | Ai đã đặt Bella vào cây du? | 46 | 38 | 39 | 7 |
+| KA13 | Ai đã đặt Bella vào cây du? | 46 | 39 | 39 | 7 |
 | KA14 | Thuốc Tylenol tẩm độc Chicago | 46 | 40 | 39 | 7 |
 | KA15 | Sự biến mất của Louis Le Prince | 43 | 39 | 37 | 6 |
 | KA16 | Án rìu Villisca | 48 | 42 | 47 | 1 |
-| KA17 | Jack the Ripper | 49 | 43 | 44 | 5 |
+| KA17 | Jack the Ripper | 49 | 44 | 44 | 5 |
 | KA18 | Thảm án Setagaya | 40 | 34 | 37 | 3 |
 | KA19 | Bóng ma Texarkana | 57 | 47 | 56 | 1 |
 | KA20 | Thảm án hồ Bodom | 45 | 36 | 40 | 5 |

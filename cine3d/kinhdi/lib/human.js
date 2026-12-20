@@ -394,6 +394,9 @@ export function patTex(K, pat, c, c2) {
     else if (pat === 'nordic') { g.fillStyle = css(B); for (let y = 0; y < h; y += 64) { for (let x = 0; x < w; x += 16) { g.beginPath(); g.moveTo(x + 8, y + 8); g.lineTo(x + 14, y + 16); g.lineTo(x + 8, y + 24); g.lineTo(x + 2, y + 16); g.fill(); } g.fillRect(0, y + 30, w, 4); g.fillRect(0, y + 40, w, 2); for (let x = 0; x < w; x += 8) g.fillRect(x, y + 48, 4, 4); } }
     else if (pat === 'floral') { for (let i = 0; i < 40; i++) { const x = r() * w, y = r() * h; g.fillStyle = css(B); for (let k = 0; k < 5; k++) { g.beginPath(); g.arc(x + Math.cos(k * 1.26) * 3, y + Math.sin(k * 1.26) * 3, 2.2, 0, 7); g.fill(); } g.fillStyle = '#e8d890'; g.beginPath(); g.arc(x, y, 1.4, 0, 7); g.fill(); } }
     else if (pat === 'dots') { g.fillStyle = css(B); for (let y = 0; y < h; y += 16) for (let x = (y / 16) % 2 * 8; x < w; x += 16) { g.beginPath(); g.arc(x + 4, y + 4, 2.5, 0, 7); g.fill(); } }
+    else if (pat === 'denim') { for (let i = 0; i < 1800; i++) { g.fillStyle = r() < .5 ? css(B) : '#' + A.clone().multiplyScalar(.78).getHexString(); g.globalAlpha = .35; g.fillRect(r() * w, r() * h, 2, 1); }
+      g.globalAlpha = .22; g.strokeStyle = '#e8e4da'; g.lineWidth = 1; for (let k = -h; k < w; k += 5) { g.beginPath(); g.moveTo(k, h); g.lineTo(k + h, 0); g.stroke(); }
+      g.globalAlpha = .8; g.strokeStyle = '#c8954a'; g.setLineDash([3, 2]); for (const x of [2, 66]) { g.beginPath(); g.moveTo(x, 0); g.lineTo(x, h); g.stroke(); } g.setLineDash([]); g.globalAlpha = 1; }
     else if (pat === 'knit' || pat === 'cord') { g.strokeStyle = css(B); g.globalAlpha = .5; g.lineWidth = pat === 'cord' ? 3 : 1.5; for (let x = 0; x < w; x += pat === 'cord' ? 8 : 6) { g.beginPath(); for (let y = 0; y <= h; y += 6) g.lineTo(x + (pat === 'knit' ? ((y / 6) % 2 ? 2 : -2) : 0), y); g.stroke(); } g.globalAlpha = 1; }
   }, { repeat: 1 });
 }
@@ -405,7 +408,7 @@ GARMENT.top = (H, L) => {
   const fo = L.open === 'front' ? [L.fgap ?? .34, TAU - (L.fgap ?? .34)] : undefined;
   segMesh(H, 'pelvis', mat, { d, s, y0: lenY, arc: fo }); segMesh(H, 'abdomen', mat, { d, s, arc: fo });
   if (fo) { segMesh(H, 'chest', mat, { d, s, y1: .232, arc: [fo[0] * .8, TAU - fo[0] * .8] });
-    if (L.zip !== false) for (const sx of [1, -1]) { const ed = L.zipC || '#' + new THREE.Color(L.c).multiplyScalar(.6).getHexString(); addMesh(H, 'abdomen', new THREE.BoxGeometry(.012, .5, .01), M(H.K, 'plastic', ed), [sx * .044, .06, .128 + d], [0, sx * .3, 0]); } }
+    if (L.zip !== false) for (const sx of [1, -1]) { const ed = L.zipC || '#' + new THREE.Color(L.c).multiplyScalar(.6).getHexString(); addMesh(H, 'spine', new THREE.BoxGeometry(.012, .42, .01), M(H.K, 'plastic', ed), [sx * .05, .04, .118 + d], [0, sx * .3, 0]); } }
   else if (L.open === 'v') { const g = L.vgap ?? .42; segMesh(H, 'chest', mat, { d, s, y1: L.vy ?? .0 }); segMesh(H, 'chest', mat, { d, s, y0: L.vy ?? .0, y1: .232, arc: [g, TAU - g] });
     if (L.collar === 'lapel') for (const sx of [1, -1]) { const lp = addMesh(H, 'chest', new THREE.BoxGeometry(.05, .19, .006), mat, [sx * .072, .1, .125 + d], [-.12, sx * .5, sx * .22]); } }
   else segMesh(H, 'chest', mat, { d, s, y1: L.collar === 'turtle' ? .25 : .232 });
@@ -479,8 +482,8 @@ GARMENT.coat = (H, L) => {
   const gap = L.open ? .32 : .05; const sk = addMesh(H, 'hips', tube(rings, 26, { arc: [gap, TAU - gap] }), mat.clone()); sk.material.side = THREE.DoubleSide; H.coatSkirt = sk;
   if (L.belt) belt(H, { c: L.belt, kind: 'cloth', buckle: '#6d624f' }, d, .07, .04);
   if (L.buttons !== false) buttons(H, { n: L.btnN || (L.double ? 3 : 4), double: L.double, c: L.btnC || '#1a1714', metal: L.btnMetal, top: (L.collar ?? 'lapel') === 'lapel' ? -.02 : .12, gap: .08 }, d);
-  if (L.fur) addMesh(H, 'neck', new THREE.TorusGeometry(.085, .03, 8, 18), M(H.K, 'hair', L.fur), [0, -.01, -.01], [Math.PI / 2 + .25, 0, 0]);
-  if (L.hood) addMesh(H, 'chest', new THREE.SphereGeometry(.1, 16, 10, 0, TAU, 0, Math.PI * .6), mat, [0, .19, -.09], [-1.9, 0, 0], [1.05, 1, .8]);
+  if (L.fur) { const fm = M(H.K, 'hair', L.fur); addMesh(H, 'neck', new THREE.TorusGeometry(.092, .036, 8, 22), fm, [0, -.015, -.012], [Math.PI / 2 + .25, 0, 0]); for (let i = 0; i < 16; i++) { const a = -2.6 + i * .35; addMesh(H, 'neck', new THREE.SphereGeometry(.017 + (i % 3) * .003, 6, 4), fm, [Math.sin(a) * .104, -.012 + (i % 2) * .012, Math.cos(a) * .1 - .014]); } }
+  if (L.hood) addMesh(H, 'chest', new THREE.SphereGeometry(.12, 16, 10, 0, TAU, 0, Math.PI * .6), mat, [0, .2, -.11], [-1.9, 0, 0], [1.1, 1, .85]);
 };
 // áo gilet / ghi lê (không tay)
 GARMENT.vest = (H, L) => { GARMENT.top(H, { ...L, d: L.d ?? .013, sleeves: 'none', len: 'waist', collar: 'none', buttons: L.buttons ?? { n: 5, top: .1, gap: .045, c: L.btnC || '#2a2520' } }); };
@@ -658,3 +661,8 @@ export function backdrop(K, { c = '#1b1d22', r = 7, h = 6 } = {}) {
   m.position.y = h / 2 - .01; m.receiveShadow = true; return m;
 }
 export function countTris(obj) { let t = 0; obj.traverse(o => { if (o.isMesh) { const g = o.geometry; t += (g.index ? g.index.count : g.attributes.position.count) / 3; } }); return Math.round(t); }
+// giảm lưới cầu khi dựng nhóm đông người (LOD < 1)
+export function lodSpheres(root, f = LOD) { if (f >= 1) return; const cache = new Map();
+  root.traverse(m => { const g = m.geometry; if (!m.isMesh || !g || g.type !== 'SphereGeometry') return; const p = g.parameters; if (p.widthSegments <= 8) return;
+    const w = Math.max(8, Math.round(p.widthSegments * f * 1.4)), h = Math.max(6, Math.round(p.heightSegments * f * 1.4)); if (w >= p.widthSegments) return;
+    const key = [p.radius, w, h, p.phiStart, p.phiLength, p.thetaStart, p.thetaLength].join(); if (!cache.has(key)) cache.set(key, new THREE.SphereGeometry(p.radius, w, h, p.phiStart, p.phiLength, p.thetaStart, p.thetaLength)); m.geometry = cache.get(key); }); }

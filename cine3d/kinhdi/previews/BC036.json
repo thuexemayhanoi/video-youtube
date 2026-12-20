@@ -1,9 +1,9 @@
 {
  "id": "BC036",
  "name": "Ga tàu Dijon & toa hạng nhất đêm 1890",
- "buildMs": 161,
- "tris": 33572,
- "meshes": 560,
+ "buildMs": 170,
+ "tris": 35664,
+ "meshes": 601,
  "size": [
   600,
   600,
@@ -14,6 +14,6 @@
   3
  ],
  "ok": true,
- "renderMs": 3576,
+ "renderMs": 4712,
  "errors": []
 }

@@ -1,8 +1,8 @@
 {
  "id": "DC067",
  "name": "Chân nến đồng ba nhánh",
- "buildMs": 182,
- "tris": 4060,
+ "buildMs": 180,
+ "tris": 4252,
  "meshes": 37,
  "size": [
   18.92,
@@ -13,6 +13,6 @@
   0
  ],
  "ok": true,
- "renderMs": 2096,
+ "renderMs": 2167,
  "errors": []
 }

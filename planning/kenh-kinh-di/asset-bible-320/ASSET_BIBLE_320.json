@@ -1,6 +1,6 @@
 {
  "title": "Asset Bible 320 · Kênh kinh dị (30 vụ án bí ẩn)",
- "updated": "2026-12-20 16:19 UTC",
+ "updated": "2026-12-20 16:22 UTC",
  "categories": {
   "NV": {
    "ten": "Nhân vật 3D",
@@ -2053,10 +2053,11 @@
     "Giường tầng thiếu chăn gối chi tiết, cột xanh phía trên khó hiểu",
     "Sàn và tường tối, chất liệu gỗ phẳng, ít vân gỗ",
     "Cửa sổ sáng và phẳng, không có cảm giác biển ngoài kia",
-    "giường nằm ngoài khung máy mặc định"
+    "hải đồ hơi cháy sáng dưới đèn treo",
+    "ghế bị bàn che"
    ],
    "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
-   "tu_kiem_tra": "đã xem preview (874 tam giác, build 80 ms): khoang thuyền trưởng: cửa sổ đuôi tàu ánh xám, bàn hải đồ có hải đồ+thước+la bàn, giường gắn tường, rương, đèn dầu đung đưa (times)"
+   "tu_kiem_tra": "đã xem preview (1358 tam giác, build 110 ms): SỬA FAIL QA: giường tầng hai tầng gỗ sồi sáng ở trung cảnh trái (đệm, gối, chăn, thành chắn có chốt, cột, thang, rèm nửa kéo) + đèn vách riêng; vách ván sáng hơn, đèn dầu treo đung đưa mạnh hơn, hemi .42; bàn hải đồ, cửa sổ lái đuôi tàu, rương, phong vũ biểu"
   },
   {
    "id": "BC024",
@@ -2133,19 +2134,19 @@
    ],
    "dung_chung": false,
    "trang_thai": "Đạt QA",
-   "diem_qa": 5.8,
-   "xep_loai": "PASS BASIC",
+   "diem_qa": 6.4,
+   "xep_loai": "PASS STANDARD",
    "loi_can_sua": [
-    "Nhà máy chỉ là một khối hộp lớn lơ lửng trên đỉnh dốc, không có ống khói hay chi tiết công nghiệp",
-    "Không thấy bụi cây, thảm thực vật nghèo nàn",
-    "Khói công nghiệp gần như không có, chỉ có nền trời xám phẳng",
-    "Đồi cỏ và đá lặp lại, chất liệu đơn điệu",
-    "Khối nhà trông trôi nổi, tiếp xúc với đồi không thuyết phục",
-    "Ảnh stereo song song, bố cục lặp lại hai nửa",
-    "sườn dốc màu sáng, khói nhà máy mờ"
+    "Khói công nghiệp chưa dày, chỉ có vài vệt mờ nhỏ gần ống khói nên chưa bao phủ không gian",
+    "Nhà máy ít chi tiết, khối hộp đơn giản, thiếu cửa sổ và công trình phụ",
+    "Bụi cây hầu hết là cây trụi thô, thiếu bụi rậm thấp",
+    "Sườn đồi lặp họa tiết, đá lặp lại và mặt cỏ phẳng",
+    "Đường ray hơi sạch, không có đá dăm hay cỏ dại hai bên",
+    "Ảnh preview ở dạng stereo cạnh nhau, hơi nhiễu hạt",
+    "bụi rậm trông giống đá"
    ],
    "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
-   "tu_kiem_tra": "đã xem preview (41778 tam giác, build 122 ms): khe đường sắt Cleveland 1930s: 2 tuyến ray đá dăm, cột điện báo, sườn bụi cỏ, cây trụi, nhà máy gạch + ống khói, khói (billboard động), sương xám"
+   "tu_kiem_tra": "đã xem preview (41778 tam giác, build 138 ms): NÂNG CẤP: sườn khe đường sắt màu ô-liu/bùn tối (hết trắng như tuyết), fill giảm; nhà máy gạch dời ra mép khe không lơ lửng, góc máy rộng thấy ống khói + khói công nghiệp đen trôi; hai tuyến ray, cột điện báo, cây trơ cành"
   },
   {
    "id": "BC027",
@@ -2432,19 +2433,20 @@
    ],
    "dung_chung": false,
    "trang_thai": "Đạt QA",
-   "diem_qa": 5.8,
-   "xep_loai": "PASS BASIC",
+   "diem_qa": 6.2,
+   "xep_loai": "PASS STANDARD",
    "loi_can_sua": [
-    "Mái vòm sắt gần như không nhìn thấy do quá tối, chỉ còn các đường cong mờ",
-    "Toa hạng nhất nhỏ, ở xa, không thấy rõ ốp gỗ và rèm nhung",
-    "Đầu máy hơi nước thô, khó đọc hình khối",
-    "Ảnh quá tối, vùng bên phải gần như đen trống",
-    "Sương khói dạng dải phẳng, hơi giả",
-    "Chi tiết sàn và băng ghế còn đơn giản",
-    "mái vòm tối, khó đọc"
+    "Không thấy toa hạng nhất bọc gỗ và rèm nhung như mô tả, chỉ có đầu máy hơi nước ở xa",
+    "Mái vòm sắt chỉ là khung lưới mảnh, thiếu chi tiết kết cấu và độ dày",
+    "Tường gạch bên trái phẳng, chất liệu đơn điệu, ít chi tiết",
+    "Đầu máy nhỏ, mờ, nằm sâu trong sương nên khó đọc chi tiết",
+    "Hai khung hình trái/phải gần như giống nhau, không thể hiện chuyển động",
+    "Biển hiệu ga và cửa chưa có chi tiết rõ",
+    "vách kính bên phải phẳng",
+    "cửa sổ tường ga nhìn xiên nên mỏng"
    ],
    "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
-   "tu_kiem_tra": "đã xem preview (33572 tam giác, build 154 ms): ga Dijon 1890 đêm: sân ga lát đá, đèn gas, biển DIJON, ghế băng, mái vòm khung sắt kính, tàu hơi nước + toa gỗ PT002 cửa sổ sáng, sương"
+   "tu_kiem_tra": "đã xem preview (35664 tam giác, build 170 ms): NÂNG CẤP: mái vòm khung sắt đọc rõ nhờ 5 đèn hồ quang treo + trăng xuyên kính; tường nhà ga đá bên trái có cửa vòm sáng; đèn gas sân ga mạnh hơn; tàu hơi nước PT002 nhả khói"
   },
   {
    "id": "BC037",
@@ -7301,11 +7303,11 @@
    "diem_qa": 6.3,
    "xep_loai": "PASS STANDARD",
    "loi_can_sua": [
-    "Vignette khá nhẹ, tối viền chưa đủ rõ ở các góc",
-    "Hạt phim dạng nhiễu tĩnh đồng đều, hơi giống nhiễu số hơn hạt film",
-    "Vết xước dọc chỉ là một đường mảnh, ít biến đổi giữa các khung",
-    "Thiếu hiệu ứng nhấp nháy độ sáng và bụi/đốm để tăng cảm giác tư liệu cũ",
-    "Cảnh nền (ghế, khung tranh) phẳng, chi tiết thấp"
+    "Vignette tối viền khá yếu, các góc chưa tối rõ nên hiệu ứng lưu trữ chưa mạnh",
+    "Vết xước chỉ là vài đường dọc mảnh, thưa và lặp lại, thiếu bụi, đốm và nhấp nháy",
+    "Hạt phim dạng nhiễu mịn đều, hơi giống vải dệt, ít thay đổi giữa các khung",
+    "Chuyển động giữa các mốc thời gian khó nhận ra, chưa có flicker hay rung khung",
+    "Cảnh nền (ghế, tranh trắng) đơn giản, ánh sáng phẳng nên thiếu không khí bí ẩn"
    ],
    "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
    "tu_kiem_tra": "đã xem 4 mốc: hạt phim đổi mỗi khung 24 fps, vệt xước dọc xuất hiện/biến mất, đốm bụi, tối viền; lớp phủ clip-space dùng được mọi cảnh (opts.strength)"
@@ -7384,14 +7386,14 @@
    ],
    "dung_chung": true,
    "trang_thai": "Đạt QA",
-   "diem_qa": 6.2,
+   "diem_qa": 6.3,
    "xep_loai": "PASS STANDARD",
    "loi_can_sua": [
-    "Dấu chân nhỏ, mờ, độ tương phản thấp nên khó đọc ở khung hình rộng",
-    "Dấu chân trông như các vệt tròn phẳng, chưa có độ lún, bóng đổ hay gờ tuyết",
-    "Hạt tuyết rơi thưa, to nhỏ không đều, vài đốm sáng bokeh quá lớn",
-    "Sự thay đổi giữa các mốc thời gian chưa rõ: chuỗi hiện dần và độ mờ phủ khá giống nhau",
-    "Nền trống, thiếu chiều sâu và chi tiết bề mặt tuyết",
+    "Dấu chân nhỏ và thưa, khó đọc ở khung đầu",
+    "Hình dạng dấu chân hơi giống hình elip, thiếu chi tiết gót và mũi giày",
+    "Nền tuyết phẳng và ít chi tiết, thiếu độ sâu và bóng đổ của vết lún",
+    "Hạt tuyết rơi đều, một vài hạt sáng chói gây nhiễu",
+    "Khung cuối gần như mất hết dấu chân nên khó thấy giai đoạn bị phủ dần",
     "nền tuyết phẳng, ít gợn"
    ],
    "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
@@ -7509,15 +7511,14 @@
    ],
    "dung_chung": true,
    "trang_thai": "Đạt QA",
-   "diem_qa": 6.3,
+   "diem_qa": 6.4,
    "xep_loai": "PASS STANDARD",
    "loi_can_sua": [
-    "Không có khuôn mặt hay nhân vật nào để ánh cam hắt lên, nên chưa thể hiện được yêu cầu hắt sáng lên mặt",
-    "Tàn lửa rất mờ và thưa, khó thấy chuyển động giữa các khung",
-    "Ngọn lửa gần như giống hệt nhau ở bốn mốc thời gian, thiếu nhấp nháy rõ rệt",
-    "Lều và các khúc gỗ khá thô, hình khối đơn giản, vật liệu phẳng",
-    "Ánh sáng lên lều và mặt đất hơi phẳng, thiếu bóng đổ động theo lửa",
-    "Nhiễu hạt lớn làm cảnh hơi bẩn"
+    "Không có khuôn mặt/nhân vật nên không thấy ánh cam hắt lên mặt người",
+    "Tàn lửa rất nhỏ và mờ, khó thấy chuyển động giữa các mốc thời gian",
+    "Các khung gần như giống hệt nhau, ngọn lửa thiếu biến đổi rõ rệt",
+    "Lều và khúc gỗ dạng khối thô, ánh sáng cam hắt lên chúng yếu",
+    "Vòng đá quanh lửa hơi nhỏ và thiếu chi tiết"
    ],
    "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
    "tu_kiem_tra": "đã xem 4 mốc: 4 tấm lửa shader cộng màu chập chờn, tàn lửa bay lên, khói mỏng, đèn điểm cam dao động hắt lên khúc gỗ/lều"
@@ -7744,19 +7745,20 @@
     "KA17"
    ],
    "dung_chung": true,
-   "trang_thai": "Cần sửa (FAIL)",
-   "diem_qa": 4.5,
-   "xep_loai": "FAIL",
+   "trang_thai": "Đạt QA",
+   "diem_qa": 6.3,
+   "xep_loai": "PASS STANDARD",
    "loi_can_sua": [
-    "Chữ trông như font in sạch, không phải nét phấn vẽ tay; thiếu kết cấu phấn, nét thô và độ trong không đều",
-    "Không thấy bụi phấn rơi ở bất kỳ mốc thời gian nào",
-    "Chữ hiện dần theo kiểu gõ chữ (typewriter), không có cảm giác nét phấn đang được vẽ",
-    "Chữ không bám theo bề mặt gạch, không bị khuyết ở khe vữa; trông như lớp phủ phẳng đặt lên tường",
-    "Tường gạch quá đều, mang tính họa tiết lặp lại, ánh sáng phẳng, thiếu không khí bí ẩn điện ảnh (không có vignette, bóng đổ hay ánh sáng xiên)",
-    "Có một vài hạt nhiễu nhỏ ở đầu chữ nhưng quá yếu, không đủ tạo cảm giác bụi phấn"
+    "Chữ nhỏ, nằm lệch sát mép trái và chiếm ít diện tích tường",
+    "Nét chữ là font sạch, không giống nét phấn vẽ tay; thiếu độ xù xì, đậm nhạt",
+    "Bụi phấn rơi gần như không thấy rõ",
+    "Ánh sáng tường phẳng, ít bóng đổ và ít điểm nhấn điện ảnh",
+    "Gạch lặp đều, thiếu vết bẩn và độ mòn",
+    "Dấu tiếng Việt ở các khung giữa bị vỡ (AI, VÀO`) khi chữ đang hiện",
+    "chữ vẫn dựa trên glyph DejaVu Sans (méo tay), chưa phải nét viết liền"
    ],
    "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
-   "tu_kiem_tra": "đã xem 4 mốc: chữ phấn tiếng Việt có dấu hiện dần từ trái sang phải trên tường gạch, đầu phấn di chuyển, bụi phấn rơi (opts.text)"
+   "tu_kiem_tra": "SỬA FAIL QA (chữ như font in): chữ phấn vẽ tay trên canvas — từng ký tự lệch góc/chân chữ/cỡ, nét viền thô dày mỏng không đều (3 lượt strokeText jitter), hạt phấn alpha không đều theo vệt xước chéo hướng kéo phấn, lỗ rỗ 20%, bụi mờ dưới nét; mép hiện chữ mềm; 600 hạt bụi rơi có trọng lực + trôi ngang, bung bụi tại các mốc times 0.4/1.5/2.8, bụi đọng thành vệt dưới chân tường; đã xem contact sheet + crop 1920px"
   },
   {
    "id": "FX017",
@@ -7812,12 +7814,12 @@
    "diem_qa": 6.4,
    "xep_loai": "PASS STANDARD",
    "loi_can_sua": [
-    "Chuỗi xoắn bị cắt ở đỉnh khung hình, không thấy trọn vẹn",
-    "Nhãn dữ liệu (SNP, STR, mtDNA, Y-DNA) nhỏ, mờ, khó đọc và trôi nổi rời rạc",
-    "Sàn xám phẳng và mép sàn làm giảm không khí điện ảnh",
-    "Màu tím hồng pha xanh lam, lệch một chút so với yêu cầu xanh lam",
-    "Vòng quét mảnh, thiếu nổi bật, độ phát sáng (bloom) yếu",
-    "Các nút dữ liệu chưa rõ, chủ yếu là chữ nhãn"
+    "Nền có dải xám phẳng chia đôi khung hình, trông như lỗi dựng và làm giảm không khí điện ảnh",
+    "Nhãn dữ liệu (SNP, STR, mtDNA, Y-STR) nhỏ, mờ, rải rác, một số bị chuồng lên chuỗi xoắn nên khó đọc",
+    "Chuỗi ADN bị cắt ở mép trên và dưới khung, không thấy toàn bộ",
+    "Vòng tròn quét (ring) mảnh, yếu, không đồng đều giữa các khung",
+    "Màu chủ đạo pha tím/hồng nhiều, hơi lệch so với yêu cầu xanh lam",
+    "Các nút dữ liệu còn đơn giản, chưa có kết nối hay đường dẫn tới nhãn"
    ],
    "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
    "tu_kiem_tra": "đã xem 4 mốc: chuỗi xoắn kép InstancedMesh phát sáng xoay, vòng quét chạy lên, nhãn A-T/G-C/STR/SNP bay quanh"

@@ -7679,5 +7679,147 @@
    "Tông màu xám xanh tối tạo không khí u ám, bí ẩn",
    "Địa hình khe đất hai bên sườn dốc nhận ra được"
   ]
+ },
+ "BC026:8c65254112241a49:v1": {
+  "score": 6.4,
+  "recognizable": true,
+  "safety_ok": true,
+  "period_ok": true,
+  "issues": [
+   "Khói công nghiệp chưa dày, chỉ có vài vệt mờ nhỏ gần ống khói nên chưa bao phủ không gian",
+   "Nhà máy ít chi tiết, khối hộp đơn giản, thiếu cửa sổ và công trình phụ",
+   "Bụi cây hầu hết là cây trụi thô, thiếu bụi rậm thấp",
+   "Sườn đồi lặp họa tiết, đá lặp lại và mặt cỏ phẳng",
+   "Đường ray hơi sạch, không có đá dăm hay cỏ dại hai bên",
+   "Ảnh preview ở dạng stereo cạnh nhau, hơi nhiễu hạt"
+  ],
+  "strengths": [
+   "Bố cục một điểm tụ dọc theo đường ray tạo chiều sâu mạnh",
+   "Ánh sáng ngược và sương mù tạo không khí u ám bí ẩn đúng phong cách điện ảnh",
+   "Cột điện, dây điện và ống khói gợi đúng bối cảnh công nghiệp thập niên 1930",
+   "Khe đất hai bên dốc rõ, đường ray có tà vẹt đều",
+   "Tông màu xám xanh trầm nhất quán"
+  ]
+ },
+ "BC036:892316320614eebe:v1": {
+  "score": 6.2,
+  "recognizable": true,
+  "safety_ok": true,
+  "period_ok": true,
+  "issues": [
+   "Không thấy toa hạng nhất bọc gỗ và rèm nhung như mô tả, chỉ có đầu máy hơi nước ở xa",
+   "Mái vòm sắt chỉ là khung lưới mảnh, thiếu chi tiết kết cấu và độ dày",
+   "Tường gạch bên trái phẳng, chất liệu đơn điệu, ít chi tiết",
+   "Đầu máy nhỏ, mờ, nằm sâu trong sương nên khó đọc chi tiết",
+   "Hai khung hình trái/phải gần như giống nhau, không thể hiện chuyển động",
+   "Biển hiệu ga và cửa chưa có chi tiết rõ"
+  ],
+  "strengths": [
+   "Không khí đêm sương bí ẩn, ánh sáng tối điện ảnh",
+   "Đèn gas đường phố có quầng sáng ấm đẹp",
+   "Khói hơi nước từ đầu máy tạo cảm giác sống động",
+   "Sàn lát gạch có lưới và vạch an toàn tạo chiều sâu phối cảnh",
+   "Bầu trời sao qua mái vòm, đúng phong cách thế kỷ 19"
+  ]
+ },
+ "FX003:4ce195d7c7abde72:v1": {
+  "score": 6.3,
+  "recognizable": true,
+  "safety_ok": true,
+  "period_ok": true,
+  "issues": [
+   "Vignette tối viền khá yếu, các góc chưa tối rõ nên hiệu ứng lưu trữ chưa mạnh",
+   "Vết xước chỉ là vài đường dọc mảnh, thưa và lặp lại, thiếu bụi, đốm và nhấp nháy",
+   "Hạt phim dạng nhiễu mịn đều, hơi giống vải dệt, ít thay đổi giữa các khung",
+   "Chuyển động giữa các mốc thời gian khó nhận ra, chưa có flicker hay rung khung",
+   "Cảnh nền (ghế, tranh trắng) đơn giản, ánh sáng phẳng nên thiếu không khí bí ẩn"
+  ],
+  "strengths": [
+   "Nhận ra ngay lớp phủ hạt phim lên cảnh, tạo cảm giác tư liệu cũ",
+   "Tông màu xám nâu khử bão hòa hợp phong cách lưu trữ",
+   "Vết xước dọc xuất hiện ở vị trí khác nhau giữa các khung, gợi chuyển động",
+   "Không có nội dung nhạy cảm, bố cục rõ ràng, chủ thể vẫn đọc được qua lớp hạt"
+  ]
+ },
+ "FX005:67362b921793b801:v1": {
+  "score": 6.3,
+  "recognizable": true,
+  "safety_ok": true,
+  "period_ok": true,
+  "issues": [
+   "Dấu chân nhỏ và thưa, khó đọc ở khung đầu",
+   "Hình dạng dấu chân hơi giống hình elip, thiếu chi tiết gót và mũi giày",
+   "Nền tuyết phẳng và ít chi tiết, thiếu độ sâu và bóng đổ của vết lún",
+   "Hạt tuyết rơi đều, một vài hạt sáng chói gây nhiễu",
+   "Khung cuối gần như mất hết dấu chân nên khó thấy giai đoạn bị phủ dần"
+  ],
+  "strengths": [
+   "Thể hiện rõ chuỗi dấu chân hiện dần rồi mờ đi theo các mốc thời gian",
+   "Tông màu lạnh xanh xám tạo không khí bí ẩn và điện ảnh",
+   "Hiệu ứng tuyết rơi và sương mù tạo chiều sâu",
+   "Dấu chân dẫn mắt vào xa theo phối cảnh",
+   "Bố cục sạch và an toàn, dùng được làm cảnh chuyển hoặc lớp phủ"
+  ]
+ },
+ "FX009:2bf460e3320a01d8:v1": {
+  "score": 6.4,
+  "recognizable": true,
+  "safety_ok": true,
+  "period_ok": true,
+  "issues": [
+   "Không có khuôn mặt/nhân vật nên không thấy ánh cam hắt lên mặt người",
+   "Tàn lửa rất nhỏ và mờ, khó thấy chuyển động giữa các mốc thời gian",
+   "Các khung gần như giống hệt nhau, ngọn lửa thiếu biến đổi rõ rệt",
+   "Lều và khúc gỗ dạng khối thô, ánh sáng cam hắt lên chúng yếu",
+   "Vòng đá quanh lửa hơi nhỏ và thiếu chi tiết"
+  ],
+  "strengths": [
+   "Nhận ra ngay lửa trại với củi xếp và vòng đá",
+   "Ánh sáng cam ấm tương phản mạnh với nền tối, không khí bí ẩn",
+   "Có quầng sáng và hạt tàn bay nhẹ tạo chiều sâu",
+   "Bố cục có lều và khúc gỗ tạo bối cảnh cắm trại",
+   "Bóng đổ và nền đất hợp lý"
+  ]
+ },
+ "FX016:46a13a53b9e236e0:v1": {
+  "score": 6.3,
+  "recognizable": true,
+  "safety_ok": true,
+  "period_ok": true,
+  "issues": [
+   "Chữ nhỏ, nằm lệch sát mép trái và chiếm ít diện tích tường",
+   "Nét chữ là font sạch, không giống nét phấn vẽ tay; thiếu độ xù xì, đậm nhạt",
+   "Bụi phấn rơi gần như không thấy rõ",
+   "Ánh sáng tường phẳng, ít bóng đổ và ít điểm nhấn điện ảnh",
+   "Gạch lặp đều, thiếu vết bẩn và độ mòn",
+   "Dấu tiếng Việt ở các khung giữa bị vỡ (AI, VÀO`) khi chữ đang hiện"
+  ],
+  "strengths": [
+   "Chữ hiện dần theo từng mốc, đọc được câu tiếng Việt hoàn chỉnh ở khung cuối",
+   "Tường gạch đỏ sẫm tạo không khí tối, bí ẩn",
+   "Tương phản chữ trắng trên gạch tốt, dễ đọc",
+   "Có vệt bụi phấn nhẹ quanh chữ"
+  ]
+ },
+ "FX018:e66f572071f783d9:v1": {
+  "score": 6.4,
+  "recognizable": true,
+  "safety_ok": true,
+  "period_ok": true,
+  "issues": [
+   "Nền có dải xám phẳng chia đôi khung hình, trông như lỗi dựng và làm giảm không khí điện ảnh",
+   "Nhãn dữ liệu (SNP, STR, mtDNA, Y-STR) nhỏ, mờ, rải rác, một số bị chuồng lên chuỗi xoắn nên khó đọc",
+   "Chuỗi ADN bị cắt ở mép trên và dưới khung, không thấy toàn bộ",
+   "Vòng tròn quét (ring) mảnh, yếu, không đồng đều giữa các khung",
+   "Màu chủ đạo pha tím/hồng nhiều, hơi lệch so với yêu cầu xanh lam",
+   "Các nút dữ liệu còn đơn giản, chưa có kết nối hay đường dẫn tới nhãn"
+  ],
+  "strengths": [
+   "Nhận ra ngay chuỗi xoắn kép ADN phát sáng kiểu hologram",
+   "Các cặp bazơ và nút cầu rõ ràng, cấu trúc xoắn đều",
+   "Có chuyển động xoay và vòng quét thay đổi giữa các mốc thời gian",
+   "Nền tối với quầng sáng xanh tạo cảm giác khoa học bí ẩn",
+   "Nhãn G-C, A-T phù hợp chủ đề pháp y/di truyền"
+  ]
  }
 }

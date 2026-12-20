@@ -645,11 +645,11 @@ const BC026 = { name: 'Khe đường sắt Cleveland 1930s', build(K, o = {}) {
   G.add(grass(K, scatter(1400, 6, r => { const sx = r() < .5 ? -1 : 1, x = sx * (3 + r() * 9), z = 12 - r() * 40; return [x, cut(x, z), z, .7 + r() * .6]; }), '#6a6640', .45));
   G.add(bareTrees(K, scatter(26, 7, r => { const sx = r() < .5 ? -1 : 1, x = sx * (7 + r() * 12), z = 6 - r() * 60; return [x, cut(x, z), z, 1 + r() * .7, r() * 6]; }), { color: '#3a3430', seed: 4 }));
   // nhà máy + ống khói gạch trên mép khe, khói công nghiệp
-  const fac = []; for (let i = 0; i < 5; i++) { const sx = i % 2 ? 1 : -1, x = sx * (15 + i * 2), z = -26 - i * 9; G.add(building(K, { w: 16, h: 10 + i * 2, d: 12, key: 'fac' + i, base: '#4a3a30', brick: true, lit: 0, x, z, ry: sx * .2, seed: 50 + i }).translateY(9)); fac.push([x + sx * -4, 9 + 10 + i * 2, z]); }
+  const fac = []; for (let i = 0; i < 5; i++) { const sx = i % 2 ? 1 : -1, x = sx * (25 + i * 2), z = -26 - i * 9; G.add(building(K, { w: 16, h: 10 + i * 2, d: 12, key: 'fac' + i, base: '#4a3a30', brick: true, lit: 0, x, z, ry: sx * .2, seed: 50 + i }).translateY(8.4)); fac.push([x + sx * -4, 9 + 10 + i * 2, z]); }
   const smokeM = new THREE.MeshBasicMaterial({ map: T.fog(K), color: '#3a3632', transparent: true, opacity: .7, depthWrite: false }); const puffs = [];
   for (const [x, y, z] of fac.slice(0, 3)) { G.add(K.cyl(.7, 1, 14, M.std(K, 'stone', '#ffffff', { map: T.brick(K, '#5a3428', [1, 6]) }), x, y + 7 - 4, z, 12)); for (let k = 0; k < 6; k++) { const p = new THREE.Mesh(new THREE.PlaneGeometry(8, 8), smokeM); p.position.set(x + k * 2.2, y + 10 + k * 1.6, z); p.userData.k = k; p.userData.o = [x, y + 10, z]; puffs.push(p); G.add(p); } }
   G.add(fogLayers(K, { n: 10, area: [60, 60], y: [2, 10], size: [20, 6], color: '#7a766c', op: .22, c: [0, -30] }));
-  return finish(G, { view: { pos: [.2, 1.65, 9], aim: [-.6, 5.2, -30], fov: 50 }, env: 'fog', times: [0, 4], aper: 3,
+  return finish(G, { view: { pos: [.2, 1.65, 12], aim: [-.6, 7.5, -30], fov: 58 }, env: 'fog', times: [0, 4], aper: 3,
     light: { sun: '#e0d4b8', sunI: .8, sunDir: [6, 10, 4], fill: .35, sky: '#8a8a84', ground: '#2a2418', shadowExtent: 24 }, atmo: atmo({ bg: '#7e7c74', fog: ['#7e7c74', 18, 150], envI: .16 }),
     extra: (t, c) => { for (const p of puffs) { const u = (p.userData.k / 6 + t * .04) % 1; p.position.set(p.userData.o[0] + u * 14, p.userData.o[1] + u * 9, p.userData.o[2]); p.scale.setScalar(.6 + u * 1.8); p.material.opacity = .7 * (1 - u * .6); if (c && c.camera) p.quaternion.copy(c.camera.quaternion); } } });
 } };
@@ -851,20 +851,26 @@ const BC036 = { name: 'Ga tàu Dijon & toa hạng nhất đêm 1890', async buil
   const pf = M.std(K, 'stone', '#ffffff', { map: T.tiles(K, '#6a645a', '#5a5650', [4, 40], '#3a3632') }); G.add(K.box(6, .9, 100, pf, -5.5, .45, -30)); G.add(K.box(.3, .92, 100, K.mat('stone', '#8a8478'), -2.6, .46, -30));
   for (const rx of [-.72, .72]) G.add(K.box(.07, .14, 120, K.mat('metal', '#5a5048', { rough: .4 }), rx, .2, -30)); G.add(inst(K, new THREE.BoxGeometry(2.4, .12, .22), K.mat('wood', '#2a2018'), Array.from({ length: 160 }, (_, i) => ({ p: [0, .07, 20 - i * .62] }))));
   // mái vòm khung sắt + kính
-  const iron = K.mat('metal', '#2a2c30', { rough: .55 }); const arches = [];
+  const iron = K.mat('metal', '#4a4c52', { rough: .5 }); const arches = [];
   for (let i = 0; i < 12; i++) arches.push({ p: [-1.5, 7, 12 - i * 8] }); const archGeo = new THREE.TorusGeometry(11, .18, 6, 30, Math.PI); G.add(inst(K, archGeo, iron, arches));
   const cols2 = []; for (let i = 0; i < 12; i++) for (const sx of [-12.5, 9.5]) cols2.push({ p: [sx, 3.5, 12 - i * 8] }); G.add(inst(K, new THREE.CylinderGeometry(.14, .18, 7, 8), iron, cols2));
-  const roof = new THREE.Mesh(new THREE.CylinderGeometry(11, 11, 96, 30, 1, true, -Math.PI / 2, Math.PI), new THREE.MeshStandardMaterial({ color: '#2a3038', roughness: .3, metalness: .3, transparent: true, opacity: .55, side: THREE.DoubleSide, depthWrite: false })); roof.rotation.x = Math.PI / 2; roof.position.set(-1.5, 7, -32); G.add(roof);
+  const roof = new THREE.Mesh(new THREE.CylinderGeometry(11, 11, 96, 30, 1, true, -Math.PI / 2, Math.PI), new THREE.MeshStandardMaterial({ color: '#3a4658', emissive: '#0e121a', roughness: .35, metalness: .2, transparent: true, opacity: .45, side: THREE.DoubleSide, depthWrite: false })); roof.rotation.x = Math.PI / 2; roof.position.set(-1.5, 7, -32); G.add(roof);
   const purl = []; for (let k = 1; k < 10; k++) { const a = k / 10 * Math.PI; purl.push({ p: [-1.5 + Math.cos(a) * 11, 7 + Math.sin(a) * 11, -32] }); } G.add(inst(K, new THREE.BoxGeometry(.12, .12, 96), iron, purl));
+  // đèn hồ quang treo dưới mái (ga lớn châu Âu 1880s–1890s) chiếu sáng khung sắt
+  for (let i = 0; i < 5; i++) { const z = 4 - i * 12, lg = new THREE.Group(); lg.position.set(-2.5, 0, z); lg.add(K.cyl(.012, .012, 6.5, iron, 0, 14.6, 0, 4)); lg.add(K.cyl(.05, .35, .3, iron, 0, 11.3, 0, 10)); const gl = K.sph(.22, M.glow('#f4ecd8', { tm: false }), 0, 11.0, 0, 12); lg.add(gl); lg.add(bulb(K, '#f0e4c8', .02, 1.6).translateY(11)); lg.add(pointL('#f0e0c0', 26, 26, [0, 10.8, 0], { decay: 1.3, shadow: i === 1 })); G.add(lg); }
+  dirL(G, '#7a8ab0', .5, [6, 20, 10], { target: [-2, 0, -20], ext: 30, shadow: false });
+  // tường nhà ga đá bên trái, cửa sổ vòm sáng ấm
+  const wallM = M.std(K, 'stone', '#ffffff', { map: T.plaster(K, '#8a8070', [6, 2]) }); G.add(K.box(.5, 7, 100, wallM, -8.6, 3.5, -30));
+  for (let i = 0; i < 10; i++) { const z = 6 - i * 9; G.add(plane(K, 1.4, 2.6, M.glow(i % 3 === 1 ? '#1a1a1e' : '#ffc070', { tm: i % 3 === 1 }), -8.34, 2.4, z, 0, Math.PI / 2)); G.add(K.box(.12, .2, 1.7, K.mat('stone', '#b0a690'), -8.3, 3.8, z)); }
   // đèn gas sân ga + biển ga
-  for (let i = 0; i < 6; i++) { const l = gasLamp(K, { h: 3.4, I: 9, dist: 12, shadow: i === 1, color: '#ffc070' }); l.position.set(-4.2, .9, 3 - i * 9); G.add(l); }
+  for (let i = 0; i < 6; i++) { const l = gasLamp(K, { h: 3.4, I: 14, dist: 14, shadow: i === 1, color: '#ffc070' }); l.position.set(-4.2, .9, 3 - i * 9); G.add(l); }
   const sg = plane(K, 2.6, .5, M.glow('#ffffff', { map: T.sign(K, 'dijon', 'DIJON', { bg: '#1a2a44', fg: '#f0e8d0', glow: false, font: 'bold 80px "DejaVu Serif"', border: '#c8b070' }) }), -5.5, 3.6, -2, 0, Math.PI / 2); G.add(sg); G.add(K.box(.06, 2.7, .06, iron, -5.5, 2.3, -3.2)); G.add(K.box(.06, 2.7, .06, iron, -5.5, 2.3, -.8));
   G.add(K.box(.5, .45, 1.8, K.mat('wood', '#4a3020'), -6.8, 1.12, 2)); // ghế băng
   // toa tàu (PT002 nếu có) + ánh cửa sổ toa
   try { const tr = await K.get('PT002'); tr.object.position.set(0, .26, -18); G.add(tr.object); } catch (e) { const c = new THREE.Group(); c.add(K.box(2.8, 3, 16, K.mat('wood', '#3a2418'), 0, 2.2, -16)); G.add(c); }
   for (let i = 0; i < 6; i++) G.add(pointL('#ffb860', 1.6, 4, [-1.8, 2.4, -6 - i * 3.5]));
   G.add(fogLayers(K, { n: 14, area: [20, 80], y: [1, 7], size: [12, 4], color: '#c8c0b0', op: .14, c: [0, -30] })); hemi(G, '#5a6070', '#181410', .6);
-  return finish(G, { view: { pos: [-4.8, 2.55, 9], aim: [-1.2, 2.4, -20], fov: 48 }, ownLights: true, times: [0, 3], aper: 4, atmo: atmo({ fog: ['#16161a', 15, 90], envI: .12 }) });
+  return finish(G, { view: { pos: [-4.8, 2.55, 9], aim: [-1.4, 3.4, -20], fov: 52 }, ownLights: true, times: [0, 3], aper: 4, atmo: atmo({ fog: ['#22222a', 18, 100], envI: .18 }) });
 } };
 
 const BC037 = { name: 'Xưởng chế tạo máy quay phim 1888', build(K, o = {}) {

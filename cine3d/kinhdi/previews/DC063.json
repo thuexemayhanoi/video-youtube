@@ -1,18 +1,18 @@
 {
  "id": "DC063",
  "name": "Lều cắm trại nhỏ bị sập",
- "buildMs": 88,
- "tris": 8944,
- "meshes": 27,
+ "buildMs": 87,
+ "tris": 9136,
+ "meshes": 28,
  "size": [
-  37.29,
-  4.58,
-  37.29
+  37.72,
+  4.71,
+  37.72
  ],
  "times": [
   0
  ],
  "ok": true,
- "renderMs": 1700,
+ "renderMs": 1720,
  "errors": []
 }

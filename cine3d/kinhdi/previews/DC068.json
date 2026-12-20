@@ -1,18 +1,18 @@
 {
  "id": "DC068",
  "name": "Bếp lò gang 1890s",
- "buildMs": 196,
- "tris": 3066,
- "meshes": 39,
+ "buildMs": 208,
+ "tris": 3078,
+ "meshes": 40,
  "size": [
-  51.98,
-  27.67,
-  31.68
+  34.57,
+  18.4,
+  21.26
  ],
  "times": [
   0
  ],
  "ok": true,
- "renderMs": 1452,
+ "renderMs": 1516,
  "errors": []
 }

@@ -1,8 +1,8 @@
 # CHECKPOINT · Asset Bible 320
 
-Cập nhật 2026-12-20 16:19 UTC · nhánh `kenh-kinh-di/asset-bible-320` (tạo từ `kenh-kinh-di/matrix-30-vu-an`). Sinh bởi `tools/build_bible.py`.
+Cập nhật 2026-12-20 16:22 UTC · nhánh `kenh-kinh-di/asset-bible-320` (tạo từ `kenh-kinh-di/matrix-30-vu-an`). Sinh bởi `tools/build_bible.py`.
 
-**Tổng: 275/320 đã dựng · 269/320 đạt QA ≥ 5 · video có ánh xạ: 30/30.**
+**Tổng: 275/320 đã dựng · 270/320 đạt QA ≥ 5 · video có ánh xạ: 30/30.**
 
 | Hạng mục | Kế hoạch | Đã dựng | Đạt QA | Còn thiếu (ID) |
 |---|---|---|---|---|
@@ -12,7 +12,7 @@ Cập nhật 2026-12-20 16:19 UTC · nhánh `kenh-kinh-di/asset-bible-320` (tạ
 | DC Đạo cụ, đồ vật | 75 | 60 | 59 | DC056, DC061, DC062, DC063, DC064, DC065, DC066, DC067, DC068, DC069 … |
 | PT Phương tiện | 15 | 15 | 15 | — |
 | HC Hoạt cảnh nhân vật | 30 | 0 | 0 | HC001, HC002, HC003, HC004, HC005, HC006, HC007, HC008, HC009, HC010 … |
-| FX Hiệu ứng hình ảnh | 25 | 25 | 24 | FX016 |
+| FX Hiệu ứng hình ảnh | 25 | 25 | 25 | — |
 | AT Hiệu ứng âm thanh | 35 | 35 | 35 | — |
 | NH Nhạc nền | 10 | 10 | 10 | — |
 | DH Đồ họa, bản đồ, hồ sơ | 15 | 15 | 15 | — |
@@ -32,6 +32,7 @@ Cập nhật 2026-12-20 16:19 UTC · nhánh `kenh-kinh-di/asset-bible-320` (tạ
 | 8 (BC021–BC045, DC021–DC040) | 2026-12-20 16:09 | 25 bối cảnh còn lại + 20 đạo cụ |  |
 | 9 (DH001–DH015, NV/TP v2) | 2026-12-20 16:16 | 15 đồ họa PIL + Natural Earth; rig người v2 (mặt, mũ, tư thế), render lại 70 NV/TP |  |
 | 10 (DC041–DC060, sửa DC031, nâng 5 BC) | 2026-12-20 16:19 | 20 đạo cụ mới; mặt nạ chì cong; BC007/012/017/018/019 sáng hơn, thêm chi tiết thời kỳ |  |
+| 11 (sửa FX016, nâng BC023/026/036) | 2026-12-20 16:22 | chữ phấn vẽ tay + bụi phấn; giường tầng rõ; sườn đồi ô-liu + nhà máy; mái vòm ga Dijon |  |
 
 ## Tiếp tục từ đây (phiên mới)
 

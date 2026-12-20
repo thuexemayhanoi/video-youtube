@@ -1,7 +1,7 @@
 {
  "id": "HC006",
  "name": "Đứng nhìn ra biển",
- "buildMs": 106,
+ "buildMs": 108,
  "tris": 22634,
  "meshes": 115,
  "size": [
@@ -16,6 +16,6 @@
   3
  ],
  "ok": true,
- "renderMs": 2959,
+ "renderMs": 3062,
  "errors": []
 }

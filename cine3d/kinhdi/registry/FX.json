@@ -403,8 +403,10 @@
   ],
   "shared": true,
   "status": "built",
-  "self_check": "đã xem 4 mốc: chữ phấn tiếng Việt có dấu hiện dần từ trái sang phải trên tường gạch, đầu phấn di chuyển, bụi phấn rơi (opts.text)",
-  "issues": []
+  "self_check": "SỬA FAIL QA (chữ như font in): chữ phấn vẽ tay trên canvas — từng ký tự lệch góc/chân chữ/cỡ, nét viền thô dày mỏng không đều (3 lượt strokeText jitter), hạt phấn alpha không đều theo vệt xước chéo hướng kéo phấn, lỗ rỗ 20%, bụi mờ dưới nét; mép hiện chữ mềm; 600 hạt bụi rơi có trọng lực + trôi ngang, bung bụi tại các mốc times 0.4/1.5/2.8, bụi đọng thành vệt dưới chân tường; đã xem contact sheet + crop 1920px",
+  "issues": [
+   "chữ vẫn dựa trên glyph DejaVu Sans (méo tay), chưa phải nét viết liền"
+  ]
  },
  {
   "id": "FX017",

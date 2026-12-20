@@ -145,7 +145,7 @@ A.HC006 = { name: 'Đứng nhìn ra biển', build(K) {
   const root = stage(K, { floorC: '#5a5448', wall: false }), a = actor(K, 'NV008', { hold: null }); a.rotation.y = Math.PI; root.add(a);
   const sea = new THREE.Mesh(new THREE.PlaneGeometry(30, 18, 60, 30), mat(K, 'water', '#2c3d48')); sea.rotation.x = -Math.PI / 2; sea.position.set(0, -.15, -10); root.add(sea);
   const sp = sea.geometry.attributes.position, s0 = sp.array.slice(), H = HH(a), base = addPose(H.base, { head: [-.05, 0, 0] });
-  return clip({ object: root, env: 'fog', view: { pos: [1.5, 1.45, 2.3], aim: [-.2, 1.15, -1.5], fov: 34 } }, 4, (u, t) => {
+  return clip({ object: root, env: 'fog', view: { pos: [2.0, 1.35, 3.0], aim: [-.1, 1.0, -1.2], fov: 34 } }, 4, (u, t) => {
     for (let i = 0; i < sp.count; i++) sp.array[i * 3 + 2] = Math.sin(s0[i * 3] * .8 + u / 4 * TAU) * .08 + Math.sin(s0[i * 3 + 1] * 1.3 - u / 2 * TAU) * .05; sp.needsUpdate = true;
     pose(C(a), idlePose(C(a), t, lookAt(base, Math.sin(u / 4 * TAU) * .35, .02))); const g = Math.sin(u / 4 * TAU) * .5 + Math.sin(u * TAU) * .25;
     if (H.coatSkirt) { H.coatSkirt.rotation.x = .07 + g * .05; H.coatSkirt.rotation.z = g * .035; H.coatSkirt.scale.x = 1 + g * .03; } }); } };
