@@ -1,0 +1,18 @@
+{
+ "id": "BC011",
+ "name": "Phòng khách sạn châu Âu (1970)",
+ "buildMs": 132,
+ "tris": 864,
+ "meshes": 50,
+ "size": [
+  3.65,
+  2.7,
+  4.65
+ ],
+ "times": [
+  0
+ ],
+ "ok": true,
+ "renderMs": 2450,
+ "errors": []
+}

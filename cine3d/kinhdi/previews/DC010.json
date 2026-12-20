@@ -1,0 +1,18 @@
+{
+ "id": "DC010",
+ "name": "Phong bì & thư nặc danh",
+ "buildMs": 179,
+ "tris": 1712,
+ "meshes": 19,
+ "size": [
+  15.32,
+  7.74,
+  8.05
+ ],
+ "times": [
+  0
+ ],
+ "ok": true,
+ "renderMs": 1354,
+ "errors": []
+}

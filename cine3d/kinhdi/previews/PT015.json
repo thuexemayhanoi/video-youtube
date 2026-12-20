@@ -1,0 +1,19 @@
+{
+ "id": "PT015",
+ "name": "Xe điện New Orleans 1919",
+ "buildMs": 90,
+ "tris": 8986,
+ "meshes": 99,
+ "size": [
+  60,
+  6.9,
+  60
+ ],
+ "times": [
+  0,
+  1
+ ],
+ "ok": true,
+ "renderMs": 1691,
+ "errors": []
+}

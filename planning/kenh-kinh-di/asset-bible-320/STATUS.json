@@ -42,14 +42,17 @@
   "DC": {
    "ten": "Đạo cụ, đồ vật",
    "ke_hoach": 75,
-   "da_dung": 0,
-   "dat_qa": 0,
-   "diem_tb": null,
-   "moi": 0,
+   "da_dung": 20,
+   "dat_qa": 17,
+   "diem_tb": 6.08,
+   "moi": 20,
    "tai_su_dung": 0,
    "dieu_chinh": 0,
    "bands": {
-    "—": 75
+    "PASS STANDARD": 13,
+    "PASS BASIC": 4,
+    "—": 57,
+    "FAIL": 1
    }
   },
   "PT": {
@@ -94,12 +97,12 @@
   "AT": {
    "ten": "Hiệu ứng âm thanh",
    "ke_hoach": 35,
-   "da_dung": 0,
+   "da_dung": 35,
    "dat_qa": 0,
    "diem_tb": null,
-   "moi": 0,
+   "moi": 14,
    "tai_su_dung": 0,
-   "dieu_chinh": 0,
+   "dieu_chinh": 21,
    "bands": {
     "—": 35
    }
@@ -133,10 +136,10 @@
  },
  "total": {
   "ke_hoach": 320,
-  "da_dung": 0,
-  "dat_qa": 0,
-  "moi": 0,
+  "da_dung": 55,
+  "dat_qa": 17,
+  "moi": 34,
   "tai_su_dung": 0,
-  "dieu_chinh": 0
+  "dieu_chinh": 21
  }
 }

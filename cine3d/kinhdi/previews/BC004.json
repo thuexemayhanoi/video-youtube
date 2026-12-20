@@ -1,0 +1,18 @@
+{
+ "id": "BC004",
+ "name": "Tòa soạn báo",
+ "buildMs": 89,
+ "tris": 2186,
+ "meshes": 84,
+ "size": [
+  14,
+  3.8,
+  12.01
+ ],
+ "times": [
+  0
+ ],
+ "ok": true,
+ "renderMs": 2291,
+ "errors": []
+}

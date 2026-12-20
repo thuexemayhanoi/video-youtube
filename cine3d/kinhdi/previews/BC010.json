@@ -1,0 +1,19 @@
+{
+ "id": "BC010",
+ "name": "Thung lũng Isdal",
+ "buildMs": 137,
+ "tris": 47594,
+ "meshes": 26,
+ "size": [
+  600,
+  600,
+  600
+ ],
+ "times": [
+  0,
+  3
+ ],
+ "ok": true,
+ "renderMs": 2040,
+ "errors": []
+}

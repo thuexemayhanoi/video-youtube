@@ -1,0 +1,19 @@
+{
+ "id": "PT004",
+ "name": "Tàu tiếp tế hơi nước 1900",
+ "buildMs": 103,
+ "tris": 22922,
+ "meshes": 33,
+ "size": [
+  420,
+  25.77,
+  420
+ ],
+ "times": [
+  0,
+  1
+ ],
+ "ok": true,
+ "renderMs": 2044,
+ "errors": []
+}

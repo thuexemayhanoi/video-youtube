@@ -1,0 +1,19 @@
+{
+ "id": "PT008",
+ "name": "Xe cảnh sát Nhật (kiểu 1980s–2000s, không huy hiệu)",
+ "buildMs": 92,
+ "tris": 6572,
+ "meshes": 46,
+ "size": [
+  60,
+  1.63,
+  60
+ ],
+ "times": [
+  0,
+  1
+ ],
+ "ok": true,
+ "renderMs": 1485,
+ "errors": []
+}

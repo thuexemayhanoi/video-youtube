@@ -1,1 +1,13 @@
-[{"lo":"0","t":"2026-12-20","noi_dung":"Khung kinhdi/ (preview three.js, kit, quy ước), plan 320 tài sản từ phân tích KA01–KA30 (Opus 5.5), công cụ QA + Bible","commit":"a"}]
+[
+ {
+  "lo": "0",
+  "t": "2026-12-20",
+  "noi_dung": "Khung kinhdi/ (preview three.js, kit, quy ước), plan 320 tài sản từ phân tích KA01–KA30 (Opus 5.5), công cụ QA + Bible",
+  "commit": "a"
+ },
+ {
+  "lo": "1 (DC001–DC020)",
+  "t": "2026-12-20 15:47",
+  "noi_dung": "20 đạo cụ đầu + propkit.js, chấm QA"
+ }
+]

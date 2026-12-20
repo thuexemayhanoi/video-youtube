@@ -1,0 +1,18 @@
+{
+ "id": "BC003",
+ "name": "Phòng thẩm vấn",
+ "buildMs": 74,
+ "tris": 712,
+ "meshes": 43,
+ "size": [
+  4.61,
+  3,
+  5
+ ],
+ "times": [
+  0
+ ],
+ "ok": true,
+ "renderMs": 1335,
+ "errors": []
+}

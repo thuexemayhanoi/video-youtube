@@ -1,19 +1,19 @@
 # CHECKPOINT · Asset Bible 320
 
-Cập nhật 2026-12-20 15:30 UTC · nhánh `kenh-kinh-di/asset-bible-320` (tạo từ `kenh-kinh-di/matrix-30-vu-an`). Sinh bởi `tools/build_bible.py`.
+Cập nhật 2026-12-20 15:47 UTC · nhánh `kenh-kinh-di/asset-bible-320` (tạo từ `kenh-kinh-di/matrix-30-vu-an`). Sinh bởi `tools/build_bible.py`.
 
-**Tổng: 0/320 đã dựng · 0/320 đạt QA ≥ 5 · video có ánh xạ: 30/30.**
+**Tổng: 55/320 đã dựng · 17/320 đạt QA ≥ 5 · video có ánh xạ: 30/30.**
 
 | Hạng mục | Kế hoạch | Đã dựng | Đạt QA | Còn thiếu (ID) |
 |---|---|---|---|---|
 | NV Nhân vật 3D | 40 | 0 | 0 | NV001, NV002, NV003, NV004, NV005, NV006, NV007, NV008, NV009, NV010 … |
 | BC Bối cảnh 3D | 45 | 0 | 0 | BC001, BC002, BC003, BC004, BC005, BC006, BC007, BC008, BC009, BC010 … |
 | TP Trang phục | 30 | 0 | 0 | TP001, TP002, TP003, TP004, TP005, TP006, TP007, TP008, TP009, TP010 … |
-| DC Đạo cụ, đồ vật | 75 | 0 | 0 | DC001, DC002, DC003, DC004, DC005, DC006, DC007, DC008, DC009, DC010 … |
+| DC Đạo cụ, đồ vật | 75 | 20 | 17 | DC013, DC015, DC017, DC021, DC022, DC023, DC024, DC025, DC026, DC027 … |
 | PT Phương tiện | 15 | 0 | 0 | PT001, PT002, PT003, PT004, PT005, PT006, PT007, PT008, PT009, PT010 … |
 | HC Hoạt cảnh nhân vật | 30 | 0 | 0 | HC001, HC002, HC003, HC004, HC005, HC006, HC007, HC008, HC009, HC010 … |
 | FX Hiệu ứng hình ảnh | 25 | 0 | 0 | FX001, FX002, FX003, FX004, FX005, FX006, FX007, FX008, FX009, FX010 … |
-| AT Hiệu ứng âm thanh | 35 | 0 | 0 | AT001, AT002, AT003, AT004, AT005, AT006, AT007, AT008, AT009, AT010 … |
+| AT Hiệu ứng âm thanh | 35 | 35 | 0 | AT001, AT002, AT003, AT004, AT005, AT006, AT007, AT008, AT009, AT010 … |
 | NH Nhạc nền | 10 | 0 | 0 | NH001, NH002, NH003, NH004, NH005, NH006, NH007, NH008, NH009, NH010 |
 | DH Đồ họa, bản đồ, hồ sơ | 15 | 0 | 0 | DH001, DH002, DH003, DH004, DH005, DH006, DH007, DH008, DH009, DH010 … |
 
@@ -22,6 +22,7 @@ Cập nhật 2026-12-20 15:30 UTC · nhánh `kenh-kinh-di/asset-bible-320` (tạ
 | Lô | Thời gian | Nội dung | Commit |
 |---|---|---|---|
 | 0 | 2026-12-20 | Khung kinhdi/ (preview three.js, kit, quy ước), plan 320 tài sản từ phân tích KA01–KA30 (Opus 5.5), công cụ QA + Bible | a |
+| 1 (DC001–DC020) | 2026-12-20 15:47 | 20 đạo cụ đầu + propkit.js, chấm QA |  |
 
 ## Tiếp tục từ đây (phiên mới)
 

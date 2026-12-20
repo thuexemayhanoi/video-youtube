@@ -1,0 +1,19 @@
+{
+ "id": "PT014",
+ "name": "Xe kéo nông trại Bavaria chở rơm",
+ "buildMs": 175,
+ "tris": 7920,
+ "meshes": 90,
+ "size": [
+  60,
+  2.34,
+  60
+ ],
+ "times": [
+  0,
+  1
+ ],
+ "ok": true,
+ "renderMs": 3076,
+ "errors": []
+}

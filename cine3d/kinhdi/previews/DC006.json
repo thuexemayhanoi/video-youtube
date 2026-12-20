@@ -1,0 +1,18 @@
+{
+ "id": "DC006",
+ "name": "Đèn bão dầu",
+ "buildMs": 218,
+ "tris": 4036,
+ "meshes": 31,
+ "size": [
+  10.67,
+  6.08,
+  9.04
+ ],
+ "times": [
+  0
+ ],
+ "ok": true,
+ "renderMs": 2501,
+ "errors": []
+}

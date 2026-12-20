@@ -1,0 +1,19 @@
+{
+ "id": "PT010",
+ "name": "Xe ngựa thế kỷ 19 (4 bánh, mui đen, 1 ngựa)",
+ "buildMs": 104,
+ "tris": 9736,
+ "meshes": 127,
+ "size": [
+  60,
+  2.26,
+  60
+ ],
+ "times": [
+  0,
+  1
+ ],
+ "ok": true,
+ "renderMs": 2105,
+ "errors": []
+}

@@ -1,0 +1,19 @@
+{
+ "id": "BC005",
+ "name": "Sườn đèo tuyết Ural đêm",
+ "buildMs": 223,
+ "tris": 59468,
+ "meshes": 28,
+ "size": [
+  600,
+  600,
+  600
+ ],
+ "times": [
+  0,
+  2
+ ],
+ "ok": true,
+ "renderMs": 2683,
+ "errors": []
+}

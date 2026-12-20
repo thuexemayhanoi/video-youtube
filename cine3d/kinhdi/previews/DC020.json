@@ -1,0 +1,18 @@
+{
+ "id": "DC020",
+ "name": "Vali da cổ",
+ "buildMs": 220,
+ "tris": 3254,
+ "meshes": 32,
+ "size": [
+  19.89,
+  11.66,
+  15.42
+ ],
+ "times": [
+  0
+ ],
+ "ok": true,
+ "renderMs": 1614,
+ "errors": []
+}

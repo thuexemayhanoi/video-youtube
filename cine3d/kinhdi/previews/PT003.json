@@ -1,0 +1,19 @@
+{
+ "id": "PT003",
+ "name": "Tàu buồm brigantine 1872",
+ "buildMs": 121,
+ "tris": 23738,
+ "meshes": 40,
+ "size": [
+  420,
+  37.65,
+  420
+ ],
+ "times": [
+  0,
+  1
+ ],
+ "ok": true,
+ "renderMs": 2060,
+ "errors": []
+}

@@ -1,0 +1,19 @@
+{
+ "id": "BC008",
+ "name": "Bãi biển Somerton 1948",
+ "buildMs": 162,
+ "tris": 70824,
+ "meshes": 103,
+ "size": [
+  600,
+  600,
+  600
+ ],
+ "times": [
+  0,
+  3
+ ],
+ "ok": true,
+ "renderMs": 2594,
+ "errors": []
+}

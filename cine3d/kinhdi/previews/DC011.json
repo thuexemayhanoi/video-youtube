@@ -1,0 +1,18 @@
+{
+ "id": "DC011",
+ "name": "Tờ mật mã viết tay",
+ "buildMs": 180,
+ "tris": 1484,
+ "meshes": 19,
+ "size": [
+  11.85,
+  5.95,
+  8
+ ],
+ "times": [
+  0
+ ],
+ "ok": true,
+ "renderMs": 1722,
+ "errors": []
+}

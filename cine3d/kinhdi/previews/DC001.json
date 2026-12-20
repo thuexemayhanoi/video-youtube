@@ -1,0 +1,18 @@
+{
+ "id": "DC001",
+ "name": "Bảng ghim manh mối",
+ "buildMs": 137,
+ "tris": 3280,
+ "meshes": 53,
+ "size": [
+  10.88,
+  4.66,
+  12.9
+ ],
+ "times": [
+  0
+ ],
+ "ok": true,
+ "renderMs": 2225,
+ "errors": []
+}

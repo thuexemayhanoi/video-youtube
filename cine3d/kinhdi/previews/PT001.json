@@ -1,0 +1,19 @@
+{
+ "id": "PT001",
+ "name": "Xe tải quân sự Liên Xô 1950s",
+ "buildMs": 98,
+ "tris": 8976,
+ "meshes": 157,
+ "size": [
+  60,
+  2.52,
+  60
+ ],
+ "times": [
+  0,
+  1
+ ],
+ "ok": true,
+ "renderMs": 1771,
+ "errors": []
+}

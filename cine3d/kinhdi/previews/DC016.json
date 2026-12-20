@@ -1,0 +1,18 @@
+{
+ "id": "DC016",
+ "name": "Ván trượt tuyết gỗ",
+ "buildMs": 202,
+ "tris": 7736,
+ "meshes": 10,
+ "size": [
+  33.28,
+  3.34,
+  33.28
+ ],
+ "times": [
+  0
+ ],
+ "ok": true,
+ "renderMs": 1614,
+ "errors": []
+}

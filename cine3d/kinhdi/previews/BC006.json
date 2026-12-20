@@ -1,0 +1,19 @@
+{
+ "id": "BC006",
+ "name": "Bìa rừng tuyết tùng & lửa trại tàn",
+ "buildMs": 178,
+ "tris": 25958,
+ "meshes": 27,
+ "size": [
+  600,
+  600,
+  600
+ ],
+ "times": [
+  0,
+  1.5
+ ],
+ "ok": true,
+ "renderMs": 2913,
+ "errors": []
+}

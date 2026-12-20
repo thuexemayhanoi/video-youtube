@@ -1,0 +1,18 @@
+{
+ "id": "DC009",
+ "name": "Đồng hồ treo tường quả lắc",
+ "buildMs": 301,
+ "tris": 2640,
+ "meshes": 33,
+ "size": [
+  17.49,
+  3.51,
+  17.49
+ ],
+ "times": [
+  0
+ ],
+ "ok": true,
+ "renderMs": 2017,
+ "errors": []
+}

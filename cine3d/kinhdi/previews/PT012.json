@@ -1,0 +1,19 @@
+{
+ "id": "PT012",
+ "name": "Xe Fiat-style nhỏ 1970s màu be",
+ "buildMs": 120,
+ "tris": 6852,
+ "meshes": 40,
+ "size": [
+  60,
+  1.34,
+  60
+ ],
+ "times": [
+  0,
+  1
+ ],
+ "ok": true,
+ "renderMs": 2292,
+ "errors": []
+}

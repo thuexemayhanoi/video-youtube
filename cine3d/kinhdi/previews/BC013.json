@@ -1,0 +1,19 @@
+{
+ "id": "BC013",
+ "name": "Trang trại Bavaria 1920s",
+ "buildMs": 115,
+ "tris": 31764,
+ "meshes": 62,
+ "size": [
+  600,
+  600,
+  600
+ ],
+ "times": [
+  0,
+  1.5
+ ],
+ "ok": true,
+ "renderMs": 2311,
+ "errors": []
+}

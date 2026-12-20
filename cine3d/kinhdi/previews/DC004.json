@@ -1,0 +1,18 @@
+{
+ "id": "DC004",
+ "name": "Đèn bàn cổ (banker)",
+ "buildMs": 178,
+ "tris": 2636,
+ "meshes": 27,
+ "size": [
+  15.08,
+  8.85,
+  11.82
+ ],
+ "times": [
+  0
+ ],
+ "ok": true,
+ "renderMs": 2178,
+ "errors": []
+}

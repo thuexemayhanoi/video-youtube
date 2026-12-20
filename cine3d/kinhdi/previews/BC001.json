@@ -1,0 +1,18 @@
+{
+ "id": "BC001",
+ "name": "Bàn điều tra hồ sơ",
+ "buildMs": 190,
+ "tris": 64922,
+ "meshes": 45,
+ "size": [
+  12,
+  6,
+  12
+ ],
+ "times": [
+  0
+ ],
+ "ok": true,
+ "renderMs": 2427,
+ "errors": []
+}

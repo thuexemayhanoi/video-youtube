@@ -1,0 +1,19 @@
+{
+ "id": "PT006",
+ "name": "Xe sedan Mỹ 1970s",
+ "buildMs": 88,
+ "tris": 6246,
+ "meshes": 41,
+ "size": [
+  60,
+  1.42,
+  60
+ ],
+ "times": [
+  0,
+  1
+ ],
+ "ok": true,
+ "renderMs": 1602,
+ "errors": []
+}

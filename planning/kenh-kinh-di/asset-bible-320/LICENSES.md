@@ -17,5 +17,41 @@ Mọi tài sản đều dựng procedural bằng mã của dự án, tự sáng 
 
 | Giấy phép | Nguồn | Số lượng | ID |
 |---|---|---|---|
+| MIT (mã của dự án) | procedural three.js (kinhdi/dc.js + kinhdi/lib/propkit.js), chữ/ký hiệu tự sáng tác bằng canvas | 20 | DC001, DC002, DC003, DC004, DC005, DC006, DC007, DC008, DC009, DC010, DC011, DC012 … |
+| MIT (mã dự án), âm thanh thuộc dự án | procedural numpy (kinhdi/audio/sfx.py#AT001, dsp.py) | 1 | AT001 |
+| MIT (mã dự án), âm thanh thuộc dự án | procedural numpy (kinhdi/audio/sfx.py#AT002, dsp.py) | 1 | AT002 |
+| MIT (mã dự án), âm thanh thuộc dự án | procedural numpy (kinhdi/audio/sfx.py#AT003, dsp.py) | 1 | AT003 |
+| MIT (mã dự án), âm thanh thuộc dự án | procedural numpy (kinhdi/audio/sfx.py#AT004, dsp.py) | 1 | AT004 |
+| MIT (mã dự án), âm thanh thuộc dự án | procedural numpy (kinhdi/audio/sfx.py#AT005, dsp.py) | 1 | AT005 |
+| MIT (mã dự án), âm thanh thuộc dự án | procedural numpy (kinhdi/audio/sfx.py#AT006, dsp.py) | 1 | AT006 |
+| MIT (mã dự án), âm thanh thuộc dự án | procedural numpy (kinhdi/audio/sfx.py#AT007, dsp.py) | 1 | AT007 |
+| MIT (mã dự án), âm thanh thuộc dự án | procedural numpy (kinhdi/audio/sfx.py#AT008, dsp.py) | 1 | AT008 |
+| MIT (mã dự án), âm thanh thuộc dự án | procedural numpy (kinhdi/audio/sfx.py#AT009, dsp.py) | 1 | AT009 |
+| MIT (mã dự án), âm thanh thuộc dự án | procedural numpy (kinhdi/audio/sfx.py#AT010, dsp.py) | 1 | AT010 |
+| MIT (mã dự án), âm thanh thuộc dự án | procedural numpy (kinhdi/audio/sfx.py#AT011, dsp.py) | 1 | AT011 |
+| MIT (mã dự án), âm thanh thuộc dự án | procedural numpy (kinhdi/audio/sfx.py#AT012, dsp.py) | 1 | AT012 |
+| MIT (mã dự án), âm thanh thuộc dự án | procedural numpy (kinhdi/audio/sfx.py#AT013, dsp.py) | 1 | AT013 |
+| MIT (mã dự án), âm thanh thuộc dự án | procedural numpy (kinhdi/audio/sfx.py#AT014, dsp.py) | 1 | AT014 |
+| MIT (mã dự án), âm thanh thuộc dự án | procedural numpy (kinhdi/audio/sfx.py#AT015, dsp.py) | 1 | AT015 |
+| MIT (mã dự án), âm thanh thuộc dự án | procedural numpy (kinhdi/audio/sfx.py#AT016, dsp.py) | 1 | AT016 |
+| MIT (mã dự án), âm thanh thuộc dự án | procedural numpy (kinhdi/audio/sfx.py#AT017, dsp.py) | 1 | AT017 |
+| MIT (mã dự án), âm thanh thuộc dự án | procedural numpy (kinhdi/audio/sfx.py#AT018, dsp.py) | 1 | AT018 |
+| MIT (mã dự án), âm thanh thuộc dự án | procedural numpy (kinhdi/audio/sfx.py#AT019, dsp.py) | 1 | AT019 |
+| MIT (mã dự án), âm thanh thuộc dự án | procedural numpy (kinhdi/audio/sfx.py#AT020, dsp.py) | 1 | AT020 |
+| MIT (mã dự án), âm thanh thuộc dự án | procedural numpy (kinhdi/audio/sfx.py#AT021, dsp.py) | 1 | AT021 |
+| MIT (mã dự án), âm thanh thuộc dự án | procedural numpy (kinhdi/audio/sfx.py#AT022, dsp.py) | 1 | AT022 |
+| MIT (mã dự án), âm thanh thuộc dự án | procedural numpy (kinhdi/audio/sfx.py#AT023, dsp.py) | 1 | AT023 |
+| MIT (mã dự án), âm thanh thuộc dự án | procedural numpy (kinhdi/audio/sfx.py#AT024, dsp.py) | 1 | AT024 |
+| MIT (mã dự án), âm thanh thuộc dự án | procedural numpy (kinhdi/audio/sfx.py#AT025, dsp.py) | 1 | AT025 |
+| MIT (mã dự án), âm thanh thuộc dự án | procedural numpy (kinhdi/audio/sfx.py#AT026, dsp.py) | 1 | AT026 |
+| MIT (mã dự án), âm thanh thuộc dự án | procedural numpy (kinhdi/audio/sfx.py#AT027, dsp.py) | 1 | AT027 |
+| MIT (mã dự án), âm thanh thuộc dự án | procedural numpy (kinhdi/audio/sfx.py#AT028, dsp.py) | 1 | AT028 |
+| MIT (mã dự án), âm thanh thuộc dự án | procedural numpy (kinhdi/audio/sfx.py#AT029, dsp.py) | 1 | AT029 |
+| MIT (mã dự án), âm thanh thuộc dự án | procedural numpy (kinhdi/audio/sfx.py#AT030, dsp.py) | 1 | AT030 |
+| MIT (mã dự án), âm thanh thuộc dự án | procedural numpy (kinhdi/audio/sfx.py#AT031, dsp.py) | 1 | AT031 |
+| MIT (mã dự án), âm thanh thuộc dự án | procedural numpy (kinhdi/audio/sfx.py#AT032, dsp.py) | 1 | AT032 |
+| MIT (mã dự án), âm thanh thuộc dự án | procedural numpy (kinhdi/audio/sfx.py#AT033, dsp.py) | 1 | AT033 |
+| MIT (mã dự án), âm thanh thuộc dự án | procedural numpy (kinhdi/audio/sfx.py#AT034, dsp.py) | 1 | AT034 |
+| MIT (mã dự án), âm thanh thuộc dự án | procedural numpy (kinhdi/audio/sfx.py#AT035, dsp.py) | 1 | AT035 |
 
 Ghi chú an toàn nội dung: nhân vật là người minh họa trung tính (không tái hiện người thật), không thi thể, thương tích, máu, vũ khí tấn công hay cảnh gây án; chữ, mật mã, nhãn trên đồ vật là tự sáng tác, không logo/thương hiệu thật.

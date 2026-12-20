@@ -1,0 +1,19 @@
+{
+ "id": "NV010",
+ "name": "Người hầu gái Bavaria 1920s",
+ "buildMs": 80,
+ "tris": 12280,
+ "meshes": 73,
+ "size": [
+  16,
+  6.01,
+  16
+ ],
+ "times": [
+  0,
+  1
+ ],
+ "ok": true,
+ "renderMs": 1742,
+ "errors": []
+}

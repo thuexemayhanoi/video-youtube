@@ -1,0 +1,18 @@
+{
+ "id": "BC015",
+ "name": "Rừng ven hồ Phần Lan (đêm hè trắng)",
+ "buildMs": 122,
+ "tris": 25948,
+ "meshes": 23,
+ "size": [
+  600,
+  600,
+  605
+ ],
+ "times": [
+  0
+ ],
+ "ok": true,
+ "renderMs": 1727,
+ "errors": []
+}

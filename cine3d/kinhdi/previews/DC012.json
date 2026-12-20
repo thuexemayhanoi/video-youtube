@@ -1,0 +1,18 @@
+{
+ "id": "DC012",
+ "name": "Hộp chứng cứ niêm phong",
+ "buildMs": 134,
+ "tris": 1252,
+ "meshes": 24,
+ "size": [
+  16.85,
+  9.35,
+  11.81
+ ],
+ "times": [
+  0
+ ],
+ "ok": true,
+ "renderMs": 2282,
+ "errors": []
+}

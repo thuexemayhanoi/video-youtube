@@ -1,0 +1,18 @@
+{
+ "id": "BC016",
+ "name": "Con đường đất vắng có xe đậu",
+ "buildMs": 140,
+ "tris": 47090,
+ "meshes": 41,
+ "size": [
+  600,
+  600,
+  600
+ ],
+ "times": [
+  0
+ ],
+ "ok": true,
+ "renderMs": 2107,
+ "errors": []
+}

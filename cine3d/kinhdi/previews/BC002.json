@@ -1,0 +1,19 @@
+{
+ "id": "BC002",
+ "name": "Phòng lưu trữ hồ sơ",
+ "buildMs": 122,
+ "tris": 1164,
+ "meshes": 102,
+ "size": [
+  7,
+  3.22,
+  16
+ ],
+ "times": [
+  0,
+  1.15
+ ],
+ "ok": true,
+ "renderMs": 1776,
+ "errors": []
+}

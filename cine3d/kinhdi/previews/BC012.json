@@ -1,0 +1,18 @@
+{
+ "id": "BC012",
+ "name": "Phòng gửi hành lý ga tàu",
+ "buildMs": 98,
+ "tris": 824,
+ "meshes": 35,
+ "size": [
+  7,
+  3.4,
+  6
+ ],
+ "times": [
+  0
+ ],
+ "ok": true,
+ "renderMs": 2610,
+ "errors": []
+}
