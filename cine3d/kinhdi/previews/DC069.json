@@ -1,0 +1,18 @@
+{
+ "id": "DC069",
+ "name": "Bộ thiết bị phòng thí nghiệm DNA",
+ "buildMs": 93,
+ "tris": 3926,
+ "meshes": 77,
+ "size": [
+  31.44,
+  16.73,
+  19.38
+ ],
+ "times": [
+  0
+ ],
+ "ok": true,
+ "renderMs": 1998,
+ "errors": []
+}

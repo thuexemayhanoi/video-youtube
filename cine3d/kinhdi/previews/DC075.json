@@ -1,0 +1,18 @@
+{
+ "id": "DC075",
+ "name": "Đèn đường gas gang trong sương",
+ "buildMs": 75,
+ "tris": 2642,
+ "meshes": 31,
+ "size": [
+  53.56,
+  8.05,
+  53.56
+ ],
+ "times": [
+  0
+ ],
+ "ok": true,
+ "renderMs": 1319,
+ "errors": []
+}

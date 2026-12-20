@@ -7109,5 +7109,575 @@
    "Mũ kepi có viền đỏ, cà vạt/dây trắng và găng tay trắng",
    "Bối cảnh tối phù hợp phong cách bí ẩn"
   ]
+ },
+ "DC031:9c1b52193433b995:v1": {
+  "score": 5.8,
+  "recognizable": true,
+  "safety_ok": true,
+  "period_ok": true,
+  "issues": [
+   "Mặt nạ trông như tấm kim loại phẳng xám nhạt, chưa thấy rõ độ dày và độ nặng của chì",
+   "Dây buộc là hai que mảnh màu be cứng, không giống dây mềm buộc quanh đầu",
+   "Mép uốn thủ công chưa rõ, chỉ hơi nhăn",
+   "Có thêm mảnh kim loại thứ hai ở góc phải, hơi rối bố cục và hơi giống vật trôi nổi",
+   "Ánh sáng phẳng, thiếu tương phản điện ảnh và ánh kim loại mờ của chì",
+   "Bảng nền xanh xám và đế gỗ trông giống tranh trưng bày hơn là đạo cụ bí ẩn"
+  ],
+  "strengths": [
+   "Nhận ra được mặt nạ có hai khe mắt và phần mũi cắt",
+   "Tông màu tối ấm hợp phong cách bí ẩn",
+   "Vân gỗ mặt bàn đẹp, có chiều sâu trường ảnh",
+   "Bố cục rõ, vật thể ở trung tâm"
+  ]
+ },
+ "DC041:84a2f18c829ab073:v1": {
+  "score": 6.2,
+  "recognizable": true,
+  "safety_ok": true,
+  "period_ok": true,
+  "issues": [
+   "Hộp phía trước bị nghiêng/dựa vào hai hộp kia, trông như cắt xuyên hoặc lơ lửng, tiếp xúc với mặt nền không rõ",
+   "Không có bóng đổ rõ dưới hộp nên cảm giác vật thể bị trôi nổi",
+   "Nền xám phẳng có vệt sáng lớn bên trái, thiếu không khí bí ẩn tối kiểu điện ảnh",
+   "Chất liệu giấy phẳng, thiếu nếp gấp, độ bóng và chi tiết in ấn",
+   "Chữ katakana và nhãn tiếng Việt '12 viên' lẫn lộn, gây nghi ngờ về bối cảnh quốc gia",
+   "Đèn bố cục đều, hộp hơi sáng và thiếu độ tương phản kịch tính"
+  ],
+  "strengths": [
+   "Nhận ra ngay là hộp kẹo caramel giấy đỏ vàng",
+   "Không có logo hay thương hiệu thật, dùng 'CARAMEL' chung chung",
+   "Bảng màu đỏ và kem đúng phong cách thập niên 80",
+   "Có chi tiết phụ như nhãn giá ¥100, mã vạch và chữ nhỏ ở cạnh hộp",
+   "Ba hộp sắp xếp bố cục ổn, kiểu chữ rõ ràng, dễ đọc"
+  ]
+ },
+ "DC042:459f2b1b2f5ceff2:v1": {
+  "score": 6.6,
+  "recognizable": true,
+  "safety_ok": true,
+  "period_ok": true,
+  "issues": [
+   "Dòng chữ tiếng Việt nhỏ bị cắt/lẫn vào mép nhãn phía trên (chữ 'mở' bị che)",
+   "Nhãn phẳng, thiếu độ dày, nếp cong hoặc dấu hiệu đã bóc nên ít chất liệu giấy/keo",
+   "Cuộn băng dính bên trái không liên quan đến mô tả và thiếu chi tiết",
+   "Ánh sáng khá phẳng, chưa đủ không khí bí ẩn điện ảnh",
+   "Có thêm chữ tiếng Việt, không đúng yêu cầu chỉ có chữ cảnh báo tiếng Nhật"
+  ],
+  "strengths": [
+   "Nhãn giấy trắng viền đỏ và chữ 注意 màu đỏ rõ ràng, đúng mô tả",
+   "Chữ Nhật dễ đọc, bố cục sạch",
+   "Mặt bàn gỗ tối có vân đẹp, tạo nền hợp phong cách",
+   "Hai nhãn đặt lệch tự nhiên, bố cục khung hình ổn",
+   "Không có vấn đề an toàn hay logo thật"
+  ]
+ },
+ "DC043:20873388d8ee283d:v1": {
+  "score": 6.2,
+  "recognizable": true,
+  "safety_ok": true,
+  "period_ok": true,
+  "issues": [
+   "Cassette đang cắm ở mặt trước bị đặt vuông góc và nhô ra như tấm thẻ, không giống khay băng thật",
+   "Cassette nằm trên bàn quá dẹt, thiếu độ dày và chi tiết trong suốt nên không giống nhựa trong",
+   "Cassette nằm trên bàn không có nhãn, trục băng và ô cửa sổ băng nên trông như tấm phẳng",
+   "Loa chỉ là hình tròn đơn giản, thiếu lưới và chi tiết bề mặt",
+   "Ánh sáng khá phẳng, ít không khí bí ẩn điện ảnh, thiếu bóng đổ mạnh và độ tương phản",
+   "Vật liệu kim loại bạc còn thiếu phản xạ và vết xước nên hơi giống nhựa xám"
+  ],
+  "strengths": [
+   "Nhận ra ngay là máy cassette xách tay thập niên 1980 với quai xách, nút bấm và núm chỉnh",
+   "Nút bấm đen với nút đỏ ghi âm nổi bật, đúng đặc trưng",
+   "Băng cassette có nhãn C-60 và dải đỏ gợi đúng thời kỳ, không dùng logo thật",
+   "Bề mặt gỗ làm nền có vân đẹp, bố cục và độ sâu trường ảnh ổn"
+  ]
+ },
+ "DC044:36023f498f79a661:v1": {
+  "score": 6.0,
+  "recognizable": true,
+  "safety_ok": true,
+  "period_ok": true,
+  "issues": [
+   "Túi dù khá nhỏ và giống ba lô/túi quân dụng hơn là dù nhảy, thiếu dây đai khoác vai và dây dù rõ ràng",
+   "Ghế máy bay dùng vật liệu phẳng, kiểu hoạt hình, độ chi tiết thấp",
+   "Vách cửa sổ là tấm phẳng trắng, thiếu độ sâu và nhìn rời rạc",
+   "Ánh sáng khá phẳng, chưa tạo được không khí bí ẩn điện ảnh, vùng bóng thiếu kịch tính",
+   "Sàn gỗ lặp họa tiết, ghế đặt hơi rời rạc"
+  ],
+  "strengths": [
+   "Túi vải ô liu có dây đai và khóa nằm đúng trên ghế, khớp mô tả",
+   "Bố cục rõ ràng, vật thể chính dễ nhận ra",
+   "Tông màu tối, ghế xanh xám tương phản tốt với túi ô liu",
+   "Không có vấn đề an toàn, đúng thời kỳ"
+  ]
+ },
+ "DC045:ce5f56bdd268fda7:v1": {
+  "score": 6.2,
+  "recognizable": true,
+  "safety_ok": true,
+  "period_ok": true,
+  "issues": [
+   "Túi low-poly, nhiều mặt phẳng lộ rõ, vải thiếu nếp gấp và độ chùng tự nhiên",
+   "Chữ 'BANK No.07' trên túi nhìn như con dấu in phẳng, chưa giống vải bao tải thật",
+   "Xấp tiền nhỏ, chi tiết mờ; không thấy rõ số seri bị làm mờ và thiết kế đời 1969",
+   "Ánh sáng khá sáng và phẳng, thiếu không khí tối, bí ẩn như phong cách kênh",
+   "Túi trắng sạch bóng, thiếu vết bẩn và độ cũ",
+   "Có vẻ hơi lặp lại hoa văn dọc trên túi, vân gỗ bàn hơi giả"
+  ],
+  "strengths": [
+   "Nhận ra ngay túi tiền buộc dây và xấp tiền 20 USD",
+   "Bố cục rõ, vật thể tách khỏi nền gỗ tối",
+   "Dây buộc và miệng túi được tạo hình rõ",
+   "Xấp tiền có dải giấy quấn và số 20 đọc được",
+   "Bóng đổ và chất liệu mặt bàn gỗ ổn, không có lỗi kỹ thuật nặng"
+  ]
+ },
+ "DC046:9f99060fa0911298:v1": {
+  "score": 5.6,
+  "recognizable": true,
+  "safety_ok": true,
+  "period_ok": true,
+  "issues": [
+   "Cà vạt quá phẳng, thiếu độ dày và nếp vải, nút thắt chỉ là khối bo tròn thô",
+   "Thân cà vạt thẳng cứng, tỷ lệ chiều dài/rộng không tự nhiên và nằm lệch, đầu cà vạt thò ra ngoài khay",
+   "Kẹp cà vạt rất nhỏ, ngọc trai chỉ là quả cầu trắng đơn giản, kẹp không đè lên cà vạt rõ ràng",
+   "Khay kính phẳng và nhạt, nền xám nhàm, thiếu không khí bí ẩn và tương phản điện ảnh",
+   "Nhãn chứng cứ nhỏ, chữ khó đọc, các ô điền trống",
+   "Chất liệu vải đen thiếu kết cấu, ánh sáng phẳng"
+  ],
+  "strengths": [
+   "Nhận ra ngay cà vạt đen có kẹp vàng và ngọc trai trên khay chứng cứ",
+   "Nhãn tiếng Việt 'VẬT CHỨNG · 1971' phù hợp bối cảnh và thời kỳ",
+   "Không có yếu tố vi phạm an toàn hay logo thật",
+   "Bố cục rõ ràng, khay kim loại có viền phản chiếu tốt"
+  ]
+ },
+ "DC047:96bf58dd232e5666:v1": {
+  "score": 6.4,
+  "recognizable": true,
+  "safety_ok": true,
+  "period_ok": true,
+  "issues": [
+   "Hai vé chồng lên nhau, vé phía sau bị che mất giá và một phần chữ",
+   "Không có răng cưa hoặc đường đục lỗ ở cuống xé nên trông chưa giống cuống xé thật",
+   "Chữ đỏ trên nền kem còn phẳng, thiếu độ in lệch, vết nhăn, nếp gấp hoặc dấu hao mòn của giấy cũ",
+   "Ánh sáng khá phẳng, chưa tối và bí ẩn như phong cách điện ảnh yêu cầu",
+   "Dòng song ngữ Anh–Việt 'VÉ VÀO CỬA' có thể không khớp bối cảnh vé bóng rổ Mỹ 1978",
+   "Tên đội chỉ là các gạch đứt, chưa có hiệu ứng làm mờ thực sự (blur hoặc che)",
+   "Mặt gỗ bàn bị nhiễu hạt và lặp họa tiết, vân gỗ hơi giả"
+  ],
+  "strengths": [
+   "Nhận ra ngay là vé giấy có cuống, bố cục rõ ràng",
+   "Chữ đỏ đúng mô tả, có đủ thông tin sec, row, seat, giờ, giá và số seri",
+   "Tên đội được làm ẩn bằng nét đứt mờ, đúng yêu cầu",
+   "Cuống xé có số 004127 xoay dọc, tạo chi tiết đặc trưng",
+   "Không có logo thật hay nội dung nhạy cảm",
+   "Bố cục chéo và độ sâu trường ảnh nhẹ tạo cảm giác điện ảnh",
+   "Tông màu đỏ kem trên nền gỗ ấm hài hòa"
+  ]
+ },
+ "DC048:016442579a3fbc97:v1": {
+  "score": 6.2,
+  "recognizable": true,
+  "safety_ok": true,
+  "period_ok": true,
+  "issues": [
+   "Ghế xe quá đơn giản, giống khay hoặc hộp nhựa hơn là ghế ô tô",
+   "Vỏ kẹo đỏ phẳng, thiếu độ nhăn và độ dày, chữ không đọc được",
+   "Hộp sữa quá sạch, thiếu dấu hiệu đã qua sử dụng như móp méo hay vết bẩn",
+   "Ánh sáng điểm trắng cháy sáng trên hộp sữa, tương phản chưa tự nhiên",
+   "Bố cục hơi tối, nền sàn gỗ gây nhầm bối cảnh trong xe"
+  ],
+  "strengths": [
+   "Hộp sữa giấy nhận ra rõ, có chữ SỮA TƯƠI tiếng Việt, không dùng thương hiệu thật",
+   "Hai vỏ kẹo đỏ đặt rải rác tạo cảm giác bỏ lại",
+   "Tông màu nâu ấm tối, có không khí điện ảnh bí ẩn",
+   "Bóng đổ và phản xạ trên mặt ghế khá ổn"
+  ]
+ },
+ "DC049:d24a462eb81d9da8:v1": {
+  "score": 5.4,
+  "recognizable": true,
+  "safety_ok": true,
+  "period_ok": true,
+  "issues": [
+   "Chiếc giày quá đơn giản, giống một khối bo tròn, không có dây buộc, mũi giày, gót hay đường chỉ khâu nên khó nhận ra là giày nữ",
+   "Đế crepe chỉ là một dải mỏng màu da bò, không có kết cấu nhăn đặc trưng và không đủ dày",
+   "Chất liệu da trông như nhựa trong mờ, có các mảng vuông ở bề mặt",
+   "Nhẫn vàng quá nhỏ và nằm xa giày, khó thấy, không có độ sáng nổi bật",
+   "Nhãn 'VẬT CHỨNG' bị cắt ở góc và chữ khó đọc, ô số trống",
+   "Ánh sáng phẳng và sáng, thiếu không khí tối bí ẩn kiểu điện ảnh",
+   "Khay kim loại phản chiếu mờ nhạt, bố cục lệch và có nhiều khoảng trống"
+  ],
+  "strengths": [
+   "Có đủ giày, nhẫn vàng và khay chứng cứ theo mô tả",
+   "Có nhãn vật chứng bằng tiếng Việt tạo bối cảnh điều tra",
+   "Không có yếu tố vi phạm an toàn",
+   "Khay kim loại có viền dựng ổn và có đổ bóng nhẹ"
+  ]
+ },
+ "DC050:7324087513498e3a:v1": {
+  "score": 5.2,
+  "recognizable": true,
+  "safety_ok": true,
+  "period_ok": true,
+  "issues": [
+   "Viên phấn quá nhỏ, khó nhận ra trong khung hình, không là tiêu điểm",
+   "Phấn là hình trụ trắng đơn giản, thiếu chi tiết mòn đầu và vụn phấn",
+   "Vết phấn tròn dẹt trên bậu trông như đĩa phẳng, không tự nhiên",
+   "Ký hiệu 'X C A' trên tường tạo nét vẽ vector sạch, không giống nét phấn và gây nhiễu",
+   "Bậu tường phẳng, vân gỗ lặp, ánh sáng phẳng thiếu kịch tính điện ảnh",
+   "Một đoạn phấn gãy và một đoạn dài nhưng bố cục rời rạc"
+  ],
+  "strengths": [
+   "Tường gạch có màu sắc và độ đa dạng tốt",
+   "Bối cảnh đường nhựa và tường phù hợp không khí bí ẩn",
+   "Không có vấn đề an toàn hay sai thời kỳ",
+   "Phấn đặt hợp lý trên bậu, không bị trôi nổi"
+  ]
+ },
+ "DC051:934a2fabb688935a:v1": {
+  "score": 5.6,
+  "recognizable": true,
+  "safety_ok": true,
+  "period_ok": true,
+  "issues": [
+   "Nhãn không hoàn toàn trống: có sọc đỏ và các vạch xám giả chữ, lệch so với yêu cầu 'nhãn trống'",
+   "Hai lọ chồng chéo, lọ nằm ngang che lọ đứng, bố cục hơi rối và có vẻ xuyên/chạm mesh",
+   "Ánh sáng phẳng, chưa có không khí tối bí ẩn kiểu điện ảnh; nền xám có vệt sáng lớn gây xao nhãng",
+   "Chất liệu nhựa thiếu độ bóng và chi tiết (không có vai lọ, ren nắp, vết xước)",
+   "Lọ nằm ngang có phần đáy/cổ bị mờ, hình khối thô"
+  ],
+  "strengths": [
+   "Nhận ra ngay là lọ thuốc nhựa trắng nắp vặn",
+   "Nắp có gân vặn rõ, tỷ lệ lọ hợp lý",
+   "Không có logo thật hay nội dung nhạy cảm",
+   "Kiểu dáng lọ đơn giản phù hợp thập niên 1980"
+  ]
+ },
+ "DC052:fc5e935b9e8661f1:v1": {
+  "score": 6.2,
+  "recognizable": true,
+  "safety_ok": true,
+  "period_ok": true,
+  "issues": [
+   "Hai đĩa nhôm trông giống đĩa giấy/nhựa trắng mờ, thiếu độ bóng kim loại và phản chiếu của màng nhôm",
+   "Màng co trong suốt nhưng thiếu nhăn, khúc xạ và độ bóng nên trông phẳng như dải nhựa",
+   "Không có miệng lọ nên chưa thể hiện được việc ép miệng lọ và màng co bao quanh",
+   "Chữ 'NIÊM PHONG' trên đĩa hơi tiêu chuẩn, bố cục đơn giản",
+   "Nền xám phẳng, ánh sáng loang bên trái chưa tạo không khí bí ẩn tối",
+   "Cạnh đối tượng hơi nhỏ trong khung, nhiễu hạt khá nhiều"
+  ],
+  "strengths": [
+   "Nhận ra được đĩa niêm phong và vòng màng co",
+   "Chữ tiếng Việt 'NIÊM PHONG - không dùng nếu rách' phù hợp bối cảnh",
+   "Có vân tròn đồng tâm nhẹ trên mặt đĩa",
+   "Bố cục ba vật thể cân đối, góc nhìn chéo rõ ràng",
+   "Không có logo thật hay nội dung nhạy cảm"
+  ]
+ },
+ "DC053:9e8f2d3b1642ea9d:v1": {
+  "score": 6.4,
+  "recognizable": true,
+  "safety_ok": true,
+  "period_ok": true,
+  "issues": [
+   "Khay inox phản chiếu phẳng, giống kính xám hơn kim loại, thiếu độ chi tiết bề mặt",
+   "Ánh sáng nền khá phẳng và sáng, chưa tối và bí ẩn như phong cách điện ảnh",
+   "Viên nang rải rác ngẫu nhiên, một số chồng lên nhau gần như xuyên mesh",
+   "Nhãn tiếng Việt 'MẪU KIỂM NGHIỆM' bị viên nang che một phần, chữ nhỏ và khó đọc",
+   "Viên nang nhỏ so với khung hình, thiếu cận cảnh và độ sâu trường ảnh"
+  ],
+  "strengths": [
+   "Nhận ra ngay viên nang hai màu đỏ trắng trên khay inox",
+   "Viền khay có vát cạnh và highlight kim loại hợp lý",
+   "Viên nang có độ bóng và đổ bóng khá tốt",
+   "Nhãn mẫu tiếng Việt tạo bối cảnh giám định phù hợp, không có logo thật",
+   "Bố cục góc nghiêng rõ ràng, dùng được làm hình minh họa"
+  ]
+ },
+ "DC054:c45b4e368f9dc26c:v1": {
+  "score": 6.2,
+  "recognizable": true,
+  "safety_ok": true,
+  "period_ok": true,
+  "issues": [
+   "Thân máy quay nhỏ so với chân ba, tỷ lệ hơi lệch và khó đọc chi tiết",
+   "Nền cát/sàn nhiễu hạt, hơi phẳng và trống",
+   "Tay quay đồng nhỏ, khó thấy rõ; hai cuộn phim phía trên chỉ là hình khối thô",
+   "Chân ba mảnh, thiếu chi tiết như khớp nối và bản lề",
+   "Mặt trăng/đèn góc phải trông như chấm trắng, không có sức nặng cho bố cục"
+  ],
+  "strengths": [
+   "Nhận ra máy quay hộp gỗ gụ có ống kính đồng trên chân ba gỗ",
+   "Chất liệu gỗ đỏ nâu và đồng đúng không khí đầu thời kỳ điện ảnh",
+   "Ánh sáng tối, tông ấm lạnh tạo không khí bí ẩn",
+   "Bố cục trung tâm, bóng đổ đẹp, vật thể tách khỏi nền"
+  ]
+ },
+ "DC055:771ad5c7ca784e9c:v1": {
+  "score": 6.2,
+  "recognizable": true,
+  "safety_ok": true,
+  "period_ok": true,
+  "issues": [
+   "Mô tả yêu cầu nền dải nâu nhưng dải phim có nền kem/trắng, chưa rõ chất liệu giấy nâu",
+   "Cuộn phim kim loại/vàng đồng trông giống cuộn băng hơn là cuộn phim giấy",
+   "Khung hình nhỏ mờ, nội dung đơn giản và thiếu chi tiết",
+   "Dải phim hơi phẳng, thiếu độ cong và nhăn tự nhiên",
+   "Ánh sáng khá phẳng, chưa đủ không khí bí ẩn và tối điện ảnh"
+  ],
+  "strengths": [
+   "Dải phim có lỗ răng cưa hai bên và các khung hình rõ ràng, dễ nhận ra",
+   "Bố cục chéo với chiều sâu tốt, bề mặt gỗ có vân đẹp",
+   "Cuộn phim có lõi và lỗ tròn đặc trưng",
+   "Không có vấn đề an toàn hay logo, không xuyên mesh"
+  ]
+ },
+ "DC056:b25132af4b50da73:v1": {
+  "score": 4.6,
+  "recognizable": false,
+  "safety_ok": true,
+  "period_ok": true,
+  "issues": [
+   "Không nhận ra là gương: khung gỗ chạm gần như không thấy, chỉ có một vòng cung gỗ nâu nhỏ ở phía trên",
+   "Tấm vải trông như tờ giấy phẳng, cứng, không rủ mềm và không có nếp gấp tự nhiên",
+   "Khung gương không bao quanh tấm vải, bố cục sai tỷ lệ và cấu trúc, trông như vật thể trôi nổi",
+   "Khung không có chạm khắc, chỉ có các đinh tán vàng, thiếu chi tiết đặc trưng",
+   "Chất liệu vải thiếu độ dày, mép vải thẳng cứng",
+   "Nền tối mờ, ánh sáng phẳng, thiếu chiều sâu và bóng đổ thuyết phục"
+  ],
+  "strengths": [
+   "Tông màu ấm tối tạo không khí bí ẩn",
+   "Vòng treo và đinh tán vàng cho cảm giác đồ cổ",
+   "Màu vải trắng nổi bật so với nền",
+   "Có hiệu ứng nhiễu hạt và bokeh điện ảnh nhẹ"
+  ]
+ },
+ "DC057:5bc0c415bfbf2b93:v1": {
+  "score": 6.4,
+  "recognizable": true,
+  "safety_ok": true,
+  "period_ok": true,
+  "issues": [
+   "Cốc trông giống kim loại xám/đồng thau tối hơn là thiếc, bề mặt hơi nhiễu hạt",
+   "Đĩa trắng hơi cháy sáng, thiếu chi tiết men sứ và vết cũ kỹ",
+   "Đĩa và cốc còn quá sạch, chưa có cảm giác cổ xưa, bí ẩn",
+   "Bố cục hơi phẳng, ánh sáng chưa tạo được kịch tính điện ảnh tối",
+   "Mép đĩa chồng hơi thô, không có vết nứt hay mẻ"
+  ],
+  "strengths": [
+   "Nhận ra ngay đĩa sứ trắng viền xanh và cốc trên bàn gỗ",
+   "Vân gỗ bàn đẹp, ấm và thuyết phục",
+   "Tỷ lệ đĩa, chồng đĩa và cốc hợp lý",
+   "Độ sâu trường ảnh và bóng đổ mềm tạo chiều sâu",
+   "Tông màu ấm tối phù hợp phong cách phim tài liệu"
+  ]
+ },
+ "DC058:6eb9ba5feaf0d934:v1": {
+  "score": 5.4,
+  "recognizable": true,
+  "safety_ok": true,
+  "period_ok": true,
+  "issues": [
+   "Có thêm một mảnh giấy nhỏ thứ hai, vi phạm yêu cầu 'chỉ có giấy, không kèm vật gì khác'",
+   "Tờ giấy phẳng, không nhàu như mô tả, thiếu nếp gấp và vết nhăn",
+   "Nét chữ là các đường lượn sóng lặp lại, giống mô hình hơn là chữ viết tay nguệch ngoạc",
+   "Mực nâu nhạt, chưa đủ nâu đen và độ đậm nhạt chưa tự nhiên",
+   "Ánh sáng phẳng, chưa đủ điện ảnh và bí ẩn; nhiễu hạt rõ",
+   "Mặt bàn gỗ quá nổi bật, đạo cụ nhỏ trong khung hình"
+  ],
+  "strengths": [
+   "Nhận ra là lá thư trên giấy cũ ố vàng",
+   "Màu giấy ngả vàng và vignette gợi cảm giác cổ",
+   "Bố cục rõ, không có yếu tố nhạy cảm",
+   "Có vài vết ố nhỏ trên giấy"
+  ]
+ },
+ "DC059:d7024799264a6983:v1": {
+  "score": 5.6,
+  "recognizable": true,
+  "safety_ok": true,
+  "period_ok": true,
+  "issues": [
+   "Còi cảnh sát bằng đồng trông giống tay cầm/khóa nhỏ, không nhận ra rõ là còi (thiếu thân còi tròn, lỗ thổi, dây xích)",
+   "Đèn bullseye chỉ có một thấu kính phẳng phát sáng như bóng đèn, thiếu độ lồi và khung vành thấu kính",
+   "Thiếc thiếu chi tiết: không có mối hàn, gỉ sét, vết móp, bản lề hay tay cầm xách rõ ràng",
+   "Còi quá nhỏ và đặt lệch, bố cục rời rạc, không có tương tác giữa hai đạo cụ",
+   "Nền hoa văn chấm tròn lặp lại gây rối và không hợp phong cách bí ẩn",
+   "Đèn chưa tạo được chùm sáng hay bóng đổ điện ảnh"
+  ],
+  "strengths": [
+   "Hình khối đèn lồng thiếc dễ nhận ra, tỷ lệ hợp lý",
+   "Thấu kính phát sáng ấm tạo điểm nhấn thị giác",
+   "Tông màu tối ấm hợp phong cách bí ẩn",
+   "Quai xách cong và chóp đèn có chi tiết đặc trưng",
+   "Màu đồng của còi tương phản tốt với nền"
+  ]
+ },
+ "DC060:ea688b95bff9483d:v1": {
+  "score": 6.3,
+  "recognizable": true,
+  "safety_ok": true,
+  "period_ok": true,
+  "issues": [
+   "Màn hình CRT trông khá mỏng, thiếu phần thân hộp sâu phía sau đặc trưng của CRT",
+   "Không có thùng máy (case) riêng, chỉ có màn hình và bàn phím nên chưa đủ bộ máy tính",
+   "Chuột bi nhìn như chuột quang, không thấy rõ chi tiết bi hay nút bấm",
+   "Bàn phím phẳng, các phím thiếu chi tiết và ký tự",
+   "Ánh sáng hơi phẳng, chưa đủ không khí bí ẩn điện ảnh, nền bàn gỗ chiếm nhiều diện tích",
+   "Chữ trên màn hình nhỏ, mờ, khó đọc"
+  ],
+  "strengths": [
+   "Nhận ra ngay máy tính đời 2000 với vỏ màu be",
+   "Màn hình có giao diện cửa sổ kiểu DOS/Windows đúng thời kỳ, không dùng logo thật",
+   "Có tấm lót chuột và dây chuột uốn tự nhiên",
+   "Mặt bàn gỗ có vân đẹp, bố cục và độ sâu trường ảnh ổn",
+   "Tỷ lệ tổng thể hợp lý, không lỗi xuyên mesh"
+  ]
+ },
+ "BC007:77c72794fd8d82f5:v1": {
+  "score": 6.6,
+  "recognizable": true,
+  "safety_ok": true,
+  "period_ok": true,
+  "issues": [
+   "Con đường khá thẳng và rộng, chưa có độ ngoằn ngoèo rõ rệt, mặt đường là nhựa asphalt chứ không phải đường đất",
+   "Cây thông low-poly thô, tán lá dạng khối nên chưa đủ giống rừng thông Tây Bắc Mỹ",
+   "Các tảng đá và mặt đất phẳng, ít chi tiết chất liệu",
+   "Mưa là các vệt mảnh đều, thiếu chiều sâu và sương mù thể tích",
+   "Xe hơi ở xa và đèn pha tạo vệt sáng chói gắt, hơi nhân tạo",
+   "Dải đen trên dưới khung hình thừa, ảnh là cặp stereo song song"
+  ],
+  "strengths": [
+   "Không khí đêm mưa u tối, mang tính điện ảnh và bí ẩn",
+   "Ánh đèn pha và đèn hậu của xe tạo điểm nhấn thu hút",
+   "Có biển báo đường cong, cọc tiêu phản quang và vạch kẻ đường làm tăng độ chân thực",
+   "Mưa hiển thị rõ, bố cục có chiều sâu dẫn mắt theo con đường",
+   "Không có yếu tố vi phạm an toàn"
+  ]
+ },
+ "BC012:80ca21c675f9a706:v1": {
+  "score": 7.0,
+  "recognizable": true,
+  "safety_ok": true,
+  "period_ok": true,
+  "issues": [
+   "Vali trên kệ khá giống hình hộp, lặp lại và thiếu chi tiết như khóa, đai da, độ mòn",
+   "Thẻ số trên vali quá nhỏ, không đọc được số",
+   "Mặt trước quầy phẳng, gỗ thiếu vân và độ xước",
+   "Bảng DEPARTURES có chữ nhỏ; có thể có tên địa điểm thật (Adelaide, Melbourne), cần kiểm tra tính nhất quán",
+   "Sàn caro tối, thiếu phản chiếu và tương phản",
+   "Ánh sáng chưa có tia sáng hoặc bụi để tăng không khí bí ẩn"
+  ],
+  "strengths": [
+   "Nhận ra ngay là phòng gửi hành lý ga tàu nhờ biển LEFT LUGGAGE rõ ràng",
+   "Quầy gỗ phía trước và kệ xếp vali gắn thẻ đúng mô tả",
+   "Ánh đèn vàng từ đèn treo tạo không khí hoài cổ, ấm và hơi bí ẩn",
+   "Bố cục đối xứng, có chiều sâu, khung hình điện ảnh với viền đen",
+   "Chi tiết phụ hợp thời kỳ: đồng hồ treo tường, bảng giờ tàu, sổ ghi chép, chuông quầy, lan can gỗ",
+   "Bảng màu nâu đỏ và olive thống nhất, không có logo hay yếu tố nhạy cảm"
+  ]
+ },
+ "BC017:50a5b444544ed5fa:v1": {
+  "score": 6.3,
+  "recognizable": true,
+  "safety_ok": true,
+  "period_ok": true,
+  "issues": [
+   "Phố gần như phẳng, chưa thể hiện rõ độ dốc đặc trưng của San Francisco",
+   "Nhà Victorian còn dạng khối hộp, thiếu bay window, chi tiết trang trí và mái chóp đặc trưng",
+   "Đèn đường cam chỉ có 1-2 cái, ánh sáng cam trên mặt đường yếu",
+   "Mặt đường và vỉa hè thiếu chi tiết, texture phẳng",
+   "Chỉ có một chiếc xe, góc cạnh thô"
+  ],
+  "strengths": [
+   "Sương mù biển mờ dần về phía xa tạo không khí bí ẩn",
+   "Bảng màu nhà xanh, đỏ, nâu đa dạng và hợp phong cách",
+   "Chiếc xe sedan thập niên 60 hợp thời kỳ",
+   "Cửa sổ sáng ấm tạo điểm nhấn trong đêm",
+   "Bố cục phối cảnh sâu, tông tối điện ảnh, có sao trời"
+  ]
+ },
+ "BC018:84e987c85a237123:v1": {
+  "score": 6.4,
+  "recognizable": true,
+  "safety_ok": true,
+  "period_ok": true,
+  "issues": [
+   "Mặt đường trông như bề mặt phẳng mờ, thiếu phản chiếu ướt và không có chi tiết đá lát",
+   "Lan can ban công sắt uốn quá nhỏ và thiếu chi tiết, chưa thấy rõ hoa văn uốn",
+   "Đèn khí đốt thưa, ánh sáng yếu, ít vệt sáng loang trên mặt đường",
+   "Mặt tiền là các sọc màu lặp lại, thiếu cửa chớp, cửa sổ và chi tiết kiến trúc",
+   "Cột đỡ ban công mảnh, đồng đều và thiếu độ dày thật",
+   "Nhiễu hạt khá mạnh, bầu trời trống"
+  ],
+  "strengths": [
+   "Bố cục một điểm tụ sâu, tạo cảm giác điện ảnh",
+   "Sương mù và ánh sáng ấm ở cuối phố tạo không khí bí ẩn",
+   "Bảng màu xanh lá, đỏ gạch hợp với French Quarter",
+   "Ban công tầng hai chạy dọc hai bên phố nhận ra được kiểu New Orleans",
+   "Không có yếu tố vi phạm an toàn, không có logo hay người"
+  ]
+ },
+ "BC019:ea7fb6be9da49def:v1": {
+  "score": 6.8,
+  "recognizable": true,
+  "safety_ok": true,
+  "period_ok": true,
+  "issues": [
+   "Ghế bọc nhung trông low-poly, chất liệu nhung chưa thuyết phục, thiếu nút bọc hoặc nếp vải",
+   "Khung tranh trống, không có nội dung nên hơi thiếu chi tiết",
+   "Lò sưởi và vùng tường dưới tối, ít chi tiết và chất liệu gỗ chưa rõ",
+   "Hoa văn giấy dán tường lặp và bị nhòe, các vệt tối trông như bẩn không đều",
+   "Thảm và sàn đơn giản, ánh sáng đèn dầu lan trên sàn còn yếu",
+   "Đèn dầu nhỏ, chi tiết đế và bóng đèn thô"
+  ],
+  "strengths": [
+   "Bố cục đối xứng gọn với hai ghế bành quanh bàn tròn có đèn dầu làm tâm điểm",
+   "Ánh sáng ấm từ đèn dầu tạo không khí bí ẩn, điện ảnh",
+   "Giấy dán tường hoa đúng phong cách cuối thế kỷ 19 đầu thế kỷ 20",
+   "Có lò sưởi, kệ lò sưởi, đồng hồ, khung tranh và rèm cửa tạo bối cảnh phòng khách cổ",
+   "Tông màu đỏ nâu và tối hài hòa, không có yếu tố vi phạm an toàn"
+  ]
+ },
+ "BC023:004fea6548c4d5f9:v1": {
+  "score": 6.3,
+  "recognizable": true,
+  "safety_ok": true,
+  "period_ok": true,
+  "issues": [
+   "Hình khối còn thô, chi tiết nhỏ ít (bàn hải đồ gần như trống, không thấy la bàn, bản đồ cuộn hay dụng cụ hàng hải)",
+   "Đèn treo nhỏ và mờ, chưa thể hiện rõ chuyển động lắc lư trong ảnh tĩnh",
+   "Giường tầng thiếu chăn gối chi tiết, cột xanh phía trên khó hiểu",
+   "Sàn và tường tối, chất liệu gỗ phẳng, ít vân gỗ",
+   "Cửa sổ sáng và phẳng, không có cảm giác biển ngoài kia"
+  ],
+  "strengths": [
+   "Nhận ra ngay cabin tàu gỗ với giường tầng, bàn hải đồ và đèn treo",
+   "Ánh sáng ấm tương phản với nền tối tạo không khí bí ẩn, điện ảnh",
+   "Bố cục có chiều sâu, dầm trần và cửa sổ nhiều ô tạo bối cảnh tàu thuyền cổ",
+   "Bàn hải đồ được chiếu sáng nổi bật làm điểm nhấn",
+   "Không có yếu tố vi phạm an toàn"
+  ]
+ },
+ "BC026:f32a10665ff5bb0b:v1": {
+  "score": 5.8,
+  "recognizable": true,
+  "safety_ok": true,
+  "period_ok": true,
+  "issues": [
+   "Nhà máy chỉ là một khối hộp lớn lơ lửng trên đỉnh dốc, không có ống khói hay chi tiết công nghiệp",
+   "Không thấy bụi cây, thảm thực vật nghèo nàn",
+   "Khói công nghiệp gần như không có, chỉ có nền trời xám phẳng",
+   "Đồi cỏ và đá lặp lại, chất liệu đơn điệu",
+   "Khối nhà trông trôi nổi, tiếp xúc với đồi không thuyết phục",
+   "Ảnh stereo song song, bố cục lặp lại hai nửa"
+  ],
+  "strengths": [
+   "Đường ray và tà vẹt có phối cảnh dẫn mắt tốt",
+   "Cột điện/điện báo phù hợp thập niên 1930",
+   "Tông màu xám xanh tối tạo không khí u ám, bí ẩn",
+   "Địa hình khe đất hai bên sườn dốc nhận ra được"
+  ]
  }
 }

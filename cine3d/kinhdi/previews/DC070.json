@@ -1,0 +1,18 @@
+{
+ "id": "DC070",
+ "name": "Bưu kiện giấy nâu chữ báo cắt dán",
+ "buildMs": 188,
+ "tris": 1368,
+ "meshes": 21,
+ "size": [
+  11.35,
+  5.94,
+  8.03
+ ],
+ "times": [
+  0
+ ],
+ "ok": true,
+ "renderMs": 1704,
+ "errors": []
+}

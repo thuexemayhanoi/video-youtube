@@ -2105,54 +2105,55 @@
   }
  },
  "BC007": {
-  "score": 5.6,
-  "band": "PASS BASIC",
+  "score": 6.6,
+  "band": "PASS STANDARD",
   "issues": [
-   "Cảnh quá tối, chi tiết cây thông và địa hình gần như chìm trong bóng đen",
-   "Cây thông low-poly thô, thiếu tán lá và cành đặc trưng của rừng thông Tây Bắc Mỹ",
-   "Con đường đất chưa ngoằn ngoèo rõ ràng, tương phản thấp với nền",
-   "Mưa là các vệt mảnh đều, thiếu độ sâu và không thấy chế độ tuyết",
-   "Đá và địa hình khối thô, chất liệu phẳng",
-   "Sương mù xa nhạt, thiếu điểm nhấn ánh sáng điện ảnh"
+   "Con đường khá thẳng và rộng, chưa có độ ngoằn ngoèo rõ rệt, mặt đường là nhựa asphalt chứ không phải đường đất",
+   "Cây thông low-poly thô, tán lá dạng khối nên chưa đủ giống rừng thông Tây Bắc Mỹ",
+   "Các tảng đá và mặt đất phẳng, ít chi tiết chất liệu",
+   "Mưa là các vệt mảnh đều, thiếu chiều sâu và sương mù thể tích",
+   "Xe hơi ở xa và đèn pha tạo vệt sáng chói gắt, hơi nhân tạo",
+   "Dải đen trên dưới khung hình thừa, ảnh là cặp stereo song song"
   ],
   "evidence": {
    "checked_by": "planning/kenh-kinh-di/asset-bible-320/tools/qa_score.py",
    "method": "render preview + kiểm tra tự động + Claude vision",
    "preview": "cine3d/kinhdi/previews/BC007.jpg",
-   "sha1": "80693abc7a83268e",
+   "sha1": "77c72794fd8d82f5",
    "image": {
     "w": 1920,
     "h": 540,
-    "mean": 0.106,
-    "std": 0.073,
-    "p95": 0.239
+    "mean": 0.223,
+    "std": 0.172,
+    "p95": 0.631
    },
    "render_meta": {
-    "tris": 40472,
-    "meshes": 20,
-    "buildMs": 128,
-    "renderMs": 2275
+    "tris": 42544,
+    "meshes": 42,
+    "buildMs": 153,
+    "renderMs": 3723
    },
    "vision": {
     "model": "claude-sonnet-5-5",
     "rubric": "v1",
-    "score": 5.6,
+    "score": 6.6,
     "recognizable": true,
     "safety_ok": true,
     "period_ok": true,
     "issues": [
-     "Cảnh quá tối, chi tiết cây thông và địa hình gần như chìm trong bóng đen",
-     "Cây thông low-poly thô, thiếu tán lá và cành đặc trưng của rừng thông Tây Bắc Mỹ",
-     "Con đường đất chưa ngoằn ngoèo rõ ràng, tương phản thấp với nền",
-     "Mưa là các vệt mảnh đều, thiếu độ sâu và không thấy chế độ tuyết",
-     "Đá và địa hình khối thô, chất liệu phẳng",
-     "Sương mù xa nhạt, thiếu điểm nhấn ánh sáng điện ảnh"
+     "Con đường khá thẳng và rộng, chưa có độ ngoằn ngoèo rõ rệt, mặt đường là nhựa asphalt chứ không phải đường đất",
+     "Cây thông low-poly thô, tán lá dạng khối nên chưa đủ giống rừng thông Tây Bắc Mỹ",
+     "Các tảng đá và mặt đất phẳng, ít chi tiết chất liệu",
+     "Mưa là các vệt mảnh đều, thiếu chiều sâu và sương mù thể tích",
+     "Xe hơi ở xa và đèn pha tạo vệt sáng chói gắt, hơi nhân tạo",
+     "Dải đen trên dưới khung hình thừa, ảnh là cặp stereo song song"
     ],
     "strengths": [
-     "Không khí đêm mưa u ám phù hợp phong cách bí ẩn",
-     "Hạt mưa rõ, tạo cảm giác chuyển động",
-     "Bố cục có đường dẫn mắt vào sâu và sương mù xa",
-     "Hình ảnh stereo hai mắt nhất quán, không lỗi kỹ thuật nặng"
+     "Không khí đêm mưa u tối, mang tính điện ảnh và bí ẩn",
+     "Ánh đèn pha và đèn hậu của xe tạo điểm nhấn thu hút",
+     "Có biển báo đường cong, cọc tiêu phản quang và vạch kẻ đường làm tăng độ chân thực",
+     "Mưa hiển thị rõ, bố cục có chiều sâu dẫn mắt theo con đường",
+     "Không có yếu tố vi phạm an toàn"
     ]
    }
   }
@@ -2369,59 +2370,56 @@
   }
  },
  "BC012": {
-  "score": 5.8,
-  "band": "PASS BASIC",
+  "score": 7.0,
+  "band": "PASS PRODUCTION",
   "issues": [
-   "Các vali trông giống hộp khối vuông, thiếu tay cầm, khóa, đai da nên khó nhận ra là vali",
-   "Thẻ số chỉ là mảnh giấy trắng nhỏ, không đọc được số",
-   "Nửa dưới khung hình (mặt trước quầy và sàn) quá tối, trống, thiếu chi tiết",
-   "Ánh đèn vàng yếu, hai đèn treo chưa tạo vệt sáng rõ trên quầy và kệ",
-   "Quầy gỗ phẳng, thiếu chi tiết như chuông, sổ ghi, cửa chắn hay song sắt",
-   "Màu sắc các hộp na ná nhau, vật liệu chưa thuyết phục, nhiễu hạt khá nhiều",
-   "Tường bên trái và bên phải trống, thiếu đồ trang trí như đồng hồ, bảng giờ tàu"
+   "Vali trên kệ khá giống hình hộp, lặp lại và thiếu chi tiết như khóa, đai da, độ mòn",
+   "Thẻ số trên vali quá nhỏ, không đọc được số",
+   "Mặt trước quầy phẳng, gỗ thiếu vân và độ xước",
+   "Bảng DEPARTURES có chữ nhỏ; có thể có tên địa điểm thật (Adelaide, Melbourne), cần kiểm tra tính nhất quán",
+   "Sàn caro tối, thiếu phản chiếu và tương phản",
+   "Ánh sáng chưa có tia sáng hoặc bụi để tăng không khí bí ẩn"
   ],
   "evidence": {
    "checked_by": "planning/kenh-kinh-di/asset-bible-320/tools/qa_score.py",
    "method": "render preview + kiểm tra tự động + Claude vision",
    "preview": "cine3d/kinhdi/previews/BC012.jpg",
-   "sha1": "1b0388c0e8f3c4f4",
+   "sha1": "80ca21c675f9a706",
    "image": {
     "w": 960,
     "h": 540,
-    "mean": 0.127,
-    "std": 0.113,
-    "p95": 0.329
+    "mean": 0.285,
+    "std": 0.164,
+    "p95": 0.624
    },
    "render_meta": {
-    "tris": 824,
-    "meshes": 35,
-    "buildMs": 98,
-    "renderMs": 2610
+    "tris": 1444,
+    "meshes": 63,
+    "buildMs": 127,
+    "renderMs": 2843
    },
    "vision": {
     "model": "claude-sonnet-5-5",
     "rubric": "v1",
-    "score": 5.8,
+    "score": 7.0,
     "recognizable": true,
     "safety_ok": true,
     "period_ok": true,
     "issues": [
-     "Các vali trông giống hộp khối vuông, thiếu tay cầm, khóa, đai da nên khó nhận ra là vali",
-     "Thẻ số chỉ là mảnh giấy trắng nhỏ, không đọc được số",
-     "Nửa dưới khung hình (mặt trước quầy và sàn) quá tối, trống, thiếu chi tiết",
-     "Ánh đèn vàng yếu, hai đèn treo chưa tạo vệt sáng rõ trên quầy và kệ",
-     "Quầy gỗ phẳng, thiếu chi tiết như chuông, sổ ghi, cửa chắn hay song sắt",
-     "Màu sắc các hộp na ná nhau, vật liệu chưa thuyết phục, nhiễu hạt khá nhiều",
-     "Tường bên trái và bên phải trống, thiếu đồ trang trí như đồng hồ, bảng giờ tàu"
+     "Vali trên kệ khá giống hình hộp, lặp lại và thiếu chi tiết như khóa, đai da, độ mòn",
+     "Thẻ số trên vali quá nhỏ, không đọc được số",
+     "Mặt trước quầy phẳng, gỗ thiếu vân và độ xước",
+     "Bảng DEPARTURES có chữ nhỏ; có thể có tên địa điểm thật (Adelaide, Melbourne), cần kiểm tra tính nhất quán",
+     "Sàn caro tối, thiếu phản chiếu và tương phản",
+     "Ánh sáng chưa có tia sáng hoặc bụi để tăng không khí bí ẩn"
     ],
     "strengths": [
-     "Biển LEFT LUGGAGE rõ ràng, dễ đọc, giúp nhận ra bối cảnh ngay",
-     "Bố cục đối xứng, quầy phía trước và kệ phía sau đúng mô tả",
-     "Tông màu nâu vàng ấm tạo không khí bí ẩn, hoài cổ",
-     "Đèn chụp treo kiểu cổ phù hợp thời kỳ",
-     "Nhiều hộp gắn thẻ xếp kín kệ tạo cảm giác phòng gửi đồ đang hoạt động",
-     "Có chuông đồng và tờ giấy nhỏ trên quầy làm điểm nhấn",
-     "Không có yếu tố vi phạm an toàn"
+     "Nhận ra ngay là phòng gửi hành lý ga tàu nhờ biển LEFT LUGGAGE rõ ràng",
+     "Quầy gỗ phía trước và kệ xếp vali gắn thẻ đúng mô tả",
+     "Ánh đèn vàng từ đèn treo tạo không khí hoài cổ, ấm và hơi bí ẩn",
+     "Bố cục đối xứng, có chiều sâu, khung hình điện ảnh với viền đen",
+     "Chi tiết phụ hợp thời kỳ: đồng hồ treo tường, bảng giờ tàu, sổ ghi chép, chuông quầy, lan can gỗ",
+     "Bảng màu nâu đỏ và olive thống nhất, không có logo hay yếu tố nhạy cảm"
     ]
    }
   }
@@ -2643,30 +2641,29 @@
   "score": 6.3,
   "band": "PASS STANDARD",
   "issues": [
-   "Con phố gần như phẳng, chưa thể hiện rõ độ dốc đặc trưng của San Francisco",
-   "Nhà Victorian còn thô, thiếu bay window, mái đầu hồi và chi tiết trang trí đặc trưng",
-   "Chỉ có một cột đèn đường cam, ánh sáng cam yếu và ít vệt sáng trên mặt đường",
-   "Sương chủ yếu ở cuối phố, các lớp sương còn mỏng",
-   "Chiếc xe trắng có dáng khối đơn giản, kiểu xe hơi thập niên 70 hơn là 1969",
-   "Mặt đường và vỉa hè thiếu chất liệu, texture phẳng"
+   "Phố gần như phẳng, chưa thể hiện rõ độ dốc đặc trưng của San Francisco",
+   "Nhà Victorian còn dạng khối hộp, thiếu bay window, chi tiết trang trí và mái chóp đặc trưng",
+   "Đèn đường cam chỉ có 1-2 cái, ánh sáng cam trên mặt đường yếu",
+   "Mặt đường và vỉa hè thiếu chi tiết, texture phẳng",
+   "Chỉ có một chiếc xe, góc cạnh thô"
   ],
   "evidence": {
    "checked_by": "planning/kenh-kinh-di/asset-bible-320/tools/qa_score.py",
    "method": "render preview + kiểm tra tự động + Claude vision",
    "preview": "cine3d/kinhdi/previews/BC017.jpg",
-   "sha1": "28a5cdc7320b121a",
+   "sha1": "50a5b444544ed5fa",
    "image": {
     "w": 1920,
     "h": 540,
-    "mean": 0.237,
-    "std": 0.164,
-    "p95": 0.549
+    "mean": 0.214,
+    "std": 0.144,
+    "p95": 0.482
    },
    "render_meta": {
     "tris": 20390,
     "meshes": 718,
-    "buildMs": 208,
-    "renderMs": 3788
+    "buildMs": 234,
+    "renderMs": 3650
    },
    "vision": {
     "model": "claude-sonnet-5-5",
@@ -2676,126 +2673,126 @@
     "safety_ok": true,
     "period_ok": true,
     "issues": [
-     "Con phố gần như phẳng, chưa thể hiện rõ độ dốc đặc trưng của San Francisco",
-     "Nhà Victorian còn thô, thiếu bay window, mái đầu hồi và chi tiết trang trí đặc trưng",
-     "Chỉ có một cột đèn đường cam, ánh sáng cam yếu và ít vệt sáng trên mặt đường",
-     "Sương chủ yếu ở cuối phố, các lớp sương còn mỏng",
-     "Chiếc xe trắng có dáng khối đơn giản, kiểu xe hơi thập niên 70 hơn là 1969",
-     "Mặt đường và vỉa hè thiếu chất liệu, texture phẳng"
+     "Phố gần như phẳng, chưa thể hiện rõ độ dốc đặc trưng của San Francisco",
+     "Nhà Victorian còn dạng khối hộp, thiếu bay window, chi tiết trang trí và mái chóp đặc trưng",
+     "Đèn đường cam chỉ có 1-2 cái, ánh sáng cam trên mặt đường yếu",
+     "Mặt đường và vỉa hè thiếu chi tiết, texture phẳng",
+     "Chỉ có một chiếc xe, góc cạnh thô"
     ],
     "strengths": [
-     "Không khí đêm sương bí ẩn, tông màu tối điện ảnh",
-     "Bố cục phối cảnh sâu với hai hàng nhà dẫn mắt về cuối phố",
-     "Cửa sổ sáng ấm tạo điểm nhấn và sức sống",
-     "Chiếc xe cổ gợi bối cảnh thời kỳ",
-     "Không có yếu tố vi phạm an toàn, không logo"
+     "Sương mù biển mờ dần về phía xa tạo không khí bí ẩn",
+     "Bảng màu nhà xanh, đỏ, nâu đa dạng và hợp phong cách",
+     "Chiếc xe sedan thập niên 60 hợp thời kỳ",
+     "Cửa sổ sáng ấm tạo điểm nhấn trong đêm",
+     "Bố cục phối cảnh sâu, tông tối điện ảnh, có sao trời"
     ]
    }
   }
  },
  "BC018": {
-  "score": 5.6,
-  "band": "PASS BASIC",
+  "score": 6.4,
+  "band": "PASS STANDARD",
   "issues": [
-   "Không thấy đèn khí đốt rõ ràng trên phố",
-   "Mặt đường đá ướt thiếu phản chiếu và chi tiết đá lát, trông phẳng và tối",
-   "Quá tối, mặt tiền tòa nhà gần như mất chi tiết",
-   "Ban công sắt uốn nhỏ, thô, thiếu hoa văn đặc trưng",
-   "Nhiễu hạt nhiều, khối nhà đơn giản và lặp lại"
+   "Mặt đường trông như bề mặt phẳng mờ, thiếu phản chiếu ướt và không có chi tiết đá lát",
+   "Lan can ban công sắt uốn quá nhỏ và thiếu chi tiết, chưa thấy rõ hoa văn uốn",
+   "Đèn khí đốt thưa, ánh sáng yếu, ít vệt sáng loang trên mặt đường",
+   "Mặt tiền là các sọc màu lặp lại, thiếu cửa chớp, cửa sổ và chi tiết kiến trúc",
+   "Cột đỡ ban công mảnh, đồng đều và thiếu độ dày thật",
+   "Nhiễu hạt khá mạnh, bầu trời trống"
   ],
   "evidence": {
    "checked_by": "planning/kenh-kinh-di/asset-bible-320/tools/qa_score.py",
    "method": "render preview + kiểm tra tự động + Claude vision",
    "preview": "cine3d/kinhdi/previews/BC018.jpg",
-   "sha1": "e8f4049ca113ce55",
+   "sha1": "84e987c85a237123",
    "image": {
     "w": 960,
     "h": 540,
-    "mean": 0.16,
-    "std": 0.158,
-    "p95": 0.518
+    "mean": 0.215,
+    "std": 0.133,
+    "p95": 0.447
    },
    "render_meta": {
-    "tris": 7634,
-    "meshes": 483,
-    "buildMs": 148,
-    "renderMs": 2082
+    "tris": 8738,
+    "meshes": 543,
+    "buildMs": 216,
+    "renderMs": 3201
    },
    "vision": {
     "model": "claude-sonnet-5-5",
     "rubric": "v1",
-    "score": 5.6,
+    "score": 6.4,
     "recognizable": true,
     "safety_ok": true,
     "period_ok": true,
     "issues": [
-     "Không thấy đèn khí đốt rõ ràng trên phố",
-     "Mặt đường đá ướt thiếu phản chiếu và chi tiết đá lát, trông phẳng và tối",
-     "Quá tối, mặt tiền tòa nhà gần như mất chi tiết",
-     "Ban công sắt uốn nhỏ, thô, thiếu hoa văn đặc trưng",
-     "Nhiễu hạt nhiều, khối nhà đơn giản và lặp lại"
+     "Mặt đường trông như bề mặt phẳng mờ, thiếu phản chiếu ướt và không có chi tiết đá lát",
+     "Lan can ban công sắt uốn quá nhỏ và thiếu chi tiết, chưa thấy rõ hoa văn uốn",
+     "Đèn khí đốt thưa, ánh sáng yếu, ít vệt sáng loang trên mặt đường",
+     "Mặt tiền là các sọc màu lặp lại, thiếu cửa chớp, cửa sổ và chi tiết kiến trúc",
+     "Cột đỡ ban công mảnh, đồng đều và thiếu độ dày thật",
+     "Nhiễu hạt khá mạnh, bầu trời trống"
     ],
     "strengths": [
-     "Bố cục phố hẹp có điểm tụ rõ, chiều sâu tốt",
-     "Ánh sáng cửa sổ ấm tương phản với sương xanh lạnh tạo không khí bí ẩn",
-     "Nhà nhiều tầng có ban công gợi đúng kiến trúc French Quarter",
-     "Sương mù ở cuối phố tăng cảm giác điện ảnh"
+     "Bố cục một điểm tụ sâu, tạo cảm giác điện ảnh",
+     "Sương mù và ánh sáng ấm ở cuối phố tạo không khí bí ẩn",
+     "Bảng màu xanh lá, đỏ gạch hợp với French Quarter",
+     "Ban công tầng hai chạy dọc hai bên phố nhận ra được kiểu New Orleans",
+     "Không có yếu tố vi phạm an toàn, không có logo hay người"
     ]
    }
   }
  },
  "BC019": {
-  "score": 5.8,
-  "band": "PASS BASIC",
+  "score": 6.8,
+  "band": "PASS STANDARD",
   "issues": [
-   "Ghế bọc nhung chỉ là các khối hộp thô, không có chi tiết nhung, nút bọc hay chân ghế cổ điển",
-   "Giấy dán tường hoa quá tối và mờ, hoa chỉ là họa tiết sao mờ nhạt khó nhận ra",
-   "Đèn dầu nhỏ, trông giống đèn hiện đại hoặc đèn dung nham hơn là đèn dầu cổ",
-   "Tổng thể quá tối, nhiễu hạt nhiều, chi tiết lò sưởi và khung tranh gần như chìm trong bóng đen",
-   "Chưa thể hiện rõ là nhà gỗ cổ, thiếu ván gỗ, dầm hay chi tiết gỗ",
-   "Ghế bên phải bị cắt khung và hình khối thô, tay ghế trông lệch",
-   "Sàn/thảm sáng phẳng, thiếu chất liệu"
+   "Ghế bọc nhung trông low-poly, chất liệu nhung chưa thuyết phục, thiếu nút bọc hoặc nếp vải",
+   "Khung tranh trống, không có nội dung nên hơi thiếu chi tiết",
+   "Lò sưởi và vùng tường dưới tối, ít chi tiết và chất liệu gỗ chưa rõ",
+   "Hoa văn giấy dán tường lặp và bị nhòe, các vệt tối trông như bẩn không đều",
+   "Thảm và sàn đơn giản, ánh sáng đèn dầu lan trên sàn còn yếu",
+   "Đèn dầu nhỏ, chi tiết đế và bóng đèn thô"
   ],
   "evidence": {
    "checked_by": "planning/kenh-kinh-di/asset-bible-320/tools/qa_score.py",
    "method": "render preview + kiểm tra tự động + Claude vision",
    "preview": "cine3d/kinhdi/previews/BC019.jpg",
-   "sha1": "9109ef0a4bcce5e0",
+   "sha1": "ea7fb6be9da49def",
    "image": {
     "w": 960,
     "h": 540,
-    "mean": 0.096,
-    "std": 0.102,
-    "p95": 0.322
+    "mean": 0.26,
+    "std": 0.174,
+    "p95": 0.573
    },
    "render_meta": {
-    "tris": 1210,
-    "meshes": 58,
-    "buildMs": 76,
-    "renderMs": 1764
+    "tris": 2366,
+    "meshes": 84,
+    "buildMs": 116,
+    "renderMs": 3403
    },
    "vision": {
     "model": "claude-sonnet-5-5",
     "rubric": "v1",
-    "score": 5.8,
+    "score": 6.8,
     "recognizable": true,
     "safety_ok": true,
     "period_ok": true,
     "issues": [
-     "Ghế bọc nhung chỉ là các khối hộp thô, không có chi tiết nhung, nút bọc hay chân ghế cổ điển",
-     "Giấy dán tường hoa quá tối và mờ, hoa chỉ là họa tiết sao mờ nhạt khó nhận ra",
-     "Đèn dầu nhỏ, trông giống đèn hiện đại hoặc đèn dung nham hơn là đèn dầu cổ",
-     "Tổng thể quá tối, nhiễu hạt nhiều, chi tiết lò sưởi và khung tranh gần như chìm trong bóng đen",
-     "Chưa thể hiện rõ là nhà gỗ cổ, thiếu ván gỗ, dầm hay chi tiết gỗ",
-     "Ghế bên phải bị cắt khung và hình khối thô, tay ghế trông lệch",
-     "Sàn/thảm sáng phẳng, thiếu chất liệu"
+     "Ghế bọc nhung trông low-poly, chất liệu nhung chưa thuyết phục, thiếu nút bọc hoặc nếp vải",
+     "Khung tranh trống, không có nội dung nên hơi thiếu chi tiết",
+     "Lò sưởi và vùng tường dưới tối, ít chi tiết và chất liệu gỗ chưa rõ",
+     "Hoa văn giấy dán tường lặp và bị nhòe, các vệt tối trông như bẩn không đều",
+     "Thảm và sàn đơn giản, ánh sáng đèn dầu lan trên sàn còn yếu",
+     "Đèn dầu nhỏ, chi tiết đế và bóng đèn thô"
     ],
     "strengths": [
-     "Bố cục rõ ràng với bàn tròn, đèn, hai ghế bành và lò sưởi",
-     "Điểm sáng ấm từ đèn trên bàn tạo không khí bí ẩn, điện ảnh",
-     "Bảng màu đỏ nâu ấm hợp thời kỳ và tông tối",
-     "Có thanh viền đen điện ảnh và khung tranh trên lò sưởi tạo chiều sâu",
-     "An toàn nội dung, không có yếu tố vi phạm"
+     "Bố cục đối xứng gọn với hai ghế bành quanh bàn tròn có đèn dầu làm tâm điểm",
+     "Ánh sáng ấm từ đèn dầu tạo không khí bí ẩn, điện ảnh",
+     "Giấy dán tường hoa đúng phong cách cuối thế kỷ 19 đầu thế kỷ 20",
+     "Có lò sưởi, kệ lò sưởi, đồng hồ, khung tranh và rèm cửa tạo bối cảnh phòng khách cổ",
+     "Tông màu đỏ nâu và tối hài hòa, không có yếu tố vi phạm an toàn"
     ]
    }
   }
@@ -2962,54 +2959,53 @@
   }
  },
  "BC023": {
-  "score": 4.5,
-  "band": "FAIL",
+  "score": 6.3,
+  "band": "PASS STANDARD",
   "issues": [
-   "Không thấy giường tầng trong khung hình, chỉ có một khối tối mờ bên trái",
-   "Cảnh quá tối, chi tiết gỗ và chất liệu gần như không đọc được",
-   "Đèn treo trông như chao đèn lơ lửng, không rõ dây treo hay đèn dầu hàng hải",
-   "Bàn hải đồ thô, hải đồ chỉ là mặt phẳng kẻ ô, ít chi tiết như dụng cụ hay la bàn",
-   "Cửa sổ sáng phẳng, không có ánh sáng hắt vào hay bụi khí",
-   "Hai khung hình trái phải gần giống nhau nên không thể hiện được chuyển động lắc của đèn"
+   "Hình khối còn thô, chi tiết nhỏ ít (bàn hải đồ gần như trống, không thấy la bàn, bản đồ cuộn hay dụng cụ hàng hải)",
+   "Đèn treo nhỏ và mờ, chưa thể hiện rõ chuyển động lắc lư trong ảnh tĩnh",
+   "Giường tầng thiếu chăn gối chi tiết, cột xanh phía trên khó hiểu",
+   "Sàn và tường tối, chất liệu gỗ phẳng, ít vân gỗ",
+   "Cửa sổ sáng và phẳng, không có cảm giác biển ngoài kia"
   ],
   "evidence": {
    "checked_by": "planning/kenh-kinh-di/asset-bible-320/tools/qa_score.py",
    "method": "render preview + kiểm tra tự động + Claude vision",
    "preview": "cine3d/kinhdi/previews/BC023.jpg",
-   "sha1": "3872f041f317370c",
+   "sha1": "004fea6548c4d5f9",
    "image": {
     "w": 1920,
     "h": 540,
-    "mean": 0.112,
-    "std": 0.171,
-    "p95": 0.698
+    "mean": 0.261,
+    "std": 0.207,
+    "p95": 0.729
    },
    "render_meta": {
-    "tris": 874,
-    "meshes": 65,
-    "buildMs": 80,
-    "renderMs": 2643
+    "tris": 1358,
+    "meshes": 96,
+    "buildMs": 110,
+    "renderMs": 3409
    },
    "vision": {
     "model": "claude-sonnet-5-5",
     "rubric": "v1",
-    "score": 5.4,
-    "recognizable": false,
+    "score": 6.3,
+    "recognizable": true,
     "safety_ok": true,
     "period_ok": true,
     "issues": [
-     "Không thấy giường tầng trong khung hình, chỉ có một khối tối mờ bên trái",
-     "Cảnh quá tối, chi tiết gỗ và chất liệu gần như không đọc được",
-     "Đèn treo trông như chao đèn lơ lửng, không rõ dây treo hay đèn dầu hàng hải",
-     "Bàn hải đồ thô, hải đồ chỉ là mặt phẳng kẻ ô, ít chi tiết như dụng cụ hay la bàn",
-     "Cửa sổ sáng phẳng, không có ánh sáng hắt vào hay bụi khí",
-     "Hai khung hình trái phải gần giống nhau nên không thể hiện được chuyển động lắc của đèn"
+     "Hình khối còn thô, chi tiết nhỏ ít (bàn hải đồ gần như trống, không thấy la bàn, bản đồ cuộn hay dụng cụ hàng hải)",
+     "Đèn treo nhỏ và mờ, chưa thể hiện rõ chuyển động lắc lư trong ảnh tĩnh",
+     "Giường tầng thiếu chăn gối chi tiết, cột xanh phía trên khó hiểu",
+     "Sàn và tường tối, chất liệu gỗ phẳng, ít vân gỗ",
+     "Cửa sổ sáng và phẳng, không có cảm giác biển ngoài kia"
     ],
     "strengths": [
-     "Bàn hải đồ được chiếu sáng nổi bật, tạo điểm nhấn điện ảnh",
-     "Bố cục tối và bí ẩn, hợp phong cách kênh",
-     "Dầm gỗ trần và cửa sổ nhiều ô gợi không gian cabin tàu",
-     "Không có yếu tố vi phạm an toàn, đúng thời kỳ chung"
+     "Nhận ra ngay cabin tàu gỗ với giường tầng, bàn hải đồ và đèn treo",
+     "Ánh sáng ấm tương phản với nền tối tạo không khí bí ẩn, điện ảnh",
+     "Bố cục có chiều sâu, dầm trần và cửa sổ nhiều ô tạo bối cảnh tàu thuyền cổ",
+     "Bàn hải đồ được chiếu sáng nổi bật làm điểm nhấn",
+     "Không có yếu tố vi phạm an toàn"
     ]
    }
   }
@@ -3121,55 +3117,54 @@
   }
  },
  "BC026": {
-  "score": 6.0,
-  "band": "PASS STANDARD",
+  "score": 5.8,
+  "band": "PASS BASIC",
   "issues": [
-   "Thiếu nhà máy và ống khói rõ ràng, chỉ có một khối gạch mờ ở đỉnh dốc",
-   "Khói công nghiệp không rõ, bầu trời chỉ là sương xám đơn điệu",
-   "Bụi cây gần như không có, chỉ có vài cây khô và cỏ thưa",
-   "Sườn dốc phủ màu nhạt, đá lặp lại và thô, kết cấu đất nghèo nàn",
-   "Đường ray có hình khối đơn giản, thiếu đá dăm và độ cũ kỹ",
-   "Ảnh stereo song song, hai nửa gần giống nhau, có thể không phù hợp làm ảnh preview"
+   "Nhà máy chỉ là một khối hộp lớn lơ lửng trên đỉnh dốc, không có ống khói hay chi tiết công nghiệp",
+   "Không thấy bụi cây, thảm thực vật nghèo nàn",
+   "Khói công nghiệp gần như không có, chỉ có nền trời xám phẳng",
+   "Đồi cỏ và đá lặp lại, chất liệu đơn điệu",
+   "Khối nhà trông trôi nổi, tiếp xúc với đồi không thuyết phục",
+   "Ảnh stereo song song, bố cục lặp lại hai nửa"
   ],
   "evidence": {
    "checked_by": "planning/kenh-kinh-di/asset-bible-320/tools/qa_score.py",
    "method": "render preview + kiểm tra tự động + Claude vision",
    "preview": "cine3d/kinhdi/previews/BC026.jpg",
-   "sha1": "99d46684894dcc29",
+   "sha1": "f32a10665ff5bb0b",
    "image": {
     "w": 1920,
     "h": 540,
-    "mean": 0.354,
-    "std": 0.211,
-    "p95": 0.773
+    "mean": 0.232,
+    "std": 0.201,
+    "p95": 0.745
    },
    "render_meta": {
     "tris": 41778,
     "meshes": 56,
-    "buildMs": 122,
-    "renderMs": 2672
+    "buildMs": 142,
+    "renderMs": 2484
    },
    "vision": {
     "model": "claude-sonnet-5-5",
     "rubric": "v1",
-    "score": 6.0,
+    "score": 5.8,
     "recognizable": true,
     "safety_ok": true,
     "period_ok": true,
     "issues": [
-     "Thiếu nhà máy và ống khói rõ ràng, chỉ có một khối gạch mờ ở đỉnh dốc",
-     "Khói công nghiệp không rõ, bầu trời chỉ là sương xám đơn điệu",
-     "Bụi cây gần như không có, chỉ có vài cây khô và cỏ thưa",
-     "Sườn dốc phủ màu nhạt, đá lặp lại và thô, kết cấu đất nghèo nàn",
-     "Đường ray có hình khối đơn giản, thiếu đá dăm và độ cũ kỹ",
-     "Ảnh stereo song song, hai nửa gần giống nhau, có thể không phù hợp làm ảnh preview"
+     "Nhà máy chỉ là một khối hộp lớn lơ lửng trên đỉnh dốc, không có ống khói hay chi tiết công nghiệp",
+     "Không thấy bụi cây, thảm thực vật nghèo nàn",
+     "Khói công nghiệp gần như không có, chỉ có nền trời xám phẳng",
+     "Đồi cỏ và đá lặp lại, chất liệu đơn điệu",
+     "Khối nhà trông trôi nổi, tiếp xúc với đồi không thuyết phục",
+     "Ảnh stereo song song, bố cục lặp lại hai nửa"
     ],
     "strengths": [
-     "Bố cục đối xứng với đường ray dẫn mắt vào điểm tụ",
-     "Cột điện và dây điện tạo chiều sâu, hợp bối cảnh thập niên 1930",
-     "Ánh sáng ngược cùng sương mù tạo không khí u ám, bí ẩn",
-     "Địa hình khe đất hai bên dốc nhận ra được",
-     "Màu sắc trầm, hạt phim tạo cảm giác điện ảnh"
+     "Đường ray và tà vẹt có phối cảnh dẫn mắt tốt",
+     "Cột điện/điện báo phù hợp thập niên 1930",
+     "Tông màu xám xanh tối tạo không khí u ám, bí ẩn",
+     "Địa hình khe đất hai bên sườn dốc nhận ra được"
     ]
    }
   }
@@ -3684,8 +3679,8 @@
    "render_meta": {
     "tris": 33572,
     "meshes": 560,
-    "buildMs": 154,
-    "renderMs": 3620
+    "buildMs": 161,
+    "renderMs": 3576
    },
    "vision": {
     "model": "claude-sonnet-5-5",
@@ -5800,55 +5795,54 @@
   }
  },
  "DC031": {
-  "score": 4.3,
-  "band": "FAIL",
+  "score": 5.8,
+  "band": "PASS BASIC",
   "issues": [
-   "Trông như hai tấm phẳng nằm trên cỏ, không nhận ra là mặt nạ chì che mắt",
-   "Không có hình dạng mặt nạ cong ôm mặt, chỉ là tấm phẳng với lỗ chữ nhật",
-   "Dây buộc là một đường cong mảnh tách rời, không gắn vào mặt nạ",
-   "Thanh kim loại dài vắt ngang gây rối và không rõ chức năng",
-   "Chất liệu chì thiếu độ nặng, thiếu mép uốn thủ công và dấu cắt thô",
-   "Bố cục xa, đạo cụ nhỏ, thiếu điểm nhấn và ánh sáng điện ảnh",
-   "Nền cỏ lặp họa tiết và mờ, gây phân tâm"
+   "Mặt nạ trông như tấm kim loại phẳng xám nhạt, chưa thấy rõ độ dày và độ nặng của chì",
+   "Dây buộc là hai que mảnh màu be cứng, không giống dây mềm buộc quanh đầu",
+   "Mép uốn thủ công chưa rõ, chỉ hơi nhăn",
+   "Có thêm mảnh kim loại thứ hai ở góc phải, hơi rối bố cục và hơi giống vật trôi nổi",
+   "Ánh sáng phẳng, thiếu tương phản điện ảnh và ánh kim loại mờ của chì",
+   "Bảng nền xanh xám và đế gỗ trông giống tranh trưng bày hơn là đạo cụ bí ẩn"
   ],
   "evidence": {
    "checked_by": "planning/kenh-kinh-di/asset-bible-320/tools/qa_score.py",
    "method": "render preview + kiểm tra tự động + Claude vision",
    "preview": "cine3d/kinhdi/previews/DC031.jpg",
-   "sha1": "fc90e86923d6bf0d",
+   "sha1": "9c1b52193433b995",
    "image": {
     "w": 960,
     "h": 540,
-    "mean": 0.324,
-    "std": 0.079,
-    "p95": 0.482
+    "mean": 0.331,
+    "std": 0.075,
+    "p95": 0.455
    },
    "render_meta": {
-    "tris": 6208,
-    "meshes": 24,
-    "buildMs": 119,
-    "renderMs": 1910
+    "tris": 5980,
+    "meshes": 22,
+    "buildMs": 216,
+    "renderMs": 1691
    },
    "vision": {
     "model": "claude-sonnet-5-5",
     "rubric": "v1",
-    "score": 4.3,
-    "recognizable": false,
+    "score": 5.8,
+    "recognizable": true,
     "safety_ok": true,
     "period_ok": true,
     "issues": [
-     "Trông như hai tấm phẳng nằm trên cỏ, không nhận ra là mặt nạ chì che mắt",
-     "Không có hình dạng mặt nạ cong ôm mặt, chỉ là tấm phẳng với lỗ chữ nhật",
-     "Dây buộc là một đường cong mảnh tách rời, không gắn vào mặt nạ",
-     "Thanh kim loại dài vắt ngang gây rối và không rõ chức năng",
-     "Chất liệu chì thiếu độ nặng, thiếu mép uốn thủ công và dấu cắt thô",
-     "Bố cục xa, đạo cụ nhỏ, thiếu điểm nhấn và ánh sáng điện ảnh",
-     "Nền cỏ lặp họa tiết và mờ, gây phân tâm"
+     "Mặt nạ trông như tấm kim loại phẳng xám nhạt, chưa thấy rõ độ dày và độ nặng của chì",
+     "Dây buộc là hai que mảnh màu be cứng, không giống dây mềm buộc quanh đầu",
+     "Mép uốn thủ công chưa rõ, chỉ hơi nhăn",
+     "Có thêm mảnh kim loại thứ hai ở góc phải, hơi rối bố cục và hơi giống vật trôi nổi",
+     "Ánh sáng phẳng, thiếu tương phản điện ảnh và ánh kim loại mờ của chì",
+     "Bảng nền xanh xám và đế gỗ trông giống tranh trưng bày hơn là đạo cụ bí ẩn"
     ],
     "strengths": [
-     "Màu xám chì phù hợp với tông tối bí ẩn",
-     "Có lỗ cắt gợi ý chỗ mắt",
-     "Không có vấn đề an toàn hay sai thời kỳ"
+     "Nhận ra được mặt nạ có hai khe mắt và phần mũi cắt",
+     "Tông màu tối ấm hợp phong cách bí ẩn",
+     "Vân gỗ mặt bàn đẹp, có chiều sâu trường ảnh",
+     "Bố cục rõ, vật thể ở trung tâm"
     ]
    }
   }
@@ -6333,6 +6327,1065 @@
      "Thủy tinh trong suốt có phản chiếu highlight tốt",
      "Phông tối tạo tương phản điện ảnh",
      "Màu đồng ấm hài hòa với thủy tinh"
+    ]
+   }
+  }
+ },
+ "DC041": {
+  "score": 6.2,
+  "band": "PASS STANDARD",
+  "issues": [
+   "Hộp phía trước bị nghiêng/dựa vào hai hộp kia, trông như cắt xuyên hoặc lơ lửng, tiếp xúc với mặt nền không rõ",
+   "Không có bóng đổ rõ dưới hộp nên cảm giác vật thể bị trôi nổi",
+   "Nền xám phẳng có vệt sáng lớn bên trái, thiếu không khí bí ẩn tối kiểu điện ảnh",
+   "Chất liệu giấy phẳng, thiếu nếp gấp, độ bóng và chi tiết in ấn",
+   "Chữ katakana và nhãn tiếng Việt '12 viên' lẫn lộn, gây nghi ngờ về bối cảnh quốc gia",
+   "Đèn bố cục đều, hộp hơi sáng và thiếu độ tương phản kịch tính"
+  ],
+  "evidence": {
+   "checked_by": "planning/kenh-kinh-di/asset-bible-320/tools/qa_score.py",
+   "method": "render preview + kiểm tra tự động + Claude vision",
+   "preview": "cine3d/kinhdi/previews/DC041.jpg",
+   "sha1": "84a2f18c829ab073",
+   "image": {
+    "w": 960,
+    "h": 540,
+    "mean": 0.521,
+    "std": 0.172,
+    "p95": 0.831
+   },
+   "render_meta": {
+    "tris": 1160,
+    "meshes": 19,
+    "buildMs": 98,
+    "renderMs": 1687
+   },
+   "vision": {
+    "model": "claude-sonnet-5-5",
+    "rubric": "v1",
+    "score": 6.2,
+    "recognizable": true,
+    "safety_ok": true,
+    "period_ok": true,
+    "issues": [
+     "Hộp phía trước bị nghiêng/dựa vào hai hộp kia, trông như cắt xuyên hoặc lơ lửng, tiếp xúc với mặt nền không rõ",
+     "Không có bóng đổ rõ dưới hộp nên cảm giác vật thể bị trôi nổi",
+     "Nền xám phẳng có vệt sáng lớn bên trái, thiếu không khí bí ẩn tối kiểu điện ảnh",
+     "Chất liệu giấy phẳng, thiếu nếp gấp, độ bóng và chi tiết in ấn",
+     "Chữ katakana và nhãn tiếng Việt '12 viên' lẫn lộn, gây nghi ngờ về bối cảnh quốc gia",
+     "Đèn bố cục đều, hộp hơi sáng và thiếu độ tương phản kịch tính"
+    ],
+    "strengths": [
+     "Nhận ra ngay là hộp kẹo caramel giấy đỏ vàng",
+     "Không có logo hay thương hiệu thật, dùng 'CARAMEL' chung chung",
+     "Bảng màu đỏ và kem đúng phong cách thập niên 80",
+     "Có chi tiết phụ như nhãn giá ¥100, mã vạch và chữ nhỏ ở cạnh hộp",
+     "Ba hộp sắp xếp bố cục ổn, kiểu chữ rõ ràng, dễ đọc"
+    ]
+   }
+  }
+ },
+ "DC042": {
+  "score": 6.6,
+  "band": "PASS STANDARD",
+  "issues": [
+   "Dòng chữ tiếng Việt nhỏ bị cắt/lẫn vào mép nhãn phía trên (chữ 'mở' bị che)",
+   "Nhãn phẳng, thiếu độ dày, nếp cong hoặc dấu hiệu đã bóc nên ít chất liệu giấy/keo",
+   "Cuộn băng dính bên trái không liên quan đến mô tả và thiếu chi tiết",
+   "Ánh sáng khá phẳng, chưa đủ không khí bí ẩn điện ảnh",
+   "Có thêm chữ tiếng Việt, không đúng yêu cầu chỉ có chữ cảnh báo tiếng Nhật"
+  ],
+  "evidence": {
+   "checked_by": "planning/kenh-kinh-di/asset-bible-320/tools/qa_score.py",
+   "method": "render preview + kiểm tra tự động + Claude vision",
+   "preview": "cine3d/kinhdi/previews/DC042.jpg",
+   "sha1": "459f2b1b2f5ceff2",
+   "image": {
+    "w": 960,
+    "h": 540,
+    "mean": 0.38,
+    "std": 0.175,
+    "p95": 0.765
+   },
+   "render_meta": {
+    "tris": 1636,
+    "meshes": 20,
+    "buildMs": 187,
+    "renderMs": 1873
+   },
+   "vision": {
+    "model": "claude-sonnet-5-5",
+    "rubric": "v1",
+    "score": 6.6,
+    "recognizable": true,
+    "safety_ok": true,
+    "period_ok": true,
+    "issues": [
+     "Dòng chữ tiếng Việt nhỏ bị cắt/lẫn vào mép nhãn phía trên (chữ 'mở' bị che)",
+     "Nhãn phẳng, thiếu độ dày, nếp cong hoặc dấu hiệu đã bóc nên ít chất liệu giấy/keo",
+     "Cuộn băng dính bên trái không liên quan đến mô tả và thiếu chi tiết",
+     "Ánh sáng khá phẳng, chưa đủ không khí bí ẩn điện ảnh",
+     "Có thêm chữ tiếng Việt, không đúng yêu cầu chỉ có chữ cảnh báo tiếng Nhật"
+    ],
+    "strengths": [
+     "Nhãn giấy trắng viền đỏ và chữ 注意 màu đỏ rõ ràng, đúng mô tả",
+     "Chữ Nhật dễ đọc, bố cục sạch",
+     "Mặt bàn gỗ tối có vân đẹp, tạo nền hợp phong cách",
+     "Hai nhãn đặt lệch tự nhiên, bố cục khung hình ổn",
+     "Không có vấn đề an toàn hay logo thật"
+    ]
+   }
+  }
+ },
+ "DC043": {
+  "score": 6.2,
+  "band": "PASS STANDARD",
+  "issues": [
+   "Cassette đang cắm ở mặt trước bị đặt vuông góc và nhô ra như tấm thẻ, không giống khay băng thật",
+   "Cassette nằm trên bàn quá dẹt, thiếu độ dày và chi tiết trong suốt nên không giống nhựa trong",
+   "Cassette nằm trên bàn không có nhãn, trục băng và ô cửa sổ băng nên trông như tấm phẳng",
+   "Loa chỉ là hình tròn đơn giản, thiếu lưới và chi tiết bề mặt",
+   "Ánh sáng khá phẳng, ít không khí bí ẩn điện ảnh, thiếu bóng đổ mạnh và độ tương phản",
+   "Vật liệu kim loại bạc còn thiếu phản xạ và vết xước nên hơi giống nhựa xám"
+  ],
+  "evidence": {
+   "checked_by": "planning/kenh-kinh-di/asset-bible-320/tools/qa_score.py",
+   "method": "render preview + kiểm tra tự động + Claude vision",
+   "preview": "cine3d/kinhdi/previews/DC043.jpg",
+   "sha1": "20873388d8ee283d",
+   "image": {
+    "w": 960,
+    "h": 540,
+    "mean": 0.37,
+    "std": 0.122,
+    "p95": 0.655
+   },
+   "render_meta": {
+    "tris": 4304,
+    "meshes": 35,
+    "buildMs": 216,
+    "renderMs": 3065
+   },
+   "vision": {
+    "model": "claude-sonnet-5-5",
+    "rubric": "v1",
+    "score": 6.2,
+    "recognizable": true,
+    "safety_ok": true,
+    "period_ok": true,
+    "issues": [
+     "Cassette đang cắm ở mặt trước bị đặt vuông góc và nhô ra như tấm thẻ, không giống khay băng thật",
+     "Cassette nằm trên bàn quá dẹt, thiếu độ dày và chi tiết trong suốt nên không giống nhựa trong",
+     "Cassette nằm trên bàn không có nhãn, trục băng và ô cửa sổ băng nên trông như tấm phẳng",
+     "Loa chỉ là hình tròn đơn giản, thiếu lưới và chi tiết bề mặt",
+     "Ánh sáng khá phẳng, ít không khí bí ẩn điện ảnh, thiếu bóng đổ mạnh và độ tương phản",
+     "Vật liệu kim loại bạc còn thiếu phản xạ và vết xước nên hơi giống nhựa xám"
+    ],
+    "strengths": [
+     "Nhận ra ngay là máy cassette xách tay thập niên 1980 với quai xách, nút bấm và núm chỉnh",
+     "Nút bấm đen với nút đỏ ghi âm nổi bật, đúng đặc trưng",
+     "Băng cassette có nhãn C-60 và dải đỏ gợi đúng thời kỳ, không dùng logo thật",
+     "Bề mặt gỗ làm nền có vân đẹp, bố cục và độ sâu trường ảnh ổn"
+    ]
+   }
+  }
+ },
+ "DC044": {
+  "score": 6.0,
+  "band": "PASS STANDARD",
+  "issues": [
+   "Túi dù khá nhỏ và giống ba lô/túi quân dụng hơn là dù nhảy, thiếu dây đai khoác vai và dây dù rõ ràng",
+   "Ghế máy bay dùng vật liệu phẳng, kiểu hoạt hình, độ chi tiết thấp",
+   "Vách cửa sổ là tấm phẳng trắng, thiếu độ sâu và nhìn rời rạc",
+   "Ánh sáng khá phẳng, chưa tạo được không khí bí ẩn điện ảnh, vùng bóng thiếu kịch tính",
+   "Sàn gỗ lặp họa tiết, ghế đặt hơi rời rạc"
+  ],
+  "evidence": {
+   "checked_by": "planning/kenh-kinh-di/asset-bible-320/tools/qa_score.py",
+   "method": "render preview + kiểm tra tự động + Claude vision",
+   "preview": "cine3d/kinhdi/previews/DC044.jpg",
+   "sha1": "36023f498f79a661",
+   "image": {
+    "w": 960,
+    "h": 540,
+    "mean": 0.286,
+    "std": 0.167,
+    "p95": 0.6
+   },
+   "render_meta": {
+    "tris": 6172,
+    "meshes": 46,
+    "buildMs": 206,
+    "renderMs": 2292
+   },
+   "vision": {
+    "model": "claude-sonnet-5-5",
+    "rubric": "v1",
+    "score": 6.0,
+    "recognizable": true,
+    "safety_ok": true,
+    "period_ok": true,
+    "issues": [
+     "Túi dù khá nhỏ và giống ba lô/túi quân dụng hơn là dù nhảy, thiếu dây đai khoác vai và dây dù rõ ràng",
+     "Ghế máy bay dùng vật liệu phẳng, kiểu hoạt hình, độ chi tiết thấp",
+     "Vách cửa sổ là tấm phẳng trắng, thiếu độ sâu và nhìn rời rạc",
+     "Ánh sáng khá phẳng, chưa tạo được không khí bí ẩn điện ảnh, vùng bóng thiếu kịch tính",
+     "Sàn gỗ lặp họa tiết, ghế đặt hơi rời rạc"
+    ],
+    "strengths": [
+     "Túi vải ô liu có dây đai và khóa nằm đúng trên ghế, khớp mô tả",
+     "Bố cục rõ ràng, vật thể chính dễ nhận ra",
+     "Tông màu tối, ghế xanh xám tương phản tốt với túi ô liu",
+     "Không có vấn đề an toàn, đúng thời kỳ"
+    ]
+   }
+  }
+ },
+ "DC045": {
+  "score": 6.2,
+  "band": "PASS STANDARD",
+  "issues": [
+   "Túi low-poly, nhiều mặt phẳng lộ rõ, vải thiếu nếp gấp và độ chùng tự nhiên",
+   "Chữ 'BANK No.07' trên túi nhìn như con dấu in phẳng, chưa giống vải bao tải thật",
+   "Xấp tiền nhỏ, chi tiết mờ; không thấy rõ số seri bị làm mờ và thiết kế đời 1969",
+   "Ánh sáng khá sáng và phẳng, thiếu không khí tối, bí ẩn như phong cách kênh",
+   "Túi trắng sạch bóng, thiếu vết bẩn và độ cũ",
+   "Có vẻ hơi lặp lại hoa văn dọc trên túi, vân gỗ bàn hơi giả"
+  ],
+  "evidence": {
+   "checked_by": "planning/kenh-kinh-di/asset-bible-320/tools/qa_score.py",
+   "method": "render preview + kiểm tra tự động + Claude vision",
+   "preview": "cine3d/kinhdi/previews/DC045.jpg",
+   "sha1": "ce5f56bdd268fda7",
+   "image": {
+    "w": 960,
+    "h": 540,
+    "mean": 0.393,
+    "std": 0.173,
+    "p95": 0.827
+   },
+   "render_meta": {
+    "tris": 1870,
+    "meshes": 25,
+    "buildMs": 194,
+    "renderMs": 2018
+   },
+   "vision": {
+    "model": "claude-sonnet-5-5",
+    "rubric": "v1",
+    "score": 6.2,
+    "recognizable": true,
+    "safety_ok": true,
+    "period_ok": true,
+    "issues": [
+     "Túi low-poly, nhiều mặt phẳng lộ rõ, vải thiếu nếp gấp và độ chùng tự nhiên",
+     "Chữ 'BANK No.07' trên túi nhìn như con dấu in phẳng, chưa giống vải bao tải thật",
+     "Xấp tiền nhỏ, chi tiết mờ; không thấy rõ số seri bị làm mờ và thiết kế đời 1969",
+     "Ánh sáng khá sáng và phẳng, thiếu không khí tối, bí ẩn như phong cách kênh",
+     "Túi trắng sạch bóng, thiếu vết bẩn và độ cũ",
+     "Có vẻ hơi lặp lại hoa văn dọc trên túi, vân gỗ bàn hơi giả"
+    ],
+    "strengths": [
+     "Nhận ra ngay túi tiền buộc dây và xấp tiền 20 USD",
+     "Bố cục rõ, vật thể tách khỏi nền gỗ tối",
+     "Dây buộc và miệng túi được tạo hình rõ",
+     "Xấp tiền có dải giấy quấn và số 20 đọc được",
+     "Bóng đổ và chất liệu mặt bàn gỗ ổn, không có lỗi kỹ thuật nặng"
+    ]
+   }
+  }
+ },
+ "DC046": {
+  "score": 5.6,
+  "band": "PASS BASIC",
+  "issues": [
+   "Cà vạt quá phẳng, thiếu độ dày và nếp vải, nút thắt chỉ là khối bo tròn thô",
+   "Thân cà vạt thẳng cứng, tỷ lệ chiều dài/rộng không tự nhiên và nằm lệch, đầu cà vạt thò ra ngoài khay",
+   "Kẹp cà vạt rất nhỏ, ngọc trai chỉ là quả cầu trắng đơn giản, kẹp không đè lên cà vạt rõ ràng",
+   "Khay kính phẳng và nhạt, nền xám nhàm, thiếu không khí bí ẩn và tương phản điện ảnh",
+   "Nhãn chứng cứ nhỏ, chữ khó đọc, các ô điền trống",
+   "Chất liệu vải đen thiếu kết cấu, ánh sáng phẳng"
+  ],
+  "evidence": {
+   "checked_by": "planning/kenh-kinh-di/asset-bible-320/tools/qa_score.py",
+   "method": "render preview + kiểm tra tự động + Claude vision",
+   "preview": "cine3d/kinhdi/previews/DC046.jpg",
+   "sha1": "9f99060fa0911298",
+   "image": {
+    "w": 960,
+    "h": 540,
+    "mean": 0.491,
+    "std": 0.155,
+    "p95": 0.745
+   },
+   "render_meta": {
+    "tris": 3546,
+    "meshes": 27,
+    "buildMs": 100,
+    "renderMs": 1862
+   },
+   "vision": {
+    "model": "claude-sonnet-5-5",
+    "rubric": "v1",
+    "score": 5.6,
+    "recognizable": true,
+    "safety_ok": true,
+    "period_ok": true,
+    "issues": [
+     "Cà vạt quá phẳng, thiếu độ dày và nếp vải, nút thắt chỉ là khối bo tròn thô",
+     "Thân cà vạt thẳng cứng, tỷ lệ chiều dài/rộng không tự nhiên và nằm lệch, đầu cà vạt thò ra ngoài khay",
+     "Kẹp cà vạt rất nhỏ, ngọc trai chỉ là quả cầu trắng đơn giản, kẹp không đè lên cà vạt rõ ràng",
+     "Khay kính phẳng và nhạt, nền xám nhàm, thiếu không khí bí ẩn và tương phản điện ảnh",
+     "Nhãn chứng cứ nhỏ, chữ khó đọc, các ô điền trống",
+     "Chất liệu vải đen thiếu kết cấu, ánh sáng phẳng"
+    ],
+    "strengths": [
+     "Nhận ra ngay cà vạt đen có kẹp vàng và ngọc trai trên khay chứng cứ",
+     "Nhãn tiếng Việt 'VẬT CHỨNG · 1971' phù hợp bối cảnh và thời kỳ",
+     "Không có yếu tố vi phạm an toàn hay logo thật",
+     "Bố cục rõ ràng, khay kim loại có viền phản chiếu tốt"
+    ]
+   }
+  }
+ },
+ "DC047": {
+  "score": 6.4,
+  "band": "PASS STANDARD",
+  "issues": [
+   "Hai vé chồng lên nhau, vé phía sau bị che mất giá và một phần chữ",
+   "Không có răng cưa hoặc đường đục lỗ ở cuống xé nên trông chưa giống cuống xé thật",
+   "Chữ đỏ trên nền kem còn phẳng, thiếu độ in lệch, vết nhăn, nếp gấp hoặc dấu hao mòn của giấy cũ",
+   "Ánh sáng khá phẳng, chưa tối và bí ẩn như phong cách điện ảnh yêu cầu",
+   "Dòng song ngữ Anh–Việt 'VÉ VÀO CỬA' có thể không khớp bối cảnh vé bóng rổ Mỹ 1978",
+   "Tên đội chỉ là các gạch đứt, chưa có hiệu ứng làm mờ thực sự (blur hoặc che)",
+   "Mặt gỗ bàn bị nhiễu hạt và lặp họa tiết, vân gỗ hơi giả"
+  ],
+  "evidence": {
+   "checked_by": "planning/kenh-kinh-di/asset-bible-320/tools/qa_score.py",
+   "method": "render preview + kiểm tra tự động + Claude vision",
+   "preview": "cine3d/kinhdi/previews/DC047.jpg",
+   "sha1": "96bf58dd232e5666",
+   "image": {
+    "w": 960,
+    "h": 540,
+    "mean": 0.419,
+    "std": 0.185,
+    "p95": 0.827
+   },
+   "render_meta": {
+    "tris": 1380,
+    "meshes": 18,
+    "buildMs": 221,
+    "renderMs": 1464
+   },
+   "vision": {
+    "model": "claude-sonnet-5-5",
+    "rubric": "v1",
+    "score": 6.4,
+    "recognizable": true,
+    "safety_ok": true,
+    "period_ok": true,
+    "issues": [
+     "Hai vé chồng lên nhau, vé phía sau bị che mất giá và một phần chữ",
+     "Không có răng cưa hoặc đường đục lỗ ở cuống xé nên trông chưa giống cuống xé thật",
+     "Chữ đỏ trên nền kem còn phẳng, thiếu độ in lệch, vết nhăn, nếp gấp hoặc dấu hao mòn của giấy cũ",
+     "Ánh sáng khá phẳng, chưa tối và bí ẩn như phong cách điện ảnh yêu cầu",
+     "Dòng song ngữ Anh–Việt 'VÉ VÀO CỬA' có thể không khớp bối cảnh vé bóng rổ Mỹ 1978",
+     "Tên đội chỉ là các gạch đứt, chưa có hiệu ứng làm mờ thực sự (blur hoặc che)",
+     "Mặt gỗ bàn bị nhiễu hạt và lặp họa tiết, vân gỗ hơi giả"
+    ],
+    "strengths": [
+     "Nhận ra ngay là vé giấy có cuống, bố cục rõ ràng",
+     "Chữ đỏ đúng mô tả, có đủ thông tin sec, row, seat, giờ, giá và số seri",
+     "Tên đội được làm ẩn bằng nét đứt mờ, đúng yêu cầu",
+     "Cuống xé có số 004127 xoay dọc, tạo chi tiết đặc trưng",
+     "Không có logo thật hay nội dung nhạy cảm",
+     "Bố cục chéo và độ sâu trường ảnh nhẹ tạo cảm giác điện ảnh",
+     "Tông màu đỏ kem trên nền gỗ ấm hài hòa"
+    ]
+   }
+  }
+ },
+ "DC048": {
+  "score": 6.2,
+  "band": "PASS STANDARD",
+  "issues": [
+   "Ghế xe quá đơn giản, giống khay hoặc hộp nhựa hơn là ghế ô tô",
+   "Vỏ kẹo đỏ phẳng, thiếu độ nhăn và độ dày, chữ không đọc được",
+   "Hộp sữa quá sạch, thiếu dấu hiệu đã qua sử dụng như móp méo hay vết bẩn",
+   "Ánh sáng điểm trắng cháy sáng trên hộp sữa, tương phản chưa tự nhiên",
+   "Bố cục hơi tối, nền sàn gỗ gây nhầm bối cảnh trong xe"
+  ],
+  "evidence": {
+   "checked_by": "planning/kenh-kinh-di/asset-bible-320/tools/qa_score.py",
+   "method": "render preview + kiểm tra tự động + Claude vision",
+   "preview": "cine3d/kinhdi/previews/DC048.jpg",
+   "sha1": "016442579a3fbc97",
+   "image": {
+    "w": 960,
+    "h": 540,
+    "mean": 0.284,
+    "std": 0.135,
+    "p95": 0.498
+   },
+   "render_meta": {
+    "tris": 2816,
+    "meshes": 30,
+    "buildMs": 203,
+    "renderMs": 1801
+   },
+   "vision": {
+    "model": "claude-sonnet-5-5",
+    "rubric": "v1",
+    "score": 6.2,
+    "recognizable": true,
+    "safety_ok": true,
+    "period_ok": true,
+    "issues": [
+     "Ghế xe quá đơn giản, giống khay hoặc hộp nhựa hơn là ghế ô tô",
+     "Vỏ kẹo đỏ phẳng, thiếu độ nhăn và độ dày, chữ không đọc được",
+     "Hộp sữa quá sạch, thiếu dấu hiệu đã qua sử dụng như móp méo hay vết bẩn",
+     "Ánh sáng điểm trắng cháy sáng trên hộp sữa, tương phản chưa tự nhiên",
+     "Bố cục hơi tối, nền sàn gỗ gây nhầm bối cảnh trong xe"
+    ],
+    "strengths": [
+     "Hộp sữa giấy nhận ra rõ, có chữ SỮA TƯƠI tiếng Việt, không dùng thương hiệu thật",
+     "Hai vỏ kẹo đỏ đặt rải rác tạo cảm giác bỏ lại",
+     "Tông màu nâu ấm tối, có không khí điện ảnh bí ẩn",
+     "Bóng đổ và phản xạ trên mặt ghế khá ổn"
+    ]
+   }
+  }
+ },
+ "DC049": {
+  "score": 5.4,
+  "band": "PASS BASIC",
+  "issues": [
+   "Chiếc giày quá đơn giản, giống một khối bo tròn, không có dây buộc, mũi giày, gót hay đường chỉ khâu nên khó nhận ra là giày nữ",
+   "Đế crepe chỉ là một dải mỏng màu da bò, không có kết cấu nhăn đặc trưng và không đủ dày",
+   "Chất liệu da trông như nhựa trong mờ, có các mảng vuông ở bề mặt",
+   "Nhẫn vàng quá nhỏ và nằm xa giày, khó thấy, không có độ sáng nổi bật",
+   "Nhãn 'VẬT CHỨNG' bị cắt ở góc và chữ khó đọc, ô số trống",
+   "Ánh sáng phẳng và sáng, thiếu không khí tối bí ẩn kiểu điện ảnh",
+   "Khay kim loại phản chiếu mờ nhạt, bố cục lệch và có nhiều khoảng trống"
+  ],
+  "evidence": {
+   "checked_by": "planning/kenh-kinh-di/asset-bible-320/tools/qa_score.py",
+   "method": "render preview + kiểm tra tự động + Claude vision",
+   "preview": "cine3d/kinhdi/previews/DC049.jpg",
+   "sha1": "d24a462eb81d9da8",
+   "image": {
+    "w": 960,
+    "h": 540,
+    "mean": 0.506,
+    "std": 0.17,
+    "p95": 0.82
+   },
+   "render_meta": {
+    "tris": 6402,
+    "meshes": 28,
+    "buildMs": 101,
+    "renderMs": 1914
+   },
+   "vision": {
+    "model": "claude-sonnet-5-5",
+    "rubric": "v1",
+    "score": 5.4,
+    "recognizable": true,
+    "safety_ok": true,
+    "period_ok": true,
+    "issues": [
+     "Chiếc giày quá đơn giản, giống một khối bo tròn, không có dây buộc, mũi giày, gót hay đường chỉ khâu nên khó nhận ra là giày nữ",
+     "Đế crepe chỉ là một dải mỏng màu da bò, không có kết cấu nhăn đặc trưng và không đủ dày",
+     "Chất liệu da trông như nhựa trong mờ, có các mảng vuông ở bề mặt",
+     "Nhẫn vàng quá nhỏ và nằm xa giày, khó thấy, không có độ sáng nổi bật",
+     "Nhãn 'VẬT CHỨNG' bị cắt ở góc và chữ khó đọc, ô số trống",
+     "Ánh sáng phẳng và sáng, thiếu không khí tối bí ẩn kiểu điện ảnh",
+     "Khay kim loại phản chiếu mờ nhạt, bố cục lệch và có nhiều khoảng trống"
+    ],
+    "strengths": [
+     "Có đủ giày, nhẫn vàng và khay chứng cứ theo mô tả",
+     "Có nhãn vật chứng bằng tiếng Việt tạo bối cảnh điều tra",
+     "Không có yếu tố vi phạm an toàn",
+     "Khay kim loại có viền dựng ổn và có đổ bóng nhẹ"
+    ]
+   }
+  }
+ },
+ "DC050": {
+  "score": 5.2,
+  "band": "PASS BASIC",
+  "issues": [
+   "Viên phấn quá nhỏ, khó nhận ra trong khung hình, không là tiêu điểm",
+   "Phấn là hình trụ trắng đơn giản, thiếu chi tiết mòn đầu và vụn phấn",
+   "Vết phấn tròn dẹt trên bậu trông như đĩa phẳng, không tự nhiên",
+   "Ký hiệu 'X C A' trên tường tạo nét vẽ vector sạch, không giống nét phấn và gây nhiễu",
+   "Bậu tường phẳng, vân gỗ lặp, ánh sáng phẳng thiếu kịch tính điện ảnh",
+   "Một đoạn phấn gãy và một đoạn dài nhưng bố cục rời rạc"
+  ],
+  "evidence": {
+   "checked_by": "planning/kenh-kinh-di/asset-bible-320/tools/qa_score.py",
+   "method": "render preview + kiểm tra tự động + Claude vision",
+   "preview": "cine3d/kinhdi/previews/DC050.jpg",
+   "sha1": "7324087513498e3a",
+   "image": {
+    "w": 960,
+    "h": 540,
+    "mean": 0.361,
+    "std": 0.122,
+    "p95": 0.624
+   },
+   "render_meta": {
+    "tris": 1280,
+    "meshes": 23,
+    "buildMs": 99,
+    "renderMs": 1707
+   },
+   "vision": {
+    "model": "claude-sonnet-5-5",
+    "rubric": "v1",
+    "score": 5.2,
+    "recognizable": true,
+    "safety_ok": true,
+    "period_ok": true,
+    "issues": [
+     "Viên phấn quá nhỏ, khó nhận ra trong khung hình, không là tiêu điểm",
+     "Phấn là hình trụ trắng đơn giản, thiếu chi tiết mòn đầu và vụn phấn",
+     "Vết phấn tròn dẹt trên bậu trông như đĩa phẳng, không tự nhiên",
+     "Ký hiệu 'X C A' trên tường tạo nét vẽ vector sạch, không giống nét phấn và gây nhiễu",
+     "Bậu tường phẳng, vân gỗ lặp, ánh sáng phẳng thiếu kịch tính điện ảnh",
+     "Một đoạn phấn gãy và một đoạn dài nhưng bố cục rời rạc"
+    ],
+    "strengths": [
+     "Tường gạch có màu sắc và độ đa dạng tốt",
+     "Bối cảnh đường nhựa và tường phù hợp không khí bí ẩn",
+     "Không có vấn đề an toàn hay sai thời kỳ",
+     "Phấn đặt hợp lý trên bậu, không bị trôi nổi"
+    ]
+   }
+  }
+ },
+ "DC051": {
+  "score": 5.6,
+  "band": "PASS BASIC",
+  "issues": [
+   "Nhãn không hoàn toàn trống: có sọc đỏ và các vạch xám giả chữ, lệch so với yêu cầu 'nhãn trống'",
+   "Hai lọ chồng chéo, lọ nằm ngang che lọ đứng, bố cục hơi rối và có vẻ xuyên/chạm mesh",
+   "Ánh sáng phẳng, chưa có không khí tối bí ẩn kiểu điện ảnh; nền xám có vệt sáng lớn gây xao nhãng",
+   "Chất liệu nhựa thiếu độ bóng và chi tiết (không có vai lọ, ren nắp, vết xước)",
+   "Lọ nằm ngang có phần đáy/cổ bị mờ, hình khối thô"
+  ],
+  "evidence": {
+   "checked_by": "planning/kenh-kinh-di/asset-bible-320/tools/qa_score.py",
+   "method": "render preview + kiểm tra tự động + Claude vision",
+   "preview": "cine3d/kinhdi/previews/DC051.jpg",
+   "sha1": "934a2fabb688935a",
+   "image": {
+    "w": 960,
+    "h": 540,
+    "mean": 0.541,
+    "std": 0.183,
+    "p95": 0.875
+   },
+   "render_meta": {
+    "tris": 2508,
+    "meshes": 51,
+    "buildMs": 82,
+    "renderMs": 1623
+   },
+   "vision": {
+    "model": "claude-sonnet-5-5",
+    "rubric": "v1",
+    "score": 5.6,
+    "recognizable": true,
+    "safety_ok": true,
+    "period_ok": true,
+    "issues": [
+     "Nhãn không hoàn toàn trống: có sọc đỏ và các vạch xám giả chữ, lệch so với yêu cầu 'nhãn trống'",
+     "Hai lọ chồng chéo, lọ nằm ngang che lọ đứng, bố cục hơi rối và có vẻ xuyên/chạm mesh",
+     "Ánh sáng phẳng, chưa có không khí tối bí ẩn kiểu điện ảnh; nền xám có vệt sáng lớn gây xao nhãng",
+     "Chất liệu nhựa thiếu độ bóng và chi tiết (không có vai lọ, ren nắp, vết xước)",
+     "Lọ nằm ngang có phần đáy/cổ bị mờ, hình khối thô"
+    ],
+    "strengths": [
+     "Nhận ra ngay là lọ thuốc nhựa trắng nắp vặn",
+     "Nắp có gân vặn rõ, tỷ lệ lọ hợp lý",
+     "Không có logo thật hay nội dung nhạy cảm",
+     "Kiểu dáng lọ đơn giản phù hợp thập niên 1980"
+    ]
+   }
+  }
+ },
+ "DC052": {
+  "score": 6.2,
+  "band": "PASS STANDARD",
+  "issues": [
+   "Hai đĩa nhôm trông giống đĩa giấy/nhựa trắng mờ, thiếu độ bóng kim loại và phản chiếu của màng nhôm",
+   "Màng co trong suốt nhưng thiếu nhăn, khúc xạ và độ bóng nên trông phẳng như dải nhựa",
+   "Không có miệng lọ nên chưa thể hiện được việc ép miệng lọ và màng co bao quanh",
+   "Chữ 'NIÊM PHONG' trên đĩa hơi tiêu chuẩn, bố cục đơn giản",
+   "Nền xám phẳng, ánh sáng loang bên trái chưa tạo không khí bí ẩn tối",
+   "Cạnh đối tượng hơi nhỏ trong khung, nhiễu hạt khá nhiều"
+  ],
+  "evidence": {
+   "checked_by": "planning/kenh-kinh-di/asset-bible-320/tools/qa_score.py",
+   "method": "render preview + kiểm tra tự động + Claude vision",
+   "preview": "cine3d/kinhdi/previews/DC052.jpg",
+   "sha1": "fc5e935b9e8661f1",
+   "image": {
+    "w": 960,
+    "h": 540,
+    "mean": 0.496,
+    "std": 0.116,
+    "p95": 0.729
+   },
+   "render_meta": {
+    "tris": 1568,
+    "meshes": 20,
+    "buildMs": 85,
+    "renderMs": 2389
+   },
+   "vision": {
+    "model": "claude-sonnet-5-5",
+    "rubric": "v1",
+    "score": 6.2,
+    "recognizable": true,
+    "safety_ok": true,
+    "period_ok": true,
+    "issues": [
+     "Hai đĩa nhôm trông giống đĩa giấy/nhựa trắng mờ, thiếu độ bóng kim loại và phản chiếu của màng nhôm",
+     "Màng co trong suốt nhưng thiếu nhăn, khúc xạ và độ bóng nên trông phẳng như dải nhựa",
+     "Không có miệng lọ nên chưa thể hiện được việc ép miệng lọ và màng co bao quanh",
+     "Chữ 'NIÊM PHONG' trên đĩa hơi tiêu chuẩn, bố cục đơn giản",
+     "Nền xám phẳng, ánh sáng loang bên trái chưa tạo không khí bí ẩn tối",
+     "Cạnh đối tượng hơi nhỏ trong khung, nhiễu hạt khá nhiều"
+    ],
+    "strengths": [
+     "Nhận ra được đĩa niêm phong và vòng màng co",
+     "Chữ tiếng Việt 'NIÊM PHONG - không dùng nếu rách' phù hợp bối cảnh",
+     "Có vân tròn đồng tâm nhẹ trên mặt đĩa",
+     "Bố cục ba vật thể cân đối, góc nhìn chéo rõ ràng",
+     "Không có logo thật hay nội dung nhạy cảm"
+    ]
+   }
+  }
+ },
+ "DC053": {
+  "score": 6.4,
+  "band": "PASS STANDARD",
+  "issues": [
+   "Khay inox phản chiếu phẳng, giống kính xám hơn kim loại, thiếu độ chi tiết bề mặt",
+   "Ánh sáng nền khá phẳng và sáng, chưa tối và bí ẩn như phong cách điện ảnh",
+   "Viên nang rải rác ngẫu nhiên, một số chồng lên nhau gần như xuyên mesh",
+   "Nhãn tiếng Việt 'MẪU KIỂM NGHIỆM' bị viên nang che một phần, chữ nhỏ và khó đọc",
+   "Viên nang nhỏ so với khung hình, thiếu cận cảnh và độ sâu trường ảnh"
+  ],
+  "evidence": {
+   "checked_by": "planning/kenh-kinh-di/asset-bible-320/tools/qa_score.py",
+   "method": "render preview + kiểm tra tự động + Claude vision",
+   "preview": "cine3d/kinhdi/previews/DC053.jpg",
+   "sha1": "9e8f2d3b1642ea9d",
+   "image": {
+    "w": 960,
+    "h": 540,
+    "mean": 0.559,
+    "std": 0.13,
+    "p95": 0.808
+   },
+   "render_meta": {
+    "tris": 10074,
+    "meshes": 78,
+    "buildMs": 91,
+    "renderMs": 1651
+   },
+   "vision": {
+    "model": "claude-sonnet-5-5",
+    "rubric": "v1",
+    "score": 6.4,
+    "recognizable": true,
+    "safety_ok": true,
+    "period_ok": true,
+    "issues": [
+     "Khay inox phản chiếu phẳng, giống kính xám hơn kim loại, thiếu độ chi tiết bề mặt",
+     "Ánh sáng nền khá phẳng và sáng, chưa tối và bí ẩn như phong cách điện ảnh",
+     "Viên nang rải rác ngẫu nhiên, một số chồng lên nhau gần như xuyên mesh",
+     "Nhãn tiếng Việt 'MẪU KIỂM NGHIỆM' bị viên nang che một phần, chữ nhỏ và khó đọc",
+     "Viên nang nhỏ so với khung hình, thiếu cận cảnh và độ sâu trường ảnh"
+    ],
+    "strengths": [
+     "Nhận ra ngay viên nang hai màu đỏ trắng trên khay inox",
+     "Viền khay có vát cạnh và highlight kim loại hợp lý",
+     "Viên nang có độ bóng và đổ bóng khá tốt",
+     "Nhãn mẫu tiếng Việt tạo bối cảnh giám định phù hợp, không có logo thật",
+     "Bố cục góc nghiêng rõ ràng, dùng được làm hình minh họa"
+    ]
+   }
+  }
+ },
+ "DC054": {
+  "score": 6.2,
+  "band": "PASS STANDARD",
+  "issues": [
+   "Thân máy quay nhỏ so với chân ba, tỷ lệ hơi lệch và khó đọc chi tiết",
+   "Nền cát/sàn nhiễu hạt, hơi phẳng và trống",
+   "Tay quay đồng nhỏ, khó thấy rõ; hai cuộn phim phía trên chỉ là hình khối thô",
+   "Chân ba mảnh, thiếu chi tiết như khớp nối và bản lề",
+   "Mặt trăng/đèn góc phải trông như chấm trắng, không có sức nặng cho bố cục"
+  ],
+  "evidence": {
+   "checked_by": "planning/kenh-kinh-di/asset-bible-320/tools/qa_score.py",
+   "method": "render preview + kiểm tra tự động + Claude vision",
+   "preview": "cine3d/kinhdi/previews/DC054.jpg",
+   "sha1": "c45b4e368f9dc26c",
+   "image": {
+    "w": 960,
+    "h": 540,
+    "mean": 0.162,
+    "std": 0.083,
+    "p95": 0.271
+   },
+   "render_meta": {
+    "tris": 2232,
+    "meshes": 40,
+    "buildMs": 256,
+    "renderMs": 1698
+   },
+   "vision": {
+    "model": "claude-sonnet-5-5",
+    "rubric": "v1",
+    "score": 6.2,
+    "recognizable": true,
+    "safety_ok": true,
+    "period_ok": true,
+    "issues": [
+     "Thân máy quay nhỏ so với chân ba, tỷ lệ hơi lệch và khó đọc chi tiết",
+     "Nền cát/sàn nhiễu hạt, hơi phẳng và trống",
+     "Tay quay đồng nhỏ, khó thấy rõ; hai cuộn phim phía trên chỉ là hình khối thô",
+     "Chân ba mảnh, thiếu chi tiết như khớp nối và bản lề",
+     "Mặt trăng/đèn góc phải trông như chấm trắng, không có sức nặng cho bố cục"
+    ],
+    "strengths": [
+     "Nhận ra máy quay hộp gỗ gụ có ống kính đồng trên chân ba gỗ",
+     "Chất liệu gỗ đỏ nâu và đồng đúng không khí đầu thời kỳ điện ảnh",
+     "Ánh sáng tối, tông ấm lạnh tạo không khí bí ẩn",
+     "Bố cục trung tâm, bóng đổ đẹp, vật thể tách khỏi nền"
+    ]
+   }
+  }
+ },
+ "DC055": {
+  "score": 6.2,
+  "band": "PASS STANDARD",
+  "issues": [
+   "Mô tả yêu cầu nền dải nâu nhưng dải phim có nền kem/trắng, chưa rõ chất liệu giấy nâu",
+   "Cuộn phim kim loại/vàng đồng trông giống cuộn băng hơn là cuộn phim giấy",
+   "Khung hình nhỏ mờ, nội dung đơn giản và thiếu chi tiết",
+   "Dải phim hơi phẳng, thiếu độ cong và nhăn tự nhiên",
+   "Ánh sáng khá phẳng, chưa đủ không khí bí ẩn và tối điện ảnh"
+  ],
+  "evidence": {
+   "checked_by": "planning/kenh-kinh-di/asset-bible-320/tools/qa_score.py",
+   "method": "render preview + kiểm tra tự động + Claude vision",
+   "preview": "cine3d/kinhdi/previews/DC055.jpg",
+   "sha1": "771ad5c7ca784e9c",
+   "image": {
+    "w": 960,
+    "h": 540,
+    "mean": 0.358,
+    "std": 0.116,
+    "p95": 0.596
+   },
+   "render_meta": {
+    "tris": 2188,
+    "meshes": 29,
+    "buildMs": 173,
+    "renderMs": 1957
+   },
+   "vision": {
+    "model": "claude-sonnet-5-5",
+    "rubric": "v1",
+    "score": 6.2,
+    "recognizable": true,
+    "safety_ok": true,
+    "period_ok": true,
+    "issues": [
+     "Mô tả yêu cầu nền dải nâu nhưng dải phim có nền kem/trắng, chưa rõ chất liệu giấy nâu",
+     "Cuộn phim kim loại/vàng đồng trông giống cuộn băng hơn là cuộn phim giấy",
+     "Khung hình nhỏ mờ, nội dung đơn giản và thiếu chi tiết",
+     "Dải phim hơi phẳng, thiếu độ cong và nhăn tự nhiên",
+     "Ánh sáng khá phẳng, chưa đủ không khí bí ẩn và tối điện ảnh"
+    ],
+    "strengths": [
+     "Dải phim có lỗ răng cưa hai bên và các khung hình rõ ràng, dễ nhận ra",
+     "Bố cục chéo với chiều sâu tốt, bề mặt gỗ có vân đẹp",
+     "Cuộn phim có lõi và lỗ tròn đặc trưng",
+     "Không có vấn đề an toàn hay logo, không xuyên mesh"
+    ]
+   }
+  }
+ },
+ "DC056": {
+  "score": 4.5,
+  "band": "FAIL",
+  "issues": [
+   "Không nhận ra là gương: khung gỗ chạm gần như không thấy, chỉ có một vòng cung gỗ nâu nhỏ ở phía trên",
+   "Tấm vải trông như tờ giấy phẳng, cứng, không rủ mềm và không có nếp gấp tự nhiên",
+   "Khung gương không bao quanh tấm vải, bố cục sai tỷ lệ và cấu trúc, trông như vật thể trôi nổi",
+   "Khung không có chạm khắc, chỉ có các đinh tán vàng, thiếu chi tiết đặc trưng",
+   "Chất liệu vải thiếu độ dày, mép vải thẳng cứng",
+   "Nền tối mờ, ánh sáng phẳng, thiếu chiều sâu và bóng đổ thuyết phục"
+  ],
+  "evidence": {
+   "checked_by": "planning/kenh-kinh-di/asset-bible-320/tools/qa_score.py",
+   "method": "render preview + kiểm tra tự động + Claude vision",
+   "preview": "cine3d/kinhdi/previews/DC056.jpg",
+   "sha1": "b25132af4b50da73",
+   "image": {
+    "w": 960,
+    "h": 540,
+    "mean": 0.314,
+    "std": 0.119,
+    "p95": 0.545
+   },
+   "render_meta": {
+    "tris": 10004,
+    "meshes": 45,
+    "buildMs": 238,
+    "renderMs": 1782
+   },
+   "vision": {
+    "model": "claude-sonnet-5-5",
+    "rubric": "v1",
+    "score": 4.6,
+    "recognizable": false,
+    "safety_ok": true,
+    "period_ok": true,
+    "issues": [
+     "Không nhận ra là gương: khung gỗ chạm gần như không thấy, chỉ có một vòng cung gỗ nâu nhỏ ở phía trên",
+     "Tấm vải trông như tờ giấy phẳng, cứng, không rủ mềm và không có nếp gấp tự nhiên",
+     "Khung gương không bao quanh tấm vải, bố cục sai tỷ lệ và cấu trúc, trông như vật thể trôi nổi",
+     "Khung không có chạm khắc, chỉ có các đinh tán vàng, thiếu chi tiết đặc trưng",
+     "Chất liệu vải thiếu độ dày, mép vải thẳng cứng",
+     "Nền tối mờ, ánh sáng phẳng, thiếu chiều sâu và bóng đổ thuyết phục"
+    ],
+    "strengths": [
+     "Tông màu ấm tối tạo không khí bí ẩn",
+     "Vòng treo và đinh tán vàng cho cảm giác đồ cổ",
+     "Màu vải trắng nổi bật so với nền",
+     "Có hiệu ứng nhiễu hạt và bokeh điện ảnh nhẹ"
+    ]
+   }
+  }
+ },
+ "DC057": {
+  "score": 6.4,
+  "band": "PASS STANDARD",
+  "issues": [
+   "Cốc trông giống kim loại xám/đồng thau tối hơn là thiếc, bề mặt hơi nhiễu hạt",
+   "Đĩa trắng hơi cháy sáng, thiếu chi tiết men sứ và vết cũ kỹ",
+   "Đĩa và cốc còn quá sạch, chưa có cảm giác cổ xưa, bí ẩn",
+   "Bố cục hơi phẳng, ánh sáng chưa tạo được kịch tính điện ảnh tối",
+   "Mép đĩa chồng hơi thô, không có vết nứt hay mẻ"
+  ],
+  "evidence": {
+   "checked_by": "planning/kenh-kinh-di/asset-bible-320/tools/qa_score.py",
+   "method": "render preview + kiểm tra tự động + Claude vision",
+   "preview": "cine3d/kinhdi/previews/DC057.jpg",
+   "sha1": "5bc0c415bfbf2b93",
+   "image": {
+    "w": 960,
+    "h": 540,
+    "mean": 0.421,
+    "std": 0.184,
+    "p95": 0.875
+   },
+   "render_meta": {
+    "tris": 5796,
+    "meshes": 30,
+    "buildMs": 292,
+    "renderMs": 1744
+   },
+   "vision": {
+    "model": "claude-sonnet-5-5",
+    "rubric": "v1",
+    "score": 6.4,
+    "recognizable": true,
+    "safety_ok": true,
+    "period_ok": true,
+    "issues": [
+     "Cốc trông giống kim loại xám/đồng thau tối hơn là thiếc, bề mặt hơi nhiễu hạt",
+     "Đĩa trắng hơi cháy sáng, thiếu chi tiết men sứ và vết cũ kỹ",
+     "Đĩa và cốc còn quá sạch, chưa có cảm giác cổ xưa, bí ẩn",
+     "Bố cục hơi phẳng, ánh sáng chưa tạo được kịch tính điện ảnh tối",
+     "Mép đĩa chồng hơi thô, không có vết nứt hay mẻ"
+    ],
+    "strengths": [
+     "Nhận ra ngay đĩa sứ trắng viền xanh và cốc trên bàn gỗ",
+     "Vân gỗ bàn đẹp, ấm và thuyết phục",
+     "Tỷ lệ đĩa, chồng đĩa và cốc hợp lý",
+     "Độ sâu trường ảnh và bóng đổ mềm tạo chiều sâu",
+     "Tông màu ấm tối phù hợp phong cách phim tài liệu"
+    ]
+   }
+  }
+ },
+ "DC058": {
+  "score": 5.4,
+  "band": "PASS BASIC",
+  "issues": [
+   "Có thêm một mảnh giấy nhỏ thứ hai, vi phạm yêu cầu 'chỉ có giấy, không kèm vật gì khác'",
+   "Tờ giấy phẳng, không nhàu như mô tả, thiếu nếp gấp và vết nhăn",
+   "Nét chữ là các đường lượn sóng lặp lại, giống mô hình hơn là chữ viết tay nguệch ngoạc",
+   "Mực nâu nhạt, chưa đủ nâu đen và độ đậm nhạt chưa tự nhiên",
+   "Ánh sáng phẳng, chưa đủ điện ảnh và bí ẩn; nhiễu hạt rõ",
+   "Mặt bàn gỗ quá nổi bật, đạo cụ nhỏ trong khung hình"
+  ],
+  "evidence": {
+   "checked_by": "planning/kenh-kinh-di/asset-bible-320/tools/qa_score.py",
+   "method": "render preview + kiểm tra tự động + Claude vision",
+   "preview": "cine3d/kinhdi/previews/DC058.jpg",
+   "sha1": "6eb9ba5feaf0d934",
+   "image": {
+    "w": 960,
+    "h": 540,
+    "mean": 0.4,
+    "std": 0.16,
+    "p95": 0.741
+   },
+   "render_meta": {
+    "tris": 2564,
+    "meshes": 18,
+    "buildMs": 175,
+    "renderMs": 1366
+   },
+   "vision": {
+    "model": "claude-sonnet-5-5",
+    "rubric": "v1",
+    "score": 5.4,
+    "recognizable": true,
+    "safety_ok": true,
+    "period_ok": true,
+    "issues": [
+     "Có thêm một mảnh giấy nhỏ thứ hai, vi phạm yêu cầu 'chỉ có giấy, không kèm vật gì khác'",
+     "Tờ giấy phẳng, không nhàu như mô tả, thiếu nếp gấp và vết nhăn",
+     "Nét chữ là các đường lượn sóng lặp lại, giống mô hình hơn là chữ viết tay nguệch ngoạc",
+     "Mực nâu nhạt, chưa đủ nâu đen và độ đậm nhạt chưa tự nhiên",
+     "Ánh sáng phẳng, chưa đủ điện ảnh và bí ẩn; nhiễu hạt rõ",
+     "Mặt bàn gỗ quá nổi bật, đạo cụ nhỏ trong khung hình"
+    ],
+    "strengths": [
+     "Nhận ra là lá thư trên giấy cũ ố vàng",
+     "Màu giấy ngả vàng và vignette gợi cảm giác cổ",
+     "Bố cục rõ, không có yếu tố nhạy cảm",
+     "Có vài vết ố nhỏ trên giấy"
+    ]
+   }
+  }
+ },
+ "DC059": {
+  "score": 5.6,
+  "band": "PASS BASIC",
+  "issues": [
+   "Còi cảnh sát bằng đồng trông giống tay cầm/khóa nhỏ, không nhận ra rõ là còi (thiếu thân còi tròn, lỗ thổi, dây xích)",
+   "Đèn bullseye chỉ có một thấu kính phẳng phát sáng như bóng đèn, thiếu độ lồi và khung vành thấu kính",
+   "Thiếc thiếu chi tiết: không có mối hàn, gỉ sét, vết móp, bản lề hay tay cầm xách rõ ràng",
+   "Còi quá nhỏ và đặt lệch, bố cục rời rạc, không có tương tác giữa hai đạo cụ",
+   "Nền hoa văn chấm tròn lặp lại gây rối và không hợp phong cách bí ẩn",
+   "Đèn chưa tạo được chùm sáng hay bóng đổ điện ảnh"
+  ],
+  "evidence": {
+   "checked_by": "planning/kenh-kinh-di/asset-bible-320/tools/qa_score.py",
+   "method": "render preview + kiểm tra tự động + Claude vision",
+   "preview": "cine3d/kinhdi/previews/DC059.jpg",
+   "sha1": "d7024799264a6983",
+   "image": {
+    "w": 960,
+    "h": 540,
+    "mean": 0.346,
+    "std": 0.098,
+    "p95": 0.49
+   },
+   "render_meta": {
+    "tris": 2542,
+    "meshes": 29,
+    "buildMs": 81,
+    "renderMs": 1586
+   },
+   "vision": {
+    "model": "claude-sonnet-5-5",
+    "rubric": "v1",
+    "score": 5.6,
+    "recognizable": true,
+    "safety_ok": true,
+    "period_ok": true,
+    "issues": [
+     "Còi cảnh sát bằng đồng trông giống tay cầm/khóa nhỏ, không nhận ra rõ là còi (thiếu thân còi tròn, lỗ thổi, dây xích)",
+     "Đèn bullseye chỉ có một thấu kính phẳng phát sáng như bóng đèn, thiếu độ lồi và khung vành thấu kính",
+     "Thiếc thiếu chi tiết: không có mối hàn, gỉ sét, vết móp, bản lề hay tay cầm xách rõ ràng",
+     "Còi quá nhỏ và đặt lệch, bố cục rời rạc, không có tương tác giữa hai đạo cụ",
+     "Nền hoa văn chấm tròn lặp lại gây rối và không hợp phong cách bí ẩn",
+     "Đèn chưa tạo được chùm sáng hay bóng đổ điện ảnh"
+    ],
+    "strengths": [
+     "Hình khối đèn lồng thiếc dễ nhận ra, tỷ lệ hợp lý",
+     "Thấu kính phát sáng ấm tạo điểm nhấn thị giác",
+     "Tông màu tối ấm hợp phong cách bí ẩn",
+     "Quai xách cong và chóp đèn có chi tiết đặc trưng",
+     "Màu đồng của còi tương phản tốt với nền"
+    ]
+   }
+  }
+ },
+ "DC060": {
+  "score": 6.3,
+  "band": "PASS STANDARD",
+  "issues": [
+   "Màn hình CRT trông khá mỏng, thiếu phần thân hộp sâu phía sau đặc trưng của CRT",
+   "Không có thùng máy (case) riêng, chỉ có màn hình và bàn phím nên chưa đủ bộ máy tính",
+   "Chuột bi nhìn như chuột quang, không thấy rõ chi tiết bi hay nút bấm",
+   "Bàn phím phẳng, các phím thiếu chi tiết và ký tự",
+   "Ánh sáng hơi phẳng, chưa đủ không khí bí ẩn điện ảnh, nền bàn gỗ chiếm nhiều diện tích",
+   "Chữ trên màn hình nhỏ, mờ, khó đọc"
+  ],
+  "evidence": {
+   "checked_by": "planning/kenh-kinh-di/asset-bible-320/tools/qa_score.py",
+   "method": "render preview + kiểm tra tự động + Claude vision",
+   "preview": "cine3d/kinhdi/previews/DC060.jpg",
+   "sha1": "ea688b95bff9483d",
+   "image": {
+    "w": 960,
+    "h": 540,
+    "mean": 0.387,
+    "std": 0.174,
+    "p95": 0.82
+   },
+   "render_meta": {
+    "tris": 25838,
+    "meshes": 102,
+    "buildMs": 198,
+    "renderMs": 1888
+   },
+   "vision": {
+    "model": "claude-sonnet-5-5",
+    "rubric": "v1",
+    "score": 6.3,
+    "recognizable": true,
+    "safety_ok": true,
+    "period_ok": true,
+    "issues": [
+     "Màn hình CRT trông khá mỏng, thiếu phần thân hộp sâu phía sau đặc trưng của CRT",
+     "Không có thùng máy (case) riêng, chỉ có màn hình và bàn phím nên chưa đủ bộ máy tính",
+     "Chuột bi nhìn như chuột quang, không thấy rõ chi tiết bi hay nút bấm",
+     "Bàn phím phẳng, các phím thiếu chi tiết và ký tự",
+     "Ánh sáng hơi phẳng, chưa đủ không khí bí ẩn điện ảnh, nền bàn gỗ chiếm nhiều diện tích",
+     "Chữ trên màn hình nhỏ, mờ, khó đọc"
+    ],
+    "strengths": [
+     "Nhận ra ngay máy tính đời 2000 với vỏ màu be",
+     "Màn hình có giao diện cửa sổ kiểu DOS/Windows đúng thời kỳ, không dùng logo thật",
+     "Có tấm lót chuột và dây chuột uốn tự nhiên",
+     "Mặt bàn gỗ có vân đẹp, bố cục và độ sâu trường ảnh ổn",
+     "Tỷ lệ tổng thể hợp lý, không lỗi xuyên mesh"
     ]
    }
   }

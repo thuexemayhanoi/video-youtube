@@ -19,15 +19,15 @@
    "ten": "Bối cảnh 3D",
    "ke_hoach": 45,
    "da_dung": 45,
-   "dat_qa": 44,
-   "diem_tb": 6.08,
+   "dat_qa": 45,
+   "diem_tb": 6.2,
    "moi": 44,
    "tai_su_dung": 0,
    "dieu_chinh": 1,
    "bands": {
-    "PASS STANDARD": 31,
-    "PASS BASIC": 13,
-    "FAIL": 1
+    "PASS STANDARD": 34,
+    "PASS PRODUCTION": 1,
+    "PASS BASIC": 10
    }
   },
   "TP": {
@@ -49,17 +49,17 @@
    "ten": "Đạo cụ, đồ vật",
    "ke_hoach": 75,
    "da_dung": 60,
-   "dat_qa": 39,
-   "diem_tb": 6.19,
+   "dat_qa": 59,
+   "diem_tb": 6.14,
    "moi": 60,
    "tai_su_dung": 0,
    "dieu_chinh": 0,
    "bands": {
     "PASS PRODUCTION": 1,
-    "PASS STANDARD": 29,
-    "PASS BASIC": 9,
+    "PASS STANDARD": 42,
+    "PASS BASIC": 16,
     "FAIL": 1,
-    "—": 35
+    "—": 15
    }
   },
   "PT": {
@@ -151,7 +151,7 @@
  "total": {
   "ke_hoach": 320,
   "da_dung": 275,
-  "dat_qa": 248,
+  "dat_qa": 269,
   "moi": 248,
   "tai_su_dung": 0,
   "dieu_chinh": 27

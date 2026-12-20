@@ -1,0 +1,18 @@
+{
+ "id": "DC061",
+ "name": "Túi chứng cứ DNA niêm phong",
+ "buildMs": 93,
+ "tris": 1780,
+ "meshes": 21,
+ "size": [
+  11.59,
+  5.91,
+  8
+ ],
+ "times": [
+  0
+ ],
+ "ok": true,
+ "renderMs": 2433,
+ "errors": []
+}

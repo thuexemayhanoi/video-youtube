@@ -1,0 +1,18 @@
+{
+ "id": "DC066",
+ "name": "Hộp thư đen trên cột gỗ",
+ "buildMs": 145,
+ "tris": 6489,
+ "meshes": 24,
+ "size": [
+  23.35,
+  3.36,
+  23.35
+ ],
+ "times": [
+  0
+ ],
+ "ok": true,
+ "renderMs": 1571,
+ "errors": []
+}

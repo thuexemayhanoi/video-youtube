@@ -390,20 +390,42 @@ export const ASSETS = {
     const wall = new THREE.Mesh(new THREE.PlaneGeometry(6, 3), new THREE.MeshStandardMaterial({ map: bt, roughness: .95 })); wall.position.set(0, 1.5, 0); G.add(wall);
     G.add(flat(new THREE.Mesh(new THREE.PlaneGeometry(10, 6), M('ground', '#2a2622'))));
     const text = o.text || 'AI ĐÃ ĐƯA BELLA VÀO CÂY DU?';
-    const tc = document.createElement('canvas'); tc.width = 2048; tc.height = 256; { const g = tc.getContext('2d'); g.font = 'bold 100px "DejaVu Sans"'; g.textBaseline = 'middle'; g.fillStyle = '#fff'; g.fillText(text, 40, 128);
-      const id = g.getImageData(0, 0, 2048, 256), r = rng(3); for (let i = 0; i < id.data.length; i += 4) if (r() < .35) id.data[i + 3] *= .35; g.putImageData(id, 0, 0); }
-    const tt = new THREE.CanvasTexture(tc); const textW = (() => { const g = tc.getContext('2d'); g.font = 'bold 100px "DejaVu Sans"'; return (g.measureText(text).width + 40) / 2048; })();
+    // chữ phấn vẽ tay: từng ký tự lệch góc/chân chữ/cỡ, nét viền thô dày-mỏng không đều; rồi "rắc" phấn theo hạt: alpha không đều, vệt xước chéo theo hướng kéo phấn, lỗ rỗ
+    const tc = document.createElement('canvas'); tc.width = 2048; tc.height = 256; let textW;
+    { const mk = document.createElement('canvas'); mk.width = 2048; mk.height = 256; const m = mk.getContext('2d'), rr = rng(17); m.textBaseline = 'middle'; m.lineJoin = 'round'; m.lineCap = 'round'; m.fillStyle = m.strokeStyle = '#fff';
+      let x = 40; for (const ch of text) { const sz = 92 + (rr() - .5) * 12; m.font = `${sz | 0}px "DejaVu Sans"`; const adv = m.measureText(ch).width;
+        if (ch !== ' ') for (let pass = 0; pass < 3; pass++) { m.save(); m.translate(x + adv / 2 + (rr() - .5) * 3, 128 + (rr() - .5) * 10 + Math.sin(x * .004) * 6); m.rotate((rr() - .5) * .12 - .02); m.lineWidth = 3 + rr() * 5; m.globalAlpha = pass === 0 ? 1 : .6; m.strokeText(ch, -adv / 2 + (rr() - .5) * 2.5, (rr() - .5) * 2.5); if (pass === 0) m.fillText(ch, -adv / 2, 0); m.restore(); }
+        x += adv * (.97 + rr() * .1) + (ch === ' ' ? 10 : 2); }
+      textW = (x + 30) / 2048;
+      const md = m.getImageData(0, 0, 2048, 256).data, g = tc.getContext('2d'), out = g.createImageData(2048, 256), od = out.data, r = rng(3);
+      // nhiễu vệt chéo (hướng kéo phấn ~ -25°) dạng giá trị ngẫu nhiên kéo dài
+      const grain = new Float32Array(64 * 1024); for (let i = 0; i < grain.length; i++) grain[i] = r();
+      const gv = (u, v) => { const iu = Math.floor(u), iv = Math.floor(v), fu = u - iu, fv = v - iv, G2 = (a, b) => grain[((b & 63) * 1024 + (a & 1023))]; return (G2(iu, iv) * (1 - fu) + G2(iu + 1, iv) * fu) * (1 - fv) + (G2(iu, iv + 1) * (1 - fu) + G2(iu + 1, iv + 1) * fu) * fv; };
+      for (let y = 0; y < 256; y++) for (let xx = 0; xx < 2048; xx++) { const i = (y * 2048 + xx) * 4, ma = md[i + 3] / 255; if (ma < .02) continue;
+        const u = xx * .9 + y * .42, v = y * .9 - xx * .42; const streak = gv(u * .05, v * .9), pit = r() < .2 ? .15 : 1, speck = .55 + r() * .45;
+        let a = ma * Math.min(1, Math.max(0, (streak - .22) * 1.8)) * pit * speck; od[i] = 236; od[i + 1] = 236; od[i + 2] = 228; od[i + 3] = Math.min(255, a * 255) | 0; }
+      // bụi phấn mờ quanh nét
+      for (let k = 0; k < 9000; k++) { const xx = r() * 2048 | 0, y = r() * 256 | 0, i = (y * 2048 + xx) * 4; if (md[i + 3] > 0 || r() < .97) { const j = (Math.min(255, y + 2 + (r() * 6 | 0)) * 2048 + xx) * 4; if (md[i + 3] > 0) { od[j] = od[j + 1] = 236; od[j + 2] = 228; od[j + 3] = Math.max(od[j + 3], 30 + r() * 60 | 0); } } }
+      g.putImageData(out, 0, 0); }
+    const tt = new THREE.CanvasTexture(tc);
     const chalk = new THREE.Mesh(new THREE.PlaneGeometry(5.4, .68), new THREE.ShaderMaterial({ transparent: true, depthWrite: false, uniforms: { map: { value: tt }, prog: { value: 0 } },
       vertexShader: 'varying vec2 vUv; void main(){ vUv = uv; gl_Position = projectionMatrix * modelViewMatrix * vec4(position,1.); }',
-      fragmentShader: 'varying vec2 vUv; uniform sampler2D map; uniform float prog; float h(vec2 p){ return fract(sin(dot(p, vec2(12.9898,78.233)))*43758.5453); } void main(){ float a = texture2D(map, vUv).a; float edge = prog + (h(vec2(floor(vUv.y * 40.), 1.)) - .5) * .01; a *= step(vUv.x, edge); a *= .75 + .25 * h(floor(vUv * vec2(900., 120.))); gl_FragColor = vec4(vec3(.93,.93,.9), a * .92); }' }));
+      fragmentShader: 'varying vec2 vUv; uniform sampler2D map; uniform float prog; float h(vec2 p){ return fract(sin(dot(p, vec2(12.9898,78.233)))*43758.5453); } void main(){ float a = texture2D(map, vUv).a; float edge = prog + (h(vec2(floor(vUv.y * 40.), 1.)) - .5) * .01; a *= smoothstep(edge, edge - .004, vUv.x); gl_FragColor = vec4(vec3(.93,.93,.9), a); }' }));
     chalk.position.set(0, 1.7, .01); G.add(chalk);
     const tip = new THREE.Mesh(new THREE.CylinderGeometry(.012, .012, .08, 8), M('paper', '#f0f0ea')); tip.rotation.z = .8; G.add(tip);
-    const N = 220, D = particles(N, { size: .012, color: '#f0f0ea', opacity: .9 }), dp = D.userData.pos, r = rng(5), S = []; for (let i = 0; i < N; i++) S.push([r(), r(), r()]); G.add(D);
-    const dur = 4;
-    return { object: G, ownLights: true, env: 'studio', view: { pos: [.8, 1.6, 3.4], aim: [0, 1.6, 0], fov: 44 }, times: [.4, 1.5, 2.8, 4.6],
+    const N = 600, D = particles(N, { size: .014, color: '#f0f0ea', opacity: .85 }), dp = D.userData.pos, r = rng(5), S = []; for (let i = 0; i < N; i++) S.push([r(), r(), r(), r()]); G.add(D);
+    const pile = particles(160, { size: .02, color: '#e8e8e0', opacity: .7 }), pp = pile.userData.pos; G.add(pile);
+    const dur = 4, marks = [.4, 1.5, 2.8];
+    return { object: G, ownLights: true, env: 'studio', view: { pos: [.8, 1.6, 3.4], aim: [0, 1.45, 0], fov: 46 }, times: [.4, 1.5, 2.8, 4.6],
       update(t) { const pr = Math.min(1, t / dur) * textW; chalk.material.uniforms.prog.value = pr; const tx = -2.7 + pr * 5.4, ty = 1.7 + Math.sin(t * 25) * .15;
         tip.position.set(tx, ty, .05); tip.visible = t < dur + .3;
-        for (let i = 0; i < N; i++) { const [a, b, c] = S[i]; const born = a * Math.min(t, dur); const age = t - born; const x0 = -2.7 + Math.min(1, born / dur) * textW * 5.4; dp.set([x0 + (b - .5) * .08, 1.7 - age * (.25 + c * .3), .04 + c * .05], i * 3); if (age > 5 || t < .05) dp[i * 3 + 1] = -5; }
+        for (let i = 0; i < N; i++) { const [a, b, c, d] = S[i]; // 70% rơi liên tục theo đầu phấn, 30% là "bung" bụi tại các mốc times (lúc phấn gõ mạnh)
+          let born, x0; if (d < .7) { born = a * Math.min(t, dur); x0 = -2.7 + Math.min(1, born / dur) * textW * 5.4; } else { const mk = marks[(d * 10 | 0) % 3]; born = mk + a * .15; x0 = -2.7 + Math.min(1, mk / dur) * textW * 5.4; }
+          const age = t - born; if (age < 0 || t < .05) { dp[i * 3 + 1] = -5; continue; }
+          const y = 1.7 + (c - .5) * .25 - (.06 + c * .1) * age - .45 * age * age * (.3 + c * .4); const dx = (b - .5) * (.06 + age * .12) + Math.sin(age * 3 + i) * .02 * age;
+          dp.set([x0 + dx, Math.max(.012, y), .03 + c * .08 + age * .02], i * 3); }
+        D.geometry.attributes.position.needsUpdate = true;
+        for (let i = 0; i < 160; i++) { const f = i / 160; const show = f * dur * 1.1 < t; pp.set(show ? [-2.7 + (f + (S[i][1] - .5) * .02) * textW * 5.4, .012 + S[i][2] * .01, .05 + S[i][0] * .12] : [0, -5, 0], i * 3); } pile.geometry.attributes.position.needsUpdate = true;
         D.geometry.attributes.position.needsUpdate = true; } }; } },
 
   // ------------------------------------------------------------- FX017 tách lớp sự thật / truyền thuyết

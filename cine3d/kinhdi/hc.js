@@ -145,9 +145,9 @@ A.HC006 = { name: 'Đứng nhìn ra biển', build(K) {
   const root = stage(K, { floorC: '#5a5448', wall: false }), a = actor(K, 'NV008', { hold: null }); a.rotation.y = Math.PI; root.add(a);
   const sea = new THREE.Mesh(new THREE.PlaneGeometry(30, 18, 60, 30), mat(K, 'water', '#2c3d48')); sea.rotation.x = -Math.PI / 2; sea.position.set(0, -.15, -10); root.add(sea);
   const sp = sea.geometry.attributes.position, s0 = sp.array.slice(), H = HH(a), base = addPose(H.base, { head: [-.05, 0, 0] });
-  return clip({ object: root, env: 'fog', view: { pos: [.9, 1.5, 2.6], aim: [0, 1.2, -2], fov: 34 } }, 4, (u, t) => {
+  return clip({ object: root, env: 'fog', view: { pos: [1.5, 1.45, 2.3], aim: [-.2, 1.15, -1.5], fov: 34 } }, 4, (u, t) => {
     for (let i = 0; i < sp.count; i++) sp.array[i * 3 + 2] = Math.sin(s0[i * 3] * .8 + u / 4 * TAU) * .08 + Math.sin(s0[i * 3 + 1] * 1.3 - u / 2 * TAU) * .05; sp.needsUpdate = true;
-    pose(C(a), idlePose(C(a), t, base)); const g = Math.sin(u / 4 * TAU) * .5 + Math.sin(u * TAU) * .25;
+    pose(C(a), idlePose(C(a), t, lookAt(base, Math.sin(u / 4 * TAU) * .35, .02))); const g = Math.sin(u / 4 * TAU) * .5 + Math.sin(u * TAU) * .25;
     if (H.coatSkirt) { H.coatSkirt.rotation.x = .07 + g * .05; H.coatSkirt.rotation.z = g * .035; H.coatSkirt.scale.x = 1 + g * .03; } }); } };
 
 A.HC007 = { name: 'Kéo vali qua sảnh', build(K) {
@@ -163,8 +163,8 @@ A.HC007 = { name: 'Kéo vali qua sảnh', build(K) {
 A.HC008 = { name: 'Gõ máy đánh chữ', async build(K) {
   const root = stage(K, { wallC: '#16181d' }), a = actor(K, 'NV011'); hideSkirts(a);
   const dk = desk(K, { w: 1.0 }); dk.position.set(0, 0, .52); root.add(dk, chair(K), a);
-  const tw = await dcOr(K, 'DC007', .2, () => typewriterLocal(K)); tw.position.set(0, .74, .42); root.add(tw);
-  const lamp = lampLocal(K); lamp.position.set(.42, .74, .72); lamp.rotation.y = Math.PI; root.add(lamp); deskLight(root, [.36, 1.08, .7]);
+  const tw = await dcOr(K, 'DC007', .2, () => typewriterLocal(K)); tw.position.set(0, .74, .42); tw.rotation.y = Math.PI; root.add(tw);
+  const lamp = lampLocal(K); lamp.position.set(-.4, .74, .66); lamp.rotation.y = -.35; root.add(lamp); deskLight(root, [-.3, 1.08, .64], '#ffcf8a', 1.8); deskLight(root, [.8, 1.7, 1.5], '#9fb4ff', .5);
   const base = addPose(sitP(a, { lean: .14 }), { shoulderL: [-.85, 0, -.1], shoulderR: [-.85, 0, .1], elbowL: [-.95, 0, 0], elbowR: [-.95, 0, 0], wristL: [.25, 0, 0], wristR: [.25, 0, 0], neck: [.25, 0, 0], head: [.2, 0, 0] });
   const lever = addPose(base, { shoulderL: [-.25, -.2, .25], elbowL: [-.5, 0, 0], chest: [0, -.12, 0] });
   return clip({ object: root, env: 'night', view: { pos: [1.2, 1.3, 1.85], aim: [0, .85, .35], fov: 34 } }, 3, (u, t) => {

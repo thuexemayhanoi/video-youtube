@@ -1,6 +1,6 @@
 # QA REPORT · Asset Bible 320
 
-Cập nhật: 2026-12-20 16:16 UTC. Sinh tự động bởi `tools/build_bible.py` từ `qa_results.json` (chấm bởi `tools/qa_score.py`).
+Cập nhật: 2026-12-20 16:19 UTC. Sinh tự động bởi `tools/build_bible.py` từ `qa_results.json` (chấm bởi `tools/qa_score.py`).
 
 Thang điểm: <5 FAIL (bắt buộc sửa) · 5–5,9 PASS BASIC · 6–6,9 PASS STANDARD · 7–7,9 PASS PRODUCTION · 8–10 PASS PREMIUM.
 
@@ -11,16 +11,16 @@ Bằng chứng: tài sản hình được render preview thật (`cine3d/kinhdi/
 | Hạng mục | Kế hoạch | Đã dựng | Đạt ≥5 | Điểm TB | Mới | Tái sử dụng | Điều chỉnh | Phân bố |
 |---|---|---|---|---|---|---|---|---|
 | NV Nhân vật 3D | 40 | 40 | 38 | 5.52 | 40 | 0 | 0 | FAIL: 2, PASS BASIC: 37, PASS STANDARD: 1 |
-| BC Bối cảnh 3D | 45 | 45 | 44 | 6.08 | 44 | 0 | 1 | FAIL: 1, PASS BASIC: 13, PASS STANDARD: 31 |
+| BC Bối cảnh 3D | 45 | 45 | 45 | 6.2 | 44 | 0 | 1 | PASS BASIC: 10, PASS PRODUCTION: 1, PASS STANDARD: 34 |
 | TP Trang phục | 30 | 30 | 28 | 5.45 | 30 | 0 | 0 | FAIL: 2, PASS BASIC: 27, PASS STANDARD: 1 |
-| DC Đạo cụ, đồ vật | 75 | 60 | 39 | 6.19 | 60 | 0 | 0 | FAIL: 1, PASS BASIC: 9, PASS PRODUCTION: 1, PASS STANDARD: 29, —: 35 |
+| DC Đạo cụ, đồ vật | 75 | 60 | 59 | 6.14 | 60 | 0 | 0 | FAIL: 1, PASS BASIC: 16, PASS PRODUCTION: 1, PASS STANDARD: 42, —: 15 |
 | PT Phương tiện | 15 | 15 | 15 | 5.92 | 15 | 0 | 0 | PASS BASIC: 7, PASS STANDARD: 8 |
 | HC Hoạt cảnh nhân vật | 30 | 0 | 0 | — | 0 | 0 | 0 | —: 30 |
 | FX Hiệu ứng hình ảnh | 25 | 25 | 24 | 5.97 | 21 | 0 | 4 | FAIL: 1, PASS BASIC: 9, PASS STANDARD: 15 |
 | AT Hiệu ứng âm thanh | 35 | 35 | 35 | 6.77 | 14 | 0 | 21 | PASS PRODUCTION: 9, PASS STANDARD: 26 |
 | NH Nhạc nền | 10 | 10 | 10 | 6.92 | 9 | 0 | 1 | PASS PRODUCTION: 5, PASS STANDARD: 5 |
 | DH Đồ họa, bản đồ, hồ sơ | 15 | 15 | 15 | 6.64 | 15 | 0 | 0 | PASS BASIC: 1, PASS PRODUCTION: 6, PASS STANDARD: 8 |
-| **Tổng** | **320** | **275** | **248** | | 248 | 0 | 27 | |
+| **Tổng** | **320** | **275** | **269** | | 248 | 0 | 27 | |
 
 Video có danh sách tài sản: 30/30 · ID trùng: 0 · tài sản thiếu file: 0
 
@@ -28,30 +28,9 @@ Video có danh sách tài sản: 30/30 · ID trùng: 0 · tài sản thiếu fil
 
 - NV015 Kỹ thuật viên điện tử Brazil 1966 — Cần sửa (FAIL) · 4.5: Trang phục là áo choàng trắng giống áo blouse phòng thí nghiệm, không thấy suit và áo mưa như mô tả; Không rõ là kỹ thuật viên điện tử Brazil 1966, thiếu chi tiết nhận diện (cà vạt, cổ áo, mũ mưa, dụn
 - NV024 Thanh niên Mỹ 1978 — Cần sửa (FAIL) · 4.5: Không có áo parka rõ ràng: các nhân vật mặc áo len, áo cardigan hoặc áo khoác ngắn, không có mũ lông hay dáng parka dài; Quần jeans có nhưng giống nhau, chưa có chi tiết đặc trưng; Tư thế đứng cứng nh
-- BC023 Khoang thuyền trưởng — Cần sửa (FAIL) · 4.5: Không thấy giường tầng trong khung hình, chỉ có một khối tối mờ bên trái; Cảnh quá tối, chi tiết gỗ và chất liệu gần như không đọc được; Đèn treo trông như chao đèn lơ lửng, không rõ dây treo hay đèn 
 - TP018 Đồ thường ngày Nhật 1984 — Cần sửa (FAIL) · 4.5: Không thấy khẩu trang vải rõ ràng trên mặt người mẫu; Mũ lưỡi trai không rõ, chỉ giống mũ tròn/tóc đen nhỏ, không có lưỡi trai; Áo trông giống áo cổ đứng/áo len màu xanh xám, chưa rõ là áo khoác gió (
 - TP028 Đồ cắm trại Phần Lan 1960 — Cần sửa (FAIL) · 4.5: Áo len không có họa tiết Bắc Âu rõ ràng, chỉ là màu xanh nhạt trơn; Không thấy áo gió bên ngoài, thiếu lớp trang phục theo mô tả; Quần dạ chỉ là hai khối nâu xám phẳng, không thấy chất liệu len dạ; Ng
-- DC031 Mặt nạ chì — Cần sửa (FAIL) · 4.3: Trông như hai tấm phẳng nằm trên cỏ, không nhận ra là mặt nạ chì che mắt; Không có hình dạng mặt nạ cong ôm mặt, chỉ là tấm phẳng với lỗ chữ nhật; Dây buộc là một đường cong mảnh tách rời, không gắn v
-- DC041 Hộp kẹo không thương hiệu — Đã dựng, chờ QA: 
-- DC042 Nhãn cảnh báo — Đã dựng, chờ QA: 
-- DC043 Cassette & máy ghi âm — Đã dựng, chờ QA: 
-- DC044 Dù nhảy — Đã dựng, chờ QA: túi dù hơi nhỏ trong khung hình
-- DC045 Túi tiền & tờ 20 USD — Đã dựng, chờ QA: 
-- DC046 Cà vạt kẹp — Đã dựng, chờ QA: 
-- DC047 Vé bóng rổ 1978 — Đã dựng, chờ QA: 
-- DC048 Vỏ kẹo & hộp sữa — Đã dựng, chờ QA: 
-- DC049 Giày nữ đế crepe & nhẫn — Đã dựng, chờ QA: dáng giày còn khối, chưa thanh như giày thật
-- DC050 Viên phấn trắng — Đã dựng, chờ QA: viên phấn nhỏ so với khung hình
-- DC051 Lọ thuốc trắng không nhãn — Đã dựng, chờ QA: 
-- DC052 Niêm phong nhôm & màng co — Đã dựng, chờ QA: 
-- DC053 Viên nang trên khay — Đã dựng, chờ QA: 
-- DC054 Máy quay gỗ 1888 — Đã dựng, chờ QA: máy nhỏ trong khung hình vì chân cao
-- DC055 Cuộn phim giấy — Đã dựng, chờ QA: 
-- DC056 Gương phủ vải — Đã dựng, chờ QA: nếp vải còn ít, vải hơi phẳng
-- DC057 Bộ bát đĩa cổ — Đã dựng, chờ QA: 
-- DC058 Lá thư 'From Hell' — Đã dựng, chờ QA: 
-- DC059 Còi & đèn bullseye — Đã dựng, chờ QA: 
-- DC060 Máy tính CRT 2000 — Đã dựng, chờ QA: 25,8k tam giác (gần trần ngân sách)
+- DC056 Gương phủ vải — Cần sửa (FAIL) · 4.5: Không nhận ra là gương: khung gỗ chạm gần như không thấy, chỉ có một vòng cung gỗ nâu nhỏ ở phía trên; Tấm vải trông như tờ giấy phẳng, cứng, không rủ mềm và không có nếp gấp tự nhiên; Khung gương khô
 - DC061 Túi vật chứng ADN — Chưa dựng: 
 - DC062 Biển giới nghiêm & then cửa — Chưa dựng: 
 - DC063 Lều cắm trại sụp — Chưa dựng: 
@@ -138,14 +117,11 @@ Video có danh sách tài sản: 30/30 · ID trùng: 0 · tài sản thiếu fil
 - NV038 Gia đình Mỹ chuyển nhà (5.6): Cận cảnh bên phải lộ khuôn mặt với mắt và miệng, trái với yêu cầu không lộ mặt; Hình khối thô, các góc cạnh low-poly lộ rõ ở bờ vai và cổ áo; Ảnh quá tối và thiếu tương phản, khó đọc trang phục nên kh
 - NV039 Nhà khoa học phả hệ ADN 2022 (5.6): Tóc ngắn như tóc nam, không thấy tóc buộc như mô tả; Khuôn mặt thô, trông khá nam tính, khó nhận ra là nữ khoảng 35 tuổi; Găng tay xanh quá nhỏ, chỉ thấy rõ ở cảnh toàn thân; Áo lab trắng quá phẳng, t
 - NV040 Cảnh sát Ý 1970s–80s (5.8): Hình khối còn thô, mặt low-poly và biểu cảm cứng; Thân người và vai ở cận cảnh bị cắt, thiếu chi tiết vải, nút và huy hiệu; Sọc đỏ ở quần mảnh, khó thấy ở khung toàn thân; Nhân vật nhỏ trong khung toà
-- BC007 Rừng núi Mỹ đêm mưa/tuyết (5.6): Cảnh quá tối, chi tiết cây thông và địa hình gần như chìm trong bóng đen; Cây thông low-poly thô, thiếu tán lá và cành đặc trưng của rừng thông Tây Bắc Mỹ; Con đường đất chưa ngoằn ngoèo rõ ràng, tươn
-- BC012 Phòng gửi hành lý ga tàu (5.8): Các vali trông giống hộp khối vuông, thiếu tay cầm, khóa, đai da nên khó nhận ra là vali; Thẻ số chỉ là mảnh giấy trắng nhỏ, không đọc được số; Nửa dưới khung hình (mặt trước quầy và sàn) quá tối, trố
 - BC014 Gác mái gỗ (5.8): Ảnh quá tối, chi tiết gỗ và chất liệu khó nhìn; Xà gỗ trông phẳng, thiếu vân gỗ thô; Rơm chỉ là các cụm cỏ nhỏ rời rạc, không giống đống rơm khô; Tia sáng lọt khe ván yếu, chỉ có vài vệt mảnh, không r
-- BC018 Phố French Quarter 1919 (5.6): Không thấy đèn khí đốt rõ ràng trên phố; Mặt đường đá ướt thiếu phản chiếu và chi tiết đá lát, trông phẳng và tối; Quá tối, mặt tiền tòa nhà gần như mất chi tiết; Ban công sắt uốn nhỏ, thô, thiếu hoa 
-- BC019 Phòng khách nhà gỗ cổ (5.8): Ghế bọc nhung chỉ là các khối hộp thô, không có chi tiết nhung, nút bọc hay chân ghế cổ điển; Giấy dán tường hoa quá tối và mờ, hoa chỉ là họa tiết sao mờ nhạt khó nhận ra; Đèn dầu nhỏ, trông giống đè
 - BC022 Boong tàu buồm giữa biển sương (5.6): Buồm là tấm phẳng như tấm ván, thiếu độ cong và nếp gấp nên không giống vải buồm; Vết rách là các mảng trắng nhọn, có vẻ như lỗ hổng hình học chứ không phải vải rách; Cột buồm thứ hai nhỏ, bị che nên 
 - BC024 Đảo Eilean Mòr & hải đăng (5.8): Không thấy bến đổ bộ phía tây như mô tả; Vách đá mờ, texture bị nhòe và lặp, thiếu chi tiết đá nứt; Hải đăng và nhà phụ khá nhỏ, đơn giản, thiếu chi tiết như đèn, lan can, cửa sổ; Mặt biển phẳng, tối,
 - BC025 Phòng trực hải đăng (5.8): Cầu thang xoắn làm bằng gỗ, các bậc lơ lửng không có trụ giữa rõ ràng, không giống cầu thang đá như mô tả; Không thấy móc áo trong khung hình; Ảnh quá tối, nhiều chi tiết và chất liệu tường, sàn bị ch
+- BC026 Khe đường sắt Cleveland 1930s (5.8): Nhà máy chỉ là một khối hộp lớn lơ lửng trên đỉnh dốc, không có ống khói hay chi tiết công nghiệp; Không thấy bụi cây, thảm thực vật nghèo nàn; Khói công nghiệp gần như không có, chỉ có nền trời xám p
 - BC030 Đường băng mưa đêm 1971 (5.8): Không thấy rõ xe tiếp nhiên liệu đứng xa, chỉ có một vật mờ nhỏ bên trái; Mặt đường băng không ướt rõ, thiếu phản chiếu đèn vàng trên mặt đường; Máy bay nhỏ và chi tiết thô, nằm ở mép đường băng; Mặt 
 - BC031 Bờ sông Hudson 1841 (5.6): Không có bờ sông đá rõ ràng, chỉ thấy mặt nước phẳng và bến gỗ; Bến phà trông giống cầu tàu đơn giản, thiếu chi tiết như nhà chờ, cọc neo, dây thừng; Đồi cây Hoboken khá mờ, cây dạng khối tròn lặp lại
 - BC035 Hiệu thuốc Mỹ 1982 (5.8): Ánh sáng sáng và phẳng, thiếu không khí tối bí ẩn kiểu điện ảnh; Lọ thuốc là các khối hộp màu thô, không giống lọ thuốc thật và màu quá sặc sỡ; Quầy dược phía sau trống, mờ nhạt, không có chi tiết như
@@ -183,10 +159,17 @@ Video có danh sách tài sản: 30/30 · ID trùng: 0 · tài sản thiếu fil
 - DC024 Hộ chiếu giả & tóc giả (5.6): Bộ tóc giả trông như một khối nấm/vỏ sò có sợi dựng đứng, không giống tóc giả tự nhiên; Tóc giả nhìn như đang chìm vào mặt bàn, có thể bị xuyên mesh; Ba cuốn hộ chiếu nhỏ, xếp chồng lộn xộn, chữ khó đ
 - DC027 Cửa sập gác mái (5.6): Cửa sập nhỏ, mờ, không thấy rõ then sắt như mô tả; Cửa mở ngược xuống và đè lên thang, hình khối khó đọc; Thang gỗ quá mảnh, thanh bậc mỏng, không rõ chạm vào cửa hay trần; Tường phẳng, thiếu chi tiết
 - DC029 Kèn trumpet & clarinet (5.6): Không có giá đỡ như mô tả: hai nhạc cụ trông như trôi nổi trên nền; Trumpet có thân quá mỏng, ba piston nhỏ và đặt lệch, ống không liền mạch, chỗ nối thiếu tin cậy; Đồng bóng sáng chứ chưa xỉn như yêu
+- DC031 Mặt nạ chì (5.8): Mặt nạ trông như tấm kim loại phẳng xám nhạt, chưa thấy rõ độ dày và độ nặng của chì; Dây buộc là hai que mảnh màu be cứng, không giống dây mềm buộc quanh đầu; Mép uốn thủ công chưa rõ, chỉ hơi nhăn; 
 - DC033 Chai nước rỗng & khăn tay (5.8): Khăn tay trông như một chồng giấy hoặc gạch phẳng, thiếu nếp gấp và độ mềm của vải; Chai thủy tinh xanh khá đục, thiếu độ trong suốt và phản chiếu, nhìn giống nhựa; Cổ chai và miệng chai thiếu chi tiế
 - DC036 Nhật ký hàng hải (5.6): Bìa da dày gần như không nhìn thấy, trông giống cuốn sổ/tập giấy mỏng hơn là nhật ký bìa da; Chữ viết mực sắt chỉ là nét nguệch ngoạc lặp lại, không giống chữ viết tay thật; Trang giấy phẳng, thiếu độ
 - DC038 Áo mưa treo trên móc (5.4): Áo trông như một khối cứng, giống ống/bình, không có nếp vải hay độ rủ tự nhiên; Móc treo chỉ là một chấm nhỏ trên cổ áo, áo không thực sự treo vào móc nên trông như lơ lửng; Tay áo dính liền thân và 
 - DC039 Ghế lật đổ (truyền thuyết) (5.8): Ghế lật đổ quá thô, chỉ là các khối hộp, không có chi tiết chân/song tựa lưng rõ ràng; Ghế nằm cách xa bàn, chưa thật sự 'cạnh bàn' và tư thế hơi giống đặt phẳng hơn là đổ tự nhiên; Đĩa phát sáng cháy
+- DC046 Cà vạt kẹp (5.6): Cà vạt quá phẳng, thiếu độ dày và nếp vải, nút thắt chỉ là khối bo tròn thô; Thân cà vạt thẳng cứng, tỷ lệ chiều dài/rộng không tự nhiên và nằm lệch, đầu cà vạt thò ra ngoài khay; Kẹp cà vạt rất nhỏ, 
+- DC049 Giày nữ đế crepe & nhẫn (5.4): Chiếc giày quá đơn giản, giống một khối bo tròn, không có dây buộc, mũi giày, gót hay đường chỉ khâu nên khó nhận ra là giày nữ; Đế crepe chỉ là một dải mỏng màu da bò, không có kết cấu nhăn đặc trưng
+- DC050 Viên phấn trắng (5.2): Viên phấn quá nhỏ, khó nhận ra trong khung hình, không là tiêu điểm; Phấn là hình trụ trắng đơn giản, thiếu chi tiết mòn đầu và vụn phấn; Vết phấn tròn dẹt trên bậu trông như đĩa phẳng, không tự nhiên
+- DC051 Lọ thuốc trắng không nhãn (5.6): Nhãn không hoàn toàn trống: có sọc đỏ và các vạch xám giả chữ, lệch so với yêu cầu 'nhãn trống'; Hai lọ chồng chéo, lọ nằm ngang che lọ đứng, bố cục hơi rối và có vẻ xuyên/chạm mesh; Ánh sáng phẳng, c
+- DC058 Lá thư 'From Hell' (5.4): Có thêm một mảnh giấy nhỏ thứ hai, vi phạm yêu cầu 'chỉ có giấy, không kèm vật gì khác'; Tờ giấy phẳng, không nhàu như mô tả, thiếu nếp gấp và vết nhăn; Nét chữ là các đường lượn sóng lặp lại, giống m
+- DC059 Còi & đèn bullseye (5.6): Còi cảnh sát bằng đồng trông giống tay cầm/khóa nhỏ, không nhận ra rõ là còi (thiếu thân còi tròn, lỗ thổi, dây xích); Đèn bullseye chỉ có một thấu kính phẳng phát sáng như bóng đèn, thiếu độ lồi và k
 - PT004 Tàu tiếp tế hơi nước 1900 (5.6): Thân tàu trông như tấm phẳng nổi trên mặt nước, đáy lơ lửng, không có đường nước và bọt sóng; Thượng tầng và boong khá thô, ít chi tiết như lan can, xuồng cứu sinh, tời hàng; Cột buồm và dây chằng quá
 - PT006 Xe sedan Mỹ 1970s (5.8): Hình khối rất low-poly, thân xe phẳng và thiếu chi tiết; Mui vinyl không rõ, chỉ thấy kính và mui tối mờ, chưa thể hiện chất liệu vinyl; Màu xanh nhạt hơi nhạt và bệt, thiếu phản xạ và chiều sâu chất 
 - PT009 Xe buýt châu Âu (5.4): Chỉ có một kiểu xe hiện đại low-floor, không phân biệt được biến thể Na Uy 1970 và Ireland 2009; Thiết kế kiểu thập niên 2000 nên không đúng thời kỳ cho biến thể 1970; Hình khối thô, cửa là mảng đen p
@@ -215,24 +198,24 @@ Video có danh sách tài sản: 30/30 · ID trùng: 0 · tài sản thiếu fil
 | KA04 | Thảm án Hinterkaifeck | 52 | 47 | 46 | 6 |
 | KA05 | Kẻ sát nhân Zodiac | 51 | 45 | 49 | 2 |
 | KA06 | Kẻ cầm rìu New Orleans | 53 | 46 | 43 | 10 |
-| KA07 | Hai xác chết đeo mặt nạ chì | 39 | 31 | 31 | 8 |
-| KA08 | Tàu ma Mary Celeste | 43 | 39 | 33 | 10 |
-| KA09 | Ba người gác hải đăng Flannan | 53 | 47 | 43 | 10 |
-| KA10 | Quái nhân 21 khuôn mặt (Glico-Morinaga) | 50 | 41 | 44 | 6 |
-| KA11 | D.B. Cooper | 47 | 40 | 32 | 15 |
-| KA12 | Năm người hạt Yuba | 50 | 42 | 45 | 5 |
-| KA13 | Ai đã đặt Bella vào cây du? | 46 | 36 | 39 | 7 |
-| KA14 | Thuốc Tylenol tẩm độc Chicago | 46 | 37 | 39 | 7 |
-| KA15 | Sự biến mất của Louis Le Prince | 43 | 37 | 37 | 6 |
-| KA16 | Án rìu Villisca | 48 | 41 | 47 | 1 |
-| KA17 | Jack the Ripper | 49 | 40 | 44 | 5 |
-| KA18 | Thảm án Setagaya | 40 | 33 | 37 | 3 |
+| KA07 | Hai xác chết đeo mặt nạ chì | 39 | 33 | 31 | 8 |
+| KA08 | Tàu ma Mary Celeste | 43 | 40 | 33 | 10 |
+| KA09 | Ba người gác hải đăng Flannan | 53 | 48 | 43 | 10 |
+| KA10 | Quái nhân 21 khuôn mặt (Glico-Morinaga) | 50 | 44 | 44 | 6 |
+| KA11 | D.B. Cooper | 47 | 43 | 32 | 15 |
+| KA12 | Năm người hạt Yuba | 50 | 44 | 45 | 5 |
+| KA13 | Ai đã đặt Bella vào cây du? | 46 | 38 | 39 | 7 |
+| KA14 | Thuốc Tylenol tẩm độc Chicago | 46 | 40 | 39 | 7 |
+| KA15 | Sự biến mất của Louis Le Prince | 43 | 39 | 37 | 6 |
+| KA16 | Án rìu Villisca | 48 | 42 | 47 | 1 |
+| KA17 | Jack the Ripper | 49 | 43 | 44 | 5 |
+| KA18 | Thảm án Setagaya | 40 | 34 | 37 | 3 |
 | KA19 | Bóng ma Texarkana | 57 | 47 | 56 | 1 |
 | KA20 | Thảm án hồ Bodom | 45 | 36 | 40 | 5 |
 | KA21 | Peter Bergmann | 42 | 34 | 36 | 6 |
 | KA22 | Người canh chừng (The Watcher) | 40 | 33 | 38 | 2 |
 | KA23 | Ngôi nhà Amityville | 46 | 40 | 45 | 1 |
-| KA24 | Vụ Lizzie Borden | 45 | 39 | 44 | 1 |
+| KA24 | Vụ Lizzie Borden | 45 | 40 | 44 | 1 |
 | KA25 | Người phụ nữ ở đồi cát (Lady of the Dunes) | 40 | 33 | 39 | 1 |
 | KA26 | Thược Dược Đen (Black Dahlia) | 49 | 40 | 48 | 1 |
 | KA27 | Đồ tể Cleveland | 40 | 33 | 39 | 1 |

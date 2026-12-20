@@ -1,0 +1,18 @@
+{
+ "id": "DC072",
+ "name": "Máy ảnh báo chí & đèn flash đĩa bạc",
+ "buildMs": 174,
+ "tris": 2332,
+ "meshes": 34,
+ "size": [
+  12.47,
+  7.31,
+  10.21
+ ],
+ "times": [
+  0
+ ],
+ "ok": true,
+ "renderMs": 2446,
+ "errors": []
+}

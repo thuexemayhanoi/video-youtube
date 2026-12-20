@@ -402,8 +402,11 @@ export const GARMENT = {};
 GARMENT.top = (H, L) => {
   const mat = clothMat(H, L.c, L), d = L.d ?? .008, s = L.s ?? 0;
   const lenY = { waist: .03, hip: -.1, crotch: -.14 }[L.len || 'hip'];
-  segMesh(H, 'pelvis', mat, { d, s, y0: lenY }); segMesh(H, 'abdomen', mat, { d, s });
-  if (L.open === 'v') { const g = L.vgap ?? .42; segMesh(H, 'chest', mat, { d, s, y1: L.vy ?? .0 }); segMesh(H, 'chest', mat, { d, s, y0: L.vy ?? .0, y1: .232, arc: [g, TAU - g] });
+  const fo = L.open === 'front' ? [L.fgap ?? .34, TAU - (L.fgap ?? .34)] : undefined;
+  segMesh(H, 'pelvis', mat, { d, s, y0: lenY, arc: fo }); segMesh(H, 'abdomen', mat, { d, s, arc: fo });
+  if (fo) { segMesh(H, 'chest', mat, { d, s, y1: .232, arc: [fo[0] * .8, TAU - fo[0] * .8] });
+    if (L.zip !== false) for (const sx of [1, -1]) { const ed = L.zipC || '#' + new THREE.Color(L.c).multiplyScalar(.6).getHexString(); addMesh(H, 'abdomen', new THREE.BoxGeometry(.012, .5, .01), M(H.K, 'plastic', ed), [sx * .044, .06, .128 + d], [0, sx * .3, 0]); } }
+  else if (L.open === 'v') { const g = L.vgap ?? .42; segMesh(H, 'chest', mat, { d, s, y1: L.vy ?? .0 }); segMesh(H, 'chest', mat, { d, s, y0: L.vy ?? .0, y1: .232, arc: [g, TAU - g] });
     if (L.collar === 'lapel') for (const sx of [1, -1]) { const lp = addMesh(H, 'chest', new THREE.BoxGeometry(.05, .19, .006), mat, [sx * .072, .1, .125 + d], [-.12, sx * .5, sx * .22]); } }
   else segMesh(H, 'chest', mat, { d, s, y1: L.collar === 'turtle' ? .25 : .232 });
   for (const k of ['L', 'R']) {
@@ -469,7 +472,7 @@ GARMENT.skirt = (H, L) => {
 // áo khoác dài / áo choàng: len 'thigh'|'knee'|'calf'; open (xẻ trước); belt; lapels; double (2 hàng khuy)
 GARMENT.coat = (H, L) => {
   const mat = clothMat(H, L.c, L), d = L.d ?? .016;
-  GARMENT.top(H, { ...L, d, s: L.s ?? .03, len: 'hip', collar: L.collar ?? 'lapel', open: L.vneck ?? ((L.collar ?? 'lapel') === 'lapel' ? 'v' : null), buttons: null });
+  GARMENT.top(H, { ...L, d, s: L.s ?? .03, len: 'hip', collar: L.collar ?? 'lapel', open: L.vneck ?? ((L.collar ?? 'lapel') === 'lapel' ? 'v' : (L.open ? 'front' : null)), buttons: null });
   const bot = { hip: -.16, thigh: -.33, knee: -.5, calf: -.68, ankle: -.82 }[L.len || 'knee'], rings = [], sc = 1 + (L.s ?? .04), fl = (L.flare ?? .07) * .75 * clamp(-bot / .6, .3, 1.15);
   for (let i = 0; i <= 8; i++) { const u = i / 8, y = lerp(.02, bot, u), base = ringAt(H, 'pelvis', Math.max(y, -.07)), v = clamp((-.07 - y) / (-.07 - bot || 1));
     rings.push({ y, rx: base.rx * sc + d + .004 + v * fl, rz: base.rz * sc + d + .006 + v * fl * .9, z: (base.z || 0) * (1 - v) - .006 * v }); }
@@ -548,8 +551,9 @@ GARMENT.headscarf = (H, L) => { const mat = M(H.K, 'cloth', L.c, { side: THREE.D
   m.position.set(0, .07, -.008); m.scale.set(.094, .13, .114); m.rotation.x = -.2;
   const k = addMeshTo(H.J.skull, new THREE.ConeGeometry(.035, .06, 4), mat); k.position.set(0, -.07, .02); k.rotation.x = Math.PI; };
 // khẩu trang vải (Nhật 1984)
-GARMENT.mask = (H, L) => { const rr = H.headRings.filter(r => r.y <= .045 && r.y >= -.04).map(r => ({ ...r, rx: r.rx + .006, rz: r.rz + .008 }));
-  const m = addMeshTo(H.J.skull, tube(rr, 16, { arc: [-1.25, 1.25] }), M(H.K, 'cloth', L.c || '#efede6', { side: THREE.DoubleSide })); };
+GARMENT.mask = (H, L) => { const f = headAt(H, .012), mm = M(H.K, 'cloth', L.c || '#ecebe4', { side: THREE.DoubleSide });
+  const m = addMeshTo(H.J.skull, new THREE.SphereGeometry(1, 22, 12, Math.PI / 2 - 1.25, 2.5, .62, 1.9), mm); m.position.set(0, .026, (f.z || 0)); m.scale.set(f.rx + .008, .058, f.rz + .032);
+  for (const sx of [1, -1]) { const st = addMeshTo(H.J.skull, new THREE.TorusGeometry(.012, .0025, 4, 10, Math.PI), mm); st.position.set(sx * (f.rx + .004), .03, (f.z || 0) - .01); st.rotation.set(0, sx * Math.PI / 2, 0); } };
 // mũ các loại
 GARMENT.hat = (H, L) => hat(H, L.type, L.c, L);
 export function hat(H, type, c, L = {}) {
@@ -569,7 +573,7 @@ export function hat(H, type, c, L = {}) {
     case 'tophat': add(tube([{ y: -.005, rx: .086, rz: .102 }, { y: .1, rx: .082, rz: .098 }, { y: .18, rx: .088, rz: .104 }, { y: .182, rx: 0, rz: 0 }], 22));
       add(new THREE.CylinderGeometry(1, 1, .006, 28), [0, -.002, -.003], [.145, 1, .16]); add(tube([{ y: .005, rx: .087, rz: .103 }, { y: .03, rx: .086, rz: .102 }], 20), null, null, null, band()); break;
     case 'flatcap': add(new THREE.SphereGeometry(1, 22, 10, 0, TAU, 0, Math.PI / 2), [0, -.01, .01], [.096, .05, .12], [.12, 0, 0]); add(new THREE.CylinderGeometry(.08, .085, .012, 20, 1, false, -1.2, 2.4), [0, -.012, .1], [1, 1, .6], [.2, 0, 0]); break;
-    case 'cap': add(new THREE.SphereGeometry(1, 22, 10, 0, TAU, 0, Math.PI / 2), [0, -.02, 0], [.09, .085, .107]); add(new THREE.CylinderGeometry(.075, .075, .008, 20, 1, false, -1.3, 2.6), [0, -.02, .1], [1, 1, .95], [.1, 0, 0]); break;
+    case 'cap': add(new THREE.SphereGeometry(1, 22, 10, 0, TAU, 0, Math.PI / 2), [0, -.02, 0], [.092, .088, .109]); add(new THREE.CylinderGeometry(1, 1, .01, 24, 1, false, -1.25, 2.5), [0, -.022, .02], [.095, 1, .175], [.16, 0, 0]); add(new THREE.SphereGeometry(.012, 8, 6), [0, .066, 0]); break;
     case 'beanie': add(new THREE.SphereGeometry(1, 22, 12, 0, TAU, 0, Math.PI * .55), [0, -.04, -.005], [.09, .12, .108]); add(tube([{ y: -.06, rx: .093, rz: .111 }, { y: -.025, rx: .093, rz: .111 }], 20), [0, .0, -.005]);
       if (L.pom) add(new THREE.SphereGeometry(.025, 10, 8), [0, .085, -.01]); break;
     case 'ushanka': { const fur = M(K, 'hair', L.fur || '#5a4636'); add(new THREE.SphereGeometry(1, 22, 12, 0, TAU, 0, Math.PI / 2), [0, -.01, -.005], [.093, .1, .11]);

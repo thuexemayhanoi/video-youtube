@@ -1,0 +1,18 @@
+{
+ "id": "DC073",
+ "name": "Bút lông ngỗng, lọ mực & giấy thấm",
+ "buildMs": 181,
+ "tris": 1670,
+ "meshes": 21,
+ "size": [
+  13.32,
+  7.09,
+  8.99
+ ],
+ "times": [
+  0
+ ],
+ "ok": true,
+ "renderMs": 2295,
+ "errors": []
+}

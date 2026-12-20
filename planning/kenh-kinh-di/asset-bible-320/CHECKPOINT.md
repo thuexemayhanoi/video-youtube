@@ -1,15 +1,15 @@
 # CHECKPOINT · Asset Bible 320
 
-Cập nhật 2026-12-20 16:16 UTC · nhánh `kenh-kinh-di/asset-bible-320` (tạo từ `kenh-kinh-di/matrix-30-vu-an`). Sinh bởi `tools/build_bible.py`.
+Cập nhật 2026-12-20 16:19 UTC · nhánh `kenh-kinh-di/asset-bible-320` (tạo từ `kenh-kinh-di/matrix-30-vu-an`). Sinh bởi `tools/build_bible.py`.
 
-**Tổng: 275/320 đã dựng · 248/320 đạt QA ≥ 5 · video có ánh xạ: 30/30.**
+**Tổng: 275/320 đã dựng · 269/320 đạt QA ≥ 5 · video có ánh xạ: 30/30.**
 
 | Hạng mục | Kế hoạch | Đã dựng | Đạt QA | Còn thiếu (ID) |
 |---|---|---|---|---|
 | NV Nhân vật 3D | 40 | 40 | 38 | NV015, NV024 |
-| BC Bối cảnh 3D | 45 | 45 | 44 | BC023 |
+| BC Bối cảnh 3D | 45 | 45 | 45 | — |
 | TP Trang phục | 30 | 30 | 28 | TP018, TP028 |
-| DC Đạo cụ, đồ vật | 75 | 60 | 39 | DC031, DC041, DC042, DC043, DC044, DC045, DC046, DC047, DC048, DC049 … |
+| DC Đạo cụ, đồ vật | 75 | 60 | 59 | DC056, DC061, DC062, DC063, DC064, DC065, DC066, DC067, DC068, DC069 … |
 | PT Phương tiện | 15 | 15 | 15 | — |
 | HC Hoạt cảnh nhân vật | 30 | 0 | 0 | HC001, HC002, HC003, HC004, HC005, HC006, HC007, HC008, HC009, HC010 … |
 | FX Hiệu ứng hình ảnh | 25 | 25 | 24 | FX016 |
@@ -31,6 +31,7 @@ Cập nhật 2026-12-20 16:16 UTC · nhánh `kenh-kinh-di/asset-bible-320` (tạ
 | 7 (NH001–NH010) | 2026-12-20 16:06 | 10 nhạc nền tự sáng tác/điều chỉnh, đo QA + đọc phổ |  |
 | 8 (BC021–BC045, DC021–DC040) | 2026-12-20 16:09 | 25 bối cảnh còn lại + 20 đạo cụ |  |
 | 9 (DH001–DH015, NV/TP v2) | 2026-12-20 16:16 | 15 đồ họa PIL + Natural Earth; rig người v2 (mặt, mũ, tư thế), render lại 70 NV/TP |  |
+| 10 (DC041–DC060, sửa DC031, nâng 5 BC) | 2026-12-20 16:19 | 20 đạo cụ mới; mặt nạ chì cong; BC007/012/017/018/019 sáng hơn, thêm chi tiết thời kỳ |  |
 
 ## Tiếp tục từ đây (phiên mới)
 
