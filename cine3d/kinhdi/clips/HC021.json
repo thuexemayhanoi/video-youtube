@@ -1,0 +1,25 @@
+{
+ "id": "HC021",
+ "name": "Tuần tra phố sương",
+ "buildMs": 124,
+ "tris": 17522,
+ "meshes": 133,
+ "size": [
+  16,
+  4.6,
+  16
+ ],
+ "times": [
+  0,
+  0.75,
+  1.5,
+  2.25
+ ],
+ "out": "kinhdi/clips/HC021.mp4",
+ "dur": 3,
+ "fps": 24,
+ "w": 1280,
+ "h": 720,
+ "renderMs": 41525,
+ "errors": []
+}

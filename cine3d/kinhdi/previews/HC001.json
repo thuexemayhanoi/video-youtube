@@ -1,7 +1,7 @@
 {
  "id": "HC001",
  "name": "Ngồi đọc hồ sơ",
- "buildMs": 95,
+ "buildMs": 108,
  "tris": 17714,
  "meshes": 125,
  "size": [
@@ -16,6 +16,6 @@
   6
  ],
  "ok": true,
- "renderMs": 3588,
+ "renderMs": 3786,
  "errors": []
 }

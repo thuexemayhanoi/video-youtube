@@ -1,0 +1,25 @@
+{
+ "id": "HC005",
+ "name": "Dựng lều & trượt tuyết",
+ "buildMs": 119,
+ "tris": 49109,
+ "meshes": 381,
+ "size": [
+  120,
+  40.38,
+  120
+ ],
+ "times": [
+  0,
+  0.75,
+  1.5,
+  2.25
+ ],
+ "out": "kinhdi/clips/HC005.mp4",
+ "dur": 3,
+ "fps": 24,
+ "w": 1280,
+ "h": 720,
+ "renderMs": 34817,
+ "errors": []
+}

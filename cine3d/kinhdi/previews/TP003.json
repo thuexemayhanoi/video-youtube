@@ -1,7 +1,7 @@
 {
  "id": "TP003",
  "name": "Suit Úc 1948 không nhãn",
- "buildMs": 86,
+ "buildMs": 162,
  "tris": 17368,
  "meshes": 108,
  "size": [
@@ -14,6 +14,6 @@
   1
  ],
  "ok": true,
- "renderMs": 1854,
+ "renderMs": 2793,
  "errors": []
 }

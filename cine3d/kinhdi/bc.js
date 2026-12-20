@@ -788,25 +788,49 @@ const BC029 = { name: 'Cabin máy bay chở khách 1971', build(K, o = {}) {
 } };
 
 const BC030 = { name: 'Đường băng sân bay đêm mưa 1971', async build(K, o = {}) {
-  const G = new THREE.Group(); G.add(night('#04060a', '#151a24', '#050608', 0, [.3, .3, 1]));
-  G.add(floorPlane(K, 400, 400, M.std(K, 'ground', '#2e3228')).translateY(-.02));
-  G.add(floorPlane(K, 45, 600, M.std(K, 'stone', '#ffffff', { map: T.noise(K, 'rwy', '#4a4a4e', 10, [8, 90]), rough: .3 })).translateY(-(-200)));
-  const marks = []; for (let i = 0; i < 26; i++) marks.push({ p: [0, .005, 20 - i * 18], r: [-Math.PI / 2, 0, 0] }); G.add(inst(K, new THREE.PlaneGeometry(.9, 9), K.mat('plastic', '#d8d4c0'), marks, { cast: false }));
-  // đèn biên đường băng (vàng/trắng) + đèn tiếp cận
+  const G = new THREE.Group(); G.add(night('#05070c', '#1a2030', '#060709', 0, [.3, .3, 1]));
+  G.add(floorPlane(K, 400, 400, M.std(K, 'ground', '#2a2e24')).translateY(-.02));
+  // đường băng bê tông nhựa ướt: vá sẫm, vệt lốp, phản chiếu đèn
+  const rwyT = S.tex(K, 'rwy2', 256, 1024, (g, w, h) => { const r = K.rng(30); g.fillStyle = '#3e3e42'; g.fillRect(0, 0, w, h); for (let k = 0; k < 3000; k++) { const v = 50 + r() * 30 | 0; g.fillStyle = `rgba(${v},${v},${v + 3},.35)`; g.fillRect(r() * w, r() * h, 2, 2); }
+    for (let k = 0; k < 30; k++) { g.fillStyle = 'rgba(20,20,22,.35)'; g.fillRect(r() * w, r() * h, 20 + r() * 60, 30 + r() * 120); } for (let k = 0; k < 40; k++) { g.fillStyle = 'rgba(15,15,15,.25)'; g.fillRect(w * .5 + (r() < .5 ? -1 : 1) * (20 + r() * 30), r() * h, 6, 40 + r() * 200); } });
+  const rw = floorPlane(K, 45, 600, M.wet(K, '#ffffff', rwyT, .22)); rw.material.map.repeat.set(1, 4); rw.material.map.wrapT = THREE.RepeatWrapping; rw.translateY(200); G.add(rw);
+  const paint = K.mat('plastic', '#dcd8c4'); const marks = [];
+  for (let i = 0; i < 26; i++) marks.push({ p: [0, .006, 20 - i * 18], s: [.9, 9, 1] }); // vạch tim
+  for (let k = 0; k < 8; k++) for (const sx of [-1, 1]) marks.push({ p: [sx * (3.5 + k * 2.2), .006, 12], s: [1.4, 30, 1] }); // phím đàn ngưỡng
+  for (const z of [-40, -80]) for (const sx of [-1, 1]) for (let k = 0; k < 3; k++) marks.push({ p: [sx * (7 + k * 1.6), .006, z], s: [.9, 22, 1] }); // vùng chạm bánh
+  for (const sx of [-1, 1]) marks.push({ p: [sx * 21.8, .006, -200], s: [.6, 600, 1] }); // vạch biên
+  G.add(inst(K, new THREE.PlaneGeometry(1, 1), paint, marks.map(m => ({ ...m, r: [-Math.PI / 2, 0, 0] })), { cast: false }));
+  const num = plane(K, 8, 10, M.std(K, 'plastic', '#ffffff', { map: S.tex(K, 'rw27', 128, 160, (g, w, h) => { g.clearRect(0, 0, w, h); g.fillStyle = '#dcd8c4'; g.font = 'bold 120px "DejaVu Sans Condensed"'; g.textAlign = 'center'; g.fillText('27', w / 2, 128); }) }), 0, .007, -8, -Math.PI / 2, Math.PI); num.material.transparent = true; num.material.alphaTest = .4; G.add(num);
+  // đèn biên + vệt phản chiếu kéo dài trên mặt ướt
   const edge = []; for (let i = 0; i < 60; i++) for (const sx of [-1, 1]) edge.push({ p: [sx * 23, .25, 30 - i * 10] });
   const bulbM = new THREE.MeshBasicMaterial({ color: '#ffd070', toneMapped: false }); G.add(inst(K, new THREE.SphereGeometry(.18, 8, 6), bulbM, edge, { cast: false }));
   const pts = new THREE.BufferGeometry().setFromPoints(edge.map(e => new THREE.Vector3(e.p[0], .4, e.p[2]))); G.add(new THREE.Points(pts, new THREE.PointsMaterial({ color: '#ffb850', size: 2.2, map: T.dot(K), transparent: true, depthWrite: false, blending: THREE.AdditiveBlending })));
+  const strT = S.tex(K, 'streak', 32, 256, (g, w, h) => { const gr = g.createLinearGradient(0, 0, 0, h); gr.addColorStop(0, 'rgba(255,190,100,0)'); gr.addColorStop(.85, 'rgba(255,190,100,.9)'); gr.addColorStop(1, 'rgba(255,190,100,0)'); g.fillStyle = gr; g.fillRect(0, 0, w, h); const gx = g.createLinearGradient(0, 0, w, 0); gx.addColorStop(0, '#000'); gx.addColorStop(.5, 'rgba(0,0,0,0)'); gx.addColorStop(1, '#000'); g.globalCompositeOperation = 'destination-out'; g.fillStyle = gx; g.fillRect(0, 0, w, h); });
+  const strM = new THREE.MeshBasicMaterial({ map: strT, transparent: true, depthWrite: false, blending: THREE.AdditiveBlending, toneMapped: false, opacity: .55 });
+  for (const e of edge.filter(e => e.p[2] > -120)) { const d = 26 - e.p[2], L = Math.min(14, 2 + d * .12); const st = plane(K, .8, L, strM, e.p[0] - (e.p[0] - 6) * .08, .01, e.p[2] + L * .42, -Math.PI / 2); st.rotation.z = Math.atan2(e.p[0] - 6, d) * .9; G.add(st); }
   const blue = []; for (let i = 0; i < 20; i++) blue.push({ p: [-40 - (i % 2) * 6, .25, 10 - i * 14] }); G.add(inst(K, new THREE.SphereGeometry(.16, 8, 6), new THREE.MeshBasicMaterial({ color: '#4a7aff', toneMapped: false }), blue, { cast: false }));
-  for (let i = 0; i < 4; i++) G.add(pointL('#ffc060', 6, 14, [i % 2 ? 23 : -23, 1, 10 - i * 20]));
-  // xe bồn nhiên liệu xa + máy bay (PT007 nếu có)
-  const tr = new THREE.Group(); tr.position.set(-34, 0, -60); tr.rotation.y = .6; tr.add(K.box(2.3, 2.2, 2.2, K.mat('metal', '#d8c030'), 0, 1.5, 3)); tr.add(K.cyl(1.1, 1.1, 6, K.mat('metal', '#c8c8c0', { rough: .3 }), 0, 1.6, -1.2, 16).rotateX(Math.PI / 2)); for (const z of [3, 0, -3]) for (const sx of [-1, 1]) tr.add(K.cyl(.45, .45, .3, K.mat('dark', '#111'), sx * 1.1, .45, z, 12).rotateZ(Math.PI / 2));
-  addLight(tr, spotL('#ffe0b0', 10, 30, [0, 1.6, 4.2], [0, 0, 18], .5, {})); tr.add(K.box(.3, .2, .05, M.glow('#ffffff', { tm: false }), .7, 1.4, 4.11)); tr.add(K.box(.3, .2, .05, M.glow('#ffffff', { tm: false }), -.7, 1.4, 4.11)); tr.add(K.box(.2, .15, .2, M.glow('#ff8020', { tm: false }), 0, 2.7, 3)); G.add(tr);
-  if (o.plane !== false) { try { const pl = await K.get('PT007'); pl.object.position.set(14, 0, -95); pl.object.rotation.y = -.5; G.add(pl.object); } catch (e) { } }
-  // tháp điều khiển xa
-  const tw = new THREE.Group(); tw.position.set(80, 0, -160); tw.add(K.box(4, 24, 4, K.mat('stone', '#6a6a68'), 0, 12, 0)); tw.add(K.cyl(5, 4, 4, new THREE.MeshStandardMaterial({ color: '#203040', emissive: '#4a7a6a', emissiveIntensity: .6 }), 0, 26, 0, 8)); G.add(tw);
-  G.add(rainfall(K, { n: 2000, area: [26, 10, 30], c: [0, -.5, -8], speed: 11, op: .13, len: .35, slant: .3 }));
-  G.add(fogLayers(K, { n: 10, area: [120, 160], y: [1, 8], size: [40, 6], color: '#2a3038', op: .25, c: [0, -80] })); hemi(G, '#4a5670', '#101010', .55); G.add(pointL('#ffd8a0', 30, 50, [14, 7, 12], {})); addLight(G, spotL('#ffe6c0', 40, 120, [40, 18, -60], [14, 0, -95], .45, { shadow: false })); addLight(G, spotL('#c8d8ff', 25, 90, [-20, 14, 10], [-4, 0, -30], .7, {}));
-  return finish(G, { view: { pos: [6, 1.7, 26], aim: [-4, 2.2, -60], fov: 42 }, env: 'night', light: { sun: '#9aaac8', sunI: .9, sunDir: [10, 14, 20], fill: .5, sky: '#3a4660', ground: '#141414', rim: '#ffc070', rimI: .5, rimDir: [0, 3, -20], shadowExtent: 40 }, times: [0, 1.2], aper: 3, atmo: atmo({ fog: ['#1a2028', 20, 230], envI: .06 }) });
+  for (let i = 0; i < 6; i++) G.add(pointL('#ffc060', 8, 16, [i % 2 ? 23 : -23, 1, 14 - i * 14]));
+  // xe bồn nhiên liệu đỗ gần, bật đèn pha + đèn xoay cam
+  const tr = new THREE.Group(); tr.position.set(-17, 0, -22); tr.rotation.y = .9; const tankM = K.mat('metal', '#cfcfc6', { rough: .3 });
+  tr.add(K.box(2.4, 1.6, 2.2, K.mat('metal', '#d8b828', { rough: .4 }), 0, 1.4, 3.6)); tr.add(K.box(2.3, .8, 1.2, new THREE.MeshStandardMaterial({ color: '#1a2228', roughness: .1, metalness: .5 }), 0, 2.4, 3.9)); tr.add(K.box(2.4, .3, 2.3, K.mat('metal', '#d8b828'), 0, 2.85, 3.6));
+  tr.add(K.cyl(1.15, 1.15, 6, tankM, 0, 1.75, -.8, 20).rotateX(Math.PI / 2)); for (const z of [-3.8, 2.2]) tr.add(K.cyl(1.17, 1.17, .1, K.mat('metal', '#8a8a84'), 0, 1.75, z, 20).rotateX(Math.PI / 2)); tr.add(K.box(2.5, .3, 9.5, K.mat('metal', '#2a2a2a'), 0, .55, .2));
+  tr.add(plane(K, 3, .5, M.std(K, 'paint', '#ffffff', { map: T.sign(K, 'fuel', 'JET A-1', { bg: '#cfcfc6', fg: '#a01818', glow: false, font: 'bold 72px "DejaVu Sans"' }) }), 1.16, 1.75, -.8, 0, Math.PI / 2));
+  for (const z of [3.3, -1, -3.3]) for (const sx of [-1, 1]) tr.add(K.cyl(.48, .48, .35, K.mat('dark', '#111'), sx * 1.15, .48, z, 14).rotateZ(Math.PI / 2));
+  for (const sx of [-1, 1]) tr.add(K.cyl(.14, .14, .06, M.glow('#fff4d8', { tm: false }), sx * .8, 1.1, 4.72, 12).rotateX(Math.PI / 2));
+  addLight(tr, spotL('#ffe8c0', 30, 40, [0, 1.1, 4.9], [0, 0, 22], .45, {})); const bea = K.sph(.16, M.glow('#ff8a20', { tm: false }), 0, 3.1, 3.6, 10); tr.add(bea); const beL = pointL('#ff7a20', 4, 10, [0, 3.3, 3.6], { decay: 1.6 }); tr.add(beL); G.add(tr);
+  if (o.plane !== false) { try { const pl = await K.get('PT007'); pl.object.position.set(12, 0, -62); pl.object.rotation.y = -.55; G.add(pl.object); } catch (e) { } }
+  // tháp điều khiển: cửa kính sáng xanh, đèn đỉnh đỏ, đèn pha chân tháp
+  const tw = new THREE.Group(); tw.position.set(55, 0, -120); tw.add(K.box(4, 24, 4, K.mat('stone', '#8a8a86'), 0, 12, 0)); for (let y = 3; y < 22; y += 3) tw.add(plane(K, 1, .8, M.glow(y % 6 ? '#ffd890' : '#141820', { tm: !(y % 6) }), 0, y, 2.01));
+  tw.add(K.cyl(5, 4, 4, new THREE.MeshStandardMaterial({ color: '#203040', emissive: '#6ab09a', emissiveIntensity: 1.2 }), 0, 26, 0, 8)); tw.add(K.cyl(5.3, 5.3, .5, K.mat('stone', '#6a6a68'), 0, 28.2, 0, 8)); tw.add(K.sph(.4, M.glow('#ff2020', { tm: false }), 0, 29.5, 0, 8));
+  addLight(tw, spotL('#ffe0b0', 40, 50, [6, 1, 8], [0, 14, 0], .5, {})); G.add(tw);
+  // mưa hai lớp (gần dày, xa mảnh) + văng nước trên mặt băng
+  G.add(rainfall(K, { n: 1400, area: [16, 7, 16], c: [2, 0, 14], speed: 13, op: .22, len: .5, slant: .3 }));
+  G.add(rainfall(K, { n: 2600, area: [60, 14, 80], c: [0, 0, -30], speed: 9, op: .07, len: .2, slant: .25, color: '#c8d4e4' }));
+  const sN = 300, sp = new Float32Array(sN * 3), sg = new THREE.BufferGeometry(); sg.setAttribute('position', new THREE.BufferAttribute(sp, 3)); const spl = new THREE.Points(sg, new THREE.PointsMaterial({ color: '#d8e0ec', size: .06, transparent: true, opacity: .6, depthWrite: false })); spl.frustumCulled = false; const rs = K.rng(77);
+  const sseed = Array.from({ length: sN }, () => [rs() * 26 - 10, 22 - rs() * 40, rs()]); spl.userData.update = t => { for (let i = 0; i < sN; i++) { const [x, z, ph] = sseed[i], f = (t * 3 + ph) % 1; sp.set([x + Math.sin(i) * f * .1, f * .12 * (1 - f) * 4, z], i * 3); } sg.attributes.position.needsUpdate = true; }; G.add(spl);
+  G.add(fogLayers(K, { n: 10, area: [120, 160], y: [1, 8], size: [40, 6], color: '#2a3038', op: .22, c: [0, -80] })); hemi(G, '#4a5670', '#101010', .6); G.add(pointL('#ffd8a0', 30, 50, [14, 7, 12], {})); addLight(G, spotL('#ffe6c0', 45, 120, [40, 18, -40], [12, 0, -62], .45, { shadow: false })); addLight(G, spotL('#c8d8ff', 25, 90, [-20, 14, 10], [-4, 0, -30], .7, {}));
+  return finish(G, { view: { pos: [6, 1.7, 26], aim: [-2, 2.6, -60], fov: 44 }, env: 'night', light: { sun: '#9aaac8', sunI: .9, sunDir: [10, 14, 20], fill: .5, sky: '#3a4660', ground: '#141414', rim: '#ffc070', rimI: .6, rimDir: [0, 3, -20], shadowExtent: 40 }, times: [0, 1.2], aper: 3, atmo: atmo({ fog: ['#1a2028', 24, 240], envI: .1 }),
+    extra: t => { bea.visible = Math.sin(t * 9) > 0; beL.intensity = bea.visible ? 4 : .5; } });
 } };
 
 const BC031 = { name: 'Bờ sông Hudson 1841 (sương sớm)', build(K, o = {}) {

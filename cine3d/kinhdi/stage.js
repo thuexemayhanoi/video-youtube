@@ -17,7 +17,7 @@ const ENVS = {
 async function main() {
   const M = await moduleOf(ID); const A = M.ASSETS[ID]; if (!A) throw new Error('chưa có tài sản ' + ID);
   const t0 = performance.now();
-  const B = await A.build(K, {});
+  const B = await A.build(K, Q.get('opts') ? JSON.parse(Q.get('opts')) : {});
   const canvas = document.createElement('canvas'); canvas.width = W; canvas.height = H; document.getElementById('stage').appendChild(canvas);
   const renderer = new THREE.WebGLRenderer({ canvas, antialias: false, preserveDrawingBuffer: true }); renderer.setPixelRatio(1); renderer.setSize(W, H, false);
   const scene = new THREE.Scene(); setupRenderer(renderer, scene, LOOK);
@@ -31,11 +31,29 @@ async function main() {
   if (B.view) { camera.position.set(...B.view.pos); camera.lookAt(new THREE.Vector3(...B.view.aim)); }
   else { const r = Math.max(size.x, size.y * 1.3, size.z) * 1.6 + .3; camera.position.set(ctr.x + r * .55, ctr.y + size.y * .25, ctr.z + r); camera.lookAt(ctr); }
   if (B.floor !== false && !B.view) { const f = new THREE.Mesh(new THREE.CircleGeometry(Math.max(size.x, size.z) * 2 + 2, 48), K.mat('ground', '#1e1f22')); f.rotation.x = -Math.PI / 2; f.position.y = box.min.y - .001; f.receiveShadow = true; scene.add(f); }
+  // ---- shot mode (tools/shot.mjs): ?cam=<json>&fx=FX001,FX003&opts=<json> — preview bình thường không truyền các tham số này
+  const CAM = Q.get('cam') ? JSON.parse(Q.get('cam')) : null, overlays = [];
+  for (const fid of (Q.get('fx') || '').split(',').filter(Boolean)) { const [id, oj] = fid.split('@'); const FM = await moduleOf(id); const FB = await FM.ASSETS[id].build(K, oj ? JSON.parse(decodeURIComponent(oj)) : {});
+    // chỉ giữ lớp hiệu ứng (hạt/sương/overlay có userData.step|u), bỏ cảnh demo của FX; gắn theo camera để luôn nằm trước ống kính
+    const keep = FB.object.children.filter(c => c.userData && (c.userData.step || c.userData.u)); const grp = new THREE.Group(); keep.forEach(c => grp.add(c));
+    grp.position.set(0, -3.2, -1.5); camera.add(grp); overlays.push(FB); }
+  if (overlays.length) scene.add(camera);
   const post = makePost(renderer, scene, camera, W, H, LOOK);
   const aim = B.view ? new THREE.Vector3(...B.view.aim) : ctr; post.sp.focus = camera.position.distanceTo(aim); post.sp.aper = B.aper ?? 8;
   let tris = 0, meshes = 0; B.object.traverse(o => { if (o.isMesh) { meshes++; const g = o.geometry; tris += (g.index ? g.index.count : g.attributes.position.count) / 3; } });
   window.META = { id: ID, name: A.name, buildMs: Math.round(performance.now() - t0), tris: Math.round(tris), meshes, size: size.toArray().map(v => +v.toFixed(2)), times: B.times || [0] };
-  window.render = t => { if (B.update) B.update(t, { camera, scene }); post.grade.uniforms.time && (post.grade.uniforms.time.value = t); post.comp.render(); };
+  const V3 = (a) => new THREE.Vector3(...a), ease = u => u < 0 ? 0 : u > 1 ? 1 : u * u * (3 - 2 * u);
+  const P0 = camera.position.clone(), A0 = aim.clone(), F0 = camera.fov;
+  if (CAM && CAM.rel) { const R = CAM.rel, D = CAM.dur || 1; // tương đối với view mặc định: dolly (tỉ lệ khoảng cách), orbit (độ quanh trục Y), rise (m), aimY (m), fov
+    const mk = k => { const d = P0.clone().sub(A0); const a = (R.orbit?.[k] || 0) * Math.PI / 180; d.applyAxisAngle(new THREE.Vector3(0, 1, 0), a).multiplyScalar(R.dolly?.[k] ?? 1);
+      const am = A0.clone(); am.y += R.aimY?.[k] || 0; if (R.aimX) am.x += R.aimX[k]; const p = am.clone().add(d); p.y += R.rise?.[k] || 0; return { t: k * D, pos: p.toArray(), aim: am.toArray(), fov: R.fov?.[k] ?? F0 }; };
+    CAM.keys = [mk(0), mk(1)]; }
+  const camAt = t => { if (!CAM) return; const ks = CAM.keys; let i = 0; while (i < ks.length - 2 && t > ks[i + 1].t) i++;
+    const a = ks[i], b = ks[Math.min(i + 1, ks.length - 1)], u = b.t > a.t ? ease((t - a.t) / (b.t - a.t)) : 0;
+    const pos = V3(a.pos).lerp(V3(b.pos), u), aimv = V3(a.aim).lerp(V3(b.aim), u), fov = a.fov + ((b.fov ?? a.fov) - a.fov) * u;
+    const sh = CAM.shake || 0; if (sh) { pos.x += Math.sin(t * 1.3) * sh + Math.sin(t * 3.1) * sh * .4; pos.y += Math.sin(t * 1.7 + 1) * sh * .7; aimv.x += Math.sin(t * .9 + 2) * sh * .6; }
+    camera.position.copy(pos); camera.fov = fov; camera.updateProjectionMatrix(); camera.lookAt(aimv); post.sp.focus = pos.distanceTo(aimv) * (CAM.focusMul || 1); if (CAM.aper) post.sp.aper = CAM.aper; };
+  window.render = t => { if (B.update) B.update(t, { camera, scene }); for (const O of overlays) O.update && O.update(t); camAt(t); post.grade.uniforms.time && (post.grade.uniforms.time.value = t); post.comp.render(); };
   window.render((B.times || [0])[0]); window.READY = true;
 }
 main().catch(e => { console.error(e); window.ERROR = String(e && e.stack || e); });

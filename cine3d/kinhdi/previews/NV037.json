@@ -1,7 +1,7 @@
 {
  "id": "NV037",
  "name": "Người đàn ông lớn tuổi Sligo 2009",
- "buildMs": 82,
+ "buildMs": 135,
  "tris": 17178,
  "meshes": 103,
  "size": [
@@ -14,6 +14,6 @@
   1
  ],
  "ok": true,
- "renderMs": 1843,
+ "renderMs": 2927,
  "errors": []
 }

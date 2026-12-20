@@ -1,0 +1,25 @@
+{
+ "id": "HC015",
+ "name": "Đưa phong bì trên máy bay",
+ "buildMs": 115,
+ "tris": 34380,
+ "meshes": 223,
+ "size": [
+  16,
+  6.01,
+  16
+ ],
+ "times": [
+  0,
+  1.25,
+  2.5,
+  3.75
+ ],
+ "out": "kinhdi/clips/HC015.mp4",
+ "dur": 5,
+ "fps": 24,
+ "w": 1280,
+ "h": 720,
+ "renderMs": 64832,
+ "errors": []
+}

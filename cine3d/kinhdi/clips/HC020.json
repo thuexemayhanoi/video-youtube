@@ -1,0 +1,25 @@
+{
+ "id": "HC020",
+ "name": "Bước lên tàu hỏa",
+ "buildMs": 112,
+ "tris": 21044,
+ "meshes": 154,
+ "size": [
+  16,
+  3.2,
+  16
+ ],
+ "times": [
+  0,
+  1.25,
+  2.5,
+  3.75
+ ],
+ "out": "kinhdi/clips/HC020.mp4",
+ "dur": 5,
+ "fps": 24,
+ "w": 1280,
+ "h": 720,
+ "renderMs": 45352,
+ "errors": []
+}

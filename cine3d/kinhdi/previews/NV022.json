@@ -1,7 +1,7 @@
 {
  "id": "NV022",
  "name": "Hành khách đeo kính râm 1971",
- "buildMs": 113,
+ "buildMs": 91,
  "tris": 20704,
  "meshes": 129,
  "size": [
@@ -14,6 +14,6 @@
   1
  ],
  "ok": true,
- "renderMs": 1967,
+ "renderMs": 1883,
  "errors": []
 }

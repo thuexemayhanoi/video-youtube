@@ -1,9 +1,9 @@
 {
  "id": "BC030",
  "name": "Đường băng sân bay đêm mưa 1971",
- "buildMs": 126,
- "tris": 9830,
- "meshes": 102,
+ "buildMs": 108,
+ "tris": 10460,
+ "meshes": 148,
  "size": [
   600,
   600,
@@ -14,6 +14,6 @@
   1.2
  ],
  "ok": true,
- "renderMs": 3046,
+ "renderMs": 3795,
  "errors": []
 }

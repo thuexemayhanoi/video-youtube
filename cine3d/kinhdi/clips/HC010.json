@@ -1,0 +1,25 @@
+{
+ "id": "HC010",
+ "name": "Chơi nhạc jazz",
+ "buildMs": 107,
+ "tris": 15352,
+ "meshes": 104,
+ "size": [
+  16,
+  6.01,
+  16
+ ],
+ "times": [
+  0,
+  0.5,
+  1,
+  1.5
+ ],
+ "out": "kinhdi/clips/HC010.mp4",
+ "dur": 2,
+ "fps": 24,
+ "w": 1280,
+ "h": 720,
+ "renderMs": 18786,
+ "errors": []
+}

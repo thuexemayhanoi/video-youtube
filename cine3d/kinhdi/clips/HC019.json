@@ -1,0 +1,25 @@
+{
+ "id": "HC019",
+ "name": "Xếp thuốc lên kệ",
+ "buildMs": 115,
+ "tris": 19728,
+ "meshes": 168,
+ "size": [
+  16,
+  6.01,
+  16
+ ],
+ "times": [
+  0,
+  1.25,
+  2.5,
+  3.75
+ ],
+ "out": "kinhdi/clips/HC019.mp4",
+ "dur": 5,
+ "fps": 24,
+ "w": 1280,
+ "h": 720,
+ "renderMs": 43685,
+ "errors": []
+}

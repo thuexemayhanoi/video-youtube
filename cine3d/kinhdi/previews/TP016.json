@@ -1,7 +1,7 @@
 {
  "id": "TP016",
  "name": "Áo mưa dầu gác hải đăng",
- "buildMs": 79,
+ "buildMs": 85,
  "tris": 17022,
  "meshes": 99,
  "size": [
@@ -14,6 +14,6 @@
   1
  ],
  "ok": true,
- "renderMs": 1858,
+ "renderMs": 1952,
  "errors": []
 }

@@ -1,0 +1,25 @@
+{
+ "id": "HC029",
+ "name": "Ghi chép sau dây phong tỏa",
+ "buildMs": 176,
+ "tris": 16474,
+ "meshes": 115,
+ "size": [
+  16,
+  1.82,
+  16
+ ],
+ "times": [
+  0,
+  1.25,
+  2.5,
+  3.75
+ ],
+ "out": "kinhdi/clips/HC029.mp4",
+ "dur": 5,
+ "fps": 24,
+ "w": 1280,
+ "h": 720,
+ "renderMs": 41139,
+ "errors": []
+}

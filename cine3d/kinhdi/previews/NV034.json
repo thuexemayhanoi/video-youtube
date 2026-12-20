@@ -1,7 +1,7 @@
 {
  "id": "NV034",
  "name": "Điều tra viên Mỹ thập niên 1940",
- "buildMs": 84,
+ "buildMs": 88,
  "tris": 20624,
  "meshes": 133,
  "size": [
@@ -14,6 +14,6 @@
   1
  ],
  "ok": true,
- "renderMs": 2005,
+ "renderMs": 2134,
  "errors": []
 }

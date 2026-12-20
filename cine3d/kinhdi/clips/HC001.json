@@ -1,0 +1,25 @@
+{
+ "id": "HC001",
+ "name": "Ngồi đọc hồ sơ",
+ "buildMs": 107,
+ "tris": 17714,
+ "meshes": 125,
+ "size": [
+  16,
+  6.01,
+  16
+ ],
+ "times": [
+  0,
+  2,
+  4,
+  6
+ ],
+ "out": "kinhdi/clips/HC001.mp4",
+ "dur": 8,
+ "fps": 24,
+ "w": 1280,
+ "h": 720,
+ "renderMs": 87799,
+ "errors": []
+}

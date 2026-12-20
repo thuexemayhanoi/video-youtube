@@ -1,0 +1,25 @@
+{
+ "id": "HC017",
+ "name": "Lái xe đêm",
+ "buildMs": 115,
+ "tris": 21210,
+ "meshes": 164,
+ "size": [
+  9,
+  1.9,
+  61.43
+ ],
+ "times": [
+  0,
+  1,
+  2,
+  3
+ ],
+ "out": "kinhdi/clips/HC017.mp4",
+ "dur": 4,
+ "fps": 24,
+ "w": 1280,
+ "h": 720,
+ "renderMs": 31062,
+ "errors": []
+}

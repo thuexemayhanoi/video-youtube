@@ -1,0 +1,25 @@
+{
+ "id": "HC013",
+ "name": "Leo cầu thang xoắn",
+ "buildMs": 103,
+ "tris": 18738,
+ "meshes": 142,
+ "size": [
+  16,
+  9,
+  16
+ ],
+ "times": [
+  0,
+  0.6,
+  1.2,
+  1.7999999999999998
+ ],
+ "out": "kinhdi/clips/HC013.mp4",
+ "dur": 2.4,
+ "fps": 24,
+ "w": 1280,
+ "h": 720,
+ "renderMs": 34878,
+ "errors": []
+}

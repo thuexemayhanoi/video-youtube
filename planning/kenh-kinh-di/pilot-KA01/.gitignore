@@ -1,0 +1,10 @@
+clips/
+test/
+_*.mp4
+pilot_KA01_v1.mp4
+render_full.log
+voice.log
+pilot_KA01_v2.mp4
+pilot_KA01_v3.mp4
+pilot_KA01_v2_review.mp4
+voice_out/segments/

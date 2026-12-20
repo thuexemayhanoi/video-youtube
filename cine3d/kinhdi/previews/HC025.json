@@ -1,7 +1,7 @@
 {
  "id": "HC025",
  "name": "Nhìn qua cửa sổ",
- "buildMs": 86,
+ "buildMs": 153,
  "tris": 16498,
  "meshes": 118,
  "size": [
@@ -16,6 +16,6 @@
   4.5
  ],
  "ok": true,
- "renderMs": 2462,
+ "renderMs": 3628,
  "errors": []
 }

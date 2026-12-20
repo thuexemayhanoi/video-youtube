@@ -1,0 +1,38 @@
+{
+ "ai_generated": true,
+ "label": "Giọng đọc tạo bằng AI (VieNeu-TTS v3 Turbo) - AI-generated speech",
+ "legal_note": "Luật Trí tuệ nhân tạo 134/2025/QH15: âm thanh do AI tạo phải được đánh dấu định dạng máy đọc và/hoặc gắn nhãn khi cung cấp ra công chúng. File này + metadata WAV/MP3 là phần đánh dấu máy đọc.",
+ "engine": {
+  "model": "pnnbao-ump/VieNeu-TTS-v3-Turbo",
+  "backend": "onnx-int8",
+  "pins": {
+   "vieneu-v3-turbo": "b5daee790bf7f94da74232259b4d8388dd2b80a7",
+   "moss-codec-nano-onnx": "ceff0d0749bfb3fa2d61149794ec6feef0d1e1ae"
+  },
+  "versions": {
+   "vieneu": "3.8.7",
+   "onnxruntime": "1.32.0",
+   "sea-g2p": "0.11.0"
+  },
+  "license": "Apache-2.0 (code + weights + MOSS codec)"
+ },
+ "voice": "Thiện Minh",
+ "cloned": false,
+ "settings": {
+  "temperature": 0.8,
+  "speed": 1.0,
+  "seed": 20261207,
+  "lufs": -16.0,
+  "true_peak": -1.5,
+  "fps": 30,
+  "stereo": false,
+  "bit_depth": 16
+ },
+ "created": "2026-12-20T20:13:46+0000",
+ "files_sha256": {
+  "narration.wav": "cbcc5392dd6b45aa47f24cdba3359724cd3126cbd6a1f23e094f1499e706566a",
+  "narration.mp3": "8dad006b061af3652c11f3e2c15634745fb4da3cb2e599f3c110a2d231d1d97f",
+  "timeline.json": "d417705ea8fb455035609ef176d7c77976bd3b3c3f79815ac161ff33559793d3",
+  "captions.srt": "ddbc38fec5c178f51c343cff432149a549187f4f893a25e8877355fcb42524cc"
+ }
+}

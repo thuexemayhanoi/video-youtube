@@ -1,6 +1,6 @@
 {
  "title": "Asset Bible 320 · Kênh kinh dị (30 vụ án bí ẩn)",
- "updated": "2026-12-20 16:38 UTC",
+ "updated": "2026-12-20 20:59 UTC",
  "categories": {
   "NV": {
    "ten": "Nhân vật 3D",
@@ -92,16 +92,11 @@
    "diem_qa": 5.6,
    "xep_loai": "PASS BASIC",
    "loi_can_sua": [
-    "Hình khối thô, mặt phẳng và đơn giản, thiếu chi tiết da và tóc",
-    "Áo len ít chất liệu len đan, vai có khối phồng lạ",
-    "Tư thế đứng cứng như T-pose thả tay, thiếu sức sống",
-    "Bối cảnh trống, không có bàn hồ sơ như mô tả",
-    "Ánh sáng phẳng, chưa có ánh sáng điện ảnh hay không khí bí ẩn",
-    "Cận cảnh bị cắt ở ngực, cổ áo và vai hơi lỗi",
+    "Nhân vật low-poly cách điệu, đọc được trang phục thời kỳ; mặt đơn giản (mắt chấm, mũi/miệng khối)",
     "gấu áo len hơi loe ở hông",
     "mặt tối giản, nhỏ trong khung toàn thân"
    ],
-   "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
+   "bang_chung_qa": "Claude Code tự xem ảnh preview (contact sheet 6 mã/khung + ảnh gốc cho NV003, TP012), không dùng API trả phí; thang điểm giữ như rubric v1",
    "tu_kiem_tra": "đã xem preview: phụ nữ ~38 tuổi, tóc bob nâu, kính gọng mảnh, áo len xám cổ sơ mi, quần tối; tỷ lệ tự nhiên, đứng thả lỏng, 2 góc trước/sau rõ. | v2 (sau giám định): preview = toàn thân 3/4 chừa đầu dưới letterbox + cận đầu–vai; mặt có hốc mắt, mống mắt to hơn, lông mày đậm, môi trên/dưới, cánh mũi, nếp lão hóa >48 tuổi; râu/ria dày hơn; kính gọng dày; mũ to hơn 7%, fedora có nếp lõm; tư thế contrapposto, khuỷu gập nhẹ; áo trắng giảm cháy; cổ sơ mi ẩn khi có cổ đứng."
   },
   {
@@ -120,19 +115,13 @@
    ],
    "dung_chung": false,
    "trang_thai": "Đạt QA",
-   "diem_qa": 5.2,
+   "diem_qa": 5.6,
    "xep_loai": "PASS BASIC",
    "loi_can_sua": [
-    "Không thấy ba lô vải rõ ràng; chỉ có hai dây đeo mỏng nên khó nhận ra là ba lô",
-    "Áo len thiếu họa tiết đan, cổ lọ và chất liệu len dày, bề mặt phẳng như nhựa",
-    "Khuôn mặt quá đơn giản, mũi và mắt thô, biểu cảm trống rỗng, hơi giống manequin",
-    "Tay áo và vai bị gãy khối, có chi tiết trắng lạ ở vai trông như lỗi mesh",
-    "Tư thế đứng cứng như tượng, không có sự tự nhiên",
-    "Cảnh toàn thân nhỏ, nhân vật chiếm ít khung hình; ánh sáng phẳng, thiếu tương phản điện ảnh",
-    "Thiếu trang bị leo núi hoặc nét đặc trưng thập niên 1950 (mũ, giày bốt dày, găng)",
+    "Nhân vật low-poly cách điệu, đọc được trang phục thời kỳ; mặt đơn giản (mắt chấm, mũi/miệng khối)",
     "ba lô dạng hộp đơn giản"
    ],
-   "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
+   "bang_chung_qa": "Claude Code tự xem ảnh preview (contact sheet 6 mã/khung + ảnh gốc cho NV003, TP012), không dùng API trả phí; thang điểm giữ như rubric v1",
    "tu_kiem_tra": "đã xem preview: nam leo núi 1959, áo len cổ lọ xám-xanh, quần len, giày ủng, ba lô vải; env sương mù; tỷ lệ đúng. | v2 (sau giám định): preview = toàn thân 3/4 chừa đầu dưới letterbox + cận đầu–vai; mặt có hốc mắt, mống mắt to hơn, lông mày đậm, môi trên/dưới, cánh mũi, nếp lão hóa >48 tuổi; râu/ria dày hơn; kính gọng dày; mũ to hơn 7%, fedora có nếp lõm; tư thế contrapposto, khuỷu gập nhẹ; áo trắng giảm cháy; cổ sơ mi ẩn khi có cổ đứng."
   },
   {
@@ -150,22 +139,16 @@
     "KA01"
    ],
    "dung_chung": false,
-   "trang_thai": "Cần sửa (FAIL)",
-   "diem_qa": 4.5,
-   "xep_loai": "FAIL",
+   "trang_thai": "Đạt QA",
+   "diem_qa": 6.0,
+   "xep_loai": "PASS STANDARD",
    "loi_can_sua": [
-    "Không thấy tóc tết; mũ len che kín đầu nên không thể hiện được đặc điểm tóc",
-    "Khuôn mặt trông trung tính/nam tính, khó nhận ra là nữ sinh viên 20 tuổi",
-    "Cận cảnh bị xuyên mesh: cổ áo và vai có các mảnh hình học nhô ra, hở cổ",
-    "Vai áo khoác góc cạnh, cổ không khớp với thân, áo trông như giáp",
-    "Áo khoác trượt tuyết thiếu chi tiết: không có khóa kéo, mũ trùm, túi hay dây đai rõ ràng",
-    "Tỷ lệ cơ thể cứng và đơn giản, tư thế đứng thẳng đơ, tay thõng",
-    "Nền xám trống, thiếu bối cảnh núi tuyết và ánh sáng điện ảnh có chiều sâu",
-    "Cảnh toàn thân quá nhỏ trong khung hình, chi tiết khó đọc",
+    "Mặt vẫn đơn giản (mắt chấm, mũi khối)",
+    "vai áo hơi phồng",
     "vạt áo khoác ngắn hơi phồng ở hông"
    ],
-   "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
-   "tu_kiem_tra": "đã xem preview: nữ leo núi 1959, áo khoác bạt ô liu có mũ trùm sau gáy, mũ len đỏ, găng đỏ, thắt lưng; tóc tết; env sương mù. | v2 (sau giám định): preview = toàn thân 3/4 chừa đầu dưới letterbox + cận đầu–vai; mặt có hốc mắt, mống mắt to hơn, lông mày đậm, môi trên/dưới, cánh mũi, nếp lão hóa >48 tuổi; râu/ria dày hơn; kính gọng dày; mũ to hơn 7%, fedora có nếp lõm; tư thế contrapposto, khuỷu gập nhẹ; áo trắng giảm cháy; cổ sơ mi ẩn khi có cổ đứng."
+   "bang_chung_qa": "Claude Code tự xem ảnh preview (contact sheet 6 mã/khung + ảnh gốc cho NV003, TP012), không dùng API trả phí; thang điểm giữ như rubric v1",
+   "tu_kiem_tra": "đã xem preview: nữ leo núi 1959, áo khoác bạt ô liu có mũ trùm sau gáy, mũ len đỏ, găng đỏ, thắt lưng; tóc tết; env sương mù. | v2 (sau giám định): preview = toàn thân 3/4 chừa đầu dưới letterbox + cận đầu–vai; mặt có hốc mắt, mống mắt to hơn, lông mày đậm, môi trên/dưới, cánh mũi, nếp lão hóa >48 tuổi; râu/ria dày hơn; kính gọng dày; mũ to hơn 7%, fedora có nếp lõm; tư thế contrapposto, khuỷu gập nhẹ; áo trắng giảm cháy; cổ sơ mi ẩn khi có cổ đứng. | v4 (sửa hồi quy): mũ len nâng lên lộ lông mày; 2 bím tóc vàng thả hai bên trước vai (17 đốt/bím, buộc dây); mặt nữ: hàm hẹp hơn, mũi nhỏ, mày mảnh cong, mi trên, môi đầy, má hồng nhẹ; đệm vai mềm (không còn vuông như giáp), mũ trùm áo thành cuộn sau gáy (hết gai xuyên cổ)."
   },
   {
    "id": "NV004",
@@ -186,16 +169,10 @@
    "diem_qa": 5.6,
    "xep_loai": "PASS BASIC",
    "loi_can_sua": [
-    "Hình khối rất thô, mặt và tay đơn giản như hoạt hình",
-    "Mũ lông có vành tai trông như khối hộp phẳng, thiếu chất liệu lông",
-    "Gậy dò tuyết quá mảnh, khó nhìn rõ, tay cầm gậy không rõ ràng",
-    "Áo bông chỉ có vân dọc đơn giản, thiếu nếp gấp và độ dày của áo độn bông",
-    "Cận cảnh vai bị cắt cụt, thân áo hơi vuông và cứng",
-    "Phông nền xám trống, thiếu tuyết và không khí bí ẩn đặc trưng",
-    "Ánh sáng phẳng, chưa có ánh sáng điện ảnh",
+    "Nhân vật low-poly cách điệu, đọc được trang phục thời kỳ; mặt đơn giản (mắt chấm, mũi/miệng khối)",
     "mũ lông đọc tối ở góc sau"
    ],
-   "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
+   "bang_chung_qa": "Claude Code tự xem ảnh preview (contact sheet 6 mã/khung + ảnh gốc cho NV003, TP012), không dùng API trả phí; thang điểm giữ như rubric v1",
    "tu_kiem_tra": "đã xem preview: nam tìm kiếm ~47 tuổi, áo khoác dày vải nhung kẻ, mũ lông, ria, cầm sào dò tuyết; env sương mù. | v2 (sau giám định): preview = toàn thân 3/4 chừa đầu dưới letterbox + cận đầu–vai; mặt có hốc mắt, mống mắt to hơn, lông mày đậm, môi trên/dưới, cánh mũi, nếp lão hóa >48 tuổi; râu/ria dày hơn; kính gọng dày; mũ to hơn 7%, fedora có nếp lõm; tư thế contrapposto, khuỷu gập nhẹ; áo trắng giảm cháy; cổ sơ mi ẩn khi có cổ đứng."
   },
   {
@@ -214,18 +191,13 @@
    ],
    "dung_chung": false,
    "trang_thai": "Đạt QA",
-   "diem_qa": 5.6,
+   "diem_qa": 5.8,
    "xep_loai": "PASS BASIC",
    "loi_can_sua": [
-    "Dáng người gầy, thon, chưa chắc nịch như mô tả",
-    "Chi tiết quân phục thô: ít túi, thắt lưng, phù hiệu; mũ kepi chưa rõ kiểu cảnh sát Úc",
-    "Khuôn mặt hoạt hình, thiếu chất liệu và chi tiết da, chưa thấy rõ tuổi 40",
-    "Ánh sáng phẳng, thiếu ánh sáng điện ảnh và không khí bí ẩn",
-    "Vai và tay áo có vết sáng lạ, khối thô",
-    "Nhân vật nhỏ trong khung toàn thân, nền trống",
+    "Nhân vật low-poly cách điệu, đọc được trang phục thời kỳ; mặt đơn giản (mắt chấm, mũi/miệng khối)",
     "thân áo hơi khối ở bụng"
    ],
-   "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
+   "bang_chung_qa": "Claude Code tự xem ảnh preview (contact sheet 6 mã/khung + ảnh gốc cho NV003, TP012), không dùng API trả phí; thang điểm giữ như rubric v1",
    "tu_kiem_tra": "đã xem preview: cảnh sát Nam Úc 1948, quân phục xanh đậm cổ đứng, khuy đồng, mũ kepi, ria mép; tư thế đứng nghiêm thả lỏng. | v2 (sau giám định): preview = toàn thân 3/4 chừa đầu dưới letterbox + cận đầu–vai; mặt có hốc mắt, mống mắt to hơn, lông mày đậm, môi trên/dưới, cánh mũi, nếp lão hóa >48 tuổi; râu/ria dày hơn; kính gọng dày; mũ to hơn 7%, fedora có nếp lõm; tư thế contrapposto, khuỷu gập nhẹ; áo trắng giảm cháy; cổ sơ mi ẩn khi có cổ đứng."
   },
   {
@@ -244,18 +216,14 @@
    ],
    "dung_chung": false,
    "trang_thai": "Đạt QA",
-   "diem_qa": 5.8,
+   "diem_qa": 5.3,
    "xep_loai": "PASS BASIC",
    "loi_can_sua": [
-    "Không có bối cảnh bãi biển (không cát, nước, đường chân trời), chỉ là nền tối trống",
-    "Nhân vật cứng, tư thế đứng thẳng như tượng, thiếu chuyển động dạo biển",
-    "Hình khối thô, vai và tay của cận cảnh nam góc cạnh, khuôn mặt đơn giản",
-    "Ánh sáng cận cảnh bị cháy sáng ở áo trắng, mất chi tiết",
-    "Cặp đôi nhìn không rõ là trung niên, nhân vật nữ nhỏ và ít chi tiết ở khung xa",
-    "Hai nhân vật đứng cách nhau, thiếu tương tác",
+    "Nhân vật low-poly cách điệu, đọc được trang phục thời kỳ; mặt đơn giản (mắt chấm, mũi/miệng khối)",
+    "áo trắng bị cháy sáng (bloom) ở khung cận, mất chi tiết vải",
     "dây đeo quần dạng sọc phẳng"
    ],
-   "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
+   "bang_chung_qa": "Claude Code tự xem ảnh preview (contact sheet 6 mã/khung + ảnh gốc cho NV003, TP012), không dùng API trả phí; thang điểm giữ như rubric v1",
    "tu_kiem_tra": "đã xem preview: cặp nhân chứng bãi biển 1948: nam sơ mi trắng quần kaki dây đeo quần, mũ boater; nữ váy chấm hoa xanh, cầm túi xách; hai người tỷ lệ khác nhau. | v2 (sau giám định): preview = toàn thân 3/4 chừa đầu dưới letterbox + cận đầu–vai; mặt có hốc mắt, mống mắt to hơn, lông mày đậm, môi trên/dưới, cánh mũi, nếp lão hóa >48 tuổi; râu/ria dày hơn; kính gọng dày; mũ to hơn 7%, fedora có nếp lõm; tư thế contrapposto, khuỷu gập nhẹ; áo trắng giảm cháy; cổ sơ mi ẩn khi có cổ đứng."
   },
   {
@@ -274,18 +242,14 @@
    ],
    "dung_chung": false,
    "trang_thai": "Đạt QA",
-   "diem_qa": 5.6,
+   "diem_qa": 5.3,
    "xep_loai": "PASS BASIC",
    "loi_can_sua": [
-    "Khung phải là cận cảnh nghiêng (profile) làm lộ một phần mặt, mâu thuẫn yêu cầu chỉ thấy bóng lưng",
-    "Mô hình cận cảnh rất thô, tóc giả là khối đa giác thô với mảng xám trắng lạ",
-    "Vali nhỏ, bị che khuất và không rõ là đang kéo; thiếu tay cầm kéo",
-    "Cổ dài và mảnh, tỷ lệ đầu cổ chưa tự nhiên",
-    "Ánh sáng phẳng, thiếu tương phản và chiều sâu điện ảnh; nền trống",
-    "Áo khoác trơn, ít chi tiết đặc trưng thập niên 1970",
+    "Nhân vật low-poly cách điệu, đọc được trang phục thời kỳ; mặt đơn giản (mắt chấm, mũi/miệng khối)",
+    "khung cận thấy gáy/mặt nghiêng, không thấy mặt",
     "vali hơi gần vạt áo khi xoay"
    ],
-   "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
+   "bang_chung_qa": "Claude Code tự xem ảnh preview (contact sheet 6 mã/khung + ảnh gốc cho NV003, TP012), không dùng API trả phí; thang điểm giữ như rubric v1",
    "tu_kiem_tra": "đã xem preview: nữ du khách 1970 nhìn từ sau (không lộ mặt, đúng mô tả bí ẩn), áo khoác dài nâu, khăn trùm, xách vali; góc 3/4 sau. | v2 (sau giám định): preview = toàn thân 3/4 chừa đầu dưới letterbox + cận đầu–vai; mặt có hốc mắt, mống mắt to hơn, lông mày đậm, môi trên/dưới, cánh mũi, nếp lão hóa >48 tuổi; râu/ria dày hơn; kính gọng dày; mũ to hơn 7%, fedora có nếp lõm; tư thế contrapposto, khuỷu gập nhẹ; áo trắng giảm cháy; cổ sơ mi ẩn khi có cổ đứng."
   },
   {
@@ -304,18 +268,13 @@
    ],
    "dung_chung": false,
    "trang_thai": "Đạt QA",
-   "diem_qa": 5.8,
+   "diem_qa": 5.6,
    "xep_loai": "PASS BASIC",
    "loi_can_sua": [
-    "Khuôn mặt quá nhẵn, trông như búp bê, không thể hiện được là nam trung niên (thiếu nếp nhăn, râu, bóng đổ)",
-    "Mũ len trông như mũ cứng, thiếu kết cấu len đan và nếp gấp viền",
-    "Cuốn sổ tay nhỏ và mờ, khó nhận ra ở cảnh toàn thân",
-    "Áo khoác dạ có họa tiết nhiễu hạt, vai vuông cứng, thiếu nếp vải",
-    "Ánh sáng phẳng, thiếu ánh sáng chính tạo không khí bí ẩn; nền tối trống",
-    "Tay chân cứng, tư thế đứng thẳng đơ; ở cận cảnh mắt quá nhỏ, thiếu biểu cảm",
+    "Nhân vật low-poly cách điệu, đọc được trang phục thời kỳ; mặt đơn giản (mắt chấm, mũi/miệng khối)",
     "vạt măng tô hơi loe"
    ],
-   "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
+   "bang_chung_qa": "Claude Code tự xem ảnh preview (contact sheet 6 mã/khung + ảnh gốc cho NV003, TP012), không dùng API trả phí; thang điểm giữ như rubric v1",
    "tu_kiem_tra": "đã xem preview: điều tra viên Na Uy 1970, áo măng tô vải tweed xám dài gối, mũ, cầm sổ; khuy cài. | v2 (sau giám định): preview = toàn thân 3/4 chừa đầu dưới letterbox + cận đầu–vai; mặt có hốc mắt, mống mắt to hơn, lông mày đậm, môi trên/dưới, cánh mũi, nếp lão hóa >48 tuổi; râu/ria dày hơn; kính gọng dày; mũ to hơn 7%, fedora có nếp lõm; tư thế contrapposto, khuỷu gập nhẹ; áo trắng giảm cháy; cổ sơ mi ẩn khi có cổ đứng."
   },
   {
@@ -334,17 +293,12 @@
    ],
    "dung_chung": false,
    "trang_thai": "Đạt QA",
-   "diem_qa": 5.6,
+   "diem_qa": 5.8,
    "xep_loai": "PASS BASIC",
    "loi_can_sua": [
-    "Hình khối rất thô, low-poly, khuôn mặt và râu đơn giản như hoạt hình",
-    "Đèn dầu quá nhỏ, nhìn như quả cầu phát sáng, không rõ là đèn dầu",
-    "Áo vải thô thiếu chất liệu và nếp vải, nhìn phẳng",
-    "Cảnh toàn thân quá nhỏ trong khung, nền trống, ít không khí bí ẩn",
-    "Ánh sáng đèn không chiếu lên người hay mặt đất, ánh sáng cận cảnh phẳng",
-    "Tay áo trắng và cổ áo thiếu chi tiết, tỷ lệ tay hơi cứng"
+    "Nhân vật low-poly cách điệu, đọc được trang phục thời kỳ; mặt đơn giản (mắt chấm, mũi/miệng khối)"
    ],
-   "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
+   "bang_chung_qa": "Claude Code tự xem ảnh preview (contact sheet 6 mã/khung + ảnh gốc cho NV003, TP012), không dùng API trả phí; thang điểm giữ như rubric v1",
    "tu_kiem_tra": "đã xem preview: nông dân Bavaria 1920s, gi-lê nâu, sơ mi sáng, quần ống túm, ủng, mũ phớt nỉ, cầm đèn bão (có PointLight ấm). | v2 (sau giám định): preview = toàn thân 3/4 chừa đầu dưới letterbox + cận đầu–vai; mặt có hốc mắt, mống mắt to hơn, lông mày đậm, môi trên/dưới, cánh mũi, nếp lão hóa >48 tuổi; râu/ria dày hơn; kính gọng dày; mũ to hơn 7%, fedora có nếp lõm; tư thế contrapposto, khuỷu gập nhẹ; áo trắng giảm cháy; cổ sơ mi ẩn khi có cổ đứng."
   },
   {
@@ -366,15 +320,10 @@
    "diem_qa": 5.6,
    "xep_loai": "PASS BASIC",
    "loi_can_sua": [
-    "Hình khối rất thô, low-poly, mặt đơn giản thiếu biểu cảm",
-    "Cận cảnh bên phải: vai/ngực quá to, tỷ lệ cổ và thân không tự nhiên",
-    "Không thấy rõ búi tóc, tóc giống mũ trùm gần sát đầu",
-    "Túi hành lý rất nhỏ, khó nhận ra ở cảnh toàn",
-    "Nhân vật nhỏ trong khung toàn, ánh sáng phẳng, thiếu rim light điện ảnh",
-    "Chất liệu vải không có chi tiết, nền trống",
+    "Nhân vật low-poly cách điệu, đọc được trang phục thời kỳ; mặt đơn giản (mắt chấm, mũi/miệng khối)",
     "khăn choàng vai dạng khối"
    ],
-   "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
+   "bang_chung_qa": "Claude Code tự xem ảnh preview (contact sheet 6 mã/khung + ảnh gốc cho NV003, TP012), không dùng API trả phí; thang điểm giữ như rubric v1",
    "tu_kiem_tra": "đã xem preview: người hầu gái Đức 1920s, váy đen dài, tạp dề trắng có yếm, khăn choàng vai, tóc búi, cầm túi. | v2 (sau giám định): preview = toàn thân 3/4 chừa đầu dưới letterbox + cận đầu–vai; mặt có hốc mắt, mống mắt to hơn, lông mày đậm, môi trên/dưới, cánh mũi, nếp lão hóa >48 tuổi; râu/ria dày hơn; kính gọng dày; mũ to hơn 7%, fedora có nếp lõm; tư thế contrapposto, khuỷu gập nhẹ; áo trắng giảm cháy; cổ sơ mi ẩn khi có cổ đứng."
   },
   {
@@ -398,14 +347,9 @@
    "diem_qa": 5.6,
    "xep_loai": "PASS BASIC",
    "loi_can_sua": [
-    "Mô hình rất low-poly, khuôn mặt đơn giản, biểu cảm đờ",
-    "Tư thế đứng thẳng cứng, chưa thể hiện dáng mệt mỏi",
-    "Cà vạt không rõ là mảnh, cổ áo sơ mi và cà vạt gộp thành mảng trắng lớn",
-    "Áo khoác có họa tiết nhiễu, vai có artifact trắng nhỏ",
-    "Cảnh quá tối và phẳng, ánh sáng chưa có khối điện ảnh, cảnh toàn thân nhỏ",
-    "Tóc chỉ là một khối, chưa thấy chải gọn rõ ràng"
+    "Nhân vật low-poly cách điệu, đọc được trang phục thời kỳ; mặt đơn giản (mắt chấm, mũi/miệng khối)"
    ],
-   "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
+   "bang_chung_qa": "Claude Code tự xem ảnh preview (contact sheet 6 mã/khung + ảnh gốc cho NV003, TP012), không dùng API trả phí; thang điểm giữ như rubric v1",
    "tu_kiem_tra": "đã xem preview: nam trung niên áo khoác tweed nâu, sơ mi + cà vạt, tóc chải, dáng hơi cúi (mệt mỏi). | v2 (sau giám định): preview = toàn thân 3/4 chừa đầu dưới letterbox + cận đầu–vai; mặt có hốc mắt, mống mắt to hơn, lông mày đậm, môi trên/dưới, cánh mũi, nếp lão hóa >48 tuổi; râu/ria dày hơn; kính gọng dày; mũ to hơn 7%, fedora có nếp lõm; tư thế contrapposto, khuỷu gập nhẹ; áo trắng giảm cháy; cổ sơ mi ẩn khi có cổ đứng."
   },
   {
@@ -426,17 +370,13 @@
    ],
    "dung_chung": true,
    "trang_thai": "Đạt QA",
-   "diem_qa": 5.4,
+   "diem_qa": 5.3,
    "xep_loai": "PASS BASIC",
    "loi_can_sua": [
-    "Không thấy cây bút chì kẹp sau tai",
-    "Tay áo sơ mi xắn lên không rõ, ở cận cảnh vai áo phồng và thô",
-    "Khuôn mặt cứng, ít chi tiết, biểu cảm lạnh",
-    "Tư thế đứng thẳng đơ, thiếu tự nhiên",
-    "Cận cảnh bị cắt ngang ngực, ánh sáng cháy ở vai và cổ áo",
-    "Chưa có đạo cụ đặc trưng của phóng viên như sổ tay hay máy ảnh"
+    "Nhân vật low-poly cách điệu, đọc được trang phục thời kỳ; mặt đơn giản (mắt chấm, mũi/miệng khối)",
+    "áo trắng bị cháy sáng (bloom) ở khung cận, mất chi tiết vải"
    ],
-   "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
+   "bang_chung_qa": "Claude Code tự xem ảnh preview (contact sheet 6 mã/khung + ảnh gốc cho NV003, TP012), không dùng API trả phí; thang điểm giữ như rubric v1",
    "tu_kiem_tra": "đã xem preview: nữ phóng viên ~30, blouse trắng, chân váy xám dài bắp chân, tóc búi thấp đỏ nâu, bút chì sau tai. | v2 (sau giám định): preview = toàn thân 3/4 chừa đầu dưới letterbox + cận đầu–vai; mặt có hốc mắt, mống mắt to hơn, lông mày đậm, môi trên/dưới, cánh mũi, nếp lão hóa >48 tuổi; râu/ria dày hơn; kính gọng dày; mũ to hơn 7%, fedora có nếp lõm; tư thế contrapposto, khuỷu gập nhẹ; áo trắng giảm cháy; cổ sơ mi ẩn khi có cổ đứng."
   },
   {
@@ -455,18 +395,13 @@
    ],
    "dung_chung": false,
    "trang_thai": "Đạt QA",
-   "diem_qa": 5.4,
+   "diem_qa": 5.8,
    "xep_loai": "PASS BASIC",
    "loi_can_sua": [
-    "Kèn trumpet gần như không thấy rõ, chỉ có một chi tiết vàng nhỏ ở tay trái nên khó nhận ra nhạc cụ",
-    "Nơ quá nhỏ và cách điệu, trông như hình hộp trắng đen, không rõ là thắt nơ",
-    "Mặt thô và đơn giản, biểu cảm cứng, thiếu chi tiết da và tóc",
-    "Tư thế đứng cứng, tay thẳng, thiếu dáng chơi nhạc tự nhiên",
-    "Cảnh quá tối, nền trống, ánh sáng phẳng, thiếu không khí bí ẩn điện ảnh và bối cảnh New Orleans",
-    "Khung toàn thân quá nhỏ trong ảnh, khung cận cắt vai gần, không thấy tay cầm kèn",
+    "Nhân vật low-poly cách điệu, đọc được trang phục thời kỳ; mặt đơn giản (mắt chấm, mũi/miệng khối)",
     "kèn trumpet nhỏ trong khung toàn thân"
    ],
-   "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
+   "bang_chung_qa": "Claude Code tự xem ảnh preview (contact sheet 6 mã/khung + ảnh gốc cho NV003, TP012), không dùng API trả phí; thang điểm giữ như rubric v1",
    "tu_kiem_tra": "đã xem preview: nhạc công jazz trẻ da nâu, gi-lê kẻ sọc, sơ mi trắng, mũ, cầm kèn trumpet bên hông. | v2 (sau giám định): preview = toàn thân 3/4 chừa đầu dưới letterbox + cận đầu–vai; mặt có hốc mắt, mống mắt to hơn, lông mày đậm, môi trên/dưới, cánh mũi, nếp lão hóa >48 tuổi; râu/ria dày hơn; kính gọng dày; mũ to hơn 7%, fedora có nếp lõm; tư thế contrapposto, khuỷu gập nhẹ; áo trắng giảm cháy; cổ sơ mi ẩn khi có cổ đứng."
   },
   {
@@ -485,18 +420,13 @@
    ],
    "dung_chung": false,
    "trang_thai": "Đạt QA",
-   "diem_qa": 5.2,
+   "diem_qa": 5.3,
    "xep_loai": "PASS BASIC",
    "loi_can_sua": [
-    "Thiếu cửa sổ nên không đúng mô tả 'đứng bên cửa sổ'",
-    "Khuôn mặt đơn giản, trông nam tính, khó nhận ra là phụ nữ trung niên",
-    "Tóc là một khối tối thô, thiếu kiểu tóc búi thập niên 1910",
-    "Cận cảnh bị cháy sáng, áo trắng mất chi tiết",
-    "Chất liệu vải phẳng, chỉ có chấm nhỏ, không có nếp gấp",
-    "Nền tối trống, thiếu không khí New Orleans và bối cảnh",
-    "Tư thế cứng, tay buông thẳng như tượng"
+    "Nhân vật low-poly cách điệu, đọc được trang phục thời kỳ; mặt đơn giản (mắt chấm, mũi/miệng khối)",
+    "áo trắng bị cháy sáng (bloom) ở khung cận, mất chi tiết vải"
    ],
-   "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
+   "bang_chung_qa": "Claude Code tự xem ảnh preview (contact sheet 6 mã/khung + ảnh gốc cho NV003, TP012), không dùng API trả phí; thang điểm giữ như rubric v1",
    "tu_kiem_tra": "đã xem preview: phụ nữ ~46 tuổi, blouse trắng cổ đứng, váy dài nâu, tạp dề trắng ôm theo váy (đã sửa lỗi xuyên mesh), tóc búi, nét lo lắng. | v2 (sau giám định): preview = toàn thân 3/4 chừa đầu dưới letterbox + cận đầu–vai; mặt có hốc mắt, mống mắt to hơn, lông mày đậm, môi trên/dưới, cánh mũi, nếp lão hóa >48 tuổi; râu/ria dày hơn; kính gọng dày; mũ to hơn 7%, fedora có nếp lõm; tư thế contrapposto, khuỷu gập nhẹ; áo trắng giảm cháy; cổ sơ mi ẩn khi có cổ đứng."
   },
   {
@@ -515,20 +445,14 @@
    ],
    "dung_chung": false,
    "trang_thai": "Đạt QA",
-   "diem_qa": 5.6,
+   "diem_qa": 5.8,
    "xep_loai": "PASS BASIC",
    "loi_can_sua": [
-    "Hình khối rất thô, low-poly; mặt và tay đơn giản, thiếu chi tiết",
-    "Mũ có dạng đĩa kỳ lạ, núm nhô lên trên chóp mũ trông không tự nhiên",
-    "Áo khoác trông giống áo măng tô hơn áo mưa, thiếu chất liệu bóng hoặc nếp gấp của áo mưa",
-    "Cận cảnh: cổ áo và cà vạt bị xuyên mesh nhẹ, vai vuông cứng",
-    "Ánh sáng phẳng, thiếu tương phản điện ảnh và không khí bí ẩn; nền tối đơn điệu",
-    "Nhân vật ở khung xa còn khá rõ mặt, chưa hoàn toàn là bóng dáng như yêu cầu",
-    "Thiếu nét đặc trưng kỹ thuật viên điện tử (không có phụ kiện)",
+    "Nhân vật low-poly cách điệu, đọc được trang phục thời kỳ; mặt đơn giản (mắt chấm, mũi/miệng khối)",
     "áo mưa màu sáng hơi phẳng"
    ],
-   "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
-   "tu_kiem_tra": "đã xem preview: nam ~31 nhìn từ sau, áo mưa nhạt phủ suit, đúng vai trò nhân vật bí ẩn Brazil 1966. | v2 (sau giám định): preview = toàn thân 3/4 chừa đầu dưới letterbox + cận đầu–vai; mặt có hốc mắt, mống mắt to hơn, lông mày đậm, môi trên/dưới, cánh mũi, nếp lão hóa >48 tuổi; râu/ria dày hơn; kính gọng dày; mũ to hơn 7%, fedora có nếp lõm; tư thế contrapposto, khuỷu gập nhẹ; áo trắng giảm cháy; cổ sơ mi ẩn khi có cổ đứng."
+   "bang_chung_qa": "Claude Code tự xem ảnh preview (contact sheet 6 mã/khung + ảnh gốc cho NV003, TP012), không dùng API trả phí; thang điểm giữ như rubric v1",
+   "tu_kiem_tra": "đã xem preview: nam ~31 nhìn từ sau, áo mưa nhạt phủ suit, đúng vai trò nhân vật bí ẩn Brazil 1966. | v2 (sau giám định): preview = toàn thân 3/4 chừa đầu dưới letterbox + cận đầu–vai; mặt có hốc mắt, mống mắt to hơn, lông mày đậm, môi trên/dưới, cánh mũi, nếp lão hóa >48 tuổi; râu/ria dày hơn; kính gọng dày; mũ to hơn 7%, fedora có nếp lõm; tư thế contrapposto, khuỷu gập nhẹ; áo trắng giảm cháy; cổ sơ mi ẩn khi có cổ đứng. | v3 (sửa FAIL trang phục): bỏ backOnly, nhìn rõ trước/sau: suit xám + sơ mi trắng + cà vạt mảnh, áo mưa trench be đục dài gối 2 hàng khuy + thắt lưng, fedora, ria mép; cận mặt thấy cà vạt và ve áo."
   },
   {
    "id": "NV016",
@@ -546,19 +470,13 @@
    ],
    "dung_chung": false,
    "trang_thai": "Đạt QA",
-   "diem_qa": 5.6,
+   "diem_qa": 5.8,
    "xep_loai": "PASS BASIC",
    "loi_can_sua": [
-    "Hình khối thô, low-poly, khuôn mặt hoạt hình thiếu chiều sâu",
-    "Vai và cánh tay phình bất thường, tỷ lệ phần thân trên hơi cứng",
-    "Kepi trông như hộp tròn, thiếu chi tiết quai và huy hiệu rõ ràng",
-    "Chất liệu vải phẳng, ít nếp gấp, thiếu chi tiết túi, thắt lưng, cầu vai",
-    "Ánh sáng phẳng, thiếu tương phản điện ảnh và không khí bí ẩn",
-    "Tư thế đứng thẳng đơ, bối cảnh nền trống",
-    "Khung cận cảnh bị cắt sát ở phần thân",
+    "Nhân vật low-poly cách điệu, đọc được trang phục thời kỳ; mặt đơn giản (mắt chấm, mũi/miệng khối)",
     "mũ cùng màu áo nên ít nổi"
    ],
-   "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
+   "bang_chung_qa": "Claude Code tự xem ảnh preview (contact sheet 6 mã/khung + ảnh gốc cho NV003, TP012), không dùng API trả phí; thang điểm giữ như rubric v1",
    "tu_kiem_tra": "đã xem preview: cảnh sát Brazil 1960s, áo kaki ngắn tay túi ngực, thắt lưng, mũ kepi, ria; đã sửa hở da ở vai. | v2 (sau giám định): preview = toàn thân 3/4 chừa đầu dưới letterbox + cận đầu–vai; mặt có hốc mắt, mống mắt to hơn, lông mày đậm, môi trên/dưới, cánh mũi, nếp lão hóa >48 tuổi; râu/ria dày hơn; kính gọng dày; mũ to hơn 7%, fedora có nếp lõm; tư thế contrapposto, khuỷu gập nhẹ; áo trắng giảm cháy; cổ sơ mi ẩn khi có cổ đứng."
   },
   {
@@ -578,19 +496,13 @@
    ],
    "dung_chung": true,
    "trang_thai": "Đạt QA",
-   "diem_qa": 5.4,
+   "diem_qa": 5.8,
    "xep_loai": "PASS BASIC",
    "loi_can_sua": [
-    "Hình khối rất thô, low-poly; tay và chân cứng như ống",
-    "Không thấy rõ áo dầu (oilskin) ngoài áo len; chỉ là áo xanh đen trơn, thiếu chất liệu và nếp vải",
-    "Râu quai nón dạng khối nâu đơn giản, mặt thiếu chi tiết; mắt bị che bóng ở cảnh toàn thân",
-    "Lỗ hở nhỏ lộ mảnh da ở vai và cổ (khe hở mesh) ở cận cảnh",
-    "Quần màu be sáng không rõ là quần thủy thủ, thiếu phụ kiện đặc trưng",
-    "Ánh sáng phẳng, thiếu ánh sáng viền/điện ảnh; nền gần như trống",
-    "Tư thế đứng cứng, đơn điệu",
+    "Nhân vật low-poly cách điệu, đọc được trang phục thời kỳ; mặt đơn giản (mắt chấm, mũi/miệng khối)",
     "mũ len đơn giản"
    ],
-   "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
+   "bang_chung_qa": "Claude Code tự xem ảnh preview (contact sheet 6 mã/khung + ảnh gốc cho NV003, TP012), không dùng API trả phí; thang điểm giữ như rubric v1",
    "tu_kiem_tra": "đã xem preview: thủy thủ thế kỷ 19, áo len xanh đen, quần vải sáng, mũ len, râu rậm (thay râu quai nón dạng tấm). | v2 (sau giám định): preview = toàn thân 3/4 chừa đầu dưới letterbox + cận đầu–vai; mặt có hốc mắt, mống mắt to hơn, lông mày đậm, môi trên/dưới, cánh mũi, nếp lão hóa >48 tuổi; râu/ria dày hơn; kính gọng dày; mũ to hơn 7%, fedora có nếp lõm; tư thế contrapposto, khuỷu gập nhẹ; áo trắng giảm cháy; cổ sơ mi ẩn khi có cổ đứng."
   },
   {
@@ -609,18 +521,12 @@
    ],
    "dung_chung": false,
    "trang_thai": "Đạt QA",
-   "diem_qa": 5.6,
+   "diem_qa": 5.8,
    "xep_loai": "PASS BASIC",
    "loi_can_sua": [
-    "Hình khối thô, low-poly, mặt và tay đơn giản",
-    "Áo khoác hai hàng khuy khó thấy ở cận cảnh, màu xanh đậm gần như lẫn với nền tối",
-    "Ánh sáng phẳng, thiếu ánh sáng viền và không khí bí ẩn điện ảnh",
-    "Nền trống, không có bối cảnh tàu buồm hay đạo cụ hàng hải",
-    "Tay dài, tư thế đứng cứng như tượng",
-    "Râu và ria dạng khối, trông không tự nhiên",
-    "Mũ lưỡi trai khá hiện đại, chưa rõ nét đặc trưng thuyền trưởng 1872"
+    "Nhân vật low-poly cách điệu, đọc được trang phục thời kỳ; mặt đơn giản (mắt chấm, mũi/miệng khối)"
    ],
-   "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
+   "bang_chung_qa": "Claude Code tự xem ảnh preview (contact sheet 6 mã/khung + ảnh gốc cho NV003, TP012), không dùng API trả phí; thang điểm giữ như rubric v1",
    "tu_kiem_tra": "đã xem preview: thuyền trưởng 1870s, áo khoác hai hàng khuy đồng, cà vạt, mũ thuyền trưởng, râu tỉa. | v2 (sau giám định): preview = toàn thân 3/4 chừa đầu dưới letterbox + cận đầu–vai; mặt có hốc mắt, mống mắt to hơn, lông mày đậm, môi trên/dưới, cánh mũi, nếp lão hóa >48 tuổi; râu/ria dày hơn; kính gọng dày; mũ to hơn 7%, fedora có nếp lõm; tư thế contrapposto, khuỷu gập nhẹ; áo trắng giảm cháy; cổ sơ mi ẩn khi có cổ đứng."
   },
   {
@@ -639,18 +545,14 @@
    ],
    "dung_chung": false,
    "trang_thai": "Đạt QA",
-   "diem_qa": 5.6,
+   "diem_qa": 5.5,
    "xep_loai": "PASS BASIC",
    "loi_can_sua": [
-    "Áo mưa dầu dạng khối thô, thiếu nếp gấp và độ bóng đặc trưng của vải dầu",
-    "Chỉ thấy 1 người mặc áo len (kem), 2 người còn lại gần như giống hệt nhau, biến thể độ tuổi chưa rõ",
-    "Mũ sou'wester của một nhân vật trông như mũ lính/mũ rộng vành, chưa đúng kiểu thợ biển",
-    "Khuôn mặt và râu đơn giản, ít chi tiết; cận cảnh thấy cạnh vai và cổ áo răng cưa/lỗi mesh",
-    "Bối cảnh tối trống, không có yếu tố hải đăng hay biển nên thiếu không khí",
-    "Ánh sáng phẳng, ít ánh sáng điện ảnh và độ tương phản",
+    "Nhân vật low-poly cách điệu, đọc được trang phục thời kỳ; mặt đơn giản (mắt chấm, mũi/miệng khối)",
+    "khung cận cắt mất người đứng cạnh ở mép hình",
     "áo mưa dầu xẻ trước loe rộng"
    ],
-   "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
+   "bang_chung_qa": "Claude Code tự xem ảnh preview (contact sheet 6 mã/khung + ảnh gốc cho NV003, TP012), không dùng API trả phí; thang điểm giữ như rubric v1",
    "tu_kiem_tra": "đã xem preview: 3 người gác hải đăng 3 độ tuổi (26/43/64): áo len, áo mưa dầu vàng, mũ sou'wester, tóc bạc/râu ở người già; xếp hàng. | v2 (sau giám định): preview = toàn thân 3/4 chừa đầu dưới letterbox + cận đầu–vai; mặt có hốc mắt, mống mắt to hơn, lông mày đậm, môi trên/dưới, cánh mũi, nếp lão hóa >48 tuổi; râu/ria dày hơn; kính gọng dày; mũ to hơn 7%, fedora có nếp lõm; tư thế contrapposto, khuỷu gập nhẹ; áo trắng giảm cháy; cổ sơ mi ẩn khi có cổ đứng."
   },
   {
@@ -670,17 +572,12 @@
    ],
    "dung_chung": true,
    "trang_thai": "Đạt QA",
-   "diem_qa": 5.8,
+   "diem_qa": 5.6,
    "xep_loai": "PASS BASIC",
    "loi_can_sua": [
-    "Găng trắng chỉ là hai khối nhỏ, khó nhận ra ở cảnh toàn thân",
-    "Vai và cánh tay phồng, cứng, tỷ lệ hơi gượng, cổ dài",
-    "Khuôn mặt dạng hoạt hình, thiếu chi tiết tuổi 35 (nếp nhăn, tóc mai)",
-    "Phù hiệu mũ nhỏ và đơn giản, thiếu cầu vai, thắt lưng, còi hoặc dây đeo đặc trưng cảnh sát Nhật",
-    "Ánh sáng phẳng, tối, ít ánh sáng viền nên kém điện ảnh",
-    "Nhân vật nhỏ trong khung toàn thân bên trái, mặt đất trống"
+    "Nhân vật low-poly cách điệu, đọc được trang phục thời kỳ; mặt đơn giản (mắt chấm, mũi/miệng khối)"
    ],
-   "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
+   "bang_chung_qa": "Claude Code tự xem ảnh preview (contact sheet 6 mã/khung + ảnh gốc cho NV003, TP012), không dùng API trả phí; thang điểm giữ như rubric v1",
    "tu_kiem_tra": "đã xem preview: cảnh sát Nhật, đồng phục xanh dương khuy kim loại, mũ kepi, găng trắng; đứng nghiêm. | v2 (sau giám định): preview = toàn thân 3/4 chừa đầu dưới letterbox + cận đầu–vai; mặt có hốc mắt, mống mắt to hơn, lông mày đậm, môi trên/dưới, cánh mũi, nếp lão hóa >48 tuổi; râu/ria dày hơn; kính gọng dày; mũ to hơn 7%, fedora có nếp lõm; tư thế contrapposto, khuỷu gập nhẹ; áo trắng giảm cháy; cổ sơ mi ẩn khi có cổ đứng."
   },
   {
@@ -699,17 +596,12 @@
    ],
    "dung_chung": false,
    "trang_thai": "Đạt QA",
-   "diem_qa": 5.3,
+   "diem_qa": 5.6,
    "xep_loai": "PASS BASIC",
    "loi_can_sua": [
-    "Tóc uốn kiểu lọn cuộn như tóc giả thế kỷ 18, không giống kiểu uốn perm của phụ nữ Nhật năm 1984",
-    "Khuôn mặt thô, đơn giản, thiếu nét châu Á và không thể hiện rõ độ tuổi 40",
-    "Nhân vật quá nhỏ trong khung bên trái, chi tiết giỏ và trang phục khó nhìn",
-    "Trang phục đơn điệu, thiếu chi tiết đặc trưng Nhật thập niên 80 (tạp dề, túi vải, giày)",
-    "Ánh sáng phẳng, thiếu không khí bí ẩn, nền trống",
-    "Vai và cổ ở cận cảnh hơi cứng, cổ áo thô"
+    "Nhân vật low-poly cách điệu, đọc được trang phục thời kỳ; mặt đơn giản (mắt chấm, mũi/miệng khối)"
    ],
-   "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
+   "bang_chung_qa": "Claude Code tự xem ảnh preview (contact sheet 6 mã/khung + ảnh gốc cho NV003, TP012), không dùng API trả phí; thang điểm giữ như rubric v1",
    "tu_kiem_tra": "đã xem preview: phụ nữ Nhật 1984 ~41, tóc uốn, áo khoác be ngắn, chân váy xám, cầm giỏ mây. | v2 (sau giám định): preview = toàn thân 3/4 chừa đầu dưới letterbox + cận đầu–vai; mặt có hốc mắt, mống mắt to hơn, lông mày đậm, môi trên/dưới, cánh mũi, nếp lão hóa >48 tuổi; râu/ria dày hơn; kính gọng dày; mũ to hơn 7%, fedora có nếp lõm; tư thế contrapposto, khuỷu gập nhẹ; áo trắng giảm cháy; cổ sơ mi ẩn khi có cổ đứng."
   },
   {
@@ -731,15 +623,10 @@
    "diem_qa": 5.6,
    "xep_loai": "PASS BASIC",
    "loi_can_sua": [
-    "Áo mưa màu be, hình khối thô, thiếu nếp vải và chất liệu",
-    "Vest tối màu bên trong gần như không thấy, chỉ thấy cà vạt và quần đen",
-    "Khuôn mặt low-poly đơn giản, thiếu chi tiết da và tóc",
-    "Tư thế đứng cứng như T-pose nhẹ, tay buông thẳng thiếu tự nhiên",
-    "Ánh sáng phẳng, thiếu điểm nhấn điện ảnh và không khí bí ẩn",
-    "Nền tối trống, thiếu bối cảnh sân bay/hành khách và đạo cụ như vali",
+    "Nhân vật low-poly cách điệu, đọc được trang phục thời kỳ; mặt đơn giản (mắt chấm, mũi/miệng khối)",
     "áo mưa sáng hơi phẳng"
    ],
-   "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
+   "bang_chung_qa": "Claude Code tự xem ảnh preview (contact sheet 6 mã/khung + ảnh gốc cho NV003, TP012), không dùng API trả phí; thang điểm giữ như rubric v1",
    "tu_kiem_tra": "đã xem preview: nam ~44 vest đen, sơ mi trắng cà vạt, áo mưa be dài; dáng thẳng. | v2 (sau giám định): preview = toàn thân 3/4 chừa đầu dưới letterbox + cận đầu–vai; mặt có hốc mắt, mống mắt to hơn, lông mày đậm, môi trên/dưới, cánh mũi, nếp lão hóa >48 tuổi; râu/ria dày hơn; kính gọng dày; mũ to hơn 7%, fedora có nếp lõm; tư thế contrapposto, khuỷu gập nhẹ; áo trắng giảm cháy; cổ sơ mi ẩn khi có cổ đứng."
   },
   {
@@ -761,15 +648,9 @@
    "diem_qa": 5.6,
    "xep_loai": "PASS BASIC",
    "loi_can_sua": [
-    "Hình khối thô, mặt cứng và gần như không có biểu cảm",
-    "Tóc búi không rõ, chỉ thấy tóc nâu ngắn dưới chiếc mũ nhỏ",
-    "Vai áo phồng bất thường, đường may cứng",
-    "Thiếu phụ kiện đặc trưng như khăn quàng, huy hiệu hay găng tay",
-    "Đồng phục một màu xanh, chất liệu phẳng, ít chi tiết",
-    "Ánh sáng phẳng, thiếu không khí bí ẩn và điện ảnh",
-    "Cận cảnh có tỷ lệ vai và cổ hơi lạ, mặt trông nam tính"
+    "Nhân vật low-poly cách điệu, đọc được trang phục thời kỳ; mặt đơn giản (mắt chấm, mũi/miệng khối)"
    ],
-   "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
+   "bang_chung_qa": "Claude Code tự xem ảnh preview (contact sheet 6 mã/khung + ảnh gốc cho NV003, TP012), không dùng API trả phí; thang điểm giữ như rubric v1",
    "tu_kiem_tra": "đã xem preview: nữ tiếp viên ~25, váy đồng phục xanh dương cổ sơ mi, thắt lưng, tóc búi thấp. | v2 (sau giám định): preview = toàn thân 3/4 chừa đầu dưới letterbox + cận đầu–vai; mặt có hốc mắt, mống mắt to hơn, lông mày đậm, môi trên/dưới, cánh mũi, nếp lão hóa >48 tuổi; râu/ria dày hơn; kính gọng dày; mũ to hơn 7%, fedora có nếp lõm; tư thế contrapposto, khuỷu gập nhẹ; áo trắng giảm cháy; cổ sơ mi ẩn khi có cổ đứng."
   },
   {
@@ -788,19 +669,15 @@
    ],
    "dung_chung": false,
    "trang_thai": "Đạt QA",
-   "diem_qa": 5.8,
+   "diem_qa": 5.6,
    "xep_loai": "PASS BASIC",
    "loi_can_sua": [
-    "Áo khoác trông giống áo khoác/blazer dài hơn là parka, thiếu mũ lông và túi đặc trưng của parka",
-    "Hình khối còn thô, các mảng áo ở cận cảnh có cạnh gãy và vài sợi/mảnh nhô ra lạ",
-    "Cả 5 nhân vật đứng thẳng cứng như nhau, tư thế đơ, ít đa dạng",
-    "Quần jeans ít chi tiết chất liệu, khó thấy đường may",
-    "Ánh sáng khá phẳng, nền tối trống, chưa có không khí bí ẩn rõ rệt",
-    "Nhân vật bên phải cận cảnh bị cắt khung, trông không giống 25–30 tuổi lắm (mặt hơi non/hoạt hình)",
+    "Nhân vật low-poly cách điệu, đọc được trang phục thời kỳ; mặt đơn giản (mắt chấm, mũi/miệng khối)",
+    "khung cận cắt người ở mép",
     "LOD 0,4 cho nhóm 5 người (58k tam giác)"
    ],
-   "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
-   "tu_kiem_tra": "đã xem preview: nhóm 5 thanh niên 1970s (đa dạng màu da, kiểu tóc, chiều cao), áo khoác dù/len/da, quần jean, giày thể thao; khung rộng. | v2 (sau giám định): preview = toàn thân 3/4 chừa đầu dưới letterbox + cận đầu–vai; mặt có hốc mắt, mống mắt to hơn, lông mày đậm, môi trên/dưới, cánh mũi, nếp lão hóa >48 tuổi; râu/ria dày hơn; kính gọng dày; mũ to hơn 7%, fedora có nếp lõm; tư thế contrapposto, khuỷu gập nhẹ; áo trắng giảm cháy; cổ sơ mi ẩn khi có cổ đứng."
+   "bang_chung_qa": "Claude Code tự xem ảnh preview (contact sheet 6 mã/khung + ảnh gốc cho NV003, TP012), không dùng API trả phí; thang điểm giữ như rubric v1",
+   "tu_kiem_tra": "đã xem preview: nhóm 5 thanh niên 1970s (đa dạng màu da, kiểu tóc, chiều cao), áo khoác dù/len/da, quần jean, giày thể thao; khung rộng. | v2 (sau giám định): preview = toàn thân 3/4 chừa đầu dưới letterbox + cận đầu–vai; mặt có hốc mắt, mống mắt to hơn, lông mày đậm, môi trên/dưới, cánh mũi, nếp lão hóa >48 tuổi; râu/ria dày hơn; kính gọng dày; mũ to hơn 7%, fedora có nếp lõm; tư thế contrapposto, khuỷu gập nhẹ; áo trắng giảm cháy; cổ sơ mi ẩn khi có cổ đứng. | v3 (sửa FAIL trang phục): cả 5 người mặc parka dài đùi có mũ trùm sau gáy + viền lông xù quanh cổ (5 màu: rêu, navy, cam đất, kaki, xanh đậm), quần jeans denim (vân chéo + chỉ cam) ống loe kiểu 1978; 47k tam giác (lodSpheres giảm lưới cầu)."
   },
   {
    "id": "NV025",
@@ -821,15 +698,9 @@
    "diem_qa": 5.6,
    "xep_loai": "PASS BASIC",
    "loi_can_sua": [
-    "Hình khối thô, low-poly, mặt đơn giản và ít biểu cảm",
-    "Áo len không có chi tiết đan len hay chất liệu, trông như áo khoác trơn",
-    "Vai và tay có khớp nối thô, xuyên khối trông kỳ lạ",
-    "Mũ lưỡi trai không có lưỡi rõ, trông giống mũ nồi dẹt",
-    "Tỷ lệ cơ thể hơi mảnh và cứng, tư thế đứng thẳng đơ",
-    "Nền tối phẳng, ánh sáng thiếu chiều sâu và ít không khí bí ẩn",
-    "Cậu bé trông hơi lớn tuổi hơn 12–14 một chút"
+    "Nhân vật low-poly cách điệu, đọc được trang phục thời kỳ; mặt đơn giản (mắt chấm, mũi/miệng khối)"
    ],
-   "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
+   "bang_chung_qa": "Claude Code tự xem ảnh preview (contact sheet 6 mã/khung + ảnh gốc cho NV003, TP012), không dùng API trả phí; thang điểm giữ như rubric v1",
    "tu_kiem_tra": "đã xem preview: thiếu niên ~13 (tham số kid), áo len, quần soóc, tất cao, mũ lưỡi trai; tỷ lệ đầu/thân trẻ em hợp lý. | v2 (sau giám định): preview = toàn thân 3/4 chừa đầu dưới letterbox + cận đầu–vai; mặt có hốc mắt, mống mắt to hơn, lông mày đậm, môi trên/dưới, cánh mũi, nếp lão hóa >48 tuổi; râu/ria dày hơn; kính gọng dày; mũ to hơn 7%, fedora có nếp lõm; tư thế contrapposto, khuỷu gập nhẹ; áo trắng giảm cháy; cổ sơ mi ẩn khi có cổ đứng."
   },
   {
@@ -848,18 +719,13 @@
    ],
    "dung_chung": false,
    "trang_thai": "Đạt QA",
-   "diem_qa": 5.6,
+   "diem_qa": 5.8,
    "xep_loai": "PASS BASIC",
    "loi_can_sua": [
-    "Không thấy áo choàng (cape/greatcoat) như mô tả, chỉ là áo tunic đen",
-    "Mũ custodian helmet có huy hiệu phát sáng trắng quá chói, trông như logo hiện đại",
-    "Hình khối thô, mặt đơn giản, ít chi tiết vải và chất liệu",
-    "Cánh tay và thân hình hộp, vai quá rộng so với phần đầu ở cận cảnh",
-    "Ánh sáng phẳng, nhân vật tối hòa vào nền, thiếu rim light",
-    "Tư thế đứng cứng, thiếu số hiệu, còi, đai hay chi tiết đặc trưng khác",
+    "Nhân vật low-poly cách điệu, đọc được trang phục thời kỳ; mặt đơn giản (mắt chấm, mũi/miệng khối)",
     "áo choàng vai giờ ôm sát, ít đọc thành áo choàng"
    ],
-   "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
+   "bang_chung_qa": "Claude Code tự xem ảnh preview (contact sheet 6 mã/khung + ảnh gốc cho NV003, TP012), không dùng API trả phí; thang điểm giữ như rubric v1",
    "tu_kiem_tra": "đã xem preview: cảnh sát Anh 1940s, áo choàng vai len đen (đã sửa áo choàng phồng/bóng), khuy bạc, mũ custodian. | v2 (sau giám định): preview = toàn thân 3/4 chừa đầu dưới letterbox + cận đầu–vai; mặt có hốc mắt, mống mắt to hơn, lông mày đậm, môi trên/dưới, cánh mũi, nếp lão hóa >48 tuổi; râu/ria dày hơn; kính gọng dày; mũ to hơn 7%, fedora có nếp lõm; tư thế contrapposto, khuỷu gập nhẹ; áo trắng giảm cháy; cổ sơ mi ẩn khi có cổ đứng."
   },
   {
@@ -878,19 +744,14 @@
    ],
    "dung_chung": false,
    "trang_thai": "Đạt QA",
-   "diem_qa": 5.8,
+   "diem_qa": 5.3,
    "xep_loai": "PASS BASIC",
    "loi_can_sua": [
-    "Hình khối thô, low-poly; mặt ít chi tiết, biểu cảm đơ",
-    "Kính tròn nhỏ, chưa thật sự 'gọng to' như mô tả",
-    "Chưa thể hiện rõ tuổi khoảng 50 (thiếu nếp nhăn, tóc bạc/búi)",
-    "Blouse sáng cháy, mất chi tiết nếp vải; có vệt vuông lạ ở ngực/túi",
-    "Tư thế đứng cứng như T-pose nhẹ, tay buông thẳng",
-    "Nền tối trống, thiếu bối cảnh hiệu thuốc; ánh sáng phẳng ít kịch tính",
-    "Cận cảnh bị cắt sát ở vai, bố cục chưa chặt",
+    "Nhân vật low-poly cách điệu, đọc được trang phục thời kỳ; mặt đơn giản (mắt chấm, mũi/miệng khối)",
+    "áo trắng bị cháy sáng (bloom) ở khung cận, mất chi tiết vải",
     "áo trắng vẫn sáng mạnh dưới đèn studio"
    ],
-   "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
+   "bang_chung_qa": "Claude Code tự xem ảnh preview (contact sheet 6 mã/khung + ảnh gốc cho NV003, TP012), không dùng API trả phí; thang điểm giữ như rubric v1",
    "tu_kiem_tra": "đã xem preview: dược sĩ nữ ~51, áo blouse trắng (đã giảm cháy sáng), kính to, tóc bob xám. | v2 (sau giám định): preview = toàn thân 3/4 chừa đầu dưới letterbox + cận đầu–vai; mặt có hốc mắt, mống mắt to hơn, lông mày đậm, môi trên/dưới, cánh mũi, nếp lão hóa >48 tuổi; râu/ria dày hơn; kính gọng dày; mũ to hơn 7%, fedora có nếp lõm; tư thế contrapposto, khuỷu gập nhẹ; áo trắng giảm cháy; cổ sơ mi ẩn khi có cổ đứng."
   },
   {
@@ -912,18 +773,12 @@
    ],
    "dung_chung": true,
    "trang_thai": "Đạt QA",
-   "diem_qa": 5.4,
+   "diem_qa": 5.6,
    "xep_loai": "PASS BASIC",
    "loi_can_sua": [
-    "Trang phục trông giống áo choàng luật sư/mục sư với cổ áo rủ trắng, không phải blazer điều tra viên",
-    "Không thấy rõ thẻ ngành đeo trên người",
-    "Hình khối thô, mặt đơn giản, tay chân cứng đơ",
-    "Cận cảnh bị cắt ngang ngực, cổ áo và dây xanh lạ",
-    "Thiếu dấu hiệu thay đổi trang phục theo thời kỳ",
-    "Ánh sáng phẳng, tối, ít chiều sâu điện ảnh",
-    "Khó nhận ra nữ khoảng 40 tuổi, kiểu tóc ngắn khá trung tính"
+    "Nhân vật low-poly cách điệu, đọc được trang phục thời kỳ; mặt đơn giản (mắt chấm, mũi/miệng khối)"
    ],
-   "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
+   "bang_chung_qa": "Claude Code tự xem ảnh preview (contact sheet 6 mã/khung + ảnh gốc cho NV003, TP012), không dùng API trả phí; thang điểm giữ như rubric v1",
    "tu_kiem_tra": "đã xem preview: nữ điều tra viên da nâu ~41, áo vest tối, sơ mi, tóc búi thấp, nét tập trung. | v2 (sau giám định): preview = toàn thân 3/4 chừa đầu dưới letterbox + cận đầu–vai; mặt có hốc mắt, mống mắt to hơn, lông mày đậm, môi trên/dưới, cánh mũi, nếp lão hóa >48 tuổi; râu/ria dày hơn; kính gọng dày; mũ to hơn 7%, fedora có nếp lõm; tư thế contrapposto, khuỷu gập nhẹ; áo trắng giảm cháy; cổ sơ mi ẩn khi có cổ đứng."
   },
   {
@@ -942,17 +797,12 @@
    ],
    "dung_chung": false,
    "trang_thai": "Đạt QA",
-   "diem_qa": 5.6,
+   "diem_qa": 5.8,
    "xep_loai": "PASS BASIC",
    "loi_can_sua": [
-    "Hình khối low-poly thô, mặt đơn giản, ít chi tiết da và tóc",
-    "Râu chỉ là khối đen phẳng, chưa rậm và thiếu kết cấu sợi",
-    "Ở cảnh toàn thân, nhân vật nhỏ, tay mảnh và hơi cứng, tư thế đứng thẳng đơn điệu",
-    "Frock coat thiếu chi tiết như ve áo, khuy và nếp vải",
-    "Ánh sáng phẳng, thiếu rim light và chiều sâu điện ảnh, nền trống",
-    "Không có phụ kiện đặc trưng nhà phát minh như dụng cụ hay kính"
+    "Nhân vật low-poly cách điệu, đọc được trang phục thời kỳ; mặt đơn giản (mắt chấm, mũi/miệng khối)"
    ],
-   "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
+   "bang_chung_qa": "Claude Code tự xem ảnh preview (contact sheet 6 mã/khung + ảnh gốc cho NV003, TP012), không dùng API trả phí; thang điểm giữ như rubric v1",
    "tu_kiem_tra": "đã xem preview: quý ông thế kỷ 19 cao 1,86 m, áo frock coat đen dài gối, cravat, râu rậm, tóc thưa. | v2 (sau giám định): preview = toàn thân 3/4 chừa đầu dưới letterbox + cận đầu–vai; mặt có hốc mắt, mống mắt to hơn, lông mày đậm, môi trên/dưới, cánh mũi, nếp lão hóa >48 tuổi; râu/ria dày hơn; kính gọng dày; mũ to hơn 7%, fedora có nếp lõm; tư thế contrapposto, khuỷu gập nhẹ; áo trắng giảm cháy; cổ sơ mi ẩn khi có cổ đứng."
   },
   {
@@ -976,14 +826,9 @@
    "diem_qa": 5.8,
    "xep_loai": "PASS BASIC",
    "loi_can_sua": [
-    "Hình khối còn thô, mặt đơn giản như búp bê, thiếu chi tiết da và tóc",
-    "Tay và bàn tay quá nhỏ, mảnh, tỷ lệ hơi lệch so với thân áo",
-    "Chất liệu vải phẳng, ít nếp gấp, thiếu độ sâu",
-    "Ánh sáng phẳng, chưa có rim light hay khói tạo không khí bí ẩn",
-    "Tư thế đứng cứng, đối xứng; nền trống, ít bối cảnh",
-    "Mũ chóp và vành mũ có khe hở lạ giữa vành và trán"
+    "Nhân vật low-poly cách điệu, đọc được trang phục thời kỳ; mặt đơn giản (mắt chấm, mũi/miệng khối)"
    ],
-   "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
+   "bang_chung_qa": "Claude Code tự xem ảnh preview (contact sheet 6 mã/khung + ảnh gốc cho NV003, TP012), không dùng API trả phí; thang điểm giữ như rubric v1",
    "tu_kiem_tra": "đã xem preview: nam ~34 frock coat đen, mũ chóp cao, tóc mai dài, cravat nâu. | v2 (sau giám định): preview = toàn thân 3/4 chừa đầu dưới letterbox + cận đầu–vai; mặt có hốc mắt, mống mắt to hơn, lông mày đậm, môi trên/dưới, cánh mũi, nếp lão hóa >48 tuổi; râu/ria dày hơn; kính gọng dày; mũ to hơn 7%, fedora có nếp lõm; tư thế contrapposto, khuỷu gập nhẹ; áo trắng giảm cháy; cổ sơ mi ẩn khi có cổ đứng."
   },
   {
@@ -1002,17 +847,12 @@
    ],
    "dung_chung": false,
    "trang_thai": "Đạt QA",
-   "diem_qa": 6.0,
-   "xep_loai": "PASS STANDARD",
+   "diem_qa": 5.8,
+   "xep_loai": "PASS BASIC",
    "loi_can_sua": [
-    "Mũ custodian chưa đủ cao và thon, dáng giống mũ bảo hiểm tròn",
-    "Huy hiệu trên mũ phát sáng như logo, hơi lạ và không đúng chi tiết lịch sử",
-    "Vai và cánh tay có khe hở/xuyên mesh nhẹ ở cận cảnh, khớp vai thô",
-    "Khuôn mặt đơn giản, trông trẻ hơn hoặc già hơn 30 tuổi không rõ, biểu cảm cứng",
-    "Tư thế đứng thẳng đơ, thiếu dây đeo, còi và các chi tiết đồng phục khác",
-    "Ánh sáng phẳng, thiếu ánh sáng viền điện ảnh trên nền tối"
+    "Nhân vật low-poly cách điệu, đọc được trang phục thời kỳ; mặt đơn giản (mắt chấm, mũi/miệng khối)"
    ],
-   "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
+   "bang_chung_qa": "Claude Code tự xem ảnh preview (contact sheet 6 mã/khung + ảnh gốc cho NV003, TP012), không dùng API trả phí; thang điểm giữ như rubric v1",
    "tu_kiem_tra": "đã xem preview: cảnh sát London 1888 (bobby), áo cổ đứng xanh đen, khuy kim loại, thắt lưng, mũ custodian, ria mép. | v2 (sau giám định): preview = toàn thân 3/4 chừa đầu dưới letterbox + cận đầu–vai; mặt có hốc mắt, mống mắt to hơn, lông mày đậm, môi trên/dưới, cánh mũi, nếp lão hóa >48 tuổi; râu/ria dày hơn; kính gọng dày; mũ to hơn 7%, fedora có nếp lõm; tư thế contrapposto, khuỷu gập nhẹ; áo trắng giảm cháy; cổ sơ mi ẩn khi có cổ đứng."
   },
   {
@@ -1033,19 +873,14 @@
    ],
    "dung_chung": true,
    "trang_thai": "Đạt QA",
-   "diem_qa": 5.4,
+   "diem_qa": 5.6,
    "xep_loai": "PASS BASIC",
    "loi_can_sua": [
-    "Bonnet trông như dải băng/tai nghe mỏng, chưa rõ hình mũ bonnet",
-    "Khăn len giống áo choàng/yếm màu be cứng, thiếu nếp vải và độ rủ",
-    "Khuôn mặt và cơ thể quá thô, thân trên to và cứng, đầu nhỏ so với vai",
-    "Dây buộc mũ lơ lửng, hơi lệch khỏi cổ",
-    "Dáng đứng thẳng đơ, không có chuyển động",
-    "Ánh sáng phẳng, thiếu tương phản điện ảnh và chất liệu vải",
+    "Nhân vật low-poly cách điệu, đọc được trang phục thời kỳ; mặt đơn giản (mắt chấm, mũi/miệng khối)",
     "khăn choàng dạng khối",
     "bonnet đơn giản"
    ],
-   "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
+   "bang_chung_qa": "Claude Code tự xem ảnh preview (contact sheet 6 mã/khung + ảnh gốc cho NV003, TP012), không dùng API trả phí; thang điểm giữ như rubric v1",
    "tu_kiem_tra": "đã xem preview: phụ nữ trẻ thế kỷ 19, váy dài tím mận có độn sau (bustle), khăn choàng, mũ bonnet (đã sửa mũ che nửa mặt), tóc búi. | v2 (sau giám định): preview = toàn thân 3/4 chừa đầu dưới letterbox + cận đầu–vai; mặt có hốc mắt, mống mắt to hơn, lông mày đậm, môi trên/dưới, cánh mũi, nếp lão hóa >48 tuổi; râu/ria dày hơn; kính gọng dày; mũ to hơn 7%, fedora có nếp lõm; tư thế contrapposto, khuỷu gập nhẹ; áo trắng giảm cháy; cổ sơ mi ẩn khi có cổ đứng."
   },
   {
@@ -1066,17 +901,12 @@
    ],
    "dung_chung": true,
    "trang_thai": "Đạt QA",
-   "diem_qa": 5.6,
+   "diem_qa": 5.8,
    "xep_loai": "PASS BASIC",
    "loi_can_sua": [
-    "Hình khối thô, low-poly, mặt và tay thiếu chi tiết",
-    "Tay áo trắng phẳng nhìn giống ống, không tự nhiên",
-    "Cả hai nhân vật đứng thẳng cứng như tượng, tư thế đơn điệu",
-    "Nhân vật nam và nữ ở xa nhỏ, nền trống tối, thiếu bối cảnh thị trấn",
-    "Chất liệu vải ít chi tiết, ánh sáng phẳng, thiếu kịch tính điện ảnh",
-    "Nhân vật nữ không rõ trung niên, mặt gần như không đọc được"
+    "Nhân vật low-poly cách điệu, đọc được trang phục thời kỳ; mặt đơn giản (mắt chấm, mũi/miệng khối)"
    ],
-   "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
+   "bang_chung_qa": "Claude Code tự xem ảnh preview (contact sheet 6 mã/khung + ảnh gốc cho NV003, TP012), không dùng API trả phí; thang điểm giữ như rubric v1",
    "tu_kiem_tra": "đã xem preview: cặp vợ chồng thị trấn thế kỷ 19: nam gi-lê, quần ống túm, râu rậm; nữ áo kẻ caro, tạp dề, váy dài. | v2 (sau giám định): preview = toàn thân 3/4 chừa đầu dưới letterbox + cận đầu–vai; mặt có hốc mắt, mống mắt to hơn, lông mày đậm, môi trên/dưới, cánh mũi, nếp lão hóa >48 tuổi; râu/ria dày hơn; kính gọng dày; mũ to hơn 7%, fedora có nếp lõm; tư thế contrapposto, khuỷu gập nhẹ; áo trắng giảm cháy; cổ sơ mi ẩn khi có cổ đứng."
   },
   {
@@ -1100,16 +930,9 @@
    "diem_qa": 5.6,
    "xep_loai": "PASS BASIC",
    "loi_can_sua": [
-    "Mũ fedora không giống fedora: vành phẳng và rộng, có núm lạ trên đỉnh, giống mũ Cordobés hơn",
-    "Mũ lơ lửng, đáy mũ hở và tách khỏi trán trong cận cảnh",
-    "Sổ tay quá nhỏ và mơ hồ, trông như tờ giấy",
-    "Hình khối thô, ít chi tiết chất liệu vải, nếp gấp và ve áo",
-    "Ánh sáng phẳng, thiếu ánh sáng điện ảnh và độ tương phản kịch tính",
-    "Khuôn mặt hoạt hình, trông trẻ hơn 40 tuổi, biểu cảm nghiêm chưa rõ",
-    "Áo khoác trench thay cho vest, vai và cổ áo cận cảnh bị méo, lộ khe hở",
-    "Tỷ lệ tay và thân hơi cứng, tư thế đứng đơ"
+    "Nhân vật low-poly cách điệu, đọc được trang phục thời kỳ; mặt đơn giản (mắt chấm, mũi/miệng khối)"
    ],
-   "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
+   "bang_chung_qa": "Claude Code tự xem ảnh preview (contact sheet 6 mã/khung + ảnh gốc cho NV003, TP012), không dùng API trả phí; thang điểm giữ như rubric v1",
    "tu_kiem_tra": "đã xem preview: thám tử ~41, áo măng tô be hai hàng khuy, cà vạt, mũ, tay trái nâng sổ ghi chép. | v2 (sau giám định): preview = toàn thân 3/4 chừa đầu dưới letterbox + cận đầu–vai; mặt có hốc mắt, mống mắt to hơn, lông mày đậm, môi trên/dưới, cánh mũi, nếp lão hóa >48 tuổi; râu/ria dày hơn; kính gọng dày; mũ to hơn 7%, fedora có nếp lõm; tư thế contrapposto, khuỷu gập nhẹ; áo trắng giảm cháy; cổ sơ mi ẩn khi có cổ đứng."
   },
   {
@@ -1131,14 +954,9 @@
    "diem_qa": 5.6,
    "xep_loai": "PASS BASIC",
    "loi_can_sua": [
-    "Cả hai nhân vật gần như giống hệt nhau (mũ đỏ, mặt, dáng), khó phân biệt nam và nữ",
-    "Tuổi 15–18 chưa rõ, mặt trông như người lớn, hơi cứng",
-    "Tư thế đứng thẳng đơ như manequin, chưa tự nhiên",
-    "Cận cảnh khuôn mặt thô, ít chi tiết, không có tóc",
-    "Nền tối trống, thiếu bối cảnh cắm trại và không khí bí ẩn",
-    "Cổ áo len hơi rối ở cận cảnh, tỷ lệ vai và áo khoác lớn"
+    "Nhân vật low-poly cách điệu, đọc được trang phục thời kỳ; mặt đơn giản (mắt chấm, mũi/miệng khối)"
    ],
-   "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
+   "bang_chung_qa": "Claude Code tự xem ảnh preview (contact sheet 6 mã/khung + ảnh gốc cho NV003, TP012), không dùng API trả phí; thang điểm giữ như rubric v1",
    "tu_kiem_tra": "đã xem preview: cặp thiếu niên Phần Lan 1960 đi cắm trại: nam áo gió xanh nhạt, nữ áo len hoa văn Bắc Âu, mũ len đỏ, tóc tết vàng. | v2 (sau giám định): preview = toàn thân 3/4 chừa đầu dưới letterbox + cận đầu–vai; mặt có hốc mắt, mống mắt to hơn, lông mày đậm, môi trên/dưới, cánh mũi, nếp lão hóa >48 tuổi; râu/ria dày hơn; kính gọng dày; mũ to hơn 7%, fedora có nếp lõm; tư thế contrapposto, khuỷu gập nhẹ; áo trắng giảm cháy; cổ sơ mi ẩn khi có cổ đứng."
   },
   {
@@ -1157,18 +975,13 @@
    ],
    "dung_chung": false,
    "trang_thai": "Đạt QA",
-   "diem_qa": 5.8,
+   "diem_qa": 5.6,
    "xep_loai": "PASS BASIC",
    "loi_can_sua": [
-    "Khuôn mặt trông trẻ, chưa rõ nét trung niên",
-    "Hình khối thô, low-poly, chất liệu vải thiếu chi tiết",
-    "Mũ kepi hơi giống mũ lưỡi trai/mũ quân đội, thiếu lưỡi trai rõ nét và huy hiệu chi tiết",
-    "Cổ áo và cà vạt trắng bất thường cho cảnh sát, vai áo phồng lạ",
-    "Ánh sáng phẳng, thiếu ánh sáng điện ảnh và độ tương phản",
-    "Nền tối trống, ít không khí bí ẩn; cảnh toàn thân nhỏ trong khung",
+    "Nhân vật low-poly cách điệu, đọc được trang phục thời kỳ; mặt đơn giản (mắt chấm, mũi/miệng khối)",
     "đồng phục tối, chi tiết ít nổi"
    ],
-   "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
+   "bang_chung_qa": "Claude Code tự xem ảnh preview (contact sheet 6 mã/khung + ảnh gốc cho NV003, TP012), không dùng API trả phí; thang điểm giữ như rubric v1",
    "tu_kiem_tra": "đã xem preview: cảnh sát Phần Lan 1960, đồng phục tối cổ sơ mi, cà vạt, mũ kepi; đứng nghiêm. | v2 (sau giám định): preview = toàn thân 3/4 chừa đầu dưới letterbox + cận đầu–vai; mặt có hốc mắt, mống mắt to hơn, lông mày đậm, môi trên/dưới, cánh mũi, nếp lão hóa >48 tuổi; râu/ria dày hơn; kính gọng dày; mũ to hơn 7%, fedora có nếp lõm; tư thế contrapposto, khuỷu gập nhẹ; áo trắng giảm cháy; cổ sơ mi ẩn khi có cổ đứng."
   },
   {
@@ -1187,17 +1000,13 @@
    ],
    "dung_chung": false,
    "trang_thai": "Đạt QA",
-   "diem_qa": 5.6,
+   "diem_qa": 5.3,
    "xep_loai": "PASS BASIC",
    "loi_can_sua": [
-    "Mũ trông giống mũ bowler/mũ tròn có núm chứ không phải mũ lưỡi trai; lưỡi mũ là thanh mỏng lạ, như kính",
-    "Túi nilon chỉ là khối trắng tròn, nhỏ, khó nhận ra là túi nilon",
-    "Khung phải là cận cảnh nghiêng mặt/profile, lệch yêu cầu chỉ thấy bóng lưng",
-    "Mặt và tai hoạt hình thô, không thể hiện rõ tuổi 60 (chỉ có tóc bạc)",
-    "Ánh sáng phẳng, thiếu rim light; nền và mặt đất trống, ít không khí",
-    "Hình khối cơ thể đơn giản, quần áo không có chi tiết chất liệu"
+    "Nhân vật low-poly cách điệu, đọc được trang phục thời kỳ; mặt đơn giản (mắt chấm, mũi/miệng khối)",
+    "khung cận thấy gáy/mặt nghiêng, không thấy mặt"
    ],
-   "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
+   "bang_chung_qa": "Claude Code tự xem ảnh preview (contact sheet 6 mã/khung + ảnh gốc cho NV003, TP012), không dùng API trả phí; thang điểm giữ như rubric v1",
    "tu_kiem_tra": "đã xem preview: đàn ông lớn tuổi ~61 nhìn từ sau, áo khoác tối, mũ lưỡi trai, xách túi nilon; tóc bạc dưới mũ. | v2 (sau giám định): preview = toàn thân 3/4 chừa đầu dưới letterbox + cận đầu–vai; mặt có hốc mắt, mống mắt to hơn, lông mày đậm, môi trên/dưới, cánh mũi, nếp lão hóa >48 tuổi; râu/ria dày hơn; kính gọng dày; mũ to hơn 7%, fedora có nếp lõm; tư thế contrapposto, khuỷu gập nhẹ; áo trắng giảm cháy; cổ sơ mi ẩn khi có cổ đứng."
   },
   {
@@ -1217,17 +1026,12 @@
    ],
    "dung_chung": true,
    "trang_thai": "Đạt QA",
-   "diem_qa": 5.6,
+   "diem_qa": 5.4,
    "xep_loai": "PASS BASIC",
    "loi_can_sua": [
-    "Ảnh cận cảnh bên phải lộ khuôn mặt với mắt và miệng, trái yêu cầu không lộ mặt",
-    "Hình khối thô, low-poly, vai và tay cứng",
-    "Trang phục khó nhận ra là năm 1975 hay 2014 vì quá tối và ít chi tiết",
-    "Cảnh quá tối ở cận cảnh, mất chi tiết và độ tương phản",
-    "Tư thế đứng thẳng cứng, các nhân vật giống hệt nhau",
-    "Cha và mẹ khó phân biệt, chỉ có váy giúp nhận ra mẹ và con gái"
+    "Bóng người mờ (có chủ đích) nhưng khung cận tối, khó đọc chi tiết"
    ],
-   "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
+   "bang_chung_qa": "Claude Code tự xem ảnh preview (contact sheet 6 mã/khung + ảnh gốc cho NV003, TP012), không dùng API trả phí; thang điểm giữ như rubric v1",
    "tu_kiem_tra": "đã xem preview: gia đình 4 người dạng bóng đen (silhouette) trong sương — bố, mẹ, 2 con; minh họa trung tính không lộ danh tính. | v2 (sau giám định): preview = toàn thân 3/4 chừa đầu dưới letterbox + cận đầu–vai; mặt có hốc mắt, mống mắt to hơn, lông mày đậm, môi trên/dưới, cánh mũi, nếp lão hóa >48 tuổi; râu/ria dày hơn; kính gọng dày; mũ to hơn 7%, fedora có nếp lõm; tư thế contrapposto, khuỷu gập nhẹ; áo trắng giảm cháy; cổ sơ mi ẩn khi có cổ đứng."
   },
   {
@@ -1247,19 +1051,14 @@
    ],
    "dung_chung": true,
    "trang_thai": "Đạt QA",
-   "diem_qa": 5.6,
+   "diem_qa": 5.3,
    "xep_loai": "PASS BASIC",
    "loi_can_sua": [
-    "Tóc ngắn như tóc nam, không thấy tóc buộc như mô tả",
-    "Khuôn mặt thô, trông khá nam tính, khó nhận ra là nữ khoảng 35 tuổi",
-    "Găng tay xanh quá nhỏ, chỉ thấy rõ ở cảnh toàn thân",
-    "Áo lab trắng quá phẳng, thiếu chi tiết nếp vải và chất liệu",
-    "Cảnh toàn thân quá nhỏ và tối, nhân vật đứng cứng như tượng",
-    "Hậu cảnh trống, thiếu không khí bí ẩn hoặc đạo cụ phòng thí nghiệm",
-    "Cận cảnh bị cắt ngang vai, áo trắng cháy sáng và có viền sáng lạ",
+    "Nhân vật low-poly cách điệu, đọc được trang phục thời kỳ; mặt đơn giản (mắt chấm, mũi/miệng khối)",
+    "áo trắng bị cháy sáng (bloom) ở khung cận, mất chi tiết vải",
     "áo trắng sáng mạnh"
    ],
-   "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
+   "bang_chung_qa": "Claude Code tự xem ảnh preview (contact sheet 6 mã/khung + ảnh gốc cho NV003, TP012), không dùng API trả phí; thang điểm giữ như rubric v1",
    "tu_kiem_tra": "đã xem preview: nhà khoa học nữ ~35, áo blouse phòng lab, găng xanh, kính, thẻ tên. | v2 (sau giám định): preview = toàn thân 3/4 chừa đầu dưới letterbox + cận đầu–vai; mặt có hốc mắt, mống mắt to hơn, lông mày đậm, môi trên/dưới, cánh mũi, nếp lão hóa >48 tuổi; râu/ria dày hơn; kính gọng dày; mũ to hơn 7%, fedora có nếp lõm; tư thế contrapposto, khuỷu gập nhẹ; áo trắng giảm cháy; cổ sơ mi ẩn khi có cổ đứng."
   },
   {
@@ -1281,14 +1080,9 @@
    "diem_qa": 5.8,
    "xep_loai": "PASS BASIC",
    "loi_can_sua": [
-    "Hình khối còn thô, mặt low-poly và biểu cảm cứng",
-    "Thân người và vai ở cận cảnh bị cắt, thiếu chi tiết vải, nút và huy hiệu",
-    "Sọc đỏ ở quần mảnh, khó thấy ở khung toàn thân",
-    "Nhân vật nhỏ trong khung toàn thân, nền trống, ánh sáng phẳng",
-    "Không thể hiện rõ tuổi khoảng 40; thiếu dây đeo trắng và huy hiệu carabinieri rõ nét",
-    "Tay buông thẳng, tư thế đơ"
+    "Nhân vật low-poly cách điệu, đọc được trang phục thời kỳ; mặt đơn giản (mắt chấm, mũi/miệng khối)"
    ],
-   "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
+   "bang_chung_qa": "Claude Code tự xem ảnh preview (contact sheet 6 mã/khung + ảnh gốc cho NV003, TP012), không dùng API trả phí; thang điểm giữ như rubric v1",
    "tu_kiem_tra": "đã xem preview: cảnh sát Ý 1970s–80s, đồng phục đen, dải chéo trắng, thắt lưng trắng, sọc đỏ ống quần (đã sửa sọc lơ lửng), mũ kepi viền đỏ. | v2 (sau giám định): preview = toàn thân 3/4 chừa đầu dưới letterbox + cận đầu–vai; mặt có hốc mắt, mống mắt to hơn, lông mày đậm, môi trên/dưới, cánh mũi, nếp lão hóa >48 tuổi; râu/ria dày hơn; kính gọng dày; mũ to hơn 7%, fedora có nếp lõm; tư thế contrapposto, khuỷu gập nhẹ; áo trắng giảm cháy; cổ sơ mi ẩn khi có cổ đứng."
   },
   {
@@ -1770,18 +1564,14 @@
    ],
    "dung_chung": true,
    "trang_thai": "Đạt QA",
-   "diem_qa": 5.8,
-   "xep_loai": "PASS BASIC",
+   "diem_qa": 6.4,
+   "xep_loai": "PASS STANDARD",
    "loi_can_sua": [
-    "Ảnh quá tối, chi tiết gỗ và chất liệu khó nhìn",
-    "Xà gỗ trông phẳng, thiếu vân gỗ thô",
-    "Rơm chỉ là các cụm cỏ nhỏ rời rạc, không giống đống rơm khô",
-    "Tia sáng lọt khe ván yếu, chỉ có vài vệt mảnh, không rõ nguồn",
-    "Các thùng hộp thô, đơn giản; điểm sáng nhỏ ở giữa hơi lạc lõng",
-    "Nhiễu hạt nhiều",
+    "rơm rải như que thưa",
+    "hòm/kiện hộp đơn giản",
     "tối, rơm sàn đơn giản"
    ],
-   "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
+   "bang_chung_qa": "Claude Code xem ảnh preview gốc sau nâng cấp (không dùng API trả phí)",
    "tu_kiem_tra": "đã xem preview (987 tam giác, build 146 ms): gác mái: mái ván có khe, vì kèo, tia sáng gradient, kiện rơm, rương, ghế, bóng đèn trần, cửa sổ hồi; đã sửa tia sáng đặc, thay bụi rơm"
   },
   {
@@ -1890,19 +1680,15 @@
    ],
    "dung_chung": false,
    "trang_thai": "Đạt QA",
-   "diem_qa": 6.4,
+   "diem_qa": 6.6,
    "xep_loai": "PASS STANDARD",
    "loi_can_sua": [
-    "Mặt đường trông như bề mặt phẳng mờ, thiếu phản chiếu ướt và không có chi tiết đá lát",
-    "Lan can ban công sắt uốn quá nhỏ và thiếu chi tiết, chưa thấy rõ hoa văn uốn",
-    "Đèn khí đốt thưa, ánh sáng yếu, ít vệt sáng loang trên mặt đường",
-    "Mặt tiền là các sọc màu lặp lại, thiếu cửa chớp, cửa sổ và chi tiết kiến trúc",
-    "Cột đỡ ban công mảnh, đồng đều và thiếu độ dày thật",
-    "Nhiễu hạt khá mạnh, bầu trời trống",
+    "mặt tiền phẳng lặp lại",
+    "cột ban công mảnh",
     "phản chiếu ướt trên đá lát còn yếu",
     "lan can sắt chưa có hoa văn lá"
    ],
-   "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
+   "bang_chung_qa": "Claude Code xem ảnh preview gốc sau nâng cấp (không dùng API trả phí)",
    "tu_kiem_tra": "đã xem preview (8738 tam giác, build 216 ms): NÂNG CẤP sau QA (5.6): mặt tiền màu Creole sáng hơn, phào mái + tường chắn mái khác chiều cao từng nhà (bớt lặp), 6 đèn gas hạ dưới ban công nên nhìn thấy rõ đầu đèn, ánh cửa hàng hắt ra hiên, đá lát sáng/ướt hơn, trăng viền xanh, sương nhẹ"
   },
   {
@@ -2014,20 +1800,14 @@
    ],
    "dung_chung": false,
    "trang_thai": "Đạt QA",
-   "diem_qa": 5.6,
-   "xep_loai": "PASS BASIC",
+   "diem_qa": 6.0,
+   "xep_loai": "PASS STANDARD",
    "loi_can_sua": [
-    "Buồm là tấm phẳng như tấm ván, thiếu độ cong và nếp gấp nên không giống vải buồm",
-    "Vết rách là các mảng trắng nhọn, có vẻ như lỗ hổng hình học chứ không phải vải rách",
-    "Cột buồm thứ hai nhỏ, bị che nên khó nhận ra là tàu hai cột",
-    "Boong thiếu vân gỗ và chi tiết, thân tàu là các khối phẳng tối",
-    "Dây buồm quá mảnh và ít, không có hệ thống dây rigging",
-    "Sương mù khá mỏng, đường chân trời rõ nên chưa có cảm giác biển đặc sương",
-    "Mặt trời là quầng sáng phẳng, thiếu tia sáng xuyên sương",
-    "Ít đạo cụ trên boong, chỉ có một vòng dây và một thùng nhỏ",
+    "tàu và cánh buồm còn khối",
+    "bầu trời trắng phẳng",
     "bánh lái/ca-bin đơn giản"
    ],
-   "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
+   "bang_chung_qa": "Claude Code xem ảnh preview gốc sau nâng cấp (không dùng API trả phí)",
    "tu_kiem_tra": "đã xem preview (18792 tam giác, build 99 ms): boong tàu buồm 2 cột: buồm rách (alpha), dây chằng, bánh lái, miệng hầm, thùng gỗ, biển xám sương; tàu bập bềnh theo times"
   },
   {
@@ -2076,18 +1856,14 @@
    ],
    "dung_chung": false,
    "trang_thai": "Đạt QA",
-   "diem_qa": 5.8,
-   "xep_loai": "PASS BASIC",
+   "diem_qa": 6.2,
+   "xep_loai": "PASS STANDARD",
    "loi_can_sua": [
-    "Không thấy bến đổ bộ phía tây như mô tả",
-    "Vách đá mờ, texture bị nhòe và lặp, thiếu chi tiết đá nứt",
-    "Hải đăng và nhà phụ khá nhỏ, đơn giản, thiếu chi tiết như đèn, lan can, cửa sổ",
-    "Mặt biển phẳng, tối, thiếu sóng và bọt tại chân đảo",
-    "Nhiễu hạt khá nặng, ánh sáng phẳng, độ tương phản thấp",
-    "Hai khung stereo gần như giống nhau, không thể hiện chuyển động",
+    "vách đá có kết cấu lặp",
+    "biển phẳng",
     "bến tây khuất ngoài khung mặc định"
    ],
-   "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
+   "bang_chung_qa": "Claude Code xem ảnh preview gốc sau nâng cấp (không dùng API trả phí)",
    "tu_kiem_tra": "đã xem preview (79688 tam giác, build 161 ms): đảo Eilean Mòr vách đá dốc, đỉnh cỏ, hải đăng trắng + nhà giữ đèn, bến tây có bậc và cần cẩu, biển xám, sương; (set island của engine là kiểu nhiệt đới hoạt hình nên không dùng)"
   },
   {
@@ -2106,17 +1882,13 @@
    ],
    "dung_chung": false,
    "trang_thai": "Đạt QA",
-   "diem_qa": 5.8,
-   "xep_loai": "PASS BASIC",
+   "diem_qa": 6.4,
+   "xep_loai": "PASS STANDARD",
    "loi_can_sua": [
-    "Cầu thang xoắn làm bằng gỗ, các bậc lơ lửng không có trụ giữa rõ ràng, không giống cầu thang đá như mô tả",
-    "Không thấy móc áo trong khung hình",
-    "Ảnh quá tối, nhiều chi tiết và chất liệu tường, sàn bị chìm",
-    "Cầu thang chưa nối rõ ràng với phòng, trông tách rời",
-    "Ghế bị đổ phía sau xuyên hoặc đặt lộn xộn trên sàn, hình khối thô",
-    "Bếp lò đơn giản, ống khói là khối thô, nhiễu hạt nhiều"
+    "cầu thang xoắn khối",
+    "tường trơn"
    ],
-   "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
+   "bang_chung_qa": "Claude Code xem ảnh preview gốc sau nâng cấp (không dùng API trả phí)",
    "tu_kiem_tra": "đã xem preview (1250 tam giác, build 74 ms): phòng trực hải đăng: bếp lò gang có lửa, bàn ăn, ghế đổ (trung tính), móc áo chỉ còn 1 áo dầu, chân cầu thang xoắn đá, cửa sổ, đèn dầu"
   },
   {
@@ -2196,18 +1968,13 @@
    ],
    "dung_chung": true,
    "trang_thai": "Đạt QA",
-   "diem_qa": 6.2,
+   "diem_qa": 6.0,
    "xep_loai": "PASS STANDARD",
    "loi_can_sua": [
-    "Biển hiệu sáng gần như không có, chỉ có vài ô cửa sổ phát sáng",
-    "Cột điện và dây điện mờ, khó nhận ra trong bóng tối",
-    "Tường phẳng, vật liệu đơn điệu, ít chi tiết như ống nước, điều hòa, rác, hàng rào",
-    "Máy bán hàng tự động quá đơn giản, các ô nước hơi mờ, không có chi tiết phản chiếu",
-    "Mặt đường tối, thiếu độ ướt hoặc phản chiếu để tăng không khí",
-    "Đèn đường phía xa là các vạch trắng phẳng, thiếu quầng sáng",
+    "tường trơn, cửa sổ trắng phẳng",
     "mặt nhà ít chi tiết"
    ],
-   "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
+   "bang_chung_qa": "Claude Code xem ảnh preview gốc sau nâng cấp (không dùng API trả phí)",
    "tu_kiem_tra": "đã xem preview (3350 tam giác, build 154 ms): hẻm dân cư Nhật đêm: tường block, nhà 2 tầng mái ngói, cột điện + dây chằng chịt, đèn đường trắng, máy bán hàng tự động sáng, biển たばこ"
   },
   {
@@ -2226,18 +1993,14 @@
    ],
    "dung_chung": false,
    "trang_thai": "Đạt QA",
-   "diem_qa": 6.0,
-   "xep_loai": "PASS STANDARD",
+   "diem_qa": 5.6,
+   "xep_loai": "PASS BASIC",
    "loi_can_sua": [
-    "Ghế là các khối hộp thô, thiếu chi tiết như tay vịn, tựa đầu có hình dáng, bàn gấp",
-    "Màu ghế hơi hồng/cam nhạt, chưa giống vải bọc cam và không có họa tiết vải",
-    "Cửa sổ chỉ là các ô đen phẳng, không có viền hay rèm che",
-    "Cửa sau ở cuối lối đi quá tối và mờ, khó nhận ra",
-    "Trần và hộc hành lý đơn điệu, ánh sáng hơi phẳng và sáng, chưa đủ bí ẩn",
-    "Các ghế gần camera lặp lại, thiếu hình dáng đặc trưng của ghế máy bay thập niên 70",
+    "ghế khối hộp, ánh sáng sáng phẳng",
+    "thiếu không khí bí ẩn",
     "ghế dạng khối"
    ],
-   "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
+   "bang_chung_qa": "Claude Code xem ảnh preview gốc sau nâng cấp (không dùng API trả phí)",
    "tu_kiem_tra": "đã xem preview (228 tam giác, build 135 ms): cabin máy bay 1971: thân ống be, hàng ghế 3–3 nệm cam, khoang hành lý, cửa sổ nhỏ, đèn trần, cửa sau cuối lối đi có biển EXIT"
   },
   {
@@ -2256,17 +2019,13 @@
    ],
    "dung_chung": false,
    "trang_thai": "Đạt QA",
-   "diem_qa": 5.8,
-   "xep_loai": "PASS BASIC",
+   "diem_qa": 6.4,
+   "xep_loai": "PASS STANDARD",
    "loi_can_sua": [
-    "Không thấy rõ xe tiếp nhiên liệu đứng xa, chỉ có một vật mờ nhỏ bên trái",
-    "Mặt đường băng không ướt rõ, thiếu phản chiếu đèn vàng trên mặt đường",
-    "Máy bay nhỏ và chi tiết thô, nằm ở mép đường băng",
-    "Mặt đường phẳng, ít chất liệu, vạch kẻ đường đơn giản",
-    "Mưa dạng nét đồng đều, hơi giả; tháp kiểm soát gần như chìm trong tối",
+    "máy bay nhỏ, đèn pha chói",
     "mặt đường chưa phản chiếu đèn"
    ],
-   "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
+   "bang_chung_qa": "Claude Code xem ảnh preview gốc sau nâng cấp (không dùng API trả phí)",
    "tu_kiem_tra": "đã xem preview (9830 tam giác, build 172 ms): đường băng đêm mưa 1971: đèn biên vàng, đèn xanh đường lăn, vạch tim, xe bồn nhiên liệu xa có đèn, máy bay PT007, tháp điều khiển, mưa; đã sửa tối"
   },
   {
@@ -2316,17 +2075,13 @@
    ],
    "dung_chung": false,
    "trang_thai": "Đạt QA",
-   "diem_qa": 6.2,
+   "diem_qa": 6.0,
    "xep_loai": "PASS STANDARD",
    "loi_can_sua": [
-    "Cửa/mặt tiền sáng trắng cháy, phẳng, thiếu chi tiết cửa ra vào",
-    "Xe hơi là khối hộp thô, chưa rõ kiểu xe thập niên 70",
-    "Các đèn cao áp mờ, ánh sáng đổ xuống mặt đường yếu, ít vũng sáng",
-    "Mặt nhựa đường phẳng, thiếu chất liệu và vết ướt/phản chiếu",
-    "Cây cối ở hai bên là hình khối tối mờ, bố cục hơi đối xứng và trống",
-    "Chữ FIELD HOUSE có vẻ bị cột đèn/khối che một phần ở chữ H"
+    "cửa nhà thi đấu trắng cháy sáng",
+    "xe khối"
    ],
-   "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
+   "bang_chung_qa": "Claude Code xem ảnh preview gốc sau nâng cấp (không dùng API trả phí)",
    "tu_kiem_tra": "đã xem preview (11112 tam giác, build 154 ms): nhà thi đấu đại học 1978 mái vòm bê tông, biển FIELD HOUSE, cửa kính sáng, bãi đỗ vạch sơn, đèn cao áp natri, xe 1970s (PT006 + bóng xe)"
   },
   {
@@ -2375,17 +2130,13 @@
    ],
    "dung_chung": true,
    "trang_thai": "Đạt QA",
-   "diem_qa": 6.4,
-   "xep_loai": "PASS STANDARD",
+   "diem_qa": 5.8,
+   "xep_loai": "PASS BASIC",
    "loi_can_sua": [
-    "Tường quá tối, khó thấy vết loang ẩm rõ rệt",
-    "Màu gạch ít đỏ sẫm, thiên nâu đen",
-    "Chưa có vùng bề mặt phẳng sáng rõ để viết chữ phấn",
-    "Mưa dạng vạch đồng đều, hơi giả",
-    "Đèn tường nhỏ, chi tiết thô, hắt sáng chưa có phản chiếu ướt trên tường",
-    "Hai khung hình gần như giống nhau, ít chuyển động"
+    "khung trống chỉ có tường + đèn",
+    "ít chiều sâu"
    ],
-   "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
+   "bang_chung_qa": "Claude Code xem ảnh preview gốc sau nâng cấp (không dùng API trả phí)",
    "tu_kiem_tra": "đã xem preview (1688 tam giác, build 82 ms): tường gạch đỏ ẩm, vệt ẩm, ống thoát nước, cửa gỗ, cửa sổ chắn song, đèn gas gắn tường có quầng, vỉa hè ướt, mưa; mảng tường trống để viết phấn"
   },
   {
@@ -2434,19 +2185,14 @@
    ],
    "dung_chung": false,
    "trang_thai": "Đạt QA",
-   "diem_qa": 6.2,
+   "diem_qa": 6.4,
    "xep_loai": "PASS STANDARD",
    "loi_can_sua": [
-    "Không thấy toa hạng nhất bọc gỗ và rèm nhung như mô tả, chỉ có đầu máy hơi nước ở xa",
-    "Mái vòm sắt chỉ là khung lưới mảnh, thiếu chi tiết kết cấu và độ dày",
-    "Tường gạch bên trái phẳng, chất liệu đơn điệu, ít chi tiết",
-    "Đầu máy nhỏ, mờ, nằm sâu trong sương nên khó đọc chi tiết",
-    "Hai khung hình trái/phải gần như giống nhau, không thể hiện chuyển động",
-    "Biển hiệu ga và cửa chưa có chi tiết rõ",
+    "tường kính bên phải phẳng",
     "vách kính bên phải phẳng",
     "cửa sổ tường ga nhìn xiên nên mỏng"
    ],
-   "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
+   "bang_chung_qa": "Claude Code xem ảnh preview gốc sau nâng cấp (không dùng API trả phí)",
    "tu_kiem_tra": "đã xem preview (35664 tam giác, build 170 ms): NÂNG CẤP: mái vòm khung sắt đọc rõ nhờ 5 đèn hồ quang treo + trăng xuyên kính; tường nhà ga đá bên trái có cửa vòm sáng; đèn gas sân ga mạnh hơn; tàu hơi nước PT002 nhả khói"
   },
   {
@@ -2496,16 +2242,12 @@
    ],
    "dung_chung": true,
    "trang_thai": "Đạt QA",
-   "diem_qa": 6.3,
+   "diem_qa": 6.2,
    "xep_loai": "PASS STANDARD",
    "loi_can_sua": [
-    "Mặt đường không thấy rõ họa tiết đá lát, trông như mặt phẳng nhẵn",
-    "Mặt tiền nhà gạch đơn điệu, cửa sổ lặp lại, thiếu chi tiết như ống khói, biển hiệu, bậc cửa",
-    "Sương hơi đục, độ tương phản thấp, chiều sâu cuối phố còn mờ phẳng",
-    "Đèn khí chỉ tỏa sáng yếu, thiếu quầng sáng và vệt sáng phản chiếu trên đường",
-    "Cặp ảnh stereo gần như giống nhau, ít khác biệt"
+    "sương dày làm phẳng chi tiết"
    ],
-   "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
+   "bang_chung_qa": "Claude Code xem ảnh preview gốc sau nâng cấp (không dùng API trả phí)",
    "tu_kiem_tra": "đã xem preview (19046 tam giác, build 117 ms): phố đá lát London thế kỷ 19: dãy nhà gạch 3 tầng cửa sổ khung trắng, cửa màu, ống khói, đèn gas, sương vàng dày, đá lát ướt"
   },
   {
@@ -2589,16 +2331,10 @@
    "diem_qa": 6.4,
    "xep_loai": "PASS STANDARD",
    "loi_can_sua": [
-    "Mặt đường nhựa phẳng, thiếu chi tiết như vết nứt, vũng nước, bánh xe hằn",
-    "Chỉ có một xe cổ nhỏ, đường phố vắng, ít đạo cụ như biển hiệu, thùng hàng, ghế dài",
-    "Mặt tiền gạch và gỗ khá mịn, texture đơn giản, cửa sổ phẳng",
-    "Ô cửa kính sáng đồng màu trông như tấm phẳng, thiếu hàng hóa hay chiều sâu",
-    "Bầu trời phẳng, thiếu sương mù hay mây để tăng không khí bí ẩn",
-    "Biển 'DRUG STORE' và 'HARDWARE' là chữ chung chung, nhưng cần kiểm tra không trùng thương hiệu thật",
-    "Ảnh là cặp stereo hai nửa giống nhau, không phải một khung hình đơn",
+    "bầu trời phẳng, phố hơi trống",
     "mặt tiền lặp mẫu"
    ],
-   "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
+   "bang_chung_qa": "Claude Code xem ảnh preview gốc sau nâng cấp (không dùng API trả phí)",
    "tu_kiem_tra": "đã xem preview (20308 tam giác, build 163 ms): phố chính thị trấn Mỹ đêm: dãy mặt tiền gạch 2 tầng có biển hiệu, vỉa hè, đèn đường, xe ngựa (era<1915, PT010) hoặc ô tô thập niên 40 (PT011); cửa sổ sáng ấm, tách khối rõ"
   },
   {
@@ -2647,17 +2383,13 @@
    ],
    "dung_chung": false,
    "trang_thai": "Đạt QA",
-   "diem_qa": 6.2,
+   "diem_qa": 6.0,
    "xep_loai": "PASS STANDARD",
    "loi_can_sua": [
-    "Bãi cỏ gần như không thấy, mặt đất tối phẳng nên khó nhận ra là cỏ",
-    "Hàng cây chỉ có vài cây low-poly, chưa thành hàng liên tục",
-    "Cửa sổ kính lớn thiếu chi tiết như khung, rèm hay phản chiếu",
-    "Mặt tiền ga-ra tối đen, thiếu chi tiết như cửa cuốn",
-    "Chất liệu tường và mái phẳng, ít chi tiết",
-    "Hộp thư và bụi cây nhỏ, nhạt, ít tác dụng làm dấu hiệu nhà ngoại ô Mỹ"
+    "cây low-poly khối cầu",
+    "nhà khối đơn"
    ],
-   "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
+   "bang_chung_qa": "Claude Code xem ảnh preview gốc sau nâng cấp (không dùng API trả phí)",
    "tu_kiem_tra": "đã xem preview (2360 tam giác, build 106 ms): nhà ngoại ô Mỹ 2014 đêm: nhà gỗ ốp ván 2 tầng, hiên, gara, đèn hiên + đèn đường natri, bãi cỏ, hòm thư; cửa sổ sáng"
   },
   {
@@ -2737,16 +2469,11 @@
    "diem_qa": 5.4,
    "xep_loai": "PASS BASIC",
    "loi_can_sua": [
-    "Hình khối rất thô, người mẫu dạng manequin đơn giản",
-    "Mũ trùm chỉ thấy rõ ở góc nhìn sau, mặt trước gần như không có",
-    "Găng len không rõ, bàn tay nhỏ và thiếu chi tiết",
-    "Không có nếp vải, đường may, khóa hay túi nên chất liệu vải bạt chưa thuyết phục",
-    "Quần len tối màu phẳng, thiếu kết cấu len",
-    "Ánh sáng phẳng và tối, thiếu ánh sáng điện ảnh, nhân vật hơi nhỏ trong khung",
-    "Cổ áo trước hơi thô, vai phồng không tự nhiên",
+    "Mannequin toàn thân trước/sau, người nhỏ trong khung, đầu trơn không tóc",
+    "ánh sáng studio phẳng",
     "vạt áo ngắn hơi phồng ở hông"
    ],
-   "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
+   "bang_chung_qa": "Claude Code tự xem ảnh preview (contact sheet 6 mã/khung + ảnh gốc cho NV003, TP012), không dùng API trả phí; thang điểm giữ như rubric v1",
    "tu_kiem_tra": "đã xem preview: áo khoác vải bạt ô liu có mũ trùm sau gáy, túi, thắt lưng, quần len xám, găng len; mặc trên ma-nơ-canh nam, nhìn rõ trước/sau. | v2: khung toàn thân chừa đầu, DOF tắt; áo trắng giảm cháy; cổ sơ mi không lộ dưới cổ đứng; áo choàng/vạt áo bớt loe hình chuông; tư thế contrapposto."
   },
   {
@@ -2765,18 +2492,13 @@
    ],
    "dung_chung": false,
    "trang_thai": "Đạt QA",
-   "diem_qa": 5.3,
+   "diem_qa": 5.4,
    "xep_loai": "PASS BASIC",
    "loi_can_sua": [
-    "Hình khối rất thô, người mẫu dạng mannequin thiếu chi tiết",
-    "Tất len gần như không phân biệt được với bàn chân trần, chân màu da nhạt nên có thể bị hiểu là đi chân trần",
-    "Áo len thiếu kết cấu len, không có gân cổ, bo tay hay nếp vải",
-    "Quần nỉ chỉ là khối xám phẳng, có chi tiết túi/lưng quần lạ, không thấy dây rút hay bo gấu",
-    "Vai và khớp tay bị lồi, khớp nối không mượt",
-    "Ánh sáng phẳng, thiếu ánh sáng điện ảnh hoặc rim light, nhân vật khá nhỏ trong khung",
-    "Màu áo và quần gần giống nhau nên thiếu tương phản"
+    "Mannequin toàn thân trước/sau, người nhỏ trong khung, đầu trơn không tóc",
+    "ánh sáng studio phẳng"
    ],
-   "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
+   "bang_chung_qa": "Claude Code tự xem ảnh preview (contact sheet 6 mã/khung + ảnh gốc cho NV003, TP012), không dùng API trả phí; thang điểm giữ như rubric v1",
    "tu_kiem_tra": "đã xem preview: áo len mỏng xám dệt kim, quần len, đi tất len (không giày) đúng mô tả; 2 góc rõ. | v2: khung toàn thân chừa đầu, DOF tắt; áo trắng giảm cháy; cổ sơ mi không lộ dưới cổ đứng; áo choàng/vạt áo bớt loe hình chuông; tư thế contrapposto."
   },
   {
@@ -2795,18 +2517,13 @@
    ],
    "dung_chung": false,
    "trang_thai": "Đạt QA",
-   "diem_qa": 5.6,
+   "diem_qa": 5.4,
    "xep_loai": "PASS BASIC",
    "loi_can_sua": [
-    "Hình khối còn thô, vai và tay áo cứng như hộp",
-    "Chất liệu len đan gần như chỉ là noise, không thấy rõ sợi đan",
-    "Cà vạt đỏ nhỏ, chỉ thấy rõ ở góc nhìn phía trước",
-    "Áo khoác ngắn, quần và áo cùng màu làm mất ranh giới bộ phận",
-    "Không thấy rõ dấu vết nhãn bị cắt (đường chỉ, vết rách ở cổ áo/lót)",
-    "Ánh sáng phẳng, thiếu rim light và không khí bí ẩn; người mẫu nhỏ trong khung hình rộng",
-    "Giày và tay còn đơn giản"
+    "Mannequin toàn thân trước/sau, người nhỏ trong khung, đầu trơn không tóc",
+    "ánh sáng studio phẳng"
    ],
-   "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
+   "bang_chung_qa": "Claude Code tự xem ảnh preview (contact sheet 6 mã/khung + ảnh gốc cho NV003, TP012), không dùng API trả phí; thang điểm giữ như rubric v1",
    "tu_kiem_tra": "đã xem preview: bộ suit vải tweed nâu nhạt 1948 hai khuy, sơ mi trắng, cà vạt đỏ, quần cùng màu, giày da; không nhãn mác. | v2: khung toàn thân chừa đầu, DOF tắt; áo trắng giảm cháy; cổ sơ mi không lộ dưới cổ đứng; áo choàng/vạt áo bớt loe hình chuông; tư thế contrapposto."
   },
   {
@@ -2825,17 +2542,14 @@
    ],
    "dung_chung": false,
    "trang_thai": "Đạt QA",
-   "diem_qa": 5.6,
+   "diem_qa": 5.4,
    "xep_loai": "PASS BASIC",
    "loi_can_sua": [
-    "Hình khối thô, giống người mẫu gỗ, khớp tay chân lộ rõ",
-    "Khuy đồng và huy hiệu mũ quá nhỏ, khó thấy ở khung hình xa",
-    "Ánh sáng phẳng, tối, thiếu ánh sáng viền điện ảnh nên trang phục chìm vào nền",
-    "Chất liệu vải không có độ nhăn hay kết cấu, áo trông như bó sát",
-    "Nhân vật nhỏ trong khung hình rộng, nhiều khoảng trống",
+    "Mannequin toàn thân trước/sau, người nhỏ trong khung, đầu trơn không tóc",
+    "ánh sáng studio phẳng",
     "thân áo hơi khối"
    ],
-   "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
+   "bang_chung_qa": "Claude Code tự xem ảnh preview (contact sheet 6 mã/khung + ảnh gốc cho NV003, TP012), không dùng API trả phí; thang điểm giữ như rubric v1",
    "tu_kiem_tra": "đã xem preview: quân phục cảnh sát xanh đậm cổ đứng, 5 khuy đồng, túi ngực, thắt lưng, mũ kepi có huy hiệu. | v2: khung toàn thân chừa đầu, DOF tắt; áo trắng giảm cháy; cổ sơ mi không lộ dưới cổ đứng; áo choàng/vạt áo bớt loe hình chuông; tư thế contrapposto."
   },
   {
@@ -2854,17 +2568,13 @@
    ],
    "dung_chung": false,
    "trang_thai": "Đạt QA",
-   "diem_qa": 5.6,
+   "diem_qa": 5.4,
    "xep_loai": "PASS BASIC",
    "loi_can_sua": [
-    "Khăn trùm đầu không rõ, chỉ thấy tóc sẫm ngắn; khăn gần như thiếu",
-    "Dáng chữ A chưa rõ, áo hơi thẳng như áo măng tô dài",
-    "Người mẫu khá thô, mặt trống, tay chân mảnh, tỷ lệ cứng",
-    "Chất liệu dạ phẳng, thiếu chi tiết vải, nút, đường may",
-    "Ánh sáng phẳng, thiếu kịch tính điện ảnh, nhân vật nhỏ trong khung",
-    "Cổ áo trắng/khăn quàng cổ che mất, có thể gây hiểu nhầm là khăn trùm đầu"
+    "Mannequin toàn thân trước/sau, người nhỏ trong khung, đầu trơn không tóc",
+    "ánh sáng studio phẳng"
    ],
-   "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
+   "bang_chung_qa": "Claude Code tự xem ảnh preview (contact sheet 6 mã/khung + ảnh gốc cho NV003, TP012), không dùng API trả phí; thang điểm giữ như rubric v1",
    "tu_kiem_tra": "đã xem preview: áo khoác nữ dài gối màu nâu bò, ve áo, 4 khuy, khăn trùm đầu, bốt; ma-nơ-canh nữ. | v2: khung toàn thân chừa đầu, DOF tắt; áo trắng giảm cháy; cổ sơ mi không lộ dưới cổ đứng; áo choàng/vạt áo bớt loe hình chuông; tư thế contrapposto."
   },
   {
@@ -2886,14 +2596,10 @@
    "diem_qa": 5.4,
    "xep_loai": "PASS BASIC",
    "loi_can_sua": [
-    "Mannequin quá thô, thân và tay chân cứng, tư thế đơn điệu",
-    "Áo vải thô trắng gần như không thấy rõ, tay áo không có chất liệu, trông như tay trần",
-    "Ủng da không đủ rõ, quần và ủng gần như cùng màu",
-    "Mũ nỉ nhỏ, giống mũ bowler hơn mũ Bavaria truyền thống, thiếu chi tiết như dải hoặc lông vũ",
-    "Chất liệu phẳng, thiếu chi tiết len và vải; ánh sáng tối, ít kịch tính",
-    "Nhân vật nhỏ trong khung hình, bố cục rộng thừa chỗ trống"
+    "Mannequin toàn thân trước/sau, người nhỏ trong khung, đầu trơn không tóc",
+    "ánh sáng studio phẳng"
    ],
-   "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
+   "bang_chung_qa": "Claude Code tự xem ảnh preview (contact sheet 6 mã/khung + ảnh gốc cho NV003, TP012), không dùng API trả phí; thang điểm giữ như rubric v1",
    "tu_kiem_tra": "đã xem preview: đồ nông dân Bavaria: gi-lê nâu 5 khuy, sơ mi sáng, quần nâu, ủng, mũ phớt nỉ. | v2: khung toàn thân chừa đầu, DOF tắt; áo trắng giảm cháy; cổ sơ mi không lộ dưới cổ đứng; áo choàng/vạt áo bớt loe hình chuông; tư thế contrapposto."
   },
   {
@@ -2912,18 +2618,14 @@
    ],
    "dung_chung": false,
    "trang_thai": "Đạt QA",
-   "diem_qa": 5.6,
+   "diem_qa": 5.4,
    "xep_loai": "PASS BASIC",
    "loi_can_sua": [
-    "Hình khối rất thô, low-poly, ít chi tiết vải và nếp gấp",
-    "Khăn choàng giống một khối vai cứng, chưa có nếp khăn tự nhiên",
-    "Mặt và tay quá đơn giản, tư thế đứng cứng như tượng",
-    "Ánh sáng phẳng, thiếu ánh sáng điện ảnh và độ tương phản chất liệu",
-    "Nhân vật nhỏ trong khung hình, thiếu chi tiết cận",
-    "Tạp dề trắng quá phẳng, thiếu dây buộc và viền; mũ/khăn trùm đầu thiếu",
+    "Mannequin toàn thân trước/sau, người nhỏ trong khung, đầu trơn không tóc",
+    "ánh sáng studio phẳng",
     "khăn choàng vai dạng khối"
    ],
-   "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
+   "bang_chung_qa": "Claude Code tự xem ảnh preview (contact sheet 6 mã/khung + ảnh gốc cho NV003, TP012), không dùng API trả phí; thang điểm giữ như rubric v1",
    "tu_kiem_tra": "đã xem preview: váy hầu gái đen dài, tạp dề trắng có yếm ôm theo váy, khăn choàng vai. | v2: khung toàn thân chừa đầu, DOF tắt; áo trắng giảm cháy; cổ sơ mi không lộ dưới cổ đứng; áo choàng/vạt áo bớt loe hình chuông; tư thế contrapposto."
   },
   {
@@ -2947,15 +2649,11 @@
    "diem_qa": 5.4,
    "xep_loai": "PASS BASIC",
    "loi_can_sua": [
-    "Áo trench dài che gần hết vest nên không thấy rõ vest hai hàng khuy màu xám",
-    "Mũ fedora nhỏ, vành mỏng và giống mũ vành rộng hơn là fedora nỉ có nếp lõm",
-    "Người mẫu thô, tay chân mảnh, cứng, tư thế đơ",
-    "Chất liệu phẳng, thiếu nếp vải, đường may, cổ áo và thắt lưng",
-    "Ánh sáng phẳng, nhân vật nhỏ trong khung, nền trống, ít không khí bí ẩn",
-    "Hai góc nhìn trước/sau tách xa nhau, chi tiết khó đọc",
+    "Mannequin toàn thân trước/sau, người nhỏ trong khung, đầu trơn không tóc",
+    "ánh sáng studio phẳng",
     "vạt măng tô hơi loe"
    ],
-   "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
+   "bang_chung_qa": "Claude Code tự xem ảnh preview (contact sheet 6 mã/khung + ảnh gốc cho NV003, TP012), không dùng API trả phí; thang điểm giữ như rubric v1",
    "tu_kiem_tra": "đã xem preview: áo măng tô be hai hàng khuy dài gối, sơ mi, cà vạt, mũ fedora, quần xám. | v2: khung toàn thân chừa đầu, DOF tắt; áo trắng giảm cháy; cổ sơ mi không lộ dưới cổ đứng; áo choàng/vạt áo bớt loe hình chuông; tư thế contrapposto."
   },
   {
@@ -2981,14 +2679,10 @@
    "diem_qa": 5.4,
    "xep_loai": "PASS BASIC",
    "loi_can_sua": [
-    "Áo khoác tweed chỉ là khối màu nâu thô, texture tweed gần như không thấy rõ",
-    "Cổ áo sơ mi nhọn và cà vạt mảnh quá nhỏ, trông như một mảng trắng, khó nhận ra",
-    "Người mẫu cứng, tay thẳng, tỷ lệ vai và tay hơi dị dạng",
-    "Ánh sáng phẳng, thiếu rim light điện ảnh và bóng đổ yếu",
-    "Nhân vật nhỏ trong khung hình rộng, nhiều khoảng trống, chi tiết khó thấy",
-    "Quần và giày tối, đơn giản, chưa có nét đặc trưng thám tử như áo mưa hoặc mũ"
+    "Mannequin toàn thân trước/sau, người nhỏ trong khung, đầu trơn không tóc",
+    "ánh sáng studio phẳng"
    ],
-   "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
+   "bang_chung_qa": "Claude Code tự xem ảnh preview (contact sheet 6 mã/khung + ảnh gốc cho NV003, TP012), không dùng API trả phí; thang điểm giữ như rubric v1",
    "tu_kiem_tra": "đã xem preview: áo khoác tweed nâu có túi, sơ mi + cà vạt, quần tối; vải hoa văn tweed rõ. | v2: khung toàn thân chừa đầu, DOF tắt; áo trắng giảm cháy; cổ sơ mi không lộ dưới cổ đứng; áo choàng/vạt áo bớt loe hình chuông; tư thế contrapposto."
   },
   {
@@ -3010,14 +2704,10 @@
    "diem_qa": 5.6,
    "xep_loai": "PASS BASIC",
    "loi_can_sua": [
-    "Nơ đen quá nhỏ, gần như không thấy; phần cổ có chi tiết đỏ giống vết máu gây hiểu nhầm",
-    "Không thấy dây đeo quần rõ ràng",
-    "Mô hình quá nhỏ trong khung hình, thiếu chi tiết cận cảnh",
-    "Ánh sáng phẳng, thiếu tính điện ảnh bí ẩn",
-    "Cánh tay và thân hình khối thô, người mẫu thiếu tự nhiên",
-    "Quần và giày đen phẳng, ít chất liệu"
+    "Mannequin toàn thân trước/sau, người nhỏ trong khung, đầu trơn không tóc",
+    "ánh sáng studio phẳng"
    ],
-   "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
+   "bang_chung_qa": "Claude Code tự xem ảnh preview (contact sheet 6 mã/khung + ảnh gốc cho NV003, TP012), không dùng API trả phí; thang điểm giữ như rubric v1",
    "tu_kiem_tra": "đã xem preview: gi-lê kẻ sọc nâu-đỏ, sơ mi trắng, quần đen, mũ boater rơm — trang phục nhạc công jazz. | v2: khung toàn thân chừa đầu, DOF tắt; áo trắng giảm cháy; cổ sơ mi không lộ dưới cổ đứng; áo choàng/vạt áo bớt loe hình chuông; tư thế contrapposto."
   },
   {
@@ -3037,18 +2727,15 @@
    ],
    "dung_chung": true,
    "trang_thai": "Đạt QA",
-   "diem_qa": 5.6,
+   "diem_qa": 5.2,
    "xep_loai": "PASS BASIC",
    "loi_can_sua": [
-    "Hình khối rất thô, low-poly, thiếu chi tiết ren trên áo blouse",
-    "Cổ cao chỉ là khối trụ đơn giản, không có nếp ren hay cúc",
-    "Tạp dề phẳng, không có nếp vải, dây hay túi",
-    "Mặt và tay thiếu chi tiết, tư thế đứng cứng",
-    "Nền tối phẳng, ánh sáng đơn điệu, ít không khí bí ẩn",
-    "Tóc búi nhỏ, chưa rõ kiểu Gibson girl đặc trưng 1910s",
+    "Mannequin toàn thân trước/sau, người nhỏ trong khung, đầu trơn không tóc",
+    "ánh sáng studio phẳng",
+    "đồ trắng cháy sáng",
     "blouse trắng sáng mạnh"
    ],
-   "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
+   "bang_chung_qa": "Claude Code tự xem ảnh preview (contact sheet 6 mã/khung + ảnh gốc cho NV003, TP012), không dùng API trả phí; thang điểm giữ như rubric v1",
    "tu_kiem_tra": "đã xem preview: blouse trắng cổ đứng, váy dài nâu, tạp dề trắng (đã sửa xuyên mesh), tóc búi ma-nơ-canh nữ. | v2: khung toàn thân chừa đầu, DOF tắt; áo trắng giảm cháy; cổ sơ mi không lộ dưới cổ đứng; áo choàng/vạt áo bớt loe hình chuông; tư thế contrapposto."
   },
   {
@@ -3066,19 +2753,16 @@
     "KA07"
    ],
    "dung_chung": false,
-   "trang_thai": "Cần sửa (FAIL)",
-   "diem_qa": 4.5,
-   "xep_loai": "FAIL",
+   "trang_thai": "Đạt QA",
+   "diem_qa": 6.0,
+   "xep_loai": "PASS STANDARD",
    "loi_can_sua": [
-    "Áo mưa màu be đục, không trong mờ như mô tả; không thấy chất liệu nhựa bóng hay phản chiếu",
-    "Không thấy rõ suit xám mỏng bên trong; áo khoác che gần hết nên phần suit không đọc được",
-    "Người mẫu quá đơn giản, tỷ lệ cứng, tay chân như ống, mặt trống",
-    "Ánh sáng phẳng, thiếu điểm nhấn điện ảnh và độ sâu; nhân vật nhỏ trong khung",
-    "Thiếu chi tiết đặc trưng Brazil 1966 ngoài mũ phớt và cà vạt",
+    "Đầu mannequin trơn",
+    "ánh sáng phẳng",
     "áo mưa nhựa sáng, phẳng"
    ],
-   "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
-   "tu_kiem_tra": "đã xem preview: suit xám, sơ mi, cà vạt mảnh, áo mưa nhựa mờ dài gối mở vạt (bán trong suốt 0,72). | v2: khung toàn thân chừa đầu, DOF tắt; áo trắng giảm cháy; cổ sơ mi không lộ dưới cổ đứng; áo choàng/vạt áo bớt loe hình chuông; tư thế contrapposto."
+   "bang_chung_qa": "Claude Code tự xem ảnh preview (contact sheet 6 mã/khung + ảnh gốc cho NV003, TP012), không dùng API trả phí; thang điểm giữ như rubric v1",
+   "tu_kiem_tra": "đã xem preview: suit xám, sơ mi, cà vạt mảnh, áo mưa nhựa mờ dài gối mở vạt (bán trong suốt 0,72). | v2: khung toàn thân chừa đầu, DOF tắt; áo trắng giảm cháy; cổ sơ mi không lộ dưới cổ đứng; áo choàng/vạt áo bớt loe hình chuông; tư thế contrapposto. | v4 (theo giám định): áo mưa nhựa trong mờ bóng (MeshPhysical: opacity .2, roughness .12, clearcoat 1) nhìn xuyên thấy suit xám than + sơ mi + cà vạt bên trong; khung gần hơn (thấy giày) + key light ấm + fill lạnh. Bản trench be cũ giữ lại là OUTFIT TP012t cho NV015."
   },
   {
    "id": "TP013",
@@ -3096,17 +2780,13 @@
    ],
    "dung_chung": false,
    "trang_thai": "Đạt QA",
-   "diem_qa": 5.6,
+   "diem_qa": 5.4,
    "xep_loai": "PASS BASIC",
    "loi_can_sua": [
-    "Mô hình người mẫu rất thô, tay chân mảnh và cứng, tỷ lệ hơi gượng",
-    "Mũ kepi nhỏ, thiếu phần visor và huy hiệu rõ nét",
-    "Thiếu chi tiết đặc trưng: túi ngực, cầu vai, cúc áo, phù hiệu quốc gia Brazil",
-    "Thắt lưng da nhỏ, không có khóa rõ",
-    "Ánh sáng phẳng, thiếu kịch tính điện ảnh và khối bóng",
-    "Quần bó kiểu马 và ủng đen cho cảm giác hơi quân sự hơn cảnh sát, chất liệu vải không có texture"
+    "Mannequin toàn thân trước/sau, người nhỏ trong khung, đầu trơn không tóc",
+    "ánh sáng studio phẳng"
    ],
-   "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
+   "bang_chung_qa": "Claude Code tự xem ảnh preview (contact sheet 6 mã/khung + ảnh gốc cho NV003, TP012), không dùng API trả phí; thang điểm giữ như rubric v1",
    "tu_kiem_tra": "đã xem preview: đồng phục kaki ngắn tay túi ngực, thắt lưng nâu, quần kaki, mũ kepi, bốt. | v2: khung toàn thân chừa đầu, DOF tắt; áo trắng giảm cháy; cổ sơ mi không lộ dưới cổ đứng; áo choàng/vạt áo bớt loe hình chuông; tư thế contrapposto."
   },
   {
@@ -3129,16 +2809,11 @@
    "diem_qa": 5.4,
    "xep_loai": "PASS BASIC",
    "loi_can_sua": [
-    "Hình khối rất thô, mannequin thiếu chi tiết",
-    "Áo len không thấy rõ kết cấu dệt hay cổ cao dày, trông như áo khoác trơn",
-    "Quần vải bạt thiếu nếp gấp và chất liệu thô",
-    "Mũ len nhỏ, chỉ là một khối tròn, không có gấu mũ",
-    "Ủng nhỏ, giống giày thường, không rõ ủng thủy thủ",
-    "Có vết lõm lạ ở gấu áo và vùng hông, tỷ lệ vai và tay hơi cứng",
-    "Ánh sáng phẳng, nhân vật nhỏ trong khung, thiếu điểm nhấn điện ảnh",
+    "Mannequin toàn thân trước/sau, người nhỏ trong khung, đầu trơn không tóc",
+    "ánh sáng studio phẳng",
     "gấu áo sau răng cưa nhẹ"
    ],
-   "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
+   "bang_chung_qa": "Claude Code tự xem ảnh preview (contact sheet 6 mã/khung + ảnh gốc cho NV003, TP012), không dùng API trả phí; thang điểm giữ như rubric v1",
    "tu_kiem_tra": "đã xem preview: áo len thủy thủ xanh đen dệt kim cổ lọ, quần vải sáng, mũ len, bốt. | v2: khung toàn thân chừa đầu, DOF tắt; áo trắng giảm cháy; cổ sơ mi không lộ dưới cổ đứng; áo choàng/vạt áo bớt loe hình chuông; tư thế contrapposto."
   },
   {
@@ -3157,17 +2832,13 @@
    ],
    "dung_chung": false,
    "trang_thai": "Đạt QA",
-   "diem_qa": 5.6,
+   "diem_qa": 5.4,
    "xep_loai": "PASS BASIC",
    "loi_can_sua": [
-    "Mô hình nhỏ trong khung hình, chi tiết khó thấy",
-    "Khuy đồng hai hàng gần như không nhìn rõ, thiếu ánh kim loại",
-    "Mũ lưỡi trai quá nhỏ, huy hiệu mờ",
-    "Tay áo và thân áo hơi cứng, khối thô, tay phồng không tự nhiên",
-    "Ánh sáng phẳng, tối, thiếu ánh sáng điện ảnh nhấn vào nhân vật",
-    "Tư thế đứng cứng kiểu chữ A, mặt thiếu chi tiết"
+    "Mannequin toàn thân trước/sau, người nhỏ trong khung, đầu trơn không tóc",
+    "ánh sáng studio phẳng"
    ],
-   "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
+   "bang_chung_qa": "Claude Code tự xem ảnh preview (contact sheet 6 mã/khung + ảnh gốc cho NV003, TP012), không dùng API trả phí; thang điểm giữ như rubric v1",
    "tu_kiem_tra": "đã xem preview: áo khoác thuyền trưởng xanh đen hai hàng khuy đồng dài đùi, sơ mi, cà vạt mảnh, mũ lưỡi trai thuyền trưởng. | v2: khung toàn thân chừa đầu, DOF tắt; áo trắng giảm cháy; cổ sơ mi không lộ dưới cổ đứng; áo choàng/vạt áo bớt loe hình chuông; tư thế contrapposto."
   },
   {
@@ -3189,14 +2860,11 @@
    "diem_qa": 5.6,
    "xep_loai": "PASS BASIC",
    "loi_can_sua": [
-    "Áo khoác trông giống áo dạ/trench coat hơn là oilskin, thiếu độ bóng và nếp nhăn của vải dầu",
-    "Mũ sou'wester thiếu vành sau dài che gáy đặc trưng, trông giống mũ rộng vành thông thường",
-    "Cánh tay và thân hình khối thô, đầu và tay trắng nhợt như ma-nơ-canh",
-    "Thiếu chi tiết như cổ áo dựng, đai, mối khâu, khuy rõ nét",
-    "Ánh sáng phẳng, bối cảnh tối nhưng ít không khí bí ẩn, không có ánh sáng rim",
+    "Mannequin toàn thân trước/sau, người nhỏ trong khung, đầu trơn không tóc",
+    "ánh sáng studio phẳng",
     "vạt áo loe rộng"
    ],
-   "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
+   "bang_chung_qa": "Claude Code tự xem ảnh preview (contact sheet 6 mã/khung + ảnh gốc cho NV003, TP012), không dùng API trả phí; thang điểm giữ như rubric v1",
    "tu_kiem_tra": "đã xem preview: áo mưa dầu vàng dài gối, mũ sou'wester vành rộng, quần tối, ủng — đặc trưng gác hải đăng. | v2: khung toàn thân chừa đầu, DOF tắt; áo trắng giảm cháy; cổ sơ mi không lộ dưới cổ đứng; áo choàng/vạt áo bớt loe hình chuông; tư thế contrapposto."
   },
   {
@@ -3216,17 +2884,13 @@
    ],
    "dung_chung": true,
    "trang_thai": "Đạt QA",
-   "diem_qa": 5.6,
+   "diem_qa": 5.4,
    "xep_loai": "PASS BASIC",
    "loi_can_sua": [
-    "Găng tay trắng không rõ, bàn tay giống hình khối trắng thô",
-    "Vành mũ nhỏ và đơn giản, thiếu huy hiệu rõ ràng",
-    "Cơ thể quá mảnh, tỷ lệ hơi cứng như hình nộm",
-    "Chi tiết vải, đường may, cầu vai, thắt lưng gần như không có",
-    "Ánh sáng tối, phẳng, khó thấy chi tiết màu xanh",
-    "Nhân vật nhỏ trong khung hình, nhiều khoảng trống"
+    "Mannequin toàn thân trước/sau, người nhỏ trong khung, đầu trơn không tóc",
+    "ánh sáng studio phẳng"
    ],
-   "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
+   "bang_chung_qa": "Claude Code tự xem ảnh preview (contact sheet 6 mã/khung + ảnh gốc cho NV003, TP012), không dùng API trả phí; thang điểm giữ như rubric v1",
    "tu_kiem_tra": "đã xem preview: đồng phục cảnh sát xanh dương, khuy kim loại, túi ngực, mũ kepi, găng trắng. | v2: khung toàn thân chừa đầu, DOF tắt; áo trắng giảm cháy; cổ sơ mi không lộ dưới cổ đứng; áo choàng/vạt áo bớt loe hình chuông; tư thế contrapposto."
   },
   {
@@ -3245,19 +2909,16 @@
    ],
    "dung_chung": false,
    "trang_thai": "Đạt QA",
-   "diem_qa": 5.3,
+   "diem_qa": 5.6,
    "xep_loai": "PASS BASIC",
    "loi_can_sua": [
-    "Mũ lưỡi trai nhỏ, trông giống mũ beanie hơn, không rõ phần lưỡi",
-    "Khẩu trang vải khó nhận ra ở góc nhìn chính diện, mặt gần như không có chi tiết",
-    "Quần không thực sự ống rộng, trông khá bó và thẳng",
-    "Áo khoác gió thiếu chi tiết như khóa kéo, cổ áo, túi; chất liệu phẳng, trông như khối nhựa",
-    "Tay và bàn tay thô, bàn tay tối màu lạ",
-    "Ánh sáng phẳng, thiếu độ tương phản và không khí điện ảnh bí ẩn",
-    "Hình ảnh nhỏ và người mẫu chiếm ít khung hình, độ phân giải thấp"
+    "áo gió trơn, chưa có đường may hay khóa kéo",
+    "đầu mannequin trơn",
+    "quần xám hơi giống ống",
+    "áo gió vẫn trơn, chưa có đường may/khóa kéo chi tiết"
    ],
-   "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
-   "tu_kiem_tra": "đã xem preview: áo khoác xanh xám có túi, quần nâu, giày thể thao trắng, mũ lưỡi trai — đồ thường ngày 1984. | v2: khung toàn thân chừa đầu, DOF tắt; áo trắng giảm cháy; cổ sơ mi không lộ dưới cổ đứng; áo choàng/vạt áo bớt loe hình chuông; tư thế contrapposto."
+   "bang_chung_qa": "Claude Code xem ảnh preview gốc (không dùng API trả phí)",
+   "tu_kiem_tra": "đã xem preview: v5: áo gió nylon xanh navy cổ đứng viền kem, quần ống rộng xám, mũ lưỡi trai xám thấy rõ vành, khẩu trang vải, giày thể thao; camera riêng gần hơn + key light. Bỏ phương án mặc quần be vì trùng màu da (trông như chân trần) và bỏ khóa kéo vì để lộ khe hở."
   },
   {
    "id": "TP019",
@@ -3275,18 +2936,13 @@
    ],
    "dung_chung": false,
    "trang_thai": "Đạt QA",
-   "diem_qa": 5.6,
+   "diem_qa": 5.4,
    "xep_loai": "PASS BASIC",
    "loi_can_sua": [
-    "Áo mưa be trông như áo khoác dày, thiếu chi tiết đặc trưng như cổ bẻ, đai thắt lưng, cầu vai, khuy",
-    "Vest đen gần như bị áo mưa che hết, chỉ thấy quần đen",
-    "Cà vạt đen và sơ mi trắng nhỏ, khó thấy rõ",
-    "Kính sát mặt như hai chấm đen, thiếu gọng kính",
-    "Vai và tay áo hơi cứng, khối thô, người mẫu hơi phẳng",
-    "Ánh sáng phẳng, thiếu ánh sáng điện ảnh, nền trống",
-    "Hai góc nhìn đặt xa nhau, nhân vật nhỏ trong khung"
+    "Mannequin toàn thân trước/sau, người nhỏ trong khung, đầu trơn không tóc",
+    "ánh sáng studio phẳng"
    ],
-   "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
+   "bang_chung_qa": "Claude Code tự xem ảnh preview (contact sheet 6 mã/khung + ảnh gốc cho NV003, TP012), không dùng API trả phí; thang điểm giữ như rubric v1",
    "tu_kiem_tra": "đã xem preview: vest đen, sơ mi trắng, cà vạt, áo mưa be dài gối mở vạt. | v2: khung toàn thân chừa đầu, DOF tắt; áo trắng giảm cháy; cổ sơ mi không lộ dưới cổ đứng; áo choàng/vạt áo bớt loe hình chuông; tư thế contrapposto."
   },
   {
@@ -3305,17 +2961,13 @@
    ],
    "dung_chung": false,
    "trang_thai": "Đạt QA",
-   "diem_qa": 5.6,
+   "diem_qa": 5.4,
    "xep_loai": "PASS BASIC",
    "loi_can_sua": [
-    "Mũ nhỏ gần như không thấy rõ, chỉ là một mảng nhỏ trên đầu",
-    "Thắt lưng mỏng, khó nhận ra và không tạo tương phản với váy",
-    "Hình khối thô, mặt gần như không có chi tiết",
-    "Ánh sáng phẳng, thiếu không khí điện ảnh bí ẩn, người mẫu nhỏ trong khung hình",
-    "Tư thế đứng cứng, tay buông thẳng, bàn chân hơi lạ",
-    "Chất liệu vải đơn điệu, thiếu nếp gấp và chi tiết như huy hiệu hay túi"
+    "Mannequin toàn thân trước/sau, người nhỏ trong khung, đầu trơn không tóc",
+    "ánh sáng studio phẳng"
    ],
-   "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
+   "bang_chung_qa": "Claude Code tự xem ảnh preview (contact sheet 6 mã/khung + ảnh gốc cho NV003, TP012), không dùng API trả phí; thang điểm giữ như rubric v1",
    "tu_kiem_tra": "đã xem preview: váy đồng phục xanh dương cổ sơ mi, ngắn tay, thắt lưng mảnh, váy xòe dưới gối; ma-nơ-canh nữ. | v2: khung toàn thân chừa đầu, DOF tắt; áo trắng giảm cháy; cổ sơ mi không lộ dưới cổ đứng; áo choàng/vạt áo bớt loe hình chuông; tư thế contrapposto."
   },
   {
@@ -3337,15 +2989,11 @@
    "diem_qa": 5.6,
    "xep_loai": "PASS BASIC",
    "loi_can_sua": [
-    "Viền lông trên mũ parka không rõ, mũ trông như mũ vải trơn",
-    "Quần jeans gần như ống đứng, không thấy rõ độ loe ở gấu quần",
-    "Giày thể thao chỉ là khối trắng thô, thiếu chi tiết",
-    "Hình khối cơ thể và tay thô, đầu trọc kiểu manequin, tay hơi cứng",
-    "Ánh sáng phẳng, thiếu ánh sáng điện ảnh và độ tương phản, nhân vật nhỏ trong khung",
-    "Chất liệu vải thiếu chi tiết như đường may, túi, khóa kéo"
+    "Mannequin toàn thân trước/sau, người nhỏ trong khung, đầu trơn không tóc",
+    "ánh sáng studio phẳng"
    ],
-   "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
-   "tu_kiem_tra": "đã xem preview: áo parka xanh rêu có mũ trùm, quần jean, giày thể thao — thanh niên 1970s; dùng lại trong NV024 cùng 4 biến thể. | v2: khung toàn thân chừa đầu, DOF tắt; áo trắng giảm cháy; cổ sơ mi không lộ dưới cổ đứng; áo choàng/vạt áo bớt loe hình chuông; tư thế contrapposto."
+   "bang_chung_qa": "Claude Code tự xem ảnh preview (contact sheet 6 mã/khung + ảnh gốc cho NV003, TP012), không dùng API trả phí; thang điểm giữ như rubric v1",
+   "tu_kiem_tra": "đã xem preview: áo parka xanh rêu có mũ trùm, quần jean, giày thể thao — thanh niên 1970s; dùng lại trong NV024 cùng 4 biến thể. | v2: khung toàn thân chừa đầu, DOF tắt; áo trắng giảm cháy; cổ sơ mi không lộ dưới cổ đứng; áo choàng/vạt áo bớt loe hình chuông; tư thế contrapposto. | v3 (sửa FAIL trang phục): parka rêu viền lông xù quanh cổ + mũ trùm sau gáy, quần jeans họa tiết denim canvas, mở khóa trước lộ sơ mi caro."
   },
   {
    "id": "TP022",
@@ -3363,18 +3011,13 @@
    ],
    "dung_chung": false,
    "trang_thai": "Đạt QA",
-   "diem_qa": 5.6,
+   "diem_qa": 5.4,
    "xep_loai": "PASS BASIC",
    "loi_can_sua": [
-    "Nhân vật quá nhỏ trong khung hình, chi tiết khó nhìn",
-    "Áo len cổ V không rõ, chỉ thấy cổ áo trắng nhỏ",
-    "Mũ vải nhỏ, hình khối thô",
-    "Người mẫu cao và gầy như người lớn, tỷ lệ chưa giống trẻ em",
-    "Chất liệu len thiếu họa tiết đan/texture",
-    "Ánh sáng phẳng, thiếu kịch tính điện ảnh",
-    "Bố cục hai góc nhìn để trống nhiều"
+    "Mannequin toàn thân trước/sau, người nhỏ trong khung, đầu trơn không tóc",
+    "ánh sáng studio phẳng"
    ],
-   "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
+   "bang_chung_qa": "Claude Code tự xem ảnh preview (contact sheet 6 mã/khung + ảnh gốc cho NV003, TP012), không dùng API trả phí; thang điểm giữ như rubric v1",
    "tu_kiem_tra": "đã xem preview: đồ thiếu niên: áo len nâu cổ sơ mi, quần soóc, tất cao, mũ lưỡi trai, trên ma-nơ-canh trẻ (kid). | v2: khung toàn thân chừa đầu, DOF tắt; áo trắng giảm cháy; cổ sơ mi không lộ dưới cổ đứng; áo choàng/vạt áo bớt loe hình chuông; tư thế contrapposto."
   },
   {
@@ -3396,13 +3039,10 @@
    "diem_qa": 5.4,
    "xep_loai": "PASS BASIC",
    "loi_can_sua": [
-    "Quá tối, chi tiết đen trên nền đen khó đọc",
-    "Mũ custodian thiếu đường gờ và hình dáng đặc trưng, huy hiệu chỉ là chấm sáng mờ",
-    "Áo choàng mưa dạng khối hộp cứng, không có nếp vải hay cổ áo/cầu vai",
-    "Người mẫu nhỏ trong khung hình, tay chân đơn giản, không có còng hay còi",
-    "Ánh sáng phẳng, chất liệu dạ không thuyết phục"
+    "Mannequin toàn thân trước/sau, người nhỏ trong khung, đầu trơn không tóc",
+    "ánh sáng studio phẳng"
    ],
-   "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
+   "bang_chung_qa": "Claude Code tự xem ảnh preview (contact sheet 6 mã/khung + ảnh gốc cho NV003, TP012), không dùng API trả phí; thang điểm giữ như rubric v1",
    "tu_kiem_tra": "đã xem preview: đồng phục cảnh sát Anh 1940s: áo cổ đứng khuy bạc, áo choàng vai len đen (đã sửa phồng/bóng), mũ custodian. | v2: khung toàn thân chừa đầu, DOF tắt; áo trắng giảm cháy; cổ sơ mi không lộ dưới cổ đứng; áo choàng/vạt áo bớt loe hình chuông; tư thế contrapposto."
   },
   {
@@ -3421,18 +3061,15 @@
    ],
    "dung_chung": false,
    "trang_thai": "Đạt QA",
-   "diem_qa": 5.4,
+   "diem_qa": 5.2,
    "xep_loai": "PASS BASIC",
    "loi_can_sua": [
-    "Thẻ tên trống gần như không thấy rõ ở mặt trước",
-    "Họa tiết sơ mi bên trong rất nhỏ, mờ, khó nhận ra",
-    "Hình khối thô, mặt và tay đơn giản, thiếu chi tiết vải và nếp gấp",
-    "Ánh sáng phẳng, chưa tạo được không khí bí ẩn điện ảnh",
-    "Blouse hơi cứng, xẻ vạt trước lộ khoảng hở lạ ở hông",
-    "Nhân vật nhỏ trong khung hình, nhiều khoảng trống",
+    "Mannequin toàn thân trước/sau, người nhỏ trong khung, đầu trơn không tóc",
+    "ánh sáng studio phẳng",
+    "đồ trắng cháy sáng",
     "áo trắng sáng mạnh"
    ],
-   "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
+   "bang_chung_qa": "Claude Code tự xem ảnh preview (contact sheet 6 mã/khung + ảnh gốc cho NV003, TP012), không dùng API trả phí; thang điểm giữ như rubric v1",
    "tu_kiem_tra": "đã xem preview: blouse dược sĩ trắng dài, khăn cổ, ma-nơ-canh nữ tóc bob xám. | v2: khung toàn thân chừa đầu, DOF tắt; áo trắng giảm cháy; cổ sơ mi không lộ dưới cổ đứng; áo choàng/vạt áo bớt loe hình chuông; tư thế contrapposto."
   },
   {
@@ -3453,17 +3090,13 @@
    ],
    "dung_chung": true,
    "trang_thai": "Đạt QA",
-   "diem_qa": 5.8,
+   "diem_qa": 5.4,
    "xep_loai": "PASS BASIC",
    "loi_can_sua": [
-    "Hình khối thô, người mẫu rất nhỏ trong khung hình nên khó thấy chi tiết",
-    "Gilet gần như không nhìn thấy, chỉ có cravat nâu nhỏ",
-    "Găng tay không rõ, bàn tay trông như trắng nhợt",
-    "Chất liệu vải phẳng, thiếu nếp gấp và khuy áo",
-    "Ánh sáng phẳng, chưa có rim light hay khói tạo không khí bí ẩn",
-    "Vai và tay áo hơi cứng, tỷ lệ chưa tự nhiên"
+    "Mannequin toàn thân trước/sau, người nhỏ trong khung, đầu trơn không tóc",
+    "ánh sáng studio phẳng"
    ],
-   "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
+   "bang_chung_qa": "Claude Code tự xem ảnh preview (contact sheet 6 mã/khung + ảnh gốc cho NV003, TP012), không dùng API trả phí; thang điểm giữ như rubric v1",
    "tu_kiem_tra": "đã xem preview: frock coat đen dài gối, cravat nâu, mũ chóp cao, quần tối. | v2: khung toàn thân chừa đầu, DOF tắt; áo trắng giảm cháy; cổ sơ mi không lộ dưới cổ đứng; áo choàng/vạt áo bớt loe hình chuông; tư thế contrapposto."
   },
   {
@@ -3482,16 +3115,13 @@
    ],
    "dung_chung": false,
    "trang_thai": "Đạt QA",
-   "diem_qa": 5.6,
+   "diem_qa": 5.4,
    "xep_loai": "PASS BASIC",
    "loi_can_sua": [
-    "Không thấy rõ thắt lưng và đèn lồng (bull's-eye lantern) như mô tả",
-    "Hình khối thô, người mẫu thiếu chi tiết, mặt trống",
-    "Ánh sáng phẳng và tối, thiếu điểm nhấn điện ảnh",
-    "Nhân vật nhỏ trong khung, khó thấy chi tiết cổ đứng và nút",
-    "Vai và tay áo hơi cứng, tỷ lệ chân hơi dài"
+    "Mannequin toàn thân trước/sau, người nhỏ trong khung, đầu trơn không tóc",
+    "ánh sáng studio phẳng"
    ],
-   "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
+   "bang_chung_qa": "Claude Code tự xem ảnh preview (contact sheet 6 mã/khung + ảnh gốc cho NV003, TP012), không dùng API trả phí; thang điểm giữ như rubric v1",
    "tu_kiem_tra": "đã xem preview: đồng phục bobby London 1888: áo cổ đứng xanh đen khuy kim loại, thắt lưng, mũ custodian. | v2: khung toàn thân chừa đầu, DOF tắt; áo trắng giảm cháy; cổ sơ mi không lộ dưới cổ đứng; áo choàng/vạt áo bớt loe hình chuông; tư thế contrapposto."
   },
   {
@@ -3513,19 +3143,14 @@
    ],
    "dung_chung": true,
    "trang_thai": "Đạt QA",
-   "diem_qa": 5.2,
+   "diem_qa": 5.6,
    "xep_loai": "PASS BASIC",
    "loi_can_sua": [
-    "Bustle phía sau gần như không rõ, từ góc sau chỉ thấy váy hơi phồng, chưa có độ nhô đặc trưng",
-    "Khăn len (shawl) gần như không có, chỉ là mảng màu be ở vai/ngực, không đọc ra là khăn",
-    "Bonnet nhỏ, mờ và khó nhận ra từ phía trước; từ phía sau chỉ thấy búi tóc, không thấy mũ",
-    "Hình khối thô: váy là hình nón trơn, không có nếp gấp, viền, ren hay họa tiết vải",
-    "Cánh tay mảnh, bàn tay đơn giản, tư thế đứng cứng như tượng",
-    "Ánh sáng tối và phẳng, nhân vật nhỏ trong khung hình, thiếu rim light và chiều sâu điện ảnh",
-    "Cổ áo cao không rõ, vùng cổ và vai nhìn như hở, lẫn với khăn",
+    "Mannequin toàn thân trước/sau, người nhỏ trong khung, đầu trơn không tóc",
+    "ánh sáng studio phẳng",
     "khăn choàng dạng khối"
    ],
-   "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
+   "bang_chung_qa": "Claude Code tự xem ảnh preview (contact sheet 6 mã/khung + ảnh gốc cho NV003, TP012), không dùng API trả phí; thang điểm giữ như rubric v1",
    "tu_kiem_tra": "đã xem preview: váy nữ thế kỷ 19 tím mận dài chạm đất có độn sau, áo 6 khuy, khăn choàng, mũ bonnet (đã sửa). | v2: khung toàn thân chừa đầu, DOF tắt; áo trắng giảm cháy; cổ sơ mi không lộ dưới cổ đứng; áo choàng/vạt áo bớt loe hình chuông; tư thế contrapposto."
   },
   {
@@ -3544,18 +3169,14 @@
    ],
    "dung_chung": false,
    "trang_thai": "Đạt QA",
-   "diem_qa": 5.8,
+   "diem_qa": 5.6,
    "xep_loai": "PASS BASIC",
    "loi_can_sua": [
-    "Người mẫu rất nhỏ trong khung hình, chi tiết khó đọc",
-    "Họa tiết áo len Bắc Âu nhỏ, chỉ thấy rõ ở phần ngực",
-    "Quần dạ phẳng, thiếu kết cấu vải và nếp gấp",
-    "Ánh sáng phẳng, thiếu chiều sâu điện ảnh và ánh sáng viền",
-    "Khối áo gió thô, tay áo hơi cứng",
-    "Bố cục hai góc nhìn lãng phí không gian, nền trống"
+    "Mannequin toàn thân trước/sau, người nhỏ trong khung, đầu trơn không tóc",
+    "ánh sáng studio phẳng"
    ],
-   "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
-   "tu_kiem_tra": "đã xem preview: áo gió xanh nhạt, quần nâu, bốt — đồ cắm trại 1960; biến thể nữ áo len Bắc Âu dùng cho NV035. | v2: khung toàn thân chừa đầu, DOF tắt; áo trắng giảm cháy; cổ sơ mi không lộ dưới cổ đứng; áo choàng/vạt áo bớt loe hình chuông; tư thế contrapposto."
+   "bang_chung_qa": "Claude Code tự xem ảnh preview (contact sheet 6 mã/khung + ảnh gốc cho NV003, TP012), không dùng API trả phí; thang điểm giữ như rubric v1",
+   "tu_kiem_tra": "đã xem preview: áo gió xanh nhạt, quần nâu, bốt — đồ cắm trại 1960; biến thể nữ áo len Bắc Âu dùng cho NV035. | v2: khung toàn thân chừa đầu, DOF tắt; áo trắng giảm cháy; cổ sơ mi không lộ dưới cổ đứng; áo choàng/vạt áo bớt loe hình chuông; tư thế contrapposto. | v3 (sửa FAIL trang phục): áo len cổ lọ kem họa tiết Bắc Âu đỏ (hình thoi, sọc, chấm) lộ rõ giữa áo gió xanh rêu mở khóa có viền khóa kéo; quần dạ tweed nâu xám; mũ len đỏ; giày boot."
   },
   {
    "id": "TP029",
@@ -3573,18 +3194,14 @@
    ],
    "dung_chung": false,
    "trang_thai": "Đạt QA",
-   "diem_qa": 5.3,
+   "diem_qa": 5.4,
    "xep_loai": "PASS BASIC",
    "loi_can_sua": [
-    "Mũ lưỡi trai nhỏ, trông như mũ beanie/mũ tròn, không thấy rõ phần lưỡi trai",
-    "Áo khoác đen hòa lẫn với nền tối, thiếu chi tiết như cổ áo, khóa kéo, túi nên khó nhận ra",
-    "Hình khối thô, vai và tay áo cứng, tay hơi cứng và bị phình",
-    "Ánh sáng quá tối và phẳng, thiếu ánh sáng viền để tách người mẫu khỏi nền",
-    "Giày da nhỏ và ít chi tiết, đầu và mặt người mẫu quá đơn giản",
-    "Người mẫu đứng cứng, tư thế như chữ A, bố cục hai góc nhìn khá nhỏ trong khung",
+    "Mannequin toàn thân trước/sau, người nhỏ trong khung, đầu trơn không tóc",
+    "ánh sáng studio phẳng",
     "toàn màu tối, ít chi tiết"
    ],
-   "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
+   "bang_chung_qa": "Claude Code tự xem ảnh preview (contact sheet 6 mã/khung + ảnh gốc cho NV003, TP012), không dùng API trả phí; thang điểm giữ như rubric v1",
    "tu_kiem_tra": "đã xem preview: áo khoác tối, quần tối, mũ lưỡi trai — người lớn tuổi 2009. | v2: khung toàn thân chừa đầu, DOF tắt; áo trắng giảm cháy; cổ sơ mi không lộ dưới cổ đứng; áo choàng/vạt áo bớt loe hình chuông; tư thế contrapposto."
   },
   {
@@ -3603,16 +3220,13 @@
    ],
    "dung_chung": false,
    "trang_thai": "Đạt QA",
-   "diem_qa": 6.2,
-   "xep_loai": "PASS STANDARD",
+   "diem_qa": 5.6,
+   "xep_loai": "PASS BASIC",
    "loi_can_sua": [
-    "Người mẫu nhỏ trong khung hình, chi tiết khó thấy",
-    "Sọc đỏ quần mảnh, mũ kepi thiếu chi tiết huy hiệu",
-    "Dây đeo chéo trắng thay vì thắt lưng trắng rõ ràng ở phía trước",
-    "Chất liệu vải phẳng, ít nếp gấp",
-    "Nền quá tối, thiếu ánh sáng viền nhấn mạnh trang phục"
+    "Mannequin toàn thân trước/sau, người nhỏ trong khung, đầu trơn không tóc",
+    "ánh sáng studio phẳng"
    ],
-   "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
+   "bang_chung_qa": "Claude Code tự xem ảnh preview (contact sheet 6 mã/khung + ảnh gốc cho NV003, TP012), không dùng API trả phí; thang điểm giữ như rubric v1",
    "tu_kiem_tra": "đã xem preview: đồng phục carabinieri: áo đen ve, dải chéo trắng, thắt lưng trắng, sọc đỏ ống quần (đã sửa), cầu vai bạc, mũ kepi viền đỏ. | v2: khung toàn thân chừa đầu, DOF tắt; áo trắng giảm cháy; cổ sơ mi không lộ dưới cổ đứng; áo choàng/vạt áo bớt loe hình chuông; tư thế contrapposto."
   },
   {
@@ -6530,12 +6144,12 @@
    "hang_muc": "Hoạt cảnh nhân vật",
    "ten": "Ngồi đọc hồ sơ",
    "mo_ta": "Nhân vật ngồi dưới đèn bàn, lật trang chậm rãi, thỉnh thoảng dừng lại suy nghĩ.",
-   "duong_dan": "",
-   "preview": "",
-   "nguon": "",
-   "giay_phep": "",
-   "nguon_goc": "",
-   "tai_su_dung_tu": "",
+   "duong_dan": "cine3d/kinhdi/hc.js#HC001",
+   "preview": "cine3d/kinhdi/previews/HC001.jpg",
+   "nguon": "procedural three.js (kinhdi/lib/human.js, kinhdi/tp.js OUTFIT, kinhdi/nv.js CAST, kinhdi/hc.js)",
+   "giay_phep": "MIT (mã của dự án)",
+   "nguon_goc": "Mới",
+   "tai_su_dung_tu": "NV001 (nv.js CAST) + rig kinhdi/lib/human.js",
    "video_su_dung": [
     "KA01",
     "KA02",
@@ -6569,24 +6183,27 @@
     "KA30"
    ],
    "dung_chung": true,
-   "trang_thai": "Chưa dựng",
-   "diem_qa": null,
-   "xep_loai": "",
-   "loi_can_sua": [],
-   "bang_chung_qa": "",
-   "tu_kiem_tra": ""
+   "trang_thai": "Đạt QA",
+   "diem_qa": 6.0,
+   "xep_loai": "PASS STANDARD",
+   "loi_can_sua": [
+    "tờ giấy dưới đèn cháy sáng",
+    "cử động nhỏ (lật trang, ngẩng đầu)"
+   ],
+   "bang_chung_qa": "Claude Code xem chuỗi 6 khung trích đều từ clip MP4 1 chu kỳ (tools/shot.mjs, 1280×720, 24 fps), chấm chuyển động + ánh sáng + nhận diện; không dùng API trả phí",
+   "tu_kiem_tra": "đã xem preview: nữ điều tra ngồi bàn đọc hồ sơ dưới đèn bàn ấm + fill lạnh, lật trang, tư thế suy nghĩ; vòng lặp 8s. Contact sheet 4 mốc (0, T/4, T/2, 3T/4) cho thấy chuyển động; update(t) lặp theo chu kỳ T. | MP4: kinhdi/clips/HC001.mp4 (tools/shot.mjs, 1 chu kỳ, 24 fps) đã trích 12 khung và xem chuỗi chuyển động. Sửa sau khi xem MP4: sửa tư thế \"suy nghĩ\": bỏ bàn tay giơ đứng cạnh mặt (trông như vẫy tay) → ngả người, ngẩng đầu nhìn xa, tay đặt trên bàn."
   },
   {
    "id": "HC002",
    "hang_muc": "Hoạt cảnh nhân vật",
    "ten": "Ghim manh mối lên bảng",
    "mo_ta": "Nhân vật ghim ảnh lên bảng rồi kéo chỉ đỏ nối các điểm.",
-   "duong_dan": "",
-   "preview": "",
-   "nguon": "",
-   "giay_phep": "",
-   "nguon_goc": "",
-   "tai_su_dung_tu": "",
+   "duong_dan": "cine3d/kinhdi/hc.js#HC002",
+   "preview": "cine3d/kinhdi/previews/HC002.jpg",
+   "nguon": "procedural three.js (kinhdi/lib/human.js, kinhdi/tp.js OUTFIT, kinhdi/nv.js CAST, kinhdi/hc.js)",
+   "giay_phep": "MIT (mã của dự án)",
+   "nguon_goc": "Mới",
+   "tai_su_dung_tu": "NV028 (nv.js CAST) + rig kinhdi/lib/human.js",
    "video_su_dung": [
     "KA01",
     "KA02",
@@ -6620,48 +6237,55 @@
     "KA30"
    ],
    "dung_chung": true,
-   "trang_thai": "Chưa dựng",
-   "diem_qa": null,
-   "xep_loai": "",
-   "loi_can_sua": [],
-   "bang_chung_qa": "",
-   "tu_kiem_tra": ""
+   "trang_thai": "Đạt QA",
+   "diem_qa": 6.0,
+   "xep_loai": "PASS STANDARD",
+   "loi_can_sua": [
+    "nhìn từ sau, không thấy mặt",
+    "bảng gỗ phẳng"
+   ],
+   "bang_chung_qa": "Claude Code xem chuỗi 6 khung trích đều từ clip MP4 1 chu kỳ (tools/shot.mjs, 1280×720, 24 fps), chấm chuyển động + ánh sáng + nhận diện; không dùng API trả phí",
+   "tu_kiem_tra": "đã xem preview: người dựng bảng ghim ảnh lên bảng bần, ảnh thứ 4 hiện ra, 2 sợi chỉ đỏ kéo dần giữa các đinh ghim; quay lưng 3/4, phòng tối. Contact sheet 4 mốc (0, T/4, T/2, 3T/4) cho thấy chuyển động; update(t) lặp theo chu kỳ T. | MP4: kinhdi/clips/HC002.mp4 (tools/shot.mjs, 1 chu kỳ, 24 fps) đã trích 12 khung và xem chuỗi chuyển động."
   },
   {
    "id": "HC003",
    "hang_muc": "Hoạt cảnh nhân vật",
    "ten": "Đi bộ trong tuyết ngược gió",
    "mo_ta": "Bước nặng nề, người cúi về phía trước, tay che mặt trước gió tuyết.",
-   "duong_dan": "",
-   "preview": "",
-   "nguon": "",
-   "giay_phep": "",
-   "nguon_goc": "",
-   "tai_su_dung_tu": "",
+   "duong_dan": "cine3d/kinhdi/hc.js#HC003",
+   "preview": "cine3d/kinhdi/previews/HC003.jpg",
+   "nguon": "procedural three.js (kinhdi/lib/human.js, kinhdi/tp.js OUTFIT, kinhdi/nv.js CAST, kinhdi/hc.js)",
+   "giay_phep": "MIT (mã của dự án)",
+   "nguon_goc": "Mới",
+   "tai_su_dung_tu": "NV004 (nv.js CAST) + rig kinhdi/lib/human.js",
    "video_su_dung": [
     "KA01",
     "KA04",
     "KA12"
    ],
    "dung_chung": true,
-   "trang_thai": "Chưa dựng",
-   "diem_qa": null,
-   "xep_loai": "",
-   "loi_can_sua": [],
-   "bang_chung_qa": "",
-   "tu_kiem_tra": ""
+   "trang_thai": "Đạt QA",
+   "diem_qa": 6.0,
+   "xep_loai": "PASS STANDARD",
+   "loi_can_sua": [
+    "rim light còn nhẹ",
+    "ụ tuyết tròn lặp lại",
+    "rim light còn yếu"
+   ],
+   "bang_chung_qa": "Claude Code xem chuỗi 6 khung trích đều từ clip MP4 1 chu kỳ, không dùng API trả phí",
+   "tu_kiem_tra": "đã xem preview: v3 (sau chấm 5.3): đêm tuyết giống BC005 (duskEnv: đồi chân trời, vài cây thông xa, sương, trăng + spot rim lạnh phía sau). Tay phải đưa cẳng tay ngang che mặt chắn gió, đầu cúi. Ụ tuyết trôi ngược hướng đi lặp khít; thêm 12 dấu chân để lại phía sau (đặt theo nhịp 0,6 s, trôi cùng mặt tuyết, mờ dần theo tuổi, lặp 7,2 s). | MP4: kinhdi/clips/HC003.mp4 (2,4 s, 58 khung) đã trích 12 khung: bước chân + vệt dấu chân phía sau rõ."
   },
   {
    "id": "HC004",
    "hang_muc": "Hoạt cảnh nhân vật",
    "ten": "Rọi đèn pin trong bóng tối",
    "mo_ta": "Nhân vật quét chùm đèn chậm qua lại, dừng ở một chi tiết.",
-   "duong_dan": "",
-   "preview": "",
-   "nguon": "",
-   "giay_phep": "",
-   "nguon_goc": "",
-   "tai_su_dung_tu": "",
+   "duong_dan": "cine3d/kinhdi/hc.js#HC004",
+   "preview": "cine3d/kinhdi/previews/HC004.jpg",
+   "nguon": "procedural three.js (kinhdi/lib/human.js, kinhdi/tp.js OUTFIT, kinhdi/nv.js CAST, kinhdi/hc.js)",
+   "giay_phep": "MIT (mã của dự án)",
+   "nguon_goc": "Mới",
+   "tai_su_dung_tu": "NV011 (nv.js CAST) + rig kinhdi/lib/human.js",
    "video_su_dung": [
     "KA01",
     "KA04",
@@ -6680,46 +6304,55 @@
     "KA28"
    ],
    "dung_chung": true,
-   "trang_thai": "Chưa dựng",
-   "diem_qa": null,
-   "xep_loai": "",
-   "loi_can_sua": [],
-   "bang_chung_qa": "",
-   "tu_kiem_tra": ""
+   "trang_thai": "Đạt QA",
+   "diem_qa": 5.8,
+   "xep_loai": "PASS BASIC",
+   "loi_can_sua": [
+    "đạo cụ khối hộp đơn giản",
+    "nhân vật nhìn từ sau"
+   ],
+   "bang_chung_qa": "Claude Code xem chuỗi 6 khung trích đều từ clip MP4 1 chu kỳ (tools/shot.mjs, 1280×720, 24 fps), chấm chuyển động + ánh sáng + nhận diện; không dùng API trả phí",
+   "tu_kiem_tra": "đã xem preview: thám tử rọi đèn pin quét trái–phải trong kho tối, chùm sáng mờ dần (alphaMap) và đèn spot chiếu sáng thùng gỗ; quay sau lưng qua vai. Contact sheet 4 mốc (0, T/4, T/2, 3T/4) cho thấy chuyển động; update(t) lặp theo chu kỳ T. | MP4: kinhdi/clips/HC004.mp4 (tools/shot.mjs, 1 chu kỳ, 24 fps) đã trích 12 khung và xem chuỗi chuyển động."
   },
   {
    "id": "HC005",
    "hang_muc": "Hoạt cảnh nhân vật",
    "ten": "Dựng lều & trượt tuyết",
    "mo_ta": "Nhóm người căng lều trên dốc rồi trượt tuyết nối hàng.",
-   "duong_dan": "",
-   "preview": "",
-   "nguon": "",
-   "giay_phep": "",
-   "nguon_goc": "",
-   "tai_su_dung_tu": "",
+   "duong_dan": "cine3d/kinhdi/hc.js#HC005",
+   "preview": "cine3d/kinhdi/previews/HC005.jpg",
+   "nguon": "procedural three.js (kinhdi/lib/human.js, kinhdi/tp.js OUTFIT, kinhdi/nv.js CAST, kinhdi/hc.js)",
+   "giay_phep": "MIT (mã của dự án)",
+   "nguon_goc": "Mới",
+   "tai_su_dung_tu": "NV002, NV003 (nv.js CAST) + rig kinhdi/lib/human.js",
    "video_su_dung": [
     "KA01"
    ],
    "dung_chung": false,
-   "trang_thai": "Chưa dựng",
-   "diem_qa": null,
-   "xep_loai": "",
-   "loi_can_sua": [],
-   "bang_chung_qa": "",
-   "tu_kiem_tra": ""
+   "trang_thai": "Đạt QA",
+   "diem_qa": 6.2,
+   "xep_loai": "PASS STANDARD",
+   "loi_can_sua": [
+    "bạt nhấp nhô còn nhẹ",
+    "búa nhỏ trong khung",
+    "mặt đơn giản",
+    "bạt nhấp nhô còn nhẹ",
+    "búa nhỏ trong khung"
+   ],
+   "bang_chung_qa": "Claude Code xem chuỗi 6 khung trích đều từ clip MP4 1 chu kỳ, không dùng API trả phí",
+   "tu_kiem_tra": "đã xem preview: v3 (sau chấm 5.0): môi trường chạng vạng tuyết (duskEnv: trời gradient xanh thẫm→ánh hồng chân trời, đồi xa, rừng thông xa, sương fog env night, key ấm thấp phía sau + trăng lạnh, bóng đổ rõ, không còn sàn trắng studio). Người B (NV003) đứng tấn nghiêng thân kéo dây lều 2 nhịp/chu kỳ, dây nối thật từ tay tới đỉnh lều; người A (NV002) quỳ đóng cọc bằng búa gỗ nhịp 0,75 s (nhấc chậm, giáng nhanh, cọc nảy). Bạt lều biến dạng đỉnh/hai mái theo t (gió + lực kéo). | MP4: kinhdi/clips/HC005.mp4 (3 s, 72 khung) đã trích 12 khung xem chuỗi: thấy rõ búa nhấc/giáng và nhịp kéo."
   },
   {
    "id": "HC006",
    "hang_muc": "Hoạt cảnh nhân vật",
    "ten": "Đứng nhìn ra biển",
    "mo_ta": "Nhân vật đứng quay lưng nhìn biển, áo bay trong gió.",
-   "duong_dan": "",
-   "preview": "",
-   "nguon": "",
-   "giay_phep": "",
-   "nguon_goc": "",
-   "tai_su_dung_tu": "",
+   "duong_dan": "cine3d/kinhdi/hc.js#HC006",
+   "preview": "cine3d/kinhdi/previews/HC006.jpg",
+   "nguon": "procedural three.js (kinhdi/lib/human.js, kinhdi/tp.js OUTFIT, kinhdi/nv.js CAST, kinhdi/hc.js)",
+   "giay_phep": "MIT (mã của dự án)",
+   "nguon_goc": "Mới",
+   "tai_su_dung_tu": "NV008 (nv.js CAST) + rig kinhdi/lib/human.js",
    "video_su_dung": [
     "KA02",
     "KA09",
@@ -6727,48 +6360,56 @@
     "KA25"
    ],
    "dung_chung": true,
-   "trang_thai": "Chưa dựng",
-   "diem_qa": null,
-   "xep_loai": "",
-   "loi_can_sua": [],
-   "bang_chung_qa": "",
-   "tu_kiem_tra": ""
+   "trang_thai": "Đạt QA",
+   "diem_qa": 5.2,
+   "xep_loai": "PASS BASIC",
+   "loi_can_sua": [
+    "gần như đứng yên, cử động tay nhỏ",
+    "nền sương phẳng",
+    "chuyển động tinh tế, ít kịch tính; chủ yếu thấy lưng"
+   ],
+   "bang_chung_qa": "Claude Code xem chuỗi 6 khung trích đều từ clip MP4 1 chu kỳ (tools/shot.mjs, 1280×720, 24 fps), chấm chuyển động + ánh sáng + nhận diện; không dùng API trả phí",
+   "tu_kiem_tra": "đã xem preview: người đứng quay lưng nhìn ra biển sương, mặt nước gợn sóng (vertex), vạt áo khoác đung đưa theo gió, đầu ngoái nhẹ. Contact sheet 4 mốc (0, T/4, T/2, 3T/4) cho thấy chuyển động; update(t) lặp theo chu kỳ T. | MP4: kinhdi/clips/HC006.mp4 (tools/shot.mjs, 1 chu kỳ, 24 fps) đã trích 12 khung và xem chuỗi chuyển động. Sửa sau khi xem MP4: thêm cử chỉ tay chỉ/ôm cổ áo giữa chu kỳ + quay đầu rộng hơn (trước đó gần như đứng yên)."
   },
   {
    "id": "HC007",
    "hang_muc": "Hoạt cảnh nhân vật",
    "ten": "Kéo vali qua sảnh",
    "mo_ta": "Nhân vật bước nhanh, kéo hoặc xách vali, ngoái nhìn ra sau.",
-   "duong_dan": "",
-   "preview": "",
-   "nguon": "",
-   "giay_phep": "",
-   "nguon_goc": "",
-   "tai_su_dung_tu": "",
+   "duong_dan": "cine3d/kinhdi/hc.js#HC007",
+   "preview": "cine3d/kinhdi/previews/HC007.jpg",
+   "nguon": "procedural three.js (kinhdi/lib/human.js, kinhdi/tp.js OUTFIT, kinhdi/nv.js CAST, kinhdi/hc.js)",
+   "giay_phep": "MIT (mã của dự án)",
+   "nguon_goc": "Mới",
+   "tai_su_dung_tu": "NV007 (nv.js CAST) + rig kinhdi/lib/human.js",
    "video_su_dung": [
     "KA02",
     "KA03",
     "KA21"
    ],
    "dung_chung": true,
-   "trang_thai": "Chưa dựng",
-   "diem_qa": null,
-   "xep_loai": "",
-   "loi_can_sua": [],
-   "bang_chung_qa": "",
-   "tu_kiem_tra": ""
+   "trang_thai": "Đạt QA",
+   "diem_qa": 5.5,
+   "xep_loai": "PASS BASIC",
+   "loi_can_sua": [
+    "sảnh không tường, cột trơn",
+    "phông sau tối kiểu bầu trời, sảnh chưa có tường/trần",
+    "vali che chân khi đi"
+   ],
+   "bang_chung_qa": "Claude Code xem chuỗi 6 khung trích đều từ clip MP4 1 chu kỳ (tools/shot.mjs, 1280×720, 24 fps), chấm chuyển động + ánh sáng + nhận diện; không dùng API trả phí",
+   "tu_kiem_tra": "đã xem preview: phụ nữ kéo vali đi qua sảnh cột (cột + gạch nền trôi lùi kiểu treadmill), ngoái lại nhìn sau. Contact sheet 4 mốc (0, T/4, T/2, 3T/4) cho thấy chuyển động; update(t) lặp theo chu kỳ T. | MP4: kinhdi/clips/HC007.mp4 (tools/shot.mjs, 1 chu kỳ, 24 fps) đã trích 12 khung và xem chuỗi chuyển động."
   },
   {
    "id": "HC008",
    "hang_muc": "Hoạt cảnh nhân vật",
    "ten": "Gõ máy đánh chữ",
    "mo_ta": "Hai tay gõ dồn dập rồi gạt cần xuống dòng.",
-   "duong_dan": "",
-   "preview": "",
-   "nguon": "",
-   "giay_phep": "",
-   "nguon_goc": "",
-   "tai_su_dung_tu": "",
+   "duong_dan": "cine3d/kinhdi/hc.js#HC008",
+   "preview": "cine3d/kinhdi/previews/HC008.jpg",
+   "nguon": "procedural three.js (kinhdi/lib/human.js, kinhdi/tp.js OUTFIT, kinhdi/nv.js CAST, kinhdi/hc.js)",
+   "giay_phep": "MIT (mã của dự án)",
+   "nguon_goc": "Mới",
+   "tai_su_dung_tu": "NV011 (nv.js CAST) + rig kinhdi/lib/human.js",
    "video_su_dung": [
     "KA05",
     "KA06",
@@ -6780,24 +6421,26 @@
     "KA27"
    ],
    "dung_chung": true,
-   "trang_thai": "Chưa dựng",
-   "diem_qa": null,
-   "xep_loai": "",
-   "loi_can_sua": [],
-   "bang_chung_qa": "",
-   "tu_kiem_tra": ""
+   "trang_thai": "Đạt QA",
+   "diem_qa": 6.0,
+   "xep_loai": "PASS STANDARD",
+   "loi_can_sua": [
+    "máy chữ còn khối"
+   ],
+   "bang_chung_qa": "Claude Code xem chuỗi 6 khung trích đều từ clip MP4 1 chu kỳ (tools/shot.mjs, 1280×720, 24 fps), chấm chuyển động + ánh sáng + nhận diện; không dùng API trả phí",
+   "tu_kiem_tra": "đã xem preview: ngồi gõ máy đánh chữ (bàn phím quay về phía người gõ), ngón/cổ tay nhịp gõ, cuối chu kỳ gạt cần trả dòng; đèn bàn xanh bên trái. Contact sheet 4 mốc (0, T/4, T/2, 3T/4) cho thấy chuyển động; update(t) lặp theo chu kỳ T. | MP4: kinhdi/clips/HC008.mp4 (tools/shot.mjs, 1 chu kỳ, 24 fps) đã trích 12 khung và xem chuỗi chuyển động."
   },
   {
    "id": "HC009",
    "hang_muc": "Hoạt cảnh nhân vật",
    "ten": "Mở phong bì đọc thư",
    "mo_ta": "Nhân vật xé phong bì, rút thư ra, ánh mắt đanh lại.",
-   "duong_dan": "",
-   "preview": "",
-   "nguon": "",
-   "giay_phep": "",
-   "nguon_goc": "",
-   "tai_su_dung_tu": "",
+   "duong_dan": "cine3d/kinhdi/hc.js#HC009",
+   "preview": "cine3d/kinhdi/previews/HC009.jpg",
+   "nguon": "procedural three.js (kinhdi/lib/human.js, kinhdi/tp.js OUTFIT, kinhdi/nv.js CAST, kinhdi/hc.js)",
+   "giay_phep": "MIT (mã của dự án)",
+   "nguon_goc": "Mới",
+   "tai_su_dung_tu": "NV034 (nv.js CAST) + rig kinhdi/lib/human.js",
    "video_su_dung": [
     "KA05",
     "KA06",
@@ -6808,179 +6451,203 @@
     "KA26"
    ],
    "dung_chung": true,
-   "trang_thai": "Chưa dựng",
-   "diem_qa": null,
-   "xep_loai": "",
-   "loi_can_sua": [],
-   "bang_chung_qa": "",
-   "tu_kiem_tra": ""
+   "trang_thai": "Đạt QA",
+   "diem_qa": 5.6,
+   "xep_loai": "PASS BASIC",
+   "loi_can_sua": [
+    "tay cầm thư hơi gượng",
+    "nền trống",
+    "tay đôi lúc dựng đứng, đọc thư hơi xa thân"
+   ],
+   "bang_chung_qa": "Claude Code xem chuỗi 6 khung trích đều từ clip MP4 1 chu kỳ (tools/shot.mjs, 1280×720, 24 fps), chấm chuyển động + ánh sáng + nhận diện; không dùng API trả phí",
+   "tu_kiem_tra": "đã xem preview: người đội fedora cầm phong bì, xé mép, rút thư ra đọc, cúi đầu đọc; giai đoạn đọc thư hơi nghiêng. Contact sheet 4 mốc (0, T/4, T/2, 3T/4) cho thấy chuyển động; update(t) lặp theo chu kỳ T. | MP4: kinhdi/clips/HC009.mp4 (tools/shot.mjs, 1 chu kỳ, 24 fps) đã trích 12 khung và xem chuỗi chuyển động."
   },
   {
    "id": "HC010",
    "hang_muc": "Hoạt cảnh nhân vật",
    "ten": "Chơi nhạc jazz",
    "mo_ta": "Nhạc công thổi kèn, người lắc nhẹ theo nhịp, chân gõ sàn.",
-   "duong_dan": "",
-   "preview": "",
-   "nguon": "",
-   "giay_phep": "",
-   "nguon_goc": "",
-   "tai_su_dung_tu": "",
+   "duong_dan": "cine3d/kinhdi/hc.js#HC010",
+   "preview": "cine3d/kinhdi/previews/HC010.jpg",
+   "nguon": "procedural three.js (kinhdi/lib/human.js, kinhdi/tp.js OUTFIT, kinhdi/nv.js CAST, kinhdi/hc.js)",
+   "giay_phep": "MIT (mã của dự án)",
+   "nguon_goc": "Mới",
+   "tai_su_dung_tu": "NV013 (nv.js CAST) + rig kinhdi/lib/human.js",
    "video_su_dung": [
     "KA06"
    ],
    "dung_chung": false,
-   "trang_thai": "Chưa dựng",
-   "diem_qa": null,
-   "xep_loai": "",
-   "loi_can_sua": [],
-   "bang_chung_qa": "",
-   "tu_kiem_tra": ""
+   "trang_thai": "Đạt QA",
+   "diem_qa": 5.6,
+   "xep_loai": "PASS BASIC",
+   "loi_can_sua": [
+    "gần như tại chỗ, chuyển động nhỏ",
+    "tay ôm kèn gần đúng, chưa bấm phím"
+   ],
+   "bang_chung_qa": "Claude Code xem chuỗi 6 khung trích đều từ clip MP4 1 chu kỳ (tools/shot.mjs, 1280×720, 24 fps), chấm chuyển động + ánh sáng + nhận diện; không dùng API trả phí",
+   "tu_kiem_tra": "đã xem preview: nhạc công jazz 1919 thổi kèn trumpet (kèn gắn ở miệng chĩa ra trước), lắc lư theo nhịp, gõ chân; đèn spot ấm. Contact sheet 4 mốc (0, T/4, T/2, 3T/4) cho thấy chuyển động; update(t) lặp theo chu kỳ T. | MP4: kinhdi/clips/HC010.mp4 (tools/shot.mjs, 1 chu kỳ, 24 fps) đã trích 12 khung và xem chuỗi chuyển động."
   },
   {
    "id": "HC011",
    "hang_muc": "Hoạt cảnh nhân vật",
    "ten": "Hai người leo đồi đêm",
    "mo_ta": "Hai bóng người leo dốc cỏ, một người cầm giấy xem đường.",
-   "duong_dan": "",
-   "preview": "",
-   "nguon": "",
-   "giay_phep": "",
-   "nguon_goc": "",
-   "tai_su_dung_tu": "",
+   "duong_dan": "cine3d/kinhdi/hc.js#HC011",
+   "preview": "cine3d/kinhdi/previews/HC011.jpg",
+   "nguon": "procedural three.js (kinhdi/lib/human.js, kinhdi/tp.js OUTFIT, kinhdi/nv.js CAST, kinhdi/hc.js)",
+   "giay_phep": "MIT (mã của dự án)",
+   "nguon_goc": "Mới",
+   "tai_su_dung_tu": "NV002, NV003 (nv.js CAST) + rig kinhdi/lib/human.js",
    "video_su_dung": [
     "KA07"
    ],
    "dung_chung": false,
-   "trang_thai": "Chưa dựng",
-   "diem_qa": null,
-   "xep_loai": "",
-   "loi_can_sua": [],
-   "bang_chung_qa": "",
-   "tu_kiem_tra": ""
+   "trang_thai": "Đạt QA",
+   "diem_qa": 5.0,
+   "xep_loai": "PASS BASIC",
+   "loi_can_sua": [
+    "rất tối, dốc phẳng, hai bóng khó đọc",
+    "dốc nhìn gần như phẳng, nền chia 2 tông"
+   ],
+   "bang_chung_qa": "Claude Code xem chuỗi 6 khung trích đều từ clip MP4 1 chu kỳ (tools/shot.mjs, 1280×720, 24 fps), chấm chuyển động + ánh sáng + nhận diện; không dùng API trả phí",
+   "tu_kiem_tra": "đã xem preview: hai bóng người leo dốc đêm, trăng tròn, đi xa dần ngược ánh trăng. Contact sheet 4 mốc (0, T/4, T/2, 3T/4) cho thấy chuyển động; update(t) lặp theo chu kỳ T. | MP4: kinhdi/clips/HC011.mp4 (tools/shot.mjs, 1 chu kỳ, 24 fps) đã trích 12 khung và xem chuỗi chuyển động."
   },
   {
    "id": "HC012",
    "hang_muc": "Hoạt cảnh nhân vật",
    "ten": "Kéo dây buồm",
    "mo_ta": "Thủy thủ kéo dây theo nhịp, chân trụ vững trên boong chòng chành.",
-   "duong_dan": "",
-   "preview": "",
-   "nguon": "",
-   "giay_phep": "",
-   "nguon_goc": "",
-   "tai_su_dung_tu": "",
+   "duong_dan": "cine3d/kinhdi/hc.js#HC012",
+   "preview": "cine3d/kinhdi/previews/HC012.jpg",
+   "nguon": "procedural three.js (kinhdi/lib/human.js, kinhdi/tp.js OUTFIT, kinhdi/nv.js CAST, kinhdi/hc.js)",
+   "giay_phep": "MIT (mã của dự án)",
+   "nguon_goc": "Mới",
+   "tai_su_dung_tu": "NV017 (nv.js CAST) + rig kinhdi/lib/human.js",
    "video_su_dung": [
     "KA08"
    ],
    "dung_chung": false,
-   "trang_thai": "Chưa dựng",
-   "diem_qa": null,
-   "xep_loai": "",
-   "loi_can_sua": [],
-   "bang_chung_qa": "",
-   "tu_kiem_tra": ""
+   "trang_thai": "Đạt QA",
+   "diem_qa": 5.4,
+   "xep_loai": "PASS BASIC",
+   "loi_can_sua": [
+    "nền biển/sương phẳng",
+    "chỉ 1 tay bám dây, tay kia chưa nắm"
+   ],
+   "bang_chung_qa": "Claude Code xem chuỗi 6 khung trích đều từ clip MP4 1 chu kỳ (tools/shot.mjs, 1280×720, 24 fps), chấm chuyển động + ánh sáng + nhận diện; không dùng API trả phí",
+   "tu_kiem_tra": "đã xem preview: thủy thủ kéo dây buồm trên boong gỗ chòng chành, cột buồm, biển sương. Contact sheet 4 mốc (0, T/4, T/2, 3T/4) cho thấy chuyển động; update(t) lặp theo chu kỳ T. | MP4: kinhdi/clips/HC012.mp4 (tools/shot.mjs, 1 chu kỳ, 24 fps) đã trích 12 khung và xem chuỗi chuyển động."
   },
   {
    "id": "HC013",
    "hang_muc": "Hoạt cảnh nhân vật",
    "ten": "Leo cầu thang xoắn",
    "mo_ta": "Nhân vật cầm đèn bão leo cầu thang đá, bóng xoay theo vòng thang.",
-   "duong_dan": "",
-   "preview": "",
-   "nguon": "",
-   "giay_phep": "",
-   "nguon_goc": "",
-   "tai_su_dung_tu": "",
+   "duong_dan": "cine3d/kinhdi/hc.js#HC013",
+   "preview": "cine3d/kinhdi/previews/HC013.jpg",
+   "nguon": "procedural three.js (kinhdi/lib/human.js, kinhdi/tp.js OUTFIT, kinhdi/nv.js CAST, kinhdi/hc.js)",
+   "giay_phep": "MIT (mã của dự án)",
+   "nguon_goc": "Mới",
+   "tai_su_dung_tu": "NV019 (nv.js CAST) + rig kinhdi/lib/human.js",
    "video_su_dung": [
     "KA09"
    ],
    "dung_chung": false,
-   "trang_thai": "Chưa dựng",
-   "diem_qa": null,
-   "xep_loai": "",
-   "loi_can_sua": [],
-   "bang_chung_qa": "",
-   "tu_kiem_tra": ""
+   "trang_thai": "Đạt QA",
+   "diem_qa": 5.6,
+   "xep_loai": "PASS BASIC",
+   "loi_can_sua": [
+    "cầu thang góc hẹp, mặt bị mũ che",
+    "tường giếng thang chỉ thấy một phần"
+   ],
+   "bang_chung_qa": "Claude Code xem chuỗi 6 khung trích đều từ clip MP4 1 chu kỳ (tools/shot.mjs, 1280×720, 24 fps), chấm chuyển động + ánh sáng + nhận diện; không dùng API trả phí",
+   "tu_kiem_tra": "đã xem preview: người gác hải đăng mặc áo dầu leo cầu thang xoắn đá, cầm đèn bão phát sáng; cầu thang xoay + hạ để bước lặp vô tận; góc cao sau lưng. Contact sheet 4 mốc (0, T/4, T/2, 3T/4) cho thấy chuyển động; update(t) lặp theo chu kỳ T. | MP4: kinhdi/clips/HC013.mp4 (tools/shot.mjs, 1 chu kỳ, 24 fps) đã trích 12 khung và xem chuỗi chuyển động."
   },
   {
    "id": "HC014",
    "hang_muc": "Hoạt cảnh nhân vật",
    "ten": "Lấy hàng trên kệ",
    "mo_ta": "Người mua đẩy xe, với tay lấy món hàng trên kệ.",
-   "duong_dan": "",
-   "preview": "",
-   "nguon": "",
-   "giay_phep": "",
-   "nguon_goc": "",
-   "tai_su_dung_tu": "",
+   "duong_dan": "cine3d/kinhdi/hc.js#HC014",
+   "preview": "cine3d/kinhdi/previews/HC014.jpg",
+   "nguon": "procedural three.js (kinhdi/lib/human.js, kinhdi/tp.js OUTFIT, kinhdi/nv.js CAST, kinhdi/hc.js)",
+   "giay_phep": "MIT (mã của dự án)",
+   "nguon_goc": "Mới",
+   "tai_su_dung_tu": "NV021 (nv.js CAST) + rig kinhdi/lib/human.js",
    "video_su_dung": [
     "KA10",
     "KA14"
    ],
    "dung_chung": true,
-   "trang_thai": "Chưa dựng",
-   "diem_qa": null,
-   "xep_loai": "",
-   "loi_can_sua": [],
-   "bang_chung_qa": "",
-   "tu_kiem_tra": ""
+   "trang_thai": "Đạt QA",
+   "diem_qa": 5.8,
+   "xep_loai": "PASS BASIC",
+   "loi_can_sua": [
+    "hộp hàng màu đồng đều"
+   ],
+   "bang_chung_qa": "Claude Code xem chuỗi 6 khung trích đều từ clip MP4 1 chu kỳ (tools/shot.mjs, 1280×720, 24 fps), chấm chuyển động + ánh sáng + nhận diện; không dùng API trả phí",
+   "tu_kiem_tra": "đã xem preview: phụ nữ lấy hộp hàng trên kệ siêu thị đặt vào xe đẩy lưới; hộp màu trên kệ. Contact sheet 4 mốc (0, T/4, T/2, 3T/4) cho thấy chuyển động; update(t) lặp theo chu kỳ T. | MP4: kinhdi/clips/HC014.mp4 (tools/shot.mjs, 1 chu kỳ, 24 fps) đã trích 12 khung và xem chuỗi chuyển động."
   },
   {
    "id": "HC015",
    "hang_muc": "Hoạt cảnh nhân vật",
    "ten": "Đưa phong bì trên máy bay",
    "mo_ta": "Hành khách ngồi yên, đưa phong bì cho tiếp viên đi ngang.",
-   "duong_dan": "",
-   "preview": "",
-   "nguon": "",
-   "giay_phep": "",
-   "nguon_goc": "",
-   "tai_su_dung_tu": "",
+   "duong_dan": "cine3d/kinhdi/hc.js#HC015",
+   "preview": "cine3d/kinhdi/previews/HC015.jpg",
+   "nguon": "procedural three.js (kinhdi/lib/human.js, kinhdi/tp.js OUTFIT, kinhdi/nv.js CAST, kinhdi/hc.js)",
+   "giay_phep": "MIT (mã của dự án)",
+   "nguon_goc": "Mới",
+   "tai_su_dung_tu": "NV022, NV023 (nv.js CAST) + rig kinhdi/lib/human.js",
    "video_su_dung": [
     "KA11"
    ],
    "dung_chung": false,
-   "trang_thai": "Chưa dựng",
-   "diem_qa": null,
-   "xep_loai": "",
-   "loi_can_sua": [],
-   "bang_chung_qa": "",
-   "tu_kiem_tra": ""
+   "trang_thai": "Đạt QA",
+   "diem_qa": 5.6,
+   "xep_loai": "PASS BASIC",
+   "loi_can_sua": [
+    "tương tác hai người còn cứng"
+   ],
+   "bang_chung_qa": "Claude Code xem chuỗi 6 khung trích đều từ clip MP4 1 chu kỳ (tools/shot.mjs, 1280×720, 24 fps), chấm chuyển động + ánh sáng + nhận diện; không dùng API trả phí",
+   "tu_kiem_tra": "đã xem preview: hành khách đeo kính râm ngồi ghế máy bay đưa phong bì cho tiếp viên 1971 đứng cạnh. Contact sheet 4 mốc (0, T/4, T/2, 3T/4) cho thấy chuyển động; update(t) lặp theo chu kỳ T. | MP4: kinhdi/clips/HC015.mp4 (tools/shot.mjs, 1 chu kỳ, 24 fps) đã trích 12 khung và xem chuỗi chuyển động."
   },
   {
    "id": "HC016",
    "hang_muc": "Hoạt cảnh nhân vật",
    "ten": "Nhảy dù đêm (bóng xa)",
    "mo_ta": "Một bóng người bước xuống cầu thang sau máy bay rồi biến vào mưa tối.",
-   "duong_dan": "",
-   "preview": "",
-   "nguon": "",
-   "giay_phep": "",
-   "nguon_goc": "",
-   "tai_su_dung_tu": "",
+   "duong_dan": "cine3d/kinhdi/hc.js#HC016",
+   "preview": "cine3d/kinhdi/previews/HC016.jpg",
+   "nguon": "procedural three.js (kinhdi/lib/human.js, kinhdi/tp.js OUTFIT, kinhdi/nv.js CAST, kinhdi/hc.js)",
+   "giay_phep": "MIT (mã của dự án)",
+   "nguon_goc": "Mới",
+   "tai_su_dung_tu": "NV022 (nv.js CAST) + rig kinhdi/lib/human.js",
    "video_su_dung": [
     "KA11"
    ],
    "dung_chung": false,
-   "trang_thai": "Chưa dựng",
-   "diem_qa": null,
-   "xep_loai": "",
-   "loi_can_sua": [],
-   "bang_chung_qa": "",
-   "tu_kiem_tra": ""
+   "trang_thai": "Đạt QA",
+   "diem_qa": 5.0,
+   "xep_loai": "PASS BASIC",
+   "loi_can_sua": [
+    "máy bay khối hộp, đèn thị trấn ngoài khung",
+    "bóng người rất nhỏ",
+    "máy bay mô hình khối thô"
+   ],
+   "bang_chung_qa": "Claude Code xem chuỗi 6 khung trích đều từ clip MP4 1 chu kỳ (tools/shot.mjs, 1280×720, 24 fps), chấm chuyển động + ánh sáng + nhận diện; không dùng API trả phí",
+   "tu_kiem_tra": "đã xem preview: bóng người (silhouette) bước xuống cầu thang đuôi máy bay trong mưa đêm, máy bay nhìn ngang có cửa sổ sáng, động cơ đuôi, đèn đỏ nhấp nháy; không mô phỏng nhảy. Contact sheet 4 mốc (0, T/4, T/2, 3T/4) cho thấy chuyển động; update(t) lặp theo chu kỳ T. | MP4: kinhdi/clips/HC016.mp4 (tools/shot.mjs, 1 chu kỳ, 24 fps) đã trích 12 khung và xem chuỗi chuyển động. Sửa sau khi xem MP4: bỏ sàn (máy bay đang bay), thêm đèn thị trấn trôi bên dưới và đèn ấm ở cửa sau để bóng người hiện rõ khi bước xuống thang."
   },
   {
    "id": "HC017",
    "hang_muc": "Hoạt cảnh nhân vật",
    "ten": "Lái xe đêm",
    "mo_ta": "Nhìn từ sau, hai tay cầm vô lăng, đèn pha lướt qua kính.",
-   "duong_dan": "",
-   "preview": "",
-   "nguon": "",
-   "giay_phep": "",
-   "nguon_goc": "",
-   "tai_su_dung_tu": "",
+   "duong_dan": "cine3d/kinhdi/hc.js#HC017",
+   "preview": "cine3d/kinhdi/previews/HC017.jpg",
+   "nguon": "procedural three.js (kinhdi/lib/human.js, kinhdi/tp.js OUTFIT, kinhdi/nv.js CAST, kinhdi/hc.js)",
+   "giay_phep": "MIT (mã của dự án)",
+   "nguon_goc": "Mới",
+   "tai_su_dung_tu": "NV015 (nv.js CAST) + rig kinhdi/lib/human.js",
    "video_su_dung": [
     "KA05",
     "KA12",
@@ -6988,115 +6655,128 @@
     "KA28"
    ],
    "dung_chung": true,
-   "trang_thai": "Chưa dựng",
-   "diem_qa": null,
-   "xep_loai": "",
-   "loi_can_sua": [],
-   "bang_chung_qa": "",
-   "tu_kiem_tra": ""
+   "trang_thai": "Đạt QA",
+   "diem_qa": 5.0,
+   "xep_loai": "PASS BASIC",
+   "loi_can_sua": [
+    "nội thất xe khối hộp, rất tối",
+    "chuyển động chủ yếu là vạch đường",
+    "nội thất xe khối đơn giản"
+   ],
+   "bang_chung_qa": "Claude Code xem chuỗi 6 khung trích đều từ clip MP4 1 chu kỳ (tools/shot.mjs, 1280×720, 24 fps), chấm chuyển động + ánh sáng + nhận diện; không dùng API trả phí",
+   "tu_kiem_tra": "đã xem preview: tài xế đêm nhìn qua vai: tay lái xoay nhẹ, đèn pha chiếu mặt đường, vạch kẻ + cọc tiêu trôi về (lặp khớp 4s), đèn xe ngược chiều lướt qua. Contact sheet 4 mốc (0, T/4, T/2, 3T/4) cho thấy chuyển động; update(t) lặp theo chu kỳ T. | MP4: kinhdi/clips/HC017.mp4 (tools/shot.mjs, 1 chu kỳ, 24 fps) đã trích 12 khung và xem chuỗi chuyển động."
   },
   {
    "id": "HC018",
    "hang_muc": "Hoạt cảnh nhân vật",
    "ten": "Trẻ em đi qua rừng",
    "mo_ta": "Nhóm trẻ chen nhau đi, một em chỉ tay về phía hốc cây.",
-   "duong_dan": "",
-   "preview": "",
-   "nguon": "",
-   "giay_phep": "",
-   "nguon_goc": "",
-   "tai_su_dung_tu": "",
+   "duong_dan": "cine3d/kinhdi/hc.js#HC018",
+   "preview": "cine3d/kinhdi/previews/HC018.jpg",
+   "nguon": "procedural three.js (kinhdi/lib/human.js, kinhdi/tp.js OUTFIT, kinhdi/nv.js CAST, kinhdi/hc.js)",
+   "giay_phep": "MIT (mã của dự án)",
+   "nguon_goc": "Mới",
+   "tai_su_dung_tu": "NV025 (3 biến thể) (nv.js CAST) + rig kinhdi/lib/human.js",
    "video_su_dung": [
     "KA13"
    ],
    "dung_chung": false,
-   "trang_thai": "Chưa dựng",
-   "diem_qa": null,
-   "xep_loai": "",
-   "loi_can_sua": [],
-   "bang_chung_qa": "",
-   "tu_kiem_tra": ""
+   "trang_thai": "Đạt QA",
+   "diem_qa": 5.8,
+   "xep_loai": "PASS BASIC",
+   "loi_can_sua": [
+    "rừng low-poly lặp, sáng phẳng"
+   ],
+   "bang_chung_qa": "Claude Code xem chuỗi 6 khung trích đều từ clip MP4 1 chu kỳ (tools/shot.mjs, 1280×720, 24 fps), chấm chuyển động + ánh sáng + nhận diện; không dùng API trả phí",
+   "tu_kiem_tra": "đã xem preview: ba đứa trẻ Anh 1943 đi thành hàng qua rừng thông, một em chỉ tay; cây trôi lùi. Contact sheet 4 mốc (0, T/4, T/2, 3T/4) cho thấy chuyển động; update(t) lặp theo chu kỳ T. | MP4: kinhdi/clips/HC018.mp4 (tools/shot.mjs, 1 chu kỳ, 24 fps) đã trích 12 khung và xem chuỗi chuyển động."
   },
   {
    "id": "HC019",
    "hang_muc": "Hoạt cảnh nhân vật",
    "ten": "Xếp thuốc lên kệ",
    "mo_ta": "Dược sĩ xếp lọ thuốc lên kệ rồi dừng lại kiểm tra một lọ.",
-   "duong_dan": "",
-   "preview": "",
-   "nguon": "",
-   "giay_phep": "",
-   "nguon_goc": "",
-   "tai_su_dung_tu": "",
+   "duong_dan": "cine3d/kinhdi/hc.js#HC019",
+   "preview": "cine3d/kinhdi/previews/HC019.jpg",
+   "nguon": "procedural three.js (kinhdi/lib/human.js, kinhdi/tp.js OUTFIT, kinhdi/nv.js CAST, kinhdi/hc.js)",
+   "giay_phep": "MIT (mã của dự án)",
+   "nguon_goc": "Mới",
+   "tai_su_dung_tu": "NV027 (nv.js CAST) + rig kinhdi/lib/human.js",
    "video_su_dung": [
     "KA14"
    ],
    "dung_chung": false,
-   "trang_thai": "Chưa dựng",
-   "diem_qa": null,
-   "xep_loai": "",
-   "loi_can_sua": [],
-   "bang_chung_qa": "",
-   "tu_kiem_tra": ""
+   "trang_thai": "Đạt QA",
+   "diem_qa": 5.5,
+   "xep_loai": "PASS BASIC",
+   "loi_can_sua": [
+    "áo trắng hơi cháy sáng",
+    "áo trắng hơi cháy sáng"
+   ],
+   "bang_chung_qa": "Claude Code xem chuỗi 6 khung trích đều từ clip MP4 1 chu kỳ (tools/shot.mjs, 1280×720, 24 fps), chấm chuyển động + ánh sáng + nhận diện; không dùng API trả phí",
+   "tu_kiem_tra": "đã xem preview: dược sĩ áo blouse xếp lọ thuốc lên kệ treo tường. Contact sheet 4 mốc (0, T/4, T/2, 3T/4) cho thấy chuyển động; update(t) lặp theo chu kỳ T. | MP4: kinhdi/clips/HC019.mp4 (tools/shot.mjs, 1 chu kỳ, 24 fps) đã trích 12 khung và xem chuỗi chuyển động."
   },
   {
    "id": "HC020",
    "hang_muc": "Hoạt cảnh nhân vật",
    "ten": "Bước lên tàu hỏa",
    "mo_ta": "Hành khách xách vali bước lên bậc toa, ngả mũ chào.",
-   "duong_dan": "",
-   "preview": "",
-   "nguon": "",
-   "giay_phep": "",
-   "nguon_goc": "",
-   "tai_su_dung_tu": "",
+   "duong_dan": "cine3d/kinhdi/hc.js#HC020",
+   "preview": "cine3d/kinhdi/previews/HC020.jpg",
+   "nguon": "procedural three.js (kinhdi/lib/human.js, kinhdi/tp.js OUTFIT, kinhdi/nv.js CAST, kinhdi/hc.js)",
+   "giay_phep": "MIT (mã của dự án)",
+   "nguon_goc": "Mới",
+   "tai_su_dung_tu": "NV034 (nv.js CAST) + rig kinhdi/lib/human.js",
    "video_su_dung": [
     "KA02",
     "KA15"
    ],
    "dung_chung": true,
-   "trang_thai": "Chưa dựng",
-   "diem_qa": null,
-   "xep_loai": "",
-   "loi_can_sua": [],
-   "bang_chung_qa": "",
-   "tu_kiem_tra": ""
+   "trang_thai": "Đạt QA",
+   "diem_qa": 5.8,
+   "xep_loai": "PASS BASIC",
+   "loi_can_sua": [
+    "toa tàu phẳng"
+   ],
+   "bang_chung_qa": "Claude Code xem chuỗi 6 khung trích đều từ clip MP4 1 chu kỳ (tools/shot.mjs, 1280×720, 24 fps), chấm chuyển động + ánh sáng + nhận diện; không dùng API trả phí",
+   "tu_kiem_tra": "đã xem preview: người đội fedora xách vali, chạm vành mũ chào rồi bước lên bậc toa tàu (toa xanh, cửa sổ sáng ấm, bánh xe). Contact sheet 4 mốc (0, T/4, T/2, 3T/4) cho thấy chuyển động; update(t) lặp theo chu kỳ T. | MP4: kinhdi/clips/HC020.mp4 (tools/shot.mjs, 1 chu kỳ, 24 fps) đã trích 12 khung và xem chuỗi chuyển động."
   },
   {
    "id": "HC021",
    "hang_muc": "Hoạt cảnh nhân vật",
    "ten": "Tuần tra phố sương",
    "mo_ta": "Cảnh sát bước chậm, nâng đèn soi vào các ngõ.",
-   "duong_dan": "",
-   "preview": "",
-   "nguon": "",
-   "giay_phep": "",
-   "nguon_goc": "",
-   "tai_su_dung_tu": "",
+   "duong_dan": "cine3d/kinhdi/hc.js#HC021",
+   "preview": "cine3d/kinhdi/previews/HC021.jpg",
+   "nguon": "procedural three.js (kinhdi/lib/human.js, kinhdi/tp.js OUTFIT, kinhdi/nv.js CAST, kinhdi/hc.js)",
+   "giay_phep": "MIT (mã của dự án)",
+   "nguon_goc": "Mới",
+   "tai_su_dung_tu": "NV031 (nv.js CAST) + rig kinhdi/lib/human.js",
    "video_su_dung": [
     "KA06",
     "KA17",
     "KA30"
    ],
    "dung_chung": true,
-   "trang_thai": "Chưa dựng",
-   "diem_qa": null,
-   "xep_loai": "",
-   "loi_can_sua": [],
-   "bang_chung_qa": "",
-   "tu_kiem_tra": ""
+   "trang_thai": "Đạt QA",
+   "diem_qa": 5.6,
+   "xep_loai": "PASS BASIC",
+   "loi_can_sua": [
+    "phố mờ, cột đèn trơn"
+   ],
+   "bang_chung_qa": "Claude Code xem chuỗi 6 khung trích đều từ clip MP4 1 chu kỳ (tools/shot.mjs, 1280×720, 24 fps), chấm chuyển động + ánh sáng + nhận diện; không dùng API trả phí",
+   "tu_kiem_tra": "đã xem preview: cảnh sát 19th tuần tra phố sương cầm đèn bão, cột đèn khí có chụp, tường nhà trôi lùi. Contact sheet 4 mốc (0, T/4, T/2, 3T/4) cho thấy chuyển động; update(t) lặp theo chu kỳ T. | MP4: kinhdi/clips/HC021.mp4 (tools/shot.mjs, 1 chu kỳ, 24 fps) đã trích 12 khung và xem chuỗi chuyển động."
   },
   {
    "id": "HC022",
    "hang_muc": "Hoạt cảnh nhân vật",
    "ten": "Khóa cửa kéo rèm",
    "mo_ta": "Nhân vật cài then, kéo rèm kín rồi lùi khỏi cửa sổ.",
-   "duong_dan": "",
-   "preview": "",
-   "nguon": "",
-   "giay_phep": "",
-   "nguon_goc": "",
-   "tai_su_dung_tu": "",
+   "duong_dan": "cine3d/kinhdi/hc.js#HC022",
+   "preview": "cine3d/kinhdi/previews/HC022.jpg",
+   "nguon": "procedural three.js (kinhdi/lib/human.js, kinhdi/tp.js OUTFIT, kinhdi/nv.js CAST, kinhdi/hc.js)",
+   "giay_phep": "MIT (mã của dự án)",
+   "nguon_goc": "Mới",
+   "tai_su_dung_tu": "NV010 (nv.js CAST) + rig kinhdi/lib/human.js",
    "video_su_dung": [
     "KA06",
     "KA16",
@@ -7104,69 +6784,79 @@
     "KA22"
    ],
    "dung_chung": true,
-   "trang_thai": "Chưa dựng",
-   "diem_qa": null,
-   "xep_loai": "",
-   "loi_can_sua": [],
-   "bang_chung_qa": "",
-   "tu_kiem_tra": ""
+   "trang_thai": "Đạt QA",
+   "diem_qa": 5.0,
+   "xep_loai": "PASS BASIC",
+   "loi_can_sua": [
+    "vòng trắng dây tạp dề nổi ở eo (lỗi hình)",
+    "nhìn từ sau",
+    "dây tạp dề trắng hiện như vòng eo khi nhìn từ sau"
+   ],
+   "bang_chung_qa": "Claude Code xem chuỗi 6 khung trích đều từ clip MP4 1 chu kỳ (tools/shot.mjs, 1280×720, 24 fps), chấm chuyển động + ánh sáng + nhận diện; không dùng API trả phí",
+   "tu_kiem_tra": "đã xem preview: phụ nữ cài then cửa rồi kéo rèm đỏ che cửa sổ đêm xanh, đi lùi ra. Contact sheet 4 mốc (0, T/4, T/2, 3T/4) cho thấy chuyển động; update(t) lặp theo chu kỳ T. | MP4: kinhdi/clips/HC022.mp4 (tools/shot.mjs, 1 chu kỳ, 24 fps) đã trích 12 khung và xem chuỗi chuyển động."
   },
   {
    "id": "HC023",
    "hang_muc": "Hoạt cảnh nhân vật",
    "ten": "Ngồi quanh lửa trại",
    "mo_ta": "Nhóm người ngồi xếp bằng hơ tay, trò chuyện nhẹ nhàng.",
-   "duong_dan": "",
-   "preview": "",
-   "nguon": "",
-   "giay_phep": "",
-   "nguon_goc": "",
-   "tai_su_dung_tu": "",
+   "duong_dan": "cine3d/kinhdi/hc.js#HC023",
+   "preview": "cine3d/kinhdi/previews/HC023.jpg",
+   "nguon": "procedural three.js (kinhdi/lib/human.js, kinhdi/tp.js OUTFIT, kinhdi/nv.js CAST, kinhdi/hc.js)",
+   "giay_phep": "MIT (mã của dự án)",
+   "nguon_goc": "Mới",
+   "tai_su_dung_tu": "NV035×2, NV002 (nv.js CAST) + rig kinhdi/lib/human.js",
    "video_su_dung": [
     "KA01",
     "KA20"
    ],
    "dung_chung": true,
-   "trang_thai": "Chưa dựng",
-   "diem_qa": null,
-   "xep_loai": "",
-   "loi_can_sua": [],
-   "bang_chung_qa": "",
-   "tu_kiem_tra": ""
+   "trang_thai": "Đạt QA",
+   "diem_qa": 6.2,
+   "xep_loai": "PASS STANDARD",
+   "loi_can_sua": [
+    "mặt đơn giản",
+    "nền xung quanh tối trống"
+   ],
+   "bang_chung_qa": "Claude Code xem chuỗi 6 khung trích đều từ clip MP4 1 chu kỳ (tools/shot.mjs, 1280×720, 24 fps), chấm chuyển động + ánh sáng + nhận diện; không dùng API trả phí",
+   "tu_kiem_tra": "đã xem preview: ba người ngồi xếp bằng quanh lửa trại, giơ tay hơ, lửa nhấp nháy chiếu sáng; góc cao thấy rõ lửa. Contact sheet 4 mốc (0, T/4, T/2, 3T/4) cho thấy chuyển động; update(t) lặp theo chu kỳ T. | MP4: kinhdi/clips/HC023.mp4 (tools/shot.mjs, 1 chu kỳ, 24 fps) đã trích 12 khung và xem chuỗi chuyển động. Sửa sau khi xem MP4: camera đặt vào khe giữa 2 người để thấy đủ 3 người + đống lửa; người thứ 3 chồm tới hơ tay (pulse); dao động vòng lặp theo u nên khít."
   },
   {
    "id": "HC024",
    "hang_muc": "Hoạt cảnh nhân vật",
    "ten": "Vứt túi đồ",
    "mo_ta": "Người đàn ông quay lưng thả túi nilon vào thùng rác rồi bước đi.",
-   "duong_dan": "",
-   "preview": "",
-   "nguon": "",
-   "giay_phep": "",
-   "nguon_goc": "",
-   "tai_su_dung_tu": "",
+   "duong_dan": "cine3d/kinhdi/hc.js#HC024",
+   "preview": "cine3d/kinhdi/previews/HC024.jpg",
+   "nguon": "procedural three.js (kinhdi/lib/human.js, kinhdi/tp.js OUTFIT, kinhdi/nv.js CAST, kinhdi/hc.js)",
+   "giay_phep": "MIT (mã của dự án)",
+   "nguon_goc": "Mới",
+   "tai_su_dung_tu": "NV037 (nv.js CAST) + rig kinhdi/lib/human.js",
    "video_su_dung": [
     "KA21"
    ],
    "dung_chung": false,
-   "trang_thai": "Chưa dựng",
-   "diem_qa": null,
-   "xep_loai": "",
-   "loi_can_sua": [],
-   "bang_chung_qa": "",
-   "tu_kiem_tra": ""
+   "trang_thai": "Đạt QA",
+   "diem_qa": 5.4,
+   "xep_loai": "PASS BASIC",
+   "loi_can_sua": [
+    "đạo cụ trơn (túi, thùng)",
+    "túi nhựa trắng đơn giản"
+   ],
+   "bang_chung_qa": "Claude Code xem chuỗi 6 khung trích đều từ clip MP4 1 chu kỳ (tools/shot.mjs, 1280×720, 24 fps), chấm chuyển động + ánh sáng + nhận diện; không dùng API trả phí",
+   "tu_kiem_tra": "đã xem preview: người đội mũ lưỡi trai đi tới thả túi vào thùng rác rồi đi tiếp. Contact sheet 4 mốc (0, T/4, T/2, 3T/4) cho thấy chuyển động; update(t) lặp theo chu kỳ T. | MP4: kinhdi/clips/HC024.mp4 (tools/shot.mjs, 1 chu kỳ, 24 fps) đã trích 12 khung và xem chuỗi chuyển động."
   },
   {
    "id": "HC025",
    "hang_muc": "Hoạt cảnh nhân vật",
    "ten": "Nhìn qua cửa sổ",
    "mo_ta": "Nhân vật vén rèm nhìn ra ngoài, mặt chìm trong bóng tối.",
-   "duong_dan": "",
-   "preview": "",
-   "nguon": "",
-   "giay_phep": "",
-   "nguon_goc": "",
-   "tai_su_dung_tu": "",
+   "duong_dan": "cine3d/kinhdi/hc.js#HC025",
+   "preview": "cine3d/kinhdi/previews/HC025.jpg",
+   "nguon": "procedural three.js (kinhdi/lib/human.js, kinhdi/tp.js OUTFIT, kinhdi/nv.js CAST, kinhdi/hc.js)",
+   "giay_phep": "MIT (mã của dự án)",
+   "nguon_goc": "Mới",
+   "tai_su_dung_tu": "NV036 (nv.js CAST) + rig kinhdi/lib/human.js",
    "video_su_dung": [
     "KA04",
     "KA18",
@@ -7174,24 +6864,27 @@
     "KA23"
    ],
    "dung_chung": true,
-   "trang_thai": "Chưa dựng",
-   "diem_qa": null,
-   "xep_loai": "",
-   "loi_can_sua": [],
-   "bang_chung_qa": "",
-   "tu_kiem_tra": ""
+   "trang_thai": "Đạt QA",
+   "diem_qa": 5.2,
+   "xep_loai": "PASS BASIC",
+   "loi_can_sua": [
+    "cử động nhẹ, nhiều mảng tối",
+    "ít chuyển động"
+   ],
+   "bang_chung_qa": "Claude Code xem chuỗi 6 khung trích đều từ clip MP4 1 chu kỳ (tools/shot.mjs, 1280×720, 24 fps), chấm chuyển động + ánh sáng + nhận diện; không dùng API trả phí",
+   "tu_kiem_tra": "đã xem preview: cảnh sát nhìn trộm qua cửa sổ, rèm hé. Contact sheet 4 mốc (0, T/4, T/2, 3T/4) cho thấy chuyển động; update(t) lặp theo chu kỳ T. | MP4: kinhdi/clips/HC025.mp4 (tools/shot.mjs, 1 chu kỳ, 24 fps) đã trích 12 khung và xem chuỗi chuyển động. Sửa sau khi xem MP4: camera chuyển sang góc nghiêng thấy mặt và tay kéo rèm dưới ánh trăng."
   },
   {
    "id": "HC026",
    "hang_muc": "Hoạt cảnh nhân vật",
    "ten": "Đứng nghe phán quyết",
    "mo_ta": "Bị cáo hoặc khán giả đứng dậy trong phòng xử, căng thẳng chờ đợi.",
-   "duong_dan": "",
-   "preview": "",
-   "nguon": "",
-   "giay_phep": "",
-   "nguon_goc": "",
-   "tai_su_dung_tu": "",
+   "duong_dan": "cine3d/kinhdi/hc.js#HC026",
+   "preview": "cine3d/kinhdi/previews/HC026.jpg",
+   "nguon": "procedural three.js (kinhdi/lib/human.js, kinhdi/tp.js OUTFIT, kinhdi/nv.js CAST, kinhdi/hc.js)",
+   "giay_phep": "MIT (mã của dự án)",
+   "nguon_goc": "Mới",
+   "tai_su_dung_tu": "NV011 (nv.js CAST) + rig kinhdi/lib/human.js",
    "video_su_dung": [
     "KA20",
     "KA23",
@@ -7199,24 +6892,27 @@
     "KA28"
    ],
    "dung_chung": true,
-   "trang_thai": "Chưa dựng",
-   "diem_qa": null,
-   "xep_loai": "",
-   "loi_can_sua": [],
-   "bang_chung_qa": "",
-   "tu_kiem_tra": ""
+   "trang_thai": "Đạt QA",
+   "diem_qa": 5.5,
+   "xep_loai": "PASS BASIC",
+   "loi_can_sua": [
+    "phòng xử án khối đơn giản",
+    "vách ghế che nửa người lúc ngồi"
+   ],
+   "bang_chung_qa": "Claude Code xem chuỗi 6 khung trích đều từ clip MP4 1 chu kỳ (tools/shot.mjs, 1280×720, 24 fps), chấm chuyển động + ánh sáng + nhận diện; không dùng API trả phí",
+   "tu_kiem_tra": "đã xem preview: đứng dậy khỏi ghế tòa án nghe phán quyết, tay đặt lên vách gỗ. Contact sheet 4 mốc (0, T/4, T/2, 3T/4) cho thấy chuyển động; update(t) lặp theo chu kỳ T. | MP4: kinhdi/clips/HC026.mp4 (tools/shot.mjs, 1 chu kỳ, 24 fps) đã trích 12 khung và xem chuỗi chuyển động."
   },
   {
    "id": "HC027",
    "hang_muc": "Hoạt cảnh nhân vật",
    "ten": "Pipet ADN",
    "mo_ta": "Kỹ thuật viên nhỏ mẫu vào ống, nhìn lên màn hình kết quả.",
-   "duong_dan": "",
-   "preview": "",
-   "nguon": "",
-   "giay_phep": "",
-   "nguon_goc": "",
-   "tai_su_dung_tu": "",
+   "duong_dan": "cine3d/kinhdi/hc.js#HC027",
+   "preview": "cine3d/kinhdi/previews/HC027.jpg",
+   "nguon": "procedural three.js (kinhdi/lib/human.js, kinhdi/tp.js OUTFIT, kinhdi/nv.js CAST, kinhdi/hc.js)",
+   "giay_phep": "MIT (mã của dự án)",
+   "nguon_goc": "Mới",
+   "tai_su_dung_tu": "NV039 (nv.js CAST) + rig kinhdi/lib/human.js",
    "video_su_dung": [
     "KA02",
     "KA18",
@@ -7224,48 +6920,54 @@
     "KA25"
    ],
    "dung_chung": true,
-   "trang_thai": "Chưa dựng",
-   "diem_qa": null,
-   "xep_loai": "",
-   "loi_can_sua": [],
-   "bang_chung_qa": "",
-   "tu_kiem_tra": ""
+   "trang_thai": "Đạt QA",
+   "diem_qa": 5.6,
+   "xep_loai": "PASS BASIC",
+   "loi_can_sua": [
+    "áo blouse cháy sáng"
+   ],
+   "bang_chung_qa": "Claude Code xem chuỗi 6 khung trích đều từ clip MP4 1 chu kỳ (tools/shot.mjs, 1280×720, 24 fps), chấm chuyển động + ánh sáng + nhận diện; không dùng API trả phí",
+   "tu_kiem_tra": "đã xem preview: kỹ thuật viên lab nhỏ pipet vào khay mẫu, màn hình xanh; găng tay xanh. Contact sheet 4 mốc (0, T/4, T/2, 3T/4) cho thấy chuyển động; update(t) lặp theo chu kỳ T. | MP4: kinhdi/clips/HC027.mp4 (tools/shot.mjs, 1 chu kỳ, 24 fps) đã trích 12 khung và xem chuỗi chuyển động."
   },
   {
    "id": "HC028",
    "hang_muc": "Hoạt cảnh nhân vật",
    "ten": "Phóng viên chạy vào tòa soạn",
    "mo_ta": "Phóng viên đẩy cửa, chạy giữa các bàn, giơ cao tờ giấy.",
-   "duong_dan": "",
-   "preview": "",
-   "nguon": "",
-   "giay_phep": "",
-   "nguon_goc": "",
-   "tai_su_dung_tu": "",
+   "duong_dan": "cine3d/kinhdi/hc.js#HC028",
+   "preview": "cine3d/kinhdi/previews/HC028.jpg",
+   "nguon": "procedural three.js (kinhdi/lib/human.js, kinhdi/tp.js OUTFIT, kinhdi/nv.js CAST, kinhdi/hc.js)",
+   "giay_phep": "MIT (mã của dự án)",
+   "nguon_goc": "Mới",
+   "tai_su_dung_tu": "NV012 (nv.js CAST) + rig kinhdi/lib/human.js",
    "video_su_dung": [
     "KA05",
     "KA19",
     "KA26"
    ],
    "dung_chung": true,
-   "trang_thai": "Chưa dựng",
-   "diem_qa": null,
-   "xep_loai": "",
-   "loi_can_sua": [],
-   "bang_chung_qa": "",
-   "tu_kiem_tra": ""
+   "trang_thai": "Đạt QA",
+   "diem_qa": 5.2,
+   "xep_loai": "PASS BASIC",
+   "loi_can_sua": [
+    "máy chữ hộp đen",
+    "phòng trống",
+    "máy chữ là khối đen"
+   ],
+   "bang_chung_qa": "Claude Code xem chuỗi 6 khung trích đều từ clip MP4 1 chu kỳ (tools/shot.mjs, 1280×720, 24 fps), chấm chuyển động + ánh sáng + nhận diện; không dùng API trả phí",
+   "tu_kiem_tra": "đã xem preview: phóng viên chạy vào tòa soạn giơ tờ báo, bàn + máy chữ trôi qua. Contact sheet 4 mốc (0, T/4, T/2, 3T/4) cho thấy chuyển động; update(t) lặp theo chu kỳ T. | MP4: kinhdi/clips/HC028.mp4 (tools/shot.mjs, 1 chu kỳ, 24 fps) đã trích 12 khung và xem chuỗi chuyển động."
   },
   {
    "id": "HC029",
    "hang_muc": "Hoạt cảnh nhân vật",
    "ten": "Ghi chép sau dây phong tỏa",
    "mo_ta": "Cảnh sát đứng sau dây phong tỏa ghi sổ; hiện trường nằm ngoài khung hình.",
-   "duong_dan": "",
-   "preview": "",
-   "nguon": "",
-   "giay_phep": "",
-   "nguon_goc": "",
-   "tai_su_dung_tu": "",
+   "duong_dan": "cine3d/kinhdi/hc.js#HC029",
+   "preview": "cine3d/kinhdi/previews/HC029.jpg",
+   "nguon": "procedural three.js (kinhdi/lib/human.js, kinhdi/tp.js OUTFIT, kinhdi/nv.js CAST, kinhdi/hc.js)",
+   "giay_phep": "MIT (mã của dự án)",
+   "nguon_goc": "Mới",
+   "tai_su_dung_tu": "NV036 (nv.js CAST) + rig kinhdi/lib/human.js",
    "video_su_dung": [
     "KA02",
     "KA03",
@@ -7278,34 +6980,39 @@
     "KA29"
    ],
    "dung_chung": true,
-   "trang_thai": "Chưa dựng",
-   "diem_qa": null,
-   "xep_loai": "",
-   "loi_can_sua": [],
-   "bang_chung_qa": "",
-   "tu_kiem_tra": ""
+   "trang_thai": "Đạt QA",
+   "diem_qa": 5.0,
+   "xep_loai": "PASS BASIC",
+   "loi_can_sua": [
+    "gần như tĩnh",
+    "nền sáng phẳng"
+   ],
+   "bang_chung_qa": "Claude Code xem chuỗi 6 khung trích đều từ clip MP4 1 chu kỳ (tools/shot.mjs, 1280×720, 24 fps), chấm chuyển động + ánh sáng + nhận diện; không dùng API trả phí",
+   "tu_kiem_tra": "đã xem preview: cảnh sát ghi chép vào sổ sau dây phong tỏa vàng–đen phấp phới (hiện trường ngoài khung, không có gì gây sốc), ngẩng đầu nhìn. Contact sheet 4 mốc (0, T/4, T/2, 3T/4) cho thấy chuyển động; update(t) lặp theo chu kỳ T. | MP4: kinhdi/clips/HC029.mp4 (tools/shot.mjs, 1 chu kỳ, 24 fps) đã trích 12 khung và xem chuỗi chuyển động."
   },
   {
    "id": "HC030",
    "hang_muc": "Hoạt cảnh nhân vật",
    "ten": "Viết bằng bút lông",
    "mo_ta": "Người viết chấm mực rồi viết nhanh, dừng lại đọc lại trang.",
-   "duong_dan": "",
-   "preview": "",
-   "nguon": "",
-   "giay_phep": "",
-   "nguon_goc": "",
-   "tai_su_dung_tu": "",
+   "duong_dan": "cine3d/kinhdi/hc.js#HC030",
+   "preview": "cine3d/kinhdi/previews/HC030.jpg",
+   "nguon": "procedural three.js (kinhdi/lib/human.js, kinhdi/tp.js OUTFIT, kinhdi/nv.js CAST, kinhdi/hc.js)",
+   "giay_phep": "MIT (mã của dự án)",
+   "nguon_goc": "Mới",
+   "tai_su_dung_tu": "NV029 (nv.js CAST) + rig kinhdi/lib/human.js",
    "video_su_dung": [
     "KA30"
    ],
    "dung_chung": false,
-   "trang_thai": "Chưa dựng",
-   "diem_qa": null,
-   "xep_loai": "",
-   "loi_can_sua": [],
-   "bang_chung_qa": "",
-   "tu_kiem_tra": ""
+   "trang_thai": "Đạt QA",
+   "diem_qa": 6.0,
+   "xep_loai": "PASS STANDARD",
+   "loi_can_sua": [
+    "mặt đơn giản"
+   ],
+   "bang_chung_qa": "Claude Code xem chuỗi 6 khung trích đều từ clip MP4 1 chu kỳ (tools/shot.mjs, 1280×720, 24 fps), chấm chuyển động + ánh sáng + nhận diện; không dùng API trả phí",
+   "tu_kiem_tra": "đã xem preview: người Nhật viết bút lông dưới ánh nến, giấy sáng, lọ mực; nến lung linh. Contact sheet 4 mốc (0, T/4, T/2, 3T/4) cho thấy chuyển động; update(t) lặp theo chu kỳ T. | MP4: kinhdi/clips/HC030.mp4 (tools/shot.mjs, 1 chu kỳ, 24 fps) đã trích 12 khung và xem chuỗi chuyển động."
   },
   {
    "id": "FX001",

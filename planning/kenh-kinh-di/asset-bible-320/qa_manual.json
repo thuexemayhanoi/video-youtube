@@ -1,0 +1,1806 @@
+{
+ "NV001": {
+  "score": 5.6,
+  "issues": [
+   "Nhân vật low-poly cách điệu, đọc được trang phục thời kỳ; mặt đơn giản (mắt chấm, mũi/miệng khối)"
+  ],
+  "strengths": [
+   "mặt có biểu cảm cơ bản",
+   "mũ/trang phục đúng mô tả"
+  ],
+  "evidence_file": "cine3d/kinhdi/previews/NV001.jpg",
+  "sha1": "a875187856c040a6b61e95c8d378cea9c9b2b7dd",
+  "frames": "scratchpad: rev/*.jpg (6-up)",
+  "method": "Claude Code tự xem ảnh preview (contact sheet 6 mã/khung + ảnh gốc cho NV003, TP012), không dùng API trả phí; thang điểm giữ như rubric v1",
+  "reviewer": "Claude Code (phiên điều phối)",
+  "t": "2026-12-20 20:25"
+ },
+ "NV002": {
+  "score": 5.6,
+  "issues": [
+   "Nhân vật low-poly cách điệu, đọc được trang phục thời kỳ; mặt đơn giản (mắt chấm, mũi/miệng khối)"
+  ],
+  "strengths": [
+   "mặt có biểu cảm cơ bản",
+   "mũ/trang phục đúng mô tả"
+  ],
+  "evidence_file": "cine3d/kinhdi/previews/NV002.jpg",
+  "sha1": "a4d1b5d37004adbcf0790550e3dcca659b5fd651",
+  "frames": "scratchpad: rev/*.jpg (6-up)",
+  "method": "Claude Code tự xem ảnh preview (contact sheet 6 mã/khung + ảnh gốc cho NV003, TP012), không dùng API trả phí; thang điểm giữ như rubric v1",
+  "reviewer": "Claude Code (phiên điều phối)",
+  "t": "2026-12-20 20:25"
+ },
+ "NV003": {
+  "score": 6.0,
+  "issues": [
+   "Mặt vẫn đơn giản (mắt chấm, mũi khối)",
+   "vai áo hơi phồng"
+  ],
+  "strengths": [
+   "2 bím tóc vàng lộ dưới mũ len đỏ",
+   "mặt nữ trẻ (má hồng, mày mảnh)",
+   "hết xuyên mesh ở cổ"
+  ],
+  "evidence_file": "cine3d/kinhdi/previews/NV003.jpg",
+  "sha1": "fbb7546227bf1396c0f8c5a6929fae26d086ec2a",
+  "frames": "scratchpad: rev/*.jpg (6-up)",
+  "method": "Claude Code tự xem ảnh preview (contact sheet 6 mã/khung + ảnh gốc cho NV003, TP012), không dùng API trả phí; thang điểm giữ như rubric v1",
+  "reviewer": "Claude Code (phiên điều phối)",
+  "t": "2026-12-20 20:25"
+ },
+ "NV004": {
+  "score": 5.6,
+  "issues": [
+   "Nhân vật low-poly cách điệu, đọc được trang phục thời kỳ; mặt đơn giản (mắt chấm, mũi/miệng khối)"
+  ],
+  "strengths": [
+   "mặt có biểu cảm cơ bản",
+   "mũ/trang phục đúng mô tả"
+  ],
+  "evidence_file": "cine3d/kinhdi/previews/NV004.jpg",
+  "sha1": "9b3f1be3530507d104ed3099697467284a6a1866",
+  "frames": "scratchpad: rev/*.jpg (6-up)",
+  "method": "Claude Code tự xem ảnh preview (contact sheet 6 mã/khung + ảnh gốc cho NV003, TP012), không dùng API trả phí; thang điểm giữ như rubric v1",
+  "reviewer": "Claude Code (phiên điều phối)",
+  "t": "2026-12-20 20:25"
+ },
+ "NV005": {
+  "score": 5.8,
+  "issues": [
+   "Nhân vật low-poly cách điệu, đọc được trang phục thời kỳ; mặt đơn giản (mắt chấm, mũi/miệng khối)"
+  ],
+  "strengths": [
+   "mũ/ria/râu và quân phục thời kỳ đọc rõ ở khung cận"
+  ],
+  "evidence_file": "cine3d/kinhdi/previews/NV005.jpg",
+  "sha1": "fdf4a336688b57c70648cf18770ba532e6af8a91",
+  "frames": "scratchpad: rev/*.jpg (6-up)",
+  "method": "Claude Code tự xem ảnh preview (contact sheet 6 mã/khung + ảnh gốc cho NV003, TP012), không dùng API trả phí; thang điểm giữ như rubric v1",
+  "reviewer": "Claude Code (phiên điều phối)",
+  "t": "2026-12-20 20:25"
+ },
+ "NV006": {
+  "score": 5.3,
+  "issues": [
+   "Nhân vật low-poly cách điệu, đọc được trang phục thời kỳ; mặt đơn giản (mắt chấm, mũi/miệng khối)",
+   "áo trắng bị cháy sáng (bloom) ở khung cận, mất chi tiết vải"
+  ],
+  "strengths": [
+   "dáng và trang phục đọc được"
+  ],
+  "evidence_file": "cine3d/kinhdi/previews/NV006.jpg",
+  "sha1": "d963fa19fecf990552f2c6bf1862b6346dc34f55",
+  "frames": "scratchpad: rev/*.jpg (6-up)",
+  "method": "Claude Code tự xem ảnh preview (contact sheet 6 mã/khung + ảnh gốc cho NV003, TP012), không dùng API trả phí; thang điểm giữ như rubric v1",
+  "reviewer": "Claude Code (phiên điều phối)",
+  "t": "2026-12-20 20:25"
+ },
+ "NV007": {
+  "score": 5.3,
+  "issues": [
+   "Nhân vật low-poly cách điệu, đọc được trang phục thời kỳ; mặt đơn giản (mắt chấm, mũi/miệng khối)",
+   "khung cận thấy gáy/mặt nghiêng, không thấy mặt"
+  ],
+  "strengths": [
+   "toàn thân đúng trang phục"
+  ],
+  "evidence_file": "cine3d/kinhdi/previews/NV007.jpg",
+  "sha1": "5f5a6f468ab832339a670c2001420ff566b4532a",
+  "frames": "scratchpad: rev/*.jpg (6-up)",
+  "method": "Claude Code tự xem ảnh preview (contact sheet 6 mã/khung + ảnh gốc cho NV003, TP012), không dùng API trả phí; thang điểm giữ như rubric v1",
+  "reviewer": "Claude Code (phiên điều phối)",
+  "t": "2026-12-20 20:25"
+ },
+ "NV008": {
+  "score": 5.6,
+  "issues": [
+   "Nhân vật low-poly cách điệu, đọc được trang phục thời kỳ; mặt đơn giản (mắt chấm, mũi/miệng khối)"
+  ],
+  "strengths": [
+   "mặt có biểu cảm cơ bản",
+   "mũ/trang phục đúng mô tả"
+  ],
+  "evidence_file": "cine3d/kinhdi/previews/NV008.jpg",
+  "sha1": "b8c11ef1b313b0075b1a533be826864281d0eeff",
+  "frames": "scratchpad: rev/*.jpg (6-up)",
+  "method": "Claude Code tự xem ảnh preview (contact sheet 6 mã/khung + ảnh gốc cho NV003, TP012), không dùng API trả phí; thang điểm giữ như rubric v1",
+  "reviewer": "Claude Code (phiên điều phối)",
+  "t": "2026-12-20 20:25"
+ },
+ "NV009": {
+  "score": 5.8,
+  "issues": [
+   "Nhân vật low-poly cách điệu, đọc được trang phục thời kỳ; mặt đơn giản (mắt chấm, mũi/miệng khối)"
+  ],
+  "strengths": [
+   "mũ/ria/râu và quân phục thời kỳ đọc rõ ở khung cận"
+  ],
+  "evidence_file": "cine3d/kinhdi/previews/NV009.jpg",
+  "sha1": "3d727a35f122c70044d9cd42febfcae454a25d90",
+  "frames": "scratchpad: rev/*.jpg (6-up)",
+  "method": "Claude Code tự xem ảnh preview (contact sheet 6 mã/khung + ảnh gốc cho NV003, TP012), không dùng API trả phí; thang điểm giữ như rubric v1",
+  "reviewer": "Claude Code (phiên điều phối)",
+  "t": "2026-12-20 20:25"
+ },
+ "NV010": {
+  "score": 5.6,
+  "issues": [
+   "Nhân vật low-poly cách điệu, đọc được trang phục thời kỳ; mặt đơn giản (mắt chấm, mũi/miệng khối)"
+  ],
+  "strengths": [
+   "mặt có biểu cảm cơ bản",
+   "mũ/trang phục đúng mô tả"
+  ],
+  "evidence_file": "cine3d/kinhdi/previews/NV010.jpg",
+  "sha1": "05c87db83c2c8e18c245f02f15253060968b6d34",
+  "frames": "scratchpad: rev/*.jpg (6-up)",
+  "method": "Claude Code tự xem ảnh preview (contact sheet 6 mã/khung + ảnh gốc cho NV003, TP012), không dùng API trả phí; thang điểm giữ như rubric v1",
+  "reviewer": "Claude Code (phiên điều phối)",
+  "t": "2026-12-20 20:25"
+ },
+ "NV011": {
+  "score": 5.6,
+  "issues": [
+   "Nhân vật low-poly cách điệu, đọc được trang phục thời kỳ; mặt đơn giản (mắt chấm, mũi/miệng khối)"
+  ],
+  "strengths": [
+   "mặt có biểu cảm cơ bản",
+   "mũ/trang phục đúng mô tả"
+  ],
+  "evidence_file": "cine3d/kinhdi/previews/NV011.jpg",
+  "sha1": "bd48ce219f80580bb2abb25ba4c810a9561afc5b",
+  "frames": "scratchpad: rev/*.jpg (6-up)",
+  "method": "Claude Code tự xem ảnh preview (contact sheet 6 mã/khung + ảnh gốc cho NV003, TP012), không dùng API trả phí; thang điểm giữ như rubric v1",
+  "reviewer": "Claude Code (phiên điều phối)",
+  "t": "2026-12-20 20:25"
+ },
+ "NV012": {
+  "score": 5.3,
+  "issues": [
+   "Nhân vật low-poly cách điệu, đọc được trang phục thời kỳ; mặt đơn giản (mắt chấm, mũi/miệng khối)",
+   "áo trắng bị cháy sáng (bloom) ở khung cận, mất chi tiết vải"
+  ],
+  "strengths": [
+   "dáng và trang phục đọc được"
+  ],
+  "evidence_file": "cine3d/kinhdi/previews/NV012.jpg",
+  "sha1": "ca85c926e9176486feac41b7cbb3d0150f800654",
+  "frames": "scratchpad: rev/*.jpg (6-up)",
+  "method": "Claude Code tự xem ảnh preview (contact sheet 6 mã/khung + ảnh gốc cho NV003, TP012), không dùng API trả phí; thang điểm giữ như rubric v1",
+  "reviewer": "Claude Code (phiên điều phối)",
+  "t": "2026-12-20 20:25"
+ },
+ "NV013": {
+  "score": 5.8,
+  "issues": [
+   "Nhân vật low-poly cách điệu, đọc được trang phục thời kỳ; mặt đơn giản (mắt chấm, mũi/miệng khối)"
+  ],
+  "strengths": [
+   "mũ/ria/râu và quân phục thời kỳ đọc rõ ở khung cận"
+  ],
+  "evidence_file": "cine3d/kinhdi/previews/NV013.jpg",
+  "sha1": "e22582ef9fa50eb7c417f8f4adf185fa357bda69",
+  "frames": "scratchpad: rev/*.jpg (6-up)",
+  "method": "Claude Code tự xem ảnh preview (contact sheet 6 mã/khung + ảnh gốc cho NV003, TP012), không dùng API trả phí; thang điểm giữ như rubric v1",
+  "reviewer": "Claude Code (phiên điều phối)",
+  "t": "2026-12-20 20:25"
+ },
+ "NV014": {
+  "score": 5.3,
+  "issues": [
+   "Nhân vật low-poly cách điệu, đọc được trang phục thời kỳ; mặt đơn giản (mắt chấm, mũi/miệng khối)",
+   "áo trắng bị cháy sáng (bloom) ở khung cận, mất chi tiết vải"
+  ],
+  "strengths": [
+   "dáng và trang phục đọc được"
+  ],
+  "evidence_file": "cine3d/kinhdi/previews/NV014.jpg",
+  "sha1": "e6dc9f444c50e1420870c0a8a1a68c0e35d7370b",
+  "frames": "scratchpad: rev/*.jpg (6-up)",
+  "method": "Claude Code tự xem ảnh preview (contact sheet 6 mã/khung + ảnh gốc cho NV003, TP012), không dùng API trả phí; thang điểm giữ như rubric v1",
+  "reviewer": "Claude Code (phiên điều phối)",
+  "t": "2026-12-20 20:25"
+ },
+ "NV015": {
+  "score": 5.8,
+  "issues": [
+   "Nhân vật low-poly cách điệu, đọc được trang phục thời kỳ; mặt đơn giản (mắt chấm, mũi/miệng khối)"
+  ],
+  "strengths": [
+   "trench coat be + fedora + cà vạt đúng mô tả"
+  ],
+  "evidence_file": "cine3d/kinhdi/previews/NV015.jpg",
+  "sha1": "3bbc94ac08c0cc5cbc119738f4424f65ee71d0e0",
+  "frames": "scratchpad: rev/*.jpg (6-up)",
+  "method": "Claude Code tự xem ảnh preview (contact sheet 6 mã/khung + ảnh gốc cho NV003, TP012), không dùng API trả phí; thang điểm giữ như rubric v1",
+  "reviewer": "Claude Code (phiên điều phối)",
+  "t": "2026-12-20 20:25"
+ },
+ "NV016": {
+  "score": 5.8,
+  "issues": [
+   "Nhân vật low-poly cách điệu, đọc được trang phục thời kỳ; mặt đơn giản (mắt chấm, mũi/miệng khối)"
+  ],
+  "strengths": [
+   "mũ/ria/râu và quân phục thời kỳ đọc rõ ở khung cận"
+  ],
+  "evidence_file": "cine3d/kinhdi/previews/NV016.jpg",
+  "sha1": "9ccfd7976c0c71fae02719f341a638e01ade676b",
+  "frames": "scratchpad: rev/*.jpg (6-up)",
+  "method": "Claude Code tự xem ảnh preview (contact sheet 6 mã/khung + ảnh gốc cho NV003, TP012), không dùng API trả phí; thang điểm giữ như rubric v1",
+  "reviewer": "Claude Code (phiên điều phối)",
+  "t": "2026-12-20 20:25"
+ },
+ "NV017": {
+  "score": 5.8,
+  "issues": [
+   "Nhân vật low-poly cách điệu, đọc được trang phục thời kỳ; mặt đơn giản (mắt chấm, mũi/miệng khối)"
+  ],
+  "strengths": [
+   "mũ/ria/râu và quân phục thời kỳ đọc rõ ở khung cận"
+  ],
+  "evidence_file": "cine3d/kinhdi/previews/NV017.jpg",
+  "sha1": "6e3708b3f71f0c868a4b096edbf51b2e9143d361",
+  "frames": "scratchpad: rev/*.jpg (6-up)",
+  "method": "Claude Code tự xem ảnh preview (contact sheet 6 mã/khung + ảnh gốc cho NV003, TP012), không dùng API trả phí; thang điểm giữ như rubric v1",
+  "reviewer": "Claude Code (phiên điều phối)",
+  "t": "2026-12-20 20:25"
+ },
+ "NV018": {
+  "score": 5.8,
+  "issues": [
+   "Nhân vật low-poly cách điệu, đọc được trang phục thời kỳ; mặt đơn giản (mắt chấm, mũi/miệng khối)"
+  ],
+  "strengths": [
+   "mũ/ria/râu và quân phục thời kỳ đọc rõ ở khung cận"
+  ],
+  "evidence_file": "cine3d/kinhdi/previews/NV018.jpg",
+  "sha1": "1f309f1dd53695cf22f843476b31676dbe903fd2",
+  "frames": "scratchpad: rev/*.jpg (6-up)",
+  "method": "Claude Code tự xem ảnh preview (contact sheet 6 mã/khung + ảnh gốc cho NV003, TP012), không dùng API trả phí; thang điểm giữ như rubric v1",
+  "reviewer": "Claude Code (phiên điều phối)",
+  "t": "2026-12-20 20:25"
+ },
+ "NV019": {
+  "score": 5.5,
+  "issues": [
+   "Nhân vật low-poly cách điệu, đọc được trang phục thời kỳ; mặt đơn giản (mắt chấm, mũi/miệng khối)",
+   "khung cận cắt mất người đứng cạnh ở mép hình"
+  ],
+  "strengths": [
+   "nhóm nhiều người, trang phục phân biệt rõ"
+  ],
+  "evidence_file": "cine3d/kinhdi/previews/NV019.jpg",
+  "sha1": "325a7428a0baca7c2b6f9b9cebd8b9fee9641c95",
+  "frames": "scratchpad: rev/*.jpg (6-up)",
+  "method": "Claude Code tự xem ảnh preview (contact sheet 6 mã/khung + ảnh gốc cho NV003, TP012), không dùng API trả phí; thang điểm giữ như rubric v1",
+  "reviewer": "Claude Code (phiên điều phối)",
+  "t": "2026-12-20 20:25"
+ },
+ "NV020": {
+  "score": 5.6,
+  "issues": [
+   "Nhân vật low-poly cách điệu, đọc được trang phục thời kỳ; mặt đơn giản (mắt chấm, mũi/miệng khối)"
+  ],
+  "strengths": [
+   "mặt có biểu cảm cơ bản",
+   "mũ/trang phục đúng mô tả"
+  ],
+  "evidence_file": "cine3d/kinhdi/previews/NV020.jpg",
+  "sha1": "7f0f3a238efc117bac1404ee6295efdecf04991a",
+  "frames": "scratchpad: rev/*.jpg (6-up)",
+  "method": "Claude Code tự xem ảnh preview (contact sheet 6 mã/khung + ảnh gốc cho NV003, TP012), không dùng API trả phí; thang điểm giữ như rubric v1",
+  "reviewer": "Claude Code (phiên điều phối)",
+  "t": "2026-12-20 20:25"
+ },
+ "NV021": {
+  "score": 5.6,
+  "issues": [
+   "Nhân vật low-poly cách điệu, đọc được trang phục thời kỳ; mặt đơn giản (mắt chấm, mũi/miệng khối)"
+  ],
+  "strengths": [
+   "mặt có biểu cảm cơ bản",
+   "mũ/trang phục đúng mô tả"
+  ],
+  "evidence_file": "cine3d/kinhdi/previews/NV021.jpg",
+  "sha1": "0f63b73de79e35c380316b0a22539b901115d31a",
+  "frames": "scratchpad: rev/*.jpg (6-up)",
+  "method": "Claude Code tự xem ảnh preview (contact sheet 6 mã/khung + ảnh gốc cho NV003, TP012), không dùng API trả phí; thang điểm giữ như rubric v1",
+  "reviewer": "Claude Code (phiên điều phối)",
+  "t": "2026-12-20 20:25"
+ },
+ "NV022": {
+  "score": 5.6,
+  "issues": [
+   "Nhân vật low-poly cách điệu, đọc được trang phục thời kỳ; mặt đơn giản (mắt chấm, mũi/miệng khối)"
+  ],
+  "strengths": [
+   "mặt có biểu cảm cơ bản",
+   "mũ/trang phục đúng mô tả"
+  ],
+  "evidence_file": "cine3d/kinhdi/previews/NV022.jpg",
+  "sha1": "a83fc6037b8d96f4cee327f1fd65670c0eea1386",
+  "frames": "scratchpad: rev/*.jpg (6-up)",
+  "method": "Claude Code tự xem ảnh preview (contact sheet 6 mã/khung + ảnh gốc cho NV003, TP012), không dùng API trả phí; thang điểm giữ như rubric v1",
+  "reviewer": "Claude Code (phiên điều phối)",
+  "t": "2026-12-20 20:25"
+ },
+ "NV023": {
+  "score": 5.6,
+  "issues": [
+   "Nhân vật low-poly cách điệu, đọc được trang phục thời kỳ; mặt đơn giản (mắt chấm, mũi/miệng khối)"
+  ],
+  "strengths": [
+   "mặt có biểu cảm cơ bản",
+   "mũ/trang phục đúng mô tả"
+  ],
+  "evidence_file": "cine3d/kinhdi/previews/NV023.jpg",
+  "sha1": "afb7bfa69b5687648f9f4f18bb4666c2efe04305",
+  "frames": "scratchpad: rev/*.jpg (6-up)",
+  "method": "Claude Code tự xem ảnh preview (contact sheet 6 mã/khung + ảnh gốc cho NV003, TP012), không dùng API trả phí; thang điểm giữ như rubric v1",
+  "reviewer": "Claude Code (phiên điều phối)",
+  "t": "2026-12-20 20:25"
+ },
+ "NV024": {
+  "score": 5.6,
+  "issues": [
+   "Nhân vật low-poly cách điệu, đọc được trang phục thời kỳ; mặt đơn giản (mắt chấm, mũi/miệng khối)",
+   "khung cận cắt người ở mép"
+  ],
+  "strengths": [
+   "5 thanh niên mặc parka viền lông, jeans có vân"
+  ],
+  "evidence_file": "cine3d/kinhdi/previews/NV024.jpg",
+  "sha1": "3d347466f19957feeb05bd1bfaf397b9d099a04d",
+  "frames": "scratchpad: rev/*.jpg (6-up)",
+  "method": "Claude Code tự xem ảnh preview (contact sheet 6 mã/khung + ảnh gốc cho NV003, TP012), không dùng API trả phí; thang điểm giữ như rubric v1",
+  "reviewer": "Claude Code (phiên điều phối)",
+  "t": "2026-12-20 20:25"
+ },
+ "NV025": {
+  "score": 5.6,
+  "issues": [
+   "Nhân vật low-poly cách điệu, đọc được trang phục thời kỳ; mặt đơn giản (mắt chấm, mũi/miệng khối)"
+  ],
+  "strengths": [
+   "mặt có biểu cảm cơ bản",
+   "mũ/trang phục đúng mô tả"
+  ],
+  "evidence_file": "cine3d/kinhdi/previews/NV025.jpg",
+  "sha1": "e6092d891b8c43943e35a4d0c05d630d20653bdb",
+  "frames": "scratchpad: rev/*.jpg (6-up)",
+  "method": "Claude Code tự xem ảnh preview (contact sheet 6 mã/khung + ảnh gốc cho NV003, TP012), không dùng API trả phí; thang điểm giữ như rubric v1",
+  "reviewer": "Claude Code (phiên điều phối)",
+  "t": "2026-12-20 20:25"
+ },
+ "NV026": {
+  "score": 5.8,
+  "issues": [
+   "Nhân vật low-poly cách điệu, đọc được trang phục thời kỳ; mặt đơn giản (mắt chấm, mũi/miệng khối)"
+  ],
+  "strengths": [
+   "mũ/ria/râu và quân phục thời kỳ đọc rõ ở khung cận"
+  ],
+  "evidence_file": "cine3d/kinhdi/previews/NV026.jpg",
+  "sha1": "9f362082ed4858949dcff25687d27e1cef3bd138",
+  "frames": "scratchpad: rev/*.jpg (6-up)",
+  "method": "Claude Code tự xem ảnh preview (contact sheet 6 mã/khung + ảnh gốc cho NV003, TP012), không dùng API trả phí; thang điểm giữ như rubric v1",
+  "reviewer": "Claude Code (phiên điều phối)",
+  "t": "2026-12-20 20:25"
+ },
+ "NV027": {
+  "score": 5.3,
+  "issues": [
+   "Nhân vật low-poly cách điệu, đọc được trang phục thời kỳ; mặt đơn giản (mắt chấm, mũi/miệng khối)",
+   "áo trắng bị cháy sáng (bloom) ở khung cận, mất chi tiết vải"
+  ],
+  "strengths": [
+   "dáng và trang phục đọc được"
+  ],
+  "evidence_file": "cine3d/kinhdi/previews/NV027.jpg",
+  "sha1": "8430949e75561bd3af0fdbb5d27bfdf9ea347906",
+  "frames": "scratchpad: rev/*.jpg (6-up)",
+  "method": "Claude Code tự xem ảnh preview (contact sheet 6 mã/khung + ảnh gốc cho NV003, TP012), không dùng API trả phí; thang điểm giữ như rubric v1",
+  "reviewer": "Claude Code (phiên điều phối)",
+  "t": "2026-12-20 20:25"
+ },
+ "NV028": {
+  "score": 5.6,
+  "issues": [
+   "Nhân vật low-poly cách điệu, đọc được trang phục thời kỳ; mặt đơn giản (mắt chấm, mũi/miệng khối)"
+  ],
+  "strengths": [
+   "mặt có biểu cảm cơ bản",
+   "mũ/trang phục đúng mô tả"
+  ],
+  "evidence_file": "cine3d/kinhdi/previews/NV028.jpg",
+  "sha1": "5206005db05c7ecce7900b9fc4ba0be04ff48203",
+  "frames": "scratchpad: rev/*.jpg (6-up)",
+  "method": "Claude Code tự xem ảnh preview (contact sheet 6 mã/khung + ảnh gốc cho NV003, TP012), không dùng API trả phí; thang điểm giữ như rubric v1",
+  "reviewer": "Claude Code (phiên điều phối)",
+  "t": "2026-12-20 20:25"
+ },
+ "NV029": {
+  "score": 5.8,
+  "issues": [
+   "Nhân vật low-poly cách điệu, đọc được trang phục thời kỳ; mặt đơn giản (mắt chấm, mũi/miệng khối)"
+  ],
+  "strengths": [
+   "mũ/ria/râu và quân phục thời kỳ đọc rõ ở khung cận"
+  ],
+  "evidence_file": "cine3d/kinhdi/previews/NV029.jpg",
+  "sha1": "9fd444c5546c7a562ea094c204285ee5d2f1136b",
+  "frames": "scratchpad: rev/*.jpg (6-up)",
+  "method": "Claude Code tự xem ảnh preview (contact sheet 6 mã/khung + ảnh gốc cho NV003, TP012), không dùng API trả phí; thang điểm giữ như rubric v1",
+  "reviewer": "Claude Code (phiên điều phối)",
+  "t": "2026-12-20 20:25"
+ },
+ "NV030": {
+  "score": 5.8,
+  "issues": [
+   "Nhân vật low-poly cách điệu, đọc được trang phục thời kỳ; mặt đơn giản (mắt chấm, mũi/miệng khối)"
+  ],
+  "strengths": [
+   "mũ/ria/râu và quân phục thời kỳ đọc rõ ở khung cận"
+  ],
+  "evidence_file": "cine3d/kinhdi/previews/NV030.jpg",
+  "sha1": "4460d2a92a371e6e872c6e4d93fa38720c49e9f2",
+  "frames": "scratchpad: rev/*.jpg (6-up)",
+  "method": "Claude Code tự xem ảnh preview (contact sheet 6 mã/khung + ảnh gốc cho NV003, TP012), không dùng API trả phí; thang điểm giữ như rubric v1",
+  "reviewer": "Claude Code (phiên điều phối)",
+  "t": "2026-12-20 20:25"
+ },
+ "NV031": {
+  "score": 5.8,
+  "issues": [
+   "Nhân vật low-poly cách điệu, đọc được trang phục thời kỳ; mặt đơn giản (mắt chấm, mũi/miệng khối)"
+  ],
+  "strengths": [
+   "mũ/ria/râu và quân phục thời kỳ đọc rõ ở khung cận"
+  ],
+  "evidence_file": "cine3d/kinhdi/previews/NV031.jpg",
+  "sha1": "f69f058832bc94c18e582a4cbea4bb7623f0e221",
+  "frames": "scratchpad: rev/*.jpg (6-up)",
+  "method": "Claude Code tự xem ảnh preview (contact sheet 6 mã/khung + ảnh gốc cho NV003, TP012), không dùng API trả phí; thang điểm giữ như rubric v1",
+  "reviewer": "Claude Code (phiên điều phối)",
+  "t": "2026-12-20 20:25"
+ },
+ "NV032": {
+  "score": 5.6,
+  "issues": [
+   "Nhân vật low-poly cách điệu, đọc được trang phục thời kỳ; mặt đơn giản (mắt chấm, mũi/miệng khối)"
+  ],
+  "strengths": [
+   "mặt có biểu cảm cơ bản",
+   "mũ/trang phục đúng mô tả"
+  ],
+  "evidence_file": "cine3d/kinhdi/previews/NV032.jpg",
+  "sha1": "9c125d4874afa79cfbce1bef5ee8a04701fc1aaa",
+  "frames": "scratchpad: rev/*.jpg (6-up)",
+  "method": "Claude Code tự xem ảnh preview (contact sheet 6 mã/khung + ảnh gốc cho NV003, TP012), không dùng API trả phí; thang điểm giữ như rubric v1",
+  "reviewer": "Claude Code (phiên điều phối)",
+  "t": "2026-12-20 20:25"
+ },
+ "NV033": {
+  "score": 5.8,
+  "issues": [
+   "Nhân vật low-poly cách điệu, đọc được trang phục thời kỳ; mặt đơn giản (mắt chấm, mũi/miệng khối)"
+  ],
+  "strengths": [
+   "mũ/ria/râu và quân phục thời kỳ đọc rõ ở khung cận"
+  ],
+  "evidence_file": "cine3d/kinhdi/previews/NV033.jpg",
+  "sha1": "eb75d32889c9b8b77d6f668b50ebee9ce74f13cc",
+  "frames": "scratchpad: rev/*.jpg (6-up)",
+  "method": "Claude Code tự xem ảnh preview (contact sheet 6 mã/khung + ảnh gốc cho NV003, TP012), không dùng API trả phí; thang điểm giữ như rubric v1",
+  "reviewer": "Claude Code (phiên điều phối)",
+  "t": "2026-12-20 20:25"
+ },
+ "NV034": {
+  "score": 5.6,
+  "issues": [
+   "Nhân vật low-poly cách điệu, đọc được trang phục thời kỳ; mặt đơn giản (mắt chấm, mũi/miệng khối)"
+  ],
+  "strengths": [
+   "mặt có biểu cảm cơ bản",
+   "mũ/trang phục đúng mô tả"
+  ],
+  "evidence_file": "cine3d/kinhdi/previews/NV034.jpg",
+  "sha1": "4707a9eae3819dca9d7ff26507c98f19d6beec90",
+  "frames": "scratchpad: rev/*.jpg (6-up)",
+  "method": "Claude Code tự xem ảnh preview (contact sheet 6 mã/khung + ảnh gốc cho NV003, TP012), không dùng API trả phí; thang điểm giữ như rubric v1",
+  "reviewer": "Claude Code (phiên điều phối)",
+  "t": "2026-12-20 20:25"
+ },
+ "NV035": {
+  "score": 5.6,
+  "issues": [
+   "Nhân vật low-poly cách điệu, đọc được trang phục thời kỳ; mặt đơn giản (mắt chấm, mũi/miệng khối)"
+  ],
+  "strengths": [
+   "mặt có biểu cảm cơ bản",
+   "mũ/trang phục đúng mô tả"
+  ],
+  "evidence_file": "cine3d/kinhdi/previews/NV035.jpg",
+  "sha1": "58f6d91aa54e8dfe6d1e56a750cdf481eb64d9e6",
+  "frames": "scratchpad: rev/*.jpg (6-up)",
+  "method": "Claude Code tự xem ảnh preview (contact sheet 6 mã/khung + ảnh gốc cho NV003, TP012), không dùng API trả phí; thang điểm giữ như rubric v1",
+  "reviewer": "Claude Code (phiên điều phối)",
+  "t": "2026-12-20 20:25"
+ },
+ "NV036": {
+  "score": 5.6,
+  "issues": [
+   "Nhân vật low-poly cách điệu, đọc được trang phục thời kỳ; mặt đơn giản (mắt chấm, mũi/miệng khối)"
+  ],
+  "strengths": [
+   "mặt có biểu cảm cơ bản",
+   "mũ/trang phục đúng mô tả"
+  ],
+  "evidence_file": "cine3d/kinhdi/previews/NV036.jpg",
+  "sha1": "7af70190c1223ad1fb038999191179c2da2631d7",
+  "frames": "scratchpad: rev/*.jpg (6-up)",
+  "method": "Claude Code tự xem ảnh preview (contact sheet 6 mã/khung + ảnh gốc cho NV003, TP012), không dùng API trả phí; thang điểm giữ như rubric v1",
+  "reviewer": "Claude Code (phiên điều phối)",
+  "t": "2026-12-20 20:25"
+ },
+ "NV037": {
+  "score": 5.3,
+  "issues": [
+   "Nhân vật low-poly cách điệu, đọc được trang phục thời kỳ; mặt đơn giản (mắt chấm, mũi/miệng khối)",
+   "khung cận thấy gáy/mặt nghiêng, không thấy mặt"
+  ],
+  "strengths": [
+   "toàn thân đúng trang phục"
+  ],
+  "evidence_file": "cine3d/kinhdi/previews/NV037.jpg",
+  "sha1": "8c292ff970a77742671f0df61ebe6d0a07006d6d",
+  "frames": "scratchpad: rev/*.jpg (6-up)",
+  "method": "Claude Code tự xem ảnh preview (contact sheet 6 mã/khung + ảnh gốc cho NV003, TP012), không dùng API trả phí; thang điểm giữ như rubric v1",
+  "reviewer": "Claude Code (phiên điều phối)",
+  "t": "2026-12-20 20:25"
+ },
+ "NV038": {
+  "score": 5.4,
+  "issues": [
+   "Bóng người mờ (có chủ đích) nhưng khung cận tối, khó đọc chi tiết"
+  ],
+  "strengths": [
+   "đọc được dáng nhóm 4 người"
+  ],
+  "evidence_file": "cine3d/kinhdi/previews/NV038.jpg",
+  "sha1": "fa8d78f5f47f0c4c2669d013c9a3e5158ee2f225",
+  "frames": "scratchpad: rev/*.jpg (6-up)",
+  "method": "Claude Code tự xem ảnh preview (contact sheet 6 mã/khung + ảnh gốc cho NV003, TP012), không dùng API trả phí; thang điểm giữ như rubric v1",
+  "reviewer": "Claude Code (phiên điều phối)",
+  "t": "2026-12-20 20:26"
+ },
+ "NV039": {
+  "score": 5.3,
+  "issues": [
+   "Nhân vật low-poly cách điệu, đọc được trang phục thời kỳ; mặt đơn giản (mắt chấm, mũi/miệng khối)",
+   "áo trắng bị cháy sáng (bloom) ở khung cận, mất chi tiết vải"
+  ],
+  "strengths": [
+   "dáng và trang phục đọc được"
+  ],
+  "evidence_file": "cine3d/kinhdi/previews/NV039.jpg",
+  "sha1": "e747f12f21bc57c24f61c911ff9456442a4df81b",
+  "frames": "scratchpad: rev/*.jpg (6-up)",
+  "method": "Claude Code tự xem ảnh preview (contact sheet 6 mã/khung + ảnh gốc cho NV003, TP012), không dùng API trả phí; thang điểm giữ như rubric v1",
+  "reviewer": "Claude Code (phiên điều phối)",
+  "t": "2026-12-20 20:26"
+ },
+ "NV040": {
+  "score": 5.8,
+  "issues": [
+   "Nhân vật low-poly cách điệu, đọc được trang phục thời kỳ; mặt đơn giản (mắt chấm, mũi/miệng khối)"
+  ],
+  "strengths": [
+   "mũ/ria/râu và quân phục thời kỳ đọc rõ ở khung cận"
+  ],
+  "evidence_file": "cine3d/kinhdi/previews/NV040.jpg",
+  "sha1": "04ec5f37c984feb18011813374aac701a121532b",
+  "frames": "scratchpad: rev/*.jpg (6-up)",
+  "method": "Claude Code tự xem ảnh preview (contact sheet 6 mã/khung + ảnh gốc cho NV003, TP012), không dùng API trả phí; thang điểm giữ như rubric v1",
+  "reviewer": "Claude Code (phiên điều phối)",
+  "t": "2026-12-20 20:26"
+ },
+ "TP001": {
+  "score": 5.4,
+  "issues": [
+   "Mannequin toàn thân trước/sau, người nhỏ trong khung, đầu trơn không tóc",
+   "ánh sáng studio phẳng"
+  ],
+  "strengths": [
+   "bóng dáng trang phục và màu đúng thời kỳ"
+  ],
+  "evidence_file": "cine3d/kinhdi/previews/TP001.jpg",
+  "sha1": "1e7add06d5f79532d4a210e138969f8d3e6b23ac",
+  "frames": "scratchpad: rev/*.jpg (6-up)",
+  "method": "Claude Code tự xem ảnh preview (contact sheet 6 mã/khung + ảnh gốc cho NV003, TP012), không dùng API trả phí; thang điểm giữ như rubric v1",
+  "reviewer": "Claude Code (phiên điều phối)",
+  "t": "2026-12-20 20:26"
+ },
+ "TP002": {
+  "score": 5.4,
+  "issues": [
+   "Mannequin toàn thân trước/sau, người nhỏ trong khung, đầu trơn không tóc",
+   "ánh sáng studio phẳng"
+  ],
+  "strengths": [
+   "bóng dáng trang phục và màu đúng thời kỳ"
+  ],
+  "evidence_file": "cine3d/kinhdi/previews/TP002.jpg",
+  "sha1": "0b2ed42f16775b558cb17a30ad81a8859bea934d",
+  "frames": "scratchpad: rev/*.jpg (6-up)",
+  "method": "Claude Code tự xem ảnh preview (contact sheet 6 mã/khung + ảnh gốc cho NV003, TP012), không dùng API trả phí; thang điểm giữ như rubric v1",
+  "reviewer": "Claude Code (phiên điều phối)",
+  "t": "2026-12-20 20:26"
+ },
+ "TP003": {
+  "score": 5.4,
+  "issues": [
+   "Mannequin toàn thân trước/sau, người nhỏ trong khung, đầu trơn không tóc",
+   "ánh sáng studio phẳng"
+  ],
+  "strengths": [
+   "bóng dáng trang phục và màu đúng thời kỳ"
+  ],
+  "evidence_file": "cine3d/kinhdi/previews/TP003.jpg",
+  "sha1": "57184289867f48793abaa6916fffcb499195d574",
+  "frames": "scratchpad: rev/*.jpg (6-up)",
+  "method": "Claude Code tự xem ảnh preview (contact sheet 6 mã/khung + ảnh gốc cho NV003, TP012), không dùng API trả phí; thang điểm giữ như rubric v1",
+  "reviewer": "Claude Code (phiên điều phối)",
+  "t": "2026-12-20 20:26"
+ },
+ "TP004": {
+  "score": 5.4,
+  "issues": [
+   "Mannequin toàn thân trước/sau, người nhỏ trong khung, đầu trơn không tóc",
+   "ánh sáng studio phẳng"
+  ],
+  "strengths": [
+   "bóng dáng trang phục và màu đúng thời kỳ"
+  ],
+  "evidence_file": "cine3d/kinhdi/previews/TP004.jpg",
+  "sha1": "19fb83c86871a30b53b02ba05b5cd3d2f640c763",
+  "frames": "scratchpad: rev/*.jpg (6-up)",
+  "method": "Claude Code tự xem ảnh preview (contact sheet 6 mã/khung + ảnh gốc cho NV003, TP012), không dùng API trả phí; thang điểm giữ như rubric v1",
+  "reviewer": "Claude Code (phiên điều phối)",
+  "t": "2026-12-20 20:26"
+ },
+ "TP005": {
+  "score": 5.4,
+  "issues": [
+   "Mannequin toàn thân trước/sau, người nhỏ trong khung, đầu trơn không tóc",
+   "ánh sáng studio phẳng"
+  ],
+  "strengths": [
+   "bóng dáng trang phục và màu đúng thời kỳ"
+  ],
+  "evidence_file": "cine3d/kinhdi/previews/TP005.jpg",
+  "sha1": "a4b2165b193d43bf6594d2f5bb22040c6ce5785b",
+  "frames": "scratchpad: rev/*.jpg (6-up)",
+  "method": "Claude Code tự xem ảnh preview (contact sheet 6 mã/khung + ảnh gốc cho NV003, TP012), không dùng API trả phí; thang điểm giữ như rubric v1",
+  "reviewer": "Claude Code (phiên điều phối)",
+  "t": "2026-12-20 20:26"
+ },
+ "TP006": {
+  "score": 5.4,
+  "issues": [
+   "Mannequin toàn thân trước/sau, người nhỏ trong khung, đầu trơn không tóc",
+   "ánh sáng studio phẳng"
+  ],
+  "strengths": [
+   "bóng dáng trang phục và màu đúng thời kỳ"
+  ],
+  "evidence_file": "cine3d/kinhdi/previews/TP006.jpg",
+  "sha1": "1e5f8b892de33d84079e24835798cf5a9d985166",
+  "frames": "scratchpad: rev/*.jpg (6-up)",
+  "method": "Claude Code tự xem ảnh preview (contact sheet 6 mã/khung + ảnh gốc cho NV003, TP012), không dùng API trả phí; thang điểm giữ như rubric v1",
+  "reviewer": "Claude Code (phiên điều phối)",
+  "t": "2026-12-20 20:26"
+ },
+ "TP007": {
+  "score": 5.4,
+  "issues": [
+   "Mannequin toàn thân trước/sau, người nhỏ trong khung, đầu trơn không tóc",
+   "ánh sáng studio phẳng"
+  ],
+  "strengths": [
+   "bóng dáng trang phục và màu đúng thời kỳ"
+  ],
+  "evidence_file": "cine3d/kinhdi/previews/TP007.jpg",
+  "sha1": "90e045fb4590a18c8e564cfdbb06ffbe3b873e5d",
+  "frames": "scratchpad: rev/*.jpg (6-up)",
+  "method": "Claude Code tự xem ảnh preview (contact sheet 6 mã/khung + ảnh gốc cho NV003, TP012), không dùng API trả phí; thang điểm giữ như rubric v1",
+  "reviewer": "Claude Code (phiên điều phối)",
+  "t": "2026-12-20 20:26"
+ },
+ "TP008": {
+  "score": 5.4,
+  "issues": [
+   "Mannequin toàn thân trước/sau, người nhỏ trong khung, đầu trơn không tóc",
+   "ánh sáng studio phẳng"
+  ],
+  "strengths": [
+   "bóng dáng trang phục và màu đúng thời kỳ"
+  ],
+  "evidence_file": "cine3d/kinhdi/previews/TP008.jpg",
+  "sha1": "df0a782db9246c2e02a2020ec8079ccd7dde3279",
+  "frames": "scratchpad: rev/*.jpg (6-up)",
+  "method": "Claude Code tự xem ảnh preview (contact sheet 6 mã/khung + ảnh gốc cho NV003, TP012), không dùng API trả phí; thang điểm giữ như rubric v1",
+  "reviewer": "Claude Code (phiên điều phối)",
+  "t": "2026-12-20 20:26"
+ },
+ "TP009": {
+  "score": 5.4,
+  "issues": [
+   "Mannequin toàn thân trước/sau, người nhỏ trong khung, đầu trơn không tóc",
+   "ánh sáng studio phẳng"
+  ],
+  "strengths": [
+   "bóng dáng trang phục và màu đúng thời kỳ"
+  ],
+  "evidence_file": "cine3d/kinhdi/previews/TP009.jpg",
+  "sha1": "af2fd6c3a4955fa593128028d33a8c2d317ecaa4",
+  "frames": "scratchpad: rev/*.jpg (6-up)",
+  "method": "Claude Code tự xem ảnh preview (contact sheet 6 mã/khung + ảnh gốc cho NV003, TP012), không dùng API trả phí; thang điểm giữ như rubric v1",
+  "reviewer": "Claude Code (phiên điều phối)",
+  "t": "2026-12-20 20:26"
+ },
+ "TP010": {
+  "score": 5.6,
+  "issues": [
+   "Mannequin toàn thân trước/sau, người nhỏ trong khung, đầu trơn không tóc",
+   "ánh sáng studio phẳng"
+  ],
+  "strengths": [
+   "họa tiết/chi tiết đặc trưng đọc rõ (sọc, viền, kẻ ô, đai)"
+  ],
+  "evidence_file": "cine3d/kinhdi/previews/TP010.jpg",
+  "sha1": "0ba1637e1ad98aaf344038e319d6ac4d5dcc9b67",
+  "frames": "scratchpad: rev/*.jpg (6-up)",
+  "method": "Claude Code tự xem ảnh preview (contact sheet 6 mã/khung + ảnh gốc cho NV003, TP012), không dùng API trả phí; thang điểm giữ như rubric v1",
+  "reviewer": "Claude Code (phiên điều phối)",
+  "t": "2026-12-20 20:26"
+ },
+ "TP011": {
+  "score": 5.2,
+  "issues": [
+   "Mannequin toàn thân trước/sau, người nhỏ trong khung, đầu trơn không tóc",
+   "ánh sáng studio phẳng",
+   "đồ trắng cháy sáng"
+  ],
+  "strengths": [
+   "dáng váy/áo khoác đọc được"
+  ],
+  "evidence_file": "cine3d/kinhdi/previews/TP011.jpg",
+  "sha1": "76127e2b997a4c0d58d00b185080e1cd09592a11",
+  "frames": "scratchpad: rev/*.jpg (6-up)",
+  "method": "Claude Code tự xem ảnh preview (contact sheet 6 mã/khung + ảnh gốc cho NV003, TP012), không dùng API trả phí; thang điểm giữ như rubric v1",
+  "reviewer": "Claude Code (phiên điều phối)",
+  "t": "2026-12-20 20:26"
+ },
+ "TP012": {
+  "score": 6.0,
+  "issues": [
+   "Đầu mannequin trơn",
+   "ánh sáng phẳng"
+  ],
+  "strengths": [
+   "áo mưa nhựa trong mờ bóng, thấy rõ suit xám + sơ mi + cà vạt bên trong",
+   "đúng mô tả"
+  ],
+  "evidence_file": "cine3d/kinhdi/previews/TP012.jpg",
+  "sha1": "d3e90261e0695d0536c8d930401d57e08273e5d7",
+  "frames": "scratchpad: rev/*.jpg (6-up)",
+  "method": "Claude Code tự xem ảnh preview (contact sheet 6 mã/khung + ảnh gốc cho NV003, TP012), không dùng API trả phí; thang điểm giữ như rubric v1",
+  "reviewer": "Claude Code (phiên điều phối)",
+  "t": "2026-12-20 20:26"
+ },
+ "TP013": {
+  "score": 5.4,
+  "issues": [
+   "Mannequin toàn thân trước/sau, người nhỏ trong khung, đầu trơn không tóc",
+   "ánh sáng studio phẳng"
+  ],
+  "strengths": [
+   "bóng dáng trang phục và màu đúng thời kỳ"
+  ],
+  "evidence_file": "cine3d/kinhdi/previews/TP013.jpg",
+  "sha1": "149f67110c4379e527687d27c0f0965eafdb30db",
+  "frames": "scratchpad: rev/*.jpg (6-up)",
+  "method": "Claude Code tự xem ảnh preview (contact sheet 6 mã/khung + ảnh gốc cho NV003, TP012), không dùng API trả phí; thang điểm giữ như rubric v1",
+  "reviewer": "Claude Code (phiên điều phối)",
+  "t": "2026-12-20 20:26"
+ },
+ "TP014": {
+  "score": 5.4,
+  "issues": [
+   "Mannequin toàn thân trước/sau, người nhỏ trong khung, đầu trơn không tóc",
+   "ánh sáng studio phẳng"
+  ],
+  "strengths": [
+   "bóng dáng trang phục và màu đúng thời kỳ"
+  ],
+  "evidence_file": "cine3d/kinhdi/previews/TP014.jpg",
+  "sha1": "c3718238487123ecf58cd83306ea5079ccf0d8a4",
+  "frames": "scratchpad: rev/*.jpg (6-up)",
+  "method": "Claude Code tự xem ảnh preview (contact sheet 6 mã/khung + ảnh gốc cho NV003, TP012), không dùng API trả phí; thang điểm giữ như rubric v1",
+  "reviewer": "Claude Code (phiên điều phối)",
+  "t": "2026-12-20 20:26"
+ },
+ "TP015": {
+  "score": 5.4,
+  "issues": [
+   "Mannequin toàn thân trước/sau, người nhỏ trong khung, đầu trơn không tóc",
+   "ánh sáng studio phẳng"
+  ],
+  "strengths": [
+   "bóng dáng trang phục và màu đúng thời kỳ"
+  ],
+  "evidence_file": "cine3d/kinhdi/previews/TP015.jpg",
+  "sha1": "56e4e62ed60ba8201d33358f2f7f1f68306c55b8",
+  "frames": "scratchpad: rev/*.jpg (6-up)",
+  "method": "Claude Code tự xem ảnh preview (contact sheet 6 mã/khung + ảnh gốc cho NV003, TP012), không dùng API trả phí; thang điểm giữ như rubric v1",
+  "reviewer": "Claude Code (phiên điều phối)",
+  "t": "2026-12-20 20:26"
+ },
+ "TP016": {
+  "score": 5.6,
+  "issues": [
+   "Mannequin toàn thân trước/sau, người nhỏ trong khung, đầu trơn không tóc",
+   "ánh sáng studio phẳng"
+  ],
+  "strengths": [
+   "họa tiết/chi tiết đặc trưng đọc rõ (sọc, viền, kẻ ô, đai)"
+  ],
+  "evidence_file": "cine3d/kinhdi/previews/TP016.jpg",
+  "sha1": "145a2ac05545562aaf0f8c8c1720c4dcc1397023",
+  "frames": "scratchpad: rev/*.jpg (6-up)",
+  "method": "Claude Code tự xem ảnh preview (contact sheet 6 mã/khung + ảnh gốc cho NV003, TP012), không dùng API trả phí; thang điểm giữ như rubric v1",
+  "reviewer": "Claude Code (phiên điều phối)",
+  "t": "2026-12-20 20:26"
+ },
+ "TP017": {
+  "score": 5.4,
+  "issues": [
+   "Mannequin toàn thân trước/sau, người nhỏ trong khung, đầu trơn không tóc",
+   "ánh sáng studio phẳng"
+  ],
+  "strengths": [
+   "bóng dáng trang phục và màu đúng thời kỳ"
+  ],
+  "evidence_file": "cine3d/kinhdi/previews/TP017.jpg",
+  "sha1": "f594357797c61ecdd855815e3ab091ecbc061e81",
+  "frames": "scratchpad: rev/*.jpg (6-up)",
+  "method": "Claude Code tự xem ảnh preview (contact sheet 6 mã/khung + ảnh gốc cho NV003, TP012), không dùng API trả phí; thang điểm giữ như rubric v1",
+  "reviewer": "Claude Code (phiên điều phối)",
+  "t": "2026-12-20 20:26"
+ },
+ "TP018": {
+  "score": 5.6,
+  "issues": [
+   "áo gió trơn, chưa có đường may hay khóa kéo",
+   "đầu mannequin trơn",
+   "quần xám hơi giống ống"
+  ],
+  "strengths": [
+   "khẩu trang vải che mũi–cằm rõ",
+   "mũ lưỡi trai thấy vành",
+   "nhân vật to trong khung, có key light"
+  ],
+  "evidence_file": "cine3d/kinhdi/previews/TP018.jpg",
+  "sha1": "db0941ac19e852886e15cdad39b122a0b30f31c6",
+  "frames": null,
+  "method": "Claude Code xem ảnh preview gốc (không dùng API trả phí)",
+  "reviewer": "Claude Code (phiên điều phối)",
+  "t": "2026-12-20 20:50"
+ },
+ "TP019": {
+  "score": 5.4,
+  "issues": [
+   "Mannequin toàn thân trước/sau, người nhỏ trong khung, đầu trơn không tóc",
+   "ánh sáng studio phẳng"
+  ],
+  "strengths": [
+   "bóng dáng trang phục và màu đúng thời kỳ"
+  ],
+  "evidence_file": "cine3d/kinhdi/previews/TP019.jpg",
+  "sha1": "0b052af9393906a1a42965d9e458122a489f3a8c",
+  "frames": "scratchpad: rev/*.jpg (6-up)",
+  "method": "Claude Code tự xem ảnh preview (contact sheet 6 mã/khung + ảnh gốc cho NV003, TP012), không dùng API trả phí; thang điểm giữ như rubric v1",
+  "reviewer": "Claude Code (phiên điều phối)",
+  "t": "2026-12-20 20:26"
+ },
+ "TP020": {
+  "score": 5.4,
+  "issues": [
+   "Mannequin toàn thân trước/sau, người nhỏ trong khung, đầu trơn không tóc",
+   "ánh sáng studio phẳng"
+  ],
+  "strengths": [
+   "bóng dáng trang phục và màu đúng thời kỳ"
+  ],
+  "evidence_file": "cine3d/kinhdi/previews/TP020.jpg",
+  "sha1": "0cdfcf31c0644a8fd5c0546268063cbc7634cc12",
+  "frames": "scratchpad: rev/*.jpg (6-up)",
+  "method": "Claude Code tự xem ảnh preview (contact sheet 6 mã/khung + ảnh gốc cho NV003, TP012), không dùng API trả phí; thang điểm giữ như rubric v1",
+  "reviewer": "Claude Code (phiên điều phối)",
+  "t": "2026-12-20 20:26"
+ },
+ "TP021": {
+  "score": 5.6,
+  "issues": [
+   "Mannequin toàn thân trước/sau, người nhỏ trong khung, đầu trơn không tóc",
+   "ánh sáng studio phẳng"
+  ],
+  "strengths": [
+   "họa tiết/chi tiết đặc trưng đọc rõ (sọc, viền, kẻ ô, đai)"
+  ],
+  "evidence_file": "cine3d/kinhdi/previews/TP021.jpg",
+  "sha1": "c61e586228a27a28418ce1ce33d866526491266c",
+  "frames": "scratchpad: rev/*.jpg (6-up)",
+  "method": "Claude Code tự xem ảnh preview (contact sheet 6 mã/khung + ảnh gốc cho NV003, TP012), không dùng API trả phí; thang điểm giữ như rubric v1",
+  "reviewer": "Claude Code (phiên điều phối)",
+  "t": "2026-12-20 20:26"
+ },
+ "TP022": {
+  "score": 5.4,
+  "issues": [
+   "Mannequin toàn thân trước/sau, người nhỏ trong khung, đầu trơn không tóc",
+   "ánh sáng studio phẳng"
+  ],
+  "strengths": [
+   "bóng dáng trang phục và màu đúng thời kỳ"
+  ],
+  "evidence_file": "cine3d/kinhdi/previews/TP022.jpg",
+  "sha1": "5637ad9d9f6718a0c80e57a842b4c54f14e9e76e",
+  "frames": "scratchpad: rev/*.jpg (6-up)",
+  "method": "Claude Code tự xem ảnh preview (contact sheet 6 mã/khung + ảnh gốc cho NV003, TP012), không dùng API trả phí; thang điểm giữ như rubric v1",
+  "reviewer": "Claude Code (phiên điều phối)",
+  "t": "2026-12-20 20:26"
+ },
+ "TP023": {
+  "score": 5.4,
+  "issues": [
+   "Mannequin toàn thân trước/sau, người nhỏ trong khung, đầu trơn không tóc",
+   "ánh sáng studio phẳng"
+  ],
+  "strengths": [
+   "bóng dáng trang phục và màu đúng thời kỳ"
+  ],
+  "evidence_file": "cine3d/kinhdi/previews/TP023.jpg",
+  "sha1": "ca4d7eaa475e4ea04655a7403b94d0f141999d2d",
+  "frames": "scratchpad: rev/*.jpg (6-up)",
+  "method": "Claude Code tự xem ảnh preview (contact sheet 6 mã/khung + ảnh gốc cho NV003, TP012), không dùng API trả phí; thang điểm giữ như rubric v1",
+  "reviewer": "Claude Code (phiên điều phối)",
+  "t": "2026-12-20 20:26"
+ },
+ "TP024": {
+  "score": 5.2,
+  "issues": [
+   "Mannequin toàn thân trước/sau, người nhỏ trong khung, đầu trơn không tóc",
+   "ánh sáng studio phẳng",
+   "đồ trắng cháy sáng"
+  ],
+  "strengths": [
+   "dáng váy/áo khoác đọc được"
+  ],
+  "evidence_file": "cine3d/kinhdi/previews/TP024.jpg",
+  "sha1": "f7580edb04c2d5a8b213594420c0ed06f6d63d65",
+  "frames": "scratchpad: rev/*.jpg (6-up)",
+  "method": "Claude Code tự xem ảnh preview (contact sheet 6 mã/khung + ảnh gốc cho NV003, TP012), không dùng API trả phí; thang điểm giữ như rubric v1",
+  "reviewer": "Claude Code (phiên điều phối)",
+  "t": "2026-12-20 20:26"
+ },
+ "TP025": {
+  "score": 5.4,
+  "issues": [
+   "Mannequin toàn thân trước/sau, người nhỏ trong khung, đầu trơn không tóc",
+   "ánh sáng studio phẳng"
+  ],
+  "strengths": [
+   "bóng dáng trang phục và màu đúng thời kỳ"
+  ],
+  "evidence_file": "cine3d/kinhdi/previews/TP025.jpg",
+  "sha1": "026add4c586e7808ea36ca73821dfba602550223",
+  "frames": "scratchpad: rev/*.jpg (6-up)",
+  "method": "Claude Code tự xem ảnh preview (contact sheet 6 mã/khung + ảnh gốc cho NV003, TP012), không dùng API trả phí; thang điểm giữ như rubric v1",
+  "reviewer": "Claude Code (phiên điều phối)",
+  "t": "2026-12-20 20:26"
+ },
+ "TP026": {
+  "score": 5.4,
+  "issues": [
+   "Mannequin toàn thân trước/sau, người nhỏ trong khung, đầu trơn không tóc",
+   "ánh sáng studio phẳng"
+  ],
+  "strengths": [
+   "bóng dáng trang phục và màu đúng thời kỳ"
+  ],
+  "evidence_file": "cine3d/kinhdi/previews/TP026.jpg",
+  "sha1": "8d11e0fe8995f70b5e271d7ac5afcf4fc3ab8940",
+  "frames": "scratchpad: rev/*.jpg (6-up)",
+  "method": "Claude Code tự xem ảnh preview (contact sheet 6 mã/khung + ảnh gốc cho NV003, TP012), không dùng API trả phí; thang điểm giữ như rubric v1",
+  "reviewer": "Claude Code (phiên điều phối)",
+  "t": "2026-12-20 20:26"
+ },
+ "TP027": {
+  "score": 5.6,
+  "issues": [
+   "Mannequin toàn thân trước/sau, người nhỏ trong khung, đầu trơn không tóc",
+   "ánh sáng studio phẳng"
+  ],
+  "strengths": [
+   "họa tiết/chi tiết đặc trưng đọc rõ (sọc, viền, kẻ ô, đai)"
+  ],
+  "evidence_file": "cine3d/kinhdi/previews/TP027.jpg",
+  "sha1": "9046713ad8219f7f3c434450052a05cd2abd020d",
+  "frames": "scratchpad: rev/*.jpg (6-up)",
+  "method": "Claude Code tự xem ảnh preview (contact sheet 6 mã/khung + ảnh gốc cho NV003, TP012), không dùng API trả phí; thang điểm giữ như rubric v1",
+  "reviewer": "Claude Code (phiên điều phối)",
+  "t": "2026-12-20 20:26"
+ },
+ "TP028": {
+  "score": 5.6,
+  "issues": [
+   "Mannequin toàn thân trước/sau, người nhỏ trong khung, đầu trơn không tóc",
+   "ánh sáng studio phẳng"
+  ],
+  "strengths": [
+   "họa tiết/chi tiết đặc trưng đọc rõ (sọc, viền, kẻ ô, đai)"
+  ],
+  "evidence_file": "cine3d/kinhdi/previews/TP028.jpg",
+  "sha1": "8a1eec044d539d0ec476944ae61e5b0e37c9cdee",
+  "frames": "scratchpad: rev/*.jpg (6-up)",
+  "method": "Claude Code tự xem ảnh preview (contact sheet 6 mã/khung + ảnh gốc cho NV003, TP012), không dùng API trả phí; thang điểm giữ như rubric v1",
+  "reviewer": "Claude Code (phiên điều phối)",
+  "t": "2026-12-20 20:26"
+ },
+ "TP029": {
+  "score": 5.4,
+  "issues": [
+   "Mannequin toàn thân trước/sau, người nhỏ trong khung, đầu trơn không tóc",
+   "ánh sáng studio phẳng"
+  ],
+  "strengths": [
+   "bóng dáng trang phục và màu đúng thời kỳ"
+  ],
+  "evidence_file": "cine3d/kinhdi/previews/TP029.jpg",
+  "sha1": "d6df29a2c14f3cdb621822bf5931931a7a3a4c4b",
+  "frames": "scratchpad: rev/*.jpg (6-up)",
+  "method": "Claude Code tự xem ảnh preview (contact sheet 6 mã/khung + ảnh gốc cho NV003, TP012), không dùng API trả phí; thang điểm giữ như rubric v1",
+  "reviewer": "Claude Code (phiên điều phối)",
+  "t": "2026-12-20 20:26"
+ },
+ "TP030": {
+  "score": 5.6,
+  "issues": [
+   "Mannequin toàn thân trước/sau, người nhỏ trong khung, đầu trơn không tóc",
+   "ánh sáng studio phẳng"
+  ],
+  "strengths": [
+   "họa tiết/chi tiết đặc trưng đọc rõ (sọc, viền, kẻ ô, đai)"
+  ],
+  "evidence_file": "cine3d/kinhdi/previews/TP030.jpg",
+  "sha1": "19c62636b346670efa1ec5057536088c586e59eb",
+  "frames": "scratchpad: rev/*.jpg (6-up)",
+  "method": "Claude Code tự xem ảnh preview (contact sheet 6 mã/khung + ảnh gốc cho NV003, TP012), không dùng API trả phí; thang điểm giữ như rubric v1",
+  "reviewer": "Claude Code (phiên điều phối)",
+  "t": "2026-12-20 20:26"
+ },
+ "HC001": {
+  "score": 6.0,
+  "issues": [
+   "tờ giấy dưới đèn cháy sáng",
+   "cử động nhỏ (lật trang, ngẩng đầu)"
+  ],
+  "strengths": [
+   "đèn bàn làm key ấm, nền tối xanh",
+   "động tác đọc–suy nghĩ tự nhiên, lặp khít"
+  ],
+  "evidence_file": "cine3d/kinhdi/clips/HC001.mp4",
+  "sha1": "9d1eea5a6316f5f3578ca43cb8a98fc5f08107c2",
+  "frames": "scratchpad hc/HC001.jpg",
+  "method": "Claude Code xem chuỗi 6 khung trích đều từ clip MP4 1 chu kỳ (tools/shot.mjs, 1280×720, 24 fps), chấm chuyển động + ánh sáng + nhận diện; không dùng API trả phí",
+  "reviewer": "Claude Code (phiên điều phối)",
+  "t": "2026-12-20 20:50"
+ },
+ "HC002": {
+  "score": 6.0,
+  "issues": [
+   "nhìn từ sau, không thấy mặt",
+   "bảng gỗ phẳng"
+  ],
+  "strengths": [
+   "với tay ghim ảnh, chỉ đỏ kéo dần giữa các ghim",
+   "chuỗi hành động rõ"
+  ],
+  "evidence_file": "cine3d/kinhdi/clips/HC002.mp4",
+  "sha1": "2ba9f8a855183ca0b12832a7cb487d54f1fce69a",
+  "frames": "scratchpad hc/HC002.jpg",
+  "method": "Claude Code xem chuỗi 6 khung trích đều từ clip MP4 1 chu kỳ (tools/shot.mjs, 1280×720, 24 fps), chấm chuyển động + ánh sáng + nhận diện; không dùng API trả phí",
+  "reviewer": "Claude Code (phiên điều phối)",
+  "t": "2026-12-20 20:50"
+ },
+ "HC003": {
+  "score": 6.0,
+  "issues": [
+   "rim light còn nhẹ",
+   "ụ tuyết tròn lặp lại"
+  ],
+  "strengths": [
+   "đêm tuyết có đồi, cây thông, trăng",
+   "tay che mặt chắn gió, đầu cúi",
+   "dấu chân để lại phía sau theo nhịp bước"
+  ],
+  "evidence_file": "cine3d/kinhdi/clips/HC003.mp4",
+  "sha1": "045ce2e9e372acb59581a5a9ea408f680e9186d3",
+  "frames": null,
+  "method": "Claude Code xem chuỗi 6 khung trích đều từ clip MP4 1 chu kỳ, không dùng API trả phí",
+  "reviewer": "Claude Code (phiên điều phối)",
+  "t": "2026-12-20 20:55"
+ },
+ "HC004": {
+  "score": 5.8,
+  "issues": [
+   "đạo cụ khối hộp đơn giản",
+   "nhân vật nhìn từ sau"
+  ],
+  "strengths": [
+   "chùm đèn pin quét trái–phải, không khí tối"
+  ],
+  "evidence_file": "cine3d/kinhdi/clips/HC004.mp4",
+  "sha1": "ac25f509cb36003356d658dbf95ea459eb9de937",
+  "frames": "scratchpad hc/HC004.jpg",
+  "method": "Claude Code xem chuỗi 6 khung trích đều từ clip MP4 1 chu kỳ (tools/shot.mjs, 1280×720, 24 fps), chấm chuyển động + ánh sáng + nhận diện; không dùng API trả phí",
+  "reviewer": "Claude Code (phiên điều phối)",
+  "t": "2026-12-20 20:50"
+ },
+ "HC005": {
+  "score": 6.2,
+  "issues": [
+   "bạt nhấp nhô còn nhẹ",
+   "búa nhỏ trong khung",
+   "mặt đơn giản"
+  ],
+  "strengths": [
+   "người kéo dây có lực (thân nghiêng, 2 nhịp kéo), dây nối thật tới đỉnh lều",
+   "người quỳ đóng cọc theo nhịp búa",
+   "môi trường chạng vạng: đồi, rừng thông xa, sương, bóng đổ"
+  ],
+  "evidence_file": "cine3d/kinhdi/clips/HC005.mp4",
+  "sha1": "f9f2fcd69862ae24a0eb132efdb522ef87190d51",
+  "frames": null,
+  "method": "Claude Code xem chuỗi 6 khung trích đều từ clip MP4 1 chu kỳ, không dùng API trả phí",
+  "reviewer": "Claude Code (phiên điều phối)",
+  "t": "2026-12-20 20:55"
+ },
+ "HC023": {
+  "score": 6.2,
+  "issues": [
+   "mặt đơn giản",
+   "nền xung quanh tối trống"
+  ],
+  "strengths": [
+   "3 người hơ tay quanh lửa, ánh cam hắt lên người",
+   "góc máy thấy đủ người và lửa"
+  ],
+  "evidence_file": "cine3d/kinhdi/clips/HC023.mp4",
+  "sha1": "97890ad3f2ce68902a83b69bcd7baeaee1a0965b",
+  "frames": "scratchpad hc/HC023.jpg",
+  "method": "Claude Code xem chuỗi 6 khung trích đều từ clip MP4 1 chu kỳ (tools/shot.mjs, 1280×720, 24 fps), chấm chuyển động + ánh sáng + nhận diện; không dùng API trả phí",
+  "reviewer": "Claude Code (phiên điều phối)",
+  "t": "2026-12-20 20:50"
+ },
+ "HC006": {
+  "score": 5.2,
+  "issues": [
+   "gần như đứng yên, cử động tay nhỏ",
+   "nền sương phẳng"
+  ],
+  "strengths": [
+   "dáng áo khoác dài thời kỳ"
+  ],
+  "evidence_file": "cine3d/kinhdi/clips/HC006.mp4",
+  "sha1": "a7309316e025bab1b21288e2ce804ad61adb31ee",
+  "frames": "scratchpad hc/HC006.jpg",
+  "method": "Claude Code xem chuỗi 6 khung trích đều từ clip MP4 1 chu kỳ (tools/shot.mjs, 1280×720, 24 fps), chấm chuyển động + ánh sáng + nhận diện; không dùng API trả phí",
+  "reviewer": "Claude Code (phiên điều phối)",
+  "t": "2026-12-20 20:50"
+ },
+ "HC007": {
+  "score": 5.5,
+  "issues": [
+   "sảnh không tường, cột trơn"
+  ],
+  "strengths": [
+   "đi xách vali, bước chân có nhịp"
+  ],
+  "evidence_file": "cine3d/kinhdi/clips/HC007.mp4",
+  "sha1": "8da3cd97db41bf4e23bf2e92b7171ffa5a26d8ac",
+  "frames": "scratchpad hc/HC007.jpg",
+  "method": "Claude Code xem chuỗi 6 khung trích đều từ clip MP4 1 chu kỳ (tools/shot.mjs, 1280×720, 24 fps), chấm chuyển động + ánh sáng + nhận diện; không dùng API trả phí",
+  "reviewer": "Claude Code (phiên điều phối)",
+  "t": "2026-12-20 20:50"
+ },
+ "HC008": {
+  "score": 6.0,
+  "issues": [
+   "máy chữ còn khối"
+  ],
+  "strengths": [
+   "gõ máy chữ, đèn bàn chiếu sáng khung giấy, tư thế ngồi tự nhiên"
+  ],
+  "evidence_file": "cine3d/kinhdi/clips/HC008.mp4",
+  "sha1": "4c3f93faa8a3fd650fd2ca73a0780ac449f155fb",
+  "frames": "scratchpad hc/HC008.jpg",
+  "method": "Claude Code xem chuỗi 6 khung trích đều từ clip MP4 1 chu kỳ (tools/shot.mjs, 1280×720, 24 fps), chấm chuyển động + ánh sáng + nhận diện; không dùng API trả phí",
+  "reviewer": "Claude Code (phiên điều phối)",
+  "t": "2026-12-20 20:50"
+ },
+ "HC009": {
+  "score": 5.6,
+  "issues": [
+   "tay cầm thư hơi gượng",
+   "nền trống"
+  ],
+  "strengths": [
+   "trench coat + fedora, mở thư"
+  ],
+  "evidence_file": "cine3d/kinhdi/clips/HC009.mp4",
+  "sha1": "f9ec1c3d4c156ef9b9adcb462cc8a95888d4ff25",
+  "frames": "scratchpad hc/HC009.jpg",
+  "method": "Claude Code xem chuỗi 6 khung trích đều từ clip MP4 1 chu kỳ (tools/shot.mjs, 1280×720, 24 fps), chấm chuyển động + ánh sáng + nhận diện; không dùng API trả phí",
+  "reviewer": "Claude Code (phiên điều phối)",
+  "t": "2026-12-20 20:50"
+ },
+ "HC010": {
+  "score": 5.6,
+  "issues": [
+   "gần như tại chỗ, chuyển động nhỏ"
+  ],
+  "strengths": [
+   "thổi kèn, áo sọc thời kỳ"
+  ],
+  "evidence_file": "cine3d/kinhdi/clips/HC010.mp4",
+  "sha1": "f1c49cea7ff23dccb83759112870aca1b6a9fb16",
+  "frames": "scratchpad hc/HC010.jpg",
+  "method": "Claude Code xem chuỗi 6 khung trích đều từ clip MP4 1 chu kỳ (tools/shot.mjs, 1280×720, 24 fps), chấm chuyển động + ánh sáng + nhận diện; không dùng API trả phí",
+  "reviewer": "Claude Code (phiên điều phối)",
+  "t": "2026-12-20 20:50"
+ },
+ "HC011": {
+  "score": 5.0,
+  "issues": [
+   "rất tối, dốc phẳng, hai bóng khó đọc"
+  ],
+  "strengths": [
+   "dáng đi đêm dưới trăng"
+  ],
+  "evidence_file": "cine3d/kinhdi/clips/HC011.mp4",
+  "sha1": "befb62b2ddb530bbc94d3c0d35e0a35e9eba5a39",
+  "frames": "scratchpad hc/HC011.jpg",
+  "method": "Claude Code xem chuỗi 6 khung trích đều từ clip MP4 1 chu kỳ (tools/shot.mjs, 1280×720, 24 fps), chấm chuyển động + ánh sáng + nhận diện; không dùng API trả phí",
+  "reviewer": "Claude Code (phiên điều phối)",
+  "t": "2026-12-20 20:50"
+ },
+ "HC012": {
+  "score": 5.4,
+  "issues": [
+   "nền biển/sương phẳng"
+  ],
+  "strengths": [
+   "kéo dây trên cầu tàu, tay lên xuống đều"
+  ],
+  "evidence_file": "cine3d/kinhdi/clips/HC012.mp4",
+  "sha1": "7c9fe13d6db65cb00704f68ade272270d8be5965",
+  "frames": "scratchpad hc/HC012.jpg",
+  "method": "Claude Code xem chuỗi 6 khung trích đều từ clip MP4 1 chu kỳ (tools/shot.mjs, 1280×720, 24 fps), chấm chuyển động + ánh sáng + nhận diện; không dùng API trả phí",
+  "reviewer": "Claude Code (phiên điều phối)",
+  "t": "2026-12-20 20:50"
+ },
+ "HC013": {
+  "score": 5.6,
+  "issues": [
+   "cầu thang góc hẹp, mặt bị mũ che"
+  ],
+  "strengths": [
+   "xuống cầu thang xoắn với đèn, ánh ấm"
+  ],
+  "evidence_file": "cine3d/kinhdi/clips/HC013.mp4",
+  "sha1": "aae6ec62ed4f2bd4383eef5c362e0d5d57574e13",
+  "frames": "scratchpad hc/HC013.jpg",
+  "method": "Claude Code xem chuỗi 6 khung trích đều từ clip MP4 1 chu kỳ (tools/shot.mjs, 1280×720, 24 fps), chấm chuyển động + ánh sáng + nhận diện; không dùng API trả phí",
+  "reviewer": "Claude Code (phiên điều phối)",
+  "t": "2026-12-20 20:50"
+ },
+ "HC014": {
+  "score": 5.8,
+  "issues": [
+   "hộp hàng màu đồng đều"
+  ],
+  "strengths": [
+   "với lấy/xếp hàng trên kệ, xoay người tự nhiên"
+  ],
+  "evidence_file": "cine3d/kinhdi/clips/HC014.mp4",
+  "sha1": "21beb70dfd12fad7ec67a4de614c581e210abcfa",
+  "frames": "scratchpad hc/HC014.jpg",
+  "method": "Claude Code xem chuỗi 6 khung trích đều từ clip MP4 1 chu kỳ (tools/shot.mjs, 1280×720, 24 fps), chấm chuyển động + ánh sáng + nhận diện; không dùng API trả phí",
+  "reviewer": "Claude Code (phiên điều phối)",
+  "t": "2026-12-20 20:50"
+ },
+ "HC015": {
+  "score": 5.6,
+  "issues": [
+   "tương tác hai người còn cứng"
+  ],
+  "strengths": [
+   "người đứng – người ngồi trò chuyện, cử chỉ tay"
+  ],
+  "evidence_file": "cine3d/kinhdi/clips/HC015.mp4",
+  "sha1": "9ba51bd3cc27bca8c58ad5be5c3fe24592b7111b",
+  "frames": "scratchpad hc/HC015.jpg",
+  "method": "Claude Code xem chuỗi 6 khung trích đều từ clip MP4 1 chu kỳ (tools/shot.mjs, 1280×720, 24 fps), chấm chuyển động + ánh sáng + nhận diện; không dùng API trả phí",
+  "reviewer": "Claude Code (phiên điều phối)",
+  "t": "2026-12-20 20:50"
+ },
+ "HC016": {
+  "score": 5.0,
+  "issues": [
+   "máy bay khối hộp, đèn thị trấn ngoài khung",
+   "bóng người rất nhỏ"
+  ],
+  "strengths": [
+   "đêm, đèn cửa sau"
+  ],
+  "evidence_file": "cine3d/kinhdi/clips/HC016.mp4",
+  "sha1": "09689c80ddd11f15595b8afd3ebfb0c33459f3c6",
+  "frames": "scratchpad hc/HC016.jpg",
+  "method": "Claude Code xem chuỗi 6 khung trích đều từ clip MP4 1 chu kỳ (tools/shot.mjs, 1280×720, 24 fps), chấm chuyển động + ánh sáng + nhận diện; không dùng API trả phí",
+  "reviewer": "Claude Code (phiên điều phối)",
+  "t": "2026-12-20 20:50"
+ },
+ "HC017": {
+  "score": 5.0,
+  "issues": [
+   "nội thất xe khối hộp, rất tối",
+   "chuyển động chủ yếu là vạch đường"
+  ],
+  "strengths": [
+   "đèn pha, vạch kẻ đường trôi"
+  ],
+  "evidence_file": "cine3d/kinhdi/clips/HC017.mp4",
+  "sha1": "2806db812424182ebd801c761610a24dc98a477d",
+  "frames": "scratchpad hc/HC017.jpg",
+  "method": "Claude Code xem chuỗi 6 khung trích đều từ clip MP4 1 chu kỳ (tools/shot.mjs, 1280×720, 24 fps), chấm chuyển động + ánh sáng + nhận diện; không dùng API trả phí",
+  "reviewer": "Claude Code (phiên điều phối)",
+  "t": "2026-12-20 20:50"
+ },
+ "HC018": {
+  "score": 5.8,
+  "issues": [
+   "rừng low-poly lặp, sáng phẳng"
+  ],
+  "strengths": [
+   "3 người đi cùng nhịp, chu kỳ bước ổn"
+  ],
+  "evidence_file": "cine3d/kinhdi/clips/HC018.mp4",
+  "sha1": "8061e5fe31fcbbfa494618b43bb791a14924d6d1",
+  "frames": "scratchpad hc/HC018.jpg",
+  "method": "Claude Code xem chuỗi 6 khung trích đều từ clip MP4 1 chu kỳ (tools/shot.mjs, 1280×720, 24 fps), chấm chuyển động + ánh sáng + nhận diện; không dùng API trả phí",
+  "reviewer": "Claude Code (phiên điều phối)",
+  "t": "2026-12-20 20:50"
+ },
+ "HC019": {
+  "score": 5.5,
+  "issues": [
+   "áo trắng hơi cháy sáng"
+  ],
+  "strengths": [
+   "với lọ trên kệ thuốc"
+  ],
+  "evidence_file": "cine3d/kinhdi/clips/HC019.mp4",
+  "sha1": "4246d587b4ae7fdc6c0f351d88f87eb5820b31a7",
+  "frames": "scratchpad hc/HC019.jpg",
+  "method": "Claude Code xem chuỗi 6 khung trích đều từ clip MP4 1 chu kỳ (tools/shot.mjs, 1280×720, 24 fps), chấm chuyển động + ánh sáng + nhận diện; không dùng API trả phí",
+  "reviewer": "Claude Code (phiên điều phối)",
+  "t": "2026-12-20 20:50"
+ },
+ "HC020": {
+  "score": 5.8,
+  "issues": [
+   "toa tàu phẳng"
+  ],
+  "strengths": [
+   "xách vali bước lên bậc toa, chuỗi hành động rõ"
+  ],
+  "evidence_file": "cine3d/kinhdi/clips/HC020.mp4",
+  "sha1": "d53b5b7cc014d11773c120c0747b101500ab0b32",
+  "frames": "scratchpad hc/HC020.jpg",
+  "method": "Claude Code xem chuỗi 6 khung trích đều từ clip MP4 1 chu kỳ (tools/shot.mjs, 1280×720, 24 fps), chấm chuyển động + ánh sáng + nhận diện; không dùng API trả phí",
+  "reviewer": "Claude Code (phiên điều phối)",
+  "t": "2026-12-20 20:50"
+ },
+ "HC021": {
+  "score": 5.6,
+  "issues": [
+   "phố mờ, cột đèn trơn"
+  ],
+  "strengths": [
+   "đi châm đèn với ngọn lửa nhỏ"
+  ],
+  "evidence_file": "cine3d/kinhdi/clips/HC021.mp4",
+  "sha1": "582557a987bb00a3d63d4098f8f40cf442d0ac47",
+  "frames": "scratchpad hc/HC021.jpg",
+  "method": "Claude Code xem chuỗi 6 khung trích đều từ clip MP4 1 chu kỳ (tools/shot.mjs, 1280×720, 24 fps), chấm chuyển động + ánh sáng + nhận diện; không dùng API trả phí",
+  "reviewer": "Claude Code (phiên điều phối)",
+  "t": "2026-12-20 20:50"
+ },
+ "HC022": {
+  "score": 5.0,
+  "issues": [
+   "vòng trắng dây tạp dề nổi ở eo (lỗi hình)",
+   "nhìn từ sau"
+  ],
+  "strengths": [
+   "kéo rèm"
+  ],
+  "evidence_file": "cine3d/kinhdi/clips/HC022.mp4",
+  "sha1": "2bdc1813b0c132307791e25ec8eab0892611c8e4",
+  "frames": "scratchpad hc/HC022.jpg",
+  "method": "Claude Code xem chuỗi 6 khung trích đều từ clip MP4 1 chu kỳ (tools/shot.mjs, 1280×720, 24 fps), chấm chuyển động + ánh sáng + nhận diện; không dùng API trả phí",
+  "reviewer": "Claude Code (phiên điều phối)",
+  "t": "2026-12-20 20:50"
+ },
+ "HC024": {
+  "score": 5.4,
+  "issues": [
+   "đạo cụ trơn (túi, thùng)"
+  ],
+  "strengths": [
+   "đi tới thùng rác, thả túi, đi khỏi khung"
+  ],
+  "evidence_file": "cine3d/kinhdi/clips/HC024.mp4",
+  "sha1": "9a9b90d97fec9ca4884b3f0b7cc8b80375e8c26f",
+  "frames": "scratchpad hc/HC024.jpg",
+  "method": "Claude Code xem chuỗi 6 khung trích đều từ clip MP4 1 chu kỳ (tools/shot.mjs, 1280×720, 24 fps), chấm chuyển động + ánh sáng + nhận diện; không dùng API trả phí",
+  "reviewer": "Claude Code (phiên điều phối)",
+  "t": "2026-12-20 20:50"
+ },
+ "HC025": {
+  "score": 5.2,
+  "issues": [
+   "cử động nhẹ, nhiều mảng tối"
+  ],
+  "strengths": [
+   "nhìn qua rèm cửa sổ đêm, góc nghiêng thấy mặt"
+  ],
+  "evidence_file": "cine3d/kinhdi/clips/HC025.mp4",
+  "sha1": "a1ec6b8a9e8941532aa153b2add8ccd8343bb756",
+  "frames": "scratchpad hc/HC025.jpg",
+  "method": "Claude Code xem chuỗi 6 khung trích đều từ clip MP4 1 chu kỳ (tools/shot.mjs, 1280×720, 24 fps), chấm chuyển động + ánh sáng + nhận diện; không dùng API trả phí",
+  "reviewer": "Claude Code (phiên điều phối)",
+  "t": "2026-12-20 20:50"
+ },
+ "HC026": {
+  "score": 5.5,
+  "issues": [
+   "phòng xử án khối đơn giản"
+  ],
+  "strengths": [
+   "đứng dậy ở bục, chuyển động rõ"
+  ],
+  "evidence_file": "cine3d/kinhdi/clips/HC026.mp4",
+  "sha1": "ef34460bd4350ad3ca8cc80e2b0c03467c700567",
+  "frames": "scratchpad hc/HC026.jpg",
+  "method": "Claude Code xem chuỗi 6 khung trích đều từ clip MP4 1 chu kỳ (tools/shot.mjs, 1280×720, 24 fps), chấm chuyển động + ánh sáng + nhận diện; không dùng API trả phí",
+  "reviewer": "Claude Code (phiên điều phối)",
+  "t": "2026-12-20 20:50"
+ },
+ "HC027": {
+  "score": 5.6,
+  "issues": [
+   "áo blouse cháy sáng"
+  ],
+  "strengths": [
+   "thao tác ống nghiệm dưới đèn phòng lab"
+  ],
+  "evidence_file": "cine3d/kinhdi/clips/HC027.mp4",
+  "sha1": "431fc4707570620081c78eec46ad6c215b018daa",
+  "frames": "scratchpad hc/HC027.jpg",
+  "method": "Claude Code xem chuỗi 6 khung trích đều từ clip MP4 1 chu kỳ (tools/shot.mjs, 1280×720, 24 fps), chấm chuyển động + ánh sáng + nhận diện; không dùng API trả phí",
+  "reviewer": "Claude Code (phiên điều phối)",
+  "t": "2026-12-20 20:50"
+ },
+ "HC028": {
+  "score": 5.2,
+  "issues": [
+   "máy chữ hộp đen",
+   "phòng trống"
+  ],
+  "strengths": [
+   "giơ tờ giấy, cử động cánh tay"
+  ],
+  "evidence_file": "cine3d/kinhdi/clips/HC028.mp4",
+  "sha1": "a78f10d84cb94a05d19e41dc580625e0b21d0aa3",
+  "frames": "scratchpad hc/HC028.jpg",
+  "method": "Claude Code xem chuỗi 6 khung trích đều từ clip MP4 1 chu kỳ (tools/shot.mjs, 1280×720, 24 fps), chấm chuyển động + ánh sáng + nhận diện; không dùng API trả phí",
+  "reviewer": "Claude Code (phiên điều phối)",
+  "t": "2026-12-20 20:50"
+ },
+ "HC029": {
+  "score": 5.0,
+  "issues": [
+   "gần như tĩnh",
+   "nền sáng phẳng"
+  ],
+  "strengths": [
+   "dây chắn vàng đen, đọc sổ"
+  ],
+  "evidence_file": "cine3d/kinhdi/clips/HC029.mp4",
+  "sha1": "ea1ec7fe2be582553fefef9734452a99a6a8c762",
+  "frames": "scratchpad hc/HC029.jpg",
+  "method": "Claude Code xem chuỗi 6 khung trích đều từ clip MP4 1 chu kỳ (tools/shot.mjs, 1280×720, 24 fps), chấm chuyển động + ánh sáng + nhận diện; không dùng API trả phí",
+  "reviewer": "Claude Code (phiên điều phối)",
+  "t": "2026-12-20 20:50"
+ },
+ "HC030": {
+  "score": 6.0,
+  "issues": [
+   "mặt đơn giản"
+  ],
+  "strengths": [
+   "viết dưới ánh nến, ánh ấm trên giấy, cử động tay viết"
+  ],
+  "evidence_file": "cine3d/kinhdi/clips/HC030.mp4",
+  "sha1": "6f6d46f325e32d896c6b8fccc2094ec6612a9b90",
+  "frames": "scratchpad hc/HC030.jpg",
+  "method": "Claude Code xem chuỗi 6 khung trích đều từ clip MP4 1 chu kỳ (tools/shot.mjs, 1280×720, 24 fps), chấm chuyển động + ánh sáng + nhận diện; không dùng API trả phí",
+  "reviewer": "Claude Code (phiên điều phối)",
+  "t": "2026-12-20 20:50"
+ },
+ "BC014": {
+  "score": 6.4,
+  "issues": [
+   "rơm rải như que thưa",
+   "hòm/kiện hộp đơn giản"
+  ],
+  "strengths": [
+   "gác mái có xà gỗ, tia sáng qua cửa mái, không khí bụi ấm"
+  ],
+  "evidence_file": "cine3d/kinhdi/previews/BC014.jpg",
+  "sha1": "d21d319510f1756746b58a72a39625325e282c4f",
+  "frames": null,
+  "method": "Claude Code xem ảnh preview gốc sau nâng cấp (không dùng API trả phí)",
+  "reviewer": "Claude Code (phiên điều phối)",
+  "t": "2026-12-20 20:52"
+ },
+ "BC018": {
+  "score": 6.6,
+  "issues": [
+   "mặt tiền phẳng lặp lại",
+   "cột ban công mảnh"
+  ],
+  "strengths": [
+   "phố Creole đêm có đèn khí, phản chiếu ướt trên đường, sương cuối phố"
+  ],
+  "evidence_file": "cine3d/kinhdi/previews/BC018.jpg",
+  "sha1": "77e5e8590df441e9f56f10d66c3d852df1ed848a",
+  "frames": null,
+  "method": "Claude Code xem ảnh preview gốc sau nâng cấp (không dùng API trả phí)",
+  "reviewer": "Claude Code (phiên điều phối)",
+  "t": "2026-12-20 20:52"
+ },
+ "BC022": {
+  "score": 6.0,
+  "issues": [
+   "tàu và cánh buồm còn khối",
+   "bầu trời trắng phẳng"
+  ],
+  "strengths": [
+   "boong tàu buồm trong sương, mặt trời mờ, buồm rách"
+  ],
+  "evidence_file": "cine3d/kinhdi/previews/BC022.jpg",
+  "sha1": "93cdbc34473cd8c320e3fb12ea54d949ee188491",
+  "frames": null,
+  "method": "Claude Code xem ảnh preview gốc sau nâng cấp (không dùng API trả phí)",
+  "reviewer": "Claude Code (phiên điều phối)",
+  "t": "2026-12-20 20:52"
+ },
+ "BC024": {
+  "score": 6.2,
+  "issues": [
+   "vách đá có kết cấu lặp",
+   "biển phẳng"
+  ],
+  "strengths": [
+   "đảo đá vách đứng, hải đăng trên đỉnh, sương biển"
+  ],
+  "evidence_file": "cine3d/kinhdi/previews/BC024.jpg",
+  "sha1": "c0d78d61b8f8c34344a863ea9a78e094cc9c716e",
+  "frames": null,
+  "method": "Claude Code xem ảnh preview gốc sau nâng cấp (không dùng API trả phí)",
+  "reviewer": "Claude Code (phiên điều phối)",
+  "t": "2026-12-20 20:52"
+ },
+ "BC025": {
+  "score": 6.4,
+  "issues": [
+   "cầu thang xoắn khối",
+   "tường trơn"
+  ],
+  "strengths": [
+   "bếp cổ có lò củi đỏ, đèn dầu trên bàn, cửa sổ đêm"
+  ],
+  "evidence_file": "cine3d/kinhdi/previews/BC025.jpg",
+  "sha1": "ba0e427fcd80685509fc2ddf022c099f722ff863",
+  "frames": null,
+  "method": "Claude Code xem ảnh preview gốc sau nâng cấp (không dùng API trả phí)",
+  "reviewer": "Claude Code (phiên điều phối)",
+  "t": "2026-12-20 20:52"
+ },
+ "BC028": {
+  "score": 6.0,
+  "issues": [
+   "tường trơn, cửa sổ trắng phẳng"
+  ],
+  "strengths": [
+   "hẻm đêm có máy bán hàng làm điểm sáng, phối cảnh sâu"
+  ],
+  "evidence_file": "cine3d/kinhdi/previews/BC028.jpg",
+  "sha1": "447f461111f66861d3d20d5ae88c05341ef2ff90",
+  "frames": null,
+  "method": "Claude Code xem ảnh preview gốc sau nâng cấp (không dùng API trả phí)",
+  "reviewer": "Claude Code (phiên điều phối)",
+  "t": "2026-12-20 20:52"
+ },
+ "BC029": {
+  "score": 5.6,
+  "issues": [
+   "ghế khối hộp, ánh sáng sáng phẳng",
+   "thiếu không khí bí ẩn"
+  ],
+  "strengths": [
+   "khoang máy bay đối xứng, phối cảnh rõ"
+  ],
+  "evidence_file": "cine3d/kinhdi/previews/BC029.jpg",
+  "sha1": "41d740551fb1a9743203ebfb746e39f0d53b04c2",
+  "frames": null,
+  "method": "Claude Code xem ảnh preview gốc sau nâng cấp (không dùng API trả phí)",
+  "reviewer": "Claude Code (phiên điều phối)",
+  "t": "2026-12-20 20:52"
+ },
+ "BC030": {
+  "score": 6.4,
+  "issues": [
+   "máy bay nhỏ, đèn pha chói"
+  ],
+  "strengths": [
+   "đường băng đêm mưa, đèn pha và tháp điều khiển"
+  ],
+  "evidence_file": "cine3d/kinhdi/previews/BC030.jpg",
+  "sha1": "0a5646cec7a3c147cdd995f7679ee35744aec1af",
+  "frames": null,
+  "method": "Claude Code xem ảnh preview gốc sau nâng cấp (không dùng API trả phí)",
+  "reviewer": "Claude Code (phiên điều phối)",
+  "t": "2026-12-20 20:52"
+ },
+ "BC032": {
+  "score": 6.0,
+  "issues": [
+   "cửa nhà thi đấu trắng cháy sáng",
+   "xe khối"
+  ],
+  "strengths": [
+   "bãi đỗ đêm có đèn cao, chữ FIELD HOUSE"
+  ],
+  "evidence_file": "cine3d/kinhdi/previews/BC032.jpg",
+  "sha1": "fbf9402609046de2d57af0e1887038cb4c493331",
+  "frames": null,
+  "method": "Claude Code xem ảnh preview gốc sau nâng cấp (không dùng API trả phí)",
+  "reviewer": "Claude Code (phiên điều phối)",
+  "t": "2026-12-20 20:52"
+ },
+ "BC034": {
+  "score": 5.8,
+  "issues": [
+   "khung trống chỉ có tường + đèn",
+   "ít chiều sâu"
+  ],
+  "strengths": [
+   "tường gạch mưa đêm, đèn tường hắt ấm"
+  ],
+  "evidence_file": "cine3d/kinhdi/previews/BC034.jpg",
+  "sha1": "402ec99444c27b861d2cffa64645f367b4ab817d",
+  "frames": null,
+  "method": "Claude Code xem ảnh preview gốc sau nâng cấp (không dùng API trả phí)",
+  "reviewer": "Claude Code (phiên điều phối)",
+  "t": "2026-12-20 20:52"
+ },
+ "BC036": {
+  "score": 6.4,
+  "issues": [
+   "tường kính bên phải phẳng"
+  ],
+  "strengths": [
+   "ga có mái vòm sắt kính, đèn hồ quang, tàu hơi nước nhả khói"
+  ],
+  "evidence_file": "cine3d/kinhdi/previews/BC036.jpg",
+  "sha1": "40e0f589239c1ee4979429099ccc8824b413aac9",
+  "frames": null,
+  "method": "Claude Code xem ảnh preview gốc sau nâng cấp (không dùng API trả phí)",
+  "reviewer": "Claude Code (phiên điều phối)",
+  "t": "2026-12-20 20:52"
+ },
+ "BC038": {
+  "score": 6.2,
+  "issues": [
+   "sương dày làm phẳng chi tiết"
+  ],
+  "strengths": [
+   "phố gạch sương vàng kiểu London, đèn khí"
+  ],
+  "evidence_file": "cine3d/kinhdi/previews/BC038.jpg",
+  "sha1": "85545802d6f8908ba8f57e5609002a6110bf7d1a",
+  "frames": null,
+  "method": "Claude Code xem ảnh preview gốc sau nâng cấp (không dùng API trả phí)",
+  "reviewer": "Claude Code (phiên điều phối)",
+  "t": "2026-12-20 20:52"
+ },
+ "BC041": {
+  "score": 6.4,
+  "issues": [
+   "bầu trời phẳng, phố hơi trống"
+  ],
+  "strengths": [
+   "phố thị trấn thập niên 40 có xe cổ, biển cửa hàng"
+  ],
+  "evidence_file": "cine3d/kinhdi/previews/BC041.jpg",
+  "sha1": "8582070b58a1819df41ab9b5e18e8fab9462576a",
+  "frames": null,
+  "method": "Claude Code xem ảnh preview gốc sau nâng cấp (không dùng API trả phí)",
+  "reviewer": "Claude Code (phiên điều phối)",
+  "t": "2026-12-20 20:52"
+ },
+ "BC043": {
+  "score": 6.0,
+  "issues": [
+   "cây low-poly khối cầu",
+   "nhà khối đơn"
+  ],
+  "strengths": [
+   "nhà ngoại ô lúc chạng vạng, cửa sổ sáng, hộp thư"
+  ],
+  "evidence_file": "cine3d/kinhdi/previews/BC043.jpg",
+  "sha1": "cb313f03ad2c5f88111f248068a1a233d15dc9a3",
+  "frames": null,
+  "method": "Claude Code xem ảnh preview gốc sau nâng cấp (không dùng API trả phí)",
+  "reviewer": "Claude Code (phiên điều phối)",
+  "t": "2026-12-20 20:52"
+ }
+}

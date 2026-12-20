@@ -1,0 +1,20 @@
+// Pilot KA01 · Đèo Dyatlov · giọng dẫn chuyện. Mỗi "#" là một shot (xem shots.json).
+[voice=Thiện Minh]
+# S01
+Đêm mùng một tháng Hai năm 1959, trên sườn núi Kholat Syakhl, phía bắc dãy Ural, chín người leo núi dựng trại.
+# S02
+Nhóm gồm sinh viên và cựu sinh viên Học viện Bách khoa Ural, do Igor Dyatlov dẫn đầu.
+# S03
+Họ chọn một sườn dốc trống, cách bìa rừng hơn một cây số.
+# S04
+Gần bốn tuần sau, đội tìm kiếm tìm thấy chiếc lều. Vải lều bị rạch từ bên trong. Giày và đồ đạc vẫn còn ở đó.
+# S05
+Dấu chân dẫn xuống dốc. Nhiều người chỉ đi tất.
+# S06
+Ở bìa rừng tuyết tùng còn dấu một đống lửa nhỏ. Không ai trong nhóm trở về.
+# S07
+Hơn sáu mươi năm, hồ sơ này sinh ra hàng chục giả thuyết.
+# S08
+Năm 2020, Viện Kiểm sát Nga kết luận nguyên nhân là tuyết lở. Năm 2021, một nghiên cứu khoa học cho thấy một khối tuyết lở nhỏ có thể giải thích những gì đã xảy ra.
+# S09
+Nhưng câu hỏi vì sao chín người rời lều trong đêm bão vẫn còn được tranh luận.

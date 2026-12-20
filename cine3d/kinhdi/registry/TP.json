@@ -14,8 +14,8 @@
   ],
   "shared": false,
   "status": "built",
-  "tris": 19384,
-  "build_ms": 100,
+  "tris": 20240,
+  "build_ms": 188,
   "self_check": "đã xem preview: áo khoác vải bạt ô liu có mũ trùm sau gáy, túi, thắt lưng, quần len xám, găng len; mặc trên ma-nơ-canh nam, nhìn rõ trước/sau. | v2: khung toàn thân chừa đầu, DOF tắt; áo trắng giảm cháy; cổ sơ mi không lộ dưới cổ đứng; áo choàng/vạt áo bớt loe hình chuông; tư thế contrapposto.",
   "issues": [
    "vạt áo ngắn hơi phồng ở hông"
@@ -36,8 +36,8 @@
   ],
   "shared": false,
   "status": "built",
-  "tris": 12468,
-  "build_ms": 84,
+  "tris": 12652,
+  "build_ms": 139,
   "self_check": "đã xem preview: áo len mỏng xám dệt kim, quần len, đi tất len (không giày) đúng mô tả; 2 góc rõ. | v2: khung toàn thân chừa đầu, DOF tắt; áo trắng giảm cháy; cổ sơ mi không lộ dưới cổ đứng; áo choàng/vạt áo bớt loe hình chuông; tư thế contrapposto.",
   "issues": []
  },
@@ -56,8 +56,8 @@
   ],
   "shared": false,
   "status": "built",
-  "tris": 16816,
-  "build_ms": 118,
+  "tris": 17368,
+  "build_ms": 162,
   "self_check": "đã xem preview: bộ suit vải tweed nâu nhạt 1948 hai khuy, sơ mi trắng, cà vạt đỏ, quần cùng màu, giày da; không nhãn mác. | v2: khung toàn thân chừa đầu, DOF tắt; áo trắng giảm cháy; cổ sơ mi không lộ dưới cổ đứng; áo choàng/vạt áo bớt loe hình chuông; tư thế contrapposto.",
   "issues": []
  },
@@ -76,8 +76,8 @@
   ],
   "shared": false,
   "status": "built",
-  "tris": 16930,
-  "build_ms": 115,
+  "tris": 17298,
+  "build_ms": 153,
   "self_check": "đã xem preview: quân phục cảnh sát xanh đậm cổ đứng, 5 khuy đồng, túi ngực, thắt lưng, mũ kepi có huy hiệu. | v2: khung toàn thân chừa đầu, DOF tắt; áo trắng giảm cháy; cổ sơ mi không lộ dưới cổ đứng; áo choàng/vạt áo bớt loe hình chuông; tư thế contrapposto.",
   "issues": [
    "thân áo hơi khối"
@@ -98,8 +98,8 @@
   ],
   "shared": false,
   "status": "built",
-  "tris": 13852,
-  "build_ms": 93,
+  "tris": 14380,
+  "build_ms": 149,
   "self_check": "đã xem preview: áo khoác nữ dài gối màu nâu bò, ve áo, 4 khuy, khăn trùm đầu, bốt; ma-nơ-canh nữ. | v2: khung toàn thân chừa đầu, DOF tắt; áo trắng giảm cháy; cổ sơ mi không lộ dưới cổ đứng; áo choàng/vạt áo bớt loe hình chuông; tư thế contrapposto.",
   "issues": []
  },
@@ -118,8 +118,8 @@
   ],
   "shared": false,
   "status": "built",
-  "tris": 14284,
-  "build_ms": 91,
+  "tris": 14652,
+  "build_ms": 166,
   "self_check": "đã xem preview: đồ nông dân Bavaria: gi-lê nâu 5 khuy, sơ mi sáng, quần nâu, ủng, mũ phớt nỉ. | v2: khung toàn thân chừa đầu, DOF tắt; áo trắng giảm cháy; cổ sơ mi không lộ dưới cổ đứng; áo choàng/vạt áo bớt loe hình chuông; tư thế contrapposto.",
   "issues": []
  },
@@ -138,8 +138,8 @@
   ],
   "shared": false,
   "status": "built",
-  "tris": 13200,
-  "build_ms": 92,
+  "tris": 13728,
+  "build_ms": 154,
   "self_check": "đã xem preview: váy hầu gái đen dài, tạp dề trắng có yếm ôm theo váy, khăn choàng vai. | v2: khung toàn thân chừa đầu, DOF tắt; áo trắng giảm cháy; cổ sơ mi không lộ dưới cổ đứng; áo choàng/vạt áo bớt loe hình chuông; tư thế contrapposto.",
   "issues": [
    "khăn choàng vai dạng khối"
@@ -162,8 +162,8 @@
   ],
   "shared": true,
   "status": "built",
-  "tris": 19768,
-  "build_ms": 91,
+  "tris": 20320,
+  "build_ms": 141,
   "self_check": "đã xem preview: áo măng tô be hai hàng khuy dài gối, sơ mi, cà vạt, mũ fedora, quần xám. | v2: khung toàn thân chừa đầu, DOF tắt; áo trắng giảm cháy; cổ sơ mi không lộ dưới cổ đứng; áo choàng/vạt áo bớt loe hình chuông; tư thế contrapposto.",
   "issues": [
    "vạt măng tô hơi loe"
@@ -188,8 +188,8 @@
   ],
   "shared": true,
   "status": "built",
-  "tris": 15408,
-  "build_ms": 129,
+  "tris": 15776,
+  "build_ms": 142,
   "self_check": "đã xem preview: áo khoác tweed nâu có túi, sơ mi + cà vạt, quần tối; vải hoa văn tweed rõ. | v2: khung toàn thân chừa đầu, DOF tắt; áo trắng giảm cháy; cổ sơ mi không lộ dưới cổ đứng; áo choàng/vạt áo bớt loe hình chuông; tư thế contrapposto.",
   "issues": []
  },
@@ -208,8 +208,8 @@
   ],
   "shared": false,
   "status": "built",
-  "tris": 13960,
-  "build_ms": 114,
+  "tris": 14328,
+  "build_ms": 131,
   "self_check": "đã xem preview: gi-lê kẻ sọc nâu-đỏ, sơ mi trắng, quần đen, mũ boater rơm — trang phục nhạc công jazz. | v2: khung toàn thân chừa đầu, DOF tắt; áo trắng giảm cháy; cổ sơ mi không lộ dưới cổ đứng; áo choàng/vạt áo bớt loe hình chuông; tư thế contrapposto.",
   "issues": []
  },
@@ -229,8 +229,8 @@
   ],
   "shared": true,
   "status": "built",
-  "tris": 12552,
-  "build_ms": 108,
+  "tris": 13080,
+  "build_ms": 189,
   "self_check": "đã xem preview: blouse trắng cổ đứng, váy dài nâu, tạp dề trắng (đã sửa xuyên mesh), tóc búi ma-nơ-canh nữ. | v2: khung toàn thân chừa đầu, DOF tắt; áo trắng giảm cháy; cổ sơ mi không lộ dưới cổ đứng; áo choàng/vạt áo bớt loe hình chuông; tư thế contrapposto.",
   "issues": [
    "blouse trắng sáng mạnh"
@@ -251,9 +251,9 @@
   ],
   "shared": false,
   "status": "built",
-  "tris": 18560,
-  "build_ms": 113,
-  "self_check": "đã xem preview: suit xám, sơ mi, cà vạt mảnh, áo mưa nhựa mờ dài gối mở vạt (bán trong suốt 0,72). | v2: khung toàn thân chừa đầu, DOF tắt; áo trắng giảm cháy; cổ sơ mi không lộ dưới cổ đứng; áo choàng/vạt áo bớt loe hình chuông; tư thế contrapposto.",
+  "tris": 19112,
+  "build_ms": 153,
+  "self_check": "đã xem preview: suit xám, sơ mi, cà vạt mảnh, áo mưa nhựa mờ dài gối mở vạt (bán trong suốt 0,72). | v2: khung toàn thân chừa đầu, DOF tắt; áo trắng giảm cháy; cổ sơ mi không lộ dưới cổ đứng; áo choàng/vạt áo bớt loe hình chuông; tư thế contrapposto. | v4 (theo giám định): áo mưa nhựa trong mờ bóng (MeshPhysical: opacity .2, roughness .12, clearcoat 1) nhìn xuyên thấy suit xám than + sơ mi + cà vạt bên trong; khung gần hơn (thấy giày) + key light ấm + fill lạnh. Bản trench be cũ giữ lại là OUTFIT TP012t cho NV015.",
   "issues": [
    "áo mưa nhựa sáng, phẳng"
   ]
@@ -273,7 +273,7 @@
   ],
   "shared": false,
   "status": "built",
-  "tris": 12138,
+  "tris": 12322,
   "build_ms": 87,
   "self_check": "đã xem preview: đồng phục kaki ngắn tay túi ngực, thắt lưng nâu, quần kaki, mũ kepi, bốt. | v2: khung toàn thân chừa đầu, DOF tắt; áo trắng giảm cháy; cổ sơ mi không lộ dưới cổ đứng; áo choàng/vạt áo bớt loe hình chuông; tư thế contrapposto.",
   "issues": []
@@ -294,8 +294,8 @@
   ],
   "shared": true,
   "status": "built",
-  "tris": 12950,
-  "build_ms": 131,
+  "tris": 13134,
+  "build_ms": 87,
   "self_check": "đã xem preview: áo len thủy thủ xanh đen dệt kim cổ lọ, quần vải sáng, mũ len, bốt. | v2: khung toàn thân chừa đầu, DOF tắt; áo trắng giảm cháy; cổ sơ mi không lộ dưới cổ đứng; áo choàng/vạt áo bớt loe hình chuông; tư thế contrapposto.",
   "issues": [
    "gấu áo sau răng cưa nhẹ"
@@ -316,8 +316,8 @@
   ],
   "shared": false,
   "status": "built",
-  "tris": 16346,
-  "build_ms": 127,
+  "tris": 16714,
+  "build_ms": 82,
   "self_check": "đã xem preview: áo khoác thuyền trưởng xanh đen hai hàng khuy đồng dài đùi, sơ mi, cà vạt mảnh, mũ lưỡi trai thuyền trưởng. | v2: khung toàn thân chừa đầu, DOF tắt; áo trắng giảm cháy; cổ sơ mi không lộ dưới cổ đứng; áo choàng/vạt áo bớt loe hình chuông; tư thế contrapposto.",
   "issues": []
  },
@@ -336,8 +336,8 @@
   ],
   "shared": false,
   "status": "built",
-  "tris": 16654,
-  "build_ms": 82,
+  "tris": 17022,
+  "build_ms": 85,
   "self_check": "đã xem preview: áo mưa dầu vàng dài gối, mũ sou'wester vành rộng, quần tối, ủng — đặc trưng gác hải đăng. | v2: khung toàn thân chừa đầu, DOF tắt; áo trắng giảm cháy; cổ sơ mi không lộ dưới cổ đứng; áo choàng/vạt áo bớt loe hình chuông; tư thế contrapposto.",
   "issues": [
    "vạt áo loe rộng"
@@ -359,8 +359,8 @@
   ],
   "shared": true,
   "status": "built",
-  "tris": 13418,
-  "build_ms": 83,
+  "tris": 13602,
+  "build_ms": 79,
   "self_check": "đã xem preview: đồng phục cảnh sát xanh dương, khuy kim loại, túi ngực, mũ kepi, găng trắng. | v2: khung toàn thân chừa đầu, DOF tắt; áo trắng giảm cháy; cổ sơ mi không lộ dưới cổ đứng; áo choàng/vạt áo bớt loe hình chuông; tư thế contrapposto.",
   "issues": []
  },
@@ -379,10 +379,12 @@
   ],
   "shared": false,
   "status": "built",
-  "tris": 15794,
-  "build_ms": 93,
-  "self_check": "đã xem preview: áo khoác xanh xám có túi, quần nâu, giày thể thao trắng, mũ lưỡi trai — đồ thường ngày 1984. | v2: khung toàn thân chừa đầu, DOF tắt; áo trắng giảm cháy; cổ sơ mi không lộ dưới cổ đứng; áo choàng/vạt áo bớt loe hình chuông; tư thế contrapposto.",
-  "issues": []
+  "tris": 16882,
+  "build_ms": 95,
+  "self_check": "đã xem preview: v5: áo gió nylon xanh navy cổ đứng viền kem, quần ống rộng xám, mũ lưỡi trai xám thấy rõ vành, khẩu trang vải, giày thể thao; camera riêng gần hơn + key light. Bỏ phương án mặc quần be vì trùng màu da (trông như chân trần) và bỏ khóa kéo vì để lộ khe hở.",
+  "issues": [
+   "áo gió vẫn trơn, chưa có đường may/khóa kéo chi tiết"
+  ]
  },
  {
   "id": "TP019",
@@ -399,8 +401,8 @@
   ],
   "shared": false,
   "status": "built",
-  "tris": 19368,
-  "build_ms": 91,
+  "tris": 19920,
+  "build_ms": 83,
   "self_check": "đã xem preview: vest đen, sơ mi trắng, cà vạt, áo mưa be dài gối mở vạt. | v2: khung toàn thân chừa đầu, DOF tắt; áo trắng giảm cháy; cổ sơ mi không lộ dưới cổ đứng; áo choàng/vạt áo bớt loe hình chuông; tư thế contrapposto.",
   "issues": []
  },
@@ -419,8 +421,8 @@
   ],
   "shared": false,
   "status": "built",
-  "tris": 13168,
-  "build_ms": 106,
+  "tris": 13696,
+  "build_ms": 81,
   "self_check": "đã xem preview: váy đồng phục xanh dương cổ sơ mi, ngắn tay, thắt lưng mảnh, váy xòe dưới gối; ma-nơ-canh nữ. | v2: khung toàn thân chừa đầu, DOF tắt; áo trắng giảm cháy; cổ sơ mi không lộ dưới cổ đứng; áo choàng/vạt áo bớt loe hình chuông; tư thế contrapposto.",
   "issues": []
  },
@@ -439,9 +441,9 @@
   ],
   "shared": false,
   "status": "built",
-  "tris": 15880,
-  "build_ms": 92,
-  "self_check": "đã xem preview: áo parka xanh rêu có mũ trùm, quần jean, giày thể thao — thanh niên 1970s; dùng lại trong NV024 cùng 4 biến thể. | v2: khung toàn thân chừa đầu, DOF tắt; áo trắng giảm cháy; cổ sơ mi không lộ dưới cổ đứng; áo choàng/vạt áo bớt loe hình chuông; tư thế contrapposto.",
+  "tris": 17216,
+  "build_ms": 98,
+  "self_check": "đã xem preview: áo parka xanh rêu có mũ trùm, quần jean, giày thể thao — thanh niên 1970s; dùng lại trong NV024 cùng 4 biến thể. | v2: khung toàn thân chừa đầu, DOF tắt; áo trắng giảm cháy; cổ sơ mi không lộ dưới cổ đứng; áo choàng/vạt áo bớt loe hình chuông; tư thế contrapposto. | v3 (sửa FAIL trang phục): parka rêu viền lông xù quanh cổ + mũ trùm sau gáy, quần jeans họa tiết denim canvas, mở khóa trước lộ sơ mi caro.",
   "issues": []
  },
  {
@@ -459,8 +461,8 @@
   ],
   "shared": false,
   "status": "built",
-  "tris": 15360,
-  "build_ms": 123,
+  "tris": 15728,
+  "build_ms": 80,
   "self_check": "đã xem preview: đồ thiếu niên: áo len nâu cổ sơ mi, quần soóc, tất cao, mũ lưỡi trai, trên ma-nơ-canh trẻ (kid). | v2: khung toàn thân chừa đầu, DOF tắt; áo trắng giảm cháy; cổ sơ mi không lộ dưới cổ đứng; áo choàng/vạt áo bớt loe hình chuông; tư thế contrapposto.",
   "issues": []
  },
@@ -479,8 +481,8 @@
   ],
   "shared": false,
   "status": "built",
-  "tris": 16322,
-  "build_ms": 113,
+  "tris": 16690,
+  "build_ms": 82,
   "self_check": "đã xem preview: đồng phục cảnh sát Anh 1940s: áo cổ đứng khuy bạc, áo choàng vai len đen (đã sửa phồng/bóng), mũ custodian. | v2: khung toàn thân chừa đầu, DOF tắt; áo trắng giảm cháy; cổ sơ mi không lộ dưới cổ đứng; áo choàng/vạt áo bớt loe hình chuông; tư thế contrapposto.",
   "issues": []
  },
@@ -499,8 +501,8 @@
   ],
   "shared": false,
   "status": "built",
-  "tris": 16340,
-  "build_ms": 118,
+  "tris": 17052,
+  "build_ms": 83,
   "self_check": "đã xem preview: blouse dược sĩ trắng dài, khăn cổ, ma-nơ-canh nữ tóc bob xám. | v2: khung toàn thân chừa đầu, DOF tắt; áo trắng giảm cháy; cổ sơ mi không lộ dưới cổ đứng; áo choàng/vạt áo bớt loe hình chuông; tư thế contrapposto.",
   "issues": [
    "áo trắng sáng mạnh"
@@ -523,8 +525,8 @@
   ],
   "shared": true,
   "status": "built",
-  "tris": 18192,
-  "build_ms": 116,
+  "tris": 18744,
+  "build_ms": 82,
   "self_check": "đã xem preview: frock coat đen dài gối, cravat nâu, mũ chóp cao, quần tối. | v2: khung toàn thân chừa đầu, DOF tắt; áo trắng giảm cháy; cổ sơ mi không lộ dưới cổ đứng; áo choàng/vạt áo bớt loe hình chuông; tư thế contrapposto.",
   "issues": []
  },
@@ -543,8 +545,8 @@
   ],
   "shared": false,
   "status": "built",
-  "tris": 16038,
-  "build_ms": 115,
+  "tris": 16406,
+  "build_ms": 81,
   "self_check": "đã xem preview: đồng phục bobby London 1888: áo cổ đứng xanh đen khuy kim loại, thắt lưng, mũ custodian. | v2: khung toàn thân chừa đầu, DOF tắt; áo trắng giảm cháy; cổ sơ mi không lộ dưới cổ đứng; áo choàng/vạt áo bớt loe hình chuông; tư thế contrapposto.",
   "issues": []
  },
@@ -566,8 +568,8 @@
   ],
   "shared": true,
   "status": "built",
-  "tris": 14026,
-  "build_ms": 100,
+  "tris": 14554,
+  "build_ms": 81,
   "self_check": "đã xem preview: váy nữ thế kỷ 19 tím mận dài chạm đất có độn sau, áo 6 khuy, khăn choàng, mũ bonnet (đã sửa). | v2: khung toàn thân chừa đầu, DOF tắt; áo trắng giảm cháy; cổ sơ mi không lộ dưới cổ đứng; áo choàng/vạt áo bớt loe hình chuông; tư thế contrapposto.",
   "issues": [
    "khăn choàng dạng khối"
@@ -588,9 +590,9 @@
   ],
   "shared": false,
   "status": "built",
-  "tris": 15708,
-  "build_ms": 89,
-  "self_check": "đã xem preview: áo gió xanh nhạt, quần nâu, bốt — đồ cắm trại 1960; biến thể nữ áo len Bắc Âu dùng cho NV035. | v2: khung toàn thân chừa đầu, DOF tắt; áo trắng giảm cháy; cổ sơ mi không lộ dưới cổ đứng; áo choàng/vạt áo bớt loe hình chuông; tư thế contrapposto.",
+  "tris": 16502,
+  "build_ms": 86,
+  "self_check": "đã xem preview: áo gió xanh nhạt, quần nâu, bốt — đồ cắm trại 1960; biến thể nữ áo len Bắc Âu dùng cho NV035. | v2: khung toàn thân chừa đầu, DOF tắt; áo trắng giảm cháy; cổ sơ mi không lộ dưới cổ đứng; áo choàng/vạt áo bớt loe hình chuông; tư thế contrapposto. | v3 (sửa FAIL trang phục): áo len cổ lọ kem họa tiết Bắc Âu đỏ (hình thoi, sọc, chấm) lộ rõ giữa áo gió xanh rêu mở khóa có viền khóa kéo; quần dạ tweed nâu xám; mũ len đỏ; giày boot.",
   "issues": []
  },
  {
@@ -608,8 +610,8 @@
   ],
   "shared": false,
   "status": "built",
-  "tris": 15730,
-  "build_ms": 112,
+  "tris": 16194,
+  "build_ms": 83,
   "self_check": "đã xem preview: áo khoác tối, quần tối, mũ lưỡi trai — người lớn tuổi 2009. | v2: khung toàn thân chừa đầu, DOF tắt; áo trắng giảm cháy; cổ sơ mi không lộ dưới cổ đứng; áo choàng/vạt áo bớt loe hình chuông; tư thế contrapposto.",
   "issues": [
    "toàn màu tối, ít chi tiết"
@@ -630,8 +632,8 @@
   ],
   "shared": false,
   "status": "built",
-  "tris": 15846,
-  "build_ms": 109,
+  "tris": 16214,
+  "build_ms": 83,
   "self_check": "đã xem preview: đồng phục carabinieri: áo đen ve, dải chéo trắng, thắt lưng trắng, sọc đỏ ống quần (đã sửa), cầu vai bạc, mũ kepi viền đỏ. | v2: khung toàn thân chừa đầu, DOF tắt; áo trắng giảm cháy; cổ sơ mi không lộ dưới cổ đứng; áo choàng/vạt áo bớt loe hình chuông; tư thế contrapposto.",
   "issues": []
  }

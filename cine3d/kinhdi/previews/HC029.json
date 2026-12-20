@@ -1,8 +1,8 @@
 {
  "id": "HC029",
  "name": "Ghi chép sau dây phong tỏa",
- "buildMs": 98,
- "tris": 16106,
+ "buildMs": 97,
+ "tris": 16474,
  "meshes": 115,
  "size": [
   16,
@@ -16,6 +16,6 @@
   3.75
  ],
  "ok": true,
- "renderMs": 2305,
+ "renderMs": 2315,
  "errors": []
 }

@@ -1,7 +1,7 @@
 {
  "id": "TP001",
  "name": "Áo trượt tuyết Liên Xô 1959",
- "buildMs": 130,
+ "buildMs": 188,
  "tris": 20240,
  "meshes": 120,
  "size": [
@@ -14,6 +14,6 @@
   1
  ],
  "ok": true,
- "renderMs": 2157,
+ "renderMs": 3139,
  "errors": []
 }

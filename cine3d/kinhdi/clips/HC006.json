@@ -1,0 +1,25 @@
+{
+ "id": "HC006",
+ "name": "Đứng nhìn ra biển",
+ "buildMs": 183,
+ "tris": 23186,
+ "meshes": 115,
+ "size": [
+  30,
+  1.98,
+  27
+ ],
+ "times": [
+  0,
+  1,
+  2,
+  3
+ ],
+ "out": "kinhdi/clips/HC006.mp4",
+ "dur": 4,
+ "fps": 24,
+ "w": 1280,
+ "h": 720,
+ "renderMs": 46889,
+ "errors": []
+}

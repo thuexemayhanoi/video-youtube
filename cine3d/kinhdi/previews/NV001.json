@@ -1,7 +1,7 @@
 {
  "id": "NV001",
  "name": "Nhà nghiên cứu dẫn chuyện",
- "buildMs": 98,
+ "buildMs": 112,
  "tris": 17248,
  "meshes": 106,
  "size": [
@@ -14,6 +14,6 @@
   1
  ],
  "ok": true,
- "renderMs": 1948,
+ "renderMs": 2024,
  "errors": []
 }

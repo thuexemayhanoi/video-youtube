@@ -1,0 +1,356 @@
+{
+ "version": 1,
+ "fps": 30,
+ "sampleRate": 48000,
+ "channels": 1,
+ "durationSec": 54.65,
+ "durationInFrames": 1640,
+ "audio": {
+  "wav": "narration.wav",
+  "mp3": "narration.mp3"
+ },
+ "aiGenerated": true,
+ "aiLabel": "Giọng đọc tạo bằng AI (VieNeu-TTS v3 Turbo) - AI-generated speech",
+ "scenes": [
+  {
+   "id": "s1",
+   "title": "S01",
+   "start": 0.25,
+   "end": 7.41,
+   "startFrame": 8,
+   "endFrame": 222
+  },
+  {
+   "id": "s2",
+   "title": "S02",
+   "start": 8.51,
+   "end": 13.56,
+   "startFrame": 255,
+   "endFrame": 407
+  },
+  {
+   "id": "s3",
+   "title": "S03",
+   "start": 14.66,
+   "end": 17.46,
+   "startFrame": 440,
+   "endFrame": 524
+  },
+  {
+   "id": "s4",
+   "title": "S04",
+   "start": 18.56,
+   "end": 25.04,
+   "startFrame": 557,
+   "endFrame": 751
+  },
+  {
+   "id": "s5",
+   "title": "S05",
+   "start": 26.14,
+   "end": 28.45,
+   "startFrame": 784,
+   "endFrame": 854
+  },
+  {
+   "id": "s6",
+   "title": "S06",
+   "start": 29.55,
+   "end": 33.56,
+   "startFrame": 886,
+   "endFrame": 1007
+  },
+  {
+   "id": "s7",
+   "title": "S07",
+   "start": 34.66,
+   "end": 37.56,
+   "startFrame": 1040,
+   "endFrame": 1127
+  },
+  {
+   "id": "s8",
+   "title": "S08",
+   "start": 38.66,
+   "end": 49.39,
+   "startFrame": 1160,
+   "endFrame": 1482
+  },
+  {
+   "id": "s9",
+   "title": "S09",
+   "start": 50.49,
+   "end": 54.15,
+   "startFrame": 1515,
+   "endFrame": 1624
+  }
+ ],
+ "segments": [
+  {
+   "id": "seg_001",
+   "scene": "s1",
+   "sceneTitle": "S01",
+   "voice": "Thiện Minh",
+   "text": "Đêm mùng một tháng Hai năm 1959, trên sườn núi Kholat Syakhl, phía bắc dãy Ural, chín người leo núi dựng trại.",
+   "spoken": "Đêm mùng một tháng Hai năm 1959, trên sườn núi Kholat Syakhl, phía bắc dãy Ural, chín người leo núi dựng trại.",
+   "start": 0.25,
+   "end": 7.41,
+   "startFrame": 8,
+   "durationInFrames": 215,
+   "file": "segments/seg_001.wav"
+  },
+  {
+   "id": "seg_002",
+   "scene": "s2",
+   "sceneTitle": "S02",
+   "voice": "Thiện Minh",
+   "text": "Nhóm gồm sinh viên và cựu sinh viên Học viện Bách khoa Ural, do Igor Dyatlov dẫn đầu.",
+   "spoken": "Nhóm gồm sinh viên và cựu sinh viên Học viện Bách khoa Ural, do Igor Dyatlov dẫn đầu.",
+   "start": 8.51,
+   "end": 13.56,
+   "startFrame": 255,
+   "durationInFrames": 152,
+   "file": "segments/seg_002.wav"
+  },
+  {
+   "id": "seg_003",
+   "scene": "s3",
+   "sceneTitle": "S03",
+   "voice": "Thiện Minh",
+   "text": "Họ chọn một sườn dốc trống, cách bìa rừng hơn một cây số.",
+   "spoken": "Họ chọn một sườn dốc trống, cách bìa rừng hơn một cây số.",
+   "start": 14.66,
+   "end": 17.46,
+   "startFrame": 440,
+   "durationInFrames": 84,
+   "file": "segments/seg_003.wav"
+  },
+  {
+   "id": "seg_004",
+   "scene": "s4",
+   "sceneTitle": "S04",
+   "voice": "Thiện Minh",
+   "text": "Gần bốn tuần sau, đội tìm kiếm tìm thấy chiếc lều.",
+   "spoken": "Gần bốn tuần sau, đội tìm kiếm tìm thấy chiếc lều.",
+   "start": 18.56,
+   "end": 21.15,
+   "startFrame": 557,
+   "durationInFrames": 78,
+   "file": "segments/seg_004.wav"
+  },
+  {
+   "id": "seg_005",
+   "scene": "s4",
+   "sceneTitle": "S04",
+   "voice": "Thiện Minh",
+   "text": "Vải lều bị rạch từ bên trong. Giày và đồ đạc vẫn còn ở đó.",
+   "spoken": "Vải lều bị rạch từ bên trong. Giày và đồ đạc vẫn còn ở đó.",
+   "start": 21.45,
+   "end": 25.04,
+   "startFrame": 644,
+   "durationInFrames": 108,
+   "file": "segments/seg_005.wav"
+  },
+  {
+   "id": "seg_006",
+   "scene": "s5",
+   "sceneTitle": "S05",
+   "voice": "Thiện Minh",
+   "text": "Dấu chân dẫn xuống dốc. Nhiều người chỉ đi tất.",
+   "spoken": "Dấu chân dẫn xuống dốc. Nhiều người chỉ đi tất.",
+   "start": 26.14,
+   "end": 28.45,
+   "startFrame": 784,
+   "durationInFrames": 69,
+   "file": "segments/seg_006.wav"
+  },
+  {
+   "id": "seg_007",
+   "scene": "s6",
+   "sceneTitle": "S06",
+   "voice": "Thiện Minh",
+   "text": "Ở bìa rừng tuyết tùng còn dấu một đống lửa nhỏ.",
+   "spoken": "Ở bìa rừng tuyết tùng còn dấu một đống lửa nhỏ.",
+   "start": 29.55,
+   "end": 31.82,
+   "startFrame": 886,
+   "durationInFrames": 68,
+   "file": "segments/seg_007.wav"
+  },
+  {
+   "id": "seg_008",
+   "scene": "s6",
+   "sceneTitle": "S06",
+   "voice": "Thiện Minh",
+   "text": "Không ai trong nhóm trở về.",
+   "spoken": "Không ai trong nhóm trở về.",
+   "start": 32.12,
+   "end": 33.56,
+   "startFrame": 964,
+   "durationInFrames": 43,
+   "file": "segments/seg_008.wav"
+  },
+  {
+   "id": "seg_009",
+   "scene": "s7",
+   "sceneTitle": "S07",
+   "voice": "Thiện Minh",
+   "text": "Hơn sáu mươi năm, hồ sơ này sinh ra hàng chục giả thuyết.",
+   "spoken": "Hơn sáu mươi năm, hồ sơ này sinh ra hàng chục giả thuyết.",
+   "start": 34.66,
+   "end": 37.56,
+   "startFrame": 1040,
+   "durationInFrames": 87,
+   "file": "segments/seg_009.wav"
+  },
+  {
+   "id": "seg_010",
+   "scene": "s8",
+   "sceneTitle": "S08",
+   "voice": "Thiện Minh",
+   "text": "Năm 2020, Viện Kiểm sát Nga kết luận nguyên nhân là tuyết lở.",
+   "spoken": "Năm 2020, Viện Kiểm sát Nga kết luận nguyên nhân là tuyết lở.",
+   "start": 38.66,
+   "end": 42.99,
+   "startFrame": 1160,
+   "durationInFrames": 130,
+   "file": "segments/seg_010.wav"
+  },
+  {
+   "id": "seg_011",
+   "scene": "s8",
+   "sceneTitle": "S08",
+   "voice": "Thiện Minh",
+   "text": "Năm 2021, một nghiên cứu khoa học cho thấy một khối tuyết lở nhỏ có thể giải thích những gì đã xảy ra.",
+   "spoken": "Năm 2021, một nghiên cứu khoa học cho thấy một khối tuyết lở nhỏ có thể giải thích những gì đã xảy ra.",
+   "start": 43.29,
+   "end": 49.39,
+   "startFrame": 1299,
+   "durationInFrames": 183,
+   "file": "segments/seg_011.wav"
+  },
+  {
+   "id": "seg_012",
+   "scene": "s9",
+   "sceneTitle": "S09",
+   "voice": "Thiện Minh",
+   "text": "Nhưng câu hỏi vì sao chín người rời lều trong đêm bão vẫn còn được tranh luận.",
+   "spoken": "Nhưng câu hỏi vì sao chín người rời lều trong đêm bão vẫn còn được tranh luận.",
+   "start": 50.49,
+   "end": 54.15,
+   "startFrame": 1515,
+   "durationInFrames": 110,
+   "file": "segments/seg_012.wav"
+  }
+ ],
+ "captions": [
+  {
+   "start": 0.25,
+   "end": 4.853,
+   "text": "Đêm mùng một tháng Hai năm 1959, trên sườn núi Kholat Syakhl,",
+   "segment": "seg_001"
+  },
+  {
+   "start": 4.853,
+   "end": 7.41,
+   "text": "phía bắc dãy Ural, chín người leo núi dựng trại.",
+   "segment": "seg_001"
+  },
+  {
+   "start": 8.51,
+   "end": 12.157,
+   "text": "Nhóm gồm sinh viên và cựu sinh viên Học viện Bách khoa Ural,",
+   "segment": "seg_002"
+  },
+  {
+   "start": 12.157,
+   "end": 13.56,
+   "text": "do Igor Dyatlov dẫn đầu.",
+   "segment": "seg_002"
+  },
+  {
+   "start": 14.66,
+   "end": 17.46,
+   "text": "Họ chọn một sườn dốc trống, cách bìa rừng hơn một cây số.",
+   "segment": "seg_003"
+  },
+  {
+   "start": 18.56,
+   "end": 21.15,
+   "text": "Gần bốn tuần sau, đội tìm kiếm tìm thấy chiếc lều.",
+   "segment": "seg_004"
+  },
+  {
+   "start": 21.45,
+   "end": 23.125,
+   "text": "Vải lều bị rạch từ bên trong.",
+   "segment": "seg_005"
+  },
+  {
+   "start": 23.125,
+   "end": 25.04,
+   "text": "Giày và đồ đạc vẫn còn ở đó.",
+   "segment": "seg_005"
+  },
+  {
+   "start": 26.14,
+   "end": 27.295,
+   "text": "Dấu chân dẫn xuống dốc.",
+   "segment": "seg_006"
+  },
+  {
+   "start": 27.295,
+   "end": 28.45,
+   "text": "Nhiều người chỉ đi tất.",
+   "segment": "seg_006"
+  },
+  {
+   "start": 29.55,
+   "end": 31.82,
+   "text": "Ở bìa rừng tuyết tùng còn dấu một đống lửa nhỏ.",
+   "segment": "seg_007"
+  },
+  {
+   "start": 32.12,
+   "end": 33.56,
+   "text": "Không ai trong nhóm trở về.",
+   "segment": "seg_008"
+  },
+  {
+   "start": 34.66,
+   "end": 37.56,
+   "text": "Hơn sáu mươi năm, hồ sơ này sinh ra hàng chục giả thuyết.",
+   "segment": "seg_009"
+  },
+  {
+   "start": 38.66,
+   "end": 42.99,
+   "text": "Năm 2020, Viện Kiểm sát Nga kết luận nguyên nhân là tuyết lở.",
+   "segment": "seg_010"
+  },
+  {
+   "start": 43.29,
+   "end": 44.973,
+   "text": "Năm 2021,",
+   "segment": "seg_011"
+  },
+  {
+   "start": 44.973,
+   "end": 47.076,
+   "text": "một nghiên cứu khoa học cho thấy một khối tuyết",
+   "segment": "seg_011"
+  },
+  {
+   "start": 47.076,
+   "end": 49.39,
+   "text": "lở nhỏ có thể giải thích những gì đã xảy ra.",
+   "segment": "seg_011"
+  },
+  {
+   "start": 50.49,
+   "end": 54.15,
+   "text": "Nhưng câu hỏi vì sao chín người rời lều trong đêm bão vẫn còn được tranh luận.",
+   "segment": "seg_012"
+  }
+ ]
+}

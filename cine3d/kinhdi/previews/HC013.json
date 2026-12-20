@@ -1,7 +1,7 @@
 {
  "id": "HC013",
  "name": "Leo cầu thang xoắn",
- "buildMs": 85,
+ "buildMs": 90,
  "tris": 18738,
  "meshes": 142,
  "size": [
@@ -16,6 +16,6 @@
   1.7999999999999998
  ],
  "ok": true,
- "renderMs": 3357,
+ "renderMs": 3409,
  "errors": []
 }

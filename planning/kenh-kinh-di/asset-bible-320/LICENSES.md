@@ -21,6 +21,7 @@ Mọi tài sản đều dựng procedural bằng mã của dự án, tự sáng 
 | MIT (mã dự án) | procedural three.js (cine3d/kinhdi/lib/setkit.js; skyDome từ cine3d/engine/sets.js) | 41 | BC002, BC003, BC004, BC005, BC006, BC007, BC008, BC009, BC010, BC011, BC012, BC013 … |
 | MIT (mã của dự án) | procedural three.js (kinhdi/lib/human.js, kinhdi/tp.js OUTFIT) | 40 | NV001, NV002, NV003, NV004, NV005, NV006, NV007, NV008, NV009, NV010, NV011, NV012 … |
 | MIT (mã của dự án) | procedural three.js (kinhdi/lib/human.js) | 30 | TP001, TP002, TP003, TP004, TP005, TP006, TP007, TP008, TP009, TP010, TP011, TP012 … |
+| MIT (mã của dự án) | procedural three.js (kinhdi/lib/human.js, kinhdi/tp.js OUTFIT, kinhdi/nv.js CAST, kinhdi/hc.js) | 30 | HC001, HC002, HC003, HC004, HC005, HC006, HC007, HC008, HC009, HC010, HC011, HC012 … |
 | MIT (mã của dự án) | procedural three.js (kinhdi/fx.js: Points/InstancedMesh/shader GLSL tự viết) | 25 | FX001, FX002, FX003, FX004, FX005, FX006, FX007, FX008, FX009, FX010, FX011, FX012 … |
 | MIT (mã của dự án) | procedural three.js (kinhdi/pt.js + kinhdi/lib/ptkit.js), không logo/huy hiệu thật | 15 | PT001, PT002, PT003, PT004, PT005, PT006, PT007, PT008, PT009, PT010, PT011, PT012 … |
 | MIT (mã của dự án); bản đồ: Natural Earth (public domain) nếu có ghi | vẽ bằng Python PIL + numpy (kinhdi/graphics/make_dh.py), font DejaVu/Liberation, hoàn toàn procedural | 11 | DH002, DH003, DH004, DH005, DH006, DH007, DH009, DH010, DH011, DH012, DH015 |

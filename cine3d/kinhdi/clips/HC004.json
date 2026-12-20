@@ -1,0 +1,25 @@
+{
+ "id": "HC004",
+ "name": "Rọi đèn pin trong bóng tối",
+ "buildMs": 151,
+ "tris": 16758,
+ "meshes": 108,
+ "size": [
+  16,
+  7.99,
+  16
+ ],
+ "times": [
+  0,
+  1.5,
+  3,
+  4.5
+ ],
+ "out": "kinhdi/clips/HC004.mp4",
+ "dur": 6,
+ "fps": 24,
+ "w": 1280,
+ "h": 720,
+ "renderMs": 48049,
+ "errors": []
+}

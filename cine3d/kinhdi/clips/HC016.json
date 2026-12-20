@@ -1,0 +1,25 @@
+{
+ "id": "HC016",
+ "name": "Nhảy dù đêm (bóng xa)",
+ "buildMs": 106,
+ "tris": 21048,
+ "meshes": 151,
+ "size": [
+  59.92,
+  15.05,
+  79.85
+ ],
+ "times": [
+  0,
+  1,
+  2,
+  3
+ ],
+ "out": "kinhdi/clips/HC016.mp4",
+ "dur": 4,
+ "fps": 24,
+ "w": 1280,
+ "h": 720,
+ "renderMs": 27477,
+ "errors": []
+}

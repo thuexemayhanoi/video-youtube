@@ -1,0 +1,25 @@
+{
+ "id": "HC023",
+ "name": "Ngồi quanh lửa trại",
+ "buildMs": 133,
+ "tris": 52908,
+ "meshes": 320,
+ "size": [
+  16,
+  1.87,
+  16
+ ],
+ "times": [
+  0,
+  1,
+  2,
+  3
+ ],
+ "out": "kinhdi/clips/HC023.mp4",
+ "dur": 4,
+ "fps": 24,
+ "w": 1280,
+ "h": 720,
+ "renderMs": 46577,
+ "errors": []
+}

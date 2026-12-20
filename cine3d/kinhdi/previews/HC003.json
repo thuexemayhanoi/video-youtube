@@ -1,13 +1,13 @@
 {
  "id": "HC003",
  "name": "Đi bộ trong tuyết ngược gió",
- "buildMs": 90,
- "tris": 19578,
- "meshes": 129,
+ "buildMs": 116,
+ "tris": 25566,
+ "meshes": 256,
  "size": [
-  16,
-  3.99,
-  16
+  120,
+  40.67,
+  120
  ],
  "times": [
   0,
@@ -16,6 +16,6 @@
   1.7999999999999998
  ],
  "ok": true,
- "renderMs": 2253,
+ "renderMs": 3292,
  "errors": []
 }

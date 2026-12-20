@@ -1,7 +1,7 @@
 {
  "id": "TP002",
  "name": "Đồ len mỏng đi tất",
- "buildMs": 83,
+ "buildMs": 139,
  "tris": 12652,
  "meshes": 75,
  "size": [
@@ -14,6 +14,6 @@
   1
  ],
  "ok": true,
- "renderMs": 1778,
+ "renderMs": 2413,
  "errors": []
 }

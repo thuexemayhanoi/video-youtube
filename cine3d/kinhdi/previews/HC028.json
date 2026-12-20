@@ -1,9 +1,9 @@
 {
  "id": "HC028",
  "name": "Phóng viên chạy vào tòa soạn",
- "buildMs": 88,
- "tris": 14344,
- "meshes": 145,
+ "buildMs": 104,
+ "tris": 14872,
+ "meshes": 149,
  "size": [
   16,
   1.67,
@@ -16,6 +16,6 @@
   1.0499999999999998
  ],
  "ok": true,
- "renderMs": 2003,
+ "renderMs": 2084,
  "errors": []
 }

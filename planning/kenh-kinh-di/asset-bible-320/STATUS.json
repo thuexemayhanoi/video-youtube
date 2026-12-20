@@ -4,14 +4,13 @@
    "ten": "Nhân vật 3D",
    "ke_hoach": 40,
    "da_dung": 40,
-   "dat_qa": 39,
-   "diem_tb": 5.57,
+   "dat_qa": 40,
+   "diem_tb": 5.62,
    "moi": 40,
    "tai_su_dung": 0,
    "dieu_chinh": 0,
    "bands": {
-    "PASS BASIC": 38,
-    "FAIL": 1,
+    "PASS BASIC": 39,
     "PASS STANDARD": 1
    }
   },
@@ -20,28 +19,27 @@
    "ke_hoach": 45,
    "da_dung": 45,
    "dat_qa": 45,
-   "diem_tb": 6.23,
+   "diem_tb": 6.26,
    "moi": 44,
    "tai_su_dung": 0,
    "dieu_chinh": 1,
    "bands": {
-    "PASS STANDARD": 36,
+    "PASS STANDARD": 39,
     "PASS PRODUCTION": 1,
-    "PASS BASIC": 8
+    "PASS BASIC": 5
    }
   },
   "TP": {
    "ten": "Trang phục",
    "ke_hoach": 30,
    "da_dung": 30,
-   "dat_qa": 29,
-   "diem_tb": 5.51,
+   "dat_qa": 30,
+   "diem_tb": 5.45,
    "moi": 30,
    "tai_su_dung": 0,
    "dieu_chinh": 0,
    "bands": {
-    "PASS BASIC": 28,
-    "FAIL": 1,
+    "PASS BASIC": 29,
     "PASS STANDARD": 1
    }
   },
@@ -77,14 +75,15 @@
   "HC": {
    "ten": "Hoạt cảnh nhân vật",
    "ke_hoach": 30,
-   "da_dung": 0,
-   "dat_qa": 0,
-   "diem_tb": null,
-   "moi": 0,
+   "da_dung": 30,
+   "dat_qa": 30,
+   "diem_tb": 5.57,
+   "moi": 30,
    "tai_su_dung": 0,
    "dieu_chinh": 0,
    "bands": {
-    "—": 30
+    "PASS STANDARD": 7,
+    "PASS BASIC": 23
    }
   },
   "FX": {
@@ -147,9 +146,9 @@
  },
  "total": {
   "ke_hoach": 320,
-  "da_dung": 290,
-  "dat_qa": 288,
-  "moi": 263,
+  "da_dung": 320,
+  "dat_qa": 320,
+  "moi": 293,
   "tai_su_dung": 0,
   "dieu_chinh": 27
  }

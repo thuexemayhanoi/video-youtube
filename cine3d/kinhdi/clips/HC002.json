@@ -1,0 +1,25 @@
+{
+ "id": "HC002",
+ "name": "Ghim manh mối lên bảng",
+ "buildMs": 117,
+ "tris": 17328,
+ "meshes": 116,
+ "size": [
+  16,
+  6.49,
+  16
+ ],
+ "times": [
+  0,
+  1.5,
+  3,
+  4.5
+ ],
+ "out": "kinhdi/clips/HC002.mp4",
+ "dur": 6,
+ "fps": 24,
+ "w": 1280,
+ "h": 720,
+ "renderMs": 50990,
+ "errors": []
+}

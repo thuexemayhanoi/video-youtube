@@ -1,7 +1,7 @@
 {
  "id": "NV039",
  "name": "Nhà khoa học phả hệ ADN 2022",
- "buildMs": 82,
+ "buildMs": 175,
  "tris": 18268,
  "meshes": 116,
  "size": [
@@ -14,6 +14,6 @@
   1
  ],
  "ok": true,
- "renderMs": 1809,
+ "renderMs": 2669,
  "errors": []
 }

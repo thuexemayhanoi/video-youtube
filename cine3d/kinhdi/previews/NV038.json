@@ -1,7 +1,7 @@
 {
  "id": "NV038",
  "name": "Gia đình Mỹ chuyển nhà",
- "buildMs": 92,
+ "buildMs": 110,
  "tris": 34972,
  "meshes": 338,
  "size": [
@@ -14,6 +14,6 @@
   1
  ],
  "ok": true,
- "renderMs": 1454,
+ "renderMs": 1909,
  "errors": []
 }

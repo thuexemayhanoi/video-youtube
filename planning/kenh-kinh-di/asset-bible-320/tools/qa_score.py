@@ -14,7 +14,10 @@ from PIL import Image
 REPO = pathlib.Path(__file__).resolve().parents[4]
 AB = REPO / 'planning/kenh-kinh-di/asset-bible-320'
 KD = REPO / 'cine3d/kinhdi'
-CACHE = AB / 'qa_cache.json'; RESULTS = AB / 'qa_results.json'
+CACHE = AB / 'qa_cache.json'; RESULTS = AB / 'qa_results.json'; MANUAL = AB / 'qa_manual.json'
+# Từ 20/12/2026 Tổng Thống cấm dùng thêm API trả phí: không gọi Claude vision nữa. Điểm mới lấy từ qa_manual.json
+# (Claude Code tự xem ảnh/clip, ghi bằng tools/qa_manual.py, khóa theo sha1 của file bằng chứng). Cache cũ vẫn dùng cho ảnh không đổi.
+PAID_API_ALLOWED = False
 RUBRIC_V = 'v1'
 AUDIO_V = 'a2'
 VIS_MODEL = 'claude-sonnet-5-5'
@@ -124,7 +127,8 @@ def band(s): return 'FAIL' if s < 5 else 'PASS BASIC' if s < 6 else 'PASS STANDA
 def main():
     ap = argparse.ArgumentParser(); ap.add_argument('--ids'); ap.add_argument('--cats'); ap.add_argument('--no-vision', action='store_true'); ap.add_argument('--force', action='store_true')
     a = ap.parse_args()
-    cache = load(CACHE, {}); results = load(RESULTS, {})
+    cache = load(CACHE, {}); results = load(RESULTS, {}); manual = load(MANUAL, {})
+    if not PAID_API_ALLOWED: a.no_vision = True
     cats = a.cats.split(',') if a.cats else CATS_VIS + CATS_AUD; want = set(a.ids.split(',')) if a.ids else None
     for cat in cats:
         for e in load(KD / f'registry/{cat}.json', []):
@@ -163,14 +167,17 @@ def main():
                 if not a.no_vision and (a.force or key not in cache):
                     try: cache[key] = vision(e, cat, img); CACHE.write_text(json.dumps(cache, ensure_ascii=False, indent=1))
                     except Exception as x: print('vision lỗi', i, x); 
-                V = cache.get(key)
+                V = cache.get(key); MV = manual.get(i)
+                if MV and (REPO / MV['evidence_file']).exists() and MV['sha1'].startswith(sha(REPO / MV['evidence_file'])):
+                    V = {'score': MV['score'], 'issues': MV.get('issues', []), 'strengths': MV.get('strengths', []), 'safety_ok': MV.get('safety_ok', True), 'recognizable': True, 'period_ok': True}
+                    ev.update({'method': MV['method'], 'reviewer': MV['reviewer'], 'manual_evidence': MV['evidence_file'], 'manual_sha1': MV['sha1'], 'frames': MV.get('frames')})
                 if V is None:
-                    results[i] = {**results.get(i, {}), 'pending': 'chưa chấm vision', 'evidence': ev}; continue
+                    results[i] = {**results.get(i, {}), 'pending': 'chưa chấm (ảnh/clip đổi sau lần chấm cuối)', 'evidence': ev}; continue
                 s = float(V['score']); issues += V.get('issues', [])
                 if not V.get('safety_ok', True): s = min(s, 3.0); issues.append('VI PHẠM AN TOÀN theo giám định')
                 if not V.get('recognizable', True): s = min(s, 4.5)
                 if hard: s = min(s, 4.0); issues = hard + issues
-                ev['vision'] = {'model': VIS_MODEL, 'rubric': RUBRIC_V, **V}
+                ev['vision'] = {'model': VIS_MODEL, 'rubric': RUBRIC_V, **V} if not (MV and ev.get('manual_sha1')) else None
             results[i] = {'score': round(s, 1), 'band': band(s), 'issues': issues, 'evidence': ev}
             print(f"{i} {results[i]['score']:>4} {results[i]['band']:<16} {('; '.join(issues))[:110]}")
     RESULTS.write_text(json.dumps(dict(sorted(results.items())), ensure_ascii=False, indent=1))

@@ -40,7 +40,7 @@ export const OUTFIT = {
     { t: 'coat', c: '#b2892c', kind: 'plastic', mo: { rough: .42 }, len: 'knee', d: .03, s: .07, flare: .15, collar: 'stand', btnN: 5, btnC: '#2a2418' }, { t: 'hat', type: 'souwester', c: '#b2892c', kind: 'plastic' }, shoes('#1c1c1a', 'wellies')],
   TP017: [{ t: 'top', c: '#2a3b60', d: .014, collar: 'shirt', collarC: '#2a3b60', len: 'hip', buttons: { n: 5, metal: true, c: '#c0a24c', top: .17, gap: .07 }, pocket: '#273857' },
     pants('#232f4a', { belt: { c: '#141414', buckle: '#b9b9b9' } }), { t: 'gloves', c: '#f4f3ee' }, { t: 'hat', type: 'police', c: '#22304d', badge: '#d0ae52', band: '#1a1a1a' }, shoes('#101010')],
-  TP018: [shirt('#d9d6cc', { collar: 'polo' }), { t: 'coat', c: '#5f6c63', len: 'hip', d: .02, s: .06, collar: 'stand', buttons: false, flare: .06 }, pants('#4a4540', { loose: .16 }), { t: 'mask' }, { t: 'hat', type: 'cap', c: '#2b2c30' }, shoes('#e6e2da', 'sneaker', { sole: '#bfb9ae' })],
+  TP018: [shirt('#d9d6cc', { collar: 'polo' }), { t: 'coat', c: '#2f4a6e', len: 'hip', d: .024, s: .1, collar: 'stand', collarC: '#d8d4c8', buttons: false, flare: .06 }, pants('#55534d', { loose: .13, flare: .05 }), { t: 'mask' }, { t: 'hat', type: 'cap', c: '#80828a' }, shoes('#e6e2da', 'sneaker', { sole: '#bfb9ae' })],
   TP019: [shirt('#f0eee8'), { t: 'tie', c: '#111', thin: true }, jacket('#18191c', { btnN: 2 }), pants('#18191c'), { t: 'coat', c: '#b8a888', len: 'knee', open: true, d: .036, s: .07, flare: .14, belt: '#a89878' },
     { t: 'glasses', type: 'sun' }, shoes('#0f0f0f')],
   TP020: [{ t: 'top', c: '#3c6ea8', d: .008, collar: 'crew', len: 'hip', sleeves: 'short', buttons: { n: 4, c: '#e6e2d8', top: .16, gap: .06 } }, { t: 'skirt', c: '#3c6ea8', len: 'knee', flare: .2, top: .07 },
@@ -117,7 +117,7 @@ const TPMETA = {
   TP027: ['Váy nữ thế kỷ 19', 'f', { hair: 'bunLow', hairColor: '#4a3222' }], TP028: ['Đồ cắm trại Phần Lan 1960', 'm'], TP029: ['Áo khoác tối & mũ lưỡi trai 2009', 'm'], TP030: ['Đồng phục carabinieri 1970s', 'm'],
 };
 export const ASSETS = {};
-const TPVIEW = { TP012: { key: .9, view: { pos: [1.2, 1.2, 3.75], aim: [0, .96, 0], fov: 30 } } };
+const TPVIEW = { TP012: { key: .9, view: { pos: [1.2, 1.2, 3.75], aim: [0, .96, 0], fov: 30 } }, TP018: { key: .8, view: { pos: [1.15, 1.3, 3.5], aim: [0, 1.0, 0], fov: 30 } } };
 for (const id in TPMETA) {
   const [name, sex, extra] = TPMETA[id];
   ASSETS[id] = { name, build(K) {

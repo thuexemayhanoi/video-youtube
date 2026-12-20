@@ -1,7 +1,7 @@
 {
  "id": "NV002",
  "name": "Người leo núi nam Liên Xô 1959",
- "buildMs": 93,
+ "buildMs": 94,
  "tris": 16408,
  "meshes": 97,
  "size": [
@@ -14,6 +14,6 @@
   1
  ],
  "ok": true,
- "renderMs": 1891,
+ "renderMs": 2012,
  "errors": []
 }

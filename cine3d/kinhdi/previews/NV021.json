@@ -1,7 +1,7 @@
 {
  "id": "NV021",
  "name": "Người mua sắm Nhật 1984",
- "buildMs": 102,
+ "buildMs": 101,
  "tris": 19932,
  "meshes": 138,
  "size": [
@@ -14,6 +14,6 @@
   1
  ],
  "ok": true,
- "renderMs": 2254,
+ "renderMs": 2199,
  "errors": []
 }

@@ -1,7 +1,7 @@
 {
  "id": "HC023",
  "name": "Ngồi quanh lửa trại",
- "buildMs": 105,
+ "buildMs": 121,
  "tris": 52908,
  "meshes": 320,
  "size": [
@@ -16,6 +16,6 @@
   3
  ],
  "ok": true,
- "renderMs": 3015,
+ "renderMs": 3309,
  "errors": []
 }

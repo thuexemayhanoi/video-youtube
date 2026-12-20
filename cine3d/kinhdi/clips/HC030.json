@@ -1,0 +1,25 @@
+{
+ "id": "HC030",
+ "name": "Viết bằng bút lông",
+ "buildMs": 202,
+ "tris": 19908,
+ "meshes": 136,
+ "size": [
+  16,
+  6.01,
+  16
+ ],
+ "times": [
+  0,
+  1.5,
+  3,
+  4.5
+ ],
+ "out": "kinhdi/clips/HC030.mp4",
+ "dur": 6,
+ "fps": 24,
+ "w": 1280,
+ "h": 720,
+ "renderMs": 83110,
+ "errors": []
+}

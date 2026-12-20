@@ -1,7 +1,7 @@
 {
  "id": "HC014",
  "name": "Lấy hàng trên kệ",
- "buildMs": 85,
+ "buildMs": 100,
  "tris": 20500,
  "meshes": 186,
  "size": [
@@ -16,6 +16,6 @@
   3.75
  ],
  "ok": true,
- "renderMs": 2351,
+ "renderMs": 2463,
  "errors": []
 }

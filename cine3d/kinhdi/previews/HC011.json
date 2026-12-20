@@ -1,7 +1,7 @@
 {
  "id": "HC011",
  "name": "Hai người leo đồi đêm",
- "buildMs": 113,
+ "buildMs": 124,
  "tris": 43492,
  "meshes": 260,
  "size": [
@@ -16,6 +16,6 @@
   1.9500000000000002
  ],
  "ok": true,
- "renderMs": 1722,
+ "renderMs": 1815,
  "errors": []
 }

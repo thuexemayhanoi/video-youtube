@@ -1,0 +1,25 @@
+{
+ "id": "HC027",
+ "name": "Pipet ADN",
+ "buildMs": 96,
+ "tris": 18636,
+ "meshes": 131,
+ "size": [
+  16,
+  6.01,
+  16
+ ],
+ "times": [
+  0,
+  1.25,
+  2.5,
+  3.75
+ ],
+ "out": "kinhdi/clips/HC027.mp4",
+ "dur": 5,
+ "fps": 24,
+ "w": 1280,
+ "h": 720,
+ "renderMs": 69109,
+ "errors": []
+}

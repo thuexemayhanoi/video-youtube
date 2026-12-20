@@ -1,17 +1,17 @@
 # CHECKPOINT · Asset Bible 320
 
-Cập nhật 2026-12-20 16:38 UTC · nhánh `kenh-kinh-di/asset-bible-320` (tạo từ `kenh-kinh-di/matrix-30-vu-an`). Sinh bởi `tools/build_bible.py`.
+Cập nhật 2026-12-20 20:59 UTC · nhánh `kenh-kinh-di/asset-bible-320` (tạo từ `kenh-kinh-di/matrix-30-vu-an`). Sinh bởi `tools/build_bible.py`.
 
-**Tổng: 290/320 đã dựng · 288/320 đạt QA ≥ 5 · video có ánh xạ: 30/30.**
+**Tổng: 320/320 đã dựng · 320/320 đạt QA ≥ 5 · video có ánh xạ: 30/30.**
 
 | Hạng mục | Kế hoạch | Đã dựng | Đạt QA | Còn thiếu (ID) |
 |---|---|---|---|---|
-| NV Nhân vật 3D | 40 | 40 | 39 | NV003 |
+| NV Nhân vật 3D | 40 | 40 | 40 | — |
 | BC Bối cảnh 3D | 45 | 45 | 45 | — |
-| TP Trang phục | 30 | 30 | 29 | TP012 |
+| TP Trang phục | 30 | 30 | 30 | — |
 | DC Đạo cụ, đồ vật | 75 | 75 | 75 | — |
 | PT Phương tiện | 15 | 15 | 15 | — |
-| HC Hoạt cảnh nhân vật | 30 | 0 | 0 | HC001, HC002, HC003, HC004, HC005, HC006, HC007, HC008, HC009, HC010 … |
+| HC Hoạt cảnh nhân vật | 30 | 30 | 30 | — |
 | FX Hiệu ứng hình ảnh | 25 | 25 | 25 | — |
 | AT Hiệu ứng âm thanh | 35 | 35 | 35 | — |
 | NH Nhạc nền | 10 | 10 | 10 | — |
@@ -37,6 +37,7 @@ Cập nhật 2026-12-20 16:38 UTC · nhánh `kenh-kinh-di/asset-bible-320` (tạ
 | 13 (sửa DC065) | 2026-12-20 16:26 | vé xe buýt Ireland 2009 + tem ÉIRE hư cấu |  |
 | 14 (sửa NV015/NV024/TP018/TP028) | 2026-12-20 16:30 | trench coat + fedora; parka viền lông + denim; khẩu trang + mũ lưỡi trai; áo len Bắc Âu + áo gió |  |
 | 15 (nâng DC nhóm A; DH đối chiếu) | 2026-12-20 16:38 | 9 đạo cụ BASIC→STANDARD; ghi chú đối chiếu dữ kiện DH004 |  |
+| 16 (QA không API · HC clip · pilot KA01) | 2026-12-20 20:59 | chặn API trả phí; chấm tay 70 NV/TP (rig v2), 30 HC bằng clip MP4, 14 BC nâng cấp; NV003/TP012 ≥6, HC003/HC005 ≥6; pilot KA01 59,5 s có giọng/nhạc/SFX/phụ đề/nguồn |  |
 
 ## Tiếp tục từ đây (phiên mới)
 

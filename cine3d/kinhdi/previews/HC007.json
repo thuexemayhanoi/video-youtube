@@ -1,7 +1,7 @@
 {
  "id": "HC007",
  "name": "Kéo vali qua sảnh",
- "buildMs": 84,
+ "buildMs": 83,
  "tris": 14960,
  "meshes": 109,
  "size": [
@@ -16,6 +16,6 @@
   1.7999999999999998
  ],
  "ok": true,
- "renderMs": 2220,
+ "renderMs": 2041,
  "errors": []
 }

@@ -407,7 +407,7 @@ export function patTex(K, pat, c, c2) {
 export const GARMENT = {};
 // áo (sơ mi, len, áo khoác, áo mưa…): sleeves 'long'|'short'|'none'|'3q'; len 'waist'|'hip'; collar; d (độ dày)
 GARMENT.top = (H, L) => {
-  const mat = clothMat(H, L.c, L), d = L.d ?? .008, s = L.s ?? 0;
+  const mat = clothMat(H, L.c, L), d = L.d ?? .008, s = L.s ?? 0, lay = (H.topLayers = (H.topLayers || 0) + 1) * .0035;
   const lenY = { waist: .03, hip: -.1, crotch: -.14 }[L.len || 'hip'];
   const fo = L.open === 'front' ? [L.fgap ?? .34, TAU - (L.fgap ?? .34)] : undefined;
   segMesh(H, 'pelvis', mat, { d, s, y0: lenY, arc: fo }); segMesh(H, 'abdomen', mat, { d, s, arc: fo });
@@ -421,10 +421,10 @@ GARMENT.top = (H, L) => {
       segMesh(H, 'upperArm' + k, mat, { d: d * .9, s: s * .7, y0: L.sleeves === 'short' ? -.15 : -.32 });
       if (L.sleeves !== 'short') segMesh(H, 'forearm' + k, mat, { d: d * .9, s: s * .7, y0: L.sleeves === '3q' ? -.12 : -.235, flare: L.cuffFlare || 0 });
       if (L.sleeves !== 'short') addMesh(H, 'elbow' + k, new THREE.SphereGeometry(.038 + d, 12, 8), mat);
-      addMesh(H, 'shoulder' + k, new THREE.SphereGeometry(.053 + d, 14, 10), mat, [(k === 'L' ? -1 : 1) * .006, -.045, 0], null, [1, 1.1, 1]);
+      addMesh(H, 'shoulder' + k, new THREE.SphereGeometry(.053 + d + lay, 14, 10), mat, [(k === 'L' ? -1 : 1) * .006, -.045, 0], null, [1, 1.1, 1]);
     } else addMesh(H, 'shoulder' + k, new THREE.SphereGeometry(.045 + d * .5, 12, 8), mat, [0, -.02, 0], null, [1, .7, 1]);
   }
-  for (const sx of [1, -1]) addMesh(H, 'chest', new THREE.SphereGeometry(.054 + d * .6, 16, 10), mat, [sx * .085, .185, -.01], [0, 0, sx * -.36], [1.22, .5 - H.P.female * .06, .92]);
+  for (const sx of [1, -1]) addMesh(H, 'chest', new THREE.SphereGeometry(.054 + d * .6 + lay, 16, 10), mat, [sx * .085, .185, -.01], [0, 0, sx * -.36], [1.22, .5 - H.P.female * .06, .92]);
   collar(H, L.collar, L.collarC ? clothMat(H, L.collarC) : mat, d);
   if (L.buttons) buttons(H, L.buttons, d);
   if (L.pocket) for (const sx of [1, -1]) addMesh(H, 'chest', new THREE.BoxGeometry(.05, .055, .004), M(H.K, 'cloth', L.pocket), [sx * .075, .06, .13 + d]);

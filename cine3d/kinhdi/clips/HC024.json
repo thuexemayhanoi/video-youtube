@@ -1,0 +1,25 @@
+{
+ "id": "HC024",
+ "name": "Vứt túi đồ",
+ "buildMs": 113,
+ "tris": 17618,
+ "meshes": 107,
+ "size": [
+  16,
+  6.33,
+  16
+ ],
+ "times": [
+  0,
+  1.5,
+  3,
+  4.5
+ ],
+ "out": "kinhdi/clips/HC024.mp4",
+ "dur": 6,
+ "fps": 24,
+ "w": 1280,
+ "h": 720,
+ "renderMs": 49321,
+ "errors": []
+}

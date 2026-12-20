@@ -1,0 +1,25 @@
+{
+ "id": "HC003",
+ "name": "Đi bộ trong tuyết ngược gió",
+ "buildMs": 115,
+ "tris": 25566,
+ "meshes": 256,
+ "size": [
+  120,
+  40.67,
+  120
+ ],
+ "times": [
+  0,
+  0.6,
+  1.2,
+  1.7999999999999998
+ ],
+ "out": "kinhdi/clips/HC003.mp4",
+ "dur": 2.4,
+ "fps": 24,
+ "w": 1280,
+ "h": 720,
+ "renderMs": 27001,
+ "errors": []
+}

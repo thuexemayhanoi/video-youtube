@@ -1,7 +1,7 @@
 {
  "id": "HC019",
  "name": "Xếp thuốc lên kệ",
- "buildMs": 85,
+ "buildMs": 94,
  "tris": 19728,
  "meshes": 168,
  "size": [
@@ -16,6 +16,6 @@
   3.75
  ],
  "ok": true,
- "renderMs": 2331,
+ "renderMs": 2455,
  "errors": []
 }

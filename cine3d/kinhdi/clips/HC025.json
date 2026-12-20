@@ -1,0 +1,25 @@
+{
+ "id": "HC025",
+ "name": "Nhìn qua cửa sổ",
+ "buildMs": 126,
+ "tris": 16498,
+ "meshes": 118,
+ "size": [
+  16,
+  6.01,
+  16
+ ],
+ "times": [
+  0,
+  1.5,
+  3,
+  4.5
+ ],
+ "out": "kinhdi/clips/HC025.mp4",
+ "dur": 6,
+ "fps": 24,
+ "w": 1280,
+ "h": 720,
+ "renderMs": 65793,
+ "errors": []
+}

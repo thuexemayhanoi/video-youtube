@@ -1,0 +1,25 @@
+{
+ "id": "HC008",
+ "name": "Gõ máy đánh chữ",
+ "buildMs": 107,
+ "tris": 17942,
+ "meshes": 145,
+ "size": [
+  16,
+  6.01,
+  16
+ ],
+ "times": [
+  0,
+  0.75,
+  1.5,
+  2.25
+ ],
+ "out": "kinhdi/clips/HC008.mp4",
+ "dur": 3,
+ "fps": 24,
+ "w": 1280,
+ "h": 720,
+ "renderMs": 35829,
+ "errors": []
+}

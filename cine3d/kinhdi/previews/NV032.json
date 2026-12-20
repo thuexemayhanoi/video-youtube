@@ -1,7 +1,7 @@
 {
  "id": "NV032",
  "name": "Thị dân nữ thế kỷ 19",
- "buildMs": 78,
+ "buildMs": 83,
  "tris": 14554,
  "meshes": 87,
  "size": [
@@ -14,6 +14,6 @@
   1
  ],
  "ok": true,
- "renderMs": 1703,
+ "renderMs": 1789,
  "errors": []
 }

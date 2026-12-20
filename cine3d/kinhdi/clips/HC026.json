@@ -1,0 +1,25 @@
+{
+ "id": "HC026",
+ "name": "Đứng nghe phán quyết",
+ "buildMs": 102,
+ "tris": 16608,
+ "meshes": 103,
+ "size": [
+  16,
+  6.01,
+  16
+ ],
+ "times": [
+  0,
+  1.5,
+  3,
+  4.5
+ ],
+ "out": "kinhdi/clips/HC026.mp4",
+ "dur": 6,
+ "fps": 24,
+ "w": 1280,
+ "h": 720,
+ "renderMs": 48244,
+ "errors": []
+}

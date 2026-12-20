@@ -1,0 +1,25 @@
+{
+ "id": "HC022",
+ "name": "Khóa cửa kéo rèm",
+ "buildMs": 108,
+ "tris": 13812,
+ "meshes": 87,
+ "size": [
+  16,
+  6.01,
+  16
+ ],
+ "times": [
+  0,
+  1.5,
+  3,
+  4.5
+ ],
+ "out": "kinhdi/clips/HC022.mp4",
+ "dur": 6,
+ "fps": 24,
+ "w": 1280,
+ "h": 720,
+ "renderMs": 62636,
+ "errors": []
+}

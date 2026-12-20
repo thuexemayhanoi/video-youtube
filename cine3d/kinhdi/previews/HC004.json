@@ -1,7 +1,7 @@
 {
  "id": "HC004",
  "name": "Rọi đèn pin trong bóng tối",
- "buildMs": 89,
+ "buildMs": 86,
  "tris": 16758,
  "meshes": 108,
  "size": [
@@ -16,6 +16,6 @@
   4.5
  ],
  "ok": true,
- "renderMs": 2852,
+ "renderMs": 2624,
  "errors": []
 }

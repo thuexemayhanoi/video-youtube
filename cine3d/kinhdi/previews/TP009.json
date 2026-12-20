@@ -1,7 +1,7 @@
 {
  "id": "TP009",
  "name": "Đồ thám tử Mỹ 1960s–70s",
- "buildMs": 83,
+ "buildMs": 142,
  "tris": 15776,
  "meshes": 98,
  "size": [
@@ -14,6 +14,6 @@
   1
  ],
  "ok": true,
- "renderMs": 1840,
+ "renderMs": 2613,
  "errors": []
 }

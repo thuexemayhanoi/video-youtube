@@ -1,0 +1,760 @@
+[
+ {
+  "id": "HC001",
+  "name": "Ngồi đọc hồ sơ",
+  "desc": "Nhân vật ngồi dưới đèn bàn, lật trang chậm rãi, thỉnh thoảng dừng lại suy nghĩ.",
+  "path": "cine3d/kinhdi/hc.js#HC001",
+  "preview": "cine3d/kinhdi/previews/HC001.jpg",
+  "source": "procedural three.js (kinhdi/lib/human.js, kinhdi/tp.js OUTFIT, kinhdi/nv.js CAST, kinhdi/hc.js)",
+  "license": "MIT (mã của dự án)",
+  "origin": "new",
+  "reuse_of": "NV001 (nv.js CAST) + rig kinhdi/lib/human.js",
+  "videos": [
+   "KA01",
+   "KA02",
+   "KA03",
+   "KA04",
+   "KA05",
+   "KA06",
+   "KA07",
+   "KA08",
+   "KA09",
+   "KA10",
+   "KA11",
+   "KA12",
+   "KA13",
+   "KA14",
+   "KA15",
+   "KA16",
+   "KA17",
+   "KA18",
+   "KA19",
+   "KA20",
+   "KA21",
+   "KA22",
+   "KA23",
+   "KA24",
+   "KA25",
+   "KA26",
+   "KA27",
+   "KA28",
+   "KA29",
+   "KA30"
+  ],
+  "shared": true,
+  "status": "built",
+  "tris": 17714,
+  "build_ms": 108,
+  "self_check": "đã xem preview: nữ điều tra ngồi bàn đọc hồ sơ dưới đèn bàn ấm + fill lạnh, lật trang, tư thế suy nghĩ; vòng lặp 8s. Contact sheet 4 mốc (0, T/4, T/2, 3T/4) cho thấy chuyển động; update(t) lặp theo chu kỳ T. | MP4: kinhdi/clips/HC001.mp4 (tools/shot.mjs, 1 chu kỳ, 24 fps) đã trích 12 khung và xem chuỗi chuyển động. Sửa sau khi xem MP4: sửa tư thế \"suy nghĩ\": bỏ bàn tay giơ đứng cạnh mặt (trông như vẫy tay) → ngả người, ngẩng đầu nhìn xa, tay đặt trên bàn.",
+  "issues": []
+ },
+ {
+  "id": "HC002",
+  "name": "Ghim manh mối lên bảng",
+  "desc": "Nhân vật ghim ảnh lên bảng rồi kéo chỉ đỏ nối các điểm.",
+  "path": "cine3d/kinhdi/hc.js#HC002",
+  "preview": "cine3d/kinhdi/previews/HC002.jpg",
+  "source": "procedural three.js (kinhdi/lib/human.js, kinhdi/tp.js OUTFIT, kinhdi/nv.js CAST, kinhdi/hc.js)",
+  "license": "MIT (mã của dự án)",
+  "origin": "new",
+  "reuse_of": "NV028 (nv.js CAST) + rig kinhdi/lib/human.js",
+  "videos": [
+   "KA01",
+   "KA02",
+   "KA03",
+   "KA04",
+   "KA05",
+   "KA06",
+   "KA07",
+   "KA08",
+   "KA09",
+   "KA10",
+   "KA11",
+   "KA12",
+   "KA13",
+   "KA14",
+   "KA15",
+   "KA16",
+   "KA17",
+   "KA18",
+   "KA19",
+   "KA20",
+   "KA21",
+   "KA22",
+   "KA23",
+   "KA24",
+   "KA25",
+   "KA26",
+   "KA27",
+   "KA28",
+   "KA29",
+   "KA30"
+  ],
+  "shared": true,
+  "status": "built",
+  "tris": 17328,
+  "build_ms": 87,
+  "self_check": "đã xem preview: người dựng bảng ghim ảnh lên bảng bần, ảnh thứ 4 hiện ra, 2 sợi chỉ đỏ kéo dần giữa các đinh ghim; quay lưng 3/4, phòng tối. Contact sheet 4 mốc (0, T/4, T/2, 3T/4) cho thấy chuyển động; update(t) lặp theo chu kỳ T. | MP4: kinhdi/clips/HC002.mp4 (tools/shot.mjs, 1 chu kỳ, 24 fps) đã trích 12 khung và xem chuỗi chuyển động.",
+  "issues": []
+ },
+ {
+  "id": "HC003",
+  "name": "Đi bộ trong tuyết ngược gió",
+  "desc": "Bước nặng nề, người cúi về phía trước, tay che mặt trước gió tuyết.",
+  "path": "cine3d/kinhdi/hc.js#HC003",
+  "preview": "cine3d/kinhdi/previews/HC003.jpg",
+  "source": "procedural three.js (kinhdi/lib/human.js, kinhdi/tp.js OUTFIT, kinhdi/nv.js CAST, kinhdi/hc.js)",
+  "license": "MIT (mã của dự án)",
+  "origin": "new",
+  "reuse_of": "NV004 (nv.js CAST) + rig kinhdi/lib/human.js",
+  "videos": [
+   "KA01",
+   "KA04",
+   "KA12"
+  ],
+  "shared": true,
+  "status": "built",
+  "tris": 25566,
+  "build_ms": 116,
+  "self_check": "đã xem preview: v3 (sau chấm 5.3): đêm tuyết giống BC005 (duskEnv: đồi chân trời, vài cây thông xa, sương, trăng + spot rim lạnh phía sau). Tay phải đưa cẳng tay ngang che mặt chắn gió, đầu cúi. Ụ tuyết trôi ngược hướng đi lặp khít; thêm 12 dấu chân để lại phía sau (đặt theo nhịp 0,6 s, trôi cùng mặt tuyết, mờ dần theo tuổi, lặp 7,2 s). | MP4: kinhdi/clips/HC003.mp4 (2,4 s, 58 khung) đã trích 12 khung: bước chân + vệt dấu chân phía sau rõ.",
+  "issues": [
+   "rim light còn yếu"
+  ]
+ },
+ {
+  "id": "HC004",
+  "name": "Rọi đèn pin trong bóng tối",
+  "desc": "Nhân vật quét chùm đèn chậm qua lại, dừng ở một chi tiết.",
+  "path": "cine3d/kinhdi/hc.js#HC004",
+  "preview": "cine3d/kinhdi/previews/HC004.jpg",
+  "source": "procedural three.js (kinhdi/lib/human.js, kinhdi/tp.js OUTFIT, kinhdi/nv.js CAST, kinhdi/hc.js)",
+  "license": "MIT (mã của dự án)",
+  "origin": "new",
+  "reuse_of": "NV011 (nv.js CAST) + rig kinhdi/lib/human.js",
+  "videos": [
+   "KA01",
+   "KA04",
+   "KA07",
+   "KA09",
+   "KA12",
+   "KA13",
+   "KA16",
+   "KA18",
+   "KA19",
+   "KA20",
+   "KA22",
+   "KA23",
+   "KA25",
+   "KA27",
+   "KA28"
+  ],
+  "shared": true,
+  "status": "built",
+  "tris": 16758,
+  "build_ms": 86,
+  "self_check": "đã xem preview: thám tử rọi đèn pin quét trái–phải trong kho tối, chùm sáng mờ dần (alphaMap) và đèn spot chiếu sáng thùng gỗ; quay sau lưng qua vai. Contact sheet 4 mốc (0, T/4, T/2, 3T/4) cho thấy chuyển động; update(t) lặp theo chu kỳ T. | MP4: kinhdi/clips/HC004.mp4 (tools/shot.mjs, 1 chu kỳ, 24 fps) đã trích 12 khung và xem chuỗi chuyển động.",
+  "issues": []
+ },
+ {
+  "id": "HC005",
+  "name": "Dựng lều & trượt tuyết",
+  "desc": "Nhóm người căng lều trên dốc rồi trượt tuyết nối hàng.",
+  "path": "cine3d/kinhdi/hc.js#HC005",
+  "preview": "cine3d/kinhdi/previews/HC005.jpg",
+  "source": "procedural three.js (kinhdi/lib/human.js, kinhdi/tp.js OUTFIT, kinhdi/nv.js CAST, kinhdi/hc.js)",
+  "license": "MIT (mã của dự án)",
+  "origin": "new",
+  "reuse_of": "NV002, NV003 (nv.js CAST) + rig kinhdi/lib/human.js",
+  "videos": [
+   "KA01"
+  ],
+  "shared": false,
+  "status": "built",
+  "tris": 49109,
+  "build_ms": 118,
+  "self_check": "đã xem preview: v3 (sau chấm 5.0): môi trường chạng vạng tuyết (duskEnv: trời gradient xanh thẫm→ánh hồng chân trời, đồi xa, rừng thông xa, sương fog env night, key ấm thấp phía sau + trăng lạnh, bóng đổ rõ, không còn sàn trắng studio). Người B (NV003) đứng tấn nghiêng thân kéo dây lều 2 nhịp/chu kỳ, dây nối thật từ tay tới đỉnh lều; người A (NV002) quỳ đóng cọc bằng búa gỗ nhịp 0,75 s (nhấc chậm, giáng nhanh, cọc nảy). Bạt lều biến dạng đỉnh/hai mái theo t (gió + lực kéo). | MP4: kinhdi/clips/HC005.mp4 (3 s, 72 khung) đã trích 12 khung xem chuỗi: thấy rõ búa nhấc/giáng và nhịp kéo.",
+  "issues": [
+   "bạt nhấp nhô còn nhẹ",
+   "búa nhỏ trong khung"
+  ]
+ },
+ {
+  "id": "HC006",
+  "name": "Đứng nhìn ra biển",
+  "desc": "Nhân vật đứng quay lưng nhìn biển, áo bay trong gió.",
+  "path": "cine3d/kinhdi/hc.js#HC006",
+  "preview": "cine3d/kinhdi/previews/HC006.jpg",
+  "source": "procedural three.js (kinhdi/lib/human.js, kinhdi/tp.js OUTFIT, kinhdi/nv.js CAST, kinhdi/hc.js)",
+  "license": "MIT (mã của dự án)",
+  "origin": "new",
+  "reuse_of": "NV008 (nv.js CAST) + rig kinhdi/lib/human.js",
+  "videos": [
+   "KA02",
+   "KA09",
+   "KA21",
+   "KA25"
+  ],
+  "shared": true,
+  "status": "built",
+  "tris": 23186,
+  "build_ms": 173,
+  "self_check": "đã xem preview: người đứng quay lưng nhìn ra biển sương, mặt nước gợn sóng (vertex), vạt áo khoác đung đưa theo gió, đầu ngoái nhẹ. Contact sheet 4 mốc (0, T/4, T/2, 3T/4) cho thấy chuyển động; update(t) lặp theo chu kỳ T. | MP4: kinhdi/clips/HC006.mp4 (tools/shot.mjs, 1 chu kỳ, 24 fps) đã trích 12 khung và xem chuỗi chuyển động. Sửa sau khi xem MP4: thêm cử chỉ tay chỉ/ôm cổ áo giữa chu kỳ + quay đầu rộng hơn (trước đó gần như đứng yên).",
+  "issues": [
+   "chuyển động tinh tế, ít kịch tính; chủ yếu thấy lưng"
+  ]
+ },
+ {
+  "id": "HC007",
+  "name": "Kéo vali qua sảnh",
+  "desc": "Nhân vật bước nhanh, kéo hoặc xách vali, ngoái nhìn ra sau.",
+  "path": "cine3d/kinhdi/hc.js#HC007",
+  "preview": "cine3d/kinhdi/previews/HC007.jpg",
+  "source": "procedural three.js (kinhdi/lib/human.js, kinhdi/tp.js OUTFIT, kinhdi/nv.js CAST, kinhdi/hc.js)",
+  "license": "MIT (mã của dự án)",
+  "origin": "new",
+  "reuse_of": "NV007 (nv.js CAST) + rig kinhdi/lib/human.js",
+  "videos": [
+   "KA02",
+   "KA03",
+   "KA21"
+  ],
+  "shared": true,
+  "status": "built",
+  "tris": 14960,
+  "build_ms": 83,
+  "self_check": "đã xem preview: phụ nữ kéo vali đi qua sảnh cột (cột + gạch nền trôi lùi kiểu treadmill), ngoái lại nhìn sau. Contact sheet 4 mốc (0, T/4, T/2, 3T/4) cho thấy chuyển động; update(t) lặp theo chu kỳ T. | MP4: kinhdi/clips/HC007.mp4 (tools/shot.mjs, 1 chu kỳ, 24 fps) đã trích 12 khung và xem chuỗi chuyển động.",
+  "issues": [
+   "phông sau tối kiểu bầu trời, sảnh chưa có tường/trần",
+   "vali che chân khi đi"
+  ]
+ },
+ {
+  "id": "HC008",
+  "name": "Gõ máy đánh chữ",
+  "desc": "Hai tay gõ dồn dập rồi gạt cần xuống dòng.",
+  "path": "cine3d/kinhdi/hc.js#HC008",
+  "preview": "cine3d/kinhdi/previews/HC008.jpg",
+  "source": "procedural three.js (kinhdi/lib/human.js, kinhdi/tp.js OUTFIT, kinhdi/nv.js CAST, kinhdi/hc.js)",
+  "license": "MIT (mã của dự án)",
+  "origin": "new",
+  "reuse_of": "NV011 (nv.js CAST) + rig kinhdi/lib/human.js",
+  "videos": [
+   "KA05",
+   "KA06",
+   "KA10",
+   "KA13",
+   "KA14",
+   "KA19",
+   "KA26",
+   "KA27"
+  ],
+  "shared": true,
+  "status": "built",
+  "tris": 17942,
+  "build_ms": 92,
+  "self_check": "đã xem preview: ngồi gõ máy đánh chữ (bàn phím quay về phía người gõ), ngón/cổ tay nhịp gõ, cuối chu kỳ gạt cần trả dòng; đèn bàn xanh bên trái. Contact sheet 4 mốc (0, T/4, T/2, 3T/4) cho thấy chuyển động; update(t) lặp theo chu kỳ T. | MP4: kinhdi/clips/HC008.mp4 (tools/shot.mjs, 1 chu kỳ, 24 fps) đã trích 12 khung và xem chuỗi chuyển động.",
+  "issues": []
+ },
+ {
+  "id": "HC009",
+  "name": "Mở phong bì đọc thư",
+  "desc": "Nhân vật xé phong bì, rút thư ra, ánh mắt đanh lại.",
+  "path": "cine3d/kinhdi/hc.js#HC009",
+  "preview": "cine3d/kinhdi/previews/HC009.jpg",
+  "source": "procedural three.js (kinhdi/lib/human.js, kinhdi/tp.js OUTFIT, kinhdi/nv.js CAST, kinhdi/hc.js)",
+  "license": "MIT (mã của dự án)",
+  "origin": "new",
+  "reuse_of": "NV034 (nv.js CAST) + rig kinhdi/lib/human.js",
+  "videos": [
+   "KA05",
+   "KA06",
+   "KA10",
+   "KA14",
+   "KA17",
+   "KA22",
+   "KA26"
+  ],
+  "shared": true,
+  "status": "built",
+  "tris": 20636,
+  "build_ms": 86,
+  "self_check": "đã xem preview: người đội fedora cầm phong bì, xé mép, rút thư ra đọc, cúi đầu đọc; giai đoạn đọc thư hơi nghiêng. Contact sheet 4 mốc (0, T/4, T/2, 3T/4) cho thấy chuyển động; update(t) lặp theo chu kỳ T. | MP4: kinhdi/clips/HC009.mp4 (tools/shot.mjs, 1 chu kỳ, 24 fps) đã trích 12 khung và xem chuỗi chuyển động.",
+  "issues": [
+   "tay đôi lúc dựng đứng, đọc thư hơi xa thân"
+  ]
+ },
+ {
+  "id": "HC010",
+  "name": "Chơi nhạc jazz",
+  "desc": "Nhạc công thổi kèn, người lắc nhẹ theo nhịp, chân gõ sàn.",
+  "path": "cine3d/kinhdi/hc.js#HC010",
+  "preview": "cine3d/kinhdi/previews/HC010.jpg",
+  "source": "procedural three.js (kinhdi/lib/human.js, kinhdi/tp.js OUTFIT, kinhdi/nv.js CAST, kinhdi/hc.js)",
+  "license": "MIT (mã của dự án)",
+  "origin": "new",
+  "reuse_of": "NV013 (nv.js CAST) + rig kinhdi/lib/human.js",
+  "videos": [
+   "KA06"
+  ],
+  "shared": false,
+  "status": "built",
+  "tris": 15352,
+  "build_ms": 83,
+  "self_check": "đã xem preview: nhạc công jazz 1919 thổi kèn trumpet (kèn gắn ở miệng chĩa ra trước), lắc lư theo nhịp, gõ chân; đèn spot ấm. Contact sheet 4 mốc (0, T/4, T/2, 3T/4) cho thấy chuyển động; update(t) lặp theo chu kỳ T. | MP4: kinhdi/clips/HC010.mp4 (tools/shot.mjs, 1 chu kỳ, 24 fps) đã trích 12 khung và xem chuỗi chuyển động.",
+  "issues": [
+   "tay ôm kèn gần đúng, chưa bấm phím"
+  ]
+ },
+ {
+  "id": "HC011",
+  "name": "Hai người leo đồi đêm",
+  "desc": "Hai bóng người leo dốc cỏ, một người cầm giấy xem đường.",
+  "path": "cine3d/kinhdi/hc.js#HC011",
+  "preview": "cine3d/kinhdi/previews/HC011.jpg",
+  "source": "procedural three.js (kinhdi/lib/human.js, kinhdi/tp.js OUTFIT, kinhdi/nv.js CAST, kinhdi/hc.js)",
+  "license": "MIT (mã của dự án)",
+  "origin": "new",
+  "reuse_of": "NV002, NV003 (nv.js CAST) + rig kinhdi/lib/human.js",
+  "videos": [
+   "KA07"
+  ],
+  "shared": false,
+  "status": "built",
+  "tris": 43492,
+  "build_ms": 124,
+  "self_check": "đã xem preview: hai bóng người leo dốc đêm, trăng tròn, đi xa dần ngược ánh trăng. Contact sheet 4 mốc (0, T/4, T/2, 3T/4) cho thấy chuyển động; update(t) lặp theo chu kỳ T. | MP4: kinhdi/clips/HC011.mp4 (tools/shot.mjs, 1 chu kỳ, 24 fps) đã trích 12 khung và xem chuỗi chuyển động.",
+  "issues": [
+   "dốc nhìn gần như phẳng, nền chia 2 tông"
+  ]
+ },
+ {
+  "id": "HC012",
+  "name": "Kéo dây buồm",
+  "desc": "Thủy thủ kéo dây theo nhịp, chân trụ vững trên boong chòng chành.",
+  "path": "cine3d/kinhdi/hc.js#HC012",
+  "preview": "cine3d/kinhdi/previews/HC012.jpg",
+  "source": "procedural three.js (kinhdi/lib/human.js, kinhdi/tp.js OUTFIT, kinhdi/nv.js CAST, kinhdi/hc.js)",
+  "license": "MIT (mã của dự án)",
+  "origin": "new",
+  "reuse_of": "NV017 (nv.js CAST) + rig kinhdi/lib/human.js",
+  "videos": [
+   "KA08"
+  ],
+  "shared": false,
+  "status": "built",
+  "tris": 14104,
+  "build_ms": 106,
+  "self_check": "đã xem preview: thủy thủ kéo dây buồm trên boong gỗ chòng chành, cột buồm, biển sương. Contact sheet 4 mốc (0, T/4, T/2, 3T/4) cho thấy chuyển động; update(t) lặp theo chu kỳ T. | MP4: kinhdi/clips/HC012.mp4 (tools/shot.mjs, 1 chu kỳ, 24 fps) đã trích 12 khung và xem chuỗi chuyển động.",
+  "issues": [
+   "chỉ 1 tay bám dây, tay kia chưa nắm"
+  ]
+ },
+ {
+  "id": "HC013",
+  "name": "Leo cầu thang xoắn",
+  "desc": "Nhân vật cầm đèn bão leo cầu thang đá, bóng xoay theo vòng thang.",
+  "path": "cine3d/kinhdi/hc.js#HC013",
+  "preview": "cine3d/kinhdi/previews/HC013.jpg",
+  "source": "procedural three.js (kinhdi/lib/human.js, kinhdi/tp.js OUTFIT, kinhdi/nv.js CAST, kinhdi/hc.js)",
+  "license": "MIT (mã của dự án)",
+  "origin": "new",
+  "reuse_of": "NV019 (nv.js CAST) + rig kinhdi/lib/human.js",
+  "videos": [
+   "KA09"
+  ],
+  "shared": false,
+  "status": "built",
+  "tris": 18738,
+  "build_ms": 90,
+  "self_check": "đã xem preview: người gác hải đăng mặc áo dầu leo cầu thang xoắn đá, cầm đèn bão phát sáng; cầu thang xoay + hạ để bước lặp vô tận; góc cao sau lưng. Contact sheet 4 mốc (0, T/4, T/2, 3T/4) cho thấy chuyển động; update(t) lặp theo chu kỳ T. | MP4: kinhdi/clips/HC013.mp4 (tools/shot.mjs, 1 chu kỳ, 24 fps) đã trích 12 khung và xem chuỗi chuyển động.",
+  "issues": [
+   "tường giếng thang chỉ thấy một phần"
+  ]
+ },
+ {
+  "id": "HC014",
+  "name": "Lấy hàng trên kệ",
+  "desc": "Người mua đẩy xe, với tay lấy món hàng trên kệ.",
+  "path": "cine3d/kinhdi/hc.js#HC014",
+  "preview": "cine3d/kinhdi/previews/HC014.jpg",
+  "source": "procedural three.js (kinhdi/lib/human.js, kinhdi/tp.js OUTFIT, kinhdi/nv.js CAST, kinhdi/hc.js)",
+  "license": "MIT (mã của dự án)",
+  "origin": "new",
+  "reuse_of": "NV021 (nv.js CAST) + rig kinhdi/lib/human.js",
+  "videos": [
+   "KA10",
+   "KA14"
+  ],
+  "shared": true,
+  "status": "built",
+  "tris": 20500,
+  "build_ms": 100,
+  "self_check": "đã xem preview: phụ nữ lấy hộp hàng trên kệ siêu thị đặt vào xe đẩy lưới; hộp màu trên kệ. Contact sheet 4 mốc (0, T/4, T/2, 3T/4) cho thấy chuyển động; update(t) lặp theo chu kỳ T. | MP4: kinhdi/clips/HC014.mp4 (tools/shot.mjs, 1 chu kỳ, 24 fps) đã trích 12 khung và xem chuỗi chuyển động.",
+  "issues": []
+ },
+ {
+  "id": "HC015",
+  "name": "Đưa phong bì trên máy bay",
+  "desc": "Hành khách ngồi yên, đưa phong bì cho tiếp viên đi ngang.",
+  "path": "cine3d/kinhdi/hc.js#HC015",
+  "preview": "cine3d/kinhdi/previews/HC015.jpg",
+  "source": "procedural three.js (kinhdi/lib/human.js, kinhdi/tp.js OUTFIT, kinhdi/nv.js CAST, kinhdi/hc.js)",
+  "license": "MIT (mã của dự án)",
+  "origin": "new",
+  "reuse_of": "NV022, NV023 (nv.js CAST) + rig kinhdi/lib/human.js",
+  "videos": [
+   "KA11"
+  ],
+  "shared": false,
+  "status": "built",
+  "tris": 34380,
+  "build_ms": 103,
+  "self_check": "đã xem preview: hành khách đeo kính râm ngồi ghế máy bay đưa phong bì cho tiếp viên 1971 đứng cạnh. Contact sheet 4 mốc (0, T/4, T/2, 3T/4) cho thấy chuyển động; update(t) lặp theo chu kỳ T. | MP4: kinhdi/clips/HC015.mp4 (tools/shot.mjs, 1 chu kỳ, 24 fps) đã trích 12 khung và xem chuỗi chuyển động.",
+  "issues": []
+ },
+ {
+  "id": "HC016",
+  "name": "Nhảy dù đêm (bóng xa)",
+  "desc": "Một bóng người bước xuống cầu thang sau máy bay rồi biến vào mưa tối.",
+  "path": "cine3d/kinhdi/hc.js#HC016",
+  "preview": "cine3d/kinhdi/previews/HC016.jpg",
+  "source": "procedural three.js (kinhdi/lib/human.js, kinhdi/tp.js OUTFIT, kinhdi/nv.js CAST, kinhdi/hc.js)",
+  "license": "MIT (mã của dự án)",
+  "origin": "new",
+  "reuse_of": "NV022 (nv.js CAST) + rig kinhdi/lib/human.js",
+  "videos": [
+   "KA11"
+  ],
+  "shared": false,
+  "status": "built",
+  "tris": 21048,
+  "build_ms": 159,
+  "self_check": "đã xem preview: bóng người (silhouette) bước xuống cầu thang đuôi máy bay trong mưa đêm, máy bay nhìn ngang có cửa sổ sáng, động cơ đuôi, đèn đỏ nhấp nháy; không mô phỏng nhảy. Contact sheet 4 mốc (0, T/4, T/2, 3T/4) cho thấy chuyển động; update(t) lặp theo chu kỳ T. | MP4: kinhdi/clips/HC016.mp4 (tools/shot.mjs, 1 chu kỳ, 24 fps) đã trích 12 khung và xem chuỗi chuyển động. Sửa sau khi xem MP4: bỏ sàn (máy bay đang bay), thêm đèn thị trấn trôi bên dưới và đèn ấm ở cửa sau để bóng người hiện rõ khi bước xuống thang.",
+  "issues": [
+   "máy bay mô hình khối thô"
+  ]
+ },
+ {
+  "id": "HC017",
+  "name": "Lái xe đêm",
+  "desc": "Nhìn từ sau, hai tay cầm vô lăng, đèn pha lướt qua kính.",
+  "path": "cine3d/kinhdi/hc.js#HC017",
+  "preview": "cine3d/kinhdi/previews/HC017.jpg",
+  "source": "procedural three.js (kinhdi/lib/human.js, kinhdi/tp.js OUTFIT, kinhdi/nv.js CAST, kinhdi/hc.js)",
+  "license": "MIT (mã của dự án)",
+  "origin": "new",
+  "reuse_of": "NV015 (nv.js CAST) + rig kinhdi/lib/human.js",
+  "videos": [
+   "KA05",
+   "KA12",
+   "KA19",
+   "KA28"
+  ],
+  "shared": true,
+  "status": "built",
+  "tris": 21210,
+  "build_ms": 87,
+  "self_check": "đã xem preview: tài xế đêm nhìn qua vai: tay lái xoay nhẹ, đèn pha chiếu mặt đường, vạch kẻ + cọc tiêu trôi về (lặp khớp 4s), đèn xe ngược chiều lướt qua. Contact sheet 4 mốc (0, T/4, T/2, 3T/4) cho thấy chuyển động; update(t) lặp theo chu kỳ T. | MP4: kinhdi/clips/HC017.mp4 (tools/shot.mjs, 1 chu kỳ, 24 fps) đã trích 12 khung và xem chuỗi chuyển động.",
+  "issues": [
+   "nội thất xe khối đơn giản"
+  ]
+ },
+ {
+  "id": "HC018",
+  "name": "Trẻ em đi qua rừng",
+  "desc": "Nhóm trẻ chen nhau đi, một em chỉ tay về phía hốc cây.",
+  "path": "cine3d/kinhdi/hc.js#HC018",
+  "preview": "cine3d/kinhdi/previews/HC018.jpg",
+  "source": "procedural three.js (kinhdi/lib/human.js, kinhdi/tp.js OUTFIT, kinhdi/nv.js CAST, kinhdi/hc.js)",
+  "license": "MIT (mã của dự án)",
+  "origin": "new",
+  "reuse_of": "NV025 (3 biến thể) (nv.js CAST) + rig kinhdi/lib/human.js",
+  "videos": [
+   "KA13"
+  ],
+  "shared": false,
+  "status": "built",
+  "tris": 50672,
+  "build_ms": 103,
+  "self_check": "đã xem preview: ba đứa trẻ Anh 1943 đi thành hàng qua rừng thông, một em chỉ tay; cây trôi lùi. Contact sheet 4 mốc (0, T/4, T/2, 3T/4) cho thấy chuyển động; update(t) lặp theo chu kỳ T. | MP4: kinhdi/clips/HC018.mp4 (tools/shot.mjs, 1 chu kỳ, 24 fps) đã trích 12 khung và xem chuỗi chuyển động.",
+  "issues": []
+ },
+ {
+  "id": "HC019",
+  "name": "Xếp thuốc lên kệ",
+  "desc": "Dược sĩ xếp lọ thuốc lên kệ rồi dừng lại kiểm tra một lọ.",
+  "path": "cine3d/kinhdi/hc.js#HC019",
+  "preview": "cine3d/kinhdi/previews/HC019.jpg",
+  "source": "procedural three.js (kinhdi/lib/human.js, kinhdi/tp.js OUTFIT, kinhdi/nv.js CAST, kinhdi/hc.js)",
+  "license": "MIT (mã của dự án)",
+  "origin": "new",
+  "reuse_of": "NV027 (nv.js CAST) + rig kinhdi/lib/human.js",
+  "videos": [
+   "KA14"
+  ],
+  "shared": false,
+  "status": "built",
+  "tris": 19728,
+  "build_ms": 94,
+  "self_check": "đã xem preview: dược sĩ áo blouse xếp lọ thuốc lên kệ treo tường. Contact sheet 4 mốc (0, T/4, T/2, 3T/4) cho thấy chuyển động; update(t) lặp theo chu kỳ T. | MP4: kinhdi/clips/HC019.mp4 (tools/shot.mjs, 1 chu kỳ, 24 fps) đã trích 12 khung và xem chuỗi chuyển động.",
+  "issues": [
+   "áo trắng hơi cháy sáng"
+  ]
+ },
+ {
+  "id": "HC020",
+  "name": "Bước lên tàu hỏa",
+  "desc": "Hành khách xách vali bước lên bậc toa, ngả mũ chào.",
+  "path": "cine3d/kinhdi/hc.js#HC020",
+  "preview": "cine3d/kinhdi/previews/HC020.jpg",
+  "source": "procedural three.js (kinhdi/lib/human.js, kinhdi/tp.js OUTFIT, kinhdi/nv.js CAST, kinhdi/hc.js)",
+  "license": "MIT (mã của dự án)",
+  "origin": "new",
+  "reuse_of": "NV034 (nv.js CAST) + rig kinhdi/lib/human.js",
+  "videos": [
+   "KA02",
+   "KA15"
+  ],
+  "shared": true,
+  "status": "built",
+  "tris": 21044,
+  "build_ms": 88,
+  "self_check": "đã xem preview: người đội fedora xách vali, chạm vành mũ chào rồi bước lên bậc toa tàu (toa xanh, cửa sổ sáng ấm, bánh xe). Contact sheet 4 mốc (0, T/4, T/2, 3T/4) cho thấy chuyển động; update(t) lặp theo chu kỳ T. | MP4: kinhdi/clips/HC020.mp4 (tools/shot.mjs, 1 chu kỳ, 24 fps) đã trích 12 khung và xem chuỗi chuyển động.",
+  "issues": []
+ },
+ {
+  "id": "HC021",
+  "name": "Tuần tra phố sương",
+  "desc": "Cảnh sát bước chậm, nâng đèn soi vào các ngõ.",
+  "path": "cine3d/kinhdi/hc.js#HC021",
+  "preview": "cine3d/kinhdi/previews/HC021.jpg",
+  "source": "procedural three.js (kinhdi/lib/human.js, kinhdi/tp.js OUTFIT, kinhdi/nv.js CAST, kinhdi/hc.js)",
+  "license": "MIT (mã của dự án)",
+  "origin": "new",
+  "reuse_of": "NV031 (nv.js CAST) + rig kinhdi/lib/human.js",
+  "videos": [
+   "KA06",
+   "KA17",
+   "KA30"
+  ],
+  "shared": true,
+  "status": "built",
+  "tris": 17522,
+  "build_ms": 105,
+  "self_check": "đã xem preview: cảnh sát 19th tuần tra phố sương cầm đèn bão, cột đèn khí có chụp, tường nhà trôi lùi. Contact sheet 4 mốc (0, T/4, T/2, 3T/4) cho thấy chuyển động; update(t) lặp theo chu kỳ T. | MP4: kinhdi/clips/HC021.mp4 (tools/shot.mjs, 1 chu kỳ, 24 fps) đã trích 12 khung và xem chuỗi chuyển động.",
+  "issues": []
+ },
+ {
+  "id": "HC022",
+  "name": "Khóa cửa kéo rèm",
+  "desc": "Nhân vật cài then, kéo rèm kín rồi lùi khỏi cửa sổ.",
+  "path": "cine3d/kinhdi/hc.js#HC022",
+  "preview": "cine3d/kinhdi/previews/HC022.jpg",
+  "source": "procedural three.js (kinhdi/lib/human.js, kinhdi/tp.js OUTFIT, kinhdi/nv.js CAST, kinhdi/hc.js)",
+  "license": "MIT (mã của dự án)",
+  "origin": "new",
+  "reuse_of": "NV010 (nv.js CAST) + rig kinhdi/lib/human.js",
+  "videos": [
+   "KA06",
+   "KA16",
+   "KA19",
+   "KA22"
+  ],
+  "shared": true,
+  "status": "built",
+  "tris": 13812,
+  "build_ms": 89,
+  "self_check": "đã xem preview: phụ nữ cài then cửa rồi kéo rèm đỏ che cửa sổ đêm xanh, đi lùi ra. Contact sheet 4 mốc (0, T/4, T/2, 3T/4) cho thấy chuyển động; update(t) lặp theo chu kỳ T. | MP4: kinhdi/clips/HC022.mp4 (tools/shot.mjs, 1 chu kỳ, 24 fps) đã trích 12 khung và xem chuỗi chuyển động.",
+  "issues": [
+   "dây tạp dề trắng hiện như vòng eo khi nhìn từ sau"
+  ]
+ },
+ {
+  "id": "HC023",
+  "name": "Ngồi quanh lửa trại",
+  "desc": "Nhóm người ngồi xếp bằng hơ tay, trò chuyện nhẹ nhàng.",
+  "path": "cine3d/kinhdi/hc.js#HC023",
+  "preview": "cine3d/kinhdi/previews/HC023.jpg",
+  "source": "procedural three.js (kinhdi/lib/human.js, kinhdi/tp.js OUTFIT, kinhdi/nv.js CAST, kinhdi/hc.js)",
+  "license": "MIT (mã của dự án)",
+  "origin": "new",
+  "reuse_of": "NV035×2, NV002 (nv.js CAST) + rig kinhdi/lib/human.js",
+  "videos": [
+   "KA01",
+   "KA20"
+  ],
+  "shared": true,
+  "status": "built",
+  "tris": 52908,
+  "build_ms": 121,
+  "self_check": "đã xem preview: ba người ngồi xếp bằng quanh lửa trại, giơ tay hơ, lửa nhấp nháy chiếu sáng; góc cao thấy rõ lửa. Contact sheet 4 mốc (0, T/4, T/2, 3T/4) cho thấy chuyển động; update(t) lặp theo chu kỳ T. | MP4: kinhdi/clips/HC023.mp4 (tools/shot.mjs, 1 chu kỳ, 24 fps) đã trích 12 khung và xem chuỗi chuyển động. Sửa sau khi xem MP4: camera đặt vào khe giữa 2 người để thấy đủ 3 người + đống lửa; người thứ 3 chồm tới hơ tay (pulse); dao động vòng lặp theo u nên khít.",
+  "issues": []
+ },
+ {
+  "id": "HC024",
+  "name": "Vứt túi đồ",
+  "desc": "Người đàn ông quay lưng thả túi nilon vào thùng rác rồi bước đi.",
+  "path": "cine3d/kinhdi/hc.js#HC024",
+  "preview": "cine3d/kinhdi/previews/HC024.jpg",
+  "source": "procedural three.js (kinhdi/lib/human.js, kinhdi/tp.js OUTFIT, kinhdi/nv.js CAST, kinhdi/hc.js)",
+  "license": "MIT (mã của dự án)",
+  "origin": "new",
+  "reuse_of": "NV037 (nv.js CAST) + rig kinhdi/lib/human.js",
+  "videos": [
+   "KA21"
+  ],
+  "shared": false,
+  "status": "built",
+  "tris": 17618,
+  "build_ms": 98,
+  "self_check": "đã xem preview: người đội mũ lưỡi trai đi tới thả túi vào thùng rác rồi đi tiếp. Contact sheet 4 mốc (0, T/4, T/2, 3T/4) cho thấy chuyển động; update(t) lặp theo chu kỳ T. | MP4: kinhdi/clips/HC024.mp4 (tools/shot.mjs, 1 chu kỳ, 24 fps) đã trích 12 khung và xem chuỗi chuyển động.",
+  "issues": [
+   "túi nhựa trắng đơn giản"
+  ]
+ },
+ {
+  "id": "HC025",
+  "name": "Nhìn qua cửa sổ",
+  "desc": "Nhân vật vén rèm nhìn ra ngoài, mặt chìm trong bóng tối.",
+  "path": "cine3d/kinhdi/hc.js#HC025",
+  "preview": "cine3d/kinhdi/previews/HC025.jpg",
+  "source": "procedural three.js (kinhdi/lib/human.js, kinhdi/tp.js OUTFIT, kinhdi/nv.js CAST, kinhdi/hc.js)",
+  "license": "MIT (mã của dự án)",
+  "origin": "new",
+  "reuse_of": "NV036 (nv.js CAST) + rig kinhdi/lib/human.js",
+  "videos": [
+   "KA04",
+   "KA18",
+   "KA22",
+   "KA23"
+  ],
+  "shared": true,
+  "status": "built",
+  "tris": 16498,
+  "build_ms": 153,
+  "self_check": "đã xem preview: cảnh sát nhìn trộm qua cửa sổ, rèm hé. Contact sheet 4 mốc (0, T/4, T/2, 3T/4) cho thấy chuyển động; update(t) lặp theo chu kỳ T. | MP4: kinhdi/clips/HC025.mp4 (tools/shot.mjs, 1 chu kỳ, 24 fps) đã trích 12 khung và xem chuỗi chuyển động. Sửa sau khi xem MP4: camera chuyển sang góc nghiêng thấy mặt và tay kéo rèm dưới ánh trăng.",
+  "issues": [
+   "ít chuyển động"
+  ]
+ },
+ {
+  "id": "HC026",
+  "name": "Đứng nghe phán quyết",
+  "desc": "Bị cáo hoặc khán giả đứng dậy trong phòng xử, căng thẳng chờ đợi.",
+  "path": "cine3d/kinhdi/hc.js#HC026",
+  "preview": "cine3d/kinhdi/previews/HC026.jpg",
+  "source": "procedural three.js (kinhdi/lib/human.js, kinhdi/tp.js OUTFIT, kinhdi/nv.js CAST, kinhdi/hc.js)",
+  "license": "MIT (mã của dự án)",
+  "origin": "new",
+  "reuse_of": "NV011 (nv.js CAST) + rig kinhdi/lib/human.js",
+  "videos": [
+   "KA20",
+   "KA23",
+   "KA24",
+   "KA28"
+  ],
+  "shared": true,
+  "status": "built",
+  "tris": 16608,
+  "build_ms": 103,
+  "self_check": "đã xem preview: đứng dậy khỏi ghế tòa án nghe phán quyết, tay đặt lên vách gỗ. Contact sheet 4 mốc (0, T/4, T/2, 3T/4) cho thấy chuyển động; update(t) lặp theo chu kỳ T. | MP4: kinhdi/clips/HC026.mp4 (tools/shot.mjs, 1 chu kỳ, 24 fps) đã trích 12 khung và xem chuỗi chuyển động.",
+  "issues": [
+   "vách ghế che nửa người lúc ngồi"
+  ]
+ },
+ {
+  "id": "HC027",
+  "name": "Pipet ADN",
+  "desc": "Kỹ thuật viên nhỏ mẫu vào ống, nhìn lên màn hình kết quả.",
+  "path": "cine3d/kinhdi/hc.js#HC027",
+  "preview": "cine3d/kinhdi/previews/HC027.jpg",
+  "source": "procedural three.js (kinhdi/lib/human.js, kinhdi/tp.js OUTFIT, kinhdi/nv.js CAST, kinhdi/hc.js)",
+  "license": "MIT (mã của dự án)",
+  "origin": "new",
+  "reuse_of": "NV039 (nv.js CAST) + rig kinhdi/lib/human.js",
+  "videos": [
+   "KA02",
+   "KA18",
+   "KA20",
+   "KA25"
+  ],
+  "shared": true,
+  "status": "built",
+  "tris": 18636,
+  "build_ms": 84,
+  "self_check": "đã xem preview: kỹ thuật viên lab nhỏ pipet vào khay mẫu, màn hình xanh; găng tay xanh. Contact sheet 4 mốc (0, T/4, T/2, 3T/4) cho thấy chuyển động; update(t) lặp theo chu kỳ T. | MP4: kinhdi/clips/HC027.mp4 (tools/shot.mjs, 1 chu kỳ, 24 fps) đã trích 12 khung và xem chuỗi chuyển động.",
+  "issues": []
+ },
+ {
+  "id": "HC028",
+  "name": "Phóng viên chạy vào tòa soạn",
+  "desc": "Phóng viên đẩy cửa, chạy giữa các bàn, giơ cao tờ giấy.",
+  "path": "cine3d/kinhdi/hc.js#HC028",
+  "preview": "cine3d/kinhdi/previews/HC028.jpg",
+  "source": "procedural three.js (kinhdi/lib/human.js, kinhdi/tp.js OUTFIT, kinhdi/nv.js CAST, kinhdi/hc.js)",
+  "license": "MIT (mã của dự án)",
+  "origin": "new",
+  "reuse_of": "NV012 (nv.js CAST) + rig kinhdi/lib/human.js",
+  "videos": [
+   "KA05",
+   "KA19",
+   "KA26"
+  ],
+  "shared": true,
+  "status": "built",
+  "tris": 14872,
+  "build_ms": 104,
+  "self_check": "đã xem preview: phóng viên chạy vào tòa soạn giơ tờ báo, bàn + máy chữ trôi qua. Contact sheet 4 mốc (0, T/4, T/2, 3T/4) cho thấy chuyển động; update(t) lặp theo chu kỳ T. | MP4: kinhdi/clips/HC028.mp4 (tools/shot.mjs, 1 chu kỳ, 24 fps) đã trích 12 khung và xem chuỗi chuyển động.",
+  "issues": [
+   "máy chữ là khối đen"
+  ]
+ },
+ {
+  "id": "HC029",
+  "name": "Ghi chép sau dây phong tỏa",
+  "desc": "Cảnh sát đứng sau dây phong tỏa ghi sổ; hiện trường nằm ngoài khung hình.",
+  "path": "cine3d/kinhdi/hc.js#HC029",
+  "preview": "cine3d/kinhdi/previews/HC029.jpg",
+  "source": "procedural three.js (kinhdi/lib/human.js, kinhdi/tp.js OUTFIT, kinhdi/nv.js CAST, kinhdi/hc.js)",
+  "license": "MIT (mã của dự án)",
+  "origin": "new",
+  "reuse_of": "NV036 (nv.js CAST) + rig kinhdi/lib/human.js",
+  "videos": [
+   "KA02",
+   "KA03",
+   "KA07",
+   "KA13",
+   "KA16",
+   "KA21",
+   "KA26",
+   "KA27",
+   "KA29"
+  ],
+  "shared": true,
+  "status": "built",
+  "tris": 16474,
+  "build_ms": 97,
+  "self_check": "đã xem preview: cảnh sát ghi chép vào sổ sau dây phong tỏa vàng–đen phấp phới (hiện trường ngoài khung, không có gì gây sốc), ngẩng đầu nhìn. Contact sheet 4 mốc (0, T/4, T/2, 3T/4) cho thấy chuyển động; update(t) lặp theo chu kỳ T. | MP4: kinhdi/clips/HC029.mp4 (tools/shot.mjs, 1 chu kỳ, 24 fps) đã trích 12 khung và xem chuỗi chuyển động.",
+  "issues": []
+ },
+ {
+  "id": "HC030",
+  "name": "Viết bằng bút lông",
+  "desc": "Người viết chấm mực rồi viết nhanh, dừng lại đọc lại trang.",
+  "path": "cine3d/kinhdi/hc.js#HC030",
+  "preview": "cine3d/kinhdi/previews/HC030.jpg",
+  "source": "procedural three.js (kinhdi/lib/human.js, kinhdi/tp.js OUTFIT, kinhdi/nv.js CAST, kinhdi/hc.js)",
+  "license": "MIT (mã của dự án)",
+  "origin": "new",
+  "reuse_of": "NV029 (nv.js CAST) + rig kinhdi/lib/human.js",
+  "videos": [
+   "KA30"
+  ],
+  "shared": false,
+  "status": "built",
+  "tris": 19908,
+  "build_ms": 90,
+  "self_check": "đã xem preview: người Nhật viết bút lông dưới ánh nến, giấy sáng, lọ mực; nến lung linh. Contact sheet 4 mốc (0, T/4, T/2, 3T/4) cho thấy chuyển động; update(t) lặp theo chu kỳ T. | MP4: kinhdi/clips/HC030.mp4 (tools/shot.mjs, 1 chu kỳ, 24 fps) đã trích 12 khung và xem chuỗi chuyển động.",
+  "issues": []
+ }
+]
