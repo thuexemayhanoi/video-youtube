@@ -1,8 +1,8 @@
 {
  "id": "HC010",
  "name": "Chơi nhạc jazz",
- "buildMs": 92,
- "tris": 14984,
+ "buildMs": 81,
+ "tris": 15352,
  "meshes": 104,
  "size": [
   16,
@@ -16,6 +16,6 @@
   1.5
  ],
  "ok": true,
- "renderMs": 2669,
+ "renderMs": 2365,
  "errors": []
 }

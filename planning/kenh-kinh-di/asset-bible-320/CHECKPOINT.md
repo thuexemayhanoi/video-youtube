@@ -1,6 +1,6 @@
 # CHECKPOINT · Asset Bible 320
 
-Cập nhật 2026-12-20 16:30 UTC · nhánh `kenh-kinh-di/asset-bible-320` (tạo từ `kenh-kinh-di/matrix-30-vu-an`). Sinh bởi `tools/build_bible.py`.
+Cập nhật 2026-12-20 16:38 UTC · nhánh `kenh-kinh-di/asset-bible-320` (tạo từ `kenh-kinh-di/matrix-30-vu-an`). Sinh bởi `tools/build_bible.py`.
 
 **Tổng: 290/320 đã dựng · 288/320 đạt QA ≥ 5 · video có ánh xạ: 30/30.**
 
@@ -36,6 +36,7 @@ Cập nhật 2026-12-20 16:30 UTC · nhánh `kenh-kinh-di/asset-bible-320` (tạ
 | 12 (DC061–DC075, sửa DC056) | 2026-12-20 16:24 | 15 đạo cụ cuối; gương đứng khung chạm, vải rủ |  |
 | 13 (sửa DC065) | 2026-12-20 16:26 | vé xe buýt Ireland 2009 + tem ÉIRE hư cấu |  |
 | 14 (sửa NV015/NV024/TP018/TP028) | 2026-12-20 16:30 | trench coat + fedora; parka viền lông + denim; khẩu trang + mũ lưỡi trai; áo len Bắc Âu + áo gió |  |
+| 15 (nâng DC nhóm A; DH đối chiếu) | 2026-12-20 16:38 | 9 đạo cụ BASIC→STANDARD; ghi chú đối chiếu dữ kiện DH004 |  |
 
 ## Tiếp tục từ đây (phiên mới)
 

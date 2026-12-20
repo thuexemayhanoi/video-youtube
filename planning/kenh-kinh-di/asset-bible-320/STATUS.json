@@ -50,14 +50,14 @@
    "ke_hoach": 75,
    "da_dung": 75,
    "dat_qa": 75,
-   "diem_tb": 6.18,
+   "diem_tb": 6.23,
    "moi": 75,
    "tai_su_dung": 0,
    "dieu_chinh": 0,
    "bands": {
     "PASS PRODUCTION": 2,
-    "PASS STANDARD": 56,
-    "PASS BASIC": 17
+    "PASS STANDARD": 61,
+    "PASS BASIC": 12
    }
   },
   "PT": {

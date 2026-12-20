@@ -1,8 +1,8 @@
 {
  "id": "NV031",
  "name": "Cảnh sát London 1888",
- "buildMs": 91,
- "tris": 16526,
+ "buildMs": 93,
+ "tris": 16894,
  "meshes": 107,
  "size": [
   16,
@@ -14,6 +14,6 @@
   1
  ],
  "ok": true,
- "renderMs": 1662,
+ "renderMs": 1667,
  "errors": []
 }

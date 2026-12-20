@@ -1,9 +1,9 @@
 {
  "id": "TP029",
  "name": "Áo khoác tối & mũ lưỡi trai 2009",
- "buildMs": 112,
- "tris": 15730,
- "meshes": 94,
+ "buildMs": 85,
+ "tris": 16194,
+ "meshes": 95,
  "size": [
   16,
   6.01,
@@ -14,6 +14,6 @@
   1
  ],
  "ok": true,
- "renderMs": 2006,
+ "renderMs": 1740,
  "errors": []
 }

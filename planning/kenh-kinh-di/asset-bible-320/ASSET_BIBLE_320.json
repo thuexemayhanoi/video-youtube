@@ -1,6 +1,6 @@
 {
  "title": "Asset Bible 320 · Kênh kinh dị (30 vụ án bí ẩn)",
- "updated": "2026-12-20 16:30 UTC",
+ "updated": "2026-12-20 16:38 UTC",
  "categories": {
   "NV": {
    "ten": "Nhân vật 3D",
@@ -4328,16 +4328,16 @@
    "diem_qa": 5.6,
    "xep_loai": "PASS BASIC",
    "loi_can_sua": [
-    "Ủng trông như ống cống/ống nhựa trơn, thiếu kết cấu nỉ dạ và độ dày mềm của valenki",
-    "Đôi ủng quá cao và cứng, mũi ủng phẳng, thiếu đường cong tự nhiên",
-    "Tất len quá phẳng như tấm vải, không có độ phồng hay họa tiết đan len rõ",
-    "Các mảng đỏ nhỏ trên tất trông như vết máu, dễ gây hiểu nhầm",
-    "Không thấy rõ bối cảnh lều, nền sau là tấm bìa phẳng",
-    "Nhiễu hạt nhiều, chi tiết bề mặt thấp",
-    "bề mặt nỉ chưa có sợi lông tơ thật"
+    "Ủng đứng thẳng như có chân vô hình, đặt trên hai tấm đế phẳng trông giả, không giống ủng valenki bị bỏ lại",
+    "Tất len trắng quá sạch, hoa văn sọc đơn điệu, lệch tông so với ủng và nằm lơ lửng gần đế",
+    "Có vật tối nhỏ giữa hai đôi tất, không rõ là gì, có dấu hiệu xuyên mesh",
+    "Ủng thiếu kết cấu nỉ, mềm và nhẵn như nhựa, đế không giống đế valenki",
+    "Không có yếu tố lều (vải, tuyết, đồ dùng) nên thiếu bối cảnh, nền giống đá hơn là sàn lều",
+    "Ánh sáng phẳng, độ tương phản thấp, chưa tạo được không khí bí ẩn",
+    "nỉ chưa có lông tơ 3D"
    ],
    "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
-   "tu_kiem_tra": "đã xem preview: Dựng lại sau QA FAIL: hai chiếc ủng valenki nỉ xám liền khối (ống cao tới gối, gót, bàn chân dài, mũi tròn, đế mòn sẫm, miệng ủng có viền và lòng tối) đứng cạnh nhau nhìn nghiêng; đôi tất len dệt có cổ bo đỏ nằm cạnh; sau lưng là vách vải lều có nếp. · 15184 tam giác (gồm bề mặt preview), build 109 ms"
+   "tu_kiem_tra": "đã xem preview: Nâng cấp: đôi valenki nỉ dày hơi loe, nếp nhăn cổ chân, mũi tròn, texture nỉ lấm tấm; tất len kem gân dọc phồng (bỏ cổ đỏ dễ hiểu nhầm); hai vách lều vải dốc phía sau, đèn bão ấm. · 17432 tam giác (gồm bề mặt preview), build 128 ms"
   },
   {
    "id": "DC018",
@@ -4507,19 +4507,18 @@
    ],
    "dung_chung": true,
    "trang_thai": "Đạt QA",
-   "diem_qa": 5.6,
-   "xep_loai": "PASS BASIC",
+   "diem_qa": 6.0,
+   "xep_loai": "PASS STANDARD",
    "loi_can_sua": [
-    "Kéo không rõ hình dạng: chỉ thấy hai vòng tròn đen và vài thanh trắng, lưỡi kéo không đọc được",
-    "Nhãn cổ áo vẫn còn dạng thẻ kim loại sáng, không thể hiện rõ đường cắt mất nhãn",
-    "Áo gấp quá phẳng như tấm ván, thiếu nếp vải và độ dày tự nhiên",
-    "Hai tay áo tách rời thân áo, trông như khối chữ nhật rời",
-    "Kéo quá nhỏ và nằm lệch ở rìa khung, thiếu điểm nhấn",
-    "Ánh sáng khá phẳng, chưa tạo được không khí bí ẩn điện ảnh",
-    "Chất vải thiếu chi tiết, chỉ có noise nhẹ"
+    "Vị trí cổ áo cắt nhãn không rõ ràng, chỉ có mảnh nhãn nhỏ trắng nhìn như đồ vật lạ",
+    "Kéo trông mảnh như nhíp, lưỡi quá dài và mỏng, tỷ lệ chưa giống kéo thật",
+    "Áo gấp quá phẳng như một khối hộp, thiếu nếp vải và đường may",
+    "Vài mảnh vụn trắng nhỏ trên bàn khó hiểu, thiếu chi tiết sợi chỉ bị cắt",
+    "Ánh sáng khá phẳng, chưa tạo không khí bí ẩn mạnh, vùng cổ áo thiếu nổi bật",
+    "kéo hơi mảnh"
    ],
    "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
-   "tu_kiem_tra": "đã xem preview: Áo sơ mi xám xanh gấp, cổ áo + nẹp cúc, nhãn cổ bị cắt (sợi chỉ tua), cây kéo cắt chỉ nhỏ cán đen nằm cạnh. Kéo là đồ may vá thường, không mô tả là hung khí. · 4426 tam giác (gồm bề mặt preview), build 192 ms"
+   "tu_kiem_tra": "đã xem preview: Nâng cấp: áo sơ mi gấp có độ dày, nếp gấp, nẹp khuy, túi ngực, cổ đứng; gốc nhãn bị cắt tua sợi + chỉ thừa; kéo may thép ép đùn lưỡi rõ, vòng cầm, đinh tán, đặt tiền cảnh; vụn nhãn rơi. · 4714 tam giác (gồm bề mặt preview), build 185 ms"
   },
   {
    "id": "DC024",
@@ -4537,19 +4536,18 @@
    ],
    "dung_chung": false,
    "trang_thai": "Đạt QA",
-   "diem_qa": 5.6,
-   "xep_loai": "PASS BASIC",
+   "diem_qa": 6.3,
+   "xep_loai": "PASS STANDARD",
    "loi_can_sua": [
-    "Bộ tóc giả trông như một khối nấm/vỏ sò có sợi dựng đứng, không giống tóc giả tự nhiên",
-    "Tóc giả nhìn như đang chìm vào mặt bàn, có thể bị xuyên mesh",
-    "Ba cuốn hộ chiếu nhỏ, xếp chồng lộn xộn, chữ khó đọc, góc nhìn xa nên thiếu chi tiết",
-    "Tờ giấy trắng lấn át khung hình và có chữ mờ, độ sáng chưa đủ điện ảnh",
-    "Màu tóc quá hòa với mặt bàn gỗ, thiếu độ tương phản",
-    "Hộ chiếu có biểu tượng sao chung chung và chữ KINGDOM/FEDERAL/REPUBLIC, chưa rõ phong cách châu Âu 1970",
-    "tóc giả là khối lọn ngắn, chưa mềm như tóc thật"
+    "Tóc giả trông giống mũ chuông/khăn trùm, ít chi tiết sợi tóc, không rõ là tóc giả",
+    "Một tấm thẻ/giấy trắng thừa trong khung, chữ nhỏ khó đọc",
+    "Hộ chiếu nhỏ trong khung, chi tiết bìa mờ, trang trong không thấy rõ là không có ảnh",
+    "Bố cục lệch, hai nhóm đạo cụ tách rời, nền gỗ chiếm nhiều diện tích",
+    "Ánh sáng khá phẳng, chưa đủ bí ẩn điện ảnh",
+    "tóc dạng vỏ, chưa có sợi rời"
    ],
    "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
-   "tu_kiem_tra": "đã xem preview: Ba hộ chiếu bìa đỏ/xanh dương/xanh lá quốc gia hư cấu (REPUBLIC/FEDERAL STATE/KINGDOM), một cuốn mở trang thông tin để trống ô ảnh, dòng MRZ giả; tóc giả nâu (chỏm + ~170 lọn). · 15780 tam giác (gồm bề mặt preview), build 215 ms"
+   "tu_kiem_tra": "đã xem preview: Nâng cấp: tóc giả nâu ngang vai trên giá gỗ tiện (lưới tham số, sợi texture, mái trước); 3 hộ chiếu kiểu châu Âu 1970 hư cấu (RÉPUBLIQUE / ÉTAT FÉDÉRAL / ROYAUME, PASSEPORT/PASSPORT) to hơn, trang thông tin ô ảnh trống. · 6092 tam giác (gồm bề mặt preview), build 210 ms"
   },
   {
    "id": "DC025",
@@ -4628,18 +4626,19 @@
    ],
    "dung_chung": true,
    "trang_thai": "Đạt QA",
-   "diem_qa": 5.6,
+   "diem_qa": 5.8,
    "xep_loai": "PASS BASIC",
    "loi_can_sua": [
-    "Cửa sập nhỏ, mờ, không thấy rõ then sắt như mô tả",
-    "Cửa mở ngược xuống và đè lên thang, hình khối khó đọc",
-    "Thang gỗ quá mảnh, thanh bậc mỏng, không rõ chạm vào cửa hay trần",
-    "Tường phẳng, thiếu chi tiết, nhiễu hạt nhiều",
-    "Ván gỗ trần lặp họa tiết, ánh sáng tối làm mất chi tiết chất liệu",
-    "bố cục tối, ô cửa chiếm phần nhỏ khung hình"
+    "Cửa sập nhìn từ dưới lên khá nhỏ và mờ, không rõ ván gỗ và then sắt",
+    "Then sắt gần như không thấy, thiếu chi tiết kim loại đặc trưng",
+    "Thang gỗ có màu nhạt, phẳng, thiếu vân gỗ và độ cũ, nổi bật quá mức so với bối cảnh",
+    "Cánh cửa mở trông như tấm phẳng sáng màu, kết cấu ván không thuyết phục",
+    "Tường phải và trái tối, nhiều nhiễu hạt, ít chi tiết",
+    "Thang có vẻ không chạm sàn rõ ràng và khung hình cắt ở đáy",
+    "cảnh tối, thang hơi nhạt màu"
    ],
    "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
-   "tu_kiem_tra": "đã xem preview: Góc nhìn ngước lên trần gỗ hành lang: ô cửa sập mở, nắp gỗ đai sắt + then cài rủ xuống theo bản lề, bên trong gác tối có ánh lạnh; thang gỗ tựa mép ô cửa; tường vôi, bóng đèn ấm. · 1848 tam giác (gồm bề mặt preview), build 316 ms"
+   "tu_kiem_tra": "đã xem preview: Nâng cấp: góc nhìn ngước từ dưới, ô gác mái mở với nắp gỗ đai sắt rủ xuống bên phải, then sắt trên khung, thang gỗ thanh dày tựa mép ô, đèn bóng tròn ấm + ánh lạnh từ gác. · 1780 tam giác (gồm bề mặt preview), build 364 ms"
   },
   {
    "id": "DC028",
@@ -4687,19 +4686,18 @@
    ],
    "dung_chung": false,
    "trang_thai": "Đạt QA",
-   "diem_qa": 5.6,
-   "xep_loai": "PASS BASIC",
+   "diem_qa": 6.4,
+   "xep_loai": "PASS STANDARD",
    "loi_can_sua": [
-    "Không có giá đỡ như mô tả: hai nhạc cụ trông như trôi nổi trên nền",
-    "Trumpet có thân quá mỏng, ba piston nhỏ và đặt lệch, ống không liền mạch, chỗ nối thiếu tin cậy",
-    "Đồng bóng sáng chứ chưa xỉn như yêu cầu, thiếu vết oxy hóa và trầy xước",
-    "Clarinet quá dài, mảnh như que, thiếu phím kim loại, khóa và ống ngậm/lưỡi gà rõ ràng",
-    "Chi tiết còn thô, các vòng bạc chỉ là vạch trắng đơn giản",
-    "Nền phẳng, ánh sáng chưa tạo không khí bí ẩn, vùng tối chưa có chiều sâu",
-    "thiếu giá đỡ nhạc cụ như mô tả gốc"
+    "Mô tả yêu cầu đặt trên giá nhưng ảnh đặt trong hộp đựng, không có giá",
+    "Clarinet nằm đè lên/xuyên sát thân trumpet, có nguy cơ xuyên mesh ở vùng van",
+    "Trumpet hơi sáng và sạch, chưa thật sự xỉn như yêu cầu",
+    "Clarinet thiếu chi tiết phím, các phím nhỏ và mỏng, miệng loa trông hơi thô",
+    "Ánh sáng khá phẳng, hộp lót đỏ chiếm nhiều khung hình, bố cục hơi xa",
+    "Nhiễu hạt khá nhiều, vân gỗ nền lặp"
    ],
    "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
-   "tu_kiem_tra": "đã xem preview: Kèn trumpet đồng (ống uốn, 3 piston bạc, loa) và clarinet gỗ đen khóa bạc nằm trên nỉ. · 5460 tam giác (gồm bề mặt preview), build 92 ms"
+   "tu_kiem_tra": "đã xem preview: Nâng cấp: hộp đàn da mở lòng nhung đỏ (nắp dựng, khóa đồng); trumpet đồng xỉn có vết oxy hóa (loa, ống vòng, 3 piston + nút xà cừ, ống ngậm bạc); clarinet gỗ đen có khâu bạc, phím, cần dọc. · 7164 tam giác (gồm bề mặt preview), build 213 ms"
   },
   {
    "id": "DC030",
@@ -4748,16 +4746,16 @@
    "diem_qa": 5.8,
    "xep_loai": "PASS BASIC",
    "loi_can_sua": [
-    "Mặt nạ trông như tấm kim loại phẳng xám nhạt, chưa thấy rõ độ dày và độ nặng của chì",
-    "Dây buộc là hai que mảnh màu be cứng, không giống dây mềm buộc quanh đầu",
-    "Mép uốn thủ công chưa rõ, chỉ hơi nhăn",
-    "Có thêm mảnh kim loại thứ hai ở góc phải, hơi rối bố cục và hơi giống vật trôi nổi",
-    "Ánh sáng phẳng, thiếu tương phản điện ảnh và ánh kim loại mờ của chì",
-    "Bảng nền xanh xám và đế gỗ trông giống tranh trưng bày hơn là đạo cụ bí ẩn",
-    "chiếc nằm trên bàn nhìn nghiêng giống vòng cung"
+    "Không thấy dây buộc gắn vào mặt nạ; chỉ có hai sợi dây rời nằm trên tờ giấy",
+    "Bề mặt chì còn mịn và quá tối, thiếu độ thô, nếp gấp và vết oxy hóa đặc trưng của chì",
+    "Mép uốn thủ công chưa rõ; hình dáng còn phẳng, gần như một tấm uốn nhẹ",
+    "Mặt nạ tựa vào một khối trụ lạ nên bố cục kém tự nhiên",
+    "Các lỗ mắt hình chữ nhật không cân xứng, khá thô",
+    "Ánh sáng phẳng, thiếu điểm nhấn điện ảnh; nền trên bị đen kịt",
+    "bề mặt chì chưa có vết búa rõ"
    ],
    "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
-   "tu_kiem_tra": "đã xem preview: Dựng lại sau QA FAIL: mặt nạ chì che mắt uốn cong ôm theo mặt (trụ cong + sống mũi nhô, khuyết mũi), hai lỗ mắt cắt thô, mép răng cưa, bề mặt chì xám xỉn có vết gõ/xước, dây buộc hai bên; một chiếc trên giá trưng bày gỗ nền nỉ, một chiếc nằm trên bàn. Không đặt trên mặt người. · 5980 tam giác (gồm bề mặt preview), build 216 ms"
+   "tu_kiem_tra": "đã xem preview: Nâng cấp: một mặt nạ chì xám tối hai lớp (có độ dày), lỗ mắt + khuyết sống mũi rõ, mép cắt thô, dựng nghiêng trên cuộn nỉ, dây vải buông trên tấm nỉ, đèn xiên thấp + rim lạnh. · 7712 tam giác (gồm bề mặt preview), build 217 ms"
   },
   {
    "id": "DC032",
@@ -4806,18 +4804,19 @@
    ],
    "dung_chung": false,
    "trang_thai": "Đạt QA",
-   "diem_qa": 5.8,
-   "xep_loai": "PASS BASIC",
+   "diem_qa": 6.3,
+   "xep_loai": "PASS STANDARD",
    "loi_can_sua": [
-    "Khăn tay trông như một chồng giấy hoặc gạch phẳng, thiếu nếp gấp và độ mềm của vải",
-    "Chai thủy tinh xanh khá đục, thiếu độ trong suốt và phản chiếu, nhìn giống nhựa",
-    "Cổ chai và miệng chai thiếu chi tiết (không có viền miệng rõ), đáy chai không rõ",
-    "Mặt nền có họa tiết nhiễu lặp lại, hơi gây rối và thiếu độ sâu",
-    "Ánh sáng phẳng, thiếu điểm nhấn điện ảnh và bóng đổ dưới đồ vật",
-    "Bố cục hơi xa, vật thể nhỏ trong khung hình"
+    "Khăn tay có vẻ phẳng, nhăn bất thường ở giữa, không giống khăn gấp gọn",
+    "Chữ M trên khăn là chi tiết thêm, hơi lớn và không bắt buộc",
+    "Chai thủy tinh khá đục, độ trong suốt và phản xạ chưa thuyết phục",
+    "Chai và khăn tiếp xúc/chồng nhẹ, bóng đổ chưa rõ",
+    "Ánh sáng còn phẳng, chưa tạo không khí bí ẩn tối rõ rệt",
+    "Nhiễu hạt khá nhiều ở nền gỗ",
+    "khăn vẫn hơi phẳng"
    ],
    "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
-   "tu_kiem_tra": "đã xem preview: Chai thủy tinh xanh rỗng nằm ngang (trong suốt) và khăn tay trắng gấp vuông trên nền cỏ. · 7440 tam giác (gồm bề mặt preview), build 98 ms"
+   "tu_kiem_tra": "đã xem preview: Nâng cấp: chai thủy tinh xanh trong suốt (truyền sáng, clearcoat, viền miệng, đáy lõm) nằm nghiêng; khăn tay vải nhàu mềm viền thêu chữ M; key ấm + rim. · 3932 tam giác (gồm bề mặt preview), build 217 ms"
   },
   {
    "id": "DC034",
@@ -4895,19 +4894,19 @@
    ],
    "dung_chung": true,
    "trang_thai": "Đạt QA",
-   "diem_qa": 5.6,
-   "xep_loai": "PASS BASIC",
+   "diem_qa": 6.2,
+   "xep_loai": "PASS STANDARD",
    "loi_can_sua": [
-    "Bìa da dày gần như không nhìn thấy, trông giống cuốn sổ/tập giấy mỏng hơn là nhật ký bìa da",
-    "Chữ viết mực sắt chỉ là nét nguệch ngoạc lặp lại, không giống chữ viết tay thật",
-    "Trang giấy phẳng, thiếu độ cong gáy sách và nếp gấp, chất liệu giấy đơn điệu",
-    "Nội dung bảng giờ/hướng gió/cấp gió bằng tiếng Việt hiện đại, không hợp bối cảnh nhật ký hàng hải cổ",
-    "Một đường trắng mảnh lạ (có thể là bút hoặc lỗi hình) nhô ra bên phải khung hình",
-    "Ánh sáng khá phẳng, ít không khí bí ẩn, không có đạo cụ phụ trợ",
-    "Gáy giữa hai trang là một khe cứng, không tự nhiên"
+    "Bìa da dày gần như không thấy, chỉ lộ một viền nhỏ nên chưa đạt yêu cầu sổ bìa da dày",
+    "Chữ viết ít và lệch, một số dòng bị cắt ở mép phải trang",
+    "Màu mực nhạt, chưa giống mực sắt đậm hoặc nâu",
+    "Ánh sáng khá phẳng, độ tương phản và không khí bí ẩn còn yếu",
+    "Dải ruy băng đỏ mảnh và dải đỏ giữa trang trông lạ, như vết xước",
+    "Khối gáy sách có chi tiết tròn khó hiểu",
+    "Trang giấy cong thiếu tự nhiên, độ dày xếp trang chưa thuyết phục"
    ],
    "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
-   "tu_kiem_tra": "đã xem preview: Sổ nhật ký bìa da dày mở hai trang, cột Giờ/Hướng/Gió/Ghi chú chữ mực sắt nâu viết tay (tự sinh), \"Ngày 15 tháng 12\"; bút lông. · 2060 tam giác (gồm bề mặt preview), build 246 ms"
+   "tu_kiem_tra": "đã xem preview: Nâng cấp: nhật ký hải đăng 1900 mở, bìa da dày lộ mép, khối giấy, trang cong về gáy, bảng Date/Wind/Weather/Remarks viết tay tiếng Anh mực nâu (tự soạn), dây đánh dấu đỏ; bỏ vật lạ. · 2276 tam giác (gồm bề mặt preview), build 214 ms"
   },
   {
    "id": "DC037",
@@ -4954,20 +4953,20 @@
    ],
    "dung_chung": false,
    "trang_thai": "Đạt QA",
-   "diem_qa": 5.4,
+   "diem_qa": 5.6,
    "xep_loai": "PASS BASIC",
    "loi_can_sua": [
-    "Áo trông như một khối cứng, giống ống/bình, không có nếp vải hay độ rủ tự nhiên",
-    "Móc treo chỉ là một chấm nhỏ trên cổ áo, áo không thực sự treo vào móc nên trông như lơ lửng",
-    "Tay áo dính liền thân và cứng, vai có các đường cắt lạ, không có ống tay rõ ràng",
-    "Không có cổ áo, mũ trùm hay khóa cài; chỉ có 4 chấm đen thay cho cúc",
-    "Chất liệu oilskin thiếu độ bóng ướt, bề mặt phẳng và hơi giống đất sét",
-    "Đáy áo phẳng như nắp trụ, nhìn thấy mặt đáy bất tự nhiên",
-    "Hai móc trống rất nhỏ và mờ, khung cảnh quá tối và thiếu điểm nhấn ánh sáng",
-    "dáng áo còn cứng (khối tiện), chưa có nếp vải rủ"
+    "Áo trông như một tấm vải phẳng, hình khối thô, thiếu cổ áo, khuy, túi và nếp gấp đặc trưng của áo oilskin",
+    "Khe hở giữa hai nửa áo quá thẳng và cứng, như hai tấm ván",
+    "Hai tay áo gần như dính vào thân áo, tỷ lệ hơi lạ",
+    "Chất liệu chưa có độ bóng của vải dầu, họa tiết vết xước trông như nhiễu",
+    "Móc quá nhỏ, khó thấy hai móc trống; áo treo ở móc giữa nên hai móc trống nằm hai bên chứ không cùng một phía",
+    "Tường gỗ và nền khá phẳng, ánh sáng còn đều, chưa đủ kịch tính",
+    "Mặt trăng nhỏ phía sau chỉ là một chấm sáng, thiếu thuyết phục",
+    "gấu áo thẳng, chưa có mũ trùm"
    ],
    "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
-   "tu_kiem_tra": "đã xem preview: Áo mưa vải dầu vàng sáp treo trên giá móc gỗ (3 móc, 2 móc trống), cổ áo, tay áo, hàng cúc, vách gỗ phía sau. · 3500 tam giác (gồm bề mặt preview), build 223 ms"
+   "tu_kiem_tra": "đã xem preview: Nâng cấp: áo mưa dầu vàng bóng (clearcoat, vết nhăn) treo từ quai trên móc sắt giá gỗ, thân rủ có nếp dọc, vai dốc, vạt trước hở, tay áo rủ, cổ bẻ, khuy gỗ; tường ván. · 8820 tam giác (gồm bề mặt preview), build 310 ms"
   },
   {
    "id": "DC039",

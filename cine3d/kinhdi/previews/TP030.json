@@ -1,8 +1,8 @@
 {
  "id": "TP030",
  "name": "Đồng phục carabinieri 1970s",
- "buildMs": 109,
- "tris": 15846,
+ "buildMs": 81,
+ "tris": 16214,
  "meshes": 114,
  "size": [
   16,
@@ -14,6 +14,6 @@
   1
  ],
  "ok": true,
- "renderMs": 1999,
+ "renderMs": 1750,
  "errors": []
 }

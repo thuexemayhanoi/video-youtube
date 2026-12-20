@@ -1,8 +1,8 @@
 {
  "id": "HC009",
  "name": "Mở phong bì đọc thư",
- "buildMs": 89,
- "tris": 20084,
+ "buildMs": 86,
+ "tris": 20636,
  "meshes": 134,
  "size": [
   16,
@@ -16,6 +16,6 @@
   4.5
  ],
  "ok": true,
- "renderMs": 2676,
+ "renderMs": 2476,
  "errors": []
 }

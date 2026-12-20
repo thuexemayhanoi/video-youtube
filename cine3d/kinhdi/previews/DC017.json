@@ -1,18 +1,18 @@
 {
  "id": "DC017",
  "name": "Ủng nỉ valenki & tất len",
- "buildMs": 109,
- "tris": 15184,
- "meshes": 28,
+ "buildMs": 128,
+ "tris": 17432,
+ "meshes": 29,
  "size": [
-  14.83,
-  1.99,
-  14.83
+  13.46,
+  2.07,
+  13.46
  ],
  "times": [
   0
  ],
  "ok": true,
- "renderMs": 1858,
+ "renderMs": 1944,
  "errors": []
 }

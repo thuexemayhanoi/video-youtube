@@ -1,9 +1,9 @@
 {
  "id": "NV027",
  "name": "Dược sĩ Mỹ 1982",
- "buildMs": 100,
- "tris": 17048,
- "meshes": 109,
+ "buildMs": 83,
+ "tris": 17560,
+ "meshes": 111,
  "size": [
   16,
   6.01,
@@ -14,6 +14,6 @@
   1
  ],
  "ok": true,
- "renderMs": 1955,
+ "renderMs": 1881,
  "errors": []
 }

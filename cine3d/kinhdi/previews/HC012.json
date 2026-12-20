@@ -1,8 +1,8 @@
 {
  "id": "HC012",
  "name": "Kéo dây buồm",
- "buildMs": 89,
- "tris": 13920,
+ "buildMs": 82,
+ "tris": 14104,
  "meshes": 93,
  "size": [
   40,
@@ -16,6 +16,6 @@
   1.7999999999999998
  ],
  "ok": true,
- "renderMs": 2645,
+ "renderMs": 2498,
  "errors": []
 }

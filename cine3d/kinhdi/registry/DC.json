@@ -544,9 +544,9 @@
   ],
   "shared": false,
   "status": "built",
-  "self_check": "đã xem preview: Dựng lại sau QA FAIL: hai chiếc ủng valenki nỉ xám liền khối (ống cao tới gối, gót, bàn chân dài, mũi tròn, đế mòn sẫm, miệng ủng có viền và lòng tối) đứng cạnh nhau nhìn nghiêng; đôi tất len dệt có cổ bo đỏ nằm cạnh; sau lưng là vách vải lều có nếp. · 15184 tam giác (gồm bề mặt preview), build 109 ms",
+  "self_check": "đã xem preview: Nâng cấp: đôi valenki nỉ dày hơi loe, nếp nhăn cổ chân, mũi tròn, texture nỉ lấm tấm; tất len kem gân dọc phồng (bỏ cổ đỏ dễ hiểu nhầm); hai vách lều vải dốc phía sau, đèn bão ấm. · 17432 tam giác (gồm bề mặt preview), build 128 ms",
   "issues": [
-   "bề mặt nỉ chưa có sợi lông tơ thật"
+   "nỉ chưa có lông tơ 3D"
   ]
  },
  {
@@ -663,8 +663,10 @@
   ],
   "shared": true,
   "status": "built",
-  "self_check": "đã xem preview: Áo sơ mi xám xanh gấp, cổ áo + nẹp cúc, nhãn cổ bị cắt (sợi chỉ tua), cây kéo cắt chỉ nhỏ cán đen nằm cạnh. Kéo là đồ may vá thường, không mô tả là hung khí. · 4426 tam giác (gồm bề mặt preview), build 192 ms",
-  "issues": []
+  "self_check": "đã xem preview: Nâng cấp: áo sơ mi gấp có độ dày, nếp gấp, nẹp khuy, túi ngực, cổ đứng; gốc nhãn bị cắt tua sợi + chỉ thừa; kéo may thép ép đùn lưỡi rõ, vòng cầm, đinh tán, đặt tiền cảnh; vụn nhãn rơi. · 4714 tam giác (gồm bề mặt preview), build 185 ms",
+  "issues": [
+   "kéo hơi mảnh"
+  ]
  },
  {
   "id": "DC024",
@@ -681,9 +683,9 @@
   ],
   "shared": false,
   "status": "built",
-  "self_check": "đã xem preview: Ba hộ chiếu bìa đỏ/xanh dương/xanh lá quốc gia hư cấu (REPUBLIC/FEDERAL STATE/KINGDOM), một cuốn mở trang thông tin để trống ô ảnh, dòng MRZ giả; tóc giả nâu (chỏm + ~170 lọn). · 15780 tam giác (gồm bề mặt preview), build 215 ms",
+  "self_check": "đã xem preview: Nâng cấp: tóc giả nâu ngang vai trên giá gỗ tiện (lưới tham số, sợi texture, mái trước); 3 hộ chiếu kiểu châu Âu 1970 hư cấu (RÉPUBLIQUE / ÉTAT FÉDÉRAL / ROYAUME, PASSEPORT/PASSPORT) to hơn, trang thông tin ô ảnh trống. · 6092 tam giác (gồm bề mặt preview), build 210 ms",
   "issues": [
-   "tóc giả là khối lọn ngắn, chưa mềm như tóc thật"
+   "tóc dạng vỏ, chưa có sợi rời"
   ]
  },
  {
@@ -741,9 +743,9 @@
   ],
   "shared": true,
   "status": "built",
-  "self_check": "đã xem preview: Góc nhìn ngước lên trần gỗ hành lang: ô cửa sập mở, nắp gỗ đai sắt + then cài rủ xuống theo bản lề, bên trong gác tối có ánh lạnh; thang gỗ tựa mép ô cửa; tường vôi, bóng đèn ấm. · 1848 tam giác (gồm bề mặt preview), build 316 ms",
+  "self_check": "đã xem preview: Nâng cấp: góc nhìn ngước từ dưới, ô gác mái mở với nắp gỗ đai sắt rủ xuống bên phải, then sắt trên khung, thang gỗ thanh dày tựa mép ô, đèn bóng tròn ấm + ánh lạnh từ gác. · 1780 tam giác (gồm bề mặt preview), build 364 ms",
   "issues": [
-   "bố cục tối, ô cửa chiếm phần nhỏ khung hình"
+   "cảnh tối, thang hơi nhạt màu"
   ]
  },
  {
@@ -779,10 +781,8 @@
   ],
   "shared": false,
   "status": "built",
-  "self_check": "đã xem preview: Kèn trumpet đồng (ống uốn, 3 piston bạc, loa) và clarinet gỗ đen khóa bạc nằm trên nỉ. · 5460 tam giác (gồm bề mặt preview), build 92 ms",
-  "issues": [
-   "thiếu giá đỡ nhạc cụ như mô tả gốc"
-  ]
+  "self_check": "đã xem preview: Nâng cấp: hộp đàn da mở lòng nhung đỏ (nắp dựng, khóa đồng); trumpet đồng xỉn có vết oxy hóa (loa, ống vòng, 3 piston + nút xà cừ, ống ngậm bạc); clarinet gỗ đen có khâu bạc, phím, cần dọc. · 7164 tam giác (gồm bề mặt preview), build 213 ms",
+  "issues": []
  },
  {
   "id": "DC030",
@@ -817,9 +817,9 @@
   ],
   "shared": false,
   "status": "built",
-  "self_check": "đã xem preview: Dựng lại sau QA FAIL: mặt nạ chì che mắt uốn cong ôm theo mặt (trụ cong + sống mũi nhô, khuyết mũi), hai lỗ mắt cắt thô, mép răng cưa, bề mặt chì xám xỉn có vết gõ/xước, dây buộc hai bên; một chiếc trên giá trưng bày gỗ nền nỉ, một chiếc nằm trên bàn. Không đặt trên mặt người. · 5980 tam giác (gồm bề mặt preview), build 216 ms",
+  "self_check": "đã xem preview: Nâng cấp: một mặt nạ chì xám tối hai lớp (có độ dày), lỗ mắt + khuyết sống mũi rõ, mép cắt thô, dựng nghiêng trên cuộn nỉ, dây vải buông trên tấm nỉ, đèn xiên thấp + rim lạnh. · 7712 tam giác (gồm bề mặt preview), build 217 ms",
   "issues": [
-   "chiếc nằm trên bàn nhìn nghiêng giống vòng cung"
+   "bề mặt chì chưa có vết búa rõ"
   ]
  },
  {
@@ -857,8 +857,10 @@
   ],
   "shared": false,
   "status": "built",
-  "self_check": "đã xem preview: Chai thủy tinh xanh rỗng nằm ngang (trong suốt) và khăn tay trắng gấp vuông trên nền cỏ. · 7440 tam giác (gồm bề mặt preview), build 98 ms",
-  "issues": []
+  "self_check": "đã xem preview: Nâng cấp: chai thủy tinh xanh trong suốt (truyền sáng, clearcoat, viền miệng, đáy lõm) nằm nghiêng; khăn tay vải nhàu mềm viền thêu chữ M; key ấm + rim. · 3932 tam giác (gồm bề mặt preview), build 217 ms",
+  "issues": [
+   "khăn vẫn hơi phẳng"
+  ]
  },
  {
   "id": "DC034",
@@ -915,7 +917,7 @@
   ],
   "shared": true,
   "status": "built",
-  "self_check": "đã xem preview: Sổ nhật ký bìa da dày mở hai trang, cột Giờ/Hướng/Gió/Ghi chú chữ mực sắt nâu viết tay (tự sinh), \"Ngày 15 tháng 12\"; bút lông. · 2060 tam giác (gồm bề mặt preview), build 246 ms",
+  "self_check": "đã xem preview: Nâng cấp: nhật ký hải đăng 1900 mở, bìa da dày lộ mép, khối giấy, trang cong về gáy, bảng Date/Wind/Weather/Remarks viết tay tiếng Anh mực nâu (tự soạn), dây đánh dấu đỏ; bỏ vật lạ. · 2276 tam giác (gồm bề mặt preview), build 214 ms",
   "issues": []
  },
  {
@@ -951,9 +953,9 @@
   ],
   "shared": false,
   "status": "built",
-  "self_check": "đã xem preview: Áo mưa vải dầu vàng sáp treo trên giá móc gỗ (3 móc, 2 móc trống), cổ áo, tay áo, hàng cúc, vách gỗ phía sau. · 3500 tam giác (gồm bề mặt preview), build 223 ms",
+  "self_check": "đã xem preview: Nâng cấp: áo mưa dầu vàng bóng (clearcoat, vết nhăn) treo từ quai trên móc sắt giá gỗ, thân rủ có nếp dọc, vai dốc, vạt trước hở, tay áo rủ, cổ bẻ, khuy gỗ; tường ván. · 8820 tam giác (gồm bề mặt preview), build 310 ms",
   "issues": [
-   "dáng áo còn cứng (khối tiện), chưa có nếp vải rủ"
+   "gấu áo thẳng, chưa có mũ trùm"
   ]
  },
  {

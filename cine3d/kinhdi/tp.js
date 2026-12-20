@@ -27,7 +27,9 @@ export const OUTFIT = {
   TP010: [shirt('#ede7da', { sleeves: 'long' }), { t: 'tie', c: '#121212', bow: true }, pants('#2f2b28', { braces: '#7a2a24', loose: .07 }), { t: 'vest', c: '#5a4a38', pat: 'stripe', pat2: '#8d7a5e', btnC: '#d6c8a8' },
     { t: 'hat', type: 'boater', c: '#d9c48c', tilt: -.12 }, shoes('#1a1512')],
   TP011: [{ t: 'top', c: '#ebe5d8', d: .007, collar: 'stand', len: 'hip', pat: 'dots', pat2: '#d8d0c0' }, { t: 'skirt', c: '#4c423a', len: 'ankle', flare: .5 }, { t: 'apron', c: '#d6cdb9', len: 'long' }, shoes('#1d1814')],
-  TP012: [shirt('#dfe0dc'), { t: 'tie', c: '#3a3d42', thin: true }, jacket('#7a7c7f', { btnN: 2 }), pants('#7a7c7f', { loose: .05 }),
+  TP012: [shirt('#dfe0dc'), { t: 'tie', c: '#3a3d42', thin: true }, jacket('#4a4d52', { btnN: 2 }), pants('#4a4d52', { loose: .05 }),
+    { t: 'coat', c: '#8ea29e', len: 'knee', d: .036, s: .07, flare: .09, collar: 'lapel', vneck: 'v', vgap: .5, glossy: true, opacity: .2, buttons: false }, shoes('#1d1b19')],
+  TP012t: [shirt('#dfe0dc'), { t: 'tie', c: '#3a3d42', thin: true }, jacket('#7a7c7f', { btnN: 2 }), pants('#7a7c7f', { loose: .05 }),
     { t: 'coat', c: '#8c8166', len: 'knee', d: .036, s: .07, flare: .09, collar: 'lapel', vneck: 'v', vgap: .5, belt: '#7a7058', double: true, btnN: 3 }, { t: 'hat', type: 'fedora', c: '#3a3a3c' }, shoes('#1d1b19')],
   TP013: [{ t: 'top', c: '#a8996c', d: .008, collar: 'shirt', sleeves: 'short', len: 'hip', pocket: '#9d8e62', buttons: { n: 5, c: '#6d6145', top: .17, gap: .07 } },
     pants('#9c8f66', { belt: { c: '#5a3a22', buckle: '#b0a070' } }), { t: 'hat', type: 'kepi', c: '#8f835c', badge: '#c4a44a' }, shoes('#161412', 'boot')],
@@ -115,12 +117,14 @@ const TPMETA = {
   TP027: ['Váy nữ thế kỷ 19', 'f', { hair: 'bunLow', hairColor: '#4a3222' }], TP028: ['Đồ cắm trại Phần Lan 1960', 'm'], TP029: ['Áo khoác tối & mũ lưỡi trai 2009', 'm'], TP030: ['Đồng phục carabinieri 1970s', 'm'],
 };
 export const ASSETS = {};
+const TPVIEW = { TP012: { key: .9, view: { pos: [1.2, 1.2, 3.75], aim: [0, .96, 0], fov: 30 } } };
 for (const id in TPMETA) {
   const [name, sex, extra] = TPMETA[id];
   ASSETS[id] = { name, build(K) {
     const ch = mannequin(K, sex, extra || {}); dress(ch.userData.H, OUTFIT[id]); const base = restOf(ch); pose(ch, base);
     const g = new THREE.Group(); g.add(ch); const root = new THREE.Group(); root.add(g, stageFloor(K, { c: '#2c2c2e' }), backdrop(K, { c: '#22252b' }));
-    return { object: root, env: 'studio', floor: false, aper: 1.5, view: { pos: [1.45, 1.1, 4.7], aim: [0, .97, 0], fov: 30 }, times: [0, 1],
+    const V = TPVIEW[id] || {}; if (V.key) { const L = new THREE.DirectionalLight('#fff4e6', V.key); L.position.set(2.2, 3.2, 3); L.castShadow = true; root.add(L); const F = new THREE.DirectionalLight('#b8c8e0', V.key * .4); F.position.set(-2.5, 1.5, -2); root.add(F); }
+    return { object: root, env: 'studio', floor: false, aper: 1.5, view: V.view || { pos: [1.45, 1.1, 4.7], aim: [0, .97, 0], fov: 30 }, times: [0, 1],
       update(t) { g.rotation.y = t < .5 ? .4 : Math.PI + .75; pose(ch, idlePose(ch, t, base)); } };
   } };
 }

@@ -1,9 +1,9 @@
 {
  "id": "HC005",
  "name": "Dựng lều & trượt tuyết",
- "buildMs": 103,
- "tris": 37991,
- "meshes": 231,
+ "buildMs": 92,
+ "tris": 43219,
+ "meshes": 263,
  "size": [
   16,
   4.1,
@@ -16,6 +16,6 @@
   2.25
  ],
  "ok": true,
- "renderMs": 2441,
+ "renderMs": 2264,
  "errors": []
 }

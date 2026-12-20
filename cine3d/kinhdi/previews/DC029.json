@@ -1,18 +1,18 @@
 {
  "id": "DC029",
- "name": "Kèn trumpet & clarinet",
- "buildMs": 92,
- "tris": 5460,
- "meshes": 45,
+ "name": "Kèn trumpet & clarinet cũ trong hộp đàn",
+ "buildMs": 213,
+ "tris": 7164,
+ "meshes": 70,
  "size": [
-  22.09,
-  11.56,
-  13.08
+  31.19,
+  15.91,
+  16.38
  ],
  "times": [
   0
  ],
  "ok": true,
- "renderMs": 1785,
+ "renderMs": 1824,
  "errors": []
 }

@@ -1,8 +1,8 @@
 {
  "id": "HC021",
  "name": "Tuần tra phố sương",
- "buildMs": 92,
- "tris": 17154,
+ "buildMs": 98,
+ "tris": 17522,
  "meshes": 133,
  "size": [
   16,
@@ -16,6 +16,6 @@
   2.25
  ],
  "ok": true,
- "renderMs": 3095,
+ "renderMs": 3015,
  "errors": []
 }

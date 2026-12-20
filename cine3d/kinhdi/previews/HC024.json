@@ -1,8 +1,8 @@
 {
  "id": "HC024",
  "name": "Vứt túi đồ",
- "buildMs": 83,
- "tris": 17250,
+ "buildMs": 80,
+ "tris": 17618,
  "meshes": 107,
  "size": [
   16,
@@ -16,6 +16,6 @@
   4.5
  ],
  "ok": true,
- "renderMs": 2257,
+ "renderMs": 2266,
  "errors": []
 }

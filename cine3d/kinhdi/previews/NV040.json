@@ -1,8 +1,8 @@
 {
  "id": "NV040",
  "name": "Cảnh sát Ý 1970s–80s",
- "buildMs": 92,
- "tris": 16334,
+ "buildMs": 98,
+ "tris": 16702,
  "meshes": 116,
  "size": [
   16,
@@ -14,6 +14,6 @@
   1
  ],
  "ok": true,
- "renderMs": 1919,
+ "renderMs": 1904,
  "errors": []
 }

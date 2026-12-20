@@ -1,8 +1,8 @@
 {
  "id": "TP018",
  "name": "Đồ thường ngày Nhật 1984",
- "buildMs": 89,
- "tris": 16514,
+ "buildMs": 81,
+ "tris": 16882,
  "meshes": 98,
  "size": [
   16,
@@ -14,6 +14,6 @@
   1
  ],
  "ok": true,
- "renderMs": 1855,
+ "renderMs": 1715,
  "errors": []
 }

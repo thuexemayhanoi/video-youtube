@@ -1,18 +1,18 @@
 {
  "id": "DC027",
  "name": "Cửa sập gác mái & thang gỗ",
- "buildMs": 316,
- "tris": 1848,
- "meshes": 49,
+ "buildMs": 364,
+ "tris": 1780,
+ "meshes": 54,
  "size": [
-  45.68,
-  7.32,
-  45.68
+  45.77,
+  6.8,
+  45.77
  ],
  "times": [
   0
  ],
  "ok": true,
- "renderMs": 1778,
+ "renderMs": 2069,
  "errors": []
 }

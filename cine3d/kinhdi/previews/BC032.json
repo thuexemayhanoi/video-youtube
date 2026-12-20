@@ -1,7 +1,7 @@
 {
  "id": "BC032",
  "name": "Nhà thi đấu đại học & bãi đỗ xe đêm 1978",
- "buildMs": 154,
+ "buildMs": 150,
  "tris": 11112,
  "meshes": 138,
  "size": [
@@ -13,6 +13,6 @@
   0
  ],
  "ok": true,
- "renderMs": 5260,
+ "renderMs": 3989,
  "errors": []
 }

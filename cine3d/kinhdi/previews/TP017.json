@@ -1,8 +1,8 @@
 {
  "id": "TP017",
  "name": "Đồng phục cảnh sát Nhật",
- "buildMs": 83,
- "tris": 13418,
+ "buildMs": 78,
+ "tris": 13602,
  "meshes": 96,
  "size": [
   16,
@@ -14,6 +14,6 @@
   1
  ],
  "ok": true,
- "renderMs": 1800,
+ "renderMs": 1567,
  "errors": []
 }

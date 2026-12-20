@@ -1,9 +1,9 @@
 {
  "id": "NV007",
  "name": "Du khách nữ bí ẩn 1970",
- "buildMs": 86,
- "tris": 14056,
- "meshes": 90,
+ "buildMs": 82,
+ "tris": 14584,
+ "meshes": 94,
  "size": [
   16,
   6.01,
@@ -14,6 +14,6 @@
   1
  ],
  "ok": true,
- "renderMs": 1743,
+ "renderMs": 1715,
  "errors": []
 }

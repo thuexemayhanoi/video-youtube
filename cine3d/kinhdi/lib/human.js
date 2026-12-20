@@ -169,7 +169,7 @@ export function footRings(d, len = 1, hgt = 1) {
 function head(H, skin) {
   const { K, P } = H, f = P.female, hs = P.headScale * lerp(1, .95, f);
   const g = piv(H.J.head, 0, 0, 0, 'skull'); g.scale.setScalar(hs); H.J.skull = g;
-  const jaw = lerp(1, .9, f), W = (y, rx, rz, z = 0) => ({ y, rx, rz, z });
+  const jaw = lerp(1, .86, f), W = (y, rx, rz, z = 0) => ({ y, rx, rz, z });
   const rings = [W(-.05, .012, .012, .07), W(-.044, .03 * jaw, .028, .058), W(-.03, .051 * jaw, .05, .042), W(-.005, .065 * jaw, .072, .024), W(.03, .07, .086, .012), W(.07, .075, .094, .008), W(.11, .078, .099, .0), W(.15, .071, .092, -.006), W(.175, .052, .072, -.01), W(.19, .02, .03, -.012)];
   H.headRings = rings;
   H.parts.head = addMeshTo(g, tube(rings, 24, { cap: true }), skin);
@@ -178,7 +178,7 @@ function head(H, skin) {
   // mũi
   const nose = tube([W(.074, .008, .007, .091), W(.05, .011, .013, .099), W(.032, .016, .017, .103), W(.022, .015, .012, .099), W(.018, .006, .005, .095)], 10, { cap: true });
   for (const sx of [1, -1]) { const al = addMeshTo(g, new THREE.SphereGeometry(.0075, 8, 6), skin); al.position.set(sx * .0115, .026, .097); al.scale.set(1, .8, .9); }
-  H.parts.nose = addMeshTo(g, nose, skin);
+  H.parts.nose = addMeshTo(g, nose, skin); if (f) { H.parts.nose.scale.set(.8, .92, .86); H.parts.nose.position.z = -.004; }
   // mắt: tròng trắng + mống + đồng tử + mí trên (chớp/biểu cảm) + mí dưới
   const white = M(K, 'eye', '#e9e3da'), iris = M(K, 'pupil', P.eye), pup = M(K, 'pupil', '#0a0808');
   H.eyes = [];
@@ -189,17 +189,18 @@ function head(H, skin) {
     const pp = addMeshTo(e, new THREE.CircleGeometry(.0032, 10), pup); pp.position.z = .0126; pp.castShadow = false;
     const lid = addMeshTo(e, new THREE.SphereGeometry(.0136, 14, 8, 0, TAU, 0, Math.PI / 2), skin); lid.castShadow = false;
     const low = addMeshTo(e, new THREE.SphereGeometry(.0134, 14, 6, 0, TAU, Math.PI * .57, Math.PI * .43), skin); low.castShadow = false;
-    const brow = addMeshTo(g, new THREE.BoxGeometry(.034, .0075, .009), M(K, 'hair', '#' + new THREE.Color(P.hairColor).lerp(new THREE.Color('#1a1410'), .45).getHexString())); brow.position.set(sx * .032, .093, .1); brow.rotation.y = sx * .2;
+    const brow = addMeshTo(g, new THREE.BoxGeometry(.034, .0075, .009), M(K, 'hair', '#' + new THREE.Color(P.hairColor).lerp(new THREE.Color('#1a1410'), .45).getHexString())); brow.position.set(sx * .032, .093 + f * .004, .1); brow.rotation.y = sx * .2; if (f) { brow.scale.set(.95, .62, .8); brow.rotation.z = sx * -.14; const lash = addMeshTo(lid, new THREE.TorusGeometry(.0136, .0011, 3, 12, Math.PI * .85), M(K, 'dark', '#1a1210')); lash.rotation.set(Math.PI / 2, 0, Math.PI * .075); lash.castShadow = false; }
     const sock = addMeshTo(g, new THREE.TorusGeometry(.0148, .0042, 6, 16), M(K, 'skin', '#' + new THREE.Color(P.skin).multiplyScalar(.78).getHexString())); sock.position.set(sx * .031, .068, .087); sock.scale.set(1.05, .82, .5); sock.castShadow = false;
     H.eyes.push({ e, lid, ir, pp, brow, sx });
   }
+  if (f && P.age < 50) for (const sx of [1, -1]) { const bl = addMeshTo(g, new THREE.SphereGeometry(.016, 10, 6), M(K, 'skin', '#' + new THREE.Color(P.skin).lerp(new THREE.Color('#d0707a'), .12).getHexString())); bl.position.set(sx * .046, .042, .078); bl.scale.set(1, .6, .35); bl.rotation.y = sx * .6; bl.castShadow = false; }
   // miệng: đường môi + môi dưới + khoang mở
   const lip = M(K, 'skin', '#' + new THREE.Color(P.skin).lerp(new THREE.Color(f ? '#9a3a40' : '#84403a'), f ? .42 : .3).getHexString());
   H.mouth = piv(g, 0, .012, .094, 'mouth');
   H.mouthLine = addMeshTo(H.mouth, new THREE.TorusGeometry(.03, .0018, 4, 14, .95).rotateZ(-Math.PI / 2 - .475), M(K, 'dark', '#4a2420'));
   H.mouthLine.castShadow = false;
-  H.lipLow = addMeshTo(H.mouth, new THREE.SphereGeometry(.012, 10, 6), lip); H.lipLow.scale.set(1.45, .42, .45); H.lipLow.position.set(0, -.006, .0);
-  H.lipUp = addMeshTo(H.mouth, new THREE.SphereGeometry(.012, 10, 6), lip); H.lipUp.scale.set(1.4, .3, .4); H.lipUp.position.set(0, .004, -.001);
+  H.lipLow = addMeshTo(H.mouth, new THREE.SphereGeometry(.012, 10, 6), lip); H.lipLow.scale.set(1.45 - f * .15, .42 + f * .14, .45 + f * .08); H.lipLow.position.set(0, -.006, .0);
+  H.lipUp = addMeshTo(H.mouth, new THREE.SphereGeometry(.012, 10, 6), lip); H.lipUp.scale.set(1.4 - f * .12, .3 + f * .1, .4 + f * .06); H.lipUp.position.set(0, .004, -.001);
   if (P.age > 48) { const ln = M(K, 'skin', '#' + new THREE.Color(P.skin).multiplyScalar(.72).getHexString()), k = clamp((P.age - 48) / 25);
     for (let i = 0; i < 2 + Math.round(k); i++) { const fl = addMeshTo(g, new THREE.TorusGeometry(.05, .0011 + k * .0006, 3, 16, 1.1).rotateZ(Math.PI / 2 - .55), ln); fl.position.set(0, .118 + i * .011 - .05, .099 - i * .002); fl.rotation.x = -.25; fl.castShadow = false; }
     for (const sx of [1, -1]) { const nl = addMeshTo(g, new THREE.TorusGeometry(.03, .0013 + k * .0007, 3, 10, .9), ln); nl.position.set(sx * .005, .03, .095); nl.rotation.set(0, sx * .5, sx > 0 ? -1.2 : Math.PI + 1.2 - .9 + .9); nl.castShadow = false; } }
@@ -256,7 +257,8 @@ export function hair(H, style, color) {
       add(new THREE.SphereGeometry(.04, 14, 10), style === 'bun' ? [0, .15, -.1] : [0, .045, -.1], [1, .85, .8]); break;
     case 'braid': case 'braids': sh({ d: .007, lower: [.15, .12, .07, .005], part: 1 });
       { const geo = new THREE.SphereGeometry(.019, 10, 8); const xs = style === 'braids' ? [-.05, .05] : [0];
-        for (const x of xs) for (let i = 0; i < 9; i++) add(geo, [x * (1 + i * .03) + (i % 2 ? .004 : -.004), .02 - i * .03, -.092 + i * .006 + (style === 'braids' ? .02 : 0)], [1 - i * .03, 1.15, .95 - i * .03]); } break;
+        if (style === 'braids') { for (const sx of [1, -1]) for (let i = 0; i < 17; i++) add(geo, [sx * (.074 + i * .0027) + (i % 2 ? .0035 : -.0035) * sx, .03 - i * .0195, -.04 + i * .0073], [.95 - i * .022, 1.3, .9 - i * .022]); for (const sx of [1, -1]) add(new THREE.SphereGeometry(.009, 8, 6), [sx * .118, -.3, .078], [1.3, .7, 1.3]); }
+        else for (let i = 0; i < 9; i++) add(geo, [(i % 2 ? .004 : -.004), .02 - i * .03, -.092 + i * .006], [1 - i * .03, 1.15, .95 - i * .03]); } break;
     case 'under-hat': sh({ d: .006, upper: [[0, .11], [1.5, .11], [Math.PI, .1]], lower: [.11, .105, .085, .005], rows: 5 }); break;
     case 'under-hat-f': sh({ d: .008, upper: [[0, .125], [1.5, .11], [Math.PI, .1]], lower: [.125, .11, .07, .005], rows: 6 });
       add(new THREE.SphereGeometry(.036, 12, 8), [0, .05, -.1], [1, .85, .8]); break;
@@ -378,7 +380,9 @@ const segMesh = (H, name, mat, { d = .008, s = 0, y0, y1, flare = 0, arc = null,
   const m = addMesh(H, sg.j, tube(r, n, { arc }), mat); if (arc) m.material = mat.clone(), m.material.side = THREE.DoubleSide; return m;
 };
 const ringAt = (H, name, y) => clip(H.segs[name].r, y, y)[0] || H.segs[name].r[0];
-function clothMat(H, c, o = {}) { const kind = o.kind || 'cloth', mo = { ...(o.mo || {}) }; if (o.opacity != null) mo.opacity = o.opacity, mo.side = THREE.DoubleSide;
+function clothMat(H, c, o = {}) { if (o.glossy) { const key = 'gloss' + c + o.opacity; if (MATS.has(key)) return MATS.get(key);
+    const m = new THREE.MeshPhysicalMaterial({ color: c, roughness: .12, metalness: 0, clearcoat: 1, clearcoatRoughness: .08, transparent: true, opacity: o.opacity ?? .45, side: THREE.DoubleSide, depthWrite: false, specularIntensity: .8, envMapIntensity: .55 }); MATS.set(key, m); return m; }
+  const kind = o.kind || 'cloth', mo = { ...(o.mo || {}) }; if (o.opacity != null) mo.opacity = o.opacity, mo.side = THREE.DoubleSide;
   if (!o.pat) return M(H.K, kind, c, mo);
   const key = 'pat' + o.pat + c + (o.pat2 || ''); if (MATS.has(key)) return MATS.get(key);
   const m = H.K.mat(kind, '#ffffff'); m.map = patTex(H.K, o.pat, c, o.pat2); if ('sheenColor' in m) { m.sheen = .35; m.sheenColor = new THREE.Color(c).lerp(new THREE.Color('#fff'), .25); m.sheenRoughness = .7; } MATS.set(key, m); return m; }
@@ -420,7 +424,7 @@ GARMENT.top = (H, L) => {
       addMesh(H, 'shoulder' + k, new THREE.SphereGeometry(.053 + d, 14, 10), mat, [(k === 'L' ? -1 : 1) * .006, -.045, 0], null, [1, 1.1, 1]);
     } else addMesh(H, 'shoulder' + k, new THREE.SphereGeometry(.045 + d * .5, 12, 8), mat, [0, -.02, 0], null, [1, .7, 1]);
   }
-  for (const sx of [1, -1]) addMesh(H, 'chest', new THREE.SphereGeometry(.06 + d, 14, 8), mat, [sx * .085, .19, -.01], [0, 0, sx * -.32], [1.3, .34, .95]);
+  for (const sx of [1, -1]) addMesh(H, 'chest', new THREE.SphereGeometry(.054 + d * .6, 16, 10), mat, [sx * .085, .185, -.01], [0, 0, sx * -.36], [1.22, .5 - H.P.female * .06, .92]);
   collar(H, L.collar, L.collarC ? clothMat(H, L.collarC) : mat, d);
   if (L.buttons) buttons(H, L.buttons, d);
   if (L.pocket) for (const sx of [1, -1]) addMesh(H, 'chest', new THREE.BoxGeometry(.05, .055, .004), M(H.K, 'cloth', L.pocket), [sx * .075, .06, .13 + d]);
@@ -483,7 +487,7 @@ GARMENT.coat = (H, L) => {
   if (L.belt) belt(H, { c: L.belt, kind: 'cloth', buckle: '#6d624f' }, d, .07, .04);
   if (L.buttons !== false) buttons(H, { n: L.btnN || (L.double ? 3 : 4), double: L.double, c: L.btnC || '#1a1714', metal: L.btnMetal, top: (L.collar ?? 'lapel') === 'lapel' ? -.02 : .12, gap: .08 }, d);
   if (L.fur) { const fm = M(H.K, 'hair', L.fur); addMesh(H, 'neck', new THREE.TorusGeometry(.092, .036, 8, 22), fm, [0, -.015, -.012], [Math.PI / 2 + .25, 0, 0]); for (let i = 0; i < 16; i++) { const a = -2.6 + i * .35; addMesh(H, 'neck', new THREE.SphereGeometry(.017 + (i % 3) * .003, 6, 4), fm, [Math.sin(a) * .104, -.012 + (i % 2) * .012, Math.cos(a) * .1 - .014]); } }
-  if (L.hood) addMesh(H, 'chest', new THREE.SphereGeometry(.12, 16, 10, 0, TAU, 0, Math.PI * .6), mat, [0, .2, -.11], [-1.9, 0, 0], [1.1, 1, .85]);
+  if (L.hood) { addMesh(H, 'chest', new THREE.SphereGeometry(.1, 16, 10), mat, [0, .17, -.125], [.25, 0, 0], [1.05, .78, .5]); addMesh(H, 'chest', new THREE.TorusGeometry(.095, .026, 8, 20, Math.PI * 1.15), mat, [0, .225, -.03], [Math.PI / 2 + .3, 0, Math.PI * 1.425]); }
 };
 // áo gilet / ghi lê (không tay)
 GARMENT.vest = (H, L) => { GARMENT.top(H, { ...L, d: L.d ?? .013, sleeves: 'none', len: 'waist', collar: 'none', buttons: L.buttons ?? { n: 5, top: .1, gap: .045, c: L.btnC || '#2a2520' } }); };
@@ -577,8 +581,8 @@ export function hat(H, type, c, L = {}) {
       add(new THREE.CylinderGeometry(1, 1, .006, 28), [0, -.002, -.003], [.145, 1, .16]); add(tube([{ y: .005, rx: .087, rz: .103 }, { y: .03, rx: .086, rz: .102 }], 20), null, null, null, band()); break;
     case 'flatcap': add(new THREE.SphereGeometry(1, 22, 10, 0, TAU, 0, Math.PI / 2), [0, -.01, .01], [.096, .05, .12], [.12, 0, 0]); add(new THREE.CylinderGeometry(.08, .085, .012, 20, 1, false, -1.2, 2.4), [0, -.012, .1], [1, 1, .6], [.2, 0, 0]); break;
     case 'cap': add(new THREE.SphereGeometry(1, 22, 10, 0, TAU, 0, Math.PI / 2), [0, -.02, 0], [.092, .088, .109]); add(new THREE.CylinderGeometry(1, 1, .01, 24, 1, false, -1.25, 2.5), [0, -.022, .02], [.095, 1, .175], [.16, 0, 0]); add(new THREE.SphereGeometry(.012, 8, 6), [0, .066, 0]); break;
-    case 'beanie': add(new THREE.SphereGeometry(1, 22, 12, 0, TAU, 0, Math.PI * .55), [0, -.04, -.005], [.09, .12, .108]); add(tube([{ y: -.06, rx: .093, rz: .111 }, { y: -.025, rx: .093, rz: .111 }], 20), [0, .0, -.005]);
-      if (L.pom) add(new THREE.SphereGeometry(.025, 10, 8), [0, .085, -.01]); break;
+    case 'beanie': add(new THREE.SphereGeometry(1, 22, 12, 0, TAU, 0, Math.PI * .55), [0, -.012, -.008], [.09, .112, .106]); add(tube([{ y: -.032, rx: .092, rz: .108 }, { y: .0, rx: .092, rz: .108 }], 20), [0, .0, -.008]);
+      if (L.pom) add(new THREE.SphereGeometry(.025, 10, 8), [0, .102, -.012]); break;
     case 'ushanka': { const fur = M(K, 'hair', L.fur || '#5a4636'); add(new THREE.SphereGeometry(1, 22, 12, 0, TAU, 0, Math.PI / 2), [0, -.01, -.005], [.093, .1, .11]);
       add(tube([{ y: -.04, rx: .1, rz: .118 }, { y: .015, rx: .1, rz: .118 }], 22), [0, 0, -.005], null, null, fur);
       for (const sx of [1, -1]) add(new THREE.BoxGeometry(.03, .11, .085), [sx * .09, -.08, -.01], null, [0, 0, sx * .08], fur); add(new THREE.BoxGeometry(.15, .045, .03), [0, -.01, .105], null, [-.3, 0, 0], fur); break; }

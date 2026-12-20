@@ -1,7 +1,7 @@
 {
  "id": "BC034",
  "name": "Tường gạch phố cổ ẩm ướt",
- "buildMs": 82,
+ "buildMs": 78,
  "tris": 1688,
  "meshes": 40,
  "size": [
@@ -14,6 +14,6 @@
   1.1
  ],
  "ok": true,
- "renderMs": 1829,
+ "renderMs": 1845,
  "errors": []
 }

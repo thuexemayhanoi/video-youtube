@@ -1,18 +1,18 @@
 {
  "id": "DC024",
  "name": "Hộ chiếu không ảnh & tóc giả",
- "buildMs": 215,
- "tris": 15780,
- "meshes": 198,
+ "buildMs": 210,
+ "tris": 6092,
+ "meshes": 30,
  "size": [
-  15.76,
-  8.39,
-  10
+  22.53,
+  11.79,
+  13.33
  ],
  "times": [
   0
  ],
  "ok": true,
- "renderMs": 2075,
+ "renderMs": 1934,
  "errors": []
 }

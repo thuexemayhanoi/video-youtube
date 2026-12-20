@@ -1,8 +1,8 @@
 {
  "id": "TP026",
  "name": "Đồng phục bobby London 1888",
- "buildMs": 115,
- "tris": 16038,
+ "buildMs": 81,
+ "tris": 16406,
  "meshes": 105,
  "size": [
   16,
@@ -14,6 +14,6 @@
   1
  ],
  "ok": true,
- "renderMs": 1818,
+ "renderMs": 1588,
  "errors": []
 }

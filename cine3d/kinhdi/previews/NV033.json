@@ -1,9 +1,9 @@
 {
  "id": "NV033",
  "name": "Cư dân thị trấn Mỹ 1880s–1910s",
- "buildMs": 93,
- "tris": 28242,
- "meshes": 171,
+ "buildMs": 92,
+ "tris": 29138,
+ "meshes": 175,
  "size": [
   16,
   6.01,
@@ -14,6 +14,6 @@
   1
  ],
  "ok": true,
- "renderMs": 1936,
+ "renderMs": 1909,
  "errors": []
 }

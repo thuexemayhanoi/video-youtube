@@ -5047,30 +5047,30 @@
   "score": 5.6,
   "band": "PASS BASIC",
   "issues": [
-   "Ủng trông như ống cống/ống nhựa trơn, thiếu kết cấu nỉ dạ và độ dày mềm của valenki",
-   "Đôi ủng quá cao và cứng, mũi ủng phẳng, thiếu đường cong tự nhiên",
-   "Tất len quá phẳng như tấm vải, không có độ phồng hay họa tiết đan len rõ",
-   "Các mảng đỏ nhỏ trên tất trông như vết máu, dễ gây hiểu nhầm",
-   "Không thấy rõ bối cảnh lều, nền sau là tấm bìa phẳng",
-   "Nhiễu hạt nhiều, chi tiết bề mặt thấp"
+   "Ủng đứng thẳng như có chân vô hình, đặt trên hai tấm đế phẳng trông giả, không giống ủng valenki bị bỏ lại",
+   "Tất len trắng quá sạch, hoa văn sọc đơn điệu, lệch tông so với ủng và nằm lơ lửng gần đế",
+   "Có vật tối nhỏ giữa hai đôi tất, không rõ là gì, có dấu hiệu xuyên mesh",
+   "Ủng thiếu kết cấu nỉ, mềm và nhẵn như nhựa, đế không giống đế valenki",
+   "Không có yếu tố lều (vải, tuyết, đồ dùng) nên thiếu bối cảnh, nền giống đá hơn là sàn lều",
+   "Ánh sáng phẳng, độ tương phản thấp, chưa tạo được không khí bí ẩn"
   ],
   "evidence": {
    "checked_by": "planning/kenh-kinh-di/asset-bible-320/tools/qa_score.py",
    "method": "render preview + kiểm tra tự động + Claude vision",
    "preview": "cine3d/kinhdi/previews/DC017.jpg",
-   "sha1": "f2594d0066f3ef26",
+   "sha1": "86f8aacbd56f35ba",
    "image": {
     "w": 960,
     "h": 540,
-    "mean": 0.337,
-    "std": 0.077,
-    "p95": 0.463
+    "mean": 0.335,
+    "std": 0.143,
+    "p95": 0.529
    },
    "render_meta": {
-    "tris": 15184,
-    "meshes": 28,
-    "buildMs": 109,
-    "renderMs": 1858
+    "tris": 17432,
+    "meshes": 29,
+    "buildMs": 128,
+    "renderMs": 1944
    },
    "vision": {
     "model": "claude-sonnet-5-5",
@@ -5080,18 +5080,18 @@
     "safety_ok": true,
     "period_ok": true,
     "issues": [
-     "Ủng trông như ống cống/ống nhựa trơn, thiếu kết cấu nỉ dạ và độ dày mềm của valenki",
-     "Đôi ủng quá cao và cứng, mũi ủng phẳng, thiếu đường cong tự nhiên",
-     "Tất len quá phẳng như tấm vải, không có độ phồng hay họa tiết đan len rõ",
-     "Các mảng đỏ nhỏ trên tất trông như vết máu, dễ gây hiểu nhầm",
-     "Không thấy rõ bối cảnh lều, nền sau là tấm bìa phẳng",
-     "Nhiễu hạt nhiều, chi tiết bề mặt thấp"
+     "Ủng đứng thẳng như có chân vô hình, đặt trên hai tấm đế phẳng trông giả, không giống ủng valenki bị bỏ lại",
+     "Tất len trắng quá sạch, hoa văn sọc đơn điệu, lệch tông so với ủng và nằm lơ lửng gần đế",
+     "Có vật tối nhỏ giữa hai đôi tất, không rõ là gì, có dấu hiệu xuyên mesh",
+     "Ủng thiếu kết cấu nỉ, mềm và nhẵn như nhựa, đế không giống đế valenki",
+     "Không có yếu tố lều (vải, tuyết, đồ dùng) nên thiếu bối cảnh, nền giống đá hơn là sàn lều",
+     "Ánh sáng phẳng, độ tương phản thấp, chưa tạo được không khí bí ẩn"
     ],
     "strengths": [
-     "Nhận ra được cặp ủng xám và đôi tất bên cạnh",
-     "Bố cục đơn giản, khung hình điện ảnh có letterbox",
-     "Ánh sáng tối, đổ bóng lên nền tạo không khí bí ẩn",
-     "Màu sắc trầm hợp với phong cách tài liệu"
+     "Nhận ra được hai chiếc ủng nỉ xám cao cổ và đôi tất len",
+     "Tông màu xám ấm hợp phong cách tối",
+     "Viền miệng ủng và nếp gấp ở cổ chân có chi tiết",
+     "Bố cục ở giữa, rõ ràng, không có nội dung vi phạm an toàn"
     ]
    }
   }
@@ -5368,110 +5368,104 @@
   }
  },
  "DC023": {
-  "score": 5.6,
-  "band": "PASS BASIC",
+  "score": 6.0,
+  "band": "PASS STANDARD",
   "issues": [
-   "Kéo không rõ hình dạng: chỉ thấy hai vòng tròn đen và vài thanh trắng, lưỡi kéo không đọc được",
-   "Nhãn cổ áo vẫn còn dạng thẻ kim loại sáng, không thể hiện rõ đường cắt mất nhãn",
-   "Áo gấp quá phẳng như tấm ván, thiếu nếp vải và độ dày tự nhiên",
-   "Hai tay áo tách rời thân áo, trông như khối chữ nhật rời",
-   "Kéo quá nhỏ và nằm lệch ở rìa khung, thiếu điểm nhấn",
-   "Ánh sáng khá phẳng, chưa tạo được không khí bí ẩn điện ảnh",
-   "Chất vải thiếu chi tiết, chỉ có noise nhẹ"
+   "Vị trí cổ áo cắt nhãn không rõ ràng, chỉ có mảnh nhãn nhỏ trắng nhìn như đồ vật lạ",
+   "Kéo trông mảnh như nhíp, lưỡi quá dài và mỏng, tỷ lệ chưa giống kéo thật",
+   "Áo gấp quá phẳng như một khối hộp, thiếu nếp vải và đường may",
+   "Vài mảnh vụn trắng nhỏ trên bàn khó hiểu, thiếu chi tiết sợi chỉ bị cắt",
+   "Ánh sáng khá phẳng, chưa tạo không khí bí ẩn mạnh, vùng cổ áo thiếu nổi bật"
   ],
   "evidence": {
    "checked_by": "planning/kenh-kinh-di/asset-bible-320/tools/qa_score.py",
    "method": "render preview + kiểm tra tự động + Claude vision",
    "preview": "cine3d/kinhdi/previews/DC023.jpg",
-   "sha1": "47836feb72eeb341",
+   "sha1": "606eecb7a2363ee4",
    "image": {
     "w": 960,
     "h": 540,
-    "mean": 0.33,
-    "std": 0.066,
-    "p95": 0.424
+    "mean": 0.328,
+    "std": 0.089,
+    "p95": 0.514
    },
    "render_meta": {
-    "tris": 4426,
-    "meshes": 34,
-    "buildMs": 192,
-    "renderMs": 2079
+    "tris": 4714,
+    "meshes": 42,
+    "buildMs": 185,
+    "renderMs": 2262
    },
    "vision": {
     "model": "claude-sonnet-5-5",
     "rubric": "v1",
-    "score": 5.6,
+    "score": 6.0,
     "recognizable": true,
     "safety_ok": true,
     "period_ok": true,
     "issues": [
-     "Kéo không rõ hình dạng: chỉ thấy hai vòng tròn đen và vài thanh trắng, lưỡi kéo không đọc được",
-     "Nhãn cổ áo vẫn còn dạng thẻ kim loại sáng, không thể hiện rõ đường cắt mất nhãn",
-     "Áo gấp quá phẳng như tấm ván, thiếu nếp vải và độ dày tự nhiên",
-     "Hai tay áo tách rời thân áo, trông như khối chữ nhật rời",
-     "Kéo quá nhỏ và nằm lệch ở rìa khung, thiếu điểm nhấn",
-     "Ánh sáng khá phẳng, chưa tạo được không khí bí ẩn điện ảnh",
-     "Chất vải thiếu chi tiết, chỉ có noise nhẹ"
+     "Vị trí cổ áo cắt nhãn không rõ ràng, chỉ có mảnh nhãn nhỏ trắng nhìn như đồ vật lạ",
+     "Kéo trông mảnh như nhíp, lưỡi quá dài và mỏng, tỷ lệ chưa giống kéo thật",
+     "Áo gấp quá phẳng như một khối hộp, thiếu nếp vải và đường may",
+     "Vài mảnh vụn trắng nhỏ trên bàn khó hiểu, thiếu chi tiết sợi chỉ bị cắt",
+     "Ánh sáng khá phẳng, chưa tạo không khí bí ẩn mạnh, vùng cổ áo thiếu nổi bật"
     ],
     "strengths": [
-     "Nhận ra áo sơ mi gấp có cổ và hàng cúc trắng",
-     "Mặt bàn gỗ có vân đẹp, tông ấm tương phản với áo xanh xám",
-     "Bố cục góc nhìn nghiêng ổn, không có lỗi xuyên mesh nặng",
-     "Nội dung an toàn, không có máu hay vũ khí tấn công"
+     "Nhận ra áo sơ mi gấp có túi ngực và hàng nút",
+     "Bố cục rõ ràng với kéo đặt cạnh áo",
+     "Mặt bàn gỗ có vân đẹp, tông màu ấm tương phản với áo xanh xám",
+     "Chất liệu vải có độ nhám nhẹ, nút áo có chi tiết",
+     "Không có yếu tố vi phạm an toàn"
     ]
    }
   }
  },
  "DC024": {
-  "score": 5.6,
-  "band": "PASS BASIC",
+  "score": 6.3,
+  "band": "PASS STANDARD",
   "issues": [
-   "Bộ tóc giả trông như một khối nấm/vỏ sò có sợi dựng đứng, không giống tóc giả tự nhiên",
-   "Tóc giả nhìn như đang chìm vào mặt bàn, có thể bị xuyên mesh",
-   "Ba cuốn hộ chiếu nhỏ, xếp chồng lộn xộn, chữ khó đọc, góc nhìn xa nên thiếu chi tiết",
-   "Tờ giấy trắng lấn át khung hình và có chữ mờ, độ sáng chưa đủ điện ảnh",
-   "Màu tóc quá hòa với mặt bàn gỗ, thiếu độ tương phản",
-   "Hộ chiếu có biểu tượng sao chung chung và chữ KINGDOM/FEDERAL/REPUBLIC, chưa rõ phong cách châu Âu 1970"
+   "Tóc giả trông giống mũ chuông/khăn trùm, ít chi tiết sợi tóc, không rõ là tóc giả",
+   "Một tấm thẻ/giấy trắng thừa trong khung, chữ nhỏ khó đọc",
+   "Hộ chiếu nhỏ trong khung, chi tiết bìa mờ, trang trong không thấy rõ là không có ảnh",
+   "Bố cục lệch, hai nhóm đạo cụ tách rời, nền gỗ chiếm nhiều diện tích",
+   "Ánh sáng khá phẳng, chưa đủ bí ẩn điện ảnh"
   ],
   "evidence": {
    "checked_by": "planning/kenh-kinh-di/asset-bible-320/tools/qa_score.py",
    "method": "render preview + kiểm tra tự động + Claude vision",
    "preview": "cine3d/kinhdi/previews/DC024.jpg",
-   "sha1": "10da321dee021ca6",
+   "sha1": "59a48c026aae521a",
    "image": {
     "w": 960,
     "h": 540,
     "mean": 0.333,
-    "std": 0.111,
-    "p95": 0.447
+    "std": 0.105,
+    "p95": 0.443
    },
    "render_meta": {
-    "tris": 15780,
-    "meshes": 198,
-    "buildMs": 215,
-    "renderMs": 2075
+    "tris": 6092,
+    "meshes": 30,
+    "buildMs": 210,
+    "renderMs": 1934
    },
    "vision": {
     "model": "claude-sonnet-5-5",
     "rubric": "v1",
-    "score": 5.6,
+    "score": 6.3,
     "recognizable": true,
     "safety_ok": true,
     "period_ok": true,
     "issues": [
-     "Bộ tóc giả trông như một khối nấm/vỏ sò có sợi dựng đứng, không giống tóc giả tự nhiên",
-     "Tóc giả nhìn như đang chìm vào mặt bàn, có thể bị xuyên mesh",
-     "Ba cuốn hộ chiếu nhỏ, xếp chồng lộn xộn, chữ khó đọc, góc nhìn xa nên thiếu chi tiết",
-     "Tờ giấy trắng lấn át khung hình và có chữ mờ, độ sáng chưa đủ điện ảnh",
-     "Màu tóc quá hòa với mặt bàn gỗ, thiếu độ tương phản",
-     "Hộ chiếu có biểu tượng sao chung chung và chữ KINGDOM/FEDERAL/REPUBLIC, chưa rõ phong cách châu Âu 1970"
+     "Tóc giả trông giống mũ chuông/khăn trùm, ít chi tiết sợi tóc, không rõ là tóc giả",
+     "Một tấm thẻ/giấy trắng thừa trong khung, chữ nhỏ khó đọc",
+     "Hộ chiếu nhỏ trong khung, chi tiết bìa mờ, trang trong không thấy rõ là không có ảnh",
+     "Bố cục lệch, hai nhóm đạo cụ tách rời, nền gỗ chiếm nhiều diện tích",
+     "Ánh sáng khá phẳng, chưa đủ bí ẩn điện ảnh"
     ],
     "strengths": [
-     "Ba cuốn hộ chiếu khác màu (xanh lá, xanh dương, đỏ) dễ nhận ra",
-     "Không có ảnh trên hộ chiếu, đúng yêu cầu",
-     "Dùng quốc gia hư cấu nên an toàn, không có logo thật",
-     "Mặt bàn gỗ ấm cùng ánh sáng tối tạo không khí bí ẩn",
-     "Bố cục đạo cụ trên bàn dễ đọc"
+     "Ba hộ chiếu ba màu khác nhau (đỏ rượu, xanh navy, xanh lá) với huy hiệu và chữ Pháp, đúng phong cách châu Âu",
+     "Tóc giả màu nâu đỏ đặt trên giá đỡ, có hình khối rõ",
+     "Vân gỗ bàn đẹp, tông màu ấm tối hợp phong cách",
+     "Không có yếu tố vi phạm an toàn"
     ]
    }
   }
@@ -5583,51 +5577,54 @@
   }
  },
  "DC027": {
-  "score": 5.6,
+  "score": 5.8,
   "band": "PASS BASIC",
   "issues": [
-   "Cửa sập nhỏ, mờ, không thấy rõ then sắt như mô tả",
-   "Cửa mở ngược xuống và đè lên thang, hình khối khó đọc",
-   "Thang gỗ quá mảnh, thanh bậc mỏng, không rõ chạm vào cửa hay trần",
-   "Tường phẳng, thiếu chi tiết, nhiễu hạt nhiều",
-   "Ván gỗ trần lặp họa tiết, ánh sáng tối làm mất chi tiết chất liệu"
+   "Cửa sập nhìn từ dưới lên khá nhỏ và mờ, không rõ ván gỗ và then sắt",
+   "Then sắt gần như không thấy, thiếu chi tiết kim loại đặc trưng",
+   "Thang gỗ có màu nhạt, phẳng, thiếu vân gỗ và độ cũ, nổi bật quá mức so với bối cảnh",
+   "Cánh cửa mở trông như tấm phẳng sáng màu, kết cấu ván không thuyết phục",
+   "Tường phải và trái tối, nhiều nhiễu hạt, ít chi tiết",
+   "Thang có vẻ không chạm sàn rõ ràng và khung hình cắt ở đáy"
   ],
   "evidence": {
    "checked_by": "planning/kenh-kinh-di/asset-bible-320/tools/qa_score.py",
    "method": "render preview + kiểm tra tự động + Claude vision",
    "preview": "cine3d/kinhdi/previews/DC027.jpg",
-   "sha1": "906b2b38bd9c2c29",
+   "sha1": "b3d163b857c3a487",
    "image": {
     "w": 960,
     "h": 540,
-    "mean": 0.106,
-    "std": 0.067,
-    "p95": 0.22
+    "mean": 0.147,
+    "std": 0.103,
+    "p95": 0.361
    },
    "render_meta": {
-    "tris": 1848,
-    "meshes": 49,
-    "buildMs": 316,
-    "renderMs": 1778
+    "tris": 1780,
+    "meshes": 54,
+    "buildMs": 364,
+    "renderMs": 2069
    },
    "vision": {
     "model": "claude-sonnet-5-5",
     "rubric": "v1",
-    "score": 5.6,
+    "score": 5.8,
     "recognizable": true,
     "safety_ok": true,
     "period_ok": true,
     "issues": [
-     "Cửa sập nhỏ, mờ, không thấy rõ then sắt như mô tả",
-     "Cửa mở ngược xuống và đè lên thang, hình khối khó đọc",
-     "Thang gỗ quá mảnh, thanh bậc mỏng, không rõ chạm vào cửa hay trần",
-     "Tường phẳng, thiếu chi tiết, nhiễu hạt nhiều",
-     "Ván gỗ trần lặp họa tiết, ánh sáng tối làm mất chi tiết chất liệu"
+     "Cửa sập nhìn từ dưới lên khá nhỏ và mờ, không rõ ván gỗ và then sắt",
+     "Then sắt gần như không thấy, thiếu chi tiết kim loại đặc trưng",
+     "Thang gỗ có màu nhạt, phẳng, thiếu vân gỗ và độ cũ, nổi bật quá mức so với bối cảnh",
+     "Cánh cửa mở trông như tấm phẳng sáng màu, kết cấu ván không thuyết phục",
+     "Tường phải và trái tối, nhiều nhiễu hạt, ít chi tiết",
+     "Thang có vẻ không chạm sàn rõ ràng và khung hình cắt ở đáy"
     ],
     "strengths": [
-     "Bố cục góc thấp nhìn lên tạo cảm giác bí ẩn",
-     "Ánh sáng ấm từ bóng đèn nhỏ tạo không khí điện ảnh",
-     "Thang và lỗ cửa sập nhận ra được",
+     "Nhận ra rõ cửa sập gác mái với thang dựng bên dưới",
+     "Ánh sáng bóng đèn trần ấm áp tạo không khí bí ẩn, điện ảnh",
+     "Bố cục góc thấp nhìn lên tạo cảm giác hồi hộp",
+     "Trần gỗ có màu ấm và vân gỗ ổn",
      "Không có yếu tố vi phạm an toàn"
     ]
    }
@@ -5690,55 +5687,55 @@
   }
  },
  "DC029": {
-  "score": 5.6,
-  "band": "PASS BASIC",
+  "score": 6.4,
+  "band": "PASS STANDARD",
   "issues": [
-   "Không có giá đỡ như mô tả: hai nhạc cụ trông như trôi nổi trên nền",
-   "Trumpet có thân quá mỏng, ba piston nhỏ và đặt lệch, ống không liền mạch, chỗ nối thiếu tin cậy",
-   "Đồng bóng sáng chứ chưa xỉn như yêu cầu, thiếu vết oxy hóa và trầy xước",
-   "Clarinet quá dài, mảnh như que, thiếu phím kim loại, khóa và ống ngậm/lưỡi gà rõ ràng",
-   "Chi tiết còn thô, các vòng bạc chỉ là vạch trắng đơn giản",
-   "Nền phẳng, ánh sáng chưa tạo không khí bí ẩn, vùng tối chưa có chiều sâu"
+   "Mô tả yêu cầu đặt trên giá nhưng ảnh đặt trong hộp đựng, không có giá",
+   "Clarinet nằm đè lên/xuyên sát thân trumpet, có nguy cơ xuyên mesh ở vùng van",
+   "Trumpet hơi sáng và sạch, chưa thật sự xỉn như yêu cầu",
+   "Clarinet thiếu chi tiết phím, các phím nhỏ và mỏng, miệng loa trông hơi thô",
+   "Ánh sáng khá phẳng, hộp lót đỏ chiếm nhiều khung hình, bố cục hơi xa",
+   "Nhiễu hạt khá nhiều, vân gỗ nền lặp"
   ],
   "evidence": {
    "checked_by": "planning/kenh-kinh-di/asset-bible-320/tools/qa_score.py",
    "method": "render preview + kiểm tra tự động + Claude vision",
    "preview": "cine3d/kinhdi/previews/DC029.jpg",
-   "sha1": "a00829a7e0cdfabf",
+   "sha1": "31c548e792af7364",
    "image": {
     "w": 960,
     "h": 540,
-    "mean": 0.327,
-    "std": 0.073,
-    "p95": 0.4
+    "mean": 0.267,
+    "std": 0.078,
+    "p95": 0.369
    },
    "render_meta": {
-    "tris": 5460,
-    "meshes": 45,
-    "buildMs": 92,
-    "renderMs": 1785
+    "tris": 7164,
+    "meshes": 70,
+    "buildMs": 213,
+    "renderMs": 1824
    },
    "vision": {
     "model": "claude-sonnet-5-5",
     "rubric": "v1",
-    "score": 5.6,
+    "score": 6.4,
     "recognizable": true,
     "safety_ok": true,
     "period_ok": true,
     "issues": [
-     "Không có giá đỡ như mô tả: hai nhạc cụ trông như trôi nổi trên nền",
-     "Trumpet có thân quá mỏng, ba piston nhỏ và đặt lệch, ống không liền mạch, chỗ nối thiếu tin cậy",
-     "Đồng bóng sáng chứ chưa xỉn như yêu cầu, thiếu vết oxy hóa và trầy xước",
-     "Clarinet quá dài, mảnh như que, thiếu phím kim loại, khóa và ống ngậm/lưỡi gà rõ ràng",
-     "Chi tiết còn thô, các vòng bạc chỉ là vạch trắng đơn giản",
-     "Nền phẳng, ánh sáng chưa tạo không khí bí ẩn, vùng tối chưa có chiều sâu"
+     "Mô tả yêu cầu đặt trên giá nhưng ảnh đặt trong hộp đựng, không có giá",
+     "Clarinet nằm đè lên/xuyên sát thân trumpet, có nguy cơ xuyên mesh ở vùng van",
+     "Trumpet hơi sáng và sạch, chưa thật sự xỉn như yêu cầu",
+     "Clarinet thiếu chi tiết phím, các phím nhỏ và mỏng, miệng loa trông hơi thô",
+     "Ánh sáng khá phẳng, hộp lót đỏ chiếm nhiều khung hình, bố cục hơi xa",
+     "Nhiễu hạt khá nhiều, vân gỗ nền lặp"
     ],
     "strengths": [
-     "Nhận ra ngay trumpet đồng và clarinet đen",
-     "Có loa kèn, ống ngậm và piston đặc trưng",
-     "Chất liệu đồng và gỗ đen khác biệt, có phản chiếu",
-     "Bố cục rõ ràng, bóng đổ giúp tạo khối",
-     "Tông màu nâu tối phù hợp phong cách điện ảnh"
+     "Nhận ra rõ cả trumpet và clarinet",
+     "Màu đồng và gỗ đen đối lập tốt",
+     "Ba van piston với nút trắng và ống cong khá chính xác",
+     "Hộp nhung đỏ sẫm và nền gỗ tạo không khí cổ điển, bí ẩn",
+     "Không có vấn đề an toàn hay sai thời kỳ"
     ]
    }
   }
@@ -5799,30 +5796,30 @@
   "score": 5.8,
   "band": "PASS BASIC",
   "issues": [
-   "Mặt nạ trông như tấm kim loại phẳng xám nhạt, chưa thấy rõ độ dày và độ nặng của chì",
-   "Dây buộc là hai que mảnh màu be cứng, không giống dây mềm buộc quanh đầu",
-   "Mép uốn thủ công chưa rõ, chỉ hơi nhăn",
-   "Có thêm mảnh kim loại thứ hai ở góc phải, hơi rối bố cục và hơi giống vật trôi nổi",
-   "Ánh sáng phẳng, thiếu tương phản điện ảnh và ánh kim loại mờ của chì",
-   "Bảng nền xanh xám và đế gỗ trông giống tranh trưng bày hơn là đạo cụ bí ẩn"
+   "Không thấy dây buộc gắn vào mặt nạ; chỉ có hai sợi dây rời nằm trên tờ giấy",
+   "Bề mặt chì còn mịn và quá tối, thiếu độ thô, nếp gấp và vết oxy hóa đặc trưng của chì",
+   "Mép uốn thủ công chưa rõ; hình dáng còn phẳng, gần như một tấm uốn nhẹ",
+   "Mặt nạ tựa vào một khối trụ lạ nên bố cục kém tự nhiên",
+   "Các lỗ mắt hình chữ nhật không cân xứng, khá thô",
+   "Ánh sáng phẳng, thiếu điểm nhấn điện ảnh; nền trên bị đen kịt"
   ],
   "evidence": {
    "checked_by": "planning/kenh-kinh-di/asset-bible-320/tools/qa_score.py",
    "method": "render preview + kiểm tra tự động + Claude vision",
    "preview": "cine3d/kinhdi/previews/DC031.jpg",
-   "sha1": "9c1b52193433b995",
+   "sha1": "71d64e9fa8b4b3f9",
    "image": {
     "w": 960,
     "h": 540,
-    "mean": 0.331,
-    "std": 0.075,
-    "p95": 0.455
+    "mean": 0.335,
+    "std": 0.135,
+    "p95": 0.482
    },
    "render_meta": {
-    "tris": 5980,
+    "tris": 7712,
     "meshes": 22,
-    "buildMs": 216,
-    "renderMs": 1691
+    "buildMs": 217,
+    "renderMs": 2074
    },
    "vision": {
     "model": "claude-sonnet-5-5",
@@ -5832,18 +5829,18 @@
     "safety_ok": true,
     "period_ok": true,
     "issues": [
-     "Mặt nạ trông như tấm kim loại phẳng xám nhạt, chưa thấy rõ độ dày và độ nặng của chì",
-     "Dây buộc là hai que mảnh màu be cứng, không giống dây mềm buộc quanh đầu",
-     "Mép uốn thủ công chưa rõ, chỉ hơi nhăn",
-     "Có thêm mảnh kim loại thứ hai ở góc phải, hơi rối bố cục và hơi giống vật trôi nổi",
-     "Ánh sáng phẳng, thiếu tương phản điện ảnh và ánh kim loại mờ của chì",
-     "Bảng nền xanh xám và đế gỗ trông giống tranh trưng bày hơn là đạo cụ bí ẩn"
+     "Không thấy dây buộc gắn vào mặt nạ; chỉ có hai sợi dây rời nằm trên tờ giấy",
+     "Bề mặt chì còn mịn và quá tối, thiếu độ thô, nếp gấp và vết oxy hóa đặc trưng của chì",
+     "Mép uốn thủ công chưa rõ; hình dáng còn phẳng, gần như một tấm uốn nhẹ",
+     "Mặt nạ tựa vào một khối trụ lạ nên bố cục kém tự nhiên",
+     "Các lỗ mắt hình chữ nhật không cân xứng, khá thô",
+     "Ánh sáng phẳng, thiếu điểm nhấn điện ảnh; nền trên bị đen kịt"
     ],
     "strengths": [
-     "Nhận ra được mặt nạ có hai khe mắt và phần mũi cắt",
-     "Tông màu tối ấm hợp phong cách bí ẩn",
-     "Vân gỗ mặt bàn đẹp, có chiều sâu trường ảnh",
-     "Bố cục rõ, vật thể ở trung tâm"
+     "Nhận ra được mặt nạ kim loại xám có hai lỗ mắt và phần sống mũi cắt khuyết",
+     "Màu xám kim loại và vân sáng tối trên tấm chì khá hợp",
+     "Mặt bàn gỗ và tờ giấy tạo bối cảnh tối, bí ẩn phù hợp",
+     "Không có yếu tố vi phạm an toàn và phù hợp thời kỳ"
     ]
    }
   }
@@ -5903,54 +5900,55 @@
   }
  },
  "DC033": {
-  "score": 5.8,
-  "band": "PASS BASIC",
+  "score": 6.3,
+  "band": "PASS STANDARD",
   "issues": [
-   "Khăn tay trông như một chồng giấy hoặc gạch phẳng, thiếu nếp gấp và độ mềm của vải",
-   "Chai thủy tinh xanh khá đục, thiếu độ trong suốt và phản chiếu, nhìn giống nhựa",
-   "Cổ chai và miệng chai thiếu chi tiết (không có viền miệng rõ), đáy chai không rõ",
-   "Mặt nền có họa tiết nhiễu lặp lại, hơi gây rối và thiếu độ sâu",
-   "Ánh sáng phẳng, thiếu điểm nhấn điện ảnh và bóng đổ dưới đồ vật",
-   "Bố cục hơi xa, vật thể nhỏ trong khung hình"
+   "Khăn tay có vẻ phẳng, nhăn bất thường ở giữa, không giống khăn gấp gọn",
+   "Chữ M trên khăn là chi tiết thêm, hơi lớn và không bắt buộc",
+   "Chai thủy tinh khá đục, độ trong suốt và phản xạ chưa thuyết phục",
+   "Chai và khăn tiếp xúc/chồng nhẹ, bóng đổ chưa rõ",
+   "Ánh sáng còn phẳng, chưa tạo không khí bí ẩn tối rõ rệt",
+   "Nhiễu hạt khá nhiều ở nền gỗ"
   ],
   "evidence": {
    "checked_by": "planning/kenh-kinh-di/asset-bible-320/tools/qa_score.py",
    "method": "render preview + kiểm tra tự động + Claude vision",
    "preview": "cine3d/kinhdi/previews/DC033.jpg",
-   "sha1": "99d07f5524c6ca60",
+   "sha1": "1a1704a7add82278",
    "image": {
     "w": 960,
     "h": 540,
-    "mean": 0.316,
-    "std": 0.097,
-    "p95": 0.459
+    "mean": 0.343,
+    "std": 0.102,
+    "p95": 0.455
    },
    "render_meta": {
-    "tris": 7440,
-    "meshes": 20,
-    "buildMs": 98,
-    "renderMs": 1904
+    "tris": 3932,
+    "meshes": 18,
+    "buildMs": 217,
+    "renderMs": 2126
    },
    "vision": {
     "model": "claude-sonnet-5-5",
     "rubric": "v1",
-    "score": 5.8,
+    "score": 6.3,
     "recognizable": true,
     "safety_ok": true,
     "period_ok": true,
     "issues": [
-     "Khăn tay trông như một chồng giấy hoặc gạch phẳng, thiếu nếp gấp và độ mềm của vải",
-     "Chai thủy tinh xanh khá đục, thiếu độ trong suốt và phản chiếu, nhìn giống nhựa",
-     "Cổ chai và miệng chai thiếu chi tiết (không có viền miệng rõ), đáy chai không rõ",
-     "Mặt nền có họa tiết nhiễu lặp lại, hơi gây rối và thiếu độ sâu",
-     "Ánh sáng phẳng, thiếu điểm nhấn điện ảnh và bóng đổ dưới đồ vật",
-     "Bố cục hơi xa, vật thể nhỏ trong khung hình"
+     "Khăn tay có vẻ phẳng, nhăn bất thường ở giữa, không giống khăn gấp gọn",
+     "Chữ M trên khăn là chi tiết thêm, hơi lớn và không bắt buộc",
+     "Chai thủy tinh khá đục, độ trong suốt và phản xạ chưa thuyết phục",
+     "Chai và khăn tiếp xúc/chồng nhẹ, bóng đổ chưa rõ",
+     "Ánh sáng còn phẳng, chưa tạo không khí bí ẩn tối rõ rệt",
+     "Nhiễu hạt khá nhiều ở nền gỗ"
     ],
     "strengths": [
-     "Nhận ra ngay chai thủy tinh xanh nằm ngang và khăn trắng gấp",
-     "Tông màu tối, xanh rêu tạo không khí bí ẩn",
-     "Có điểm sáng highlight trên chai tạo cảm giác thủy tinh",
-     "Tỷ lệ chai và khăn hợp lý, bố cục rõ ràng, không có nội dung nhạy cảm"
+     "Nhận ra rõ chai thủy tinh xanh rỗng nằm ngang và khăn trắng",
+     "Chất liệu mặt bàn gỗ có vân đẹp, tông màu ấm điện ảnh",
+     "Bố cục và khung hình ổn, có letterbox",
+     "Hình dáng cổ chai và thân chai có tỷ lệ hợp lý",
+     "Không vi phạm an toàn, không có thương hiệu thật"
     ]
    }
   }
@@ -6061,56 +6059,57 @@
   }
  },
  "DC036": {
-  "score": 5.6,
-  "band": "PASS BASIC",
+  "score": 6.2,
+  "band": "PASS STANDARD",
   "issues": [
-   "Bìa da dày gần như không nhìn thấy, trông giống cuốn sổ/tập giấy mỏng hơn là nhật ký bìa da",
-   "Chữ viết mực sắt chỉ là nét nguệch ngoạc lặp lại, không giống chữ viết tay thật",
-   "Trang giấy phẳng, thiếu độ cong gáy sách và nếp gấp, chất liệu giấy đơn điệu",
-   "Nội dung bảng giờ/hướng gió/cấp gió bằng tiếng Việt hiện đại, không hợp bối cảnh nhật ký hàng hải cổ",
-   "Một đường trắng mảnh lạ (có thể là bút hoặc lỗi hình) nhô ra bên phải khung hình",
-   "Ánh sáng khá phẳng, ít không khí bí ẩn, không có đạo cụ phụ trợ",
-   "Gáy giữa hai trang là một khe cứng, không tự nhiên"
+   "Bìa da dày gần như không thấy, chỉ lộ một viền nhỏ nên chưa đạt yêu cầu sổ bìa da dày",
+   "Chữ viết ít và lệch, một số dòng bị cắt ở mép phải trang",
+   "Màu mực nhạt, chưa giống mực sắt đậm hoặc nâu",
+   "Ánh sáng khá phẳng, độ tương phản và không khí bí ẩn còn yếu",
+   "Dải ruy băng đỏ mảnh và dải đỏ giữa trang trông lạ, như vết xước",
+   "Khối gáy sách có chi tiết tròn khó hiểu",
+   "Trang giấy cong thiếu tự nhiên, độ dày xếp trang chưa thuyết phục"
   ],
   "evidence": {
    "checked_by": "planning/kenh-kinh-di/asset-bible-320/tools/qa_score.py",
    "method": "render preview + kiểm tra tự động + Claude vision",
    "preview": "cine3d/kinhdi/previews/DC036.jpg",
-   "sha1": "d989114e3ba68260",
+   "sha1": "9d5e7d8bd012ac22",
    "image": {
     "w": 960,
     "h": 540,
-    "mean": 0.44,
-    "std": 0.202,
-    "p95": 0.788
+    "mean": 0.434,
+    "std": 0.186,
+    "p95": 0.757
    },
    "render_meta": {
-    "tris": 2060,
-    "meshes": 23,
-    "buildMs": 246,
-    "renderMs": 1827
+    "tris": 2276,
+    "meshes": 24,
+    "buildMs": 214,
+    "renderMs": 1641
    },
    "vision": {
     "model": "claude-sonnet-5-5",
     "rubric": "v1",
-    "score": 5.6,
+    "score": 6.2,
     "recognizable": true,
     "safety_ok": true,
     "period_ok": true,
     "issues": [
-     "Bìa da dày gần như không nhìn thấy, trông giống cuốn sổ/tập giấy mỏng hơn là nhật ký bìa da",
-     "Chữ viết mực sắt chỉ là nét nguệch ngoạc lặp lại, không giống chữ viết tay thật",
-     "Trang giấy phẳng, thiếu độ cong gáy sách và nếp gấp, chất liệu giấy đơn điệu",
-     "Nội dung bảng giờ/hướng gió/cấp gió bằng tiếng Việt hiện đại, không hợp bối cảnh nhật ký hàng hải cổ",
-     "Một đường trắng mảnh lạ (có thể là bút hoặc lỗi hình) nhô ra bên phải khung hình",
-     "Ánh sáng khá phẳng, ít không khí bí ẩn, không có đạo cụ phụ trợ",
-     "Gáy giữa hai trang là một khe cứng, không tự nhiên"
+     "Bìa da dày gần như không thấy, chỉ lộ một viền nhỏ nên chưa đạt yêu cầu sổ bìa da dày",
+     "Chữ viết ít và lệch, một số dòng bị cắt ở mép phải trang",
+     "Màu mực nhạt, chưa giống mực sắt đậm hoặc nâu",
+     "Ánh sáng khá phẳng, độ tương phản và không khí bí ẩn còn yếu",
+     "Dải ruy băng đỏ mảnh và dải đỏ giữa trang trông lạ, như vết xước",
+     "Khối gáy sách có chi tiết tròn khó hiểu",
+     "Trang giấy cong thiếu tự nhiên, độ dày xếp trang chưa thuyết phục"
     ],
     "strengths": [
-     "Nhận ra là sổ mở với các trang kẻ dòng dạng nhật ký ghi chép",
-     "Màu giấy ngả vàng và mực nâu đỏ gợi cảm giác cổ",
-     "Bố cục bảng cột giờ/hướng/cấp gió hợp với nhật ký hàng hải",
-     "Nền gỗ tối tạo độ tương phản tốt, không có lỗi an toàn"
+     "Nhận ra ngay là cuốn nhật ký hàng hải mở, có bảng ghi ngày, gió, thời tiết và ghi chú",
+     "Nội dung chữ hợp chủ đề như hướng gió, bão, đèn hải đăng",
+     "Giấy ố vàng với vết bẩn tạo cảm giác cổ",
+     "Mặt bàn gỗ có vân đẹp, bố cục và khung hình ổn",
+     "Không có lỗi an toàn và đúng thời kỳ"
     ]
    }
   }
@@ -6170,57 +6169,57 @@
   }
  },
  "DC038": {
-  "score": 5.4,
+  "score": 5.6,
   "band": "PASS BASIC",
   "issues": [
-   "Áo trông như một khối cứng, giống ống/bình, không có nếp vải hay độ rủ tự nhiên",
-   "Móc treo chỉ là một chấm nhỏ trên cổ áo, áo không thực sự treo vào móc nên trông như lơ lửng",
-   "Tay áo dính liền thân và cứng, vai có các đường cắt lạ, không có ống tay rõ ràng",
-   "Không có cổ áo, mũ trùm hay khóa cài; chỉ có 4 chấm đen thay cho cúc",
-   "Chất liệu oilskin thiếu độ bóng ướt, bề mặt phẳng và hơi giống đất sét",
-   "Đáy áo phẳng như nắp trụ, nhìn thấy mặt đáy bất tự nhiên",
-   "Hai móc trống rất nhỏ và mờ, khung cảnh quá tối và thiếu điểm nhấn ánh sáng"
+   "Áo trông như một tấm vải phẳng, hình khối thô, thiếu cổ áo, khuy, túi và nếp gấp đặc trưng của áo oilskin",
+   "Khe hở giữa hai nửa áo quá thẳng và cứng, như hai tấm ván",
+   "Hai tay áo gần như dính vào thân áo, tỷ lệ hơi lạ",
+   "Chất liệu chưa có độ bóng của vải dầu, họa tiết vết xước trông như nhiễu",
+   "Móc quá nhỏ, khó thấy hai móc trống; áo treo ở móc giữa nên hai móc trống nằm hai bên chứ không cùng một phía",
+   "Tường gỗ và nền khá phẳng, ánh sáng còn đều, chưa đủ kịch tính",
+   "Mặt trăng nhỏ phía sau chỉ là một chấm sáng, thiếu thuyết phục"
   ],
   "evidence": {
    "checked_by": "planning/kenh-kinh-di/asset-bible-320/tools/qa_score.py",
    "method": "render preview + kiểm tra tự động + Claude vision",
    "preview": "cine3d/kinhdi/previews/DC038.jpg",
-   "sha1": "041405fafddf9912",
+   "sha1": "5d28305bb3b71048",
    "image": {
     "w": 960,
     "h": 540,
-    "mean": 0.172,
-    "std": 0.093,
-    "p95": 0.376
+    "mean": 0.232,
+    "std": 0.156,
+    "p95": 0.635
    },
    "render_meta": {
-    "tris": 3500,
-    "meshes": 32,
-    "buildMs": 223,
-    "renderMs": 1871
+    "tris": 8820,
+    "meshes": 33,
+    "buildMs": 310,
+    "renderMs": 2004
    },
    "vision": {
     "model": "claude-sonnet-5-5",
     "rubric": "v1",
-    "score": 5.4,
+    "score": 5.6,
     "recognizable": true,
     "safety_ok": true,
     "period_ok": true,
     "issues": [
-     "Áo trông như một khối cứng, giống ống/bình, không có nếp vải hay độ rủ tự nhiên",
-     "Móc treo chỉ là một chấm nhỏ trên cổ áo, áo không thực sự treo vào móc nên trông như lơ lửng",
-     "Tay áo dính liền thân và cứng, vai có các đường cắt lạ, không có ống tay rõ ràng",
-     "Không có cổ áo, mũ trùm hay khóa cài; chỉ có 4 chấm đen thay cho cúc",
-     "Chất liệu oilskin thiếu độ bóng ướt, bề mặt phẳng và hơi giống đất sét",
-     "Đáy áo phẳng như nắp trụ, nhìn thấy mặt đáy bất tự nhiên",
-     "Hai móc trống rất nhỏ và mờ, khung cảnh quá tối và thiếu điểm nhấn ánh sáng"
+     "Áo trông như một tấm vải phẳng, hình khối thô, thiếu cổ áo, khuy, túi và nếp gấp đặc trưng của áo oilskin",
+     "Khe hở giữa hai nửa áo quá thẳng và cứng, như hai tấm ván",
+     "Hai tay áo gần như dính vào thân áo, tỷ lệ hơi lạ",
+     "Chất liệu chưa có độ bóng của vải dầu, họa tiết vết xước trông như nhiễu",
+     "Móc quá nhỏ, khó thấy hai móc trống; áo treo ở móc giữa nên hai móc trống nằm hai bên chứ không cùng một phía",
+     "Tường gỗ và nền khá phẳng, ánh sáng còn đều, chưa đủ kịch tính",
+     "Mặt trăng nhỏ phía sau chỉ là một chấm sáng, thiếu thuyết phục"
     ],
     "strengths": [
-     "Đúng bố cục: một áo duy nhất trên thanh móc gỗ có hai móc trống",
-     "Tông vàng oilskin nổi bật trên nền tối",
-     "Không khí tối, kín đáo và bí ẩn",
-     "Bóng đổ lên tường tạo chiều sâu",
-     "Khung hình điện ảnh với letterbox và grain"
+     "Nhận ra được áo mưa màu vàng treo trên thanh móc gỗ",
+     "Bố cục trung tâm rõ ràng, có hai móc trống đúng mô tả",
+     "Bảng màu tối, ấm tạo không khí bí ẩn",
+     "Tường gỗ có vân và bóng đổ nhẹ phía sau áo",
+     "Không có vấn đề về an toàn hay thương hiệu"
     ]
    }
   }

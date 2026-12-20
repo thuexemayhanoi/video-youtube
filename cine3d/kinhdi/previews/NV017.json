@@ -1,8 +1,8 @@
 {
  "id": "NV017",
  "name": "Thủy thủ thế kỷ 19",
- "buildMs": 81,
- "tris": 13854,
+ "buildMs": 79,
+ "tris": 14038,
  "meshes": 82,
  "size": [
   16,
@@ -14,6 +14,6 @@
   1
  ],
  "ok": true,
- "renderMs": 1853,
+ "renderMs": 1814,
  "errors": []
 }

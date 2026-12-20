@@ -1,8 +1,8 @@
 {
  "id": "HC008",
  "name": "Gõ máy đánh chữ",
- "buildMs": 99,
- "tris": 17574,
+ "buildMs": 97,
+ "tris": 17942,
  "meshes": 145,
  "size": [
   16,
@@ -16,6 +16,6 @@
   2.25
  ],
  "ok": true,
- "renderMs": 4381,
+ "renderMs": 3720,
  "errors": []
 }

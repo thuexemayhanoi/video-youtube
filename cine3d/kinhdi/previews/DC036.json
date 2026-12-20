@@ -1,18 +1,18 @@
 {
  "id": "DC036",
- "name": "Nhật ký hải đăng / hàng hải",
- "buildMs": 246,
- "tris": 2060,
- "meshes": 23,
+ "name": "Nhật ký hải đăng bìa da 1900",
+ "buildMs": 214,
+ "tris": 2276,
+ "meshes": 24,
  "size": [
-  17.98,
-  9.17,
-  9.69
+  15.06,
+  7.61,
+  8
  ],
  "times": [
   0
  ],
  "ok": true,
- "renderMs": 1827,
+ "renderMs": 1641,
  "errors": []
 }

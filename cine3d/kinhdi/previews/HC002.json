@@ -1,9 +1,9 @@
 {
  "id": "HC002",
  "name": "Ghim manh mối lên bảng",
- "buildMs": 84,
- "tris": 16616,
- "meshes": 112,
+ "buildMs": 83,
+ "tris": 17328,
+ "meshes": 116,
  "size": [
   16,
   6.49,
@@ -16,6 +16,6 @@
   4.5
  ],
  "ok": true,
- "renderMs": 2196,
+ "renderMs": 2324,
  "errors": []
 }

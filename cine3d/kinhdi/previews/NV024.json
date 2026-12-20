@@ -1,9 +1,9 @@
 {
  "id": "NV024",
  "name": "Thanh niên Mỹ 1978",
- "buildMs": 112,
- "tris": 47363,
- "meshes": 600,
+ "buildMs": 117,
+ "tris": 49118,
+ "meshes": 605,
  "size": [
   16,
   6.01,
@@ -14,6 +14,6 @@
   1
  ],
  "ok": true,
- "renderMs": 1990,
+ "renderMs": 2218,
  "errors": []
 }

@@ -1,9 +1,9 @@
 {
  "id": "HC015",
  "name": "Đưa phong bì trên máy bay",
- "buildMs": 108,
- "tris": 33300,
- "meshes": 219,
+ "buildMs": 89,
+ "tris": 34380,
+ "meshes": 223,
  "size": [
   16,
   6.01,
@@ -16,6 +16,6 @@
   3.75
  ],
  "ok": true,
- "renderMs": 2988,
+ "renderMs": 2828,
  "errors": []
 }

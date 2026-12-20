@@ -1,9 +1,9 @@
 {
  "id": "BC022",
  "name": "Boong tàu buồm giữa biển sương",
- "buildMs": 99,
- "tris": 18792,
- "meshes": 55,
+ "buildMs": 119,
+ "tris": 24722,
+ "meshes": 112,
  "size": [
   600,
   600,
@@ -14,6 +14,6 @@
   2.5
  ],
  "ok": true,
- "renderMs": 1952,
+ "renderMs": 2713,
  "errors": []
 }

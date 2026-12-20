@@ -1,6 +1,6 @@
 # QA REPORT · Asset Bible 320
 
-Cập nhật: 2026-12-20 16:30 UTC. Sinh tự động bởi `tools/build_bible.py` từ `qa_results.json` (chấm bởi `tools/qa_score.py`).
+Cập nhật: 2026-12-20 16:38 UTC. Sinh tự động bởi `tools/build_bible.py` từ `qa_results.json` (chấm bởi `tools/qa_score.py`).
 
 Thang điểm: <5 FAIL (bắt buộc sửa) · 5–5,9 PASS BASIC · 6–6,9 PASS STANDARD · 7–7,9 PASS PRODUCTION · 8–10 PASS PREMIUM.
 
@@ -13,7 +13,7 @@ Bằng chứng: tài sản hình được render preview thật (`cine3d/kinhdi/
 | NV Nhân vật 3D | 40 | 40 | 39 | 5.57 | 40 | 0 | 0 | FAIL: 1, PASS BASIC: 38, PASS STANDARD: 1 |
 | BC Bối cảnh 3D | 45 | 45 | 45 | 6.23 | 44 | 0 | 1 | PASS BASIC: 8, PASS PRODUCTION: 1, PASS STANDARD: 36 |
 | TP Trang phục | 30 | 30 | 29 | 5.51 | 30 | 0 | 0 | FAIL: 1, PASS BASIC: 28, PASS STANDARD: 1 |
-| DC Đạo cụ, đồ vật | 75 | 75 | 75 | 6.18 | 75 | 0 | 0 | PASS BASIC: 17, PASS PRODUCTION: 2, PASS STANDARD: 56 |
+| DC Đạo cụ, đồ vật | 75 | 75 | 75 | 6.23 | 75 | 0 | 0 | PASS BASIC: 12, PASS PRODUCTION: 2, PASS STANDARD: 61 |
 | PT Phương tiện | 15 | 15 | 15 | 5.92 | 15 | 0 | 0 | PASS BASIC: 7, PASS STANDARD: 8 |
 | HC Hoạt cảnh nhân vật | 30 | 0 | 0 | — | 0 | 0 | 0 | —: 30 |
 | FX Hiệu ứng hình ảnh | 25 | 25 | 25 | 6.05 | 21 | 0 | 4 | PASS BASIC: 9, PASS STANDARD: 16 |
@@ -135,15 +135,10 @@ Video có danh sách tài sản: 30/30 · ID trùng: 0 · tài sản thiếu fil
 - TP027 Váy nữ thế kỷ 19 (5.2): Bustle phía sau gần như không rõ, từ góc sau chỉ thấy váy hơi phồng, chưa có độ nhô đặc trưng; Khăn len (shawl) gần như không có, chỉ là mảng màu be ở vai/ngực, không đọc ra là khăn; Bonnet nhỏ, mờ và
 - TP028 Đồ cắm trại Phần Lan 1960 (5.8): Người mẫu rất nhỏ trong khung hình, chi tiết khó đọc; Họa tiết áo len Bắc Âu nhỏ, chỉ thấy rõ ở phần ngực; Quần dạ phẳng, thiếu kết cấu vải và nếp gấp; Ánh sáng phẳng, thiếu chiều sâu điện ảnh và ánh 
 - TP029 Áo khoác tối & mũ lưỡi trai 2009 (5.3): Mũ lưỡi trai nhỏ, trông như mũ beanie/mũ tròn, không thấy rõ phần lưỡi trai; Áo khoác đen hòa lẫn với nền tối, thiếu chi tiết như cổ áo, khóa kéo, túi nên khó nhận ra; Hình khối thô, vai và tay áo cứn
-- DC017 Ủng nỉ & tất len (5.6): Ủng trông như ống cống/ống nhựa trơn, thiếu kết cấu nỉ dạ và độ dày mềm của valenki; Đôi ủng quá cao và cứng, mũi ủng phẳng, thiếu đường cong tự nhiên; Tất len quá phẳng như tấm vải, không có độ phồng
-- DC023 Quần áo cắt nhãn & kéo (5.6): Kéo không rõ hình dạng: chỉ thấy hai vòng tròn đen và vài thanh trắng, lưỡi kéo không đọc được; Nhãn cổ áo vẫn còn dạng thẻ kim loại sáng, không thể hiện rõ đường cắt mất nhãn; Áo gấp quá phẳng như tấ
-- DC024 Hộ chiếu giả & tóc giả (5.6): Bộ tóc giả trông như một khối nấm/vỏ sò có sợi dựng đứng, không giống tóc giả tự nhiên; Tóc giả nhìn như đang chìm vào mặt bàn, có thể bị xuyên mesh; Ba cuốn hộ chiếu nhỏ, xếp chồng lộn xộn, chữ khó đ
-- DC027 Cửa sập gác mái (5.6): Cửa sập nhỏ, mờ, không thấy rõ then sắt như mô tả; Cửa mở ngược xuống và đè lên thang, hình khối khó đọc; Thang gỗ quá mảnh, thanh bậc mỏng, không rõ chạm vào cửa hay trần; Tường phẳng, thiếu chi tiết
-- DC029 Kèn trumpet & clarinet (5.6): Không có giá đỡ như mô tả: hai nhạc cụ trông như trôi nổi trên nền; Trumpet có thân quá mỏng, ba piston nhỏ và đặt lệch, ống không liền mạch, chỗ nối thiếu tin cậy; Đồng bóng sáng chứ chưa xỉn như yêu
-- DC031 Mặt nạ chì (5.8): Mặt nạ trông như tấm kim loại phẳng xám nhạt, chưa thấy rõ độ dày và độ nặng của chì; Dây buộc là hai que mảnh màu be cứng, không giống dây mềm buộc quanh đầu; Mép uốn thủ công chưa rõ, chỉ hơi nhăn; 
-- DC033 Chai nước rỗng & khăn tay (5.8): Khăn tay trông như một chồng giấy hoặc gạch phẳng, thiếu nếp gấp và độ mềm của vải; Chai thủy tinh xanh khá đục, thiếu độ trong suốt và phản chiếu, nhìn giống nhựa; Cổ chai và miệng chai thiếu chi tiế
-- DC036 Nhật ký hàng hải (5.6): Bìa da dày gần như không nhìn thấy, trông giống cuốn sổ/tập giấy mỏng hơn là nhật ký bìa da; Chữ viết mực sắt chỉ là nét nguệch ngoạc lặp lại, không giống chữ viết tay thật; Trang giấy phẳng, thiếu độ
-- DC038 Áo mưa treo trên móc (5.4): Áo trông như một khối cứng, giống ống/bình, không có nếp vải hay độ rủ tự nhiên; Móc treo chỉ là một chấm nhỏ trên cổ áo, áo không thực sự treo vào móc nên trông như lơ lửng; Tay áo dính liền thân và 
+- DC017 Ủng nỉ & tất len (5.6): Ủng đứng thẳng như có chân vô hình, đặt trên hai tấm đế phẳng trông giả, không giống ủng valenki bị bỏ lại; Tất len trắng quá sạch, hoa văn sọc đơn điệu, lệch tông so với ủng và nằm lơ lửng gần đế; Có
+- DC027 Cửa sập gác mái (5.8): Cửa sập nhìn từ dưới lên khá nhỏ và mờ, không rõ ván gỗ và then sắt; Then sắt gần như không thấy, thiếu chi tiết kim loại đặc trưng; Thang gỗ có màu nhạt, phẳng, thiếu vân gỗ và độ cũ, nổi bật quá mức
+- DC031 Mặt nạ chì (5.8): Không thấy dây buộc gắn vào mặt nạ; chỉ có hai sợi dây rời nằm trên tờ giấy; Bề mặt chì còn mịn và quá tối, thiếu độ thô, nếp gấp và vết oxy hóa đặc trưng của chì; Mép uốn thủ công chưa rõ; hình dáng 
+- DC038 Áo mưa treo trên móc (5.6): Áo trông như một tấm vải phẳng, hình khối thô, thiếu cổ áo, khuy, túi và nếp gấp đặc trưng của áo oilskin; Khe hở giữa hai nửa áo quá thẳng và cứng, như hai tấm ván; Hai tay áo gần như dính vào thân á
 - DC039 Ghế lật đổ (truyền thuyết) (5.8): Ghế lật đổ quá thô, chỉ là các khối hộp, không có chi tiết chân/song tựa lưng rõ ràng; Ghế nằm cách xa bàn, chưa thật sự 'cạnh bàn' và tư thế hơi giống đặt phẳng hơn là đổ tự nhiên; Đĩa phát sáng cháy
 - DC046 Cà vạt kẹp (5.6): Cà vạt quá phẳng, thiếu độ dày và nếp vải, nút thắt chỉ là khối bo tròn thô; Thân cà vạt thẳng cứng, tỷ lệ chiều dài/rộng không tự nhiên và nằm lệch, đầu cà vạt thò ra ngoài khay; Kẹp cà vạt rất nhỏ, 
 - DC049 Giày nữ đế crepe & nhẫn (5.4): Chiếc giày quá đơn giản, giống một khối bo tròn, không có dây buộc, mũi giày, gót hay đường chỉ khâu nên khó nhận ra là giày nữ; Đế crepe chỉ là một dải mỏng màu da bò, không có kết cấu nhăn đặc trưng

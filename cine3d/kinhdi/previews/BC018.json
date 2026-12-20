@@ -1,7 +1,7 @@
 {
  "id": "BC018",
  "name": "Phố French Quarter 1919",
- "buildMs": 216,
+ "buildMs": 140,
  "tris": 8738,
  "meshes": 543,
  "size": [
@@ -13,6 +13,6 @@
   0
  ],
  "ok": true,
- "renderMs": 3201,
+ "renderMs": 2924,
  "errors": []
 }

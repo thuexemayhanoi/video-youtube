@@ -1,8 +1,8 @@
 {
  "id": "TP019",
  "name": "Vest đen & áo mưa 1971",
- "buildMs": 91,
- "tris": 19368,
+ "buildMs": 82,
+ "tris": 19920,
  "meshes": 128,
  "size": [
   16,
@@ -14,6 +14,6 @@
   1
  ],
  "ok": true,
- "renderMs": 2143,
+ "renderMs": 1720,
  "errors": []
 }

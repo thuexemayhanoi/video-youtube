@@ -1,8 +1,8 @@
 {
  "id": "NV019",
  "name": "Người gác hải đăng Scotland 1900",
- "buildMs": 99,
- "tris": 43678,
+ "buildMs": 104,
+ "tris": 44598,
  "meshes": 282,
  "size": [
   16,
@@ -14,6 +14,6 @@
   1
  ],
  "ok": true,
- "renderMs": 2073,
+ "renderMs": 2343,
  "errors": []
 }

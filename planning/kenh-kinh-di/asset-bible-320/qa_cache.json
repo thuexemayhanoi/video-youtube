@@ -8396,5 +8396,191 @@
    "Không có yếu tố vi phạm an toàn",
    "Nền tối mang không khí bí ẩn"
   ]
+ },
+ "DC017:86f8aacbd56f35ba:v1": {
+  "score": 5.6,
+  "recognizable": true,
+  "safety_ok": true,
+  "period_ok": true,
+  "issues": [
+   "Ủng đứng thẳng như có chân vô hình, đặt trên hai tấm đế phẳng trông giả, không giống ủng valenki bị bỏ lại",
+   "Tất len trắng quá sạch, hoa văn sọc đơn điệu, lệch tông so với ủng và nằm lơ lửng gần đế",
+   "Có vật tối nhỏ giữa hai đôi tất, không rõ là gì, có dấu hiệu xuyên mesh",
+   "Ủng thiếu kết cấu nỉ, mềm và nhẵn như nhựa, đế không giống đế valenki",
+   "Không có yếu tố lều (vải, tuyết, đồ dùng) nên thiếu bối cảnh, nền giống đá hơn là sàn lều",
+   "Ánh sáng phẳng, độ tương phản thấp, chưa tạo được không khí bí ẩn"
+  ],
+  "strengths": [
+   "Nhận ra được hai chiếc ủng nỉ xám cao cổ và đôi tất len",
+   "Tông màu xám ấm hợp phong cách tối",
+   "Viền miệng ủng và nếp gấp ở cổ chân có chi tiết",
+   "Bố cục ở giữa, rõ ràng, không có nội dung vi phạm an toàn"
+  ]
+ },
+ "DC023:606eecb7a2363ee4:v1": {
+  "score": 6.0,
+  "recognizable": true,
+  "safety_ok": true,
+  "period_ok": true,
+  "issues": [
+   "Vị trí cổ áo cắt nhãn không rõ ràng, chỉ có mảnh nhãn nhỏ trắng nhìn như đồ vật lạ",
+   "Kéo trông mảnh như nhíp, lưỡi quá dài và mỏng, tỷ lệ chưa giống kéo thật",
+   "Áo gấp quá phẳng như một khối hộp, thiếu nếp vải và đường may",
+   "Vài mảnh vụn trắng nhỏ trên bàn khó hiểu, thiếu chi tiết sợi chỉ bị cắt",
+   "Ánh sáng khá phẳng, chưa tạo không khí bí ẩn mạnh, vùng cổ áo thiếu nổi bật"
+  ],
+  "strengths": [
+   "Nhận ra áo sơ mi gấp có túi ngực và hàng nút",
+   "Bố cục rõ ràng với kéo đặt cạnh áo",
+   "Mặt bàn gỗ có vân đẹp, tông màu ấm tương phản với áo xanh xám",
+   "Chất liệu vải có độ nhám nhẹ, nút áo có chi tiết",
+   "Không có yếu tố vi phạm an toàn"
+  ]
+ },
+ "DC024:59a48c026aae521a:v1": {
+  "score": 6.3,
+  "recognizable": true,
+  "safety_ok": true,
+  "period_ok": true,
+  "issues": [
+   "Tóc giả trông giống mũ chuông/khăn trùm, ít chi tiết sợi tóc, không rõ là tóc giả",
+   "Một tấm thẻ/giấy trắng thừa trong khung, chữ nhỏ khó đọc",
+   "Hộ chiếu nhỏ trong khung, chi tiết bìa mờ, trang trong không thấy rõ là không có ảnh",
+   "Bố cục lệch, hai nhóm đạo cụ tách rời, nền gỗ chiếm nhiều diện tích",
+   "Ánh sáng khá phẳng, chưa đủ bí ẩn điện ảnh"
+  ],
+  "strengths": [
+   "Ba hộ chiếu ba màu khác nhau (đỏ rượu, xanh navy, xanh lá) với huy hiệu và chữ Pháp, đúng phong cách châu Âu",
+   "Tóc giả màu nâu đỏ đặt trên giá đỡ, có hình khối rõ",
+   "Vân gỗ bàn đẹp, tông màu ấm tối hợp phong cách",
+   "Không có yếu tố vi phạm an toàn"
+  ]
+ },
+ "DC027:b3d163b857c3a487:v1": {
+  "score": 5.8,
+  "recognizable": true,
+  "safety_ok": true,
+  "period_ok": true,
+  "issues": [
+   "Cửa sập nhìn từ dưới lên khá nhỏ và mờ, không rõ ván gỗ và then sắt",
+   "Then sắt gần như không thấy, thiếu chi tiết kim loại đặc trưng",
+   "Thang gỗ có màu nhạt, phẳng, thiếu vân gỗ và độ cũ, nổi bật quá mức so với bối cảnh",
+   "Cánh cửa mở trông như tấm phẳng sáng màu, kết cấu ván không thuyết phục",
+   "Tường phải và trái tối, nhiều nhiễu hạt, ít chi tiết",
+   "Thang có vẻ không chạm sàn rõ ràng và khung hình cắt ở đáy"
+  ],
+  "strengths": [
+   "Nhận ra rõ cửa sập gác mái với thang dựng bên dưới",
+   "Ánh sáng bóng đèn trần ấm áp tạo không khí bí ẩn, điện ảnh",
+   "Bố cục góc thấp nhìn lên tạo cảm giác hồi hộp",
+   "Trần gỗ có màu ấm và vân gỗ ổn",
+   "Không có yếu tố vi phạm an toàn"
+  ]
+ },
+ "DC029:31c548e792af7364:v1": {
+  "score": 6.4,
+  "recognizable": true,
+  "safety_ok": true,
+  "period_ok": true,
+  "issues": [
+   "Mô tả yêu cầu đặt trên giá nhưng ảnh đặt trong hộp đựng, không có giá",
+   "Clarinet nằm đè lên/xuyên sát thân trumpet, có nguy cơ xuyên mesh ở vùng van",
+   "Trumpet hơi sáng và sạch, chưa thật sự xỉn như yêu cầu",
+   "Clarinet thiếu chi tiết phím, các phím nhỏ và mỏng, miệng loa trông hơi thô",
+   "Ánh sáng khá phẳng, hộp lót đỏ chiếm nhiều khung hình, bố cục hơi xa",
+   "Nhiễu hạt khá nhiều, vân gỗ nền lặp"
+  ],
+  "strengths": [
+   "Nhận ra rõ cả trumpet và clarinet",
+   "Màu đồng và gỗ đen đối lập tốt",
+   "Ba van piston với nút trắng và ống cong khá chính xác",
+   "Hộp nhung đỏ sẫm và nền gỗ tạo không khí cổ điển, bí ẩn",
+   "Không có vấn đề an toàn hay sai thời kỳ"
+  ]
+ },
+ "DC031:71d64e9fa8b4b3f9:v1": {
+  "score": 5.8,
+  "recognizable": true,
+  "safety_ok": true,
+  "period_ok": true,
+  "issues": [
+   "Không thấy dây buộc gắn vào mặt nạ; chỉ có hai sợi dây rời nằm trên tờ giấy",
+   "Bề mặt chì còn mịn và quá tối, thiếu độ thô, nếp gấp và vết oxy hóa đặc trưng của chì",
+   "Mép uốn thủ công chưa rõ; hình dáng còn phẳng, gần như một tấm uốn nhẹ",
+   "Mặt nạ tựa vào một khối trụ lạ nên bố cục kém tự nhiên",
+   "Các lỗ mắt hình chữ nhật không cân xứng, khá thô",
+   "Ánh sáng phẳng, thiếu điểm nhấn điện ảnh; nền trên bị đen kịt"
+  ],
+  "strengths": [
+   "Nhận ra được mặt nạ kim loại xám có hai lỗ mắt và phần sống mũi cắt khuyết",
+   "Màu xám kim loại và vân sáng tối trên tấm chì khá hợp",
+   "Mặt bàn gỗ và tờ giấy tạo bối cảnh tối, bí ẩn phù hợp",
+   "Không có yếu tố vi phạm an toàn và phù hợp thời kỳ"
+  ]
+ },
+ "DC033:1a1704a7add82278:v1": {
+  "score": 6.3,
+  "recognizable": true,
+  "safety_ok": true,
+  "period_ok": true,
+  "issues": [
+   "Khăn tay có vẻ phẳng, nhăn bất thường ở giữa, không giống khăn gấp gọn",
+   "Chữ M trên khăn là chi tiết thêm, hơi lớn và không bắt buộc",
+   "Chai thủy tinh khá đục, độ trong suốt và phản xạ chưa thuyết phục",
+   "Chai và khăn tiếp xúc/chồng nhẹ, bóng đổ chưa rõ",
+   "Ánh sáng còn phẳng, chưa tạo không khí bí ẩn tối rõ rệt",
+   "Nhiễu hạt khá nhiều ở nền gỗ"
+  ],
+  "strengths": [
+   "Nhận ra rõ chai thủy tinh xanh rỗng nằm ngang và khăn trắng",
+   "Chất liệu mặt bàn gỗ có vân đẹp, tông màu ấm điện ảnh",
+   "Bố cục và khung hình ổn, có letterbox",
+   "Hình dáng cổ chai và thân chai có tỷ lệ hợp lý",
+   "Không vi phạm an toàn, không có thương hiệu thật"
+  ]
+ },
+ "DC036:9d5e7d8bd012ac22:v1": {
+  "score": 6.2,
+  "recognizable": true,
+  "safety_ok": true,
+  "period_ok": true,
+  "issues": [
+   "Bìa da dày gần như không thấy, chỉ lộ một viền nhỏ nên chưa đạt yêu cầu sổ bìa da dày",
+   "Chữ viết ít và lệch, một số dòng bị cắt ở mép phải trang",
+   "Màu mực nhạt, chưa giống mực sắt đậm hoặc nâu",
+   "Ánh sáng khá phẳng, độ tương phản và không khí bí ẩn còn yếu",
+   "Dải ruy băng đỏ mảnh và dải đỏ giữa trang trông lạ, như vết xước",
+   "Khối gáy sách có chi tiết tròn khó hiểu",
+   "Trang giấy cong thiếu tự nhiên, độ dày xếp trang chưa thuyết phục"
+  ],
+  "strengths": [
+   "Nhận ra ngay là cuốn nhật ký hàng hải mở, có bảng ghi ngày, gió, thời tiết và ghi chú",
+   "Nội dung chữ hợp chủ đề như hướng gió, bão, đèn hải đăng",
+   "Giấy ố vàng với vết bẩn tạo cảm giác cổ",
+   "Mặt bàn gỗ có vân đẹp, bố cục và khung hình ổn",
+   "Không có lỗi an toàn và đúng thời kỳ"
+  ]
+ },
+ "DC038:5d28305bb3b71048:v1": {
+  "score": 5.6,
+  "recognizable": true,
+  "safety_ok": true,
+  "period_ok": true,
+  "issues": [
+   "Áo trông như một tấm vải phẳng, hình khối thô, thiếu cổ áo, khuy, túi và nếp gấp đặc trưng của áo oilskin",
+   "Khe hở giữa hai nửa áo quá thẳng và cứng, như hai tấm ván",
+   "Hai tay áo gần như dính vào thân áo, tỷ lệ hơi lạ",
+   "Chất liệu chưa có độ bóng của vải dầu, họa tiết vết xước trông như nhiễu",
+   "Móc quá nhỏ, khó thấy hai móc trống; áo treo ở móc giữa nên hai móc trống nằm hai bên chứ không cùng một phía",
+   "Tường gỗ và nền khá phẳng, ánh sáng còn đều, chưa đủ kịch tính",
+   "Mặt trăng nhỏ phía sau chỉ là một chấm sáng, thiếu thuyết phục"
+  ],
+  "strengths": [
+   "Nhận ra được áo mưa màu vàng treo trên thanh móc gỗ",
+   "Bố cục trung tâm rõ ràng, có hai móc trống đúng mô tả",
+   "Bảng màu tối, ấm tạo không khí bí ẩn",
+   "Tường gỗ có vân và bóng đổ nhẹ phía sau áo",
+   "Không có vấn đề về an toàn hay thương hiệu"
+  ]
  }
 }

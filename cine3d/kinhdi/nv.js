@@ -8,7 +8,7 @@ import { OUTFIT } from './tp.js';
 export const CAST = {
   NV001: { sex: 'f', age: 38, skin: SKIN.fair, hair: 'bob', hairColor: HAIR.chestnut, outfit: 'narrator', glasses: 'wire', expr: 'calm', seed: 3 },
   NV002: { sex: 'm', age: 21, build: .9, height: 1.79, skin: SKIN.light, hair: 'crop', hairColor: HAIR.brown, outfit: 'climberM', props: [['backpack']], seed: 4 },
-  NV003: { sex: 'f', age: 20, skin: SKIN.light, hair: 'braid', hairColor: HAIR.blond, outfit: 'TP001f', seed: 5 },
+  NV003: { sex: 'f', age: 20, skin: SKIN.light, hair: 'braids', hairColor: HAIR.blond, outfit: 'TP001f', seed: 5 },
   NV004: { sex: 'm', age: 47, build: 1.1, skin: SKIN.fair, hair: 'under-hat', hairColor: HAIR.brown, beard: 'moustache', outfit: 'searcher', hold: { R: ['pole', [0, -.02, 0], [0, 0, 0]] }, poseAdd: { shoulderR: [-.35, 0, -.05], elbowR: [-.55, 0, 0] }, seed: 6 },
   NV005: { sex: 'm', age: 41, build: 1.08, skin: SKIN.light, hair: 'under-hat', hairColor: HAIR.brown, beard: 'moustache', outfit: 'TP004', seed: 7, expr: 'focused' },
   NV006: { group: [
@@ -22,7 +22,7 @@ export const CAST = {
   NV012: { sex: 'f', age: 30, skin: SKIN.fair, hair: 'bunLow', hairColor: HAIR.auburn, outfit: 'reporter', pencil: true, expr: 'focused', seed: 15 },
   NV013: { sex: 'm', age: 24, skin: SKIN.brown, hair: 'crop', hairColor: HAIR.black, outfit: 'TP010', hold: { R: ['trumpet', [0, -.02, .02], [1.3, 0, 0]] }, poseAdd: { shoulderR: [-.25, 0, 0], elbowR: [-.9, 0, 0] }, seed: 16 },
   NV014: { sex: 'f', age: 46, skin: SKIN.medium, hair: 'bun', hairColor: HAIR.dark, outfit: 'TP011', expr: 'worried', seed: 17 },
-  NV015: { sex: 'm', age: 31, skin: SKIN.olive, hair: 'under-hat', hairColor: HAIR.black, beard: 'moustache', outfit: 'TP012', seed: 18 },
+  NV015: { sex: 'm', age: 31, skin: SKIN.olive, hair: 'under-hat', hairColor: HAIR.black, beard: 'moustache', outfit: 'TP012t', seed: 18 },
   NV016: { sex: 'm', age: 48, build: 1.12, skin: SKIN.tan, hair: 'under-hat', hairColor: HAIR.black, beard: 'moustache', outfit: 'TP013', seed: 19, expr: 'focused' },
   NV017: { sex: 'm', age: 36, build: 1.12, skin: SKIN.fair, hair: 'under-hat', hairColor: HAIR.chestnut, beard: 'full', outfit: 'TP014', seed: 20 },
   NV018: { sex: 'm', age: 40, skin: SKIN.light, hair: 'under-hat', hairColor: HAIR.brown, beard: 'trim', outfit: 'TP015', expr: 'focused', seed: 21 },

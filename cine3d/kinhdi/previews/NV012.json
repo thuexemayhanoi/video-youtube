@@ -1,9 +1,9 @@
 {
  "id": "NV012",
  "name": "Phóng viên tòa soạn Mỹ",
- "buildMs": 79,
- "tris": 13764,
- "meshes": 90,
+ "buildMs": 84,
+ "tris": 14292,
+ "meshes": 94,
  "size": [
   16,
   6.01,
@@ -14,6 +14,6 @@
   1
  ],
  "ok": true,
- "renderMs": 1555,
+ "renderMs": 1620,
  "errors": []
 }

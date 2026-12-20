@@ -1,8 +1,8 @@
 {
  "id": "NV016",
  "name": "Cảnh sát Brazil 1966",
- "buildMs": 84,
- "tris": 12626,
+ "buildMs": 86,
+ "tris": 12810,
  "meshes": 89,
  "size": [
   16,
@@ -14,6 +14,6 @@
   1
  ],
  "ok": true,
- "renderMs": 1578,
+ "renderMs": 1577,
  "errors": []
 }

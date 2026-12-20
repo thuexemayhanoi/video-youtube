@@ -1,7 +1,7 @@
 {
  "id": "BC043",
  "name": "Nhà ngoại ô Mỹ 2014 (không số nhà)",
- "buildMs": 106,
+ "buildMs": 113,
  "tris": 2360,
  "meshes": 43,
  "size": [
@@ -13,6 +13,6 @@
   0
  ],
  "ok": true,
- "renderMs": 1721,
+ "renderMs": 1795,
  "errors": []
 }

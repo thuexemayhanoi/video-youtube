@@ -2,7 +2,7 @@
  "id": "NV018",
  "name": "Thuyền trưởng tàu buồm 1872",
  "buildMs": 81,
- "tris": 17098,
+ "tris": 17466,
  "meshes": 111,
  "size": [
   16,
@@ -14,6 +14,6 @@
   1
  ],
  "ok": true,
- "renderMs": 1723,
+ "renderMs": 1766,
  "errors": []
 }
