@@ -1,7 +1,7 @@
 {
  "id": "FX015",
  "name": "Hơi thở lạnh phả ra trong trời giá",
- "buildMs": 209,
+ "buildMs": 75,
  "tris": 2770,
  "meshes": 77,
  "size": [
@@ -16,6 +16,6 @@
   1.6
  ],
  "ok": true,
- "renderMs": 2902,
+ "renderMs": 1864,
  "errors": []
 }

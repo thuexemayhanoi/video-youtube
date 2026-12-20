@@ -1,7 +1,7 @@
 {
  "id": "FX025",
  "name": "Hoàng hôn chuyển đêm (time-lapse bầu trời)",
- "buildMs": 87,
+ "buildMs": 80,
  "tris": 2738,
  "meshes": 91,
  "size": [
@@ -16,6 +16,6 @@
   3
  ],
  "ok": true,
- "renderMs": 1733,
+ "renderMs": 1846,
  "errors": []
 }

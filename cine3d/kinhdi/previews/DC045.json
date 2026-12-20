@@ -1,0 +1,18 @@
+{
+ "id": "DC045",
+ "name": "Túi tiền vải & xấp tiền cách điệu",
+ "buildMs": 194,
+ "tris": 1870,
+ "meshes": 25,
+ "size": [
+  14.78,
+  7.86,
+  9.48
+ ],
+ "times": [
+  0
+ ],
+ "ok": true,
+ "renderMs": 2018,
+ "errors": []
+}

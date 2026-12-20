@@ -1,9 +1,9 @@
 {
  "id": "NV006",
  "name": "Nhân chứng bãi biển Úc 1948",
- "buildMs": 90,
- "tris": 22756,
- "meshes": 149,
+ "buildMs": 141,
+ "tris": 24676,
+ "meshes": 167,
  "size": [
   16,
   6.01,
@@ -14,6 +14,6 @@
   1
  ],
  "ok": true,
- "renderMs": 1841,
+ "renderMs": 2169,
  "errors": []
 }

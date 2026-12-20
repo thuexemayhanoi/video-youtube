@@ -1,0 +1,18 @@
+{
+ "id": "DC048",
+ "name": "Vỏ kẹo & hộp sữa trên ghế ô tô",
+ "buildMs": 234,
+ "tris": 2816,
+ "meshes": 30,
+ "size": [
+  32.5,
+  17.65,
+  21.12
+ ],
+ "times": [
+  0
+ ],
+ "ok": true,
+ "renderMs": 1768,
+ "errors": []
+}

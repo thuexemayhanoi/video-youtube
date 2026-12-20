@@ -1,7 +1,7 @@
 {
  "id": "PT007",
  "name": "Máy bay phản lực ba động cơ 1971 (hãng hư cấu)",
- "buildMs": 90,
+ "buildMs": 89,
  "tris": 8240,
  "meshes": 73,
  "size": [
@@ -14,6 +14,6 @@
   1
  ],
  "ok": true,
- "renderMs": 1872,
+ "renderMs": 2354,
  "errors": []
 }

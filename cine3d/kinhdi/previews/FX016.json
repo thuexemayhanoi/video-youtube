@@ -1,7 +1,7 @@
 {
  "id": "FX016",
  "name": "Chữ phấn trắng tự vẽ lên tường gạch, bụi phấn rơi",
- "buildMs": 107,
+ "buildMs": 91,
  "tris": 38,
  "meshes": 4,
  "size": [
@@ -16,6 +16,6 @@
   4.6
  ],
  "ok": true,
- "renderMs": 1796,
+ "renderMs": 1889,
  "errors": []
 }

@@ -1,7 +1,7 @@
 {
  "id": "FX021",
  "name": "Bóng người dài méo trên tường (không lộ chủ thể)",
- "buildMs": 74,
+ "buildMs": 75,
  "tris": 2076,
  "meshes": 13,
  "size": [
@@ -16,6 +16,6 @@
   4.5
  ],
  "ok": true,
- "renderMs": 1801,
+ "renderMs": 1938,
  "errors": []
 }

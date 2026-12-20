@@ -83,7 +83,7 @@ export const OUTFIT = {
     { t: 'coat', c: '#9a7a2e', kind: 'plastic', mo: { rough: .5 }, len: 'knee', d: .03, s: .07, flare: .14, collar: 'stand', open: true, buttons: false }, { t: 'hat', type: 'flatcap', c: '#4a4438' }, shoes('#1c1c1a', 'wellies')],
   jp84f: [{ t: 'top', c: '#ece6da', d: .006, collar: 'shirt', len: 'hip' }, { t: 'coat', c: '#a88b6c', len: 'hip', d: .016, s: .03, collar: 'none', vneck: 'v', open: true, buttons: false, pat: 'knit', flare: .03 },
     { t: 'skirt', c: '#5a5a69', len: 'calf', flare: .3 }, { t: 'socks', c: '#d9b9a0', high: true, kind: 'skin' }, shoes('#4a3a30')],
-  investigatorF: [shirt('#e6e8ec'), pants('#2d3038'), jacket('#2e3440', { btnN: 1, open: true }), { t: 'badge', c: '#f0eee6', lanyard: '#1c3a6a', d: .03, side: 'R', y: .02 }, shoes('#1d1b1a')],
+  investigatorF: [shirt('#9db0c4'), pants('#2d3038'), jacket('#2e3440', { btnN: 1, open: true }), { t: 'badge', c: '#cfc7a8', lanyard: '#1c3a6a', d: .03, side: 'R', y: .02 }, shoes('#1d1b1a')],
   frock: [shirt('#ece7dc', { collar: 'stand' }), { t: 'tie', c: '#2a1c18', bow: true }, pants('#2c2925'), { t: 'vest', c: '#5a4a3a', btnC: '#b49a62' },
     { t: 'coat', c: '#221e1c', len: 'knee', d: .022, s: .03, flare: .08, double: true, btnN: 3 }, shoes('#100f0e')],
   townM: [shirt('#d6ccb4', { pat: 'tweed', sleeves: '3q' }), pants('#4c4436', { braces: '#3a2e24', loose: .08 }), { t: 'vest', c: '#3e382e', btnC: '#9a8a70' }, { t: 'hat', type: 'flatcap', c: '#4a4438' }, shoes('#3a2a1c', 'boot')],
@@ -120,7 +120,7 @@ for (const id in TPMETA) {
   ASSETS[id] = { name, build(K) {
     const ch = mannequin(K, sex, extra || {}); dress(ch.userData.H, OUTFIT[id]); const base = restOf(ch); pose(ch, base);
     const g = new THREE.Group(); g.add(ch); const root = new THREE.Group(); root.add(g, stageFloor(K, { c: '#2c2c2e' }), backdrop(K, { c: '#22252b' }));
-    return { object: root, env: 'studio', floor: false, aper: 6, view: { pos: [1.5, 1.3, 3.6], aim: [0, .92, 0], fov: 30 }, times: [0, 1],
+    return { object: root, env: 'studio', floor: false, aper: 1.5, view: { pos: [1.45, 1.1, 4.7], aim: [0, .97, 0], fov: 30 }, times: [0, 1],
       update(t) { g.rotation.y = t < .5 ? .4 : Math.PI + .75; pose(ch, idlePose(ch, t, base)); } };
   } };
 }

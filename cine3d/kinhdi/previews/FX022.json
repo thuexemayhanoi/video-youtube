@@ -1,7 +1,7 @@
 {
  "id": "FX022",
  "name": "Mặt hồ đêm gợn lăn tăn phản chiếu trăng",
- "buildMs": 154,
+ "buildMs": 106,
  "tris": 54472,
  "meshes": 124,
  "size": [
@@ -16,6 +16,6 @@
   3.9
  ],
  "ok": true,
- "renderMs": 2500,
+ "renderMs": 2152,
  "errors": []
 }

@@ -38,7 +38,7 @@ def fbm(h, w, seed, oct=5, base=256):
     for o in range(oct):
         sc = max(2, base >> o); acc += a * noise(h, w, sc, seed + o); tot += a; a *= .5
     return acc / tot
-def paper(color=(196, 160, 112), seed=1, fiber=True, vig=.35, grain=10, size=(W, H)):
+def paper(color=(196, 160, 112), seed=1, fiber=True, vig=.35, grain=4, size=(W, H)):
     w, h = size; n = fbm(h // 4, w // 4, seed, 5, 64); n = np.asarray(Image.fromarray((n * 255).astype(np.uint8)).resize((w, h), Image.BICUBIC), np.float32) / 255
     rs = np.random.RandomState(seed + 9); g = rs.randn(h, w).astype(np.float32) * grain
     yy, xx = np.mgrid[0:h, 0:w].astype(np.float32); d = np.sqrt(((xx - w / 2) / (w / 2)) ** 2 + ((yy - h / 2) / (h / 2)) ** 2)
@@ -51,15 +51,15 @@ def paper(color=(196, 160, 112), seed=1, fiber=True, vig=.35, grain=10, size=(W,
             x, y = r.uniform(0, w), r.uniform(0, h); a = r.uniform(0, math.pi); l = r.uniform(6, 30) * S
             d.line([(x, y), (x + math.cos(a) * l, y + math.sin(a) * l)], fill=(60, 40, 20, r.randint(8, 26)), width=1)
     return im
-def dark_bg(top=(12, 16, 24), bot=(4, 6, 10), seed=3, glow=None):
+def dark_bg(top=(12, 16, 24), bot=(4, 6, 10), seed=3, glow=None, mottle=.3):
     yy = np.linspace(0, 1, H, dtype=np.float32)[:, None]; base = np.array(top, np.float32) * (1 - yy[..., None]) + np.array(bot, np.float32) * yy[..., None]
     base = np.repeat(base, W, 1)
     n = fbm(H // 8, W // 8, seed, 4, 32); n = np.asarray(Image.fromarray((n * 255).astype(np.uint8)).resize((W, H), Image.BICUBIC), np.float32) / 255
-    base = base * (.85 + .3 * n[..., None])
+    base = base * (1 - mottle / 2 + mottle * n[..., None])
     if glow:
         gx, gy, gr, gc = glow; yy2, xx2 = np.mgrid[0:H, 0:W].astype(np.float32); d = np.sqrt((xx2 - gx * S) ** 2 + (yy2 - gy * S) ** 2) / (gr * S)
         base += np.array(gc, np.float32) * np.exp(-d * d)[..., None]
-    rs = np.random.RandomState(seed); base += rs.randn(H, W, 1).astype(np.float32) * 3
+    rs = np.random.RandomState(seed); base += rs.randn(H // S, W // S, 1).astype(np.float32).repeat(S, 0).repeat(S, 1) * 1.2
     return Image.fromarray(np.clip(base, 0, 255).astype(np.uint8), 'RGB')
 def vignette(im, k=.5):
     yy, xx = np.mgrid[0:H, 0:W].astype(np.float32); d = np.sqrt(((xx - W / 2) / (W / 2)) ** 2 + ((yy - H / 2) / (H / 2)) ** 2)
@@ -115,6 +115,12 @@ def paste_paper(im, box, color, seed, r=6, rot=0, vig=.25):
     pp = paper(color, seed, size=(w_, h_), vig=vig); m = Image.new('L', (w_, h_), 0); ImageDraw.Draw(m).rounded_rectangle([0, 0, w_ - 1, h_ - 1], r * S, fill=255)
     if rot: pp = pp.rotate(rot, expand=True, resample=Image.BICUBIC); m = m.rotate(rot, expand=True, resample=Image.BICUBIC)
     im.paste(pp, (int(box[0] * S - (pp.width - w_) / 2), int(box[1] * S - (pp.height - h_) / 2)), m)
+def para_clip(d, xy, s, font, fill, maxw, lh, ymax):
+    y = xy[1]
+    for ln in wrap(s, font, maxw):
+        if y + lh > ymax: break
+        text(d, (xy[0], y), ln, font, fill); y += lh
+    return y
 def footer(d, s, col=(170, 170, 170), x=60, y=1040):
     text(d, (x, y), s, F('sans', 17), col)
 
@@ -342,7 +348,7 @@ def DH006():
     for name, (a, b, c, e) in rooms:
         if name == hl: d.rectangle(P(ox + a, oy + b, ox + c, oy + e), fill=(255, 220, 120, 60))
         d.rectangle(P(ox + a, oy + b, ox + c, oy + e), outline=L, width=3 * S)
-        text(d, (ox + (a + c) / 2, oy + (b + e) / 2), name, F('condb', 24), (255, 226, 140) if name == hl else (230, 236, 250), anchor='mm')
+        text(d, (ox + (a + c) / 2, oy + (b + e) / 2), name, F('condb', 24 if c - a > 300 else 17), (255, 226, 140) if name == hl else (230, 236, 250), anchor='mm')
         text(d, (ox + (a + c) / 2, oy + (b + e) / 2 + 30), f'{(c - a) / 100:.1f} × {(e - b) / 100:.1f} m', F('mono', 17), (160, 190, 230), anchor='mm')
     d.rectangle(P(ox - 8, oy - 8, ox + 1188, oy + 568), outline=L, width=6 * S)
     for x0, y0, x1, y1 in [(150, 300, 230, 300), (500, 300, 560, 300), (380, 120, 380, 190), (760, 120, 760, 200), (600, 420, 600, 480), (860, 560, 960, 560), (240, -8, 330, -8)]:
@@ -438,18 +444,20 @@ def DH010():
     im = dark_bg((16, 18, 22), (8, 9, 11), 14); d = ImageDraw.Draw(im, 'RGBA')
     r = random.Random(10); mx0, my0, mx1, my1 = 80, 80, 1500, 1000
     d.rectangle(P(mx0, my0, mx1, my1), fill=(30, 32, 36))
-    # sông uốn
-    river = [(mx0, 620)] + [(mx0 + t, 620 - 120 * math.sin(t / 260) - t * .12) for t in range(0, mx1 - mx0 + 1, 20)]
-    d.line([(x * S, y * S) for x, y in river], fill=(36, 60, 84), width=70 * S); d.line([(x * S, y * S) for x, y in river], fill=(44, 72, 100), width=56 * S)
-    # đường phố lưới lệch + đại lộ chéo
-    for i in range(0, 15):
-        x = mx0 + 40 + i * 98 + r.uniform(-10, 10); d.line(P(x, my0, x + 60, my1), fill=(64, 66, 72), width=(6 if i % 4 == 0 else 3) * S)
-    for j in range(0, 10):
-        y = my0 + 40 + j * 96 + r.uniform(-8, 8); d.line(P(mx0, y, mx1, y - 50), fill=(64, 66, 72), width=(6 if j % 3 == 0 else 3) * S)
-    d.line(P(mx0, my1 - 40, mx1 - 200, my0 + 60), fill=(90, 86, 70), width=8 * S)
-    for _ in range(60):  # khối nhà
-        x, y = r.uniform(mx0, mx1 - 60), r.uniform(my0, my1 - 40); d.rectangle(P(x, y, x + r.uniform(20, 60), y + r.uniform(14, 40)), fill=(42, 44, 50))
-    d.rectangle(P(1040, 160, 1260, 330), fill=(34, 48, 36)); text(d, (1150, 245), 'CÔNG VIÊN', F('condb', 18), (110, 140, 110), anchor='mm')
+    def _m(d):
+        # sông uốn
+        river = [(mx0, 620)] + [(mx0 + t, 620 - 120 * math.sin(t / 260) - t * .12) for t in range(0, mx1 - mx0 + 1, 20)]
+        d.line([(x * S, y * S) for x, y in river], fill=(36, 60, 84), width=70 * S); d.line([(x * S, y * S) for x, y in river], fill=(44, 72, 100), width=56 * S)
+        # đường phố lưới lệch + đại lộ chéo
+        for i in range(0, 15):
+            x = mx0 + 40 + i * 98 + r.uniform(-10, 10); d.line(P(x, my0, x + 60, my1), fill=(64, 66, 72), width=(6 if i % 4 == 0 else 3) * S)
+        for j in range(0, 10):
+            y = my0 + 40 + j * 96 + r.uniform(-8, 8); d.line(P(mx0, y, mx1, y - 50), fill=(64, 66, 72), width=(6 if j % 3 == 0 else 3) * S)
+        d.line(P(mx0, my1 - 40, mx1 - 200, my0 + 60), fill=(90, 86, 70), width=8 * S)
+        for _ in range(60):  # khối nhà
+            x, y = r.uniform(mx0, mx1 - 60), r.uniform(my0, my1 - 40); d.rectangle(P(x, y, x + r.uniform(20, 60), y + r.uniform(14, 40)), fill=(42, 44, 50))
+        d.rectangle(P(1040, 160, 1260, 330), fill=(34, 48, 36)); text(d, (1150, 245), 'CÔNG VIÊN', F('condb', 18), (110, 140, 110), anchor='mm')
+    clipped(im, (mx0, my0, mx1, my1), _m); d = ImageDraw.Draw(im, 'RGBA')
     d.rectangle(P(mx0, my0, mx1, my1), outline=(150, 150, 150), width=2 * S)
     pts = [(380, 300, '1'), (720, 470, '2'), (1110, 640, '3'), (520, 820, '4'), (1300, 380, '5')]
     for k, (x, y, n) in enumerate(pts):
@@ -476,7 +484,7 @@ def DH011():
     d.line(P(x0, 160, x1, 160), fill=ink, width=3 * S); d.line(P(x0, 166, x1, 166), fill=ink, width=S)
     text(d, (x0, 176), 'Số 1919 · Thứ Sáu', F('serif', 20), ink); text(d, (960, 176), 'BẢN ĐẶC BIỆT', F('serifb', 20), ink, anchor='ma'); text(d, (x1, 176), 'Giá 3 xu', F('serif', 20), ink, anchor='ra')
     d.line(P(x0, 210, x1, 210), fill=ink, width=S)
-    text(d, (960, 236), 'LÁ THƯ LẠ GỬI TÒA SOẠN', F('serifb', 78), ink, anchor='ma')
+    text(d, (960, 240), 'LÁ THƯ LẠ GỬI TÒA SOẠN', F('serifb', 66), ink, anchor='ma')
     text(d, (960, 340), 'Người viết hẹn trước một đêm tháng Ba — cả thành phố bàn tán', F('serif', 32), ink, anchor='ma')
     d.line(P(x0, 400, x1, 400), fill=ink, width=S)
     # ảnh minh họa (khắc gỗ): phố ban công sắt
@@ -491,9 +499,9 @@ def DH011():
     filler = ('Tòa soạn sáng nay nhận được một bức thư không ký tên thật, viết bằng giọng văn kỳ quặc. Bức thư được đăng nguyên văn theo yêu cầu của người gửi. '
               'Cảnh sát đề nghị người dân giữ bình tĩnh, khóa cửa cẩn thận và báo ngay khi thấy điều bất thường. Nhiều gia đình cho biết sẽ thức trắng đêm. '
               'Các nhạc công trong khu phố cũ dự định chơi nhạc suốt đêm. Ban biên tập sẽ tiếp tục cập nhật diễn biến trong các số báo tới.')
-    y = para(d, (1120, 420), filler, F('serif', 21), ink, 340, 29)
+    y = para_clip(d, (1120, 420), filler, F('serif', 21), ink, 340, 29, 770)
     for c in range(3):
-        cx0 = x0 + c * 340; para(d, (cx0, 800), filler[c * 60:] + ' ' + filler[:c * 60], F('serif', 19), ink, 315, 26)
+        cx0 = x0 + c * 340; para_clip(d, (cx0, 800), filler[c * 60:] + ' ' + filler[:c * 60], F('serif', 19), ink, 315, 26, 1020)
     for c in (1, 2): d.line(P(x0 + c * 340 - 12, 800, x0 + c * 340 - 12, 1010), fill=ink + (120,), width=S)
     footer(d, 'Tờ báo hư cấu dựng lại theo phong cách năm 1919 · không sao chép trang báo thật', (150, 140, 126), 40, 1050)
     save(vignette(im, .5), 'DH011')
@@ -612,7 +620,7 @@ def DH014():
 
 # ==================================================================== DH015 infographic niêm phong an toàn lọ thuốc
 def DH015():
-    im = dark_bg((236, 238, 240), (210, 214, 220), 18); d = ImageDraw.Draw(im, 'RGBA')
+    im = dark_bg((238, 240, 242), (214, 218, 224), 18, mottle=.04); d = ImageDraw.Draw(im, 'RGBA')
     text(d, (80, 60), 'NIÊM PHONG AN TOÀN RA ĐỜI NHƯ THẾ NÀO', F('sansb', 44), (24, 30, 40)); text(d, (80, 120), 'Lọ thuốc không nhãn hiệu · minh họa tách lớp', F('sans', 24), (80, 90, 104))
     cx = 620
     def layer(y, h, wtop, wbot, fill, outline, label, num, note):

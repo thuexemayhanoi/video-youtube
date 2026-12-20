@@ -236,20 +236,38 @@ function curtainGeo(w, h) { const g = new THREE.PlaneGeometry(w, h, 24, 2); cons
 
 const BC012 = { name: 'Phòng gửi hành lý ga tàu', build(K, o = {}) {
   const G = new THREE.Group(), W = 7, D = 6, H = 3.4;
-  G.add(room(K, { w: W, d: D, h: H, wall: M.std(K, 'stone', '#ffffff', { map: T.plaster(K, '#9a9a78', [3, 2]) }), floor: M.std(K, 'stone', '#ffffff', { map: T.tiles(K, '#5a4a3a', '#7a6a52', [8, 8], '#2a2018') }), ceil: K.mat('stone', '#a89c80'), z: -1.5 }));
-  // quầy gỗ phía trước
-  const ctr = new THREE.Group(); ctr.position.set(0, 0, -1.2); ctr.add(K.box(4.6, 1.05, .6, K.mat('wood', '#4a2e1a'), 0, .525, 0)); ctr.add(K.box(4.8, .06, .75, K.mat('wood', '#6a4226'), 0, 1.08, 0));
-  for (let i = 0; i < 6; i++) ctr.add(K.box(.62, .8, .02, K.mat('wood', '#3a2212'), -1.95 + i * .78, .5, .31)); G.add(ctr);
-  const bell = K.sph(.05, K.mat('metal', '#c8a850'), .9, 1.14, -1.1, 12); G.add(bell); G.add(papers(K, 3, [.4, .2], 1.112, 7).translateX(-.6).translateZ(-1.15));
-  // kệ vali phía sau, vali có thẻ số
-  const shM = K.mat('wood', '#3a2414'); const shelf = new THREE.Group(); shelf.position.set(0, 0, -4.1); for (let l = 0; l < 4; l++) shelf.add(K.box(6.4, .05, .7, shM, 0, .05 + l * .8, 0)); for (let i = 0; i <= 6; i++) shelf.add(K.box(.06, 3.2, .7, shM, -3.2 + i * 1.066, 1.6, 0)); G.add(shelf);
-  const r = K.rng(8), vs = [], tags = [], cols = ['#5a3a24', '#2e2a26', '#6a4a30', '#3a2e24', '#7a5a3a', '#4a2a1e'];
-  for (let l = 0; l < 4; l++) { let x = -3.1; while (x < 2.9) { const w = .45 + r() * .3, h = .3 + r() * .35; if (r() < .85 && l * .8 + .075 + h < 3.1) { vs.push({ p: [x + w / 2, .075 + l * .8 + h / 2, -4.1 + (r() - .5) * .1], s: [w, h, .2 + r() * .2], c: cols[(r() * 6) | 0] }); tags.push({ p: [x + w / 2 + .1, .075 + l * .8 + h * .7, -3.87], r: [0, 0, .2], s: 1 }); } x += w + .05; } }
-  G.add(inst(K, new THREE.BoxGeometry(1, 1, 1), K.mat('cloth', '#ffffff'), vs)); G.add(inst(K, new THREE.PlaneGeometry(.05, .08), K.mat('paper', '#e8e0c8'), tags, { cast: false }));
+  G.add(room(K, { w: W, d: D, h: H, wall: M.std(K, 'stone', '#ffffff', { map: T.plaster(K, '#b0ac8a', [3, 2]) }), floor: M.std(K, 'stone', '#ffffff', { map: T.tiles(K, '#7a6a52', '#9a8a6a', [8, 8], '#3a3020') }), ceil: K.mat('stone', '#b8ac90'), z: -1.5 }));
+  // ốp chân tường gỗ sẫm
+  for (const [x, z, ry, l] of [[0, -4.48, 0, W], [-W / 2 + .02, -1.5, Math.PI / 2, D], [W / 2 - .02, -1.5, -Math.PI / 2, D]]) { const ws = K.box(l, 1.0, .03, K.mat('wood', '#4a301c'), x, .5, z); ws.rotation.y = ry; G.add(ws); }
+  // quầy gỗ phía trước: ô pano, mặt quầy, lưới đồng, sổ ghi, chuông, lọ mực
+  const ctr = new THREE.Group(); ctr.position.set(0, 0, -1.2); ctr.add(K.box(4.6, 1.05, .6, K.mat('wood', '#6a4226'), 0, .525, 0)); ctr.add(K.box(4.8, .06, .75, K.mat('wood', '#8a5a32'), 0, 1.08, 0));
+  for (let i = 0; i < 6; i++) { ctr.add(K.box(.62, .74, .02, K.mat('wood', '#4e2e18'), -1.95 + i * .78, .52, .31)); ctr.add(K.box(.5, .6, .01, K.mat('wood', '#7a4c2a'), -1.95 + i * .78, .52, .325)); }
+  ctr.add(K.box(4.7, .08, .05, K.mat('wood', '#3a2212'), 0, .04, .31));
+  const brass = K.mat('metal', '#c8a050', { rough: .35 }); const gr = []; for (let i = 0; i < 19; i++) gr.push({ p: [-2.3 + i * .08, 1.45, -.2] }); ctr.add(inst(K, new THREE.CylinderGeometry(.008, .008, .7, 5), brass, gr));
+  ctr.add(K.box(1.55, .04, .04, brass, -1.58, 1.8, -.2)); ctr.add(K.box(1.55, .04, .04, brass, -1.58, 1.12, -.2)); ctr.add(K.box(.5, .2, .04, K.mat('wood', '#8a5a32'), -1.58, 1.2, -.2));
+  const book = new THREE.Group(); book.position.set(.3, 1.115, -.05); book.rotation.y = .15; book.add(K.box(.62, .03, .42, K.mat('cloth', '#3a1a14'), 0, 0, 0)); for (const sd of [-1, 1]) { const pg = K.box(.29, .02, .4, M.std(K, 'paper', '#ffffff', { map: T.paper(K, 'ledger', 22) }), sd * .15, .025, 0); pg.rotation.z = -sd * .04; book.add(pg); } ctr.add(book);
+  ctr.add(K.cyl(.035, .04, .06, K.mat('glass', '#1a1a2a'), .8, 1.14, -.1, 10)); ctr.add(K.cyl(.004, .004, .2, K.mat('wood', '#2a1a10'), .82, 1.2, -.1, 4).rotateZ(.4)); G.add(ctr);
+  const bell = K.sph(.05, brass, 1.4, 1.14, -1.1, 12); bell.scale.y = .7; G.add(bell); G.add(K.cyl(.06, .06, .01, K.mat('wood', '#3a2212'), 1.4, 1.115, -1.1, 12)); G.add(papers(K, 3, [.4, .2], 1.112, 7).translateX(-.9).translateZ(-1.05));
+  // kệ vali phía sau: vali có tay xách, dây đai, góc bọc, thẻ số
+  const shM = K.mat('wood', '#5a3a20'); const shelf = new THREE.Group(); shelf.position.set(0, 0, -4.1); for (let l = 0; l < 4; l++) shelf.add(K.box(6.4, .05, .7, shM, 0, .05 + l * .8, 0)); for (let i = 0; i <= 6; i++) shelf.add(K.box(.06, 3.2, .7, shM, -3.2 + i * 1.066, 1.6, 0)); G.add(shelf);
+  const r = K.rng(8), vs = [], st = [], hd = [], tags = [[], [], []], cols = ['#8a5a34', '#3e3a34', '#9a6a40', '#2e3a4a', '#7a2e22', '#5a5a3a', '#a08060', '#4a2a1e'];
+  for (let l = 0; l < 4; l++) { let x = -3.1; while (x < 2.9) { const w = .45 + r() * .3, h = .3 + r() * .35, d = .2 + r() * .2; if (r() < .85 && l * .8 + .075 + h < 3.1) { const cx = x + w / 2, cy = .075 + l * .8 + h / 2, cz = -4.1 + (r() - .5) * .1, c = cols[(r() * 8) | 0];
+    vs.push({ p: [cx, cy, cz], s: [w, h, d], c }); st.push({ p: [cx - w * .28, cy, cz], s: [.035, h + .012, d + .012] }, { p: [cx + w * .28, cy, cz], s: [.035, h + .012, d + .012] });
+    hd.push({ p: [cx, cy + h / 2 + .035, cz + d * .2], r: [0, 0, 0] }); tags[(r() * 3) | 0].push({ p: [cx + w * .15, cy + h * .1, cz + d / 2 + .02], r: [0, 0, .15 - r() * .3] }); } x += w + .05; } }
+  G.add(inst(K, new THREE.BoxGeometry(1, 1, 1), K.mat('cloth', '#ffffff'), vs)); G.add(inst(K, new THREE.BoxGeometry(1, 1, 1), K.mat('cloth', '#2a1a10'), st));
+  G.add(inst(K, new THREE.TorusGeometry(.06, .012, 6, 12, Math.PI), K.mat('cloth', '#2a1a10'), hd));
+  ['47', '112', '305'].forEach((n, i) => G.add(inst(K, new THREE.PlaneGeometry(.09, .13), M.std(K, 'paper', '#ffffff', { map: S.tex(K, 'tag' + n, 64, 96, (g, w, h) => { g.fillStyle = '#e8dcb8'; g.fillRect(0, 0, w, h); g.fillStyle = '#7a1a14'; g.fillRect(0, 0, w, 14); g.beginPath(); g.arc(w / 2, 7, 4, 0, 7); g.fillStyle = '#e8dcb8'; g.fill(); g.fillStyle = '#1a1410'; g.font = 'bold 30px "DejaVu Sans"'; g.textAlign = 'center'; g.fillText(n, w / 2, 62); g.font = '11px "DejaVu Sans"'; g.fillText('LUGGAGE', w / 2, 84); }) }), tags[i], { cast: false })));
+  // biển, đồng hồ tường, bảng giờ tàu
   const sg = plane(K, 2.8, .45, M.glow('#ffffff', { map: T.sign(K, 'lug', 'LEFT LUGGAGE', { bg: '#1a2a1e', fg: '#e8d8a8', glow: false, w: 768, h: 128, font: 'bold 64px "DejaVu Serif"', border: '#b89a58' }) }), 0, 2.9, -2.95); G.add(sg);
-  for (const x of [-1.8, 1.8]) G.add(hangingLamp(K, { y: H, len: .8, I: 4.5, dist: 6, color: '#ffc878', shade: '#3a4a3a', shadow: x < 0 }).translateX(x).translateZ(-2.2));
-  hemi(G, '#8a7a60', '#2a1e14', .18); G.add(motes(K, { n: 200, area: [5, 2.5, 3], c: [0, 1.6, -2.4], size: .012, op: .4 }));
-  return finish(G, { view: { pos: [1.4, 1.62, 2.9], aim: [-.2, 1.25, -3.2], fov: 44 }, ownLights: true, aper: 7, atmo: atmo({ bg: '#000', envI: .1 }) });
+  const clk = new THREE.Group(); clk.position.set(-W / 2 + .06, 2.4, -2.4); clk.rotation.y = Math.PI / 2; clk.add(K.cyl(.32, .32, .06, K.mat('wood', '#3a2212'), 0, 0, 0, 32).rotateX(Math.PI / 2));
+  clk.add(plane(K, .52, .52, M.std(K, 'paper', '#ffffff', { map: S.tex(K, 'clockface', 128, 128, (g, w, h) => { g.fillStyle = '#efe6cc'; g.beginPath(); g.arc(64, 64, 62, 0, 7); g.fill(); g.fillStyle = '#1a1410'; g.font = 'bold 14px "DejaVu Serif"'; g.textAlign = 'center'; g.textBaseline = 'middle'; for (let k = 1; k <= 12; k++) { const a = k / 12 * Math.PI * 2; g.fillText(String(k), 64 + Math.sin(a) * 48, 64 - Math.cos(a) * 48); } g.lineWidth = 4; g.strokeStyle = '#1a1410'; g.beginPath(); g.moveTo(64, 64); g.lineTo(64 + 22, 64 - 18); g.stroke(); g.lineWidth = 2.5; g.beginPath(); g.moveTo(64, 64); g.lineTo(64 - 6, 64 - 44); g.stroke(); }) }), 0, 0, .035)); G.add(clk);
+  const tt = plane(K, 1.4, 1.0, M.std(K, 'paper', '#ffffff', { map: S.tex(K, 'timetable', 256, 184, (g, w, h) => { g.fillStyle = '#1e2a22'; g.fillRect(0, 0, w, h); g.fillStyle = '#e8d8a8'; g.font = 'bold 18px "DejaVu Serif"'; g.textAlign = 'center'; g.fillText('DEPARTURES', w / 2, 24); g.font = '13px "DejaVu Sans Mono"'; g.textAlign = 'left';
+    [['06.15', 'ADELAIDE'], ['07.40', 'GLENELG'], ['09.05', 'BRIGHTON'], ['11.30', 'MELBOURNE'], ['14.20', 'PORT PIRIE'], ['17.45', 'HENLEY BCH'], ['21.10', 'OVERLAND']].forEach(([t, d], k) => { g.fillText(t, 14, 52 + k * 18); g.fillText(d, 80, 52 + k * 18); }); g.strokeStyle = '#b89a58'; g.lineWidth = 3; g.strokeRect(3, 3, w - 6, h - 6); }) }), W / 2 - .065, 1.9, -2.6); tt.rotation.y = -Math.PI / 2; G.add(tt);
+  G.add(K.box(.04, 1.08, 1.48, K.mat('wood', '#4a301c'), W / 2 - .03, 1.9, -2.6));
+  for (const x of [-1.8, 1.8]) G.add(hangingLamp(K, { y: H, len: .8, I: 9, dist: 8, color: '#ffc878', shade: '#3a4a3a', shadow: x < 0 }).translateX(x).translateZ(-2.2));
+  G.add(pointL('#ffd8a0', 3.5, 7, [.5, 2.6, 1.2], { decay: 1.6 }));   // ánh đèn sảnh phía sau máy quay soi mặt quầy
+  hemi(G, '#b0a080', '#4a3a28', .45); G.add(motes(K, { n: 200, area: [5, 2.5, 3], c: [0, 1.6, -2.4], size: .012, op: .4 }));
+  return finish(G, { view: { pos: [1.4, 1.62, 2.9], aim: [-.2, 1.25, -3.2], fov: 46 }, ownLights: true, aper: 7, atmo: atmo({ bg: '#000', envI: .18 }) });
 } };
 
 const BC013 = { name: 'Trang trại Bavaria 1920s', build(K, o = {}) {
@@ -339,31 +357,46 @@ const BC016 = { name: 'Con đường đất vắng có xe đậu', async build(K
     light: { sun: '#8a9cc8', sunI: .6, sunDir: [-10, 14, -6], fill: .22, sky: '#2a3450', ground: '#0a0a0c', rim: '#5a70a0', rimI: .4, shadowExtent: 16, sunTarget: [0, 0, -6] }, atmo: atmo({ fog: ['#0a0e16', 10, 80], envI: .06 }) });
 } };
 
-const BC017 = { name: 'Phố San Francisco đêm 1969', build(K, o = {}) {
-  const G = new THREE.Group(); G.add(night('#05070c', '#1c2430', '#06070a', 0));
+const BC017 = { name: 'Phố San Francisco đêm 1969', async build(K, o = {}) {
+  const G = new THREE.Group(); G.add(night('#070a12', '#2a3242', '#08090c', .2, [.3, .3, 1]));
   const slope = .17, SY = z => -z * slope;   // phố dốc đi lên về phía -z
-  const st = new THREE.Mesh(new THREE.PlaneGeometry(10, 80), M.wet(K, '#2a2a2c', T.noise(K, 'asph', '#3a3a3c', 20, [4, 30]), .3)); st.rotation.x = -Math.PI / 2 + Math.atan(slope); st.position.set(0, SY(-30), -30); st.receiveShadow = true; G.add(st);
-  for (const sx of [-1, 1]) { const sw = K.box(2.6, .2, 80, K.mat('stone', '#5a5856'), sx * 6.3, SY(-30) + .1, -30); sw.rotation.x = Math.atan(slope); G.add(sw); }
-  // dãy nhà Victorian bước bậc theo dốc, cửa sổ lồi (bay window)
-  const cols = ['#6a5a6a', '#5a6a6a', '#7a6a52', '#5a5a70', '#6a5248', '#62705a'];
+  const st = new THREE.Mesh(new THREE.PlaneGeometry(10, 80), M.wet(K, '#3a3a3e', T.noise(K, 'asph', '#4a4a4c', 20, [4, 30]), .3)); st.rotation.x = -Math.PI / 2 + Math.atan(slope); st.position.set(0, SY(-30), -30); st.receiveShadow = true; G.add(st);
+  // vạch kẻ giữa đường + đường ray cáp treo (cable car)
+  const lane = []; for (let i = 0; i < 14; i++) { const z = 6 - i * 5.5; lane.push({ p: [0, SY(z) + .012, z], r: [Math.atan(slope), 0, 0] }); } G.add(inst(K, new THREE.BoxGeometry(.12, .01, 2.4), K.mat('paint', '#c8b060'), lane, { cast: false }));
+  for (const rx of [-1.7, -.9, .9, 1.7]) { const rl = K.box(.07, .02, 80, K.mat('metal', '#7a7a80', { rough: .3 }), rx, SY(-30) + .01, -30); rl.rotation.x = Math.atan(slope); G.add(rl); }
+  for (const sx of [-1, 1]) { const sw = K.box(2.6, .2, 80, K.mat('stone', '#77736e'), sx * 6.3, SY(-30) + .1, -30); sw.rotation.x = Math.atan(slope); G.add(sw); }
+  // dãy nhà Victorian "Painted Ladies": bay window ba mặt, mái đầu hồi dốc, phào chỉ trắng, bậc thềm
+  const cols = ['#c0a0c0', '#90bcbc', '#d0b880', '#9a9ac8', '#c89484', '#a0c098'];
+  const trim = K.mat('wood', '#c8c0b0'), roofM = K.mat('stone', '#2e2a2c'), brk = [], steps = [];
   for (const sx of [-1, 1]) for (let i = 0; i < 10; i++) { const z = 6 - i * 6.2, y = SY(z) - 1.2, x = sx * 7.8; const h = new THREE.Group(); h.position.set(x, y, z); h.rotation.y = -sx * Math.PI / 2;
     const c = cols[(i + (sx > 0 ? 3 : 0)) % 6]; const bm = M.std(K, 'wood', '#ffffff', { map: T.planks(K, c, [1, 6], { n: 16 }) });
-    h.add(K.box(6, 8.5, 6, bm, 0, 4.25, -3)); for (const yy of [2.6, 5.6]) { const bw = K.box(2.2, 2.2, .8, bm, -1.2, yy, .35); h.add(bw); const lit = ((i * 7 + yy * 3 + (sx > 0 ? 5 : 0)) % 5) < 2;
-      h.add(plane(K, 1.6, 1.5, M.glow(lit ? '#ffb868' : '#14181e', { tm: !lit }), -1.2, yy, .76)); for (const k of [-.55, .55]) h.add(K.box(.06, 1.6, .06, K.mat('wood', '#e8e0d0'), -1.2 + k, yy, .8)); }
-    h.add(K.box(6.3, .5, 1, K.mat('wood', '#e0d8c8'), 0, 8.6, .2)); h.add(door(K, .95, 2.2, '#3a2a22').translateX(1.6).translateY(.9).translateZ(.02)); G.add(h); }
-  // đèn đường natri cam
-  for (let i = 0; i < 5; i++) { const z = 4 - i * 11, sx = i % 2 ? 1 : -1; const l = sodiumLamp(K, { h: 6.5, arm: 1.8, I: 24, dist: 18, shadow: i === 0 }); l.position.set(sx * 5.4, SY(z), z); l.rotation.y = sx > 0 ? Math.PI : 0; G.add(l); }
-  const c1 = carShape(K, { color: '#4a3a30', lights: false }); c1.position.set(-3.6, SY(-8) + .02, -8); c1.rotation.x = Math.atan(slope); G.add(c1);
-  G.add(fogLayers(K, { n: 18, area: [24, 70], y: [1, 9], size: [14, 5], color: '#8a8478', op: .35, c: [0, -28], drift: .3 }));
-  hemi(G, '#2a3240', '#0a0806', .15);
-  return finish(G, { view: { pos: [1.6, 1.6, 9], aim: [-.4, 4.2, -18], fov: 42 }, ownLights: true, times: [0, 3], aper: 4, atmo: atmo({ fog: ['#2a2826', 6, 60], envI: .06 }) });
+    h.add(K.box(6, 8.5, 6, bm, 0, 4.25, -3));
+    const rf = gableRoof(K, 6.4, 6, 3.4, roofM, .35); rf.rotation.y = Math.PI / 2; rf.position.set(0, 8.5, -3); h.add(rf);
+    const gw = gableWall(K, 6, 3.4, bm); gw.position.set(0, 8.5, .02); h.add(gw);
+    const attic = ((i * 3 + (sx > 0 ? 1 : 0)) % 4) === 0; h.add(plane(K, .7, .9, M.glow(attic ? '#ffc070' : '#1a1e26', { tm: !attic }), 0, 9.6, .05)); h.add(K.box(.9, .08, .08, trim, 0, 9.1, .07));
+    for (const yy of [2.6, 5.6]) { // bay window 3 mặt
+      h.add(K.box(1.6, 2.3, .85, bm, -1.2, yy, .42)); for (const s2 of [-1, 1]) { const side = K.box(.75, 2.3, .06, bm, -1.2 + s2 * 1.0, yy, .3); side.rotation.y = s2 * .75; h.add(side); }
+      const lit = ((i * 7 + yy * 3 + (sx > 0 ? 5 : 0)) % 5) < 2; h.add(plane(K, 1.2, 1.5, M.glow(lit ? '#ffbe72' : '#1a1e26', { tm: !lit }), -1.2, yy, .86));
+      for (const k of [-.4, .4]) h.add(K.box(.05, 1.6, .05, trim, -1.2 + k, yy, .88)); h.add(K.box(2.5, .14, 1.05, trim, -1.2, yy + 1.22, .38)); h.add(K.box(2.3, .12, .95, trim, -1.2, yy - 1.2, .38));
+      if (lit && yy < 4) h.add(pointL('#ffb060', 1.6, 5, [-1.2, yy, 1.6], { decay: 2 })); }
+    h.add(K.box(6.4, .35, .7, trim, 0, 8.4, .2)); for (let k = 0; k < 4; k++) brk.push({ p: [x - sx * .35, y + 8.1, z + (-2.4 + k * 1.6)] });
+    h.add(door(K, .95, 2.2, '#3a2a22').translateX(1.6).translateY(.9).translateZ(.02)); h.add(K.box(1.3, .1, .6, trim, 1.6, 3.25, .3));
+    for (let k = 0; k < 4; k++) steps.push({ p: [x - sx * (.5 + k * .3), y + .8 - k * .22, z + 1.6], r: [0, -sx * Math.PI / 2, 0] });
+    G.add(h); }
+  G.add(inst(K, new THREE.BoxGeometry(.6, .35, .14), trim, brk)); G.add(inst(K, new THREE.BoxGeometry(1.2, .22, .3), K.mat('stone', '#8a8478'), steps));
+  // đèn đường natri cam + trăng sau lưng tạo viền
+  for (let i = 0; i < 5; i++) { const z = 4 - i * 11, sx = i % 2 ? 1 : -1; const l = sodiumLamp(K, { h: 6.5, arm: 1.8, I: 42, dist: 24, shadow: i < 2 }); l.position.set(sx * 5.4, SY(z), z); l.rotation.y = sx > 0 ? Math.PI : 0; G.add(l); }
+  const c1 = await vehicle(K, o.car || 'PT005', { style: 'mid', color: '#4a3a30' }); c1.position.set(-3.6, SY(-8) + .02, -8); c1.rotation.x = Math.atan(slope); c1.rotation.y = Math.PI; G.add(c1);
+  G.add(fogLayers(K, { n: 18, area: [24, 70], y: [2, 11], size: [14, 5], color: '#9a8e7c', op: .3, c: [0, -30], drift: .3 }));
+  hemi(G, '#4a5468', '#1a140e', .42); dirL(G, '#8a9ac8', .55, [6, 14, 30], { target: [0, 4, -15], ext: 30, shadow: false });
+  return finish(G, { view: { pos: [1.4, 1.7, 10], aim: [-.4, 5.6, -18], fov: 50 }, ownLights: true, times: [0, 3], aper: 4, atmo: atmo({ fog: ['#3e3830', 10, 85], envI: .16 }) });
 } };
 
 const BC018 = { name: 'Phố French Quarter 1919', build(K, o = {}) {
-  const G = new THREE.Group(); G.add(night('#05060a', '#1c1e26', '#050506', .4));
-  G.add(floorPlane(K, 9, 80, M.wet(K, '#3a3836', T.cobble(K, '#545250', [6, 50], 1), .2)).translateZ(-25));
-  for (const sx of [-1, 1]) G.add(K.box(2, .18, 80, K.mat('stone', '#4a4846'), sx * 5.5, .09, -25));
-  const cols = ['#8a6a50', '#6a7a70', '#9a8060', '#7a5a5a', '#c0a070', '#6a6a80'];
+  const G = new THREE.Group(); G.add(night('#070a12', '#2a2e3a', '#08080a', .4, [.3, .35, 1]));
+  G.add(floorPlane(K, 9, 80, M.wet(K, '#6a6460', T.cobble(K, '#7a746c', [6, 50], 1), .28)).translateZ(-25));
+  for (const sx of [-1, 1]) G.add(K.box(2, .18, 80, K.mat('stone', '#6a6660'), sx * 5.5, .09, -25));
+  const cols = ['#c09070', '#88a898', '#d0b080', '#b07a70', '#e0c088', '#9090b0'];
   const railGeo = merge([tg(new THREE.BoxGeometry(5.6, .05, .05), 0, 1, 0), tg(new THREE.BoxGeometry(5.6, .05, .05), 0, .1, 0), ...Array.from({ length: 28 }, (_, i) => tg(new THREE.CylinderGeometry(.012, .012, .9, 4), -2.7 + i * .2, .55, 0)), ...Array.from({ length: 14 }, (_, i) => tg(new THREE.TorusGeometry(.08, .01, 4, 10), -2.6 + i * .4, .78, 0))]);
   const rails = [], posts = [], decks = [];
   for (const sx of [-1, 1]) for (let i = 0; i < 9; i++) { const z = 4 - i * 6.2, x = sx * 6.5; const h = new THREE.Group(); h.position.set(x, 0, z); h.rotation.y = -sx * Math.PI / 2;
@@ -373,37 +406,57 @@ const BC018 = { name: 'Phố French Quarter 1919', build(K, o = {}) {
       h.add(plane(K, .95, f === 0 ? 2.6 : 2.3, M.glow(lit ? '#ffb05a' : '#121416', { tm: !lit }), wx, f * 3.6 + (f === 0 ? 1.4 : 1.5), .01)); for (const s2 of [-1, 1]) h.add(K.box(.38, f === 0 ? 2.6 : 2.3, .04, K.mat('wood', '#2a4a3a'), wx + s2 * .68, f * 3.6 + (f === 0 ? 1.4 : 1.5), .03)); }
     for (let f = 1; f < fl; f++) { const y = f * 3.6; decks.push({ p: [x - sx * 1.05, y - .02, z], r: [0, -sx * Math.PI / 2, 0] }); rails.push({ p: [x - sx * 2.1, y, z], r: [0, Math.PI / 2, 0] });
       for (const k of [-2.7, 0, 2.7]) posts.push({ p: [x - sx * 2.1, y / 2 + (f - 1) * 0, z + k], s: [1, y, 1] }); }
+    h.add(K.box(6.2, .3, .35, K.mat('stone', '#d8ccb4'), 0, fl * 3.6 + .15, .1)); h.add(K.box(6, (i % 3) * .3 + .4, .2, wm, 0, fl * 3.6 + .5 + (i % 3) * .15, -.1));
+    if ((i + (sx > 0 ? 1 : 0)) % 2 === 0) h.add(pointL('#ffa850', 2.2, 6, [0, 1.6, 1.4], { decay: 2 }));
     G.add(h); }
   G.add(inst(K, new THREE.BoxGeometry(6, .1, 2.1), K.mat('wood', '#2a2420'), decks)); G.add(inst(K, railGeo, K.mat('metal', '#141414', { rough: .6 }), rails));
   G.add(inst(K, new THREE.CylinderGeometry(.05, .05, 1, 6), K.mat('metal', '#141414'), posts.map(p => ({ p: [p.p[0], p.s[1] / 2, p.p[2]], s: [1, p.s[1], 1] }))));
-  for (let i = 0; i < 4; i++) { const z = 3 - i * 12, sx = i % 2 ? 1 : -1; const l = gasLamp(K, { h: 3.4, I: 7, dist: 11, shadow: i === 0 }); l.position.set(sx * 5.2, .18, z); G.add(l); }
-  G.add(fogLayers(K, { n: 14, area: [14, 60], y: [.5, 5], size: [10, 4], color: '#6a6458', op: .22, c: [0, -20] }));
-  hemi(G, '#2a3040', '#0c0a08', .14);
-  return finish(G, { view: { pos: [2.2, 1.6, 9], aim: [-1.2, 2.8, -14], fov: 42 }, ownLights: true, aper: 4, atmo: atmo({ fog: ['#141210', 8, 55], envI: .06 }) });
+  for (let i = 0; i < 6; i++) { const z = 3 - i * 8, sx = i % 2 ? 1 : -1; const l = gasLamp(K, { h: 2.9, I: 22, dist: 15, shadow: i < 2 }); l.position.set(sx * 3.95, .18, z); G.add(l); }
+  G.add(fogLayers(K, { n: 14, area: [14, 60], y: [.5, 5], size: [10, 4], color: '#8a8070', op: .2, c: [0, -20] }));
+  hemi(G, '#4a5468', '#1a140e', .4); dirL(G, '#8a9ac8', .5, [5, 12, 30], { target: [0, 2, -12], ext: 30, shadow: false });
+  return finish(G, { view: { pos: [2.2, 1.6, 9], aim: [-1.2, 2.8, -14], fov: 42 }, ownLights: true, aper: 4, atmo: atmo({ fog: ['#2a2620', 12, 70], envI: .16 }) });
 } };
 
 const BC019 = { name: 'Phòng khách nhà gỗ cổ', build(K, o = {}) {
   const G = new THREE.Group(), W = 5.4, D = 5, H = 3.1;
-  G.add(room(K, { w: W, d: D, h: H, wall: M.std(K, 'paper', '#ffffff', { map: T.wallpaper(K, '#3a2a28', '#6a4a3a', [5, 3]) }), floor: M.std(K, 'wood', '#ffffff', { map: T.planks(K, '#3a2416', [4, 4], { n: 12 }) }), ceil: K.mat('stone', '#b0a490'), z: -1 }));
-  for (const [x, z, ry, l] of [[0, -3.48, 0, W], [-W / 2 + .02, -1, Math.PI / 2, D], [W / 2 - .02, -1, -Math.PI / 2, D]]) { const ws = K.box(l, .9, .03, K.mat('wood', '#2e1c12'), x, .45, z); ws.rotation.y = ry; G.add(ws); const rl = K.box(l, .05, .05, K.mat('wood', '#2e1c12'), x, .92, z); rl.rotation.y = ry; G.add(rl); }
-  const rug = K.box(3, .01, 2.2, K.mat('cloth', '#5a1e1a'), 0, .005, -.8); G.add(rug); G.add(K.box(2.7, .012, 1.9, K.mat('cloth', '#2a2a40'), 0, .006, -.8));
-  // lò sưởi
-  const fp = new THREE.Group(); fp.position.set(0, 0, -3.3); fp.add(K.box(1.8, 1.2, .35, K.mat('stone', '#5a4a40'), 0, .6, 0)); fp.add(K.box(.9, .75, .1, M.glow('#0a0604'), 0, .4, .14)); fp.add(K.box(2.1, .08, .48, K.mat('wood', '#2a1810'), 0, 1.24, .05));
-  fp.add(K.box(.7, .9, .04, new THREE.MeshPhysicalMaterial({ color: '#1a1a1c', roughness: .08, metalness: .8 }), 0, 1.85, -.1)); fp.add(K.box(.8, 1, .03, K.mat('metal', '#8a6a30'), 0, 1.85, -.12));
-  const clock = K.box(.25, .32, .12, K.mat('wood', '#3a2418'), -.6, 1.44, .05); fp.add(clock); G.add(fp);
-  // ghế bọc nhung + bàn tròn đèn dầu
-  const vel = K.mat('cloth', '#5a1a20'); const arm = (x, z, ry) => { const a = new THREE.Group(); a.position.set(x, 0, z); a.rotation.y = ry; a.add(K.box(.8, .42, .75, vel, 0, .3, 0)); a.add(K.box(.8, .75, .18, vel, 0, .75, -.3)); for (const s of [-1, 1]) a.add(K.box(.14, .25, .7, vel, s * .38, .6, .02));
-    for (const [lx, lz] of [[-.33, -.3], [.33, -.3], [-.33, .3], [.33, .3]]) a.add(K.cyl(.025, .02, .12, K.mat('wood', '#2a1810'), lx, .06, lz, 6)); G.add(a); };
-  arm(-1.3, -1.6, .6); arm(1.4, -1.3, -.7);
-  const rt = new THREE.Group(); rt.position.set(.1, 0, -.6); rt.add(K.cyl(.42, .42, .04, K.mat('wood', '#3a2214'), 0, .72, 0, 24)); rt.add(K.cyl(.04, .06, .7, K.mat('wood', '#3a2214'), 0, .35, 0, 8)); rt.add(K.cyl(.22, .26, .04, K.mat('wood', '#3a2214'), 0, .02, 0, 12));
-  rt.add(K.cyl(.07, .09, .12, K.mat('metal', '#9a7a3a'), 0, .8, 0, 12)); const chim = K.cyl(.035, .05, .22, new THREE.MeshPhysicalMaterial({ color: '#ffe8c0', roughness: .1, transmission: .6, transparent: true }), 0, .97, 0, 12); rt.add(chim);
-  const fl = bulb(K, '#ffb050', .02, .35); fl.position.y = .92; rt.add(fl); rt.add(pointL('#ffa848', 4.5, 7, [0, .98, 0], { shadow: true, decay: 1.6 })); G.add(rt);
-  // cửa sổ rèm, khung ảnh
-  const win = windowPane(K, 1, 1.7, { glow: '#1a2436', frame: '#e8e0d0', cols: 2, rows: 3 }); win.position.set(W / 2 - .05, 1.5, -1.4); win.rotation.y = -Math.PI / 2; G.add(win);
-  for (const sz of [-1, 1]) { const c = new THREE.Mesh(curtainGeo(.5, 2.4), K.mat('cloth', '#3a2a1a')); c.position.set(W / 2 - .12, 1.4, -1.4 + sz * .8); c.rotation.y = -Math.PI / 2; G.add(c); }
-  for (const [x, y, w, h] of [[-1.6, 1.8, .5, .65], [-.9, 2.0, .35, .45], [1.1, 1.9, .55, .4]]) { G.add(K.box(w, h, .03, K.mat('wood', '#5a3a18'), x, y, -3.47)); G.add(plane(K, w * .75, h * .75, K.mat('paper', '#4a4038'), x, y, -3.45)); }
-  hemi(G, '#3a3a50', '#1a100a', .1);
-  return finish(G, { view: { pos: [1.7, 1.5, 1.6], aim: [-.4, 1.0, -2.4], fov: 46 }, ownLights: true, aper: 8, atmo: atmo({ bg: '#000', envI: .07 }) });
+  // tường ván gỗ ghép ngang (nhà gỗ cuối TK19), nửa trên dán giấy hoa văn nhạt
+  const plank = M.std(K, 'wood', '#ffffff', { map: T.planks(K, '#7a5a3a', [1, 6], { n: 14 }) });
+  G.add(room(K, { w: W, d: D, h: H, wall: M.std(K, 'paper', '#ffffff', { map: T.wallpaper(K, '#7a6248', '#a08460', [5, 3]) }), floor: M.std(K, 'wood', '#ffffff', { map: T.planks(K, '#6a4426', [4, 4], { n: 12 }) }), ceil: plank, z: -1 }));
+  for (const [x, z, ry, l] of [[0, -3.47, 0, W], [-W / 2 + .03, -1, Math.PI / 2, D], [W / 2 - .03, -1, -Math.PI / 2, D]]) { const ws = K.box(l, 1.1, .03, plank, x, .55, z); ws.rotation.y = ry; G.add(ws); const rl = K.box(l, .06, .06, K.mat('wood', '#3a2414'), x, 1.12, z); rl.rotation.y = ry; G.add(rl); const cr = K.box(l, .12, .08, K.mat('wood', '#3a2414'), x, H - .06, z); cr.rotation.y = ry; G.add(cr); }
+  // xà gỗ trần lộ + cột góc
+  G.add(inst(K, new THREE.BoxGeometry(W, .2, .18), K.mat('wood', '#3a2616'), [-.2, -1.6, -3.0].map(z => ({ p: [0, H - .1, z] }))));
+  for (const x of [-W / 2 + .1, W / 2 - .1]) G.add(K.box(.18, H, .18, K.mat('wood', '#3a2616'), x, H / 2, -3.4));
+  const rug = K.box(3, .01, 2.2, K.mat('cloth', '#7a2a22'), 0, .005, -.8); G.add(rug); G.add(K.box(2.7, .012, 1.9, K.mat('cloth', '#26263a'), 0, .006, -.8));
+  // lò sưởi gạch, than hồng
+  const fp = new THREE.Group(); fp.position.set(0, 0, -3.3); fp.add(K.box(1.8, 1.2, .35, M.std(K, 'stone', '#ffffff', { map: T.brick(K, '#7a4a38', [3, 3]) }), 0, .6, 0)); fp.add(K.box(.9, .75, .1, M.glow('#120806'), 0, .4, .14));
+  fp.add(K.box(.6, .08, .12, M.glow('#ff6a20'), 0, .12, .16)); fp.add(pointL('#ff7a30', 2.4, 4, [0, .35, .6], { decay: 2 }));
+  fp.add(K.box(2.1, .08, .48, K.mat('wood', '#4a2a16'), 0, 1.24, .05));
+  fp.add(K.box(.7, .9, .04, new THREE.MeshPhysicalMaterial({ color: '#3a3a3e', roughness: .15, metalness: .8 }), 0, 1.85, -.1)); fp.add(K.box(.8, 1, .03, K.mat('metal', '#a8843a'), 0, 1.85, -.12));
+  fp.add(K.box(.25, .32, .12, K.mat('wood', '#5a3420'), -.6, 1.44, .05)); fp.add(K.cyl(.08, .08, .01, K.mat('paper', '#e8e0c8'), -.6, 1.48, .115, 16).rotateX(Math.PI / 2));
+  for (const x of [.55, .75]) fp.add(K.cyl(.03, .04, .22, K.mat('metal', '#a8843a'), x, 1.39, .05, 8)); G.add(fp);
+  // ghế bành lưng cánh (wingback) bọc nhung, chân tiện
+  const vel = K.mat('cloth', '#621a20'), leg = K.mat('wood', '#3a2010');
+  const arm = (x, z, ry) => { const a = new THREE.Group(); a.position.set(x, 0, z); a.rotation.y = ry;
+    a.add(K.box(.78, .2, .72, vel, 0, .32, 0)); a.add(K.box(.68, .1, .62, K.mat('cloth', '#6e2026'), 0, .46, .03));
+    a.add(K.box(.78, .72, .16, vel, 0, .78, -.3)); const top = K.cyl(.09, .09, .78, vel, 0, 1.14, -.3, 12); top.rotation.z = Math.PI / 2; a.add(top);
+    for (const sd of [-1, 1]) { a.add(K.box(.12, .24, .64, vel, sd * .39, .55, .02)); const rl = K.cyl(.07, .07, .64, vel, sd * .39, .67, .02, 10); rl.rotation.x = Math.PI / 2; a.add(rl); const wing = K.box(.08, .5, .26, vel, sd * .37, .98, -.2); wing.rotation.y = sd * .2; a.add(wing); }
+    for (const [lx, lz] of [[-.32, -.28], [.32, -.28], [-.32, .28], [.32, .28]]) a.add(K.cyl(.03, .018, .22, leg, lx, .11, lz, 8)); G.add(a); };
+  arm(-1.35, -1.7, .55); arm(1.15, -1.6, -.6);
+  // bàn tròn + đèn dầu kiểu cổ (bình dầu tròn, ống thuỷ tinh phình)
+  const rt = new THREE.Group(); rt.position.set(-.05, 0, -1.0); rt.add(K.cyl(.42, .42, .04, K.mat('wood', '#5a3218'), 0, .72, 0, 24)); rt.add(K.cyl(.04, .06, .7, K.mat('wood', '#5a3218'), 0, .35, 0, 8)); rt.add(K.cyl(.22, .26, .04, K.mat('wood', '#5a3218'), 0, .02, 0, 12));
+  rt.add(K.box(.55, .005, .55, K.mat('cloth', '#e8e0d0'), 0, .743, 0));
+  const brass = K.mat('metal', '#b8903a', { rough: .3 }); rt.add(K.cyl(.07, .09, .03, brass, 0, .76, 0, 16)); const font = K.sph(.08, new THREE.MeshPhysicalMaterial({ color: '#c88a3a', roughness: .2, transmission: .3, transparent: true }), 0, .84, 0, 16); font.scale.y = .8; rt.add(font); rt.add(K.cyl(.04, .05, .05, brass, 0, .91, 0, 12));
+  const prof = [[.03, 0], [.045, .03], [.06, .08], [.055, .13], [.03, .18], [.026, .26]].map(([r, y]) => new THREE.Vector2(r, y));
+  const chim = new THREE.Mesh(new THREE.LatheGeometry(prof, 16), new THREE.MeshPhysicalMaterial({ color: '#fff0d0', roughness: .05, transmission: .7, transparent: true, opacity: .6, side: THREE.DoubleSide })); chim.position.y = .935; rt.add(chim);
+  const fl = bulb(K, '#ffb050', .018, .4); fl.position.y = 1.0; rt.add(fl); rt.add(pointL('#ffa848', 7, 8, [0, 1.02, 0], { shadow: true, decay: 1.5 }));
+  rt.add(K.box(.16, .03, .22, K.mat('paper', '#5a2a1a'), .22, .76, .1)); G.add(rt);
+  // cửa sổ rèm (ánh trăng xanh lọt vào), khung ảnh chân dung
+  const win = windowPane(K, 1, 1.7, { glow: '#5a7090', frame: '#e8e0d0', cols: 2, rows: 3 }); win.position.set(W / 2 - .05, 1.6, -1.0); win.rotation.y = -Math.PI / 2; G.add(win);
+  for (const sz of [-1, 1]) { const c = new THREE.Mesh(curtainGeo(.5, 2.4), K.mat('cloth', '#6a4a2a')); c.position.set(W / 2 - .12, 1.5, -1.0 + sz * .8); c.rotation.y = -Math.PI / 2; G.add(c); }
+  addLight(G, spotL('#8aa4d0', 6, 9, [W / 2 + 1.5, 2.4, -1.0], [-.6, 0, -1.6], .5, { pen: .5, shadow: true }));
+  for (const [x, y, w, h] of [[-1.6, 1.9, .5, .65], [-.95, 2.05, .35, .45], [1.15, 1.95, .55, .4]]) { G.add(K.box(w, h, .03, K.mat('wood', '#8a6a28'), x, y, -3.47)); G.add(plane(K, w * .75, h * .75, K.mat('paper', '#6a5a48'), x, y, -3.45)); }
+  hemi(G, '#8a7a68', '#2a1a10', .38);
+  return finish(G, { view: { pos: [.5, 1.5, 1.9], aim: [-.1, 1.0, -2.4], fov: 50 }, ownLights: true, aper: 8, atmo: atmo({ bg: '#000', envI: .16 }) });
 } };
 
 const BC020 = { name: 'Đồi Vintém đêm', build(K, o = {}) {

@@ -1,7 +1,7 @@
 {
  "id": "FX010",
  "name": "Diễn hoạt mật mã: ký tự bay lên, xoay, xếp thành bản giải",
- "buildMs": 78,
+ "buildMs": 130,
  "tris": 14,
  "meshes": 2,
  "size": [
@@ -16,6 +16,6 @@
   3.6
  ],
  "ok": true,
- "renderMs": 1652,
+ "renderMs": 1752,
  "errors": []
 }

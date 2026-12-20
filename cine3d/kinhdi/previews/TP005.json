@@ -1,9 +1,9 @@
 {
  "id": "TP005",
  "name": "Áo khoác nữ châu Âu 1970",
- "buildMs": 87,
- "tris": 13204,
- "meshes": 79,
+ "buildMs": 93,
+ "tris": 13852,
+ "meshes": 84,
  "size": [
   16,
   6.01,
@@ -14,6 +14,6 @@
   1
  ],
  "ok": true,
- "renderMs": 1860,
+ "renderMs": 1994,
  "errors": []
 }

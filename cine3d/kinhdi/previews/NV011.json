@@ -1,9 +1,9 @@
 {
  "id": "NV011",
  "name": "Thám tử Mỹ 1960s–70s",
- "buildMs": 90,
- "tris": 15544,
- "meshes": 94,
+ "buildMs": 99,
+ "tris": 16192,
+ "meshes": 99,
  "size": [
   16,
   6.01,
@@ -14,6 +14,6 @@
   1
  ],
  "ok": true,
- "renderMs": 2022,
+ "renderMs": 2107,
  "errors": []
 }

@@ -1,7 +1,7 @@
 {
  "id": "PT002",
  "name": "Tàu hỏa hơi nước + toa gỗ",
- "buildMs": 103,
+ "buildMs": 143,
  "tris": 30004,
  "meshes": 459,
  "size": [
@@ -14,6 +14,6 @@
   1
  ],
  "ok": true,
- "renderMs": 1850,
+ "renderMs": 1994,
  "errors": []
 }

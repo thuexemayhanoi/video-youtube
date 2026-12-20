@@ -24,7 +24,7 @@ export const CAST = {
   NV014: { sex: 'f', age: 46, skin: SKIN.medium, hair: 'bun', hairColor: HAIR.dark, outfit: 'TP011', expr: 'worried', seed: 17 },
   NV015: { sex: 'm', age: 31, skin: SKIN.olive, hair: 'combed', hairColor: HAIR.black, outfit: 'TP012', backOnly: true, seed: 18 },
   NV016: { sex: 'm', age: 48, build: 1.12, skin: SKIN.tan, hair: 'under-hat', hairColor: HAIR.black, beard: 'moustache', outfit: 'TP013', seed: 19, expr: 'focused' },
-  NV017: { sex: 'm', age: 36, build: 1.12, skin: SKIN.fair, hair: 'under-hat', hairColor: HAIR.chestnut, beard: 'mutton', outfit: 'TP014', seed: 20 },
+  NV017: { sex: 'm', age: 36, build: 1.12, skin: SKIN.fair, hair: 'under-hat', hairColor: HAIR.chestnut, beard: 'full', outfit: 'TP014', seed: 20 },
   NV018: { sex: 'm', age: 40, skin: SKIN.light, hair: 'under-hat', hairColor: HAIR.brown, beard: 'trim', outfit: 'TP015', expr: 'focused', seed: 21 },
   NV019: { group: [
     { sex: 'm', age: 26, skin: SKIN.fair, hair: 'crop', hairColor: HAIR.auburn, outfit: 'keeperKnit', x: -.75, ry: .2, seed: 22 },
@@ -85,7 +85,7 @@ export function buildChar(K, spec, extra = {}) {
 // preview: 2 mốc (3/4 trước + 3/4 sau) quay nhân vật; sàn + phông tối; ánh sáng phòng studio điện ảnh
 export function showChars(K, spec, o = {}) {
   const root = new THREE.Group(), list = spec.group || [spec], chars = [];
-  setLOD(list.length >= 4 ? .55 : list.length === 3 ? .8 : 1);
+  setLOD(list.length >= 5 ? .4 : list.length === 4 ? .55 : list.length === 3 ? .8 : 1);
   for (const s of list) { const c = buildChar(K, { ...s, silhouette: spec.silhouette || s.silhouette }); const g = new THREE.Group(); g.add(c); g.position.x = s.x || 0; g.userData.ry = s.ry || 0; root.add(g); chars.push(c); }
   setLOD(1);
   root.add(stageFloor(K, { c: o.floor || '#2a2b2e' }), backdrop(K, { c: o.wall || '#1d2026' }));

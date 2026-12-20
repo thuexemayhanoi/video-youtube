@@ -1,9 +1,9 @@
 {
  "id": "TP014",
  "name": "Đồ thủy thủ thế kỷ 19",
- "buildMs": 180,
- "tris": 12302,
- "meshes": 74,
+ "buildMs": 131,
+ "tris": 12950,
+ "meshes": 79,
  "size": [
   16,
   6.01,
@@ -14,6 +14,6 @@
   1
  ],
  "ok": true,
- "renderMs": 2619,
+ "renderMs": 1934,
  "errors": []
 }

@@ -1,7 +1,7 @@
 {
  "id": "FX006",
  "name": "Mưa đêm xiên & giọt nước chảy trên kính",
- "buildMs": 113,
+ "buildMs": 91,
  "tris": 1012,
  "meshes": 16,
  "size": [
@@ -16,6 +16,6 @@
   3.9
  ],
  "ok": true,
- "renderMs": 2290,
+ "renderMs": 1992,
  "errors": []
 }

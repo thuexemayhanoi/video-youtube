@@ -1,7 +1,7 @@
 {
  "id": "FX008",
  "name": "Tia đèn hải đăng quét trong sương (có thể tắt đột ngột)",
- "buildMs": 103,
+ "buildMs": 79,
  "tris": 10616,
  "meshes": 9,
  "size": [
@@ -16,6 +16,6 @@
   5
  ],
  "ok": true,
- "renderMs": 2315,
+ "renderMs": 2096,
  "errors": []
 }

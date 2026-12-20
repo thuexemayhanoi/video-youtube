@@ -1,9 +1,9 @@
 {
  "id": "NV013",
  "name": "Nhạc công jazz New Orleans 1919",
- "buildMs": 96,
- "tris": 14336,
- "meshes": 99,
+ "buildMs": 94,
+ "tris": 14984,
+ "meshes": 104,
  "size": [
   16,
   6.01,
@@ -14,6 +14,6 @@
   1
  ],
  "ok": true,
- "renderMs": 1833,
+ "renderMs": 1978,
  "errors": []
 }

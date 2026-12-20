@@ -1,0 +1,18 @@
+{
+ "id": "DC043",
+ "name": "Máy ghi âm cassette 1980s",
+ "buildMs": 216,
+ "tris": 4304,
+ "meshes": 35,
+ "size": [
+  11.36,
+  6.05,
+  8.34
+ ],
+ "times": [
+  0
+ ],
+ "ok": true,
+ "renderMs": 3065,
+ "errors": []
+}

@@ -1,9 +1,9 @@
 {
  "id": "TP015",
  "name": "Áo thuyền trưởng 1870s",
- "buildMs": 119,
- "tris": 15698,
- "meshes": 103,
+ "buildMs": 127,
+ "tris": 16346,
+ "meshes": 108,
  "size": [
   16,
   6.01,
@@ -14,6 +14,6 @@
   1
  ],
  "ok": true,
- "renderMs": 2018,
+ "renderMs": 1931,
  "errors": []
 }

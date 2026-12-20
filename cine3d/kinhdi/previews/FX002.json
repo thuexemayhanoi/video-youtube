@@ -1,7 +1,7 @@
 {
  "id": "FX002",
  "name": "Sương mù thể tích trôi chậm (xám lạnh / vàng London)",
- "buildMs": 70,
+ "buildMs": 105,
  "tris": 378,
  "meshes": 9,
  "size": [
@@ -16,6 +16,6 @@
   3.9
  ],
  "ok": true,
- "renderMs": 2119,
+ "renderMs": 2868,
  "errors": []
 }

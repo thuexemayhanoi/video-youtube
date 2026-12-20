@@ -73,7 +73,7 @@ if 'PT' in cats: write('PT', [entry(i, 'PT', PT_SRC, *v) for i, v in PT.items()]
 if 'FX' in cats: write('FX', [entry(i, 'FX', FX_SRC, sc, iss, o, r) for i, (sc, iss, o, r) in FX.items()])
 if 'DH' in cats:
     try:
-        from dh_notes import DH  # ghi chú DH (graphics/dh_notes.py)
+        sys.path.insert(0, os.path.join(ROOT, 'cine3d/kinhdi/graphics')); from dh_notes import DH  # ghi chú DH (graphics/dh_notes.py)
     except Exception:
         DH = {}
     rows = []

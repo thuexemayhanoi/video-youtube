@@ -1,0 +1,18 @@
+{
+ "id": "DC044",
+ "name": "Túi dù quân dụng trên ghế máy bay",
+ "buildMs": 226,
+ "tris": 4024,
+ "meshes": 35,
+ "size": [
+  37.65,
+  22.08,
+  28.74
+ ],
+ "times": [
+  0
+ ],
+ "ok": true,
+ "renderMs": 2112,
+ "errors": []
+}

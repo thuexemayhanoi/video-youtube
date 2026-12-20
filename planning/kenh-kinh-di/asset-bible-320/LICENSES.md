@@ -23,6 +23,8 @@ Mọi tài sản đều dựng procedural bằng mã của dự án, tự sáng 
 | MIT (mã của dự án) | procedural three.js (kinhdi/lib/human.js) | 30 | TP001, TP002, TP003, TP004, TP005, TP006, TP007, TP008, TP009, TP010, TP011, TP012 … |
 | MIT (mã của dự án) | procedural three.js (kinhdi/fx.js: Points/InstancedMesh/shader GLSL tự viết) | 25 | FX001, FX002, FX003, FX004, FX005, FX006, FX007, FX008, FX009, FX010, FX011, FX012 … |
 | MIT (mã của dự án) | procedural three.js (kinhdi/pt.js + kinhdi/lib/ptkit.js), không logo/huy hiệu thật | 15 | PT001, PT002, PT003, PT004, PT005, PT006, PT007, PT008, PT009, PT010, PT011, PT012 … |
+| MIT (mã của dự án); bản đồ: Natural Earth (public domain) nếu có ghi | vẽ bằng Python PIL + numpy (kinhdi/graphics/make_dh.py), font DejaVu/Liberation, hoàn toàn procedural | 11 | DH002, DH003, DH004, DH005, DH006, DH007, DH009, DH010, DH011, DH012, DH015 |
+| MIT (mã của dự án) + Natural Earth (public domain) | vẽ bằng Python PIL (kinhdi/graphics/make_dh.py) + bờ biển Natural Earth 1:110m/1:50m (phạm vi công cộng, data/ne_simpl.json); font DejaVu | 4 | DH001, DH008, DH013, DH014 |
 | CC0 (Poly Haven) + MIT (mã dự án) | engine/sets.js desk (Poly Haven CC0: tea_set_01, desk_lamp_arm_01, vân gỗ walnut) + thêm hồ sơ/bảng ghim/ghế procedural | 1 | BC001 |
 | MIT (mã dự án) | procedural three.js (setkit.js) + toa/đầu máy từ cine3d/kinhdi/pt.js#PT002 | 1 | BC036 |
 | MIT (mã dự án) | procedural three.js (setkit.js) + phương tiện PT010/PT011 từ cine3d/kinhdi/pt.js | 1 | BC041 |

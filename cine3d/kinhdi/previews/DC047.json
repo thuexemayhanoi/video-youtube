@@ -1,0 +1,18 @@
+{
+ "id": "DC047",
+ "name": "Vé xem bóng rổ 1978",
+ "buildMs": 221,
+ "tris": 1380,
+ "meshes": 18,
+ "size": [
+  8,
+  3.72,
+  8
+ ],
+ "times": [
+  0
+ ],
+ "ok": true,
+ "renderMs": 1464,
+ "errors": []
+}

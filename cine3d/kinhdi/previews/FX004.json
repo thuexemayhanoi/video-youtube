@@ -1,7 +1,7 @@
 {
  "id": "FX004",
  "name": "Bụi lơ lửng trong chùm sáng xiên",
- "buildMs": 72,
+ "buildMs": 78,
  "tris": 78,
  "meshes": 6,
  "size": [
@@ -16,6 +16,6 @@
   3.9
  ],
  "ok": true,
- "renderMs": 1697,
+ "renderMs": 1933,
  "errors": []
 }

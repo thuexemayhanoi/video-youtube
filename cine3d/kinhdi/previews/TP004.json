@@ -1,9 +1,9 @@
 {
  "id": "TP004",
  "name": "Quân phục cảnh sát Úc 1940s",
- "buildMs": 82,
- "tris": 16282,
- "meshes": 106,
+ "buildMs": 115,
+ "tris": 16930,
+ "meshes": 111,
  "size": [
   16,
   6.01,
@@ -14,6 +14,6 @@
   1
  ],
  "ok": true,
- "renderMs": 1672,
+ "renderMs": 2478,
  "errors": []
 }

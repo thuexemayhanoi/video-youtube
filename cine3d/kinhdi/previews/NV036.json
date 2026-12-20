@@ -1,9 +1,9 @@
 {
  "id": "NV036",
  "name": "Cảnh sát Phần Lan 1960",
- "buildMs": 87,
- "tris": 15386,
- "meshes": 105,
+ "buildMs": 91,
+ "tris": 16034,
+ "meshes": 110,
  "size": [
   16,
   6.01,
@@ -14,6 +14,6 @@
   1
  ],
  "ok": true,
- "renderMs": 2098,
+ "renderMs": 1870,
  "errors": []
 }

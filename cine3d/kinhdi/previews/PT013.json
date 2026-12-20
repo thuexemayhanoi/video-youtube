@@ -1,7 +1,7 @@
 {
  "id": "PT013",
  "name": "Xe đạp cổ khung thép đen có giỏ",
- "buildMs": 104,
+ "buildMs": 82,
  "tris": 3992,
  "meshes": 99,
  "size": [
@@ -14,6 +14,6 @@
   1
  ],
  "ok": true,
- "renderMs": 3125,
+ "renderMs": 1797,
  "errors": []
 }

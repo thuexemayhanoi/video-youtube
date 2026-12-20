@@ -1,7 +1,7 @@
 {
  "id": "FX017",
  "name": "Màn hình tách đôi: sự thật (màu) / truyền thuyết (sepia)",
- "buildMs": 133,
+ "buildMs": 81,
  "tris": 5358,
  "meshes": 7,
  "size": [
@@ -16,6 +16,6 @@
   3
  ],
  "ok": true,
- "renderMs": 2547,
+ "renderMs": 2090,
  "errors": []
 }

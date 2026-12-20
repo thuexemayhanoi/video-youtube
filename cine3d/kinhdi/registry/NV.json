@@ -43,9 +43,9 @@
   ],
   "shared": true,
   "status": "built",
-  "tris": 15888,
-  "build_ms": 139,
-  "self_check": "đã xem preview: phụ nữ ~38 tuổi, tóc bob nâu, kính gọng mảnh, áo len xám cổ sơ mi, quần tối; tỷ lệ tự nhiên, đứng thả lỏng, 2 góc trước/sau rõ.",
+  "tris": 16536,
+  "build_ms": 107,
+  "self_check": "đã xem preview: phụ nữ ~38 tuổi, tóc bob nâu, kính gọng mảnh, áo len xám cổ sơ mi, quần tối; tỷ lệ tự nhiên, đứng thả lỏng, 2 góc trước/sau rõ. | v2 (sau giám định): preview = toàn thân 3/4 chừa đầu dưới letterbox + cận đầu–vai; mặt có hốc mắt, mống mắt to hơn, lông mày đậm, môi trên/dưới, cánh mũi, nếp lão hóa >48 tuổi; râu/ria dày hơn; kính gọng dày; mũ to hơn 7%, fedora có nếp lõm; tư thế contrapposto, khuỷu gập nhẹ; áo trắng giảm cháy; cổ sơ mi ẩn khi có cổ đứng.",
   "issues": [
    "gấu áo len hơi loe ở hông",
    "mặt tối giản, nhỏ trong khung toàn thân"
@@ -66,9 +66,9 @@
   ],
   "shared": false,
   "status": "built",
-  "tris": 15392,
-  "build_ms": 143,
-  "self_check": "đã xem preview: nam leo núi 1959, áo len cổ lọ xám-xanh, quần len, giày ủng, ba lô vải; env sương mù; tỷ lệ đúng.",
+  "tris": 16040,
+  "build_ms": 95,
+  "self_check": "đã xem preview: nam leo núi 1959, áo len cổ lọ xám-xanh, quần len, giày ủng, ba lô vải; env sương mù; tỷ lệ đúng. | v2 (sau giám định): preview = toàn thân 3/4 chừa đầu dưới letterbox + cận đầu–vai; mặt có hốc mắt, mống mắt to hơn, lông mày đậm, môi trên/dưới, cánh mũi, nếp lão hóa >48 tuổi; râu/ria dày hơn; kính gọng dày; mũ to hơn 7%, fedora có nếp lõm; tư thế contrapposto, khuỷu gập nhẹ; áo trắng giảm cháy; cổ sơ mi ẩn khi có cổ đứng.",
   "issues": [
    "ba lô dạng hộp đơn giản"
   ]
@@ -88,9 +88,9 @@
   ],
   "shared": false,
   "status": "built",
-  "tris": 21466,
-  "build_ms": 133,
-  "self_check": "đã xem preview: nữ leo núi 1959, áo khoác bạt ô liu có mũ trùm sau gáy, mũ len đỏ, găng đỏ, thắt lưng; tóc tết; env sương mù.",
+  "tris": 22114,
+  "build_ms": 93,
+  "self_check": "đã xem preview: nữ leo núi 1959, áo khoác bạt ô liu có mũ trùm sau gáy, mũ len đỏ, găng đỏ, thắt lưng; tóc tết; env sương mù. | v2 (sau giám định): preview = toàn thân 3/4 chừa đầu dưới letterbox + cận đầu–vai; mặt có hốc mắt, mống mắt to hơn, lông mày đậm, môi trên/dưới, cánh mũi, nếp lão hóa >48 tuổi; râu/ria dày hơn; kính gọng dày; mũ to hơn 7%, fedora có nếp lõm; tư thế contrapposto, khuỷu gập nhẹ; áo trắng giảm cháy; cổ sơ mi ẩn khi có cổ đứng.",
   "issues": [
    "vạt áo khoác ngắn hơi phồng ở hông"
   ]
@@ -110,9 +110,9 @@
   ],
   "shared": false,
   "status": "built",
-  "tris": 17290,
-  "build_ms": 216,
-  "self_check": "đã xem preview: nam tìm kiếm ~47 tuổi, áo khoác dày vải nhung kẻ, mũ lông, ria, cầm sào dò tuyết; env sương mù.",
+  "tris": 17938,
+  "build_ms": 90,
+  "self_check": "đã xem preview: nam tìm kiếm ~47 tuổi, áo khoác dày vải nhung kẻ, mũ lông, ria, cầm sào dò tuyết; env sương mù. | v2 (sau giám định): preview = toàn thân 3/4 chừa đầu dưới letterbox + cận đầu–vai; mặt có hốc mắt, mống mắt to hơn, lông mày đậm, môi trên/dưới, cánh mũi, nếp lão hóa >48 tuổi; râu/ria dày hơn; kính gọng dày; mũ to hơn 7%, fedora có nếp lõm; tư thế contrapposto, khuỷu gập nhẹ; áo trắng giảm cháy; cổ sơ mi ẩn khi có cổ đứng.",
   "issues": [
    "mũ lông đọc tối ở góc sau"
   ]
@@ -132,9 +132,9 @@
   ],
   "shared": false,
   "status": "built",
-  "tris": 16770,
-  "build_ms": 93,
-  "self_check": "đã xem preview: cảnh sát Nam Úc 1948, quân phục xanh đậm cổ đứng, khuy đồng, mũ kepi, ria mép; tư thế đứng nghiêm thả lỏng.",
+  "tris": 17418,
+  "build_ms": 91,
+  "self_check": "đã xem preview: cảnh sát Nam Úc 1948, quân phục xanh đậm cổ đứng, khuy đồng, mũ kepi, ria mép; tư thế đứng nghiêm thả lỏng. | v2 (sau giám định): preview = toàn thân 3/4 chừa đầu dưới letterbox + cận đầu–vai; mặt có hốc mắt, mống mắt to hơn, lông mày đậm, môi trên/dưới, cánh mũi, nếp lão hóa >48 tuổi; râu/ria dày hơn; kính gọng dày; mũ to hơn 7%, fedora có nếp lõm; tư thế contrapposto, khuỷu gập nhẹ; áo trắng giảm cháy; cổ sơ mi ẩn khi có cổ đứng.",
   "issues": [
    "thân áo hơi khối ở bụng"
   ]
@@ -154,9 +154,9 @@
   ],
   "shared": false,
   "status": "built",
-  "tris": 22756,
-  "build_ms": 90,
-  "self_check": "đã xem preview: cặp nhân chứng bãi biển 1948: nam sơ mi trắng quần kaki dây đeo quần, mũ boater; nữ váy chấm hoa xanh, cầm túi xách; hai người tỷ lệ khác nhau.",
+  "tris": 24676,
+  "build_ms": 141,
+  "self_check": "đã xem preview: cặp nhân chứng bãi biển 1948: nam sơ mi trắng quần kaki dây đeo quần, mũ boater; nữ váy chấm hoa xanh, cầm túi xách; hai người tỷ lệ khác nhau. | v2 (sau giám định): preview = toàn thân 3/4 chừa đầu dưới letterbox + cận đầu–vai; mặt có hốc mắt, mống mắt to hơn, lông mày đậm, môi trên/dưới, cánh mũi, nếp lão hóa >48 tuổi; râu/ria dày hơn; kính gọng dày; mũ to hơn 7%, fedora có nếp lõm; tư thế contrapposto, khuỷu gập nhẹ; áo trắng giảm cháy; cổ sơ mi ẩn khi có cổ đứng.",
   "issues": [
    "dây đeo quần dạng sọc phẳng"
   ]
@@ -176,9 +176,9 @@
   ],
   "shared": false,
   "status": "built",
-  "tris": 13408,
-  "build_ms": 80,
-  "self_check": "đã xem preview: nữ du khách 1970 nhìn từ sau (không lộ mặt, đúng mô tả bí ẩn), áo khoác dài nâu, khăn trùm, xách vali; góc 3/4 sau.",
+  "tris": 14056,
+  "build_ms": 89,
+  "self_check": "đã xem preview: nữ du khách 1970 nhìn từ sau (không lộ mặt, đúng mô tả bí ẩn), áo khoác dài nâu, khăn trùm, xách vali; góc 3/4 sau. | v2 (sau giám định): preview = toàn thân 3/4 chừa đầu dưới letterbox + cận đầu–vai; mặt có hốc mắt, mống mắt to hơn, lông mày đậm, môi trên/dưới, cánh mũi, nếp lão hóa >48 tuổi; râu/ria dày hơn; kính gọng dày; mũ to hơn 7%, fedora có nếp lõm; tư thế contrapposto, khuỷu gập nhẹ; áo trắng giảm cháy; cổ sơ mi ẩn khi có cổ đứng.",
   "issues": [
    "vali hơi gần vạt áo khi xoay"
   ]
@@ -198,9 +198,9 @@
   ],
   "shared": false,
   "status": "built",
-  "tris": 18490,
-  "build_ms": 93,
-  "self_check": "đã xem preview: điều tra viên Na Uy 1970, áo măng tô vải tweed xám dài gối, mũ, cầm sổ; khuy cài.",
+  "tris": 19138,
+  "build_ms": 100,
+  "self_check": "đã xem preview: điều tra viên Na Uy 1970, áo măng tô vải tweed xám dài gối, mũ, cầm sổ; khuy cài. | v2 (sau giám định): preview = toàn thân 3/4 chừa đầu dưới letterbox + cận đầu–vai; mặt có hốc mắt, mống mắt to hơn, lông mày đậm, môi trên/dưới, cánh mũi, nếp lão hóa >48 tuổi; râu/ria dày hơn; kính gọng dày; mũ to hơn 7%, fedora có nếp lõm; tư thế contrapposto, khuỷu gập nhẹ; áo trắng giảm cháy; cổ sơ mi ẩn khi có cổ đứng.",
   "issues": [
    "vạt măng tô hơi loe"
   ]
@@ -220,9 +220,9 @@
   ],
   "shared": false,
   "status": "built",
-  "tris": 14936,
-  "build_ms": 91,
-  "self_check": "đã xem preview: nông dân Bavaria 1920s, gi-lê nâu, sơ mi sáng, quần ống túm, ủng, mũ phớt nỉ, cầm đèn bão (có PointLight ấm).",
+  "tris": 15992,
+  "build_ms": 103,
+  "self_check": "đã xem preview: nông dân Bavaria 1920s, gi-lê nâu, sơ mi sáng, quần ống túm, ủng, mũ phớt nỉ, cầm đèn bão (có PointLight ấm). | v2 (sau giám định): preview = toàn thân 3/4 chừa đầu dưới letterbox + cận đầu–vai; mặt có hốc mắt, mống mắt to hơn, lông mày đậm, môi trên/dưới, cánh mũi, nếp lão hóa >48 tuổi; râu/ria dày hơn; kính gọng dày; mũ to hơn 7%, fedora có nếp lõm; tư thế contrapposto, khuỷu gập nhẹ; áo trắng giảm cháy; cổ sơ mi ẩn khi có cổ đứng.",
   "issues": []
  },
  {
@@ -240,9 +240,9 @@
   ],
   "shared": false,
   "status": "built",
-  "tris": 12660,
-  "build_ms": 83,
-  "self_check": "đã xem preview: người hầu gái Đức 1920s, váy đen dài, tạp dề trắng có yếm, khăn choàng vai, tóc búi, cầm túi.",
+  "tris": 13308,
+  "build_ms": 88,
+  "self_check": "đã xem preview: người hầu gái Đức 1920s, váy đen dài, tạp dề trắng có yếm, khăn choàng vai, tóc búi, cầm túi. | v2 (sau giám định): preview = toàn thân 3/4 chừa đầu dưới letterbox + cận đầu–vai; mặt có hốc mắt, mống mắt to hơn, lông mày đậm, môi trên/dưới, cánh mũi, nếp lão hóa >48 tuổi; râu/ria dày hơn; kính gọng dày; mũ to hơn 7%, fedora có nếp lõm; tư thế contrapposto, khuỷu gập nhẹ; áo trắng giảm cháy; cổ sơ mi ẩn khi có cổ đứng.",
   "issues": [
    "khăn choàng vai dạng khối"
   ]
@@ -264,9 +264,9 @@
   ],
   "shared": true,
   "status": "built",
-  "tris": 15544,
-  "build_ms": 90,
-  "self_check": "đã xem preview: nam trung niên áo khoác tweed nâu, sơ mi + cà vạt, tóc chải, dáng hơi cúi (mệt mỏi).",
+  "tris": 16192,
+  "build_ms": 99,
+  "self_check": "đã xem preview: nam trung niên áo khoác tweed nâu, sơ mi + cà vạt, tóc chải, dáng hơi cúi (mệt mỏi). | v2 (sau giám định): preview = toàn thân 3/4 chừa đầu dưới letterbox + cận đầu–vai; mặt có hốc mắt, mống mắt to hơn, lông mày đậm, môi trên/dưới, cánh mũi, nếp lão hóa >48 tuổi; râu/ria dày hơn; kính gọng dày; mũ to hơn 7%, fedora có nếp lõm; tư thế contrapposto, khuỷu gập nhẹ; áo trắng giảm cháy; cổ sơ mi ẩn khi có cổ đứng.",
   "issues": []
  },
  {
@@ -286,9 +286,9 @@
   ],
   "shared": true,
   "status": "built",
-  "tris": 13116,
-  "build_ms": 83,
-  "self_check": "đã xem preview: nữ phóng viên ~30, blouse trắng, chân váy xám dài bắp chân, tóc búi thấp đỏ nâu, bút chì sau tai.",
+  "tris": 13764,
+  "build_ms": 87,
+  "self_check": "đã xem preview: nữ phóng viên ~30, blouse trắng, chân váy xám dài bắp chân, tóc búi thấp đỏ nâu, bút chì sau tai. | v2 (sau giám định): preview = toàn thân 3/4 chừa đầu dưới letterbox + cận đầu–vai; mặt có hốc mắt, mống mắt to hơn, lông mày đậm, môi trên/dưới, cánh mũi, nếp lão hóa >48 tuổi; râu/ria dày hơn; kính gọng dày; mũ to hơn 7%, fedora có nếp lõm; tư thế contrapposto, khuỷu gập nhẹ; áo trắng giảm cháy; cổ sơ mi ẩn khi có cổ đứng.",
   "issues": []
  },
  {
@@ -306,9 +306,9 @@
   ],
   "shared": false,
   "status": "built",
-  "tris": 14336,
-  "build_ms": 96,
-  "self_check": "đã xem preview: nhạc công jazz trẻ da nâu, gi-lê kẻ sọc, sơ mi trắng, mũ, cầm kèn trumpet bên hông.",
+  "tris": 14984,
+  "build_ms": 94,
+  "self_check": "đã xem preview: nhạc công jazz trẻ da nâu, gi-lê kẻ sọc, sơ mi trắng, mũ, cầm kèn trumpet bên hông. | v2 (sau giám định): preview = toàn thân 3/4 chừa đầu dưới letterbox + cận đầu–vai; mặt có hốc mắt, mống mắt to hơn, lông mày đậm, môi trên/dưới, cánh mũi, nếp lão hóa >48 tuổi; râu/ria dày hơn; kính gọng dày; mũ to hơn 7%, fedora có nếp lõm; tư thế contrapposto, khuỷu gập nhẹ; áo trắng giảm cháy; cổ sơ mi ẩn khi có cổ đứng.",
   "issues": [
    "kèn trumpet nhỏ trong khung toàn thân"
   ]
@@ -328,9 +328,9 @@
   ],
   "shared": false,
   "status": "built",
-  "tris": 11904,
-  "build_ms": 81,
-  "self_check": "đã xem preview: phụ nữ ~46 tuổi, blouse trắng cổ đứng, váy dài nâu, tạp dề trắng ôm theo váy (đã sửa lỗi xuyên mesh), tóc búi, nét lo lắng.",
+  "tris": 12552,
+  "build_ms": 96,
+  "self_check": "đã xem preview: phụ nữ ~46 tuổi, blouse trắng cổ đứng, váy dài nâu, tạp dề trắng ôm theo váy (đã sửa lỗi xuyên mesh), tóc búi, nét lo lắng. | v2 (sau giám định): preview = toàn thân 3/4 chừa đầu dưới letterbox + cận đầu–vai; mặt có hốc mắt, mống mắt to hơn, lông mày đậm, môi trên/dưới, cánh mũi, nếp lão hóa >48 tuổi; râu/ria dày hơn; kính gọng dày; mũ to hơn 7%, fedora có nếp lõm; tư thế contrapposto, khuỷu gập nhẹ; áo trắng giảm cháy; cổ sơ mi ẩn khi có cổ đứng.",
   "issues": []
  },
  {
@@ -348,9 +348,9 @@
   ],
   "shared": false,
   "status": "built",
-  "tris": 18696,
-  "build_ms": 90,
-  "self_check": "đã xem preview: nam ~31 nhìn từ sau, áo mưa nhạt phủ suit, đúng vai trò nhân vật bí ẩn Brazil 1966.",
+  "tris": 19344,
+  "build_ms": 92,
+  "self_check": "đã xem preview: nam ~31 nhìn từ sau, áo mưa nhạt phủ suit, đúng vai trò nhân vật bí ẩn Brazil 1966. | v2 (sau giám định): preview = toàn thân 3/4 chừa đầu dưới letterbox + cận đầu–vai; mặt có hốc mắt, mống mắt to hơn, lông mày đậm, môi trên/dưới, cánh mũi, nếp lão hóa >48 tuổi; râu/ria dày hơn; kính gọng dày; mũ to hơn 7%, fedora có nếp lõm; tư thế contrapposto, khuỷu gập nhẹ; áo trắng giảm cháy; cổ sơ mi ẩn khi có cổ đứng.",
   "issues": [
    "áo mưa màu sáng hơi phẳng"
   ]
@@ -370,9 +370,9 @@
   ],
   "shared": false,
   "status": "built",
-  "tris": 11978,
-  "build_ms": 92,
-  "self_check": "đã xem preview: cảnh sát Brazil 1960s, áo kaki ngắn tay túi ngực, thắt lưng, mũ kepi, ria; đã sửa hở da ở vai.",
+  "tris": 12626,
+  "build_ms": 91,
+  "self_check": "đã xem preview: cảnh sát Brazil 1960s, áo kaki ngắn tay túi ngực, thắt lưng, mũ kepi, ria; đã sửa hở da ở vai. | v2 (sau giám định): preview = toàn thân 3/4 chừa đầu dưới letterbox + cận đầu–vai; mặt có hốc mắt, mống mắt to hơn, lông mày đậm, môi trên/dưới, cánh mũi, nếp lão hóa >48 tuổi; râu/ria dày hơn; kính gọng dày; mũ to hơn 7%, fedora có nếp lõm; tư thế contrapposto, khuỷu gập nhẹ; áo trắng giảm cháy; cổ sơ mi ẩn khi có cổ đứng.",
   "issues": [
    "mũ cùng màu áo nên ít nổi"
   ]
@@ -393,11 +393,11 @@
   ],
   "shared": true,
   "status": "built",
-  "tris": 13030,
-  "build_ms": 134,
-  "self_check": "đã xem preview: thủy thủ thế kỷ 19, áo len xanh đen, quần vải sáng, mũ len, râu quai nón.",
+  "tris": 13854,
+  "build_ms": 99,
+  "self_check": "đã xem preview: thủy thủ thế kỷ 19, áo len xanh đen, quần vải sáng, mũ len, râu rậm (thay râu quai nón dạng tấm). | v2 (sau giám định): preview = toàn thân 3/4 chừa đầu dưới letterbox + cận đầu–vai; mặt có hốc mắt, mống mắt to hơn, lông mày đậm, môi trên/dưới, cánh mũi, nếp lão hóa >48 tuổi; râu/ria dày hơn; kính gọng dày; mũ to hơn 7%, fedora có nếp lõm; tư thế contrapposto, khuỷu gập nhẹ; áo trắng giảm cháy; cổ sơ mi ẩn khi có cổ đứng.",
   "issues": [
-   "gấu áo sau hở nhẹ trên cạp quần"
+   "mũ len đơn giản"
   ]
  },
  {
@@ -415,9 +415,9 @@
   ],
   "shared": false,
   "status": "built",
-  "tris": 16450,
-  "build_ms": 93,
-  "self_check": "đã xem preview: thuyền trưởng 1870s, áo khoác hai hàng khuy đồng, cà vạt, mũ thuyền trưởng, râu tỉa.",
+  "tris": 17098,
+  "build_ms": 85,
+  "self_check": "đã xem preview: thuyền trưởng 1870s, áo khoác hai hàng khuy đồng, cà vạt, mũ thuyền trưởng, râu tỉa. | v2 (sau giám định): preview = toàn thân 3/4 chừa đầu dưới letterbox + cận đầu–vai; mặt có hốc mắt, mống mắt to hơn, lông mày đậm, môi trên/dưới, cánh mũi, nếp lão hóa >48 tuổi; râu/ria dày hơn; kính gọng dày; mũ to hơn 7%, fedora có nếp lõm; tư thế contrapposto, khuỷu gập nhẹ; áo trắng giảm cháy; cổ sơ mi ẩn khi có cổ đứng.",
   "issues": []
  },
  {
@@ -435,9 +435,9 @@
   ],
   "shared": false,
   "status": "built",
-  "tris": 46490,
-  "build_ms": 108,
-  "self_check": "đã xem preview: 3 người gác hải đăng 3 độ tuổi (26/43/64): áo len, áo mưa dầu vàng, mũ sou'wester, tóc bạc/râu ở người già; xếp hàng.",
+  "tris": 43654,
+  "build_ms": 97,
+  "self_check": "đã xem preview: 3 người gác hải đăng 3 độ tuổi (26/43/64): áo len, áo mưa dầu vàng, mũ sou'wester, tóc bạc/râu ở người già; xếp hàng. | v2 (sau giám định): preview = toàn thân 3/4 chừa đầu dưới letterbox + cận đầu–vai; mặt có hốc mắt, mống mắt to hơn, lông mày đậm, môi trên/dưới, cánh mũi, nếp lão hóa >48 tuổi; râu/ria dày hơn; kính gọng dày; mũ to hơn 7%, fedora có nếp lõm; tư thế contrapposto, khuỷu gập nhẹ; áo trắng giảm cháy; cổ sơ mi ẩn khi có cổ đứng.",
   "issues": [
    "áo mưa dầu xẻ trước loe rộng"
   ]
@@ -458,9 +458,9 @@
   ],
   "shared": true,
   "status": "built",
-  "tris": 13050,
-  "build_ms": 90,
-  "self_check": "đã xem preview: cảnh sát Nhật, đồng phục xanh dương khuy kim loại, mũ kepi, găng trắng; đứng nghiêm.",
+  "tris": 13698,
+  "build_ms": 86,
+  "self_check": "đã xem preview: cảnh sát Nhật, đồng phục xanh dương khuy kim loại, mũ kepi, găng trắng; đứng nghiêm. | v2 (sau giám định): preview = toàn thân 3/4 chừa đầu dưới letterbox + cận đầu–vai; mặt có hốc mắt, mống mắt to hơn, lông mày đậm, môi trên/dưới, cánh mũi, nếp lão hóa >48 tuổi; râu/ria dày hơn; kính gọng dày; mũ to hơn 7%, fedora có nếp lõm; tư thế contrapposto, khuỷu gập nhẹ; áo trắng giảm cháy; cổ sơ mi ẩn khi có cổ đứng.",
   "issues": []
  },
  {
@@ -478,9 +478,9 @@
   ],
   "shared": false,
   "status": "built",
-  "tris": 18572,
-  "build_ms": 86,
-  "self_check": "đã xem preview: phụ nữ Nhật 1984 ~41, tóc uốn, áo khoác be ngắn, chân váy xám, cầm giỏ mây.",
+  "tris": 19220,
+  "build_ms": 90,
+  "self_check": "đã xem preview: phụ nữ Nhật 1984 ~41, tóc uốn, áo khoác be ngắn, chân váy xám, cầm giỏ mây. | v2 (sau giám định): preview = toàn thân 3/4 chừa đầu dưới letterbox + cận đầu–vai; mặt có hốc mắt, mống mắt to hơn, lông mày đậm, môi trên/dưới, cánh mũi, nếp lão hóa >48 tuổi; râu/ria dày hơn; kính gọng dày; mũ to hơn 7%, fedora có nếp lõm; tư thế contrapposto, khuỷu gập nhẹ; áo trắng giảm cháy; cổ sơ mi ẩn khi có cổ đứng.",
   "issues": []
  },
  {
@@ -498,9 +498,9 @@
   ],
   "shared": false,
   "status": "built",
-  "tris": 19504,
-  "build_ms": 94,
-  "self_check": "đã xem preview: nam ~44 vest đen, sơ mi trắng cà vạt, áo mưa be dài; dáng thẳng.",
+  "tris": 20152,
+  "build_ms": 93,
+  "self_check": "đã xem preview: nam ~44 vest đen, sơ mi trắng cà vạt, áo mưa be dài; dáng thẳng. | v2 (sau giám định): preview = toàn thân 3/4 chừa đầu dưới letterbox + cận đầu–vai; mặt có hốc mắt, mống mắt to hơn, lông mày đậm, môi trên/dưới, cánh mũi, nếp lão hóa >48 tuổi; râu/ria dày hơn; kính gọng dày; mũ to hơn 7%, fedora có nếp lõm; tư thế contrapposto, khuỷu gập nhẹ; áo trắng giảm cháy; cổ sơ mi ẩn khi có cổ đứng.",
   "issues": [
    "áo mưa sáng hơi phẳng"
   ]
@@ -520,9 +520,9 @@
   ],
   "shared": false,
   "status": "built",
-  "tris": 12520,
-  "build_ms": 82,
-  "self_check": "đã xem preview: nữ tiếp viên ~25, váy đồng phục xanh dương cổ sơ mi, thắt lưng, tóc búi thấp.",
+  "tris": 13168,
+  "build_ms": 89,
+  "self_check": "đã xem preview: nữ tiếp viên ~25, váy đồng phục xanh dương cổ sơ mi, thắt lưng, tóc búi thấp. | v2 (sau giám định): preview = toàn thân 3/4 chừa đầu dưới letterbox + cận đầu–vai; mặt có hốc mắt, mống mắt to hơn, lông mày đậm, môi trên/dưới, cánh mũi, nếp lão hóa >48 tuổi; râu/ria dày hơn; kính gọng dày; mũ to hơn 7%, fedora có nếp lõm; tư thế contrapposto, khuỷu gập nhẹ; áo trắng giảm cháy; cổ sơ mi ẩn khi có cổ đứng.",
   "issues": []
  },
  {
@@ -540,11 +540,11 @@
   ],
   "shared": false,
   "status": "built",
-  "tris": 80460,
-  "build_ms": 118,
-  "self_check": "đã xem preview: nhóm 5 thanh niên 1970s (đa dạng màu da, kiểu tóc, chiều cao), áo khoác dù/len/da, quần jean, giày thể thao; khung rộng.",
+  "tris": 58098,
+  "build_ms": 151,
+  "self_check": "đã xem preview: nhóm 5 thanh niên 1970s (đa dạng màu da, kiểu tóc, chiều cao), áo khoác dù/len/da, quần jean, giày thể thao; khung rộng. | v2 (sau giám định): preview = toàn thân 3/4 chừa đầu dưới letterbox + cận đầu–vai; mặt có hốc mắt, mống mắt to hơn, lông mày đậm, môi trên/dưới, cánh mũi, nếp lão hóa >48 tuổi; râu/ria dày hơn; kính gọng dày; mũ to hơn 7%, fedora có nếp lõm; tư thế contrapposto, khuỷu gập nhẹ; áo trắng giảm cháy; cổ sơ mi ẩn khi có cổ đứng.",
   "issues": [
-   "mặt nhỏ trong khung nhóm"
+   "LOD 0,4 cho nhóm 5 người (58k tam giác)"
   ]
  },
  {
@@ -562,9 +562,9 @@
   ],
   "shared": false,
   "status": "built",
-  "tris": 14992,
-  "build_ms": 83,
-  "self_check": "đã xem preview: thiếu niên ~13 (tham số kid), áo len, quần soóc, tất cao, mũ lưỡi trai; tỷ lệ đầu/thân trẻ em hợp lý.",
+  "tris": 15640,
+  "build_ms": 94,
+  "self_check": "đã xem preview: thiếu niên ~13 (tham số kid), áo len, quần soóc, tất cao, mũ lưỡi trai; tỷ lệ đầu/thân trẻ em hợp lý. | v2 (sau giám định): preview = toàn thân 3/4 chừa đầu dưới letterbox + cận đầu–vai; mặt có hốc mắt, mống mắt to hơn, lông mày đậm, môi trên/dưới, cánh mũi, nếp lão hóa >48 tuổi; râu/ria dày hơn; kính gọng dày; mũ to hơn 7%, fedora có nếp lõm; tư thế contrapposto, khuỷu gập nhẹ; áo trắng giảm cháy; cổ sơ mi ẩn khi có cổ đứng.",
   "issues": []
  },
  {
@@ -582,10 +582,12 @@
   ],
   "shared": false,
   "status": "built",
-  "tris": 16162,
-  "build_ms": 88,
-  "self_check": "đã xem preview: cảnh sát Anh 1940s, áo choàng vai len đen (đã sửa áo choàng phồng/bóng), khuy bạc, mũ custodian.",
-  "issues": []
+  "tris": 16810,
+  "build_ms": 111,
+  "self_check": "đã xem preview: cảnh sát Anh 1940s, áo choàng vai len đen (đã sửa áo choàng phồng/bóng), khuy bạc, mũ custodian. | v2 (sau giám định): preview = toàn thân 3/4 chừa đầu dưới letterbox + cận đầu–vai; mặt có hốc mắt, mống mắt to hơn, lông mày đậm, môi trên/dưới, cánh mũi, nếp lão hóa >48 tuổi; râu/ria dày hơn; kính gọng dày; mũ to hơn 7%, fedora có nếp lõm; tư thế contrapposto, khuỷu gập nhẹ; áo trắng giảm cháy; cổ sơ mi ẩn khi có cổ đứng.",
+  "issues": [
+   "áo choàng vai giờ ôm sát, ít đọc thành áo choàng"
+  ]
  },
  {
   "id": "NV027",
@@ -602,9 +604,9 @@
   ],
   "shared": false,
   "status": "built",
-  "tris": 16088,
-  "build_ms": 90,
-  "self_check": "đã xem preview: dược sĩ nữ ~51, áo blouse trắng (đã giảm cháy sáng), kính to, tóc bob xám.",
+  "tris": 17048,
+  "build_ms": 102,
+  "self_check": "đã xem preview: dược sĩ nữ ~51, áo blouse trắng (đã giảm cháy sáng), kính to, tóc bob xám. | v2 (sau giám định): preview = toàn thân 3/4 chừa đầu dưới letterbox + cận đầu–vai; mặt có hốc mắt, mống mắt to hơn, lông mày đậm, môi trên/dưới, cánh mũi, nếp lão hóa >48 tuổi; râu/ria dày hơn; kính gọng dày; mũ to hơn 7%, fedora có nếp lõm; tư thế contrapposto, khuỷu gập nhẹ; áo trắng giảm cháy; cổ sơ mi ẩn khi có cổ đứng.",
   "issues": [
    "áo trắng vẫn sáng mạnh dưới đèn studio"
   ]
@@ -627,9 +629,9 @@
   ],
   "shared": true,
   "status": "built",
-  "tris": 15728,
-  "build_ms": 109,
-  "self_check": "đã xem preview: nữ điều tra viên da nâu ~41, áo vest tối, sơ mi, tóc búi thấp, nét tập trung.",
+  "tris": 16376,
+  "build_ms": 92,
+  "self_check": "đã xem preview: nữ điều tra viên da nâu ~41, áo vest tối, sơ mi, tóc búi thấp, nét tập trung. | v2 (sau giám định): preview = toàn thân 3/4 chừa đầu dưới letterbox + cận đầu–vai; mặt có hốc mắt, mống mắt to hơn, lông mày đậm, môi trên/dưới, cánh mũi, nếp lão hóa >48 tuổi; râu/ria dày hơn; kính gọng dày; mũ to hơn 7%, fedora có nếp lõm; tư thế contrapposto, khuỷu gập nhẹ; áo trắng giảm cháy; cổ sơ mi ẩn khi có cổ đứng.",
   "issues": []
  },
  {
@@ -647,9 +649,9 @@
   ],
   "shared": false,
   "status": "built",
-  "tris": 18100,
-  "build_ms": 96,
-  "self_check": "đã xem preview: quý ông thế kỷ 19 cao 1,86 m, áo frock coat đen dài gối, cravat, râu rậm, tóc thưa.",
+  "tris": 19060,
+  "build_ms": 92,
+  "self_check": "đã xem preview: quý ông thế kỷ 19 cao 1,86 m, áo frock coat đen dài gối, cravat, râu rậm, tóc thưa. | v2 (sau giám định): preview = toàn thân 3/4 chừa đầu dưới letterbox + cận đầu–vai; mặt có hốc mắt, mống mắt to hơn, lông mày đậm, môi trên/dưới, cánh mũi, nếp lão hóa >48 tuổi; râu/ria dày hơn; kính gọng dày; mũ to hơn 7%, fedora có nếp lõm; tư thế contrapposto, khuỷu gập nhẹ; áo trắng giảm cháy; cổ sơ mi ẩn khi có cổ đứng.",
   "issues": []
  },
  {
@@ -669,9 +671,9 @@
   ],
   "shared": true,
   "status": "built",
-  "tris": 18064,
-  "build_ms": 90,
-  "self_check": "đã xem preview: nam ~34 frock coat đen, mũ chóp cao, tóc mai dài, cravat nâu.",
+  "tris": 18712,
+  "build_ms": 93,
+  "self_check": "đã xem preview: nam ~34 frock coat đen, mũ chóp cao, tóc mai dài, cravat nâu. | v2 (sau giám định): preview = toàn thân 3/4 chừa đầu dưới letterbox + cận đầu–vai; mặt có hốc mắt, mống mắt to hơn, lông mày đậm, môi trên/dưới, cánh mũi, nếp lão hóa >48 tuổi; râu/ria dày hơn; kính gọng dày; mũ to hơn 7%, fedora có nếp lõm; tư thế contrapposto, khuỷu gập nhẹ; áo trắng giảm cháy; cổ sơ mi ẩn khi có cổ đứng.",
   "issues": []
  },
  {
@@ -689,9 +691,9 @@
   ],
   "shared": false,
   "status": "built",
-  "tris": 15878,
-  "build_ms": 114,
-  "self_check": "đã xem preview: cảnh sát London 1888 (bobby), áo cổ đứng xanh đen, khuy kim loại, thắt lưng, mũ custodian, ria mép.",
+  "tris": 16526,
+  "build_ms": 93,
+  "self_check": "đã xem preview: cảnh sát London 1888 (bobby), áo cổ đứng xanh đen, khuy kim loại, thắt lưng, mũ custodian, ria mép. | v2 (sau giám định): preview = toàn thân 3/4 chừa đầu dưới letterbox + cận đầu–vai; mặt có hốc mắt, mống mắt to hơn, lông mày đậm, môi trên/dưới, cánh mũi, nếp lão hóa >48 tuổi; râu/ria dày hơn; kính gọng dày; mũ to hơn 7%, fedora có nếp lõm; tư thế contrapposto, khuỷu gập nhẹ; áo trắng giảm cháy; cổ sơ mi ẩn khi có cổ đứng.",
   "issues": []
  },
  {
@@ -711,11 +713,12 @@
   ],
   "shared": true,
   "status": "built",
-  "tris": 13378,
-  "build_ms": 135,
-  "self_check": "đã xem preview: phụ nữ trẻ thế kỷ 19, váy dài tím mận có độn sau (bustle), khăn choàng, mũ bonnet (đã sửa mũ che nửa mặt), tóc búi.",
+  "tris": 14026,
+  "build_ms": 98,
+  "self_check": "đã xem preview: phụ nữ trẻ thế kỷ 19, váy dài tím mận có độn sau (bustle), khăn choàng, mũ bonnet (đã sửa mũ che nửa mặt), tóc búi. | v2 (sau giám định): preview = toàn thân 3/4 chừa đầu dưới letterbox + cận đầu–vai; mặt có hốc mắt, mống mắt to hơn, lông mày đậm, môi trên/dưới, cánh mũi, nếp lão hóa >48 tuổi; râu/ria dày hơn; kính gọng dày; mũ to hơn 7%, fedora có nếp lõm; tư thế contrapposto, khuỷu gập nhẹ; áo trắng giảm cháy; cổ sơ mi ẩn khi có cổ đứng.",
   "issues": [
-   "khăn choàng dạng khối"
+   "khăn choàng dạng khối",
+   "bonnet đơn giản"
   ]
  },
  {
@@ -735,9 +738,9 @@
   ],
   "shared": true,
   "status": "built",
-  "tris": 26946,
-  "build_ms": 116,
-  "self_check": "đã xem preview: cặp vợ chồng thị trấn thế kỷ 19: nam gi-lê, quần ống túm, râu rậm; nữ áo kẻ caro, tạp dề, váy dài.",
+  "tris": 28242,
+  "build_ms": 133,
+  "self_check": "đã xem preview: cặp vợ chồng thị trấn thế kỷ 19: nam gi-lê, quần ống túm, râu rậm; nữ áo kẻ caro, tạp dề, váy dài. | v2 (sau giám định): preview = toàn thân 3/4 chừa đầu dưới letterbox + cận đầu–vai; mặt có hốc mắt, mống mắt to hơn, lông mày đậm, môi trên/dưới, cánh mũi, nếp lão hóa >48 tuổi; râu/ria dày hơn; kính gọng dày; mũ to hơn 7%, fedora có nếp lõm; tư thế contrapposto, khuỷu gập nhẹ; áo trắng giảm cháy; cổ sơ mi ẩn khi có cổ đứng.",
   "issues": []
  },
  {
@@ -757,9 +760,9 @@
   ],
   "shared": true,
   "status": "built",
-  "tris": 19384,
-  "build_ms": 134,
-  "self_check": "đã xem preview: thám tử ~41, áo măng tô be hai hàng khuy, cà vạt, mũ, tay trái nâng sổ ghi chép.",
+  "tris": 20072,
+  "build_ms": 101,
+  "self_check": "đã xem preview: thám tử ~41, áo măng tô be hai hàng khuy, cà vạt, mũ, tay trái nâng sổ ghi chép. | v2 (sau giám định): preview = toàn thân 3/4 chừa đầu dưới letterbox + cận đầu–vai; mặt có hốc mắt, mống mắt to hơn, lông mày đậm, môi trên/dưới, cánh mũi, nếp lão hóa >48 tuổi; râu/ria dày hơn; kính gọng dày; mũ to hơn 7%, fedora có nếp lõm; tư thế contrapposto, khuỷu gập nhẹ; áo trắng giảm cháy; cổ sơ mi ẩn khi có cổ đứng.",
   "issues": []
  },
  {
@@ -777,9 +780,9 @@
   ],
   "shared": false,
   "status": "built",
-  "tris": 31466,
-  "build_ms": 164,
-  "self_check": "đã xem preview: cặp thiếu niên Phần Lan 1960 đi cắm trại: nam áo gió xanh nhạt, nữ áo len hoa văn Bắc Âu, mũ len đỏ, tóc tết vàng.",
+  "tris": 32762,
+  "build_ms": 103,
+  "self_check": "đã xem preview: cặp thiếu niên Phần Lan 1960 đi cắm trại: nam áo gió xanh nhạt, nữ áo len hoa văn Bắc Âu, mũ len đỏ, tóc tết vàng. | v2 (sau giám định): preview = toàn thân 3/4 chừa đầu dưới letterbox + cận đầu–vai; mặt có hốc mắt, mống mắt to hơn, lông mày đậm, môi trên/dưới, cánh mũi, nếp lão hóa >48 tuổi; râu/ria dày hơn; kính gọng dày; mũ to hơn 7%, fedora có nếp lõm; tư thế contrapposto, khuỷu gập nhẹ; áo trắng giảm cháy; cổ sơ mi ẩn khi có cổ đứng.",
   "issues": []
  },
  {
@@ -797,9 +800,9 @@
   ],
   "shared": false,
   "status": "built",
-  "tris": 15386,
-  "build_ms": 87,
-  "self_check": "đã xem preview: cảnh sát Phần Lan 1960, đồng phục tối cổ sơ mi, cà vạt, mũ kepi; đứng nghiêm.",
+  "tris": 16034,
+  "build_ms": 91,
+  "self_check": "đã xem preview: cảnh sát Phần Lan 1960, đồng phục tối cổ sơ mi, cà vạt, mũ kepi; đứng nghiêm. | v2 (sau giám định): preview = toàn thân 3/4 chừa đầu dưới letterbox + cận đầu–vai; mặt có hốc mắt, mống mắt to hơn, lông mày đậm, môi trên/dưới, cánh mũi, nếp lão hóa >48 tuổi; râu/ria dày hơn; kính gọng dày; mũ to hơn 7%, fedora có nếp lõm; tư thế contrapposto, khuỷu gập nhẹ; áo trắng giảm cháy; cổ sơ mi ẩn khi có cổ đứng.",
   "issues": [
    "đồng phục tối, chi tiết ít nổi"
   ]
@@ -819,9 +822,9 @@
   ],
   "shared": false,
   "status": "built",
-  "tris": 15658,
-  "build_ms": 148,
-  "self_check": "đã xem preview: đàn ông lớn tuổi ~61 nhìn từ sau, áo khoác tối, mũ lưỡi trai, xách túi nilon; tóc bạc dưới mũ.",
+  "tris": 16714,
+  "build_ms": 94,
+  "self_check": "đã xem preview: đàn ông lớn tuổi ~61 nhìn từ sau, áo khoác tối, mũ lưỡi trai, xách túi nilon; tóc bạc dưới mũ. | v2 (sau giám định): preview = toàn thân 3/4 chừa đầu dưới letterbox + cận đầu–vai; mặt có hốc mắt, mống mắt to hơn, lông mày đậm, môi trên/dưới, cánh mũi, nếp lão hóa >48 tuổi; râu/ria dày hơn; kính gọng dày; mũ to hơn 7%, fedora có nếp lõm; tư thế contrapposto, khuỷu gập nhẹ; áo trắng giảm cháy; cổ sơ mi ẩn khi có cổ đứng.",
   "issues": []
  },
  {
@@ -840,9 +843,9 @@
   ],
   "shared": true,
   "status": "built",
-  "tris": 49128,
-  "build_ms": 99,
-  "self_check": "đã xem preview: gia đình 4 người dạng bóng đen (silhouette) trong sương — bố, mẹ, 2 con; minh họa trung tính không lộ danh tính.",
+  "tris": 39996,
+  "build_ms": 100,
+  "self_check": "đã xem preview: gia đình 4 người dạng bóng đen (silhouette) trong sương — bố, mẹ, 2 con; minh họa trung tính không lộ danh tính. | v2 (sau giám định): preview = toàn thân 3/4 chừa đầu dưới letterbox + cận đầu–vai; mặt có hốc mắt, mống mắt to hơn, lông mày đậm, môi trên/dưới, cánh mũi, nếp lão hóa >48 tuổi; râu/ria dày hơn; kính gọng dày; mũ to hơn 7%, fedora có nếp lõm; tư thế contrapposto, khuỷu gập nhẹ; áo trắng giảm cháy; cổ sơ mi ẩn khi có cổ đứng.",
   "issues": []
  },
  {
@@ -861,9 +864,9 @@
   ],
   "shared": true,
   "status": "built",
-  "tris": 16908,
-  "build_ms": 98,
-  "self_check": "đã xem preview: nhà khoa học nữ ~35, áo blouse phòng lab, găng xanh, kính, thẻ tên.",
+  "tris": 17556,
+  "build_ms": 93,
+  "self_check": "đã xem preview: nhà khoa học nữ ~35, áo blouse phòng lab, găng xanh, kính, thẻ tên. | v2 (sau giám định): preview = toàn thân 3/4 chừa đầu dưới letterbox + cận đầu–vai; mặt có hốc mắt, mống mắt to hơn, lông mày đậm, môi trên/dưới, cánh mũi, nếp lão hóa >48 tuổi; râu/ria dày hơn; kính gọng dày; mũ to hơn 7%, fedora có nếp lõm; tư thế contrapposto, khuỷu gập nhẹ; áo trắng giảm cháy; cổ sơ mi ẩn khi có cổ đứng.",
   "issues": [
    "áo trắng sáng mạnh"
   ]
@@ -883,9 +886,9 @@
   ],
   "shared": false,
   "status": "built",
-  "tris": 15686,
-  "build_ms": 88,
-  "self_check": "đã xem preview: cảnh sát Ý 1970s–80s, đồng phục đen, dải chéo trắng, thắt lưng trắng, sọc đỏ ống quần (đã sửa sọc lơ lửng), mũ kepi viền đỏ.",
+  "tris": 16334,
+  "build_ms": 95,
+  "self_check": "đã xem preview: cảnh sát Ý 1970s–80s, đồng phục đen, dải chéo trắng, thắt lưng trắng, sọc đỏ ống quần (đã sửa sọc lơ lửng), mũ kepi viền đỏ. | v2 (sau giám định): preview = toàn thân 3/4 chừa đầu dưới letterbox + cận đầu–vai; mặt có hốc mắt, mống mắt to hơn, lông mày đậm, môi trên/dưới, cánh mũi, nếp lão hóa >48 tuổi; râu/ria dày hơn; kính gọng dày; mũ to hơn 7%, fedora có nếp lõm; tư thế contrapposto, khuỷu gập nhẹ; áo trắng giảm cháy; cổ sơ mi ẩn khi có cổ đứng.",
   "issues": []
  }
 ]

@@ -1,9 +1,9 @@
 {
  "id": "TP007",
  "name": "Váy hầu gái Đức 1920s",
- "buildMs": 88,
- "tris": 12552,
- "meshes": 71,
+ "buildMs": 92,
+ "tris": 13200,
+ "meshes": 76,
  "size": [
   16,
   6.01,
@@ -14,6 +14,6 @@
   1
  ],
  "ok": true,
- "renderMs": 1872,
+ "renderMs": 2015,
  "errors": []
 }

@@ -1,9 +1,9 @@
 {
  "id": "TP024",
  "name": "Blouse dược sĩ 1980s",
- "buildMs": 83,
- "tris": 15692,
- "meshes": 95,
+ "buildMs": 118,
+ "tris": 16340,
+ "meshes": 100,
  "size": [
   16,
   6.01,
@@ -14,6 +14,6 @@
   1
  ],
  "ok": true,
- "renderMs": 1937,
+ "renderMs": 2103,
  "errors": []
 }

@@ -1,7 +1,7 @@
 {
  "id": "FX023",
  "name": "Chuyển cảnh: khung hình như giấy cũ cháy xém viền, lộ cảnh mới",
- "buildMs": 125,
+ "buildMs": 85,
  "tris": 482,
  "meshes": 5,
  "size": [
@@ -16,6 +16,6 @@
   2.6
  ],
  "ok": true,
- "renderMs": 2624,
+ "renderMs": 1955,
  "errors": []
 }

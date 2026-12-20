@@ -1,12 +1,12 @@
 {
  "id": "TP022",
  "name": "Đồ trẻ em Anh 1940s",
- "buildMs": 84,
- "tris": 14712,
- "meshes": 89,
+ "buildMs": 123,
+ "tris": 15360,
+ "meshes": 94,
  "size": [
   16,
-  6,
+  6.01,
   16
  ],
  "times": [
@@ -14,6 +14,6 @@
   1
  ],
  "ok": true,
- "renderMs": 1748,
+ "renderMs": 1990,
  "errors": []
 }

@@ -1,9 +1,9 @@
 {
  "id": "TP011",
  "name": "Váy phụ nữ Mỹ 1910s",
- "buildMs": 86,
- "tris": 11904,
- "meshes": 68,
+ "buildMs": 108,
+ "tris": 12552,
+ "meshes": 73,
  "size": [
   16,
   6.01,
@@ -14,6 +14,6 @@
   1
  ],
  "ok": true,
- "renderMs": 2157,
+ "renderMs": 2508,
  "errors": []
 }

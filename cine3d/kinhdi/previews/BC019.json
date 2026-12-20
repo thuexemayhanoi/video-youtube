@@ -1,11 +1,11 @@
 {
  "id": "BC019",
  "name": "Phòng khách nhà gỗ cổ",
- "buildMs": 76,
- "tris": 1210,
- "meshes": 58,
+ "buildMs": 116,
+ "tris": 2366,
+ "meshes": 84,
  "size": [
-  5.41,
+  5.42,
   3.1,
   5.01
  ],
@@ -13,6 +13,6 @@
   0
  ],
  "ok": true,
- "renderMs": 1764,
+ "renderMs": 3403,
  "errors": []
 }

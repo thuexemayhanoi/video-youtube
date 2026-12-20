@@ -1,7 +1,7 @@
 {
  "id": "PT011",
  "name": "Xe Ford-style 1940s đen (có biến thể cảnh sát)",
- "buildMs": 155,
+ "buildMs": 105,
  "tris": 10612,
  "meshes": 58,
  "size": [
@@ -14,6 +14,6 @@
   1
  ],
  "ok": true,
- "renderMs": 2213,
+ "renderMs": 1708,
  "errors": []
 }

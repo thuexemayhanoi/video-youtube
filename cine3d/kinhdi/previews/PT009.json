@@ -1,7 +1,7 @@
 {
  "id": "PT009",
  "name": "Xe buýt một tầng châu Âu (1970 Na Uy / 2009 Ireland)",
- "buildMs": 113,
+ "buildMs": 122,
  "tris": 5476,
  "meshes": 34,
  "size": [
@@ -14,6 +14,6 @@
   1
  ],
  "ok": true,
- "renderMs": 1845,
+ "renderMs": 1822,
  "errors": []
 }

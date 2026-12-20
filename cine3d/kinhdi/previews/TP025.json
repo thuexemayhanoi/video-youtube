@@ -1,9 +1,9 @@
 {
  "id": "TP025",
  "name": "Frock coat & mũ chóp",
- "buildMs": 83,
- "tris": 17544,
- "meshes": 116,
+ "buildMs": 116,
+ "tris": 18192,
+ "meshes": 121,
  "size": [
   16,
   6.01,
@@ -14,6 +14,6 @@
   1
  ],
  "ok": true,
- "renderMs": 1973,
+ "renderMs": 2142,
  "errors": []
 }

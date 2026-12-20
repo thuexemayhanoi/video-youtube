@@ -1,9 +1,9 @@
 {
  "id": "BC017",
  "name": "Phố San Francisco đêm 1969",
- "buildMs": 130,
- "tris": 7542,
- "meshes": 403,
+ "buildMs": 234,
+ "tris": 20390,
+ "meshes": 718,
  "size": [
   600,
   600,
@@ -14,6 +14,6 @@
   3
  ],
  "ok": true,
- "renderMs": 2342,
+ "renderMs": 3650,
  "errors": []
 }

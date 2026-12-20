@@ -1,9 +1,9 @@
 {
  "id": "NV005",
  "name": "Cảnh sát Nam Úc 1948",
- "buildMs": 93,
- "tris": 16770,
- "meshes": 108,
+ "buildMs": 91,
+ "tris": 17418,
+ "meshes": 113,
  "size": [
   16,
   6.01,
@@ -14,6 +14,6 @@
   1
  ],
  "ok": true,
- "renderMs": 1950,
+ "renderMs": 1952,
  "errors": []
 }

@@ -1,7 +1,7 @@
 {
  "id": "FX007",
  "name": "Sóng biển vỗ bờ & bọt trắng",
- "buildMs": 108,
+ "buildMs": 95,
  "tris": 22760,
  "meshes": 5,
  "size": [
@@ -16,6 +16,6 @@
   3.3
  ],
  "ok": true,
- "renderMs": 2068,
+ "renderMs": 1945,
  "errors": []
 }
