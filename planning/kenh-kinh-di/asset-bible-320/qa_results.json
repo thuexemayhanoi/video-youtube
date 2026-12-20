@@ -5226,6 +5226,509 @@
    }
   }
  },
+ "NH001": {
+  "score": 7.0,
+  "band": "PASS PRODUCTION",
+  "issues": [
+   "Dạng sóng L/R gần như phẳng, biến thiên động rất nhỏ (LRA 2.5), ít thấy ranh giới hợp âm 16 s rõ ràng",
+   "Nhịp trống 8 s/lần khó nhận ra trong phổ, chỉ thấy các vệt mờ ở dải thấp",
+   "Chuông thưa khá yếu, chỉ có vài vệt ngắn quanh 16 s, 30 s, 40 s, 49 s, 55 s, 85 s",
+   "Tương quan L/R thấp (0.385), có thể làm độ tương thích mono kém",
+   "Không thể xác nhận hợp âm cụ thể chỉ từ phổ"
+  ],
+  "evidence": {
+   "checked_by": "planning/kenh-kinh-di/asset-bible-320/tools/qa_score.py",
+   "method": "đo file âm thanh (soundfile + ffmpeg ebur128) + Claude vision đọc dạng sóng/phổ; chưa có người nghe thử",
+   "file": "cine3d/kinhdi/audio/out/NH001.ogg",
+   "sha1": "a0ebf94b8d3085b1",
+   "metrics": {
+    "duration": 96.0,
+    "sr": 48000,
+    "channels": 2,
+    "lufs": -20.0,
+    "true_peak": -8.3,
+    "peak": 0.384,
+    "clipped_samples": 0,
+    "silence_ratio": 0.0,
+    "lr_corr": 0.385,
+    "loop_seam_db": 0.06,
+    "centroid_hz": 712,
+    "bandwidth_hz": 963
+   },
+   "tech_score": 6.1,
+   "spectrum_review": {
+    "model": "claude-sonnet-5-5",
+    "score": 7.0,
+    "matches_desc": true,
+    "issues": [
+     "Dạng sóng L/R gần như phẳng, biến thiên động rất nhỏ (LRA 2.5), ít thấy ranh giới hợp âm 16 s rõ ràng",
+     "Nhịp trống 8 s/lần khó nhận ra trong phổ, chỉ thấy các vệt mờ ở dải thấp",
+     "Chuông thưa khá yếu, chỉ có vài vệt ngắn quanh 16 s, 30 s, 40 s, 49 s, 55 s, 85 s",
+     "Tương quan L/R thấp (0.385), có thể làm độ tương thích mono kém",
+     "Không thể xác nhận hợp âm cụ thể chỉ từ phổ"
+    ],
+    "strengths": [
+     "Năng lượng tập trung ở dải trầm 50-300 Hz đúng kiểu drone D1/D2/A2, nhiều vạch hài đều đặn đến khoảng 2-3 kHz",
+     "Dải trên 8 kHz gần như trống, phù hợp âm sắc tối",
+     "Có biến thiên chậm theo thời gian ở dải giữa-cao, phù hợp pad đổi hợp âm và bội âm chuyển động",
+     "Vòng lặp mượt (seam 0.06 dB), không clip, true peak -8.3 dBTP, LUFS -20 chuẩn nền",
+     "Không có khoảng lặng, stereo rộng vừa phải tạo độ dày"
+    ]
+   }
+  }
+ },
+ "NH002": {
+  "score": 6.9,
+  "band": "PASS STANDARD",
+  "issues": [
+   "L/R correlation near 0 (-0.008) means the channels are almost fully decorrelated, which is unusual for a piano/cello mix and could sound overly wide or phasey in mono",
+   "Low band (30-100 Hz) is very dense and bright with sustained blocks, so the Fa pad may be louder than the 'very light' brief",
+   "Visible step changes at about 9s, 18s, 40s and 53s, with abrupt onsets in the low band that look like edits or section cuts rather than natural decay",
+   "Content above 2 kHz is sparse and the centroid is low at 465 Hz, so it is very dark and may lack air, although this matches the dark filter brief",
+   "Loop seam of 0.56 dB is fine, but the L waveform near 18s shows a sharp vertical jump that could be a click or a splice"
+  ],
+  "evidence": {
+   "checked_by": "planning/kenh-kinh-di/asset-bible-320/tools/qa_score.py",
+   "method": "đo file âm thanh (soundfile + ffmpeg ebur128) + Claude vision đọc dạng sóng/phổ; chưa có người nghe thử",
+   "file": "cine3d/kinhdi/audio/out/NH002.ogg",
+   "sha1": "08b4dde16a9494ba",
+   "metrics": {
+    "duration": 60.63,
+    "sr": 48000,
+    "channels": 2,
+    "lufs": -19.9,
+    "true_peak": -4.2,
+    "peak": 0.615,
+    "clipped_samples": 0,
+    "silence_ratio": 0.0,
+    "lr_corr": -0.008,
+    "loop_seam_db": 0.56,
+    "centroid_hz": 465,
+    "bandwidth_hz": 435
+   },
+   "tech_score": 6.1,
+   "spectrum_review": {
+    "model": "claude-sonnet-5-5",
+    "score": 6.8,
+    "matches_desc": true,
+    "issues": [
+     "L/R correlation near 0 (-0.008) means the channels are almost fully decorrelated, which is unusual for a piano/cello mix and could sound overly wide or phasey in mono",
+     "Low band (30-100 Hz) is very dense and bright with sustained blocks, so the Fa pad may be louder than the 'very light' brief",
+     "Visible step changes at about 9s, 18s, 40s and 53s, with abrupt onsets in the low band that look like edits or section cuts rather than natural decay",
+     "Content above 2 kHz is sparse and the centroid is low at 465 Hz, so it is very dark and may lack air, although this matches the dark filter brief",
+     "Loop seam of 0.56 dB is fine, but the L waveform near 18s shows a sharp vertical jump that could be a click or a splice"
+    ],
+    "strengths": [
+     "Harmonic partials are clearly visible as horizontal bands in the 100-1k Hz range, consistent with sustained piano and cello tones",
+     "Dark spectral roll-off with almost nothing above 5-6 kHz matches the dark filter and long hall reverb",
+     "Dynamic variation across the 60s, with a swell around 20-27s and quieter ends, gives an arc and sparse phrasing",
+     "Levels are healthy and safe: LUFS -19.9, true peak -4.2 dBTP, no clipping, no silence",
+     "Start and end energy are similar, which supports a seamless loop"
+    ]
+   }
+  }
+ },
+ "NH003": {
+  "score": 6.8,
+  "band": "PASS STANDARD",
+  "issues": [
+   "Phổ vẫn còn nhiều năng lượng dưới 250 Hz (tuba/bass dạng khối rõ đến 30–50 Hz) và một phần trên 4,5 kHz, nên band-limit kiểu đĩa than 250–4500 Hz chưa rõ ràng",
+   "Dải thấp có các khối ngang đều, trông hơi máy móc và lặp",
+   "Dạng sóng L/R khá phẳng, ít biến thiên động (LRA 1.5), thiếu cảm giác hai chorus khác nhau",
+   "Không thấy rõ ranh giới 2 chorus hay sự thay đổi cấu trúc ở giữa 32 s",
+   "Tiếng lạo xạo/rè khó nhận ra trong phổ, chỉ có nền nhiễu cao tần mờ"
+  ],
+  "evidence": {
+   "checked_by": "planning/kenh-kinh-di/asset-bible-320/tools/qa_score.py",
+   "method": "đo file âm thanh (soundfile + ffmpeg ebur128) + Claude vision đọc dạng sóng/phổ; chưa có người nghe thử",
+   "file": "cine3d/kinhdi/audio/out/NH003.ogg",
+   "sha1": "bec5a9c4ad09c743",
+   "metrics": {
+    "duration": 64.0,
+    "sr": 48000,
+    "channels": 2,
+    "lufs": -20.1,
+    "true_peak": -10.8,
+    "peak": 0.289,
+    "clipped_samples": 0,
+    "silence_ratio": 0.0,
+    "lr_corr": 0.714,
+    "loop_seam_db": 0.08,
+    "centroid_hz": 2004,
+    "bandwidth_hz": 2092
+   },
+   "tech_score": 6.1,
+   "spectrum_review": {
+    "model": "claude-sonnet-5-5",
+    "score": 6.6,
+    "matches_desc": true,
+    "issues": [
+     "Phổ vẫn còn nhiều năng lượng dưới 250 Hz (tuba/bass dạng khối rõ đến 30–50 Hz) và một phần trên 4,5 kHz, nên band-limit kiểu đĩa than 250–4500 Hz chưa rõ ràng",
+     "Dải thấp có các khối ngang đều, trông hơi máy móc và lặp",
+     "Dạng sóng L/R khá phẳng, ít biến thiên động (LRA 1.5), thiếu cảm giác hai chorus khác nhau",
+     "Không thấy rõ ranh giới 2 chorus hay sự thay đổi cấu trúc ở giữa 32 s",
+     "Tiếng lạo xạo/rè khó nhận ra trong phổ, chỉ có nền nhiễu cao tần mờ"
+    ],
+    "strengths": [
+     "Nhiều vạch hài và nốt ngang ở 300–3k Hz phù hợp với giai điệu trumpet và clarinet",
+     "Có xung dọc đều đặn tương ứng nhịp 120 bpm, banjo và snare chổi",
+     "Vòng lặp mượt, chênh đầu/cuối 0.08 dB, không clipping, không có khoảng lặng",
+     "Cấu trúc nhiều lớp từ bass đến giai điệu, trung tâm phổ khoảng 2 kHz hợp lý với nhạc cổ",
+     "Mức âm -20.1 LUFS và true peak -10.8 dBTP an toàn cho nhạc nền"
+    ]
+   }
+  }
+ },
+ "NH004": {
+  "score": 6.7,
+  "band": "PASS STANDARD",
+  "issues": [
+   "Nửa sau không dày hơn rõ rệt: dải trên 5 kHz biến mất khoảng 47–68 s (khoảng đen), nghịch với mô tả nửa sau dày hơn, có thể do tick/tremolo cao bị tắt",
+   "Dạng sóng L/R gần như phẳng, ít biến thiên động; LRA 1.9 thấp nên thiếu cao trào",
+   "Centroid 4202 Hz và bandwidth 6098 Hz khá cao so với nhạc nền dây trầm, có thể do tick/xung dải cao quá nổi",
+   "Tương quan L/R 0.569 khá thấp, hình ảnh stereo khác biệt giữa hai kênh, có thể không ổn định khi mix mono"
+  ],
+  "evidence": {
+   "checked_by": "planning/kenh-kinh-di/asset-bible-320/tools/qa_score.py",
+   "method": "đo file âm thanh (soundfile + ffmpeg ebur128) + Claude vision đọc dạng sóng/phổ; chưa có người nghe thử",
+   "file": "cine3d/kinhdi/audio/out/NH004.ogg",
+   "sha1": "f8634f1c3d60b691",
+   "metrics": {
+    "duration": 80.0,
+    "sr": 48000,
+    "channels": 2,
+    "lufs": -20.0,
+    "true_peak": -5.3,
+    "peak": 0.54,
+    "clipped_samples": 0,
+    "silence_ratio": 0.0,
+    "lr_corr": 0.569,
+    "loop_seam_db": 0.05,
+    "centroid_hz": 4202,
+    "bandwidth_hz": 6098
+   },
+   "tech_score": 6.1,
+   "spectrum_review": {
+    "model": "claude-sonnet-5-5",
+    "score": 6.3,
+    "matches_desc": true,
+    "issues": [
+     "Nửa sau không dày hơn rõ rệt: dải trên 5 kHz biến mất khoảng 47–68 s (khoảng đen), nghịch với mô tả nửa sau dày hơn, có thể do tick/tremolo cao bị tắt",
+     "Dạng sóng L/R gần như phẳng, ít biến thiên động; LRA 1.9 thấp nên thiếu cao trào",
+     "Centroid 4202 Hz và bandwidth 6098 Hz khá cao so với nhạc nền dây trầm, có thể do tick/xung dải cao quá nổi",
+     "Tương quan L/R 0.569 khá thấp, hình ảnh stereo khác biệt giữa hai kênh, có thể không ổn định khi mix mono"
+    ],
+    "strengths": [
+     "Năng lượng tập trung ở dải trầm 50–200 Hz với các khối thay đổi đều đặn mỗi ~20 s, phù hợp contrabass/trống trầm và tiến trình hợp âm",
+     "Vạch dọc đều đặn ở dải cao cho thấy xung tích tắc móc đơn ổn định",
+     "Các vạch ngang hài ba ở 200 Hz–2 kHz phù hợp cello ostinato và nốt ngân",
+     "Vòng lặp mượt (seam 0.05 dB), không clipping, không có khoảng lặng, true peak an toàn -5.3 dBTP"
+    ]
+   }
+  }
+ },
+ "NH005": {
+  "score": 7.0,
+  "band": "PASS PRODUCTION",
+  "issues": [
+   "Dải trầm 30-200 Hz rất mạnh và dày, hơi nặng cho pad sine lạnh ở quãng cao; phần dưới 50 Hz biến mất sau ~39 s khiến độ dày không đồng đều",
+   "Chuyển hợp âm 20 s không thể hiện rõ trên phổ; các vạch hài vẫn liên tục nên khó xác nhận đúng Am(add9)–Fmaj7–Dm9–Em7",
+   "Tương quan L/R thấp (0.209) nên ảnh stereo có thể rộng hoặc lệch pha, mono-compat kém",
+   "Dải trên 10 kHz chỉ có xung noise theo cụm lặp, hơi máy móc, chưa chắc là gió nhẹ hay sáo hơi thở"
+  ],
+  "evidence": {
+   "checked_by": "planning/kenh-kinh-di/asset-bible-320/tools/qa_score.py",
+   "method": "đo file âm thanh (soundfile + ffmpeg ebur128) + Claude vision đọc dạng sóng/phổ; chưa có người nghe thử",
+   "file": "cine3d/kinhdi/audio/out/NH005.ogg",
+   "sha1": "a16db4ac22a4bbba",
+   "metrics": {
+    "duration": 80.0,
+    "sr": 48000,
+    "channels": 2,
+    "lufs": -20.0,
+    "true_peak": -8.0,
+    "peak": 0.396,
+    "clipped_samples": 0,
+    "silence_ratio": 0.0,
+    "lr_corr": 0.209,
+    "loop_seam_db": 0.14,
+    "centroid_hz": 2778,
+    "bandwidth_hz": 4521
+   },
+   "tech_score": 6.1,
+   "spectrum_review": {
+    "model": "claude-sonnet-5-5",
+    "score": 7.0,
+    "matches_desc": true,
+    "issues": [
+     "Dải trầm 30-200 Hz rất mạnh và dày, hơi nặng cho pad sine lạnh ở quãng cao; phần dưới 50 Hz biến mất sau ~39 s khiến độ dày không đồng đều",
+     "Chuyển hợp âm 20 s không thể hiện rõ trên phổ; các vạch hài vẫn liên tục nên khó xác nhận đúng Am(add9)–Fmaj7–Dm9–Em7",
+     "Tương quan L/R thấp (0.209) nên ảnh stereo có thể rộng hoặc lệch pha, mono-compat kém",
+     "Dải trên 10 kHz chỉ có xung noise theo cụm lặp, hơi máy móc, chưa chắc là gió nhẹ hay sáo hơi thở"
+    ],
+    "strengths": [
+     "Nhiều lớp rõ: pad hài ở 200-2k Hz, vạch ngang lấp lánh/chuông ở 3-8 kHz, cụm noise hơi thở ở cao",
+     "Các cụm sáng cao tần xuất hiện rải rác (~2-10 s, 17-24 s, 29-36 s, 42-49 s, 54-62 s, 69-75 s) tạo biến thiên theo thời gian hợp lý",
+     "Dạng sóng đều, không clipping, không im lặng, LUFS -20 và true peak -8 dBTP an toàn",
+     "Vòng lặp mượt: chênh đầu/cuối 0.14 dB, dạng sóng L/R hai đầu tương đồng",
+     "Phổ trầm thay đổi theo đoạn, phù hợp tiến trình hợp âm và có chiều sâu"
+    ]
+   }
+  }
+ },
+ "NH006": {
+  "score": 7.0,
+  "band": "PASS PRODUCTION",
+  "issues": [
+   "Biên độ dạng sóng khá phẳng, ít biến thiên động; nhịp sóng ~9 s chỉ thấy mờ nhạt trong đường bao",
+   "Chuông phao xa không hiện rõ thành sự kiện riêng trên phổ; khó xác nhận các đợt ngân vang",
+   "Dải trên 5 kHz mỏng và ít thay đổi, lớp sóng biển (noise) có vẻ yếu",
+   "Tương quan L/R 0.513 hơi thấp, hình ảnh stereo có thể không ổn định với tai nghe"
+  ],
+  "evidence": {
+   "checked_by": "planning/kenh-kinh-di/asset-bible-320/tools/qa_score.py",
+   "method": "đo file âm thanh (soundfile + ffmpeg ebur128) + Claude vision đọc dạng sóng/phổ; chưa có người nghe thử",
+   "file": "cine3d/kinhdi/audio/out/NH006.ogg",
+   "sha1": "f326aca49cd55f41",
+   "metrics": {
+    "duration": 96.0,
+    "sr": 48000,
+    "channels": 2,
+    "lufs": -20.0,
+    "true_peak": -7.5,
+    "peak": 0.423,
+    "clipped_samples": 0,
+    "silence_ratio": 0.0,
+    "lr_corr": 0.513,
+    "loop_seam_db": 0.42,
+    "centroid_hz": 1076,
+    "bandwidth_hz": 1504
+   },
+   "tech_score": 6.1,
+   "spectrum_review": {
+    "model": "claude-sonnet-5-5",
+    "score": 7.0,
+    "matches_desc": true,
+    "issues": [
+     "Biên độ dạng sóng khá phẳng, ít biến thiên động; nhịp sóng ~9 s chỉ thấy mờ nhạt trong đường bao",
+     "Chuông phao xa không hiện rõ thành sự kiện riêng trên phổ; khó xác nhận các đợt ngân vang",
+     "Dải trên 5 kHz mỏng và ít thay đổi, lớp sóng biển (noise) có vẻ yếu",
+     "Tương quan L/R 0.513 hơi thấp, hình ảnh stereo có thể không ổn định với tai nghe"
+    ],
+    "strengths": [
+     "Năng lượng tập trung ở dải trầm với drone Rê rất ổn định (50-150 Hz) đúng mô tả",
+     "Các hài âm cello nhìn rõ dưới 2 kHz, có câu dài thay đổi dải 100-500 Hz theo thời gian",
+     "Phổ có các vùng tối cao tần dao động theo chu kỳ vài giây, phù hợp với sóng biển nhẹ",
+     "Không có clipping, không có khoảng lặng, true peak -7.5 dBTP, LUFS -20 hợp lý cho nhạc nền",
+     "Chênh lệch đầu/cuối chỉ 0.42 dB nên vòng lặp liền mạch"
+    ]
+   }
+  }
+ },
+ "NH007": {
+  "score": 7.0,
+  "band": "PASS PRODUCTION",
+  "issues": [
+   "Phần lên dây cót ở cuối (~61–64 s) trông giống nhiễu băng rộng kéo dài đến 20 kHz, nên khá giống nhiễu hơn là tiếng lách cách cơ khí rời rạc.",
+   "Không thấy rõ hiện tượng chậm lại ở cuối; nhịp các nốt gần như đều đến ~58 s rồi mới thưa đi, nên khó xác nhận độ chùng của lò xo.",
+   "Tương quan L/R 0.568 và hai kênh có hình dạng hơi khác nhau, có thể hơi rộng so với một hộp nhạc cơ nhỏ.",
+   "Có nhiều năng lượng liên tục ở dải 150–400 Hz dạng khối dày, hơi nặng và kém giống răng lược kim loại, vốn thường sáng và mỏng hơn.",
+   "Không xác nhận được độ trôi cao độ ±20 cent hay mức lệch từng răng chỉ từ phổ; chênh lệch đầu/cuối 1.03 dB là chấp nhận được nhưng chưa chứng minh vòng lặp mượt."
+  ],
+  "evidence": {
+   "checked_by": "planning/kenh-kinh-di/asset-bible-320/tools/qa_score.py",
+   "method": "đo file âm thanh (soundfile + ffmpeg ebur128) + Claude vision đọc dạng sóng/phổ; chưa có người nghe thử",
+   "file": "cine3d/kinhdi/audio/out/NH007.ogg",
+   "sha1": "941dbe39e15a6b50",
+   "metrics": {
+    "duration": 64.0,
+    "sr": 48000,
+    "channels": 2,
+    "lufs": -19.9,
+    "true_peak": -5.7,
+    "peak": 0.519,
+    "clipped_samples": 0,
+    "silence_ratio": 0.005,
+    "lr_corr": 0.568,
+    "loop_seam_db": 1.03,
+    "centroid_hz": 1240,
+    "bandwidth_hz": 1565
+   },
+   "tech_score": 6.1,
+   "spectrum_review": {
+    "model": "claude-sonnet-5-5",
+    "score": 7.0,
+    "matches_desc": true,
+    "issues": [
+     "Phần lên dây cót ở cuối (~61–64 s) trông giống nhiễu băng rộng kéo dài đến 20 kHz, nên khá giống nhiễu hơn là tiếng lách cách cơ khí rời rạc.",
+     "Không thấy rõ hiện tượng chậm lại ở cuối; nhịp các nốt gần như đều đến ~58 s rồi mới thưa đi, nên khó xác nhận độ chùng của lò xo.",
+     "Tương quan L/R 0.568 và hai kênh có hình dạng hơi khác nhau, có thể hơi rộng so với một hộp nhạc cơ nhỏ.",
+     "Có nhiều năng lượng liên tục ở dải 150–400 Hz dạng khối dày, hơi nặng và kém giống răng lược kim loại, vốn thường sáng và mỏng hơn.",
+     "Không xác nhận được độ trôi cao độ ±20 cent hay mức lệch từng răng chỉ từ phổ; chênh lệch đầu/cuối 1.03 dB là chấp nhận được nhưng chưa chứng minh vòng lặp mượt."
+    ],
+    "strengths": [
+     "Cấu trúc nốt rời rạc với các đỉnh tấn công rõ rồi tắt dần, đúng kiểu hộp nhạc, có các hài bội ở 1–5 kHz.",
+     "Có lớp bè đệm hợp âm rải ở dải thấp–trung (200–800 Hz) và giai điệu ở dải cao hơn, tạo nhiều lớp.",
+     "Dạng sóng có các cụm nhịp đều theo chu kỳ 3/4, năng lượng không bị clip (true peak -5.7 dBTP) và gần như không im lặng.",
+     "Có đoạn cuối khác biệt (lên dây cót) nối về đầu, và phổ ở 0 s cũng có xung nhỏ phục vụ vòng lặp.",
+     "Biến thiên động vừa phải (LRA 4.9) và cao độ giai điệu thay đổi hợp lý theo thời gian."
+    ]
+   }
+  }
+ },
+ "NH008": {
+  "score": 7.0,
+  "band": "PASS PRODUCTION",
+  "issues": [
+   "Dạng sóng L/R gần như phẳng, ít biến thiên động (LRA 1.8), thiếu phân đoạn rõ ràng nên có thể đơn điệu trong 77 s",
+   "Không thấy rõ sự mở/đóng chậm của bộ lọc cộng hưởng trên phổ; vùng trung cao khá đồng đều",
+   "Xung snare/hi-hat chỉ thấy là vạch dọc mảnh, không rõ đuôi reverb cổng",
+   "Tương quan L/R 0.603 và năng lượng thấp dày đặc có thể làm bass/pad hơi đục",
+   "Chưa thể xác nhận tiến trình hợp âm Am–F–Dm–E chỉ từ ảnh"
+  ],
+  "evidence": {
+   "checked_by": "planning/kenh-kinh-di/asset-bible-320/tools/qa_score.py",
+   "method": "đo file âm thanh (soundfile + ffmpeg ebur128) + Claude vision đọc dạng sóng/phổ; chưa có người nghe thử",
+   "file": "cine3d/kinhdi/audio/out/NH008.ogg",
+   "sha1": "1f016ea97403fde1",
+   "metrics": {
+    "duration": 76.8,
+    "sr": 48000,
+    "channels": 2,
+    "lufs": -20.0,
+    "true_peak": -5.3,
+    "peak": 0.542,
+    "clipped_samples": 0,
+    "silence_ratio": 0.0,
+    "lr_corr": 0.603,
+    "loop_seam_db": 0.17,
+    "centroid_hz": 2853,
+    "bandwidth_hz": 4808
+   },
+   "tech_score": 6.1,
+   "spectrum_review": {
+    "model": "claude-sonnet-5-5",
+    "score": 7.0,
+    "matches_desc": true,
+    "issues": [
+     "Dạng sóng L/R gần như phẳng, ít biến thiên động (LRA 1.8), thiếu phân đoạn rõ ràng nên có thể đơn điệu trong 77 s",
+     "Không thấy rõ sự mở/đóng chậm của bộ lọc cộng hưởng trên phổ; vùng trung cao khá đồng đều",
+     "Xung snare/hi-hat chỉ thấy là vạch dọc mảnh, không rõ đuôi reverb cổng",
+     "Tương quan L/R 0.603 và năng lượng thấp dày đặc có thể làm bass/pad hơi đục",
+     "Chưa thể xác nhận tiến trình hợp âm Am–F–Dm–E chỉ từ ảnh"
+    ],
+    "strengths": [
+     "Vạch dọc đều đặn ở khoảng mỗi 4.7 s khớp nhịp 100 bpm và cấu trúc vòng lặp, nhịp đều",
+     "Dải thấp rất dày (50–500 Hz) khớp bass vuông và pad saw",
+     "Có vạch hài ngang ở 1–5 kHz khớp arpeggio/synth có hài",
+     "Không clip, không im lặng, true peak -5.3 dBTP an toàn",
+     "Vòng lặp mượt (seam 0.17 dB), L/R cân bằng, âm sắc lạnh phù hợp tông điều tra"
+    ]
+   }
+  }
+ },
+ "NH009": {
+  "score": 6.9,
+  "band": "PASS STANDARD",
+  "issues": [
+   "Phổ rất đều trong 80 s, ít thay đổi giữa các đoạn nên cảm giác lặp, khó thấy rõ tiến trình hợp âm 8 ô nhịp",
+   "Dạng sóng gần như phẳng (LRA 3.2), phồng/xẹp ống bễ theo ô nhịp chỉ thấy nhẹ",
+   "Dải trầm dưới 200 Hz là các khối vuông bậc thang, giống bass nốt giữ hoặc synth hơn là pizzicato cello có tấn công và tắt nhanh",
+   "Năng lượng trên 10 kHz rất thấp, nên hiệu ứng thu âm cũ (rè, lạo xạo) khó nhận ra; không thấy rõ xung lạo xạo thưa",
+   "Không thấy rõ đường giai điệu violin có vibrato, các vạch hài trông khá tĩnh"
+  ],
+  "evidence": {
+   "checked_by": "planning/kenh-kinh-di/asset-bible-320/tools/qa_score.py",
+   "method": "đo file âm thanh (soundfile + ffmpeg ebur128) + Claude vision đọc dạng sóng/phổ; chưa có người nghe thử",
+   "file": "cine3d/kinhdi/audio/out/NH009.ogg",
+   "sha1": "4a38e61da786ef75",
+   "metrics": {
+    "duration": 80.0,
+    "sr": 48000,
+    "channels": 2,
+    "lufs": -20.0,
+    "true_peak": -7.8,
+    "peak": 0.409,
+    "clipped_samples": 0,
+    "silence_ratio": 0.0,
+    "lr_corr": 0.654,
+    "loop_seam_db": 0.04,
+    "centroid_hz": 1665,
+    "bandwidth_hz": 1764
+   },
+   "tech_score": 6.1,
+   "spectrum_review": {
+    "model": "claude-sonnet-5-5",
+    "score": 6.8,
+    "matches_desc": true,
+    "issues": [
+     "Phổ rất đều trong 80 s, ít thay đổi giữa các đoạn nên cảm giác lặp, khó thấy rõ tiến trình hợp âm 8 ô nhịp",
+     "Dạng sóng gần như phẳng (LRA 3.2), phồng/xẹp ống bễ theo ô nhịp chỉ thấy nhẹ",
+     "Dải trầm dưới 200 Hz là các khối vuông bậc thang, giống bass nốt giữ hoặc synth hơn là pizzicato cello có tấn công và tắt nhanh",
+     "Năng lượng trên 10 kHz rất thấp, nên hiệu ứng thu âm cũ (rè, lạo xạo) khó nhận ra; không thấy rõ xung lạo xạo thưa",
+     "Không thấy rõ đường giai điệu violin có vibrato, các vạch hài trông khá tĩnh"
+    ],
+    "strengths": [
+     "Cấu trúc hài âm dày, rõ ràng từ 200 Hz đến 5 kHz, hợp với harmonium và violin",
+     "Nhịp xung bass đều theo chu kỳ, phù hợp nhịp 3/4 72 bpm",
+     "Dải tần hẹp, cắt cao dần, phù hợp xử lý thu âm cũ",
+     "Số đo sạch: không clip, không im lặng, true peak -7.8 dBTP, chênh đầu/cuối 0.04 dB nên vòng lặp liền mạch",
+     "Tương quan L/R 0.654 cho độ rộng stereo hợp lý"
+    ]
+   }
+  }
+ },
+ "NH010": {
+  "score": 6.9,
+  "band": "PASS STANDARD",
+  "issues": [
+   "Dải trầm 30-100 Hz rất dày và sáng, đặc biệt sau 70s chuyển sang rất mạnh, có thể gây nặng/đục và mất cân bằng so với mô tả pad tối giản",
+   "Đổi hợp âm 24 s mỗi hợp âm không thể hiện rõ trong phổ; các vạch hài thấp gần như tĩnh, ranh giới hợp âm mờ",
+   "Tương quan L/R 0.384 khá thấp, hình ảnh stereo có thể hơi lệch hoặc rộng không tự nhiên cho pad ambient",
+   "Gió lạnh ít thấy, không có noise dải cao rõ ràng; trên 5 kHz gần như trống nên thiếu độ thoáng",
+   "Dạng sóng khá phẳng, biến thiên động thấp, ít điểm nhấn ngoài vài đợt vocalise"
+  ],
+  "evidence": {
+   "checked_by": "planning/kenh-kinh-di/asset-bible-320/tools/qa_score.py",
+   "method": "đo file âm thanh (soundfile + ffmpeg ebur128) + Claude vision đọc dạng sóng/phổ; chưa có người nghe thử",
+   "file": "cine3d/kinhdi/audio/out/NH010.ogg",
+   "sha1": "20c837937a6ed0fc",
+   "metrics": {
+    "duration": 96.0,
+    "sr": 48000,
+    "channels": 2,
+    "lufs": -20.0,
+    "true_peak": -6.0,
+    "peak": 0.499,
+    "clipped_samples": 0,
+    "silence_ratio": 0.0,
+    "lr_corr": 0.384,
+    "loop_seam_db": 0.1,
+    "centroid_hz": 1008,
+    "bandwidth_hz": 1474
+   },
+   "tech_score": 6.1,
+   "spectrum_review": {
+    "model": "claude-sonnet-5-5",
+    "score": 6.8,
+    "matches_desc": true,
+    "issues": [
+     "Dải trầm 30-100 Hz rất dày và sáng, đặc biệt sau 70s chuyển sang rất mạnh, có thể gây nặng/đục và mất cân bằng so với mô tả pad tối giản",
+     "Đổi hợp âm 24 s mỗi hợp âm không thể hiện rõ trong phổ; các vạch hài thấp gần như tĩnh, ranh giới hợp âm mờ",
+     "Tương quan L/R 0.384 khá thấp, hình ảnh stereo có thể hơi lệch hoặc rộng không tự nhiên cho pad ambient",
+     "Gió lạnh ít thấy, không có noise dải cao rõ ràng; trên 5 kHz gần như trống nên thiếu độ thoáng",
+     "Dạng sóng khá phẳng, biến thiên động thấp, ít điểm nhấn ngoài vài đợt vocalise"
+    ],
+    "strengths": [
+     "Các vệt hài ngang ở 500 Hz-5 kHz theo cụm khoảng 5, 17, 28, 36, 45, 48, 61, 80 s khớp với vocalise formant có vibrato trong reverb",
+     "Pad nền liên tục không có khoảng lặng, không clip, true peak -6 dBTP và LUFS -20 hợp lý",
+     "Loop seam 0.1 dB cho vòng lặp mượt",
+     "Phổ tối ở dải cao và trung tâm năng lượng thấp (centroid ~1 kHz) phù hợp không khí lạnh, tối giản",
+     "Nhiều lớp: bass/pad dày, mid hài, đuôi vocal mờ, có biến thiên chậm hợp lý"
+    ]
+   }
+  }
+ },
  "NV001": {
   "score": 5.4,
   "band": "PASS BASIC",

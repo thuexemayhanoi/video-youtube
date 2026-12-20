@@ -1,7 +1,7 @@
 // NV001–NV040 · nhân vật 3D minh họa trung tính (không tái hiện người thật). Dựng trên rig kinhdi/lib/human.js,
 // mặc trang phục theo lớp từ tp.js (OUTFIT) → nhiều nhân vật là biến thể tham số của cùng rig + cùng lớp áo.
 import * as THREE from 'three';
-import { makeHuman, dress, pose, idlePose, blink, setExpr, prop, holdProp, stageFloor, backdrop, SKIN, HAIR, restOf, addPose } from './lib/human.js';
+import { setLOD, makeHuman, dress, pose, idlePose, blink, setExpr, prop, holdProp, stageFloor, backdrop, SKIN, HAIR, restOf, addPose } from './lib/human.js';
 import { OUTFIT } from './tp.js';
 
 // spec nhân vật: thân + trang phục (tên OUTFIT hoặc mảng lớp) + đạo cụ + tư thế
@@ -85,16 +85,23 @@ export function buildChar(K, spec, extra = {}) {
 // preview: 2 mốc (3/4 trước + 3/4 sau) quay nhân vật; sàn + phông tối; ánh sáng phòng studio điện ảnh
 export function showChars(K, spec, o = {}) {
   const root = new THREE.Group(), list = spec.group || [spec], chars = [];
+  setLOD(list.length >= 4 ? .55 : list.length === 3 ? .8 : 1);
   for (const s of list) { const c = buildChar(K, { ...s, silhouette: spec.silhouette || s.silhouette }); const g = new THREE.Group(); g.add(c); g.position.x = s.x || 0; g.userData.ry = s.ry || 0; root.add(g); chars.push(c); }
+  setLOD(1);
   root.add(stageFloor(K, { c: o.floor || '#2a2b2e' }), backdrop(K, { c: o.wall || '#1d2026' }));
-  const wide = spec.wide, back = spec.backOnly;
-  const times = o.times || [0, 1];
-  return { object: root, env: o.env || 'studio', floor: false, aper: 6, light: o.light,
-    view: o.view || (wide ? { pos: [1.1, 1.35, 5.0], aim: [0, .88, 0], fov: 34 } : { pos: [1.3, 1.35, 3.5], aim: [0, .92, 0], fov: 28 }),
-    times, update(t) {
-      const ang = back ? (t < .5 ? Math.PI + .7 : Math.PI / 2 + .25) : (t < .5 ? .35 : Math.PI + .75);
-      root.children.forEach((g, i) => { if (!g.userData || g.userData.ry == null || !chars[i]) return; g.rotation.y = ang + g.userData.ry; });
-      chars.forEach((c, i) => { const H = c.userData.H; pose(c, idlePose(c, t * 1.7 + i, H.base)); blink(c, 1.0 + t * .1 + i * .3); });
+  const wide = spec.wide, back = spec.backOnly, times = o.times || [0, 1];
+  // mốc 0: toàn thân 3/4 (chừa ≥10% trên đầu sau letterbox); mốc 1: cận đầu–vai 3/4
+  const full = o.view || (wide ? { pos: [1.6, 1.15, 6.6], aim: [0, .98, 0], fov: 34 } : list.length > 1 ? { pos: [1.5, 1.1, 5.4], aim: [0, .98, 0], fov: 32 } : { pos: [1.45, 1.1, 5.0], aim: [0, .98, 0], fov: 30 });
+  const focus = chars[Math.floor((chars.length - 1) / 2)], hv = new THREE.Vector3();
+  return { object: root, env: o.env || 'studio', floor: false, aper: 1.5, light: o.light, view: full, times,
+    update(t, ctx) {
+      const close = t >= .5 && !o.view, ang = back ? (close ? Math.PI / 2 + .35 : Math.PI + .6) : .42;
+      root.children.forEach((g, i) => { if (!g.userData || g.userData.ry == null || !chars[i]) return; g.rotation.y = ang + (close ? 0 : g.userData.ry); });
+      chars.forEach((c, i) => { const H = c.userData.H; pose(c, idlePose(c, .8 + i, H.base)); blink(c, 1.0 + i * .3); });
+      const cam = ctx && ctx.camera; if (!cam) return;
+      if (close) { root.updateMatrixWorld(true); focus.userData.H.J.head.getWorldPosition(hv); hv.y += .06;
+        cam.fov = 30; cam.position.set(hv.x + .42, hv.y + .02, hv.z + 1.1); cam.lookAt(hv.x, hv.y - .08, hv.z); cam.updateProjectionMatrix(); }
+      else { cam.fov = full.fov; cam.position.set(...full.pos); cam.lookAt(...full.aim); cam.updateProjectionMatrix(); }
     } };
 }
 

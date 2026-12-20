@@ -133,6 +133,7 @@ def ortho(lon0, lat0, cx, cy, R):
         c = math.sin(p0) * math.sin(p) + math.cos(p0) * math.cos(p) * math.cos(l - l0)
         x = R * math.cos(p) * math.sin(l - l0); y = R * (math.cos(p0) * math.sin(p) - math.sin(p0) * math.cos(p) * math.cos(l - l0))
         return (cx + x, cy - y, c > 0)
+    f.limb = (cx, cy, R)
     return f
 def draw_land(d, proj, key, fill, outline=None, width=1.5, bbox=None, ortho_mode=False):
     for r in rings(key):
@@ -143,8 +144,12 @@ def draw_land(d, proj, key, fill, outline=None, width=1.5, bbox=None, ortho_mode
             pts = [proj(*p) for p in r]
             if not any(v for _, _, v in pts): continue
             # cắt thô: kéo điểm khuất ra rìa để không vẽ xuyên địa cầu
-            pp = [(x * S, y * S) for x, y, v in pts if v]
-            if len(pp) < 3: continue
+            cx_, cy_, R_ = proj.limb
+            def lim(x, y, v):
+                if v: return (x * S, y * S)
+                dx, dy = x - cx_, y - cy_; L = math.hypot(dx, dy) or 1
+                return ((cx_ + dx / L * R_) * S, (cy_ + dy / L * R_) * S)
+            pp = [lim(*q) for q in pts]
         else:
             pp = [(proj(*p)[0] * S, proj(*p)[1] * S) for p in r]
         d.polygon(pp, fill=fill, outline=outline, width=int(width * S) if outline else 0)
@@ -241,10 +246,10 @@ def DH002():
     for k, v in rows:
         text(d, (400, y), k.upper(), f2, (110, 70, 36)); text(d, (800, y), v, f3, ink)
         dashed(d, [(400, y + 44), (1520, y + 44)], ink + (70,), 1, 6, 6); y += 70
-    text(d, (400, 790), 'Ghi chú: tàu còn nguyên hàng hóa và đồ đạc; chiếc xuồng cứu sinh không còn trên tàu.', F('serif', 24), (80, 54, 30))
-    stamp(im, 'CHƯA CÓ LỜI GIẢI', (1300, 820), 54, angle=-9)
+    para(d, (400, 784), 'Ghi chú: tàu còn nguyên hàng hóa và đồ đạc; chiếc xuồng cứu sinh không còn trên tàu.', F('serif', 24), (80, 54, 30), 640, 34)
+    stamp(im, 'CHƯA CÓ LỜI GIẢI', (1310, 836), 50, angle=-9)
     stamp(im, 'LƯU TRỮ', (1420, 230), 34, col=(40, 70, 130), angle=8, alpha=170)
-    d = ImageDraw.Draw(im, 'RGBA'); d.rectangle(P(330, 520, 345, 540), fill=(150, 150, 155)); d.ellipse(P(1550, 180, 1572, 202), fill=(40, 30, 22))
+    d = ImageDraw.Draw(im, 'RGBA'); d.ellipse(P(1550, 180, 1572, 202), fill=(40, 30, 22))
     footer(d, 'Mẫu thẻ hồ sơ dùng chung cho 30 video — đổi tên vụ, năm, quốc gia, loại hồ sơ', (150, 130, 110))
     save(vignette(im, .55), 'DH002')
 
@@ -400,8 +405,8 @@ def DH008():
         text(d, (x - 4, y + 4), str(i + 1), F('sansb', 14), (255, 240, 230), anchor='mm')
         text(d, (x + 22, y - 18), n, f, (60, 36, 20))
         if note: text(d, (x + 22, y + 20), note, fs, (130, 30, 24))
-    x, y = pm(2.35, 48.86); d.ellipse(P(x - 12, y - 12, x + 12, y + 12), outline=(160, 30, 24), width=3 * S); text(d, (x - 22, y - 18), 'Paris ?', f, (60, 36, 20), anchor='ra')
-    text(d, (x - 22, y + 20), 'điểm đến · không được ghi nhận đã tới', fs, (130, 30, 24), anchor='ra')
+    x, y = pm(2.35, 48.86); d.ellipse(P(x - 12, y - 12, x + 12, y + 12), outline=(160, 30, 24), width=3 * S); text(d, (x + 22, y - 56), 'Paris ?', f, (60, 36, 20))
+    text(d, (x + 22, y - 18), 'điểm đến · không được ghi nhận đã tới', fs, (130, 30, 24))
     d.rectangle(P(1240, 120, 1800, 270), fill=(230, 214, 176, 230), outline=(80, 56, 34), width=2 * S)
     text(d, (1260, 138), 'LỘ TRÌNH CUỐI · 1890', F('serifb', 34), (60, 36, 20)); text(d, (1260, 190), 'Hồ sơ KA15 · điểm đánh số theo thứ tự', F('serif', 22), (90, 60, 36))
     text(d, (1260, 222), 'Chỉ ghi ngày đã được ghi chép rõ', F('serif', 22), (90, 60, 36))
@@ -546,11 +551,11 @@ def DH013():
     for k in range(6): d.ellipse(P(ex - ew - k * 4, ey - eh - k * 4, ex + ew + k * 4, ey + eh + k * 4), outline=(230, 70, 60, 60 - k * 8), width=2 * S)
     d.ellipse(P(ex - ew, ey - eh, ex + ew, ey + eh), fill=(230, 70, 60, 70), outline=(240, 90, 70), width=3 * S)
     f = F('sansb', 24); fs = F('sans', 20)
-    for (lo, la), name, off in [(SEA, 'Seattle · cất cánh', (18, -4)), (PDX, 'Portland', (18, 0)), (RNO, 'Reno · hạ cánh', (18, -4))]:
+    for (lo, la), name, off in [(SEA, 'Seattle · cất cánh', (18, -4)), (PDX, 'Portland', (18, 30)), (RNO, 'Reno · hạ cánh', (18, -4))]:
         x, y = pm(lo, la); pin(d, x, y, (240, 200, 90), 9, name, f, (240, 236, 220), *off, ring=False)
     tx, ty = pm(-122.75, 45.72); d.rectangle(P(tx - 7, ty - 7, tx + 7, ty + 7), fill=(120, 200, 255), outline=(255, 255, 255), width=S)
-    text(d, (tx - 16, ty + 18), 'Tena Bar · tìm thấy tiền (1980)', fs, (170, 220, 255), anchor='ra', shadow=(0, 0, 0, 200))
-    text(d, (ex + ew + 16, ey - 20), 'Vùng có thể đã nhảy dù', f, (255, 150, 130), shadow=(0, 0, 0, 200)); text(d, (ex + ew + 16, ey + 12), '(ước tính, nhiều phương án)', fs, (230, 170, 160), shadow=(0, 0, 0, 200))
+    text(d, (tx - 16, ty + 44), 'Tena Bar · tìm thấy tiền (1980)', fs, (170, 220, 255), anchor='ra', shadow=(0, 0, 0, 200))
+    text(d, (ex + ew + 16, ey - eh - 4), 'Vùng có thể đã nhảy dù', f, (255, 150, 130), shadow=(0, 0, 0, 200)); text(d, (ex + ew + 16, ey - eh + 28), '(ước tính, nhiều phương án)', fs, (230, 170, 160), shadow=(0, 0, 0, 200))
     d.rectangle(P(*box), outline=(120, 150, 170), width=2 * S)
     text(d, (1350, 90), 'ĐƯỜNG BAY', F('sansb', 44), (236, 232, 222)); text(d, (1350, 148), 'Seattle → Reno · 24/11/1971', F('sans', 26), (170, 190, 204))
     d.line(P(1350, 210, 1860, 210), fill=(80, 100, 120), width=S); y = 240
@@ -558,7 +563,7 @@ def DH013():
         d.rectangle(P(1350, y, 1380, y + 30), fill=col); text(d, (1396, y + 15), lab, F('sans', 22), (210, 214, 220), anchor='lm'); y += 54
     para(d, (1350, 440), 'Vị trí nhảy dù chưa từng được xác định; elip thể hiện vùng tìm kiếm ước tính, không phải điểm chắc chắn.', F('sans', 21), (150, 160, 170), 500, 30)
     compass(d, 1220, 150, 44, (200, 214, 220), F('sansb', 20))
-    footer(d, 'Bờ biển & hồ: Natural Earth (phạm vi công cộng) · địa hình cách điệu procedural', (110, 126, 140), 1350, 1000)
+    footer(d, 'Bờ biển & hồ: Natural Earth (phạm vi công cộng)', (110, 126, 140), 1350, 980); footer(d, 'Địa hình: cách điệu procedural, minh họa', (110, 126, 140), 1350, 1006)
     save(vignette(im, .35), 'DH013')
 
 # ==================================================================== DH014 hải đồ & sơ đồ tàu
@@ -572,9 +577,9 @@ def DH014():
         graticule(dd, pm, list(range(-75, -3, 5)), list(range(30, 47, 5)), (90, 80, 60, 80))
     clipped(im, box, _m); d = ImageDraw.Draw(im, 'RGBA')
     r = random.Random(3)
-    for _ in range(260):  # số đo độ sâu kiểu hải đồ
+    for _ in range(95):  # số đo độ sâu kiểu hải đồ
         lo, la = r.uniform(-74, -6), r.uniform(31, 45); x, y = pm(lo, la)
-        if im.getpixel((int(x * S), int(y * S)))[0] < 215: text(d, (x, y), str(r.randint(800, 5200)), F('serif', 12), (90, 90, 80, 150), anchor='mm')
+        if im.getpixel((int(x * S), int(y * S)))[0] < 215: text(d, (x, y), str(r.randint(800, 5200)), F('serif', 12), (90, 90, 80, 110), anchor='mm')
     NY, SM, FOUND = (-74.0, 40.6), (-25.1, 36.95), (-17.25, 38.33)
     route = [pm(*NY), pm(-60, 39.5), pm(-45, 38.2), pm(*SM)]; dashed(d, route, (40, 50, 90), 4, 16, 10)
     drift = [pm(*SM), pm(-22.5, 37.4), pm(-19.8, 37.9), pm(*FOUND)]; dashed(d, drift, (170, 30, 24), 4, 8, 8)
@@ -597,14 +602,11 @@ def DH014():
         d.polygon(P(hx0 + 140 - wd / 2, yy0, hx0 + 140 + wd / 2, yy0, hx0 + 140 + wd / 2 + 8, yy1, hx0 + 140 - wd / 2 - 8, yy1), fill=(236, 228, 206), outline=(90, 70, 50))
     d.polygon(P(hx0 + 300, 240, hx0 + 300, wl - 80, hx0 + 420, wl - 80), fill=(236, 228, 206), outline=(90, 70, 50))
     d.polygon(P(hx0 + 140, 260, hx0 - 30, wl - 72, hx0 + 120, wl - 72), fill=(236, 228, 206), outline=(90, 70, 50))
-    labels = [((hx0 + 60, wl + 30), 'Khoang hàng · 1 701 thùng cồn'), ((hx0 + 260, wl - 56), 'Cabin thuyền trưởng'), ((hx0 + 180, wl + 110), 'Xuồng cứu sinh: không còn')]
-    for (x, y), s in labels:
-        d.line(P(x, y, x, y + 90 if y > wl else y - 0), fill=(60, 40, 24), width=S)
     text(d, (sx0 + 24, 730), '• Khoang hàng: 1 701 thùng cồn công nghiệp', fs, (60, 40, 24)); text(d, (sx0 + 24, 770), '• Cabin thuyền trưởng ở đuôi tàu', fs, (60, 40, 24))
     text(d, (sx0 + 24, 810), '• Xuồng cứu sinh: không còn trên tàu', fs, (150, 26, 20))
     text(d, (sx0 + 24, 870), 'Tuyến (xanh): hành trình dự kiến', fs, (40, 50, 90)); text(d, (sx0 + 24, 906), 'Tuyến (đỏ): trôi dạt ước tính', fs, (150, 26, 20))
     compass(d, 1240, 170, 54, (70, 56, 36), F('serifb', 22))
-    text(d, (100, 96), 'HẢI ĐỒ · ĐẠI TÂY DƯƠNG 1872', F('serifb', 34), (60, 40, 24))
+    d.rectangle(P(86, 84, 700, 150), fill=(226, 214, 180, 235), outline=(70, 56, 36), width=2 * S); text(d, (104, 96), 'HẢI ĐỒ · ĐẠI TÂY DƯƠNG 1872', F('serifb', 34), (60, 40, 24))
     footer(d, 'Bờ biển: Natural Earth (phạm vi công cộng) · số độ sâu là trang trí, không dùng để hàng hải', (100, 80, 56), 90, 1030)
     save(vignette(im, .25), 'DH014')
 

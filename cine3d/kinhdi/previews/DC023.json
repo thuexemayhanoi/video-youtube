@@ -1,18 +1,18 @@
 {
  "id": "DC023",
  "name": "Quần áo cắt nhãn & kéo nhỏ",
- "buildMs": 183,
- "tris": 3970,
- "meshes": 32,
+ "buildMs": 192,
+ "tris": 4426,
+ "meshes": 34,
  "size": [
-  19.33,
-  10.12,
-  11.52
+  19.49,
+  10.2,
+  11.61
  ],
  "times": [
   0
  ],
  "ok": true,
- "renderMs": 1978,
+ "renderMs": 2079,
  "errors": []
 }

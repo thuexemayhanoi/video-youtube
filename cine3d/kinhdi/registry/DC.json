@@ -607,5 +607,389 @@
   "issues": [
    "kích cỡ cố định, chưa có biến thể theo thời kỳ"
   ]
+ },
+ {
+  "id": "DC021",
+  "name": "Sách thơ & mẩu giấy 'Tamám Shud'",
+  "desc": "Cuốn thơ bìa cứng cũ và mẩu giấy in nhỏ bị xé có chữ 'Tamám Shud'.",
+  "path": "cine3d/kinhdi/dc.js#DC021",
+  "preview": "cine3d/kinhdi/previews/DC021.jpg",
+  "source": "procedural three.js (kinhdi/dc.js + kinhdi/lib/propkit.js), chữ/ký hiệu tự sáng tác bằng canvas",
+  "license": "MIT (mã của dự án)",
+  "origin": "new",
+  "reuse_of": null,
+  "videos": [
+   "KA02"
+  ],
+  "shared": false,
+  "status": "built",
+  "self_check": "đã xem preview: Sách bìa vải xanh \"THƠ CỔ BA TƯ · tuyển tập\" (bìa tự vẽ, viền nhũ, hoa văn), mép giấy ngả vàng; mẩu giấy xé răng cưa in chữ nghiêng \"Tamám Shud\" (cụm từ công khai, không chép trang gốc) nằm cạnh. · 1280 tam giác (gồm bề mặt preview), build 193 ms",
+  "issues": []
+ },
+ {
+  "id": "DC022",
+  "name": "Bao thuốc & hộp diêm 1940s",
+  "desc": "Bao thuốc lá giấy không nhãn hiệu thật và hộp diêm gỗ.",
+  "path": "cine3d/kinhdi/dc.js#DC022",
+  "preview": "cine3d/kinhdi/previews/DC022.jpg",
+  "source": "procedural three.js (kinhdi/dc.js + kinhdi/lib/propkit.js), chữ/ký hiệu tự sáng tác bằng canvas",
+  "license": "MIT (mã của dự án)",
+  "origin": "new",
+  "reuse_of": null,
+  "videos": [
+   "KA02"
+  ],
+  "shared": false,
+  "status": "built",
+  "self_check": "đã xem preview: Bao thuốc giấy 1940s không thương hiệu (\"No. 20 · THUỐC LÁ THƯỢNG HẠNG\"), nắp mở lộ giấy bạc + 2 điếu; hộp diêm gỗ \"DIÊM\" mở ngăn lộ que đầu đỏ, một que đã quẹt. · 1980 tam giác (gồm bề mặt preview), build 182 ms",
+  "issues": [
+   "chữ \"No. 20\" sát mép bao"
+  ]
+ },
+ {
+  "id": "DC023",
+  "name": "Quần áo cắt nhãn & kéo",
+  "desc": "Cổ áo có đường cắt mất nhãn, đặt cạnh chiếc kéo nhỏ.",
+  "path": "cine3d/kinhdi/dc.js#DC023",
+  "preview": "cine3d/kinhdi/previews/DC023.jpg",
+  "source": "procedural three.js (kinhdi/dc.js + kinhdi/lib/propkit.js), chữ/ký hiệu tự sáng tác bằng canvas",
+  "license": "MIT (mã của dự án)",
+  "origin": "new",
+  "reuse_of": null,
+  "videos": [
+   "KA02",
+   "KA03",
+   "KA21"
+  ],
+  "shared": true,
+  "status": "built",
+  "self_check": "đã xem preview: Áo sơ mi xám xanh gấp, cổ áo + nẹp cúc, nhãn cổ bị cắt (sợi chỉ tua), cây kéo cắt chỉ nhỏ cán đen nằm cạnh. Kéo là đồ may vá thường, không mô tả là hung khí. · 4426 tam giác (gồm bề mặt preview), build 192 ms",
+  "issues": []
+ },
+ {
+  "id": "DC024",
+  "name": "Hộ chiếu giả & tóc giả",
+  "desc": "Ba cuốn hộ chiếu châu Âu năm 1970 không có ảnh và một bộ tóc giả nâu.",
+  "path": "cine3d/kinhdi/dc.js#DC024",
+  "preview": "cine3d/kinhdi/previews/DC024.jpg",
+  "source": "procedural three.js (kinhdi/dc.js + kinhdi/lib/propkit.js), chữ/ký hiệu tự sáng tác bằng canvas",
+  "license": "MIT (mã của dự án)",
+  "origin": "new",
+  "reuse_of": null,
+  "videos": [
+   "KA03"
+  ],
+  "shared": false,
+  "status": "built",
+  "self_check": "đã xem preview: Ba hộ chiếu bìa đỏ/xanh dương/xanh lá quốc gia hư cấu (REPUBLIC/FEDERAL STATE/KINGDOM), một cuốn mở trang thông tin để trống ô ảnh, dòng MRZ giả; tóc giả nâu (chỏm + ~170 lọn). · 15780 tam giác (gồm bề mặt preview), build 215 ms",
+  "issues": [
+   "tóc giả là khối lọn ngắn, chưa mềm như tóc thật"
+  ]
+ },
+ {
+  "id": "DC025",
+  "name": "Phiếu đăng ký khách sạn",
+  "desc": "Phiếu giấy viết tay có ô tên và ngày, chữ bị làm mờ.",
+  "path": "cine3d/kinhdi/dc.js#DC025",
+  "preview": "cine3d/kinhdi/previews/DC025.jpg",
+  "source": "procedural three.js (kinhdi/dc.js + kinhdi/lib/propkit.js), chữ/ký hiệu tự sáng tác bằng canvas",
+  "license": "MIT (mã của dự án)",
+  "origin": "new",
+  "reuse_of": null,
+  "videos": [
+   "KA03",
+   "KA21"
+  ],
+  "shared": true,
+  "status": "built",
+  "self_check": "đã xem preview: Phiếu \"GUEST REGISTRATION / Phiếu đăng ký lưu trú\" các dòng Họ tên/Quốc tịch/Ngày đến/Phòng/Chữ ký, chữ viết tay nguệch ngoạc không đọc được (mờ có chủ ý) + vết mực; bút máy, chuông quầy, chìa khóa phòng. · 2184 tam giác (gồm bề mặt preview), build 174 ms",
+  "issues": []
+ },
+ {
+  "id": "DC026",
+  "name": "Chùm chìa khóa cũ",
+  "desc": "Chùm chìa khóa sắt rỉ trên vòng đồng.",
+  "path": "cine3d/kinhdi/dc.js#DC026",
+  "preview": "cine3d/kinhdi/previews/DC026.jpg",
+  "source": "procedural three.js (kinhdi/dc.js + kinhdi/lib/propkit.js), chữ/ký hiệu tự sáng tác bằng canvas",
+  "license": "MIT (mã của dự án)",
+  "origin": "new",
+  "reuse_of": null,
+  "videos": [
+   "KA04",
+   "KA16",
+   "KA23"
+  ],
+  "shared": true,
+  "status": "built",
+  "self_check": "đã xem preview: Năm chìa khóa sắt gỉ kiểu cũ (vòng tròn, thân, răng) xâu vào vòng đồng, nằm trên bàn gỗ. · 3064 tam giác (gồm bề mặt preview), build 172 ms",
+  "issues": []
+ },
+ {
+  "id": "DC027",
+  "name": "Cửa sập gác mái",
+  "desc": "Cửa ván gỗ có then sắt, thang gỗ dựng bên dưới.",
+  "path": "cine3d/kinhdi/dc.js#DC027",
+  "preview": "cine3d/kinhdi/previews/DC027.jpg",
+  "source": "procedural three.js (kinhdi/dc.js + kinhdi/lib/propkit.js), chữ/ký hiệu tự sáng tác bằng canvas",
+  "license": "MIT (mã của dự án)",
+  "origin": "new",
+  "reuse_of": null,
+  "videos": [
+   "KA04",
+   "KA16"
+  ],
+  "shared": true,
+  "status": "built",
+  "self_check": "đã xem preview: Góc nhìn ngước lên trần gỗ hành lang: ô cửa sập mở, nắp gỗ đai sắt + then cài rủ xuống theo bản lề, bên trong gác tối có ánh lạnh; thang gỗ tựa mép ô cửa; tường vôi, bóng đèn ấm. · 1848 tam giác (gồm bề mặt preview), build 316 ms",
+  "issues": [
+   "bố cục tối, ô cửa chiếm phần nhỏ khung hình"
+  ]
+ },
+ {
+  "id": "DC028",
+  "name": "Máy hát 1919",
+  "desc": "Máy hát quay tay có loa kèn đồng và đĩa than shellac.",
+  "path": "cine3d/kinhdi/dc.js#DC028",
+  "preview": "cine3d/kinhdi/previews/DC028.jpg",
+  "source": "procedural three.js (kinhdi/dc.js + kinhdi/lib/propkit.js), chữ/ký hiệu tự sáng tác bằng canvas",
+  "license": "MIT (mã của dự án)",
+  "origin": "new",
+  "reuse_of": null,
+  "videos": [
+   "KA06"
+  ],
+  "shared": false,
+  "status": "built",
+  "self_check": "đã xem preview: Máy hát hộp gỗ gụ, đĩa shellac đen nhãn đỏ \"BẢN THU 1919 · 78 vòng/phút\", cần đồng, loa kèn đồng lớn, tay quay. · 2612 tam giác (gồm bề mặt preview), build 292 ms",
+  "issues": []
+ },
+ {
+  "id": "DC029",
+  "name": "Kèn trumpet & clarinet",
+  "desc": "Kèn đồng hơi xỉn và clarinet gỗ đen đặt trên giá.",
+  "path": "cine3d/kinhdi/dc.js#DC029",
+  "preview": "cine3d/kinhdi/previews/DC029.jpg",
+  "source": "procedural three.js (kinhdi/dc.js + kinhdi/lib/propkit.js), chữ/ký hiệu tự sáng tác bằng canvas",
+  "license": "MIT (mã của dự án)",
+  "origin": "new",
+  "reuse_of": null,
+  "videos": [
+   "KA06"
+  ],
+  "shared": false,
+  "status": "built",
+  "self_check": "đã xem preview: Kèn trumpet đồng (ống uốn, 3 piston bạc, loa) và clarinet gỗ đen khóa bạc nằm trên nỉ. · 5460 tam giác (gồm bề mặt preview), build 92 ms",
+  "issues": [
+   "thiếu giá đỡ nhạc cụ như mô tả gốc"
+  ]
+ },
+ {
+  "id": "DC030",
+  "name": "Bản nhạc in 1919",
+  "desc": "Tờ nhạc in bìa minh họa trừu tượng, tên bài được làm mờ.",
+  "path": "cine3d/kinhdi/dc.js#DC030",
+  "preview": "cine3d/kinhdi/previews/DC030.jpg",
+  "source": "procedural three.js (kinhdi/dc.js + kinhdi/lib/propkit.js), chữ/ký hiệu tự sáng tác bằng canvas",
+  "license": "MIT (mã của dự án)",
+  "origin": "new",
+  "reuse_of": null,
+  "videos": [
+   "KA06"
+  ],
+  "shared": false,
+  "status": "built",
+  "self_check": "đã xem preview: Bìa bản nhạc in 1919 hình khối trừu tượng, tựa \"KHÚC CA CUỐI\" làm mờ + \"dành cho dương cầm · 1919\"; trang trong khuông nhạc và nốt tự sinh. · 1700 tam giác (gồm bề mặt preview), build 183 ms",
+  "issues": []
+ },
+ {
+  "id": "DC031",
+  "name": "Mặt nạ chì",
+  "desc": "Tấm chì xám thô được cắt vừa mắt, mép uốn thủ công, có dây buộc.",
+  "path": "cine3d/kinhdi/dc.js#DC031",
+  "preview": "cine3d/kinhdi/previews/DC031.jpg",
+  "source": "procedural three.js (kinhdi/dc.js + kinhdi/lib/propkit.js), chữ/ký hiệu tự sáng tác bằng canvas",
+  "license": "MIT (mã của dự án)",
+  "origin": "new",
+  "reuse_of": null,
+  "videos": [
+   "KA07"
+  ],
+  "shared": false,
+  "status": "built",
+  "self_check": "đã xem preview: Hai mặt nạ chì thô (tấm chì xám cắt tay, hai lỗ mắt chữ nhật, mép gập, lỗ xỏ dây) + sợi dây, đặt trên nền cỏ đồi (Brazil 1966). · 6208 tam giác (gồm bề mặt preview), build 119 ms",
+  "issues": [
+   "nền cỏ trông giống sỏi khi nhìn gần"
+  ]
+ },
+ {
+  "id": "DC032",
+  "name": "Sổ tay nhỏ viết tay",
+  "desc": "Sổ tay bìa mềm, trang giấy kẻ dòng có chữ viết bút chì.",
+  "path": "cine3d/kinhdi/dc.js#DC032",
+  "preview": "cine3d/kinhdi/previews/DC032.jpg",
+  "source": "procedural three.js (kinhdi/dc.js + kinhdi/lib/propkit.js), chữ/ký hiệu tự sáng tác bằng canvas",
+  "license": "MIT (mã của dự án)",
+  "origin": "new",
+  "reuse_of": null,
+  "videos": [
+   "KA07",
+   "KA13",
+   "KA15"
+  ],
+  "shared": true,
+  "status": "built",
+  "self_check": "đã xem preview: Sổ tay gáy lò xo mở hai trang kẻ dòng, chữ bút chì tiếng Việt tự viết (\"Hẹn 16:30\", \"đợi tín hiệu\"...) + bút chì vàng có tẩy. · 2544 tam giác (gồm bề mặt preview), build 197 ms",
+  "issues": []
+ },
+ {
+  "id": "DC033",
+  "name": "Chai nước rỗng & khăn tay",
+  "desc": "Chai thủy tinh rỗng và khăn tay vải trắng gấp gọn.",
+  "path": "cine3d/kinhdi/dc.js#DC033",
+  "preview": "cine3d/kinhdi/previews/DC033.jpg",
+  "source": "procedural three.js (kinhdi/dc.js + kinhdi/lib/propkit.js), chữ/ký hiệu tự sáng tác bằng canvas",
+  "license": "MIT (mã của dự án)",
+  "origin": "new",
+  "reuse_of": null,
+  "videos": [
+   "KA07"
+  ],
+  "shared": false,
+  "status": "built",
+  "self_check": "đã xem preview: Chai thủy tinh xanh rỗng nằm ngang (trong suốt) và khăn tay trắng gấp vuông trên nền cỏ. · 7440 tam giác (gồm bề mặt preview), build 98 ms",
+  "issues": []
+ },
+ {
+  "id": "DC034",
+  "name": "La bàn & hải đồ",
+  "desc": "La bàn đồng trong hộp gỗ, đặt trên hải đồ giấy vàng.",
+  "path": "cine3d/kinhdi/dc.js#DC034",
+  "preview": "cine3d/kinhdi/previews/DC034.jpg",
+  "source": "procedural three.js (kinhdi/dc.js + kinhdi/lib/propkit.js), chữ/ký hiệu tự sáng tác bằng canvas",
+  "license": "MIT (mã của dự án)",
+  "origin": "new",
+  "reuse_of": null,
+  "videos": [
+   "KA08",
+   "KA09"
+  ],
+  "shared": true,
+  "status": "built",
+  "self_check": "đã xem preview: La bàn đồng trong hộp gỗ nắp mở, mặt la bàn N/S/E/W tự vẽ, đặt trên hải đồ vàng \"Hải đồ vùng biển phía Bắc\" (bờ biển, hoa gió, số đo sâu tự sinh) + compa chia. · 2164 tam giác (gồm bề mặt preview), build 233 ms",
+  "issues": []
+ },
+ {
+  "id": "DC035",
+  "name": "Bánh lái tàu & dây thừng",
+  "desc": "Bánh lái gỗ tám nan và cuộn dây gai thả lỏng.",
+  "path": "cine3d/kinhdi/dc.js#DC035",
+  "preview": "cine3d/kinhdi/previews/DC035.jpg",
+  "source": "procedural three.js (kinhdi/dc.js + kinhdi/lib/propkit.js), chữ/ký hiệu tự sáng tác bằng canvas",
+  "license": "MIT (mã của dự án)",
+  "origin": "new",
+  "reuse_of": null,
+  "videos": [
+   "KA08"
+  ],
+  "shared": false,
+  "status": "built",
+  "self_check": "đã xem preview: Bánh lái tàu gỗ 8 nan tiện, moay-ơ đồng, trụ gỗ; cuộn dây thừng gai trên sàn boong, sương mù. · 9744 tam giác (gồm bề mặt preview), build 233 ms",
+  "issues": [
+   "bánh lái nhỏ trong khung hình"
+  ]
+ },
+ {
+  "id": "DC036",
+  "name": "Nhật ký hàng hải",
+  "desc": "Sổ bìa da dày, trang mở có chữ viết mực sắt.",
+  "path": "cine3d/kinhdi/dc.js#DC036",
+  "preview": "cine3d/kinhdi/previews/DC036.jpg",
+  "source": "procedural three.js (kinhdi/dc.js + kinhdi/lib/propkit.js), chữ/ký hiệu tự sáng tác bằng canvas",
+  "license": "MIT (mã của dự án)",
+  "origin": "new",
+  "reuse_of": null,
+  "videos": [
+   "KA08",
+   "KA09"
+  ],
+  "shared": true,
+  "status": "built",
+  "self_check": "đã xem preview: Sổ nhật ký bìa da dày mở hai trang, cột Giờ/Hướng/Gió/Ghi chú chữ mực sắt nâu viết tay (tự sinh), \"Ngày 15 tháng 12\"; bút lông. · 2060 tam giác (gồm bề mặt preview), build 246 ms",
+  "issues": []
+ },
+ {
+  "id": "DC037",
+  "name": "Thùng gỗ chở hàng",
+  "desc": "Thùng gỗ sồi đai sắt xếp chồng trong khoang hàng.",
+  "path": "cine3d/kinhdi/dc.js#DC037",
+  "preview": "cine3d/kinhdi/previews/DC037.jpg",
+  "source": "procedural three.js (kinhdi/dc.js + kinhdi/lib/propkit.js), chữ/ký hiệu tự sáng tác bằng canvas",
+  "license": "MIT (mã của dự án)",
+  "origin": "new",
+  "reuse_of": null,
+  "videos": [
+   "KA08"
+  ],
+  "shared": false,
+  "status": "built",
+  "self_check": "đã xem preview: Ba thùng gỗ sồi đai sắt gỉ xếp chồng tháp + một thùng nằm ngang, trên sàn boong. · 5860 tam giác (gồm bề mặt preview), build 223 ms",
+  "issues": []
+ },
+ {
+  "id": "DC038",
+  "name": "Áo mưa treo trên móc",
+  "desc": "Một chiếc áo oilskin đơn độc trên hàng móc gỗ, bên cạnh là hai móc trống.",
+  "path": "cine3d/kinhdi/dc.js#DC038",
+  "preview": "cine3d/kinhdi/previews/DC038.jpg",
+  "source": "procedural three.js (kinhdi/dc.js + kinhdi/lib/propkit.js), chữ/ký hiệu tự sáng tác bằng canvas",
+  "license": "MIT (mã của dự án)",
+  "origin": "new",
+  "reuse_of": null,
+  "videos": [
+   "KA09"
+  ],
+  "shared": false,
+  "status": "built",
+  "self_check": "đã xem preview: Áo mưa vải dầu vàng sáp treo trên giá móc gỗ (3 móc, 2 móc trống), cổ áo, tay áo, hàng cúc, vách gỗ phía sau. · 3500 tam giác (gồm bề mặt preview), build 223 ms",
+  "issues": [
+   "dáng áo còn cứng (khối tiện), chưa có nếp vải rủ"
+  ]
+ },
+ {
+  "id": "DC039",
+  "name": "Ghế lật đổ (truyền thuyết)",
+  "desc": "Ghế gỗ nằm nghiêng cạnh bàn ăn; chỉ dùng khi đã gắn nhãn là chi tiết truyền thuyết.",
+  "path": "cine3d/kinhdi/dc.js#DC039",
+  "preview": "cine3d/kinhdi/previews/DC039.jpg",
+  "source": "procedural three.js (kinhdi/dc.js + kinhdi/lib/propkit.js), chữ/ký hiệu tự sáng tác bằng canvas",
+  "license": "MIT (mã của dự án)",
+  "origin": "new",
+  "reuse_of": null,
+  "videos": [
+   "KA09"
+  ],
+  "shared": false,
+  "status": "built",
+  "self_check": "đã xem preview: Bàn ăn gỗ với 3 đĩa sứ viền xanh + cốc thiếc, một ghế gỗ lưng song bị lật ngửa cạnh bàn. · 2856 tam giác (gồm bề mặt preview), build 215 ms",
+  "issues": []
+ },
+ {
+  "id": "DC040",
+  "name": "Thấu kính Fresnel",
+  "desc": "Cụm thấu kính thủy tinh nhiều vòng, khung đồng, đặt trên đỉnh hải đăng.",
+  "path": "cine3d/kinhdi/dc.js#DC040",
+  "preview": "cine3d/kinhdi/previews/DC040.jpg",
+  "source": "procedural three.js (kinhdi/dc.js + kinhdi/lib/propkit.js), chữ/ký hiệu tự sáng tác bằng canvas",
+  "license": "MIT (mã của dự án)",
+  "origin": "new",
+  "reuse_of": null,
+  "videos": [
+   "KA09"
+  ],
+  "shared": false,
+  "status": "built",
+  "self_check": "đã xem preview: Thấu kính Fresnel hải đăng: 13 vòng lăng kính thủy tinh trong, 8 sườn đồng, đế + chóp đồng, đèn sáng ở tâm. · 11956 tam giác (gồm bề mặt preview), build 83 ms",
+  "issues": []
  }
 ]

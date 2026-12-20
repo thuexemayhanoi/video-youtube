@@ -10,3 +10,5 @@
 - 2026-12-20 · Lô AT-2 + NH-1 (AT021–AT035 + NH001–NH005, tác nhân âm thanh): 20/20 OGG (AT −18 LUFS q4, NH −20 LUFS q5, TP ≤ −2,2 dBTP), preview phổ đã xem/sửa; NH002 điều chỉnh từ cue ACE-Step photoreal (MIT), còn lại tự sáng tác bằng code (music.py). registry/AT.json, NH.json, audio/qa_audio.json.
 - 2026-12-20 · Lô NH-2 (NH006–NH010): 5/5 OGG nhạc nền vòng lặp 64–96 s, chênh nối ≤ 1,1 dB; sửa NH007 (ritardando tràn → thêm đoạn lên dây cót làm cầu nối, điểm nối cố định), NH009 pizzicato quá nổi, NH010 cục to do gió/câu hát. Tổng 45/45 tài sản âm thanh đạt chỉ số.
 - 2026-12-20 16:00 UTC · BC lô 2/3 (BC021–BC040): 20/20 dựng + preview + tự xem/sửa; registry/BC.json cập nhật. Dùng PT002/PT006/PT007/PT011 qua K.get. Sửa lỗi chung: SpotLight target chưa add (BC014/023/025/030), vật liệu clearcoat gây NaN vùng đen (BC015/020). Yếu: BC026 (sườn sáng), BC036 (mái tối).
+- 2026-12-20 · BC lô 3/3 (BC041–BC045) dựng xong, preview + self-check, registry BC.json = 45 mục
+- 2026-12-20 16:06 UTC · DC lô 2/4 (DC021–DC040): 20/20 dựng + preview + tự xem/sửa (DC023 áo/kéo, DC024 tóc giả, DC027 dựng lại góc trần, DC029/DC033/DC038 chỉnh); registry/DC.json = 40.

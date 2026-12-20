@@ -1,6 +1,6 @@
 {
  "title": "Asset Bible 320 · Kênh kinh dị (30 vụ án bí ẩn)",
- "updated": "2026-12-20 16:04 UTC",
+ "updated": "2026-12-20 16:06 UTC",
  "categories": {
   "NV": {
    "ten": "Nhân vật 3D",
@@ -2463,11 +2463,11 @@
    "hang_muc": "Bối cảnh 3D",
    "ten": "Phố chính thị trấn nhỏ Mỹ",
    "mo_ta": "Phố một dãy cửa hàng gạch và gỗ, đường đất hoặc nhựa thay theo các giai đoạn 1880–1946.",
-   "duong_dan": "",
-   "preview": "",
-   "nguon": "",
-   "giay_phep": "",
-   "nguon_goc": "",
+   "duong_dan": "cine3d/kinhdi/bc.js#BC041",
+   "preview": "cine3d/kinhdi/previews/BC041.jpg",
+   "nguon": "procedural three.js (setkit.js) + phương tiện PT010/PT011 từ cine3d/kinhdi/pt.js",
+   "giay_phep": "MIT (mã dự án)",
+   "nguon_goc": "Mới",
    "tai_su_dung_tu": "",
    "video_su_dung": [
     "KA16",
@@ -2475,100 +2475,108 @@
     "KA29"
    ],
    "dung_chung": true,
-   "trang_thai": "Chưa dựng",
+   "trang_thai": "Đã dựng, chờ QA",
    "diem_qa": null,
    "xep_loai": "",
-   "loi_can_sua": [],
+   "loi_can_sua": [
+    "mặt tiền lặp mẫu"
+   ],
    "bang_chung_qa": "",
-   "tu_kiem_tra": ""
+   "tu_kiem_tra": "đã xem preview (20308 tam giác, build 163 ms): phố chính thị trấn Mỹ đêm: dãy mặt tiền gạch 2 tầng có biển hiệu, vỉa hè, đèn đường, xe ngựa (era<1915, PT010) hoặc ô tô thập niên 40 (PT011); cửa sổ sáng ấm, tách khối rõ"
   },
   {
    "id": "BC042",
    "hang_muc": "Bối cảnh 3D",
    "ten": "Bãi biển Rosses Point",
    "mo_ta": "Bãi biển Ireland vắng người, có núi đá xa và trời xám bạc.",
-   "duong_dan": "",
-   "preview": "",
-   "nguon": "",
-   "giay_phep": "",
-   "nguon_goc": "",
+   "duong_dan": "cine3d/kinhdi/bc.js#BC042",
+   "preview": "cine3d/kinhdi/previews/BC042.jpg",
+   "nguon": "procedural three.js (cine3d/kinhdi/lib/setkit.js; skyDome từ cine3d/engine/sets.js)",
+   "giay_phep": "MIT (mã dự án)",
+   "nguon_goc": "Mới",
    "tai_su_dung_tu": "island",
    "video_su_dung": [
     "KA21"
    ],
    "dung_chung": false,
-   "trang_thai": "Chưa dựng",
+   "trang_thai": "Đã dựng, chờ QA",
    "diem_qa": null,
    "xep_loai": "",
-   "loi_can_sua": [],
+   "loi_can_sua": [
+    "Benbulben còn đơn giản, sóng ít bọt"
+   ],
    "bang_chung_qa": "",
-   "tu_kiem_tra": ""
+   "tu_kiem_tra": "đã xem preview (69502 tam giác, build 188 ms): bãi biển Rosses Point (Ireland) chiều xám: cát ướt, sóng, núi Benbulben phẳng đỉnh phía xa, cọc gỗ/rong, trời mây thấp"
   },
   {
    "id": "BC043",
    "hang_muc": "Bối cảnh 3D",
    "ten": "Nhà ngoại ô Mỹ 2014",
    "mo_ta": "Ngôi nhà lớn có cửa sổ kính, bãi cỏ và hàng cây; không có số nhà.",
-   "duong_dan": "",
-   "preview": "",
-   "nguon": "",
-   "giay_phep": "",
-   "nguon_goc": "",
+   "duong_dan": "cine3d/kinhdi/bc.js#BC043",
+   "preview": "cine3d/kinhdi/previews/BC043.jpg",
+   "nguon": "procedural three.js (cine3d/kinhdi/lib/setkit.js; skyDome từ cine3d/engine/sets.js)",
+   "giay_phep": "MIT (mã dự án)",
+   "nguon_goc": "Mới",
    "tai_su_dung_tu": "apartment_night",
    "video_su_dung": [
     "KA22"
    ],
    "dung_chung": false,
-   "trang_thai": "Chưa dựng",
+   "trang_thai": "Đã dựng, chờ QA",
    "diem_qa": null,
    "xep_loai": "",
    "loi_can_sua": [],
    "bang_chung_qa": "",
-   "tu_kiem_tra": ""
+   "tu_kiem_tra": "đã xem preview (2360 tam giác, build 106 ms): nhà ngoại ô Mỹ 2014 đêm: nhà gỗ ốp ván 2 tầng, hiên, gara, đèn hiên + đèn đường natri, bãi cỏ, hòm thư; cửa sổ sáng"
   },
   {
    "id": "BC044",
    "hang_muc": "Bối cảnh 3D",
    "ten": "Ngôi nhà Amityville",
    "mo_ta": "Nhà kiểu Dutch Colonial với hai ô cửa sổ hình quạt trên mái giống đôi mắt.",
-   "duong_dan": "",
-   "preview": "",
-   "nguon": "",
-   "giay_phep": "",
-   "nguon_goc": "",
+   "duong_dan": "cine3d/kinhdi/bc.js#BC044",
+   "preview": "cine3d/kinhdi/previews/BC044.jpg",
+   "nguon": "procedural three.js (cine3d/kinhdi/lib/setkit.js; skyDome từ cine3d/engine/sets.js)",
+   "giay_phep": "MIT (mã dự án)",
+   "nguon_goc": "Mới",
    "tai_su_dung_tu": "",
    "video_su_dung": [
     "KA23"
    ],
    "dung_chung": false,
-   "trang_thai": "Chưa dựng",
+   "trang_thai": "Đã dựng, chờ QA",
    "diem_qa": null,
    "xep_loai": "",
-   "loi_can_sua": [],
+   "loi_can_sua": [
+    "cửa sổ quạt nhỏ khi nhìn xa"
+   ],
    "bang_chung_qa": "",
-   "tu_kiem_tra": ""
+   "tu_kiem_tra": "đã xem preview (2815 tam giác, build 106 ms): nhà Dutch Colonial mái gambrel, hai cửa sổ hình quạt trên đầu hồi (cảm giác 'đôi mắt'), hiên, cây trơ cành, đèn hiên, trời chạng vạng"
   },
   {
    "id": "BC045",
    "hang_muc": "Bối cảnh 3D",
    "ten": "Đồi cát Provincetown",
    "mo_ta": "Đồi cát phủ cỏ biển, gió thổi cát và hoàng hôn trên vịnh.",
-   "duong_dan": "",
-   "preview": "",
-   "nguon": "",
-   "giay_phep": "",
-   "nguon_goc": "",
+   "duong_dan": "cine3d/kinhdi/bc.js#BC045",
+   "preview": "cine3d/kinhdi/previews/BC045.jpg",
+   "nguon": "procedural three.js (cine3d/kinhdi/lib/setkit.js; skyDome từ cine3d/engine/sets.js)",
+   "giay_phep": "MIT (mã dự án)",
+   "nguon_goc": "Mới",
    "tai_su_dung_tu": "meadow",
    "video_su_dung": [
     "KA25"
    ],
    "dung_chung": false,
-   "trang_thai": "Chưa dựng",
+   "trang_thai": "Đã dựng, chờ QA",
    "diem_qa": null,
    "xep_loai": "",
-   "loi_can_sua": [],
+   "loi_can_sua": [
+    "biển xa còn tối, ít chi tiết sóng"
+   ],
    "bang_chung_qa": "",
-   "tu_kiem_tra": ""
+   "tu_kiem_tra": "đã xem preview (71614 tam giác, build 235 ms): đồi cát Provincetown hoàng hôn: đụn cát procedural, cỏ biển, hàng rào chắn cát cọc gỗ, biển phía xa, mặt trời thấp ngược sáng, cát bay động (times 0/2)"
   },
   {
    "id": "TP001",
@@ -4299,55 +4307,57 @@
    "hang_muc": "Đạo cụ, đồ vật",
    "ten": "Sách thơ & mẩu giấy 'Tamám Shud'",
    "mo_ta": "Cuốn thơ bìa cứng cũ và mẩu giấy in nhỏ bị xé có chữ 'Tamám Shud'.",
-   "duong_dan": "",
-   "preview": "",
-   "nguon": "",
-   "giay_phep": "",
-   "nguon_goc": "",
+   "duong_dan": "cine3d/kinhdi/dc.js#DC021",
+   "preview": "cine3d/kinhdi/previews/DC021.jpg",
+   "nguon": "procedural three.js (kinhdi/dc.js + kinhdi/lib/propkit.js), chữ/ký hiệu tự sáng tác bằng canvas",
+   "giay_phep": "MIT (mã của dự án)",
+   "nguon_goc": "Mới",
    "tai_su_dung_tu": "",
    "video_su_dung": [
     "KA02"
    ],
    "dung_chung": false,
-   "trang_thai": "Chưa dựng",
+   "trang_thai": "Đã dựng, chờ QA",
    "diem_qa": null,
    "xep_loai": "",
    "loi_can_sua": [],
    "bang_chung_qa": "",
-   "tu_kiem_tra": ""
+   "tu_kiem_tra": "đã xem preview: Sách bìa vải xanh \"THƠ CỔ BA TƯ · tuyển tập\" (bìa tự vẽ, viền nhũ, hoa văn), mép giấy ngả vàng; mẩu giấy xé răng cưa in chữ nghiêng \"Tamám Shud\" (cụm từ công khai, không chép trang gốc) nằm cạnh. · 1280 tam giác (gồm bề mặt preview), build 193 ms"
   },
   {
    "id": "DC022",
    "hang_muc": "Đạo cụ, đồ vật",
    "ten": "Bao thuốc & hộp diêm 1940s",
    "mo_ta": "Bao thuốc lá giấy không nhãn hiệu thật và hộp diêm gỗ.",
-   "duong_dan": "",
-   "preview": "",
-   "nguon": "",
-   "giay_phep": "",
-   "nguon_goc": "",
+   "duong_dan": "cine3d/kinhdi/dc.js#DC022",
+   "preview": "cine3d/kinhdi/previews/DC022.jpg",
+   "nguon": "procedural three.js (kinhdi/dc.js + kinhdi/lib/propkit.js), chữ/ký hiệu tự sáng tác bằng canvas",
+   "giay_phep": "MIT (mã của dự án)",
+   "nguon_goc": "Mới",
    "tai_su_dung_tu": "",
    "video_su_dung": [
     "KA02"
    ],
    "dung_chung": false,
-   "trang_thai": "Chưa dựng",
+   "trang_thai": "Đã dựng, chờ QA",
    "diem_qa": null,
    "xep_loai": "",
-   "loi_can_sua": [],
+   "loi_can_sua": [
+    "chữ \"No. 20\" sát mép bao"
+   ],
    "bang_chung_qa": "",
-   "tu_kiem_tra": ""
+   "tu_kiem_tra": "đã xem preview: Bao thuốc giấy 1940s không thương hiệu (\"No. 20 · THUỐC LÁ THƯỢNG HẠNG\"), nắp mở lộ giấy bạc + 2 điếu; hộp diêm gỗ \"DIÊM\" mở ngăn lộ que đầu đỏ, một que đã quẹt. · 1980 tam giác (gồm bề mặt preview), build 182 ms"
   },
   {
    "id": "DC023",
    "hang_muc": "Đạo cụ, đồ vật",
    "ten": "Quần áo cắt nhãn & kéo",
    "mo_ta": "Cổ áo có đường cắt mất nhãn, đặt cạnh chiếc kéo nhỏ.",
-   "duong_dan": "",
-   "preview": "",
-   "nguon": "",
-   "giay_phep": "",
-   "nguon_goc": "",
+   "duong_dan": "cine3d/kinhdi/dc.js#DC023",
+   "preview": "cine3d/kinhdi/previews/DC023.jpg",
+   "nguon": "procedural three.js (kinhdi/dc.js + kinhdi/lib/propkit.js), chữ/ký hiệu tự sáng tác bằng canvas",
+   "giay_phep": "MIT (mã của dự án)",
+   "nguon_goc": "Mới",
    "tai_su_dung_tu": "",
    "video_su_dung": [
     "KA02",
@@ -4355,68 +4365,70 @@
     "KA21"
    ],
    "dung_chung": true,
-   "trang_thai": "Chưa dựng",
+   "trang_thai": "Đã dựng, chờ QA",
    "diem_qa": null,
    "xep_loai": "",
    "loi_can_sua": [],
    "bang_chung_qa": "",
-   "tu_kiem_tra": ""
+   "tu_kiem_tra": "đã xem preview: Áo sơ mi xám xanh gấp, cổ áo + nẹp cúc, nhãn cổ bị cắt (sợi chỉ tua), cây kéo cắt chỉ nhỏ cán đen nằm cạnh. Kéo là đồ may vá thường, không mô tả là hung khí. · 4426 tam giác (gồm bề mặt preview), build 192 ms"
   },
   {
    "id": "DC024",
    "hang_muc": "Đạo cụ, đồ vật",
    "ten": "Hộ chiếu giả & tóc giả",
    "mo_ta": "Ba cuốn hộ chiếu châu Âu năm 1970 không có ảnh và một bộ tóc giả nâu.",
-   "duong_dan": "",
-   "preview": "",
-   "nguon": "",
-   "giay_phep": "",
-   "nguon_goc": "",
+   "duong_dan": "cine3d/kinhdi/dc.js#DC024",
+   "preview": "cine3d/kinhdi/previews/DC024.jpg",
+   "nguon": "procedural three.js (kinhdi/dc.js + kinhdi/lib/propkit.js), chữ/ký hiệu tự sáng tác bằng canvas",
+   "giay_phep": "MIT (mã của dự án)",
+   "nguon_goc": "Mới",
    "tai_su_dung_tu": "",
    "video_su_dung": [
     "KA03"
    ],
    "dung_chung": false,
-   "trang_thai": "Chưa dựng",
+   "trang_thai": "Đã dựng, chờ QA",
    "diem_qa": null,
    "xep_loai": "",
-   "loi_can_sua": [],
+   "loi_can_sua": [
+    "tóc giả là khối lọn ngắn, chưa mềm như tóc thật"
+   ],
    "bang_chung_qa": "",
-   "tu_kiem_tra": ""
+   "tu_kiem_tra": "đã xem preview: Ba hộ chiếu bìa đỏ/xanh dương/xanh lá quốc gia hư cấu (REPUBLIC/FEDERAL STATE/KINGDOM), một cuốn mở trang thông tin để trống ô ảnh, dòng MRZ giả; tóc giả nâu (chỏm + ~170 lọn). · 15780 tam giác (gồm bề mặt preview), build 215 ms"
   },
   {
    "id": "DC025",
    "hang_muc": "Đạo cụ, đồ vật",
    "ten": "Phiếu đăng ký khách sạn",
    "mo_ta": "Phiếu giấy viết tay có ô tên và ngày, chữ bị làm mờ.",
-   "duong_dan": "",
-   "preview": "",
-   "nguon": "",
-   "giay_phep": "",
-   "nguon_goc": "",
+   "duong_dan": "cine3d/kinhdi/dc.js#DC025",
+   "preview": "cine3d/kinhdi/previews/DC025.jpg",
+   "nguon": "procedural three.js (kinhdi/dc.js + kinhdi/lib/propkit.js), chữ/ký hiệu tự sáng tác bằng canvas",
+   "giay_phep": "MIT (mã của dự án)",
+   "nguon_goc": "Mới",
    "tai_su_dung_tu": "",
    "video_su_dung": [
     "KA03",
     "KA21"
    ],
    "dung_chung": true,
-   "trang_thai": "Chưa dựng",
+   "trang_thai": "Đã dựng, chờ QA",
    "diem_qa": null,
    "xep_loai": "",
    "loi_can_sua": [],
    "bang_chung_qa": "",
-   "tu_kiem_tra": ""
+   "tu_kiem_tra": "đã xem preview: Phiếu \"GUEST REGISTRATION / Phiếu đăng ký lưu trú\" các dòng Họ tên/Quốc tịch/Ngày đến/Phòng/Chữ ký, chữ viết tay nguệch ngoạc không đọc được (mờ có chủ ý) + vết mực; bút máy, chuông quầy, chìa khóa phòng. · 2184 tam giác (gồm bề mặt preview), build 174 ms"
   },
   {
    "id": "DC026",
    "hang_muc": "Đạo cụ, đồ vật",
    "ten": "Chùm chìa khóa cũ",
    "mo_ta": "Chùm chìa khóa sắt rỉ trên vòng đồng.",
-   "duong_dan": "",
-   "preview": "",
-   "nguon": "",
-   "giay_phep": "",
-   "nguon_goc": "",
+   "duong_dan": "cine3d/kinhdi/dc.js#DC026",
+   "preview": "cine3d/kinhdi/previews/DC026.jpg",
+   "nguon": "procedural three.js (kinhdi/dc.js + kinhdi/lib/propkit.js), chữ/ký hiệu tự sáng tác bằng canvas",
+   "giay_phep": "MIT (mã của dự án)",
+   "nguon_goc": "Mới",
    "tai_su_dung_tu": "",
    "video_su_dung": [
     "KA04",
@@ -4424,134 +4436,140 @@
     "KA23"
    ],
    "dung_chung": true,
-   "trang_thai": "Chưa dựng",
+   "trang_thai": "Đã dựng, chờ QA",
    "diem_qa": null,
    "xep_loai": "",
    "loi_can_sua": [],
    "bang_chung_qa": "",
-   "tu_kiem_tra": ""
+   "tu_kiem_tra": "đã xem preview: Năm chìa khóa sắt gỉ kiểu cũ (vòng tròn, thân, răng) xâu vào vòng đồng, nằm trên bàn gỗ. · 3064 tam giác (gồm bề mặt preview), build 172 ms"
   },
   {
    "id": "DC027",
    "hang_muc": "Đạo cụ, đồ vật",
    "ten": "Cửa sập gác mái",
    "mo_ta": "Cửa ván gỗ có then sắt, thang gỗ dựng bên dưới.",
-   "duong_dan": "",
-   "preview": "",
-   "nguon": "",
-   "giay_phep": "",
-   "nguon_goc": "",
+   "duong_dan": "cine3d/kinhdi/dc.js#DC027",
+   "preview": "cine3d/kinhdi/previews/DC027.jpg",
+   "nguon": "procedural three.js (kinhdi/dc.js + kinhdi/lib/propkit.js), chữ/ký hiệu tự sáng tác bằng canvas",
+   "giay_phep": "MIT (mã của dự án)",
+   "nguon_goc": "Mới",
    "tai_su_dung_tu": "",
    "video_su_dung": [
     "KA04",
     "KA16"
    ],
    "dung_chung": true,
-   "trang_thai": "Chưa dựng",
+   "trang_thai": "Đã dựng, chờ QA",
    "diem_qa": null,
    "xep_loai": "",
-   "loi_can_sua": [],
+   "loi_can_sua": [
+    "bố cục tối, ô cửa chiếm phần nhỏ khung hình"
+   ],
    "bang_chung_qa": "",
-   "tu_kiem_tra": ""
+   "tu_kiem_tra": "đã xem preview: Góc nhìn ngước lên trần gỗ hành lang: ô cửa sập mở, nắp gỗ đai sắt + then cài rủ xuống theo bản lề, bên trong gác tối có ánh lạnh; thang gỗ tựa mép ô cửa; tường vôi, bóng đèn ấm. · 1848 tam giác (gồm bề mặt preview), build 316 ms"
   },
   {
    "id": "DC028",
    "hang_muc": "Đạo cụ, đồ vật",
    "ten": "Máy hát 1919",
    "mo_ta": "Máy hát quay tay có loa kèn đồng và đĩa than shellac.",
-   "duong_dan": "",
-   "preview": "",
-   "nguon": "",
-   "giay_phep": "",
-   "nguon_goc": "",
+   "duong_dan": "cine3d/kinhdi/dc.js#DC028",
+   "preview": "cine3d/kinhdi/previews/DC028.jpg",
+   "nguon": "procedural three.js (kinhdi/dc.js + kinhdi/lib/propkit.js), chữ/ký hiệu tự sáng tác bằng canvas",
+   "giay_phep": "MIT (mã của dự án)",
+   "nguon_goc": "Mới",
    "tai_su_dung_tu": "",
    "video_su_dung": [
     "KA06"
    ],
    "dung_chung": false,
-   "trang_thai": "Chưa dựng",
+   "trang_thai": "Đã dựng, chờ QA",
    "diem_qa": null,
    "xep_loai": "",
    "loi_can_sua": [],
    "bang_chung_qa": "",
-   "tu_kiem_tra": ""
+   "tu_kiem_tra": "đã xem preview: Máy hát hộp gỗ gụ, đĩa shellac đen nhãn đỏ \"BẢN THU 1919 · 78 vòng/phút\", cần đồng, loa kèn đồng lớn, tay quay. · 2612 tam giác (gồm bề mặt preview), build 292 ms"
   },
   {
    "id": "DC029",
    "hang_muc": "Đạo cụ, đồ vật",
    "ten": "Kèn trumpet & clarinet",
    "mo_ta": "Kèn đồng hơi xỉn và clarinet gỗ đen đặt trên giá.",
-   "duong_dan": "",
-   "preview": "",
-   "nguon": "",
-   "giay_phep": "",
-   "nguon_goc": "",
+   "duong_dan": "cine3d/kinhdi/dc.js#DC029",
+   "preview": "cine3d/kinhdi/previews/DC029.jpg",
+   "nguon": "procedural three.js (kinhdi/dc.js + kinhdi/lib/propkit.js), chữ/ký hiệu tự sáng tác bằng canvas",
+   "giay_phep": "MIT (mã của dự án)",
+   "nguon_goc": "Mới",
    "tai_su_dung_tu": "",
    "video_su_dung": [
     "KA06"
    ],
    "dung_chung": false,
-   "trang_thai": "Chưa dựng",
+   "trang_thai": "Đã dựng, chờ QA",
    "diem_qa": null,
    "xep_loai": "",
-   "loi_can_sua": [],
+   "loi_can_sua": [
+    "thiếu giá đỡ nhạc cụ như mô tả gốc"
+   ],
    "bang_chung_qa": "",
-   "tu_kiem_tra": ""
+   "tu_kiem_tra": "đã xem preview: Kèn trumpet đồng (ống uốn, 3 piston bạc, loa) và clarinet gỗ đen khóa bạc nằm trên nỉ. · 5460 tam giác (gồm bề mặt preview), build 92 ms"
   },
   {
    "id": "DC030",
    "hang_muc": "Đạo cụ, đồ vật",
    "ten": "Bản nhạc in 1919",
    "mo_ta": "Tờ nhạc in bìa minh họa trừu tượng, tên bài được làm mờ.",
-   "duong_dan": "",
-   "preview": "",
-   "nguon": "",
-   "giay_phep": "",
-   "nguon_goc": "",
+   "duong_dan": "cine3d/kinhdi/dc.js#DC030",
+   "preview": "cine3d/kinhdi/previews/DC030.jpg",
+   "nguon": "procedural three.js (kinhdi/dc.js + kinhdi/lib/propkit.js), chữ/ký hiệu tự sáng tác bằng canvas",
+   "giay_phep": "MIT (mã của dự án)",
+   "nguon_goc": "Mới",
    "tai_su_dung_tu": "",
    "video_su_dung": [
     "KA06"
    ],
    "dung_chung": false,
-   "trang_thai": "Chưa dựng",
+   "trang_thai": "Đã dựng, chờ QA",
    "diem_qa": null,
    "xep_loai": "",
    "loi_can_sua": [],
    "bang_chung_qa": "",
-   "tu_kiem_tra": ""
+   "tu_kiem_tra": "đã xem preview: Bìa bản nhạc in 1919 hình khối trừu tượng, tựa \"KHÚC CA CUỐI\" làm mờ + \"dành cho dương cầm · 1919\"; trang trong khuông nhạc và nốt tự sinh. · 1700 tam giác (gồm bề mặt preview), build 183 ms"
   },
   {
    "id": "DC031",
    "hang_muc": "Đạo cụ, đồ vật",
    "ten": "Mặt nạ chì",
    "mo_ta": "Tấm chì xám thô được cắt vừa mắt, mép uốn thủ công, có dây buộc.",
-   "duong_dan": "",
-   "preview": "",
-   "nguon": "",
-   "giay_phep": "",
-   "nguon_goc": "",
+   "duong_dan": "cine3d/kinhdi/dc.js#DC031",
+   "preview": "cine3d/kinhdi/previews/DC031.jpg",
+   "nguon": "procedural three.js (kinhdi/dc.js + kinhdi/lib/propkit.js), chữ/ký hiệu tự sáng tác bằng canvas",
+   "giay_phep": "MIT (mã của dự án)",
+   "nguon_goc": "Mới",
    "tai_su_dung_tu": "",
    "video_su_dung": [
     "KA07"
    ],
    "dung_chung": false,
-   "trang_thai": "Chưa dựng",
+   "trang_thai": "Đã dựng, chờ QA",
    "diem_qa": null,
    "xep_loai": "",
-   "loi_can_sua": [],
+   "loi_can_sua": [
+    "nền cỏ trông giống sỏi khi nhìn gần"
+   ],
    "bang_chung_qa": "",
-   "tu_kiem_tra": ""
+   "tu_kiem_tra": "đã xem preview: Hai mặt nạ chì thô (tấm chì xám cắt tay, hai lỗ mắt chữ nhật, mép gập, lỗ xỏ dây) + sợi dây, đặt trên nền cỏ đồi (Brazil 1966). · 6208 tam giác (gồm bề mặt preview), build 119 ms"
   },
   {
    "id": "DC032",
    "hang_muc": "Đạo cụ, đồ vật",
    "ten": "Sổ tay nhỏ viết tay",
    "mo_ta": "Sổ tay bìa mềm, trang giấy kẻ dòng có chữ viết bút chì.",
-   "duong_dan": "",
-   "preview": "",
-   "nguon": "",
-   "giay_phep": "",
-   "nguon_goc": "",
+   "duong_dan": "cine3d/kinhdi/dc.js#DC032",
+   "preview": "cine3d/kinhdi/previews/DC032.jpg",
+   "nguon": "procedural three.js (kinhdi/dc.js + kinhdi/lib/propkit.js), chữ/ký hiệu tự sáng tác bằng canvas",
+   "giay_phep": "MIT (mã của dự án)",
+   "nguon_goc": "Mới",
    "tai_su_dung_tu": "",
    "video_su_dung": [
     "KA07",
@@ -4559,190 +4577,194 @@
     "KA15"
    ],
    "dung_chung": true,
-   "trang_thai": "Chưa dựng",
+   "trang_thai": "Đã dựng, chờ QA",
    "diem_qa": null,
    "xep_loai": "",
    "loi_can_sua": [],
    "bang_chung_qa": "",
-   "tu_kiem_tra": ""
+   "tu_kiem_tra": "đã xem preview: Sổ tay gáy lò xo mở hai trang kẻ dòng, chữ bút chì tiếng Việt tự viết (\"Hẹn 16:30\", \"đợi tín hiệu\"...) + bút chì vàng có tẩy. · 2544 tam giác (gồm bề mặt preview), build 197 ms"
   },
   {
    "id": "DC033",
    "hang_muc": "Đạo cụ, đồ vật",
    "ten": "Chai nước rỗng & khăn tay",
    "mo_ta": "Chai thủy tinh rỗng và khăn tay vải trắng gấp gọn.",
-   "duong_dan": "",
-   "preview": "",
-   "nguon": "",
-   "giay_phep": "",
-   "nguon_goc": "",
+   "duong_dan": "cine3d/kinhdi/dc.js#DC033",
+   "preview": "cine3d/kinhdi/previews/DC033.jpg",
+   "nguon": "procedural three.js (kinhdi/dc.js + kinhdi/lib/propkit.js), chữ/ký hiệu tự sáng tác bằng canvas",
+   "giay_phep": "MIT (mã của dự án)",
+   "nguon_goc": "Mới",
    "tai_su_dung_tu": "",
    "video_su_dung": [
     "KA07"
    ],
    "dung_chung": false,
-   "trang_thai": "Chưa dựng",
+   "trang_thai": "Đã dựng, chờ QA",
    "diem_qa": null,
    "xep_loai": "",
    "loi_can_sua": [],
    "bang_chung_qa": "",
-   "tu_kiem_tra": ""
+   "tu_kiem_tra": "đã xem preview: Chai thủy tinh xanh rỗng nằm ngang (trong suốt) và khăn tay trắng gấp vuông trên nền cỏ. · 7440 tam giác (gồm bề mặt preview), build 98 ms"
   },
   {
    "id": "DC034",
    "hang_muc": "Đạo cụ, đồ vật",
    "ten": "La bàn & hải đồ",
    "mo_ta": "La bàn đồng trong hộp gỗ, đặt trên hải đồ giấy vàng.",
-   "duong_dan": "",
-   "preview": "",
-   "nguon": "",
-   "giay_phep": "",
-   "nguon_goc": "",
+   "duong_dan": "cine3d/kinhdi/dc.js#DC034",
+   "preview": "cine3d/kinhdi/previews/DC034.jpg",
+   "nguon": "procedural three.js (kinhdi/dc.js + kinhdi/lib/propkit.js), chữ/ký hiệu tự sáng tác bằng canvas",
+   "giay_phep": "MIT (mã của dự án)",
+   "nguon_goc": "Mới",
    "tai_su_dung_tu": "",
    "video_su_dung": [
     "KA08",
     "KA09"
    ],
    "dung_chung": true,
-   "trang_thai": "Chưa dựng",
+   "trang_thai": "Đã dựng, chờ QA",
    "diem_qa": null,
    "xep_loai": "",
    "loi_can_sua": [],
    "bang_chung_qa": "",
-   "tu_kiem_tra": ""
+   "tu_kiem_tra": "đã xem preview: La bàn đồng trong hộp gỗ nắp mở, mặt la bàn N/S/E/W tự vẽ, đặt trên hải đồ vàng \"Hải đồ vùng biển phía Bắc\" (bờ biển, hoa gió, số đo sâu tự sinh) + compa chia. · 2164 tam giác (gồm bề mặt preview), build 233 ms"
   },
   {
    "id": "DC035",
    "hang_muc": "Đạo cụ, đồ vật",
    "ten": "Bánh lái tàu & dây thừng",
    "mo_ta": "Bánh lái gỗ tám nan và cuộn dây gai thả lỏng.",
-   "duong_dan": "",
-   "preview": "",
-   "nguon": "",
-   "giay_phep": "",
-   "nguon_goc": "",
+   "duong_dan": "cine3d/kinhdi/dc.js#DC035",
+   "preview": "cine3d/kinhdi/previews/DC035.jpg",
+   "nguon": "procedural three.js (kinhdi/dc.js + kinhdi/lib/propkit.js), chữ/ký hiệu tự sáng tác bằng canvas",
+   "giay_phep": "MIT (mã của dự án)",
+   "nguon_goc": "Mới",
    "tai_su_dung_tu": "",
    "video_su_dung": [
     "KA08"
    ],
    "dung_chung": false,
-   "trang_thai": "Chưa dựng",
+   "trang_thai": "Đã dựng, chờ QA",
    "diem_qa": null,
    "xep_loai": "",
-   "loi_can_sua": [],
+   "loi_can_sua": [
+    "bánh lái nhỏ trong khung hình"
+   ],
    "bang_chung_qa": "",
-   "tu_kiem_tra": ""
+   "tu_kiem_tra": "đã xem preview: Bánh lái tàu gỗ 8 nan tiện, moay-ơ đồng, trụ gỗ; cuộn dây thừng gai trên sàn boong, sương mù. · 9744 tam giác (gồm bề mặt preview), build 233 ms"
   },
   {
    "id": "DC036",
    "hang_muc": "Đạo cụ, đồ vật",
    "ten": "Nhật ký hàng hải",
    "mo_ta": "Sổ bìa da dày, trang mở có chữ viết mực sắt.",
-   "duong_dan": "",
-   "preview": "",
-   "nguon": "",
-   "giay_phep": "",
-   "nguon_goc": "",
+   "duong_dan": "cine3d/kinhdi/dc.js#DC036",
+   "preview": "cine3d/kinhdi/previews/DC036.jpg",
+   "nguon": "procedural three.js (kinhdi/dc.js + kinhdi/lib/propkit.js), chữ/ký hiệu tự sáng tác bằng canvas",
+   "giay_phep": "MIT (mã của dự án)",
+   "nguon_goc": "Mới",
    "tai_su_dung_tu": "",
    "video_su_dung": [
     "KA08",
     "KA09"
    ],
    "dung_chung": true,
-   "trang_thai": "Chưa dựng",
+   "trang_thai": "Đã dựng, chờ QA",
    "diem_qa": null,
    "xep_loai": "",
    "loi_can_sua": [],
    "bang_chung_qa": "",
-   "tu_kiem_tra": ""
+   "tu_kiem_tra": "đã xem preview: Sổ nhật ký bìa da dày mở hai trang, cột Giờ/Hướng/Gió/Ghi chú chữ mực sắt nâu viết tay (tự sinh), \"Ngày 15 tháng 12\"; bút lông. · 2060 tam giác (gồm bề mặt preview), build 246 ms"
   },
   {
    "id": "DC037",
    "hang_muc": "Đạo cụ, đồ vật",
    "ten": "Thùng gỗ chở hàng",
    "mo_ta": "Thùng gỗ sồi đai sắt xếp chồng trong khoang hàng.",
-   "duong_dan": "",
-   "preview": "",
-   "nguon": "",
-   "giay_phep": "",
-   "nguon_goc": "",
+   "duong_dan": "cine3d/kinhdi/dc.js#DC037",
+   "preview": "cine3d/kinhdi/previews/DC037.jpg",
+   "nguon": "procedural three.js (kinhdi/dc.js + kinhdi/lib/propkit.js), chữ/ký hiệu tự sáng tác bằng canvas",
+   "giay_phep": "MIT (mã của dự án)",
+   "nguon_goc": "Mới",
    "tai_su_dung_tu": "",
    "video_su_dung": [
     "KA08"
    ],
    "dung_chung": false,
-   "trang_thai": "Chưa dựng",
+   "trang_thai": "Đã dựng, chờ QA",
    "diem_qa": null,
    "xep_loai": "",
    "loi_can_sua": [],
    "bang_chung_qa": "",
-   "tu_kiem_tra": ""
+   "tu_kiem_tra": "đã xem preview: Ba thùng gỗ sồi đai sắt gỉ xếp chồng tháp + một thùng nằm ngang, trên sàn boong. · 5860 tam giác (gồm bề mặt preview), build 223 ms"
   },
   {
    "id": "DC038",
    "hang_muc": "Đạo cụ, đồ vật",
    "ten": "Áo mưa treo trên móc",
    "mo_ta": "Một chiếc áo oilskin đơn độc trên hàng móc gỗ, bên cạnh là hai móc trống.",
-   "duong_dan": "",
-   "preview": "",
-   "nguon": "",
-   "giay_phep": "",
-   "nguon_goc": "",
+   "duong_dan": "cine3d/kinhdi/dc.js#DC038",
+   "preview": "cine3d/kinhdi/previews/DC038.jpg",
+   "nguon": "procedural three.js (kinhdi/dc.js + kinhdi/lib/propkit.js), chữ/ký hiệu tự sáng tác bằng canvas",
+   "giay_phep": "MIT (mã của dự án)",
+   "nguon_goc": "Mới",
    "tai_su_dung_tu": "",
    "video_su_dung": [
     "KA09"
    ],
    "dung_chung": false,
-   "trang_thai": "Chưa dựng",
+   "trang_thai": "Đã dựng, chờ QA",
    "diem_qa": null,
    "xep_loai": "",
-   "loi_can_sua": [],
+   "loi_can_sua": [
+    "dáng áo còn cứng (khối tiện), chưa có nếp vải rủ"
+   ],
    "bang_chung_qa": "",
-   "tu_kiem_tra": ""
+   "tu_kiem_tra": "đã xem preview: Áo mưa vải dầu vàng sáp treo trên giá móc gỗ (3 móc, 2 móc trống), cổ áo, tay áo, hàng cúc, vách gỗ phía sau. · 3500 tam giác (gồm bề mặt preview), build 223 ms"
   },
   {
    "id": "DC039",
    "hang_muc": "Đạo cụ, đồ vật",
    "ten": "Ghế lật đổ (truyền thuyết)",
    "mo_ta": "Ghế gỗ nằm nghiêng cạnh bàn ăn; chỉ dùng khi đã gắn nhãn là chi tiết truyền thuyết.",
-   "duong_dan": "",
-   "preview": "",
-   "nguon": "",
-   "giay_phep": "",
-   "nguon_goc": "",
+   "duong_dan": "cine3d/kinhdi/dc.js#DC039",
+   "preview": "cine3d/kinhdi/previews/DC039.jpg",
+   "nguon": "procedural three.js (kinhdi/dc.js + kinhdi/lib/propkit.js), chữ/ký hiệu tự sáng tác bằng canvas",
+   "giay_phep": "MIT (mã của dự án)",
+   "nguon_goc": "Mới",
    "tai_su_dung_tu": "",
    "video_su_dung": [
     "KA09"
    ],
    "dung_chung": false,
-   "trang_thai": "Chưa dựng",
+   "trang_thai": "Đã dựng, chờ QA",
    "diem_qa": null,
    "xep_loai": "",
    "loi_can_sua": [],
    "bang_chung_qa": "",
-   "tu_kiem_tra": ""
+   "tu_kiem_tra": "đã xem preview: Bàn ăn gỗ với 3 đĩa sứ viền xanh + cốc thiếc, một ghế gỗ lưng song bị lật ngửa cạnh bàn. · 2856 tam giác (gồm bề mặt preview), build 215 ms"
   },
   {
    "id": "DC040",
    "hang_muc": "Đạo cụ, đồ vật",
    "ten": "Thấu kính Fresnel",
    "mo_ta": "Cụm thấu kính thủy tinh nhiều vòng, khung đồng, đặt trên đỉnh hải đăng.",
-   "duong_dan": "",
-   "preview": "",
-   "nguon": "",
-   "giay_phep": "",
-   "nguon_goc": "",
+   "duong_dan": "cine3d/kinhdi/dc.js#DC040",
+   "preview": "cine3d/kinhdi/previews/DC040.jpg",
+   "nguon": "procedural three.js (kinhdi/dc.js + kinhdi/lib/propkit.js), chữ/ký hiệu tự sáng tác bằng canvas",
+   "giay_phep": "MIT (mã của dự án)",
+   "nguon_goc": "Mới",
    "tai_su_dung_tu": "",
    "video_su_dung": [
     "KA09"
    ],
    "dung_chung": false,
-   "trang_thai": "Chưa dựng",
+   "trang_thai": "Đã dựng, chờ QA",
    "diem_qa": null,
    "xep_loai": "",
    "loi_can_sua": [],
    "bang_chung_qa": "",
-   "tu_kiem_tra": ""
+   "tu_kiem_tra": "đã xem preview: Thấu kính Fresnel hải đăng: 13 vòng lăng kính thủy tinh trong, 8 sườn đồng, đế + chóp đồng, đèn sáng ở tâm. · 11956 tam giác (gồm bề mặt preview), build 83 ms"
   },
   {
    "id": "DC041",
@@ -8818,11 +8840,17 @@
     "KA30"
    ],
    "dung_chung": true,
-   "trang_thai": "Đã dựng, chờ QA",
-   "diem_qa": null,
-   "xep_loai": "",
-   "loi_can_sua": [],
-   "bang_chung_qa": "",
+   "trang_thai": "Đạt QA",
+   "diem_qa": 7.0,
+   "xep_loai": "PASS PRODUCTION",
+   "loi_can_sua": [
+    "Dạng sóng L/R gần như phẳng, biến thiên động rất nhỏ (LRA 2.5), ít thấy ranh giới hợp âm 16 s rõ ràng",
+    "Nhịp trống 8 s/lần khó nhận ra trong phổ, chỉ thấy các vệt mờ ở dải thấp",
+    "Chuông thưa khá yếu, chỉ có vài vệt ngắn quanh 16 s, 30 s, 40 s, 49 s, 55 s, 85 s",
+    "Tương quan L/R thấp (0.385), có thể làm độ tương thích mono kém",
+    "Không thể xác nhận hợp âm cụ thể chỉ từ phổ"
+   ],
+   "bang_chung_qa": "đo file âm thanh (soundfile + ffmpeg ebur128) + Claude vision đọc dạng sóng/phổ; chưa có người nghe thử",
    "tu_kiem_tra": "đo: -20.0 LUFS, TP -8.3 dBTP, 96.0 s, im lặng 0%, chênh mức đầu/cuối 0.06 dB (50 ms); đã xem ảnh phổ: drone D1/D2/A2 dày 40–300 Hz với bội âm chuyển chậm, pad 150–1500 Hz đổi hợp âm 16 s, chuông xa thưa trên 2 kHz; không clip, không im lặng, nối vòng 0,06 dB"
   },
   {
@@ -8847,11 +8875,17 @@
     "KA25"
    ],
    "dung_chung": true,
-   "trang_thai": "Đã dựng, chờ QA",
-   "diem_qa": null,
-   "xep_loai": "",
-   "loi_can_sua": [],
-   "bang_chung_qa": "",
+   "trang_thai": "Đạt QA",
+   "diem_qa": 6.9,
+   "xep_loai": "PASS STANDARD",
+   "loi_can_sua": [
+    "L/R correlation near 0 (-0.008) means the channels are almost fully decorrelated, which is unusual for a piano/cello mix and could sound overly wide or phasey in mono",
+    "Low band (30-100 Hz) is very dense and bright with sustained blocks, so the Fa pad may be louder than the 'very light' brief",
+    "Visible step changes at about 9s, 18s, 40s and 53s, with abrupt onsets in the low band that look like edits or section cuts rather than natural decay",
+    "Content above 2 kHz is sparse and the centroid is low at 465 Hz, so it is very dark and may lack air, although this matches the dark filter brief",
+    "Loop seam of 0.56 dB is fine, but the L waveform near 18s shows a sharp vertical jump that could be a click or a splice"
+   ],
+   "bang_chung_qa": "đo file âm thanh (soundfile + ffmpeg ebur128) + Claude vision đọc dạng sóng/phổ; chưa có người nghe thử",
    "tu_kiem_tra": "đo: -19.9 LUFS, TP -4.2 dBTP, 60.63 s, im lặng 0%, chênh mức đầu/cuối 0.56 dB (50 ms); đã xem ảnh phổ: cue photoreal hạ 4 cung, tối (phần lớn dưới 2 kHz), đuôi fade gốc đã cắt; LRA ban đầu 13,6 LU quá động → thêm nén chậm 2 s, còn 7,9 LU; nối crossfade 3 s mịn"
   },
   {
@@ -8869,11 +8903,17 @@
     "KA06"
    ],
    "dung_chung": false,
-   "trang_thai": "Đã dựng, chờ QA",
-   "diem_qa": null,
-   "xep_loai": "",
-   "loi_can_sua": [],
-   "bang_chung_qa": "",
+   "trang_thai": "Đạt QA",
+   "diem_qa": 6.8,
+   "xep_loai": "PASS STANDARD",
+   "loi_can_sua": [
+    "Phổ vẫn còn nhiều năng lượng dưới 250 Hz (tuba/bass dạng khối rõ đến 30–50 Hz) và một phần trên 4,5 kHz, nên band-limit kiểu đĩa than 250–4500 Hz chưa rõ ràng",
+    "Dải thấp có các khối ngang đều, trông hơi máy móc và lặp",
+    "Dạng sóng L/R khá phẳng, ít biến thiên động (LRA 1.5), thiếu cảm giác hai chorus khác nhau",
+    "Không thấy rõ ranh giới 2 chorus hay sự thay đổi cấu trúc ở giữa 32 s",
+    "Tiếng lạo xạo/rè khó nhận ra trong phổ, chỉ có nền nhiễu cao tần mờ"
+   ],
+   "bang_chung_qa": "đo file âm thanh (soundfile + ffmpeg ebur128) + Claude vision đọc dạng sóng/phổ; chưa có người nghe thử",
    "tu_kiem_tra": "đo: -20.1 LUFS, TP -10.8 dBTP, 64.0 s, im lặng 0%, chênh mức đầu/cuối 0.08 dB (50 ms); đã xem ảnh phổ: tuba/banjo/snare theo phách đều, kèn và clarinet 250–4500 Hz, rè/lạo xạo đĩa than mức thấp; không clip, L/R corr 0,71 (đơn âm kiểu đĩa cũ nhưng vẫn có không gian)"
   },
   {
@@ -8899,11 +8939,16 @@
     "KA28"
    ],
    "dung_chung": true,
-   "trang_thai": "Đã dựng, chờ QA",
-   "diem_qa": null,
-   "xep_loai": "",
-   "loi_can_sua": [],
-   "bang_chung_qa": "",
+   "trang_thai": "Đạt QA",
+   "diem_qa": 6.7,
+   "xep_loai": "PASS STANDARD",
+   "loi_can_sua": [
+    "Nửa sau không dày hơn rõ rệt: dải trên 5 kHz biến mất khoảng 47–68 s (khoảng đen), nghịch với mô tả nửa sau dày hơn, có thể do tick/tremolo cao bị tắt",
+    "Dạng sóng L/R gần như phẳng, ít biến thiên động; LRA 1.9 thấp nên thiếu cao trào",
+    "Centroid 4202 Hz và bandwidth 6098 Hz khá cao so với nhạc nền dây trầm, có thể do tick/xung dải cao quá nổi",
+    "Tương quan L/R 0.569 khá thấp, hình ảnh stereo khác biệt giữa hai kênh, có thể không ổn định khi mix mono"
+   ],
+   "bang_chung_qa": "đo file âm thanh (soundfile + ffmpeg ebur128) + Claude vision đọc dạng sóng/phổ; chưa có người nghe thử",
    "tu_kiem_tra": "đo: -20.0 LUFS, TP -5.3 dBTP, 80.0 s, im lặng 0%, chênh mức đầu/cuối 0.05 dB (50 ms); đã xem ảnh phổ: cello móc đơn 80–1000 Hz đều, contrabass ngân, hi-hat chỉ có ở nửa sau (dải >5 kHz trống ở phần đầu là đúng ý đồ), violin tremolo cao"
   },
   {
@@ -8923,11 +8968,16 @@
     "KA12"
    ],
    "dung_chung": true,
-   "trang_thai": "Đã dựng, chờ QA",
-   "diem_qa": null,
-   "xep_loai": "",
-   "loi_can_sua": [],
-   "bang_chung_qa": "",
+   "trang_thai": "Đạt QA",
+   "diem_qa": 7.0,
+   "xep_loai": "PASS PRODUCTION",
+   "loi_can_sua": [
+    "Dải trầm 30-200 Hz rất mạnh và dày, hơi nặng cho pad sine lạnh ở quãng cao; phần dưới 50 Hz biến mất sau ~39 s khiến độ dày không đồng đều",
+    "Chuyển hợp âm 20 s không thể hiện rõ trên phổ; các vạch hài vẫn liên tục nên khó xác nhận đúng Am(add9)–Fmaj7–Dm9–Em7",
+    "Tương quan L/R thấp (0.209) nên ảnh stereo có thể rộng hoặc lệch pha, mono-compat kém",
+    "Dải trên 10 kHz chỉ có xung noise theo cụm lặp, hơi máy móc, chưa chắc là gió nhẹ hay sáo hơi thở"
+   ],
+   "bang_chung_qa": "đo file âm thanh (soundfile + ffmpeg ebur128) + Claude vision đọc dạng sóng/phổ; chưa có người nghe thử",
    "tu_kiem_tra": "đo: -20.0 LUFS, TP -8.0 dBTP, 80.0 s, im lặng 0%, chênh mức đầu/cuối 0.14 dB (50 ms); đã xem ảnh phổ: pad sine 250–1500 Hz, chuông mỏng 2,4–5 kHz; thiếu nền trầm → thêm drone gốc hợp âm; lọc 7 kHz lớp chuông; vệt >5 kHz theo câu sáo là tiếng hơi thở của sáo"
   },
   {
@@ -8948,11 +8998,16 @@
     "KA21"
    ],
    "dung_chung": true,
-   "trang_thai": "Đã dựng, chờ QA",
-   "diem_qa": null,
-   "xep_loai": "",
-   "loi_can_sua": [],
-   "bang_chung_qa": "",
+   "trang_thai": "Đạt QA",
+   "diem_qa": 7.0,
+   "xep_loai": "PASS PRODUCTION",
+   "loi_can_sua": [
+    "Biên độ dạng sóng khá phẳng, ít biến thiên động; nhịp sóng ~9 s chỉ thấy mờ nhạt trong đường bao",
+    "Chuông phao xa không hiện rõ thành sự kiện riêng trên phổ; khó xác nhận các đợt ngân vang",
+    "Dải trên 5 kHz mỏng và ít thay đổi, lớp sóng biển (noise) có vẻ yếu",
+    "Tương quan L/R 0.513 hơi thấp, hình ảnh stereo có thể không ổn định với tai nghe"
+   ],
+   "bang_chung_qa": "đo file âm thanh (soundfile + ffmpeg ebur128) + Claude vision đọc dạng sóng/phổ; chưa có người nghe thử",
    "tu_kiem_tra": "đo: -20.0 LUFS, TP -7.5 dBTP, 96.0 s, im lặng 0%, chênh mức đầu/cuối 0.42 dB (50 ms); đã xem ảnh phổ: drone Rê 70–400 Hz, cello câu dài, sóng xa dưới 1,8 kHz, chuông phao thưa; không clip, không im lặng"
   },
   {
@@ -8972,11 +9027,17 @@
     "KA23"
    ],
    "dung_chung": true,
-   "trang_thai": "Đã dựng, chờ QA",
-   "diem_qa": null,
-   "xep_loai": "",
-   "loi_can_sua": [],
-   "bang_chung_qa": "",
+   "trang_thai": "Đạt QA",
+   "diem_qa": 7.0,
+   "xep_loai": "PASS PRODUCTION",
+   "loi_can_sua": [
+    "Phần lên dây cót ở cuối (~61–64 s) trông giống nhiễu băng rộng kéo dài đến 20 kHz, nên khá giống nhiễu hơn là tiếng lách cách cơ khí rời rạc.",
+    "Không thấy rõ hiện tượng chậm lại ở cuối; nhịp các nốt gần như đều đến ~58 s rồi mới thưa đi, nên khó xác nhận độ chùng của lò xo.",
+    "Tương quan L/R 0.568 và hai kênh có hình dạng hơi khác nhau, có thể hơi rộng so với một hộp nhạc cơ nhỏ.",
+    "Có nhiều năng lượng liên tục ở dải 150–400 Hz dạng khối dày, hơi nặng và kém giống răng lược kim loại, vốn thường sáng và mỏng hơn.",
+    "Không xác nhận được độ trôi cao độ ±20 cent hay mức lệch từng răng chỉ từ phổ; chênh lệch đầu/cuối 1.03 dB là chấp nhận được nhưng chưa chứng minh vòng lặp mượt."
+   ],
+   "bang_chung_qa": "đo file âm thanh (soundfile + ffmpeg ebur128) + Claude vision đọc dạng sóng/phổ; chưa có người nghe thử",
    "tu_kiem_tra": "đo: -19.9 LUFS, TP -5.7 dBTP, 64.0 s, im lặng 0%, chênh mức đầu/cuối 1.03 dB (50 ms); đã xem ảnh phổ: giai điệu răng lược 600 Hz–4 kHz, bè đệm 200–450 Hz; ban đầu ritardando tràn quá độ dài nên không có đoạn lên dây → rút còn 28 ô; thêm tiếng rít chìa vặn làm cầu nối, giữ điểm nối cố định (không xoay), chênh đầu/cuối 1,0 dB"
   },
   {
@@ -8996,11 +9057,17 @@
     "KA14"
    ],
    "dung_chung": true,
-   "trang_thai": "Đã dựng, chờ QA",
-   "diem_qa": null,
-   "xep_loai": "",
-   "loi_can_sua": [],
-   "bang_chung_qa": "",
+   "trang_thai": "Đạt QA",
+   "diem_qa": 7.0,
+   "xep_loai": "PASS PRODUCTION",
+   "loi_can_sua": [
+    "Dạng sóng L/R gần như phẳng, ít biến thiên động (LRA 1.8), thiếu phân đoạn rõ ràng nên có thể đơn điệu trong 77 s",
+    "Không thấy rõ sự mở/đóng chậm của bộ lọc cộng hưởng trên phổ; vùng trung cao khá đồng đều",
+    "Xung snare/hi-hat chỉ thấy là vạch dọc mảnh, không rõ đuôi reverb cổng",
+    "Tương quan L/R 0.603 và năng lượng thấp dày đặc có thể làm bass/pad hơi đục",
+    "Chưa thể xác nhận tiến trình hợp âm Am–F–Dm–E chỉ từ ảnh"
+   ],
+   "bang_chung_qa": "đo file âm thanh (soundfile + ffmpeg ebur128) + Claude vision đọc dạng sóng/phổ; chưa có người nghe thử",
    "tu_kiem_tra": "đo: -20.0 LUFS, TP -5.3 dBTP, 76.8 s, im lặng 0%, chênh mức đầu/cuối 0.17 dB (50 ms); đã xem ảnh phổ: arpeggio có lọc quét, bass vuông dưới 700 Hz, snare nửa nhịp (vệt dọc đều), hi-hat khẽ; mức đều LRA 1,8"
   },
   {
@@ -9022,11 +9089,17 @@
     "KA30"
    ],
    "dung_chung": true,
-   "trang_thai": "Đã dựng, chờ QA",
-   "diem_qa": null,
-   "xep_loai": "",
-   "loi_can_sua": [],
-   "bang_chung_qa": "",
+   "trang_thai": "Đạt QA",
+   "diem_qa": 6.9,
+   "xep_loai": "PASS STANDARD",
+   "loi_can_sua": [
+    "Phổ rất đều trong 80 s, ít thay đổi giữa các đoạn nên cảm giác lặp, khó thấy rõ tiến trình hợp âm 8 ô nhịp",
+    "Dạng sóng gần như phẳng (LRA 3.2), phồng/xẹp ống bễ theo ô nhịp chỉ thấy nhẹ",
+    "Dải trầm dưới 200 Hz là các khối vuông bậc thang, giống bass nốt giữ hoặc synth hơn là pizzicato cello có tấn công và tắt nhanh",
+    "Năng lượng trên 10 kHz rất thấp, nên hiệu ứng thu âm cũ (rè, lạo xạo) khó nhận ra; không thấy rõ xung lạo xạo thưa",
+    "Không thấy rõ đường giai điệu violin có vibrato, các vạch hài trông khá tĩnh"
+   ],
+   "bang_chung_qa": "đo file âm thanh (soundfile + ffmpeg ebur128) + Claude vision đọc dạng sóng/phổ; chưa có người nghe thử",
    "tu_kiem_tra": "đo: -20.0 LUFS, TP -7.8 dBTP, 80.0 s, im lặng 0%, chênh mức đầu/cuối 0.04 dB (50 ms); đã xem ảnh phổ: harmonium 200–3000 Hz phồng theo ô nhịp, violin giai điệu; pizzicato trầm quá nổi (khối dưới 300 Hz) → giảm 45 %; dải 120–6500 Hz kiểu thu âm cũ"
   },
   {
@@ -9045,11 +9118,17 @@
     "KA20"
    ],
    "dung_chung": true,
-   "trang_thai": "Đã dựng, chờ QA",
-   "diem_qa": null,
-   "xep_loai": "",
-   "loi_can_sua": [],
-   "bang_chung_qa": "",
+   "trang_thai": "Đạt QA",
+   "diem_qa": 6.9,
+   "xep_loai": "PASS STANDARD",
+   "loi_can_sua": [
+    "Dải trầm 30-100 Hz rất dày và sáng, đặc biệt sau 70s chuyển sang rất mạnh, có thể gây nặng/đục và mất cân bằng so với mô tả pad tối giản",
+    "Đổi hợp âm 24 s mỗi hợp âm không thể hiện rõ trong phổ; các vạch hài thấp gần như tĩnh, ranh giới hợp âm mờ",
+    "Tương quan L/R 0.384 khá thấp, hình ảnh stereo có thể hơi lệch hoặc rộng không tự nhiên cho pad ambient",
+    "Gió lạnh ít thấy, không có noise dải cao rõ ràng; trên 5 kHz gần như trống nên thiếu độ thoáng",
+    "Dạng sóng khá phẳng, biến thiên động thấp, ít điểm nhấn ngoài vài đợt vocalise"
+   ],
+   "bang_chung_qa": "đo file âm thanh (soundfile + ffmpeg ebur128) + Claude vision đọc dạng sóng/phổ; chưa có người nghe thử",
    "tu_kiem_tra": "đo: -20.0 LUFS, TP -6.0 dBTP, 96.0 s, im lặng 0%, chênh mức đầu/cuối 0.1 dB (50 ms); đã xem ảnh phổ: pad sine tối giản, vocalise formant 500–1200 Hz; có cục to ở ~58 s và ~80 s (gió + câu hát) → chuẩn hóa từng câu hát, thu hẹp biên độ gió, giảm drone gốc; LRA 10,2 → 7,6"
   },
   {

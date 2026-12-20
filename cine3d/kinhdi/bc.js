@@ -968,8 +968,8 @@ const BC045 = { name: 'Đồi cát Provincetown hoàng hôn', build(K, o = {}) {
   const G = new THREE.Group(); G.add(skyDome('#3a4a7a', '#ff9a5a', '#6a5a5a', [-.5, .05, -1], '#d89060', .025));
   const dune = (x, z) => Math.max(0, Math.sin(x * .12 + 1) * 2.2 + Math.cos(z * .09 + x * .05) * 2.6 + fbm2(x * .05, z * .05, 4) * 2.5 - .5) * (z > -40 ? 1 : Math.max(0, 1 + (z + 40) / 20)) - (z < -40 ? (-40 - z) * .1 : 0);
   const y0 = dune(0, 0), H = (x, z) => dune(x, z) - y0;
-  G.add(terrain(K, { size: 160, seg: 170, cz: -30, h: H, mat: K.mat('ground', '#ffffff'), col: (x, z, y) => { const n = vnoise(x * .3, z * .3, 2) * .05, rip = Math.sin(x * 3 + z * 1.2) * .015; return [.6 + n + rip, .48 + n + rip, .34 + n]; } }));
-  const sw = sea(K, { size: 600, seg: 80, color: '#4a4a6a', amp: .1, rough: .9, y: H(0, -60) - 1.5, c: [0, -320] }); sw.traverse(m => { if (m.material) { m.material.clearcoat = 0; m.material.roughness = .9; } }); G.add(sw);
+  G.add(terrain(K, { size: 160, seg: 170, cz: -30, h: H, mat: K.mat('ground', '#ffffff'), col: (x, z, y) => { const n = vnoise(x * .3, z * .3, 2) * .05, rip = Math.sin(x * 3 + z * 1.2) * .015; return [.42 + n + rip, .32 + n + rip, .22 + n]; } }));
+  const sw = sea(K, { size: 600, seg: 80, color: '#33344e', amp: .1, rough: .9, y: H(0, -60) - 1.5, c: [0, -320] }); sw.traverse(m => { if (m.material) { m.material.clearcoat = 0; m.material.roughness = .9; } }); G.add(sw);
   G.add(grass(K, scatter(2600, 3, r => { const x = (r() - .5) * 50, z = 8 - r() * 40; const y = H(x, z); return y > -1 ? [x, y, z, .8 + r() * .7] : null; }, v => Math.hypot(v[0] - 1, v[2] - 8) > 9 && Math.abs(v[0] + 1 + (8 - v[2]) * .1) > 2.5), '#8a8a4a', .6));
   // hàng rào chắn cát cọc gỗ
   const posts = []; for (let i = 0; i < 30; i++) { const x = -18 + i * 1.2, z = -6 + Math.sin(i * .3) * 2; posts.push({ p: [x, H(x, z) + .5, z], r: [0, 0, (i % 5 - 2) * .05] }); } G.add(inst(K, new THREE.BoxGeometry(.06, 1.1, .03), K.mat('wood', '#6a5a44'), posts));
@@ -978,7 +978,7 @@ const BC045 = { name: 'Đồi cát Provincetown hoàng hôn', build(K, o = {}) {
   const sg = new THREE.BufferGeometry(); sg.setAttribute('position', new THREE.BufferAttribute(pos, 3)); const sand = new THREE.Points(sg, new THREE.PointsMaterial({ color: '#e8c898', size: .03, transparent: true, opacity: .55, depthWrite: false })); sand.frustumCulled = false;
   sand.userData.update = t => { for (let i = 0; i < n; i++) { const x = ((base[i * 3] + t * 4 + 15) % 30 + 30) % 30 - 15, z = base[i * 3 + 2]; pos.set([x, H(x, z) + base[i * 3 + 1] * (1 + Math.sin(t * 3 + i) * .3), z], i * 3); } sg.attributes.position.needsUpdate = true; }; sand.userData.update(0); G.add(sand);
   return finish(G, { view: { pos: [1, H(1, 8) + 3.4, 8], aim: [-3, H(-3, -40) + 1, -60], fov: 46 }, env: 'fog', times: [0, 2], aper: 3,
-    light: { sun: '#ffa060', sunI: 1.4, sunDir: [-10, 3, -20], fill: .55, sky: '#8a7a9a', ground: '#6a4a30', rim: '#ffb070', rimI: 1.0, rimDir: [-4, 3, -20], shadowExtent: 30 }, atmo: atmo({ bg: '#c88a6a', fog: ['#c8907a', 40, 300], envI: .3 }) });
+    light: { sun: '#ffa060', sunI: 1.4, sunDir: [-10, 3, -20], fill: .38, sky: '#8a7a9a', ground: '#6a4a30', rim: '#ffb070', rimI: 1.0, rimDir: [-4, 3, -20], shadowExtent: 30, fill2: 0 }, atmo: atmo({ bg: '#c88a6a', fog: ['#b07a6a', 60, 340], envI: .22 }) });
 } };
 
 export const ASSETS = { BC001, BC002, BC003, BC004, BC005, BC006, BC007, BC008, BC009, BC010, BC011, BC012, BC013, BC014, BC015, BC016, BC017, BC018, BC019, BC020,

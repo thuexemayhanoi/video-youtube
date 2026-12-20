@@ -485,18 +485,19 @@ def('DC022', 'Bao thuốc & hộp diêm 1940s', (K, P) => {
 
 def('DC023', 'Quần áo cắt nhãn & kéo nhỏ', (K, P) => {
   const { THREE } = K, G = P.g();
-  const fab = P.tm('cloth', P.fabricTex('shirt', '#b8b2a2', 231, 2), { rough: .9 });
+  const fab = P.tm('cloth', P.fabricTex('shirt', '#7c8590', 231, 2), { rough: .95, color: '#7a8aa0' });
   const body = P.rbox(.34, .03, .28, .012, fab, 0, .015, 0, 3); { const p = body.geometry.attributes.position; for (let i = 0; i < p.count; i++) if (p.getY(i) > 0) p.setY(i, p.getY(i) + Math.sin(p.getX(i) * 30) * .002 + Math.sin(p.getZ(i) * 21) * .0015); body.geometry.computeVertexNormals(); } G.add(body);
   [-1, 1].forEach(s => { const sl = P.rbox(.09, .025, .2, .01, fab, s * .2, .012, .04, 3); sl.rotation.y = s * .5; G.add(sl); });
-  const collar = P.torus(.07, .014, fab, 0, .034, -.08, Math.PI * 1.3, 8, 24); collar.rotation.x = Math.PI / 2; collar.rotation.z = Math.PI * .85; collar.scale.set(1, 1, .5); G.add(collar);
+  const band = P.torus(.055, .012, fab, 0, .034, -.085, Math.PI, 6, 20); band.rotation.x = Math.PI / 2; band.scale.set(1, .7, .6); G.add(band);
+  [-1, 1].forEach(s => { const fl = P.rbox(.075, .008, .05, .004, fab, s * .035, .036, -.06, 2); fl.rotation.y = s * .55; fl.rotation.z = -s * .08; G.add(fl); });
   const cut = P.tex('labelcut', 128, 64, (g, w, h) => { g.fillStyle = '#7c7666'; g.fillRect(0, 0, w, h); g.strokeStyle = '#efe9dc'; g.lineWidth = 2; for (let i = 0; i < 18; i++) { const x = 6 + i * 6.5; g.beginPath(); g.moveTo(x, 4); g.lineTo(x + (i % 3) - 1, 12 + (i % 4) * 2); g.stroke(); g.beginPath(); g.moveTo(x, h - 4); g.lineTo(x + 1, h - 12 - (i % 3) * 2); g.stroke(); } });
-  const lab = P.mesh(new THREE.PlaneGeometry(.04, .018), new THREE.MeshStandardMaterial({ map: cut, roughness: 1, side: THREE.DoubleSide }), 0, .032, -.03); lab.rotation.x = -Math.PI / 2; G.add(lab);
-  for (let i = 0; i < 4; i++) G.add(P.cyl(.005, .005, .003, P.m('plastic', '#e9e4d6'), 0, .031, .0 + i * .05, 12));
+  const lab = P.mesh(new THREE.PlaneGeometry(.04, .018), new THREE.MeshStandardMaterial({ map: cut, roughness: 1, side: THREE.DoubleSide }), 0, .0315, -.105); lab.rotation.x = -Math.PI / 2; G.add(lab);
+  for (let i = 0; i < 4; i++) G.add(P.cyl(.005, .005, .003, P.m('plastic', '#d9d4c6'), 0, .031, -.02 + i * .05, 12));
   // kéo nhỏ (kéo cắt chỉ)
   const sc = P.g(), steel = P.m('metal', '#b9bcc0', { rough: .25 }), dark = P.m('metal', '#2a2a2a', { rough: .5 });
   [-1, 1].forEach(s => { const bl = P.mesh(new THREE.ConeGeometry(.006, .07, 4), steel, s * .003, .004, .035); bl.rotation.set(Math.PI / 2, 0, Math.PI / 4); bl.scale.set(1, 1, .3); sc.add(bl);
     const ring = P.torus(.011, .0025, dark, s * .013, .004, -.012, TAU, 6, 18); ring.rotation.x = Math.PI / 2; sc.add(ring); const arm = P.box(.003, .003, .02, dark, s * .006, .004, -.002); arm.rotation.y = s * .4; sc.add(arm); });
-  sc.add(P.cyl(.0025, .0025, .005, steel, 0, .006, .004, 8)); sc.position.set(.22, 0, .12); sc.rotation.y = -.7; G.add(sc);
+  sc.add(P.cyl(.0025, .0025, .005, steel, 0, .006, .004, 8)); sc.scale.setScalar(1.6); sc.position.set(.27, 0, -.02); sc.rotation.y = -.5; G.add(sc);
   return [G, { surface: 'desk', el: .75, az: .3, fit: .85 }];
 });
 
@@ -517,9 +518,13 @@ def('DC024', 'Hộ chiếu không ảnh & tóc giả', (K, P) => {
   G.add(P.box(.17, .004, .122, P.m('wood', '#1a2a4a'), .02, .002, .12).rotateY(-.1));
   // tóc giả nâu
   const hair = P.tex('wighair', 256, 256, (g, w, h) => { g.fillStyle = '#3a2416'; g.fillRect(0, 0, w, h); const r = K.rng(5); for (let i = 0; i < 1600; i++) { const x = r() * w; g.strokeStyle = `rgba(${90 + r() * 60},${60 + r() * 30},${30 + r() * 20},${.3 + r() * .4})`; g.lineWidth = 1; g.beginPath(); g.moveTo(x, 0); g.bezierCurveTo(x + 10, h * .3, x - 10, h * .6, x + (r() - .5) * 30, h); g.stroke(); } });
-  const hm = new THREE.MeshPhysicalMaterial({ map: hair, roughness: .55, sheen: .5, sheenColor: new THREE.Color('#a07050') });
-  const wig = P.mesh(new THREE.SphereGeometry(.09, 32, 20, 0, TAU, 0, Math.PI * .62), hm, .15, 0, -.06); { const p = wig.geometry.attributes.position, r = K.rng(2); for (let i = 0; i < p.count; i++) { const y = p.getY(i); const k = 1 + (1 - y / .09) * .25 + (r() - .5) * .03; p.setX(i, p.getX(i) * k); p.setZ(i, p.getZ(i) * k * .95); p.setY(i, y * .75); } wig.geometry.computeVertexNormals(); }
-  wig.position.y = -.015; G.add(wig);
+  const hm = new THREE.MeshPhysicalMaterial({ map: hair, color: '#8a6a50', roughness: .6, sheen: .3, sheenColor: new THREE.Color('#6a4a30') });
+  const wig = P.g(); const cap = P.mesh(new THREE.SphereGeometry(.075, 24, 14, 0, TAU, 0, Math.PI * .5), hm, 0, 0, 0); cap.scale.set(1, .75, 1.15); wig.add(cap);
+  const sm = new THREE.MeshStandardMaterial({ color: '#3b2516', roughness: .65 }), sm2 = new THREE.MeshStandardMaterial({ color: '#4e3220', roughness: .6 }); const r = K.rng(24);
+  for (let i = 0; i < 170; i++) { const a = r() * TAU, len = .07 + r() * .05, ph = r() * TAU; const pts = []; for (let k = 0; k <= 6; k++) { const t = k / 6, el = Math.PI / 2 * (1 - t * 1.05), rr = .078 + t * t * .012 + Math.sin(t * 9 + ph) * .004;
+      const y = Math.max(.003, Math.sin(el) * .058 - (t > .8 ? (t - .8) * .05 : 0)), rad = Math.cos(el) * rr * (t > .85 ? 1 + (t - .85) * .8 : 1); pts.push([Math.cos(a + Math.sin(t * 4 + ph) * .1) * rad * 1, y, Math.sin(a + Math.sin(t * 4 + ph) * .1) * rad * 1.15]); }
+    wig.add(P.tube(pts, .0055 + r() * .003, i % 3 ? sm : sm2, 10, 4)); }
+  wig.position.set(.15, 0, -.06); G.add(wig);
   return [G, { surface: 'desk', el: .65, az: .35, fit: .85 }];
 });
 

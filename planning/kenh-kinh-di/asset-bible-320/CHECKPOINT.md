@@ -1,20 +1,20 @@
 # CHECKPOINT · Asset Bible 320
 
-Cập nhật 2026-12-20 16:04 UTC · nhánh `kenh-kinh-di/asset-bible-320` (tạo từ `kenh-kinh-di/matrix-30-vu-an`). Sinh bởi `tools/build_bible.py`.
+Cập nhật 2026-12-20 16:06 UTC · nhánh `kenh-kinh-di/asset-bible-320` (tạo từ `kenh-kinh-di/matrix-30-vu-an`). Sinh bởi `tools/build_bible.py`.
 
-**Tổng: 215/320 đã dựng · 176/320 đạt QA ≥ 5 · video có ánh xạ: 30/30.**
+**Tổng: 240/320 đã dựng · 186/320 đạt QA ≥ 5 · video có ánh xạ: 30/30.**
 
 | Hạng mục | Kế hoạch | Đã dựng | Đạt QA | Còn thiếu (ID) |
 |---|---|---|---|---|
 | NV Nhân vật 3D | 40 | 40 | 34 | NV017, NV022, NV026, NV029, NV031, NV036 |
-| BC Bối cảnh 3D | 45 | 40 | 20 | BC021, BC022, BC023, BC024, BC025, BC026, BC027, BC028, BC029, BC030 … |
+| BC Bối cảnh 3D | 45 | 45 | 20 | BC021, BC022, BC023, BC024, BC025, BC026, BC027, BC028, BC029, BC030 … |
 | TP Trang phục | 30 | 30 | 28 | TP028, TP029 |
-| DC Đạo cụ, đồ vật | 75 | 20 | 20 | DC021, DC022, DC023, DC024, DC025, DC026, DC027, DC028, DC029, DC030 … |
+| DC Đạo cụ, đồ vật | 75 | 40 | 20 | DC021, DC022, DC023, DC024, DC025, DC026, DC027, DC028, DC029, DC030 … |
 | PT Phương tiện | 15 | 15 | 15 | — |
 | HC Hoạt cảnh nhân vật | 30 | 0 | 0 | HC001, HC002, HC003, HC004, HC005, HC006, HC007, HC008, HC009, HC010 … |
 | FX Hiệu ứng hình ảnh | 25 | 25 | 24 | FX016 |
 | AT Hiệu ứng âm thanh | 35 | 35 | 35 | — |
-| NH Nhạc nền | 10 | 10 | 0 | NH001, NH002, NH003, NH004, NH005, NH006, NH007, NH008, NH009, NH010 |
+| NH Nhạc nền | 10 | 10 | 10 | — |
 | DH Đồ họa, bản đồ, hồ sơ | 15 | 0 | 0 | DH001, DH002, DH003, DH004, DH005, DH006, DH007, DH008, DH009, DH010 … |
 
 ## Nhật ký lô
@@ -28,6 +28,7 @@ Cập nhật 2026-12-20 16:04 UTC · nhánh `kenh-kinh-di/asset-bible-320` (tạ
 | 4 (PT001–PT015, FX001–FX005) | 2026-12-20 15:55 | 15 phương tiện + 5 hiệu ứng, ptkit.js |  |
 | 5 (NV001–NV040) | 2026-12-20 15:59 | 40 nhân vật + rig người lớn human.js |  |
 | 6 (TP001–TP030, FX006–FX025, sửa DC001–DC020) | 2026-12-20 16:04 | 30 trang phục, 20 hiệu ứng, sửa 2 FAIL đạo cụ |  |
+| 7 (NH001–NH010) | 2026-12-20 16:06 | 10 nhạc nền tự sáng tác/điều chỉnh, đo QA + đọc phổ |  |
 
 ## Tiếp tục từ đây (phiên mới)
 

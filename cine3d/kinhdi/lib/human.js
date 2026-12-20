@@ -136,7 +136,7 @@ export function makeHuman(K, spec = {}) {
   head(H, skin);
   hair(H, P.hair, P.hairColor);
   if (P.beard) beard(H, P.beard, P.hairColor);
-  H.rest = restPose(P);
+  H.rest = restPose(P); H.restN = restPose(P, true);
   pose(root, H.rest); setExpr(root, P.expr);
   return root;
 }
@@ -189,7 +189,7 @@ function head(H, skin) {
     const pp = addMeshTo(e, new THREE.CircleGeometry(.0032, 10), pup); pp.position.z = .0126; pp.castShadow = false;
     const lid = addMeshTo(e, new THREE.SphereGeometry(.0136, 14, 8, 0, TAU, 0, Math.PI / 2), skin); lid.castShadow = false;
     const low = addMeshTo(e, new THREE.SphereGeometry(.0134, 14, 6, 0, TAU, Math.PI * .57, Math.PI * .43), skin); low.castShadow = false;
-    const brow = addMeshTo(g, new THREE.BoxGeometry(.034, .0075, .009), M(K, 'hair', '#' + new THREE.Color(P.hairColor).lerp(new THREE.Color('#1a1410'), .45).getHexString())); brow.position.set(sx * .032, .092, .097); brow.rotation.y = sx * .18;
+    const brow = addMeshTo(g, new THREE.BoxGeometry(.034, .0075, .009), M(K, 'hair', '#' + new THREE.Color(P.hairColor).lerp(new THREE.Color('#1a1410'), .45).getHexString())); brow.position.set(sx * .032, .093, .1); brow.rotation.y = sx * .2;
     const sock = addMeshTo(g, new THREE.TorusGeometry(.0148, .0042, 6, 16), M(K, 'skin', '#' + new THREE.Color(P.skin).multiplyScalar(.78).getHexString())); sock.position.set(sx * .031, .068, .087); sock.scale.set(1.05, .82, .5); sock.castShadow = false;
     H.eyes.push({ e, lid, ir, pp, brow, sx });
   }
@@ -276,14 +276,14 @@ export function beard(H, type, color) {
 
 // ------------------------------------------------------------------------------------------------ expressions & face
 export const EXPR = {
-  neutral: { lid: -.22, low: 0, brow: [0, 0], mouth: [0, 0, 1] },        // brow: [nâng trong, nghiêng]; mouth: [cong(+cười/-mếu), mở, rộng]
-  worried: { lid: -.38, low: .02, brow: [.5, .45], mouth: [-.5, 0, .92] },
+  neutral: { lid: -.36, low: 0, brow: [0, 0], mouth: [0, 0, 1] },        // brow: [nâng trong, nghiêng]; mouth: [cong(+cười/-mếu), mở, rộng]
+  worried: { lid: -.5, low: .02, brow: [.5, .45], mouth: [-.5, 0, .92] },
   fear:    { lid: -.62, low: -.02, brow: [.8, .55], mouth: [-.35, .55, .85] },
-  focused: { lid: -.06, low: .08, brow: [-.25, -.35], mouth: [-.15, 0, .9] },
-  sad:     { lid: -.05, low: .02, brow: [.45, .6], mouth: [-.7, 0, .9] },
-  tired:   { lid: .12, low: .05, brow: [.1, .2], mouth: [-.25, 0, .95] },
-  calm:    { lid: -.2, low: .02, brow: [.05, .05], mouth: [.25, 0, 1] },
-  talk:    { lid: -.22, low: 0, brow: [.1, .05], mouth: [.05, .3, .95] },
+  focused: { lid: -.22, low: .08, brow: [-.25, -.35], mouth: [-.15, 0, .9] },
+  sad:     { lid: -.2, low: .02, brow: [.45, .6], mouth: [-.7, 0, .9] },
+  tired:   { lid: -.02, low: .05, brow: [.1, .2], mouth: [-.25, 0, .95] },
+  calm:    { lid: -.33, low: .02, brow: [.05, .05], mouth: [.25, 0, 1] },
+  talk:    { lid: -.35, low: 0, brow: [.1, .05], mouth: [.05, .3, .95] },
 };
 export function setExpr(root, name, blinkAmt = 0, mix = null) {
   const H = root.userData.H; if (!H.eyes) return;
@@ -292,7 +292,7 @@ export function setExpr(root, name, blinkAmt = 0, mix = null) {
   H.exprNow = E;
   for (const e of H.eyes) {
     e.lid.rotation.x = lerp(E.lid, 1.35, blinkAmt);
-    e.brow.position.y = .092 + E.brow[0] * .004 - Math.abs(E.brow[1]) * .0;
+    e.brow.position.y = .093 + E.brow[0] * .004 - Math.abs(E.brow[1]) * .0;
     e.brow.rotation.z = e.sx * E.brow[1] * -.35; e.brow.position.x = e.sx * (.032 - E.brow[0] * .002);
   }
   const [c, o, w] = E.mouth;
@@ -308,11 +308,13 @@ export function blink(root, t, expr) {
 
 // ------------------------------------------------------------------------------------------------ poses
 export const JOINTS = ['hips', 'spine', 'chest', 'neck', 'head', 'shoulderL', 'shoulderR', 'elbowL', 'elbowR', 'wristL', 'wristR', 'fingersL', 'fingersR', 'hipL', 'hipR', 'kneeL', 'kneeR', 'ankleL', 'ankleR'];
-function restPose(P) {
+function restPose(P, neutral = false) {
   const h = clamp((P.age - 55) / 22), st = P.female ? .04 : 0;
-  return { hips: [0, .07, -.045], spine: [.03 + h * .14, -.03, .035], chest: [h * .12, -.03, .02], neck: [h * .1, 0, 0], head: [-h * .22, 0, 0],
+  const R = { hips: [0, .07, -.045], spine: [.03 + h * .14, -.03, .035], chest: [h * .12, -.03, .02], neck: [h * .1, 0, 0], head: [-h * .22, 0, 0],
     shoulderL: [.06, 0, .07 + st], shoulderR: [-.02, 0, -.085 - st], elbowL: [-.32 - h * .2, 0, 0], elbowR: [-.22 - h * .2, 0, 0], wristL: [0, .2, -.06], wristR: [0, -.2, .06],
     fingersL: [-.35, 0, 0], fingersR: [-.3, 0, 0], hipL: [-h * .1 - .08, .12, .07], hipR: [-h * .1 + .02, -.05, -.04], kneeL: [h * .14 + .16, 0, 0], kneeR: [h * .14 + .02, 0, 0], ankleL: [-h * .04 - .08, .15, -.05], ankleR: [-h * .04, -.1, .03] };
+  if (neutral) Object.assign(R, { hips: [0, 0, 0], spine: [R.spine[0], 0, 0], chest: [R.chest[0], 0, 0], hipL: [-h * .1, 0, .015], hipR: [-h * .1, 0, -.015], kneeL: [h * .14, 0, 0], kneeR: [h * .14, 0, 0], ankleL: [-h * .04, .1, 0], ankleR: [-h * .04, -.1, 0], elbowL: [-.2 - h * .2, 0, 0], elbowR: [-.2 - h * .2, 0, 0], shoulderL: [.03, 0, .08 + st], shoulderR: [.03, 0, -.08 - st] });
+  return R;
 }
 // đặt góc tuyệt đối cho các khớp; khớp không nêu giữ nguyên. opts.add = cộng thêm vào tư thế nghỉ
 export function pose(root, P, { add = false } = {}) {
@@ -335,7 +337,7 @@ export function keyPose(keys, t, loop = 0) {
 }
 // chu kỳ đi bộ tự nhiên (phase: số bước kép). o: stride, swing, lean, bob, heavy(0..1 lê bước nặng nề)
 export function walkPose(root, phase, o = {}) {
-  const H = root.userData.H, R = H.rest, st = o.stride ?? 1, sw = o.swing ?? 1, hv = o.heavy ?? 0, p = phase * TAU, s = Math.sin(p), c = Math.cos(p);
+  const H = root.userData.H, R = H.restN || H.rest, st = o.stride ?? 1, sw = o.swing ?? 1, hv = o.heavy ?? 0, p = phase * TAU, s = Math.sin(p), c = Math.cos(p);
   const leg = (ph) => { const sn = Math.sin(ph), cs = Math.cos(ph); return { hip: -sn * .42 * st, knee: Math.max(0, cs) * .75 * st + .06 + Math.max(0, -sn) * .12, ankle: Math.max(0, -sn) * .25 * st - Math.max(0, cs) * .18 }; };
   const L = leg(p), Rg = leg(p + Math.PI);
   const P = { ...R };
@@ -409,7 +411,7 @@ GARMENT.top = (H, L) => {
       segMesh(H, 'upperArm' + k, mat, { d: d * .9, s: s * .7, y0: L.sleeves === 'short' ? -.15 : -.32 });
       if (L.sleeves !== 'short') segMesh(H, 'forearm' + k, mat, { d: d * .9, s: s * .7, y0: L.sleeves === '3q' ? -.12 : -.235, flare: L.cuffFlare || 0 });
       if (L.sleeves !== 'short') addMesh(H, 'elbow' + k, new THREE.SphereGeometry(.038 + d, 12, 8), mat);
-      addMesh(H, 'shoulder' + k, new THREE.SphereGeometry(.047 + d * .6, 14, 10), mat, [(k === 'L' ? -1 : 1) * .01, -.05, 0], null, [1, 1.1, 1]);
+      addMesh(H, 'shoulder' + k, new THREE.SphereGeometry(.053 + d, 14, 10), mat, [(k === 'L' ? -1 : 1) * .006, -.045, 0], null, [1, 1.1, 1]);
     } else addMesh(H, 'shoulder' + k, new THREE.SphereGeometry(.045 + d * .5, 12, 8), mat, [0, -.02, 0], null, [1, .7, 1]);
   }
   for (const sx of [1, -1]) addMesh(H, 'chest', new THREE.SphereGeometry(.06 + d, 14, 8), mat, [sx * .085, .19, -.01], [0, 0, sx * -.32], [1.3, .34, .95]);

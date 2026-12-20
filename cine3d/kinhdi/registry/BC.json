@@ -863,5 +863,105 @@
   "issues": [
    "tủ lạnh sát mép khung"
   ]
+ },
+ {
+  "id": "BC041",
+  "name": "Phố chính thị trấn nhỏ Mỹ",
+  "desc": "Phố một dãy cửa hàng gạch và gỗ, đường đất hoặc nhựa thay theo các giai đoạn 1880–1946.",
+  "path": "cine3d/kinhdi/bc.js#BC041",
+  "preview": "cine3d/kinhdi/previews/BC041.jpg",
+  "source": "procedural three.js (setkit.js) + phương tiện PT010/PT011 từ cine3d/kinhdi/pt.js",
+  "license": "MIT (mã dự án)",
+  "origin": "new",
+  "reuse_of": null,
+  "videos": [
+   "KA16",
+   "KA19",
+   "KA29"
+  ],
+  "shared": true,
+  "status": "built",
+  "self_check": "đã xem preview (20308 tam giác, build 163 ms): phố chính thị trấn Mỹ đêm: dãy mặt tiền gạch 2 tầng có biển hiệu, vỉa hè, đèn đường, xe ngựa (era<1915, PT010) hoặc ô tô thập niên 40 (PT011); cửa sổ sáng ấm, tách khối rõ",
+  "issues": [
+   "mặt tiền lặp mẫu"
+  ]
+ },
+ {
+  "id": "BC042",
+  "name": "Bãi biển Rosses Point",
+  "desc": "Bãi biển Ireland vắng người, có núi đá xa và trời xám bạc.",
+  "path": "cine3d/kinhdi/bc.js#BC042",
+  "preview": "cine3d/kinhdi/previews/BC042.jpg",
+  "source": "procedural three.js (cine3d/kinhdi/lib/setkit.js; skyDome từ cine3d/engine/sets.js)",
+  "license": "MIT (mã dự án)",
+  "origin": "new",
+  "reuse_of": null,
+  "videos": [
+   "KA21"
+  ],
+  "shared": false,
+  "status": "built",
+  "self_check": "đã xem preview (69502 tam giác, build 188 ms): bãi biển Rosses Point (Ireland) chiều xám: cát ướt, sóng, núi Benbulben phẳng đỉnh phía xa, cọc gỗ/rong, trời mây thấp",
+  "issues": [
+   "Benbulben còn đơn giản, sóng ít bọt"
+  ]
+ },
+ {
+  "id": "BC043",
+  "name": "Nhà ngoại ô Mỹ 2014",
+  "desc": "Ngôi nhà lớn có cửa sổ kính, bãi cỏ và hàng cây; không có số nhà.",
+  "path": "cine3d/kinhdi/bc.js#BC043",
+  "preview": "cine3d/kinhdi/previews/BC043.jpg",
+  "source": "procedural three.js (cine3d/kinhdi/lib/setkit.js; skyDome từ cine3d/engine/sets.js)",
+  "license": "MIT (mã dự án)",
+  "origin": "new",
+  "reuse_of": null,
+  "videos": [
+   "KA22"
+  ],
+  "shared": false,
+  "status": "built",
+  "self_check": "đã xem preview (2360 tam giác, build 106 ms): nhà ngoại ô Mỹ 2014 đêm: nhà gỗ ốp ván 2 tầng, hiên, gara, đèn hiên + đèn đường natri, bãi cỏ, hòm thư; cửa sổ sáng",
+  "issues": []
+ },
+ {
+  "id": "BC044",
+  "name": "Ngôi nhà Amityville",
+  "desc": "Nhà kiểu Dutch Colonial với hai ô cửa sổ hình quạt trên mái giống đôi mắt.",
+  "path": "cine3d/kinhdi/bc.js#BC044",
+  "preview": "cine3d/kinhdi/previews/BC044.jpg",
+  "source": "procedural three.js (cine3d/kinhdi/lib/setkit.js; skyDome từ cine3d/engine/sets.js)",
+  "license": "MIT (mã dự án)",
+  "origin": "new",
+  "reuse_of": null,
+  "videos": [
+   "KA23"
+  ],
+  "shared": false,
+  "status": "built",
+  "self_check": "đã xem preview (2815 tam giác, build 106 ms): nhà Dutch Colonial mái gambrel, hai cửa sổ hình quạt trên đầu hồi (cảm giác 'đôi mắt'), hiên, cây trơ cành, đèn hiên, trời chạng vạng",
+  "issues": [
+   "cửa sổ quạt nhỏ khi nhìn xa"
+  ]
+ },
+ {
+  "id": "BC045",
+  "name": "Đồi cát Provincetown",
+  "desc": "Đồi cát phủ cỏ biển, gió thổi cát và hoàng hôn trên vịnh.",
+  "path": "cine3d/kinhdi/bc.js#BC045",
+  "preview": "cine3d/kinhdi/previews/BC045.jpg",
+  "source": "procedural three.js (cine3d/kinhdi/lib/setkit.js; skyDome từ cine3d/engine/sets.js)",
+  "license": "MIT (mã dự án)",
+  "origin": "new",
+  "reuse_of": null,
+  "videos": [
+   "KA25"
+  ],
+  "shared": false,
+  "status": "built",
+  "self_check": "đã xem preview (71614 tam giác, build 235 ms): đồi cát Provincetown hoàng hôn: đụn cát procedural, cỏ biển, hàng rào chắn cát cọc gỗ, biển phía xa, mặt trời thấp ngược sáng, cát bay động (times 0/2)",
+  "issues": [
+   "biển xa còn tối, ít chi tiết sóng"
+  ]
  }
 ]
