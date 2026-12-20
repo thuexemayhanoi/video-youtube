@@ -1,0 +1,19 @@
+{
+ "id": "TP006",
+ "name": "Đồ nông dân Bavaria 1920s",
+ "buildMs": 92,
+ "tris": 13636,
+ "meshes": 90,
+ "size": [
+  16,
+  6.01,
+  16
+ ],
+ "times": [
+  0,
+  1
+ ],
+ "ok": true,
+ "renderMs": 1893,
+ "errors": []
+}

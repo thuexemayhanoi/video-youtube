@@ -1,18 +1,18 @@
 {
  "id": "DC019",
  "name": "Ba lô vải & gậy trượt tre",
- "buildMs": 100,
+ "buildMs": 103,
  "tris": 9676,
  "meshes": 22,
  "size": [
   22.62,
-  2.27,
+  1.67,
   22.62
  ],
  "times": [
   0
  ],
  "ok": true,
- "renderMs": 1764,
+ "renderMs": 1804,
  "errors": []
 }

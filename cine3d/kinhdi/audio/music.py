@@ -277,7 +277,11 @@ def NH007():
     k = 0; tc = end
     while tc < L + T0 - .08:   # wraps into the first .3 s, right before the tune restarts
         m = n_(.02); s = hp(r.standard_normal(m), 2500) * env_exp(m, .002) * .5
-        B.add(s, tc, 1, .1); tc += .11 + .02 * r.random(); k += 1
+        if not (L - .12 < tc < L + .06): B.add(s, tc, 1, .1)   # keep the exact seam between two clicks
+        tc += .11 + .02 * r.random(); k += 1
+    # continuous soft rasp of the winding key under the clicks (also bridges the seam)
+    dw = L + T0 - end; m = n_(dw); e = np.minimum(1, np.arange(m) / n_(.4)) * np.minimum(1, (m - np.arange(m)) / n_(.12))
+    B.add(bp(r.standard_normal(m), 1200, 4500, 2) * e * .1 * (1 + .1 * np.sin(2 * np.pi * 9 * np.arange(m) / SR)), end, 1, .1)
     # slight pitch drift / wobble on the whole thing (spring)
     x = B.x; n = len(x); tt = np.arange(n) / SR
     wob = 1 + .002 * np.sin(2 * np.pi * (1 / L) * 3 * tt)

@@ -1,0 +1,21 @@
+{
+ "id": "FX024",
+ "name": "Hoa văn băng giá lan dần trên kính cửa sổ",
+ "buildMs": 121,
+ "tris": 1766,
+ "meshes": 108,
+ "size": [
+  40,
+  9.5,
+  40
+ ],
+ "times": [
+  0,
+  1.5,
+  3,
+  4.5
+ ],
+ "ok": true,
+ "renderMs": 3519,
+ "errors": []
+}

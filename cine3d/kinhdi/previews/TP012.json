@@ -1,0 +1,19 @@
+{
+ "id": "TP012",
+ "name": "Suit & áo mưa Brazil 1966",
+ "buildMs": 129,
+ "tris": 17912,
+ "meshes": 110,
+ "size": [
+  16,
+  6.01,
+  16
+ ],
+ "times": [
+  0,
+  1
+ ],
+ "ok": true,
+ "renderMs": 2783,
+ "errors": []
+}

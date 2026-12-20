@@ -24,5 +24,10 @@
   "lo": "4 (PT001–PT015, FX001–FX005)",
   "t": "2026-12-20 15:55",
   "noi_dung": "15 phương tiện + 5 hiệu ứng, ptkit.js"
+ },
+ {
+  "lo": "5 (NV001–NV040)",
+  "t": "2026-12-20 15:59",
+  "noi_dung": "40 nhân vật + rig người lớn human.js"
  }
 ]

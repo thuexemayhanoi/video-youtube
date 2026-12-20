@@ -1,0 +1,19 @@
+{
+ "id": "BC031",
+ "name": "Bờ sông Hudson 1841 (sương sớm)",
+ "buildMs": 225,
+ "tris": 48314,
+ "meshes": 45,
+ "size": [
+  700,
+  600,
+  880
+ ],
+ "times": [
+  0,
+  4
+ ],
+ "ok": true,
+ "renderMs": 3260,
+ "errors": []
+}

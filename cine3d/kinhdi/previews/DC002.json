@@ -1,7 +1,7 @@
 {
  "id": "DC002",
  "name": "Tập hồ sơ giấy kraft",
- "buildMs": 195,
+ "buildMs": 206,
  "tris": 3108,
  "meshes": 25,
  "size": [
@@ -13,6 +13,6 @@
   0
  ],
  "ok": true,
- "renderMs": 1833,
+ "renderMs": 1773,
  "errors": []
 }

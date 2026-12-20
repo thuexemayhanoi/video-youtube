@@ -13,7 +13,7 @@ export const OUTFIT = {
   // ----------------------------------------------------------------------------------------- TP001–TP030
   TP001: [shirt('#bdb7a8'), { t: 'top', c: '#6a645a', d: .012, collar: 'turtle', pat: 'knit' }, pants('#3c3c40', { loose: .1, d: .012 }),
     { t: 'coat', c: '#77735e', len: 'hip', d: .026, s: .06, flare: .08, collar: 'stand', buttons: false, hood: true, belt: '#4a4536' }, { t: 'gloves', c: '#5d4a3a', cuff: true }, shoes('#3d2c20', 'boot')],
-  TP002: [{ t: 'top', c: '#6d7076', d: .007, collar: 'crew', pat: 'knit' }, pants('#4a4b50', { loose: .08 }), { t: 'socks', c: '#cfc6b5', high: true }],
+  TP002: [{ t: 'top', c: '#6d7076', d: .007, collar: 'crew', pat: 'knit' }, pants('#4a4b50', { loose: .08 }), { t: 'socks', c: '#8d8578', high: true, pat: 'knit' }],
   TP003: [shirt('#e6e1d4'), { t: 'tie', c: '#8a2b25' }, { t: 'top', c: '#8b7a58', d: .011, collar: 'none', open: 'v', vgap: .36, sleeves: 'none', len: 'waist', pat: 'knit' },
     jacket('#6c6252', { double: false, pat: 'herring' }), pants('#6c6252', { loose: .06 }), shoes('#3a2a1e')],
   TP004: [shirt('#c9c6b6'), { t: 'top', c: '#1f2a3d', d: .016, collar: 'stand', len: 'hip', buttons: { n: 5, metal: true, c: '#b8923e', top: .17, gap: .07 }, pocket: '#1f2a3d' }, pants('#1f2a3d'),
@@ -28,7 +28,7 @@ export const OUTFIT = {
     { t: 'hat', type: 'boater', c: '#d9c48c', tilt: -.12 }, shoes('#1a1512')],
   TP011: [{ t: 'top', c: '#ebe5d8', d: .007, collar: 'stand', len: 'hip', pat: 'dots', pat2: '#d8d0c0' }, { t: 'skirt', c: '#4c423a', len: 'ankle', flare: .5 }, { t: 'apron', c: '#d6cdb9', len: 'long' }, shoes('#1d1814')],
   TP012: [shirt('#dfe0dc'), { t: 'tie', c: '#3a3d42', thin: true }, jacket('#7a7c7f', { btnN: 2 }), pants('#7a7c7f', { loose: .05 }),
-    { t: 'coat', c: '#dfe5e0', len: 'knee', d: .036, s: .07, flare: .16, open: true, kind: 'plastic', opacity: .42, buttons: false }, shoes('#1d1b19')],
+    { t: 'coat', c: '#aab5b1', len: 'knee', d: .036, s: .07, flare: .1, open: true, kind: 'plastic', opacity: .72, buttons: false }, shoes('#1d1b19')],
   TP013: [{ t: 'top', c: '#a8996c', d: .008, collar: 'shirt', sleeves: 'short', len: 'hip', pocket: '#9d8e62', buttons: { n: 5, c: '#6d6145', top: .17, gap: .07 } },
     pants('#9c8f66', { belt: { c: '#5a3a22', buckle: '#b0a070' } }), { t: 'hat', type: 'kepi', c: '#8f835c', badge: '#c4a44a' }, shoes('#161412', 'boot')],
   TP014: [{ t: 'top', c: '#2c3242', d: .014, collar: 'turtle', pat: 'knit', s: .03 }, pants('#8a7f66', { loose: .1, d: .012 }), { t: 'hat', type: 'beanie', c: '#3b3a3e' }, shoes('#26201b', 'boot')],

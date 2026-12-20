@@ -1,6 +1,6 @@
 {
  "title": "Asset Bible 320 · Kênh kinh dị (30 vụ án bí ẩn)",
- "updated": "2026-12-20 15:55 UTC",
+ "updated": "2026-12-20 15:59 UTC",
  "categories": {
   "NV": {
    "ten": "Nhân vật 3D",
@@ -49,12 +49,12 @@
    "hang_muc": "Nhân vật 3D",
    "ten": "Nhà nghiên cứu dẫn chuyện",
    "mo_ta": "Người trưởng thành hiện đại, trung tính, mặc áo len xám, đeo kính, xuất hiện tại bàn hồ sơ trong mọi tập.",
-   "duong_dan": "",
-   "preview": "",
-   "nguon": "",
-   "giay_phep": "",
-   "nguon_goc": "",
-   "tai_su_dung_tu": "",
+   "duong_dan": "cine3d/kinhdi/nv.js#NV001",
+   "preview": "cine3d/kinhdi/previews/NV001.jpg",
+   "nguon": "procedural three.js (kinhdi/lib/human.js, kinhdi/tp.js OUTFIT)",
+   "giay_phep": "MIT (mã của dự án)",
+   "nguon_goc": "Mới",
+   "tai_su_dung_tu": "OUTFIT narrator (tp.js)",
    "video_su_dung": [
     "KA01",
     "KA02",
@@ -88,602 +88,838 @@
     "KA30"
    ],
    "dung_chung": true,
-   "trang_thai": "Chưa dựng",
-   "diem_qa": null,
-   "xep_loai": "",
-   "loi_can_sua": [],
-   "bang_chung_qa": "",
-   "tu_kiem_tra": ""
+   "trang_thai": "Đạt QA",
+   "diem_qa": 5.4,
+   "xep_loai": "PASS BASIC",
+   "loi_can_sua": [
+    "Kính chỉ là hai vòng mờ nhạt trên khuôn mặt, khó nhận ra",
+    "Khuôn mặt rất đơn giản, thiếu chi tiết và biểu cảm",
+    "Dáng đứng cứng kiểu T-pose, tay buông thẳng, không tự nhiên",
+    "Áo len thiếu họa tiết đan và nếp vải, trông như áo khoác có cầu vai",
+    "Phần eo, hông phình bất thường, tỷ lệ thân trên và dưới chưa hợp lý",
+    "Ánh sáng phẳng, thiếu điểm nhấn điện ảnh và không khí bí ẩn",
+    "Không có bàn hồ sơ trong khung, nhân vật đứng giữa nền trống",
+    "gấu áo len hơi loe ở hông",
+    "mặt tối giản, nhỏ trong khung toàn thân"
+   ],
+   "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
+   "tu_kiem_tra": "đã xem preview: phụ nữ ~38 tuổi, tóc bob nâu, kính gọng mảnh, áo len xám cổ sơ mi, quần tối; tỷ lệ tự nhiên, đứng thả lỏng, 2 góc trước/sau rõ."
   },
   {
    "id": "NV002",
    "hang_muc": "Nhân vật 3D",
    "ten": "Người leo núi nam Liên Xô 1959",
    "mo_ta": "Sinh viên nam khoảng 20 tuổi, dáng gầy, tóc ngắn, mặc áo len dày, mang ba lô vải.",
-   "duong_dan": "",
-   "preview": "",
-   "nguon": "",
-   "giay_phep": "",
-   "nguon_goc": "",
-   "tai_su_dung_tu": "",
+   "duong_dan": "cine3d/kinhdi/nv.js#NV002",
+   "preview": "cine3d/kinhdi/previews/NV002.jpg",
+   "nguon": "procedural three.js (kinhdi/lib/human.js, kinhdi/tp.js OUTFIT)",
+   "giay_phep": "MIT (mã của dự án)",
+   "nguon_goc": "Mới",
+   "tai_su_dung_tu": "OUTFIT climberM",
    "video_su_dung": [
     "KA01"
    ],
    "dung_chung": false,
-   "trang_thai": "Chưa dựng",
-   "diem_qa": null,
-   "xep_loai": "",
-   "loi_can_sua": [],
-   "bang_chung_qa": "",
-   "tu_kiem_tra": ""
+   "trang_thai": "Đạt QA",
+   "diem_qa": 5.4,
+   "xep_loai": "PASS BASIC",
+   "loi_can_sua": [
+    "Hình khối rất thô, mặt không có chi tiết",
+    "Áo len thiếu họa tiết dệt và độ dày, trông giống áo khoác quân phục",
+    "Ba lô là một tấm phẳng, thiếu quai, nắp và khóa",
+    "Tay quá dài và cứng, tư thế đứng thẳng như tượng",
+    "Ánh sáng phẳng, thiếu không khí điện ảnh bí ẩn",
+    "Tóc ở mặt trước nhìn như đầu hói, không khớp với mặt sau",
+    "Không có đồ leo núi như mũ len, găng tay, giày bốt rõ nét",
+    "ba lô dạng hộp đơn giản"
+   ],
+   "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
+   "tu_kiem_tra": "đã xem preview: nam leo núi 1959, áo len cổ lọ xám-xanh, quần len, giày ủng, ba lô vải; env sương mù; tỷ lệ đúng."
   },
   {
    "id": "NV003",
    "hang_muc": "Nhân vật 3D",
    "ten": "Người leo núi nữ Liên Xô 1959",
    "mo_ta": "Sinh viên nữ khoảng 20 tuổi, tóc tết, đội mũ len, mặc áo khoác trượt tuyết.",
-   "duong_dan": "",
-   "preview": "",
-   "nguon": "",
-   "giay_phep": "",
-   "nguon_goc": "",
-   "tai_su_dung_tu": "",
+   "duong_dan": "cine3d/kinhdi/nv.js#NV003",
+   "preview": "cine3d/kinhdi/previews/NV003.jpg",
+   "nguon": "procedural three.js (kinhdi/lib/human.js, kinhdi/tp.js OUTFIT)",
+   "giay_phep": "MIT (mã của dự án)",
+   "nguon_goc": "Mới",
+   "tai_su_dung_tu": "TP001 (biến thể nữ TP001f)",
    "video_su_dung": [
     "KA01"
    ],
    "dung_chung": false,
-   "trang_thai": "Chưa dựng",
-   "diem_qa": null,
-   "xep_loai": "",
-   "loi_can_sua": [],
-   "bang_chung_qa": "",
-   "tu_kiem_tra": ""
+   "trang_thai": "Đạt QA",
+   "diem_qa": 5.6,
+   "xep_loai": "PASS BASIC",
+   "loi_can_sua": [
+    "Hình khối rất thô, đầu và mặt trống như ma-nơ-canh, không có chi tiết khuôn mặt",
+    "Bím tóc tết nhỏ, khó nhận ra rõ từ phía sau, trông như một cục tròn",
+    "Cổ và thân trên tỷ lệ chưa tự nhiên, tay áo cứng và phần hông hơi lạ",
+    "Ánh sáng phẳng, thiếu tương phản điện ảnh và không khí bí ẩn",
+    "Chất liệu vải thiếu chi tiết, không có nếp gấp hay họa tiết đặc trưng",
+    "Tư thế đứng thẳng cứng như tượng, chân và giày thô",
+    "vạt áo khoác ngắn hơi phồng ở hông"
+   ],
+   "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
+   "tu_kiem_tra": "đã xem preview: nữ leo núi 1959, áo khoác bạt ô liu có mũ trùm sau gáy, mũ len đỏ, găng đỏ, thắt lưng; tóc tết; env sương mù."
   },
   {
    "id": "NV004",
    "hang_muc": "Nhân vật 3D",
    "ten": "Nhân viên tìm kiếm Liên Xô",
    "mo_ta": "Nam trung niên, đội mũ lông có vành tai, mặc áo bông, cầm gậy dò tuyết.",
-   "duong_dan": "",
-   "preview": "",
-   "nguon": "",
-   "giay_phep": "",
-   "nguon_goc": "",
-   "tai_su_dung_tu": "",
+   "duong_dan": "cine3d/kinhdi/nv.js#NV004",
+   "preview": "cine3d/kinhdi/previews/NV004.jpg",
+   "nguon": "procedural three.js (kinhdi/lib/human.js, kinhdi/tp.js OUTFIT)",
+   "giay_phep": "MIT (mã của dự án)",
+   "nguon_goc": "Mới",
+   "tai_su_dung_tu": "OUTFIT searcher",
    "video_su_dung": [
     "KA01"
    ],
    "dung_chung": false,
-   "trang_thai": "Chưa dựng",
-   "diem_qa": null,
-   "xep_loai": "",
-   "loi_can_sua": [],
-   "bang_chung_qa": "",
-   "tu_kiem_tra": ""
+   "trang_thai": "Đạt QA",
+   "diem_qa": 5.2,
+   "xep_loai": "PASS BASIC",
+   "loi_can_sua": [
+    "Mũ lông có vành tai không rõ, trông giống tóc bob hoặc mũ hộp thô",
+    "Gương mặt quá đơn giản, không thể hiện được tuổi trung niên",
+    "Cây gậy dò tuyết quá mảnh, không có đầu kim loại và nhìn như cây gậy đi bộ",
+    "Tay cầm gậy chưa rõ ràng, tư thế cứng như tượng",
+    "Áo bông thiếu độ dày và chi tiết như đường chần, cổ áo, thắt lưng",
+    "Mặt sau lộ gậy xuyên qua hoặc dính vào lưng, nhìn như xuyên mesh",
+    "Nền xám trống, thiếu tuyết và chưa có ánh sáng điện ảnh rõ rệt",
+    "mũ lông đọc tối ở góc sau"
+   ],
+   "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
+   "tu_kiem_tra": "đã xem preview: nam tìm kiếm ~47 tuổi, áo khoác dày vải nhung kẻ, mũ lông, ria, cầm sào dò tuyết; env sương mù."
   },
   {
    "id": "NV005",
    "hang_muc": "Nhân vật 3D",
    "ten": "Cảnh sát Nam Úc 1948",
    "mo_ta": "Nam khoảng 40 tuổi, mặc quân phục cảnh sát Úc thập niên 1940, dáng chắc nịch.",
-   "duong_dan": "",
-   "preview": "",
-   "nguon": "",
-   "giay_phep": "",
-   "nguon_goc": "",
-   "tai_su_dung_tu": "",
+   "duong_dan": "cine3d/kinhdi/nv.js#NV005",
+   "preview": "cine3d/kinhdi/previews/NV005.jpg",
+   "nguon": "procedural three.js (kinhdi/lib/human.js, kinhdi/tp.js OUTFIT)",
+   "giay_phep": "MIT (mã của dự án)",
+   "nguon_goc": "Mới",
+   "tai_su_dung_tu": "TP004",
    "video_su_dung": [
     "KA02"
    ],
    "dung_chung": false,
-   "trang_thai": "Chưa dựng",
-   "diem_qa": null,
-   "xep_loai": "",
-   "loi_can_sua": [],
-   "bang_chung_qa": "",
-   "tu_kiem_tra": ""
+   "trang_thai": "Đạt QA",
+   "diem_qa": 5.3,
+   "xep_loai": "PASS BASIC",
+   "loi_can_sua": [
+    "Hình khối rất thô, giống manequin low-poly",
+    "Không thấy mũ cảnh sát; đầu có vành trắng lạ trên trán",
+    "Khuôn mặt mờ, thiếu chi tiết, biểu cảm kỳ quặc",
+    "Tay và vai phồng bất tự nhiên, chân thẳng cứng, dáng chưa chắc nịch",
+    "Quân phục tối màu thiếu chi tiết đặc trưng như huy hiệu, thắt lưng rõ, cà vạt",
+    "Ánh sáng phẳng, nhân vật hòa vào nền tối, thiếu rim light",
+    "Nền sân khấu trống, nhiễu hạt",
+    "thân áo hơi khối ở bụng"
+   ],
+   "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
+   "tu_kiem_tra": "đã xem preview: cảnh sát Nam Úc 1948, quân phục xanh đậm cổ đứng, khuy đồng, mũ kepi, ria mép; tư thế đứng nghiêm thả lỏng."
   },
   {
    "id": "NV006",
    "hang_muc": "Nhân vật 3D",
    "ten": "Nhân chứng bãi biển Úc 1948",
    "mo_ta": "Cặp đôi trung niên dạo biển, mặc trang phục thường ngày thập niên 1940.",
-   "duong_dan": "",
-   "preview": "",
-   "nguon": "",
-   "giay_phep": "",
-   "nguon_goc": "",
-   "tai_su_dung_tu": "",
+   "duong_dan": "cine3d/kinhdi/nv.js#NV006",
+   "preview": "cine3d/kinhdi/previews/NV006.jpg",
+   "nguon": "procedural three.js (kinhdi/lib/human.js, kinhdi/tp.js OUTFIT)",
+   "giay_phep": "MIT (mã của dự án)",
+   "nguon_goc": "Mới",
+   "tai_su_dung_tu": "OUTFIT aus48m/aus48f",
    "video_su_dung": [
     "KA02"
    ],
    "dung_chung": false,
-   "trang_thai": "Chưa dựng",
-   "diem_qa": null,
-   "xep_loai": "",
-   "loi_can_sua": [],
-   "bang_chung_qa": "",
-   "tu_kiem_tra": ""
+   "trang_thai": "Đạt QA",
+   "diem_qa": 5.6,
+   "xep_loai": "PASS BASIC",
+   "loi_can_sua": [
+    "Hình khối thô, tay chân như ống, khớp vai và khuỷu cứng",
+    "Khuôn mặt thiếu chi tiết, biểu cảm trống rỗng",
+    "Quần ngắn của nam có hông và đùi phồng không tự nhiên, cẳng chân quá mảnh",
+    "Ánh sáng viền trắng bị cháy trên vai và mũ của nam",
+    "Tư thế đứng thẳng cứng như tượng, không có cảm giác đi dạo biển",
+    "Không có bối cảnh bãi biển nên khó nhận ra là Úc",
+    "Mũ và giày nam nhỏ, thiếu chi tiết; túi của nữ quá đơn giản",
+    "Chất liệu vải phẳng, họa tiết chấm lặp lại",
+    "dây đeo quần dạng sọc phẳng"
+   ],
+   "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
+   "tu_kiem_tra": "đã xem preview: cặp nhân chứng bãi biển 1948: nam sơ mi trắng quần kaki dây đeo quần, mũ boater; nữ váy chấm hoa xanh, cầm túi xách; hai người tỷ lệ khác nhau."
   },
   {
    "id": "NV007",
    "hang_muc": "Nhân vật 3D",
    "ten": "Du khách nữ bí ẩn 1970",
    "mo_ta": "Phụ nữ khoảng 30 tuổi, chỉ thấy bóng lưng, đội tóc giả màu sẫm, kéo vali; không lộ mặt.",
-   "duong_dan": "",
-   "preview": "",
-   "nguon": "",
-   "giay_phep": "",
-   "nguon_goc": "",
-   "tai_su_dung_tu": "",
+   "duong_dan": "cine3d/kinhdi/nv.js#NV007",
+   "preview": "cine3d/kinhdi/previews/NV007.jpg",
+   "nguon": "procedural three.js (kinhdi/lib/human.js, kinhdi/tp.js OUTFIT)",
+   "giay_phep": "MIT (mã của dự án)",
+   "nguon_goc": "Mới",
+   "tai_su_dung_tu": "TP005",
    "video_su_dung": [
     "KA03"
    ],
    "dung_chung": false,
-   "trang_thai": "Chưa dựng",
-   "diem_qa": null,
-   "xep_loai": "",
-   "loi_can_sua": [],
-   "bang_chung_qa": "",
-   "tu_kiem_tra": ""
+   "trang_thai": "Đạt QA",
+   "diem_qa": 5.8,
+   "xep_loai": "PASS BASIC",
+   "loi_can_sua": [
+    "Khung phải là góc nghiêng/profile, lộ một phần mặt (xám trơn), chưa hoàn toàn chỉ thấy bóng lưng",
+    "Vali bị che/lệch ở khung trái, nằm sau chân, trông không giống đang kéo; không có tay kéo hay bánh xe",
+    "Hình khối thô, tay và bàn tay ngô nghê, giày và chân đơn giản",
+    "Tóc giả trông như mũ bảo hiểm, chưa rõ kiểu tóc thập niên 70",
+    "Nền tối phẳng, ánh sáng đều, thiếu rim light và sương khói tạo bí ẩn",
+    "Mặt đầu xám nhạt trông giống mặt nạ, hơi kỳ lạ",
+    "vali hơi gần vạt áo khi xoay"
+   ],
+   "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
+   "tu_kiem_tra": "đã xem preview: nữ du khách 1970 nhìn từ sau (không lộ mặt, đúng mô tả bí ẩn), áo khoác dài nâu, khăn trùm, xách vali; góc 3/4 sau."
   },
   {
    "id": "NV008",
    "hang_muc": "Nhân vật 3D",
    "ten": "Điều tra viên Na Uy 1970",
    "mo_ta": "Nam trung niên, mặc áo khoác dạ xám, đội mũ len, cầm sổ tay.",
-   "duong_dan": "",
-   "preview": "",
-   "nguon": "",
-   "giay_phep": "",
-   "nguon_goc": "",
-   "tai_su_dung_tu": "",
+   "duong_dan": "cine3d/kinhdi/nv.js#NV008",
+   "preview": "cine3d/kinhdi/previews/NV008.jpg",
+   "nguon": "procedural three.js (kinhdi/lib/human.js, kinhdi/tp.js OUTFIT)",
+   "giay_phep": "MIT (mã của dự án)",
+   "nguon_goc": "Mới",
+   "tai_su_dung_tu": "OUTFIT nor70",
    "video_su_dung": [
     "KA03"
    ],
    "dung_chung": false,
-   "trang_thai": "Chưa dựng",
-   "diem_qa": null,
-   "xep_loai": "",
-   "loi_can_sua": [],
-   "bang_chung_qa": "",
-   "tu_kiem_tra": ""
+   "trang_thai": "Đạt QA",
+   "diem_qa": 5.4,
+   "xep_loai": "PASS BASIC",
+   "loi_can_sua": [
+    "Áo khoác có cổ cồn trắng và dáng dài giống áo giáo sĩ/thế kỷ 19, không giống điều tra viên năm 1970",
+    "Mũ trông như mũ bowler/mũ cứng chứ không rõ là mũ len",
+    "Hình khối thô, vai phồng và tay áo kỳ lạ, mặt thiếu chi tiết",
+    "Sổ tay nhỏ, mờ, khó nhận ra; tư thế cứng đờ",
+    "Ánh sáng phẳng, thiếu ánh sáng điện ảnh và chiều sâu, nền trống",
+    "Chân và giày gần như chìm vào bóng tối",
+    "vạt măng tô hơi loe"
+   ],
+   "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
+   "tu_kiem_tra": "đã xem preview: điều tra viên Na Uy 1970, áo măng tô vải tweed xám dài gối, mũ, cầm sổ; khuy cài."
   },
   {
    "id": "NV009",
    "hang_muc": "Nhân vật 3D",
    "ten": "Nông dân Bavaria 1920s",
    "mo_ta": "Nam lớn tuổi, râu rậm, mặc áo vải thô, đội mũ nỉ, cầm đèn dầu.",
-   "duong_dan": "",
-   "preview": "",
-   "nguon": "",
-   "giay_phep": "",
-   "nguon_goc": "",
-   "tai_su_dung_tu": "",
+   "duong_dan": "cine3d/kinhdi/nv.js#NV009",
+   "preview": "cine3d/kinhdi/previews/NV009.jpg",
+   "nguon": "procedural three.js (kinhdi/lib/human.js, kinhdi/tp.js OUTFIT)",
+   "giay_phep": "MIT (mã của dự án)",
+   "nguon_goc": "Mới",
+   "tai_su_dung_tu": "TP006",
    "video_su_dung": [
     "KA04"
    ],
    "dung_chung": false,
-   "trang_thai": "Chưa dựng",
-   "diem_qa": null,
-   "xep_loai": "",
-   "loi_can_sua": [],
-   "bang_chung_qa": "",
-   "tu_kiem_tra": ""
+   "trang_thai": "Đạt QA",
+   "diem_qa": 5.3,
+   "xep_loai": "PASS BASIC",
+   "loi_can_sua": [
+    "Không thấy râu rậm như yêu cầu, mặt nhẵn và không rõ nét",
+    "Nhân vật không có vẻ lớn tuổi, thiếu nếp nhăn và tóc bạc ở chính diện",
+    "Mũ nỉ bị cắt mất ở mép khung hình trên, đầu sát mép",
+    "Chân bị cắt ở mép dưới khung, bàn chân không thấy rõ",
+    "Cánh tay trắng nhợt như đất nặn, tách rời khỏi thân áo, chất liệu thiếu thuyết phục",
+    "Áo gile và quần màu tối đồng nhất, không có kết cấu vải thô",
+    "Đèn dầu quá nhỏ, thô và khó nhận ra, nằm sát tay",
+    "Tư thế đứng cứng như người mẫu, tay còn lại thẳng đơ",
+    "Thiếu sơ mi dài tay và chi tiết nông thôn, trang phục còn đơn giản"
+   ],
+   "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
+   "tu_kiem_tra": "đã xem preview: nông dân Bavaria 1920s, gi-lê nâu, sơ mi sáng, quần ống túm, ủng, mũ phớt nỉ, cầm đèn bão (có PointLight ấm)."
   },
   {
    "id": "NV010",
    "hang_muc": "Nhân vật 3D",
    "ten": "Người hầu gái Bavaria 1920s",
    "mo_ta": "Phụ nữ trẻ, tóc búi, mặc váy tạp dề, mang túi hành lý nhỏ.",
-   "duong_dan": "",
-   "preview": "",
-   "nguon": "",
-   "giay_phep": "",
-   "nguon_goc": "",
-   "tai_su_dung_tu": "",
+   "duong_dan": "cine3d/kinhdi/nv.js#NV010",
+   "preview": "cine3d/kinhdi/previews/NV010.jpg",
+   "nguon": "procedural three.js (kinhdi/lib/human.js, kinhdi/tp.js OUTFIT)",
+   "giay_phep": "MIT (mã của dự án)",
+   "nguon_goc": "Mới",
+   "tai_su_dung_tu": "TP007",
    "video_su_dung": [
     "KA04"
    ],
    "dung_chung": false,
-   "trang_thai": "Chưa dựng",
-   "diem_qa": null,
-   "xep_loai": "",
-   "loi_can_sua": [],
-   "bang_chung_qa": "",
-   "tu_kiem_tra": ""
+   "trang_thai": "Đạt QA",
+   "diem_qa": 5.6,
+   "xep_loai": "PASS BASIC",
+   "loi_can_sua": [
+    "Hình khối rất thô, low-poly, mặt gần như không có chi tiết",
+    "Tạp dề trắng sáng chói, bị cháy sáng và thiếu chất liệu vải",
+    "Vòng sáng mỏng ở thắt lưng trông như lỗi render/vật nổi",
+    "Tóc búi chỉ thấy rõ ở góc nhìn sau, phía trước gần như không thấy",
+    "Túi hành lý nhỏ, đơn giản, khó nhận ra là túi du lịch",
+    "Nền và ánh sáng phẳng, thiếu không khí bí ẩn điện ảnh",
+    "Không có chi tiết đặc trưng Bavaria như khăn choàng hoặc corset kiểu dirndl",
+    "khăn choàng vai dạng khối"
+   ],
+   "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
+   "tu_kiem_tra": "đã xem preview: người hầu gái Đức 1920s, váy đen dài, tạp dề trắng có yếm, khăn choàng vai, tóc búi, cầm túi."
   },
   {
    "id": "NV011",
    "hang_muc": "Nhân vật 3D",
    "ten": "Thám tử Mỹ 1960s–70s",
    "mo_ta": "Nam khoảng 45 tuổi, tóc chải gọn, mặc áo khoác, thắt cà vạt mảnh, dáng mệt mỏi.",
-   "duong_dan": "",
-   "preview": "",
-   "nguon": "",
-   "giay_phep": "",
-   "nguon_goc": "",
-   "tai_su_dung_tu": "",
+   "duong_dan": "cine3d/kinhdi/nv.js#NV011",
+   "preview": "cine3d/kinhdi/previews/NV011.jpg",
+   "nguon": "procedural three.js (kinhdi/lib/human.js, kinhdi/tp.js OUTFIT)",
+   "giay_phep": "MIT (mã của dự án)",
+   "nguon_goc": "Mới",
+   "tai_su_dung_tu": "TP009",
    "video_su_dung": [
     "KA05",
     "KA11",
     "KA12"
    ],
    "dung_chung": true,
-   "trang_thai": "Chưa dựng",
-   "diem_qa": null,
-   "xep_loai": "",
-   "loi_can_sua": [],
-   "bang_chung_qa": "",
-   "tu_kiem_tra": ""
+   "trang_thai": "Đạt QA",
+   "diem_qa": 5.3,
+   "xep_loai": "PASS BASIC",
+   "loi_can_sua": [
+    "Cà vạt không rõ, trông giống nơ/cravat trắng dài thay vì cà vạt mảnh",
+    "Khuôn mặt trống, thiếu chi tiết, trông như hình nộm",
+    "Tóc không rõ là chải gọn, mặt trước gần như hói",
+    "Dáng đứng cứng, thẳng, chưa thể hiện vẻ mệt mỏi",
+    "Vai độn phồng, áo khoác ngắn giống áo len/áo thô hơn là áo khoác thám tử",
+    "Thiếu đặc trưng 1960s-70s như mũ phớt, áo trench hoặc ve áo rộng",
+    "Ánh sáng phẳng, thiếu không khí điện ảnh bí ẩn",
+    "Tay và bàn tay thô, nhợt nhạt"
+   ],
+   "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
+   "tu_kiem_tra": "đã xem preview: nam trung niên áo khoác tweed nâu, sơ mi + cà vạt, tóc chải, dáng hơi cúi (mệt mỏi)."
   },
   {
    "id": "NV012",
    "hang_muc": "Nhân vật 3D",
    "ten": "Phóng viên tòa soạn Mỹ",
    "mo_ta": "Nữ khoảng 30 tuổi, xắn tay áo sơ mi, kẹp bút chì sau tai; trang phục đổi theo thập niên 1940–60.",
-   "duong_dan": "",
-   "preview": "",
-   "nguon": "",
-   "giay_phep": "",
-   "nguon_goc": "",
-   "tai_su_dung_tu": "",
+   "duong_dan": "cine3d/kinhdi/nv.js#NV012",
+   "preview": "cine3d/kinhdi/previews/NV012.jpg",
+   "nguon": "procedural three.js (kinhdi/lib/human.js, kinhdi/tp.js OUTFIT)",
+   "giay_phep": "MIT (mã của dự án)",
+   "nguon_goc": "Mới",
+   "tai_su_dung_tu": "OUTFIT reporter",
    "video_su_dung": [
     "KA05",
     "KA19",
     "KA26"
    ],
    "dung_chung": true,
-   "trang_thai": "Chưa dựng",
-   "diem_qa": null,
-   "xep_loai": "",
-   "loi_can_sua": [],
-   "bang_chung_qa": "",
-   "tu_kiem_tra": ""
+   "trang_thai": "Đạt QA",
+   "diem_qa": 5.6,
+   "xep_loai": "PASS BASIC",
+   "loi_can_sua": [
+    "Không thấy rõ kẹp bút chì sau tai ở cả hai góc nhìn",
+    "Tay áo xắn chỉ thể hiện mờ nhạt, khuỷu tay không rõ nếp xắn",
+    "Khuôn mặt gần như trống, thiếu chi tiết và biểu cảm",
+    "Tư thế cứng như tượng (A-pose), thiếu sức sống",
+    "Chất liệu vải phẳng, ít nếp gấp, ít chi tiết",
+    "Bàn tay và bàn chân thô, chân gần như bị cắt mất ở mép khung",
+    "Nhân vật nhỏ trong khung hình, nền trống, ánh sáng chưa tạo được không khí bí ẩn",
+    "Chưa có đạo cụ nhận diện nghề phóng viên như sổ tay hay máy ảnh"
+   ],
+   "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
+   "tu_kiem_tra": "đã xem preview: nữ phóng viên ~30, blouse trắng, chân váy xám dài bắp chân, tóc búi thấp đỏ nâu, bút chì sau tai."
   },
   {
    "id": "NV013",
    "hang_muc": "Nhân vật 3D",
    "ten": "Nhạc công jazz New Orleans 1919",
    "mo_ta": "Nam da màu trẻ, mặc gilet, thắt nơ, đội mũ boater, cầm kèn trumpet.",
-   "duong_dan": "",
-   "preview": "",
-   "nguon": "",
-   "giay_phep": "",
-   "nguon_goc": "",
-   "tai_su_dung_tu": "",
+   "duong_dan": "cine3d/kinhdi/nv.js#NV013",
+   "preview": "cine3d/kinhdi/previews/NV013.jpg",
+   "nguon": "procedural three.js (kinhdi/lib/human.js, kinhdi/tp.js OUTFIT)",
+   "giay_phep": "MIT (mã của dự án)",
+   "nguon_goc": "Mới",
+   "tai_su_dung_tu": "TP010",
    "video_su_dung": [
     "KA06"
    ],
    "dung_chung": false,
-   "trang_thai": "Chưa dựng",
-   "diem_qa": null,
-   "xep_loai": "",
-   "loi_can_sua": [],
-   "bang_chung_qa": "",
-   "tu_kiem_tra": ""
+   "trang_thai": "Đạt QA",
+   "diem_qa": 5.3,
+   "xep_loai": "PASS BASIC",
+   "loi_can_sua": [
+    "Trumpet chỉ thấy phần loa nhỏ, thân kèn và van không rõ, nhận diện nhạc cụ yếu",
+    "Bộ gilet sọc có vẻ giống áo liền thân, thiếu chi tiết túi, cổ áo",
+    "Nơ cổ nhỏ, khó thấy, trông như cổ áo trắng",
+    "Tư thế đứng cứng như tượng, tay không giữ kèn tự nhiên",
+    "Mũ boater bị cắt khỏi khung hình ở phía trên",
+    "Ánh sáng phẳng, tối, ít chiều sâu, chưa có không khí điện ảnh bí ẩn",
+    "Khuôn mặt thô, ít chi tiết, giày/ủng đen khó đọc trên nền tối",
+    "Có các vệt đỏ trên ngực (dây đeo/nơ?) gây khó hiểu",
+    "kèn trumpet nhỏ trong khung toàn thân"
+   ],
+   "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
+   "tu_kiem_tra": "đã xem preview: nhạc công jazz trẻ da nâu, gi-lê kẻ sọc, sơ mi trắng, mũ, cầm kèn trumpet bên hông."
   },
   {
    "id": "NV014",
    "hang_muc": "Nhân vật 3D",
    "ten": "Cư dân nữ New Orleans 1919",
    "mo_ta": "Phụ nữ trung niên, mặc váy dài thập niên 1910, đứng bên cửa sổ.",
-   "duong_dan": "",
-   "preview": "",
-   "nguon": "",
-   "giay_phep": "",
-   "nguon_goc": "",
-   "tai_su_dung_tu": "",
+   "duong_dan": "cine3d/kinhdi/nv.js#NV014",
+   "preview": "cine3d/kinhdi/previews/NV014.jpg",
+   "nguon": "procedural three.js (kinhdi/lib/human.js, kinhdi/tp.js OUTFIT)",
+   "giay_phep": "MIT (mã của dự án)",
+   "nguon_goc": "Mới",
+   "tai_su_dung_tu": "TP011",
    "video_su_dung": [
     "KA06"
    ],
    "dung_chung": false,
-   "trang_thai": "Chưa dựng",
-   "diem_qa": null,
-   "xep_loai": "",
-   "loi_can_sua": [],
-   "bang_chung_qa": "",
-   "tu_kiem_tra": ""
+   "trang_thai": "Đạt QA",
+   "diem_qa": 5.2,
+   "xep_loai": "PASS BASIC",
+   "loi_can_sua": [
+    "Không có cửa sổ hay bối cảnh trong cảnh, không đúng mô tả 'đứng bên cửa sổ'",
+    "Hình khối rất thô, khuôn mặt gần như không có chi tiết, tay chân đơn giản",
+    "Vòng đai ở eo trôi nổi tách khỏi cơ thể, trông như vòng dây mảnh",
+    "Tạp dề trắng và váy nâu bị lệch, phần váy hình nón cứng, không có nếp vải",
+    "Cơ thể cứng đờ, tư thế đứng thẳng như tượng, không tự nhiên",
+    "Ánh sáng phẳng, thiếu cảm giác điện ảnh bí ẩn, nền trống",
+    "Tuổi trung niên không thể hiện rõ, tóc búi nhỏ đơn giản"
+   ],
+   "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
+   "tu_kiem_tra": "đã xem preview: phụ nữ ~46 tuổi, blouse trắng cổ đứng, váy dài nâu, tạp dề trắng ôm theo váy (đã sửa lỗi xuyên mesh), tóc búi, nét lo lắng."
   },
   {
    "id": "NV015",
    "hang_muc": "Nhân vật 3D",
    "ten": "Kỹ thuật viên điện tử Brazil 1966",
    "mo_ta": "Nam khoảng 30 tuổi, chỉ thấy bóng dáng từ xa, mặc suit và khoác áo mưa.",
-   "duong_dan": "",
-   "preview": "",
-   "nguon": "",
-   "giay_phep": "",
-   "nguon_goc": "",
-   "tai_su_dung_tu": "",
+   "duong_dan": "cine3d/kinhdi/nv.js#NV015",
+   "preview": "cine3d/kinhdi/previews/NV015.jpg",
+   "nguon": "procedural three.js (kinhdi/lib/human.js, kinhdi/tp.js OUTFIT)",
+   "giay_phep": "MIT (mã của dự án)",
+   "nguon_goc": "Mới",
+   "tai_su_dung_tu": "TP012",
    "video_su_dung": [
     "KA07"
    ],
    "dung_chung": false,
-   "trang_thai": "Chưa dựng",
-   "diem_qa": null,
-   "xep_loai": "",
-   "loi_can_sua": [],
-   "bang_chung_qa": "",
-   "tu_kiem_tra": ""
+   "trang_thai": "Đạt QA",
+   "diem_qa": 5.2,
+   "xep_loai": "PASS BASIC",
+   "loi_can_sua": [
+    "Áo mưa trắng dạng khối thô, trông giống áo blouse/áo khoác phòng thí nghiệm hơn là áo mưa",
+    "Không thấy rõ bộ suit bên trong, chỉ thấy quần sáng màu",
+    "Chi tiết mặt và tóc rất sơ sài, đầu nhỏ so với thân",
+    "Tay áo và vai dạng hộp cứng, tỷ lệ cơ thể hơi cứng đờ",
+    "Không có chi tiết gợi kỹ thuật viên điện tử hay thập niên 1966",
+    "Nhân vật không ở xa như mô tả, chưa có hiệu ứng bóng dáng; ánh sáng phẳng, thiếu không khí bí ẩn",
+    "Bóng đổ yếu, vài mảng bán trong suốt/lỗi mesh ở vạt áo nhìn nghiêng",
+    "áo mưa màu sáng hơi phẳng"
+   ],
+   "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
+   "tu_kiem_tra": "đã xem preview: nam ~31 nhìn từ sau, áo mưa nhạt phủ suit, đúng vai trò nhân vật bí ẩn Brazil 1966."
   },
   {
    "id": "NV016",
    "hang_muc": "Nhân vật 3D",
    "ten": "Cảnh sát Brazil 1966",
    "mo_ta": "Nam trung niên, mặc đồng phục kaki thập niên 1960, đội mũ kepi.",
-   "duong_dan": "",
-   "preview": "",
-   "nguon": "",
-   "giay_phep": "",
-   "nguon_goc": "",
-   "tai_su_dung_tu": "",
+   "duong_dan": "cine3d/kinhdi/nv.js#NV016",
+   "preview": "cine3d/kinhdi/previews/NV016.jpg",
+   "nguon": "procedural three.js (kinhdi/lib/human.js, kinhdi/tp.js OUTFIT)",
+   "giay_phep": "MIT (mã của dự án)",
+   "nguon_goc": "Mới",
+   "tai_su_dung_tu": "TP013",
    "video_su_dung": [
     "KA07"
    ],
    "dung_chung": false,
-   "trang_thai": "Chưa dựng",
-   "diem_qa": null,
-   "xep_loai": "",
-   "loi_can_sua": [],
-   "bang_chung_qa": "",
-   "tu_kiem_tra": ""
+   "trang_thai": "Đạt QA",
+   "diem_qa": 5.3,
+   "xep_loai": "PASS BASIC",
+   "loi_can_sua": [
+    "Hình khối rất thô, low-poly, mặt gần như không có chi tiết",
+    "Mũ kepi bị cắt mất ở mép khung hình, đầu sát mép trên",
+    "Tỷ lệ cơ thể hơi lạ: thân phình, chân ngắn, tay cứng",
+    "Tư thế đứng thẳng đơ như T-pose, thiếu tự nhiên",
+    "Ánh sáng phẳng, thiếu tương phản điện ảnh, nền trống",
+    "Thiếu chi tiết đặc trưng như huy hiệu, cầu vai, túi áo rõ nét",
+    "Bố cục hai góc nhìn trước-sau bị chia đôi, nhân vật nhỏ trong khung",
+    "mũ cùng màu áo nên ít nổi"
+   ],
+   "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
+   "tu_kiem_tra": "đã xem preview: cảnh sát Brazil 1960s, áo kaki ngắn tay túi ngực, thắt lưng, mũ kepi, ria; đã sửa hở da ở vai."
   },
   {
    "id": "NV017",
    "hang_muc": "Nhân vật 3D",
    "ten": "Thủy thủ thế kỷ 19",
    "mo_ta": "Nam rắn rỏi, râu quai nón, mặc áo len và áo dầu, đội mũ len.",
-   "duong_dan": "",
-   "preview": "",
-   "nguon": "",
-   "giay_phep": "",
-   "nguon_goc": "",
-   "tai_su_dung_tu": "",
+   "duong_dan": "cine3d/kinhdi/nv.js#NV017",
+   "preview": "cine3d/kinhdi/previews/NV017.jpg",
+   "nguon": "procedural three.js (kinhdi/lib/human.js, kinhdi/tp.js OUTFIT)",
+   "giay_phep": "MIT (mã của dự án)",
+   "nguon_goc": "Mới",
+   "tai_su_dung_tu": "TP014",
    "video_su_dung": [
     "KA08",
     "KA09"
    ],
    "dung_chung": true,
-   "trang_thai": "Chưa dựng",
-   "diem_qa": null,
-   "xep_loai": "",
-   "loi_can_sua": [],
-   "bang_chung_qa": "",
-   "tu_kiem_tra": ""
+   "trang_thai": "Cần sửa (FAIL)",
+   "diem_qa": 4.5,
+   "xep_loai": "FAIL",
+   "loi_can_sua": [
+    "Không thấy râu quai nón rõ ràng; khuôn mặt thô, có vẻ bị lỗi mesh/texture ở mặt",
+    "Không có áo dầu (oilskin) rõ ràng, chỉ thấy áo len tối màu",
+    "Mũ len nhỏ, giống mũ bóng chày/mũ cứng hơn là mũ len thủy thủ",
+    "Tỷ lệ cơ thể kỳ lạ: thân trên to, chân ngắn và phình, khớp gối giống búp bê",
+    "Xuyên mesh/rách ở vùng eo, áo len và quần bị cắt lộ lớp bên trong",
+    "Tư thế đứng cứng, tay thẳng, không có đặc trưng thủy thủ",
+    "Ánh sáng phẳng, nhiễu hạt, thiếu chiều sâu điện ảnh",
+    "gấu áo sau hở nhẹ trên cạp quần"
+   ],
+   "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
+   "tu_kiem_tra": "đã xem preview: thủy thủ thế kỷ 19, áo len xanh đen, quần vải sáng, mũ len, râu quai nón."
   },
   {
    "id": "NV018",
    "hang_muc": "Nhân vật 3D",
    "ten": "Thuyền trưởng tàu buồm 1872",
    "mo_ta": "Nam khoảng 40 tuổi, râu tỉa gọn, mặc áo khoác hai hàng khuy màu xanh đậm.",
-   "duong_dan": "",
-   "preview": "",
-   "nguon": "",
-   "giay_phep": "",
-   "nguon_goc": "",
-   "tai_su_dung_tu": "",
+   "duong_dan": "cine3d/kinhdi/nv.js#NV018",
+   "preview": "cine3d/kinhdi/previews/NV018.jpg",
+   "nguon": "procedural three.js (kinhdi/lib/human.js, kinhdi/tp.js OUTFIT)",
+   "giay_phep": "MIT (mã của dự án)",
+   "nguon_goc": "Mới",
+   "tai_su_dung_tu": "TP015",
    "video_su_dung": [
     "KA08"
    ],
    "dung_chung": false,
-   "trang_thai": "Chưa dựng",
-   "diem_qa": null,
-   "xep_loai": "",
-   "loi_can_sua": [],
-   "bang_chung_qa": "",
-   "tu_kiem_tra": ""
+   "trang_thai": "Đạt QA",
+   "diem_qa": 5.6,
+   "xep_loai": "PASS BASIC",
+   "loi_can_sua": [
+    "Nhân vật bị cắt mất đỉnh đầu và chân ở mép khung hình",
+    "Tư thế đứng thẳng cứng như chữ T, thiếu tự nhiên",
+    "Mặt quá nhỏ và mờ, râu tỉa gọn khó nhìn rõ, tuổi khoảng 40 không rõ",
+    "Thiếu đặc trưng thuyền trưởng như mũ, huy hiệu, nút vàng rõ hơn",
+    "Ánh sáng phẳng, thiếu độ tương phản điện ảnh và không khí bí ẩn",
+    "Nền trống, không có bối cảnh tàu buồm; nhân vật nhỏ trong khung hình"
+   ],
+   "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
+   "tu_kiem_tra": "đã xem preview: thuyền trưởng 1870s, áo khoác hai hàng khuy đồng, cà vạt, mũ thuyền trưởng, râu tỉa."
   },
   {
    "id": "NV019",
    "hang_muc": "Nhân vật 3D",
    "ten": "Người gác hải đăng Scotland 1900",
    "mo_ta": "Nam ở nhiều độ tuổi (dùng 3 biến thể), mặc áo len, khoác áo mưa dầu.",
-   "duong_dan": "",
-   "preview": "",
-   "nguon": "",
-   "giay_phep": "",
-   "nguon_goc": "",
-   "tai_su_dung_tu": "",
+   "duong_dan": "cine3d/kinhdi/nv.js#NV019",
+   "preview": "cine3d/kinhdi/previews/NV019.jpg",
+   "nguon": "procedural three.js (kinhdi/lib/human.js, kinhdi/tp.js OUTFIT)",
+   "giay_phep": "MIT (mã của dự án)",
+   "nguon_goc": "Mới",
+   "tai_su_dung_tu": "TP016 + OUTFIT keeperKnit/keeperOld",
    "video_su_dung": [
     "KA09"
    ],
    "dung_chung": false,
-   "trang_thai": "Chưa dựng",
-   "diem_qa": null,
-   "xep_loai": "",
-   "loi_can_sua": [],
-   "bang_chung_qa": "",
-   "tu_kiem_tra": ""
+   "trang_thai": "Đạt QA",
+   "diem_qa": 5.4,
+   "xep_loai": "PASS BASIC",
+   "loi_can_sua": [
+    "Hình khối rất thô, áo mưa dầu như khối nhựa trơn thiếu nếp gấp và chất liệu dầu bóng",
+    "Áo len trắng quá phẳng, không có họa tiết đan hay cổ cao đặc trưng",
+    "Quần của nhân vật trái có lỗi mesh: viền răng cưa/xuyên ở eo",
+    "Tay và vai phồng như ống, tỷ lệ cứng, tư thế đứng thẳng đơ",
+    "Biến thể độ tuổi khó phân biệt, chỉ khác râu/tóc",
+    "Nhân vật trái không mặc áo mưa nên không đồng bộ bộ ba",
+    "Ánh sáng phẳng, thiếu không khí bí ẩn điện ảnh, nền trống",
+    "áo mưa dầu xẻ trước loe rộng"
+   ],
+   "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
+   "tu_kiem_tra": "đã xem preview: 3 người gác hải đăng 3 độ tuổi (26/43/64): áo len, áo mưa dầu vàng, mũ sou'wester, tóc bạc/râu ở người già; xếp hàng."
   },
   {
    "id": "NV020",
    "hang_muc": "Nhân vật 3D",
    "ten": "Cảnh sát Nhật 1980s–2000",
    "mo_ta": "Nam khoảng 35 tuổi, mặc đồng phục xanh, đeo găng trắng, dáng nghiêm.",
-   "duong_dan": "",
-   "preview": "",
-   "nguon": "",
-   "giay_phep": "",
-   "nguon_goc": "",
-   "tai_su_dung_tu": "",
+   "duong_dan": "cine3d/kinhdi/nv.js#NV020",
+   "preview": "cine3d/kinhdi/previews/NV020.jpg",
+   "nguon": "procedural three.js (kinhdi/lib/human.js, kinhdi/tp.js OUTFIT)",
+   "giay_phep": "MIT (mã của dự án)",
+   "nguon_goc": "Mới",
+   "tai_su_dung_tu": "TP017",
    "video_su_dung": [
     "KA10",
     "KA18"
    ],
    "dung_chung": true,
-   "trang_thai": "Chưa dựng",
-   "diem_qa": null,
-   "xep_loai": "",
-   "loi_can_sua": [],
-   "bang_chung_qa": "",
-   "tu_kiem_tra": ""
+   "trang_thai": "Đạt QA",
+   "diem_qa": 5.2,
+   "xep_loai": "PASS BASIC",
+   "loi_can_sua": [
+    "Không có mũ cảnh sát rõ ràng; đầu chỉ có dải trắng mờ, khó nhận ra là mũ kepi",
+    "Găng tay trắng giống tay trần/tay trắng nhợt, không thể hiện rõ là găng",
+    "Hình khối thô, đầu nhỏ, cổ dài, vai phồng không tự nhiên",
+    "Mặt thiếu chi tiết, không thấy được tuổi khoảng 35",
+    "Thiếu phù hiệu, huy hiệu, cravat hoặc dây đai nên khó nhận ra là cảnh sát Nhật",
+    "Chất liệu vải phẳng, ánh sáng tối và đều, nhân vật hơi chìm vào nền",
+    "Đôi giày gần như không thấy, chân hơi thẳng cứng"
+   ],
+   "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
+   "tu_kiem_tra": "đã xem preview: cảnh sát Nhật, đồng phục xanh dương khuy kim loại, mũ kepi, găng trắng; đứng nghiêm."
   },
   {
    "id": "NV021",
    "hang_muc": "Nhân vật 3D",
    "ten": "Người mua sắm Nhật 1984",
    "mo_ta": "Phụ nữ nội trợ khoảng 40 tuổi, tóc uốn, xách giỏ đi chợ.",
-   "duong_dan": "",
-   "preview": "",
-   "nguon": "",
-   "giay_phep": "",
-   "nguon_goc": "",
-   "tai_su_dung_tu": "",
+   "duong_dan": "cine3d/kinhdi/nv.js#NV021",
+   "preview": "cine3d/kinhdi/previews/NV021.jpg",
+   "nguon": "procedural three.js (kinhdi/lib/human.js, kinhdi/tp.js OUTFIT)",
+   "giay_phep": "MIT (mã của dự án)",
+   "nguon_goc": "Mới",
+   "tai_su_dung_tu": "OUTFIT jp84f",
    "video_su_dung": [
     "KA10"
    ],
    "dung_chung": false,
-   "trang_thai": "Chưa dựng",
-   "diem_qa": null,
-   "xep_loai": "",
-   "loi_can_sua": [],
-   "bang_chung_qa": "",
-   "tu_kiem_tra": ""
+   "trang_thai": "Đạt QA",
+   "diem_qa": 5.6,
+   "xep_loai": "PASS BASIC",
+   "loi_can_sua": [
+    "Hình khối thô, mặt gần như không có chi tiết",
+    "Mảng trắng cháy sáng ở cổ áo/ngực trông như lỗi ánh sáng",
+    "Tóc uốn chỉ thấy rõ ở góc nhìn sau, phía trước còn mờ nhạt",
+    "Giỏ nhỏ, đơn giản, ít chi tiết đồ đi chợ",
+    "Mép váy/áo có đường cắt lởm chởm, gần như xuyên mesh",
+    "Nền tối trống, thiếu không khí bí ẩn và ánh sáng điện ảnh",
+    "Chân và giày quá nhỏ, tư thế cứng"
+   ],
+   "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
+   "tu_kiem_tra": "đã xem preview: phụ nữ Nhật 1984 ~41, tóc uốn, áo khoác be ngắn, chân váy xám, cầm giỏ mây."
   },
   {
    "id": "NV022",
    "hang_muc": "Nhân vật 3D",
    "ten": "Hành khách đeo kính râm 1971",
    "mo_ta": "Nam trung niên, mặc vest tối màu, đeo kính râm, khoác áo mưa; chỉ dựng theo vai trò, không theo chân dung người thật.",
-   "duong_dan": "",
-   "preview": "",
-   "nguon": "",
-   "giay_phep": "",
-   "nguon_goc": "",
-   "tai_su_dung_tu": "",
+   "duong_dan": "cine3d/kinhdi/nv.js#NV022",
+   "preview": "cine3d/kinhdi/previews/NV022.jpg",
+   "nguon": "procedural three.js (kinhdi/lib/human.js, kinhdi/tp.js OUTFIT)",
+   "giay_phep": "MIT (mã của dự án)",
+   "nguon_goc": "Mới",
+   "tai_su_dung_tu": "TP019",
    "video_su_dung": [
     "KA11"
    ],
    "dung_chung": false,
-   "trang_thai": "Chưa dựng",
-   "diem_qa": null,
-   "xep_loai": "",
-   "loi_can_sua": [],
-   "bang_chung_qa": "",
-   "tu_kiem_tra": ""
+   "trang_thai": "Cần sửa (FAIL)",
+   "diem_qa": 4.5,
+   "xep_loai": "FAIL",
+   "loi_can_sua": [
+    "Không thấy kính râm: mặt chỉ có hai chấm mắt đen và trông như mắt trống, không có gọng kính",
+    "Không thấy rõ vest tối màu: phần thân trên bị áo khoác màu be che hết, chỉ lộ cà vạt và sơ mi trắng",
+    "Áo khoác trông giống áo blouse hoặc áo choàng cứng hơn là áo mưa: vai phồng, tay áo cứng như khối, không có nếp vải hay thắt lưng",
+    "Tỷ lệ cơ thể cứng và thiếu tự nhiên: đầu nhỏ, thân dài, vai vuông, tay thẳng đơ",
+    "Mặt và đầu quá đơn giản, không có chi tiết tóc hay khuôn mặt",
+    "Ánh sáng phẳng, nền trống, thiếu không khí bí ẩn điện ảnh và thiếu bóng đổ rõ",
+    "Chất liệu vải không có texture hay độ nhăn",
+    "áo mưa sáng hơi phẳng"
+   ],
+   "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
+   "tu_kiem_tra": "đã xem preview: nam ~44 vest đen, sơ mi trắng cà vạt, áo mưa be dài; dáng thẳng."
   },
   {
    "id": "NV023",
    "hang_muc": "Nhân vật 3D",
    "ten": "Tiếp viên hàng không 1971",
    "mo_ta": "Phụ nữ trẻ, mặc đồng phục tiếp viên thập niên 1970, tóc búi.",
-   "duong_dan": "",
-   "preview": "",
-   "nguon": "",
-   "giay_phep": "",
-   "nguon_goc": "",
-   "tai_su_dung_tu": "",
+   "duong_dan": "cine3d/kinhdi/nv.js#NV023",
+   "preview": "cine3d/kinhdi/previews/NV023.jpg",
+   "nguon": "procedural three.js (kinhdi/lib/human.js, kinhdi/tp.js OUTFIT)",
+   "giay_phep": "MIT (mã của dự án)",
+   "nguon_goc": "Mới",
+   "tai_su_dung_tu": "TP020",
    "video_su_dung": [
     "KA11"
    ],
    "dung_chung": false,
-   "trang_thai": "Chưa dựng",
-   "diem_qa": null,
-   "xep_loai": "",
-   "loi_can_sua": [],
-   "bang_chung_qa": "",
-   "tu_kiem_tra": ""
+   "trang_thai": "Đạt QA",
+   "diem_qa": 5.6,
+   "xep_loai": "PASS BASIC",
+   "loi_can_sua": [
+    "Hình khối rất thô, mặt gần như không có chi tiết",
+    "Thiếu phụ kiện đặc trưng của tiếp viên (khăn quàng, mũ, găng, huy hiệu, cà vạt)",
+    "Tư thế cứng như T-pose đứng thẳng, tay thõng đơ",
+    "Ánh sáng phẳng, thiếu không khí điện ảnh bí ẩn, nền trống",
+    "Búi tóc nhỏ, chỉ thấy rõ ở góc nhìn sau; mũ nhỏ phía trước khó nhận biết",
+    "Chân trần, thiếu giày; thân trên hơi cứng, vải không có chất liệu"
+   ],
+   "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
+   "tu_kiem_tra": "đã xem preview: nữ tiếp viên ~25, váy đồng phục xanh dương cổ sơ mi, thắt lưng, tóc búi thấp."
   },
   {
    "id": "NV024",
    "hang_muc": "Nhân vật 3D",
    "ten": "Thanh niên Mỹ 1978",
    "mo_ta": "Nam khoảng 25–30 tuổi, mặc áo khoác parka và quần jeans (dùng 5 biến thể).",
-   "duong_dan": "",
-   "preview": "",
-   "nguon": "",
-   "giay_phep": "",
-   "nguon_goc": "",
-   "tai_su_dung_tu": "",
+   "duong_dan": "cine3d/kinhdi/nv.js#NV024",
+   "preview": "cine3d/kinhdi/previews/NV024.jpg",
+   "nguon": "procedural three.js (kinhdi/lib/human.js, kinhdi/tp.js OUTFIT)",
+   "giay_phep": "MIT (mã của dự án)",
+   "nguon_goc": "Mới",
+   "tai_su_dung_tu": "TP021 + biến thể TP021b–e",
    "video_su_dung": [
     "KA12"
    ],
    "dung_chung": false,
-   "trang_thai": "Chưa dựng",
-   "diem_qa": null,
-   "xep_loai": "",
-   "loi_can_sua": [],
-   "bang_chung_qa": "",
-   "tu_kiem_tra": ""
+   "trang_thai": "Đạt QA",
+   "diem_qa": 5.4,
+   "xep_loai": "PASS BASIC",
+   "loi_can_sua": [
+    "vượt ngân sách tam giác 80460 > 60000",
+    "Áo khoác chỉ giống áo len/áo khoác dài, chưa rõ là parka (thiếu mũ lông, túi, khóa kéo ở hầu hết biến thể)",
+    "Một số biến thể có mũ trùm nhưng chỉ thấy rõ ở góc nhìn sau",
+    "Quần jeans trông giống nhau, thiếu chi tiết đường may và nếp gấp",
+    "Tư thế đứng cứng, cả 5 nhân vật giống tượng, tay thẳng đơn điệu",
+    "Khuôn mặt thô, ít chi tiết; một vài nhân vật có vẻ tóc dài hoặc trung tính, chưa rõ nam giới",
+    "Ánh sáng phẳng, thiếu ánh sáng điện ảnh và độ tương phản bí ẩn",
+    "Giày trắng quá sáng, chưa rõ phong cách năm 1978",
+    "Độ tuổi 25–30 khó nhận ra",
+    "mặt nhỏ trong khung nhóm"
+   ],
+   "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
+   "tu_kiem_tra": "đã xem preview: nhóm 5 thanh niên 1970s (đa dạng màu da, kiểu tóc, chiều cao), áo khoác dù/len/da, quần jean, giày thể thao; khung rộng."
   },
   {
    "id": "NV025",
    "hang_muc": "Nhân vật 3D",
    "ten": "Cậu bé Anh 1943",
    "mo_ta": "Cậu bé 12–14 tuổi, mặc quần soóc, áo len, đội mũ lưỡi trai vải.",
-   "duong_dan": "",
-   "preview": "",
-   "nguon": "",
-   "giay_phep": "",
-   "nguon_goc": "",
-   "tai_su_dung_tu": "",
+   "duong_dan": "cine3d/kinhdi/nv.js#NV025",
+   "preview": "cine3d/kinhdi/previews/NV025.jpg",
+   "nguon": "procedural three.js (kinhdi/lib/human.js, kinhdi/tp.js OUTFIT)",
+   "giay_phep": "MIT (mã của dự án)",
+   "nguon_goc": "Mới",
+   "tai_su_dung_tu": "TP022",
    "video_su_dung": [
     "KA13"
    ],
    "dung_chung": false,
-   "trang_thai": "Chưa dựng",
-   "diem_qa": null,
-   "xep_loai": "",
-   "loi_can_sua": [],
-   "bang_chung_qa": "",
-   "tu_kiem_tra": ""
+   "trang_thai": "Đạt QA",
+   "diem_qa": 5.6,
+   "xep_loai": "PASS BASIC",
+   "loi_can_sua": [
+    "Tỷ lệ cơ thể giống người lớn, chân dài và thân hình quá cao so với cậu bé 12–14 tuổi",
+    "Mũ lưỡi trai nhỏ, trông như mũ bê-rê hoặc mũ thủy thủ, chưa rõ lưỡi trai",
+    "Áo len không có chi tiết đan, trông giống áo quân phục cổ bẻ hơn",
+    "Tay chân và bàn tay thô, tư thế đứng cứng như T-pose",
+    "Mặt gần như trống, thiếu chi tiết",
+    "Ánh sáng phẳng, thiếu kịch tính điện ảnh, nền trống",
+    "Tất cao và giày chưa rõ, chân bị cắt ở mép khung hình"
+   ],
+   "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
+   "tu_kiem_tra": "đã xem preview: thiếu niên ~13 (tham số kid), áo len, quần soóc, tất cao, mũ lưỡi trai; tỷ lệ đầu/thân trẻ em hợp lý."
   },
   {
    "id": "NV026",
    "hang_muc": "Nhân vật 3D",
    "ten": "Cảnh sát Anh thời chiến",
    "mo_ta": "Nam trung niên, mặc đồng phục cảnh sát Anh thập niên 1940 và áo choàng.",
-   "duong_dan": "",
-   "preview": "",
-   "nguon": "",
-   "giay_phep": "",
-   "nguon_goc": "",
-   "tai_su_dung_tu": "",
+   "duong_dan": "cine3d/kinhdi/nv.js#NV026",
+   "preview": "cine3d/kinhdi/previews/NV026.jpg",
+   "nguon": "procedural three.js (kinhdi/lib/human.js, kinhdi/tp.js OUTFIT)",
+   "giay_phep": "MIT (mã của dự án)",
+   "nguon_goc": "Mới",
+   "tai_su_dung_tu": "TP023",
    "video_su_dung": [
     "KA13"
    ],
    "dung_chung": false,
-   "trang_thai": "Chưa dựng",
-   "diem_qa": null,
-   "xep_loai": "",
-   "loi_can_sua": [],
-   "bang_chung_qa": "",
-   "tu_kiem_tra": ""
+   "trang_thai": "Cần sửa (FAIL)",
+   "diem_qa": 4.5,
+   "xep_loai": "FAIL",
+   "loi_can_sua": [
+    "Thiếu mũ cảnh sát (custodian helmet) và huy hiệu, nên khó nhận ra là cảnh sát Anh",
+    "Áo choàng hình chuông cứng như tấm bìa, không có nếp vải hay độ rủ",
+    "Chi tiết mặt thô, đầu nhỏ so với thân, tóc dạng khối",
+    "Không có còng số, còi, dây đai hay phù hiệu đặc trưng",
+    "Ánh sáng phẳng, tối, nhân vật chìm vào nền, thiếu rim light",
+    "Đầu gối và giày thành khối hộp, tay trơ không có chi tiết, tư thế cứng như tượng"
+   ],
+   "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
+   "tu_kiem_tra": "đã xem preview: cảnh sát Anh 1940s, áo choàng vai len đen (đã sửa áo choàng phồng/bóng), khuy bạc, mũ custodian."
   },
   {
    "id": "NV027",
    "hang_muc": "Nhân vật 3D",
    "ten": "Dược sĩ Mỹ 1982",
    "mo_ta": "Nữ khoảng 50 tuổi, mặc blouse trắng, đeo kính gọng to.",
-   "duong_dan": "",
-   "preview": "",
-   "nguon": "",
-   "giay_phep": "",
-   "nguon_goc": "",
-   "tai_su_dung_tu": "",
+   "duong_dan": "cine3d/kinhdi/nv.js#NV027",
+   "preview": "cine3d/kinhdi/previews/NV027.jpg",
+   "nguon": "procedural three.js (kinhdi/lib/human.js, kinhdi/tp.js OUTFIT)",
+   "giay_phep": "MIT (mã của dự án)",
+   "nguon_goc": "Mới",
+   "tai_su_dung_tu": "TP024",
    "video_su_dung": [
     "KA14"
    ],
    "dung_chung": false,
-   "trang_thai": "Chưa dựng",
-   "diem_qa": null,
-   "xep_loai": "",
-   "loi_can_sua": [],
-   "bang_chung_qa": "",
-   "tu_kiem_tra": ""
+   "trang_thai": "Đạt QA",
+   "diem_qa": 5.6,
+   "xep_loai": "PASS BASIC",
+   "loi_can_sua": [
+    "Khuôn mặt rất nhỏ và thô, kính gọng to khó nhìn rõ ở khung hình này",
+    "Không thể hiện rõ độ tuổi khoảng 50, thiếu nếp nhăn hay tóc bạc rõ rệt",
+    "Blouse trắng quá sáng, cháy sáng và thiếu chi tiết như nếp vải, cổ áo, túi áo",
+    "Tư thế đứng cứng, tay thẳng đơ, thiếu tự nhiên",
+    "Cà vạt hoặc khăn họa tiết xanh trông lạ, không rõ ý nghĩa",
+    "Nền tối phẳng, thiếu không khí bí ẩn điện ảnh, ánh sáng đều và phẳng",
+    "Tỷ lệ đầu và thân hơi cứng, khe hở áo ở giữa lộ quần tối nhìn lạ",
+    "áo trắng vẫn sáng mạnh dưới đèn studio"
+   ],
+   "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
+   "tu_kiem_tra": "đã xem preview: dược sĩ nữ ~51, áo blouse trắng (đã giảm cháy sáng), kính to, tóc bob xám."
   },
   {
    "id": "NV028",
    "hang_muc": "Nhân vật 3D",
    "ten": "Điều tra viên Mỹ 1970s–2020s",
    "mo_ta": "Nữ khoảng 40 tuổi, mặc blazer, đeo thẻ ngành; trang phục đổi theo thời kỳ.",
-   "duong_dan": "",
-   "preview": "",
-   "nguon": "",
-   "giay_phep": "",
-   "nguon_goc": "",
-   "tai_su_dung_tu": "",
+   "duong_dan": "cine3d/kinhdi/nv.js#NV028",
+   "preview": "cine3d/kinhdi/previews/NV028.jpg",
+   "nguon": "procedural three.js (kinhdi/lib/human.js, kinhdi/tp.js OUTFIT)",
+   "giay_phep": "MIT (mã của dự án)",
+   "nguon_goc": "Mới",
+   "tai_su_dung_tu": "OUTFIT investigatorF",
    "video_su_dung": [
     "KA12",
     "KA14",
@@ -691,286 +927,386 @@
     "KA25"
    ],
    "dung_chung": true,
-   "trang_thai": "Chưa dựng",
-   "diem_qa": null,
-   "xep_loai": "",
-   "loi_can_sua": [],
-   "bang_chung_qa": "",
-   "tu_kiem_tra": ""
+   "trang_thai": "Đạt QA",
+   "diem_qa": 5.2,
+   "xep_loai": "PASS BASIC",
+   "loi_can_sua": [
+    "Áo có cổ xếp/cravat trắng giống trang phục luật sư hoặc thẩm phán Anh hơn là blazer của điều tra viên Mỹ",
+    "Thẻ ngành quá nhỏ, không rõ, trông như một mảnh trắng nhỏ",
+    "Khuôn mặt thiếu chi tiết và không thể hiện rõ độ tuổi khoảng 40",
+    "Hình khối thô, tư thế đứng cứng như T-pose",
+    "Ánh sáng phẳng, nền tối trống, ít không khí bí ẩn",
+    "Chưa có dấu hiệu rõ về thời kỳ, chỉ có một bộ trang phục",
+    "Hông và chân hơi mảnh, tỷ lệ chưa tự nhiên"
+   ],
+   "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
+   "tu_kiem_tra": "đã xem preview: nữ điều tra viên da nâu ~41, áo vest tối, sơ mi, tóc búi thấp, nét tập trung."
   },
   {
    "id": "NV029",
    "hang_muc": "Nhân vật 3D",
    "ten": "Nhà phát minh Pháp 1890",
    "mo_ta": "Nam khoảng 50 tuổi, râu rậm, mặc áo frock coat, dáng cao.",
-   "duong_dan": "",
-   "preview": "",
-   "nguon": "",
-   "giay_phep": "",
-   "nguon_goc": "",
-   "tai_su_dung_tu": "",
+   "duong_dan": "cine3d/kinhdi/nv.js#NV029",
+   "preview": "cine3d/kinhdi/previews/NV029.jpg",
+   "nguon": "procedural three.js (kinhdi/lib/human.js, kinhdi/tp.js OUTFIT)",
+   "giay_phep": "MIT (mã của dự án)",
+   "nguon_goc": "Mới",
+   "tai_su_dung_tu": "OUTFIT frock",
    "video_su_dung": [
     "KA15"
    ],
    "dung_chung": false,
-   "trang_thai": "Chưa dựng",
-   "diem_qa": null,
-   "xep_loai": "",
-   "loi_can_sua": [],
-   "bang_chung_qa": "",
-   "tu_kiem_tra": ""
+   "trang_thai": "Cần sửa (FAIL)",
+   "diem_qa": 4.5,
+   "xep_loai": "FAIL",
+   "loi_can_sua": [
+    "Đầu bị cắt khỏi khung hình, không thấy rõ mặt và bộ râu rậm theo yêu cầu",
+    "Không xác nhận được độ tuổi khoảng 50 và râu rậm",
+    "Không thấy chi tiết đặc trưng của nhà phát minh như kính, dụng cụ hay đồng hồ",
+    "Dáng cao không rõ vì thân bị cắt, chân và giày cũng gần sát mép khung",
+    "Tay hơi cứng, tư thế đứng thẳng như tượng, vai phồng thô",
+    "Ánh sáng tối và phẳng, ít khối, chất liệu vải thiếu chi tiết",
+    "Nền tối đơn điệu, ít không khí bí ẩn"
+   ],
+   "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
+   "tu_kiem_tra": "đã xem preview: quý ông thế kỷ 19 cao 1,86 m, áo frock coat đen dài gối, cravat, râu rậm, tóc thưa."
   },
   {
    "id": "NV030",
    "hang_muc": "Nhân vật 3D",
    "ten": "Thị dân nam thế kỷ 19",
    "mo_ta": "Nam trưởng thành, đội mũ chóp, mặc áo khoác dài, dùng làm người qua đường hoặc hành khách.",
-   "duong_dan": "",
-   "preview": "",
-   "nguon": "",
-   "giay_phep": "",
-   "nguon_goc": "",
-   "tai_su_dung_tu": "",
+   "duong_dan": "cine3d/kinhdi/nv.js#NV030",
+   "preview": "cine3d/kinhdi/previews/NV030.jpg",
+   "nguon": "procedural three.js (kinhdi/lib/human.js, kinhdi/tp.js OUTFIT)",
+   "giay_phep": "MIT (mã của dự án)",
+   "nguon_goc": "Mới",
+   "tai_su_dung_tu": "TP025",
    "video_su_dung": [
     "KA15",
     "KA24",
     "KA30"
    ],
    "dung_chung": true,
-   "trang_thai": "Chưa dựng",
-   "diem_qa": null,
-   "xep_loai": "",
-   "loi_can_sua": [],
-   "bang_chung_qa": "",
-   "tu_kiem_tra": ""
+   "trang_thai": "Đạt QA",
+   "diem_qa": 5.4,
+   "xep_loai": "PASS BASIC",
+   "loi_can_sua": [
+    "Mũ chóp bị cắt khỏi khung hình ở phía trên, chỉ thấy phần vành/đáy mũ nên khó nhận ra là mũ chóp",
+    "Hình khối thô, mặt gần như không có chi tiết",
+    "Tay và bàn tay quá nhỏ, mảnh, tỷ lệ với thân áo khoác chưa tự nhiên",
+    "Áo khoác như một khối đen phẳng, thiếu nếp vải, cúc và cổ áo",
+    "Tư thế cứng kiểu chữ A, không có sắc thái cử động",
+    "Ánh sáng phẳng, tối, thiếu ánh sáng viền điện ảnh",
+    "Phần chân/giày bị cắt hoặc chìm vào nền tối"
+   ],
+   "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
+   "tu_kiem_tra": "đã xem preview: nam ~34 frock coat đen, mũ chóp cao, tóc mai dài, cravat nâu."
   },
   {
    "id": "NV031",
    "hang_muc": "Nhân vật 3D",
    "ten": "Cảnh sát London 1888",
    "mo_ta": "Nam khoảng 30 tuổi, mặc đồng phục bobby, đội mũ custodian cao.",
-   "duong_dan": "",
-   "preview": "",
-   "nguon": "",
-   "giay_phep": "",
-   "nguon_goc": "",
-   "tai_su_dung_tu": "",
+   "duong_dan": "cine3d/kinhdi/nv.js#NV031",
+   "preview": "cine3d/kinhdi/previews/NV031.jpg",
+   "nguon": "procedural three.js (kinhdi/lib/human.js, kinhdi/tp.js OUTFIT)",
+   "giay_phep": "MIT (mã của dự án)",
+   "nguon_goc": "Mới",
+   "tai_su_dung_tu": "TP026",
    "video_su_dung": [
     "KA17"
    ],
    "dung_chung": false,
-   "trang_thai": "Chưa dựng",
-   "diem_qa": null,
-   "xep_loai": "",
-   "loi_can_sua": [],
-   "bang_chung_qa": "",
-   "tu_kiem_tra": ""
+   "trang_thai": "Cần sửa (FAIL)",
+   "diem_qa": 4.5,
+   "xep_loai": "FAIL",
+   "loi_can_sua": [
+    "Không có mũ custodian cao: đầu trần ở mặt sau, phía trước chỉ có một dải trắng mỏng nên không nhận ra là cảnh sát bobby",
+    "Đồng phục giống bộ jumpsuit/quần bó hiện đại, thiếu áo choàng dài đặc trưng, không đúng thời Victoria",
+    "Cổ áo trắng nhỏ và hàng cúc quá đơn giản, thiếu thắt lưng, còi, số hiệu",
+    "Tóc ở mặt sau là khối phẳng, đầu và mặt thô, nhìn như hình nộm",
+    "Tư thế cứng như chữ T, tay chân thẳng đờ, vai phồng không tự nhiên",
+    "Ánh sáng phẳng và tối, thiếu ánh sáng khối hay không khí sương mù London",
+    "Tông màu xanh đen toàn thân khiến nhân vật chìm vào nền, mất chi tiết"
+   ],
+   "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
+   "tu_kiem_tra": "đã xem preview: cảnh sát London 1888 (bobby), áo cổ đứng xanh đen, khuy kim loại, thắt lưng, mũ custodian, ria mép."
   },
   {
    "id": "NV032",
    "hang_muc": "Nhân vật 3D",
    "ten": "Thị dân nữ thế kỷ 19",
    "mo_ta": "Phụ nữ trẻ, mặc váy dài, đội mũ bonnet, khoác khăn len.",
-   "duong_dan": "",
-   "preview": "",
-   "nguon": "",
-   "giay_phep": "",
-   "nguon_goc": "",
-   "tai_su_dung_tu": "",
+   "duong_dan": "cine3d/kinhdi/nv.js#NV032",
+   "preview": "cine3d/kinhdi/previews/NV032.jpg",
+   "nguon": "procedural three.js (kinhdi/lib/human.js, kinhdi/tp.js OUTFIT)",
+   "giay_phep": "MIT (mã của dự án)",
+   "nguon_goc": "Mới",
+   "tai_su_dung_tu": "TP027",
    "video_su_dung": [
     "KA17",
     "KA24",
     "KA30"
    ],
    "dung_chung": true,
-   "trang_thai": "Chưa dựng",
-   "diem_qa": null,
-   "xep_loai": "",
-   "loi_can_sua": [],
-   "bang_chung_qa": "",
-   "tu_kiem_tra": ""
+   "trang_thai": "Đạt QA",
+   "diem_qa": 5.4,
+   "xep_loai": "PASS BASIC",
+   "loi_can_sua": [
+    "Mũ bonnet nhỏ, mỏng, gần như không nhận ra; từ phía sau chỉ thấy tóc búi, không có bonnet",
+    "Khăn len là khối phẳng màu be, thiếu nếp gấp và chất liệu vải",
+    "Mặt và tay quá đơn giản, đầu nhỏ so với thân, tay cứng như búp bê",
+    "Váy trơn, ít nếp gấp, thiếu chi tiết như tạp dề, ren hay cúc",
+    "Ánh sáng phẳng, thiếu tương phản điện ảnh, nền trống không có không khí bí ẩn",
+    "Tư thế đứng cứng, đối xứng, thiếu tự nhiên",
+    "khăn choàng dạng khối"
+   ],
+   "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
+   "tu_kiem_tra": "đã xem preview: phụ nữ trẻ thế kỷ 19, váy dài tím mận có độn sau (bustle), khăn choàng, mũ bonnet (đã sửa mũ che nửa mặt), tóc búi."
   },
   {
    "id": "NV033",
    "hang_muc": "Nhân vật 3D",
    "ten": "Cư dân thị trấn Mỹ 1880s–1910s",
    "mo_ta": "Nam và nữ trung niên mặc đồ lao động, dùng làm người dân thị trấn.",
-   "duong_dan": "",
-   "preview": "",
-   "nguon": "",
-   "giay_phep": "",
-   "nguon_goc": "",
-   "tai_su_dung_tu": "",
+   "duong_dan": "cine3d/kinhdi/nv.js#NV033",
+   "preview": "cine3d/kinhdi/previews/NV033.jpg",
+   "nguon": "procedural three.js (kinhdi/lib/human.js, kinhdi/tp.js OUTFIT)",
+   "giay_phep": "MIT (mã của dự án)",
+   "nguon_goc": "Mới",
+   "tai_su_dung_tu": "OUTFIT townM/townF",
    "video_su_dung": [
     "KA16",
     "KA24",
     "KA29"
    ],
    "dung_chung": true,
-   "trang_thai": "Chưa dựng",
-   "diem_qa": null,
-   "xep_loai": "",
-   "loi_can_sua": [],
-   "bang_chung_qa": "",
-   "tu_kiem_tra": ""
+   "trang_thai": "Đạt QA",
+   "diem_qa": 5.8,
+   "xep_loai": "PASS BASIC",
+   "loi_can_sua": [
+    "Hình khối thô, mặt gần như không có chi tiết, tay chân cứng đơ kiểu T-pose",
+    "Ánh sáng phẳng, thiếu ánh sáng điện ảnh và không khí bí ẩn",
+    "Nữ có phần thân trên phồng bất thường, vai và ngực thiếu tự nhiên",
+    "Vòng sáng ở eo nữ trông như vật thể nổi, kiểu xuyên mesh",
+    "Nền xanh đen trống, ít chiều sâu; chất liệu vải thiếu độ chân thực",
+    "Nam trông trẻ hơn trung niên, phần tay áo trắng mịn và thiếu chi tiết"
+   ],
+   "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
+   "tu_kiem_tra": "đã xem preview: cặp vợ chồng thị trấn thế kỷ 19: nam gi-lê, quần ống túm, râu rậm; nữ áo kẻ caro, tạp dề, váy dài."
   },
   {
    "id": "NV034",
    "hang_muc": "Nhân vật 3D",
    "ten": "Điều tra viên Mỹ thập niên 1940",
    "mo_ta": "Nam khoảng 40 tuổi, mặc vest, đội mũ fedora, cầm sổ tay, mặt nghiêm.",
-   "duong_dan": "",
-   "preview": "",
-   "nguon": "",
-   "giay_phep": "",
-   "nguon_goc": "",
-   "tai_su_dung_tu": "",
+   "duong_dan": "cine3d/kinhdi/nv.js#NV034",
+   "preview": "cine3d/kinhdi/previews/NV034.jpg",
+   "nguon": "procedural three.js (kinhdi/lib/human.js, kinhdi/tp.js OUTFIT)",
+   "giay_phep": "MIT (mã của dự án)",
+   "nguon_goc": "Mới",
+   "tai_su_dung_tu": "TP008",
    "video_su_dung": [
     "KA19",
     "KA26",
     "KA27"
    ],
    "dung_chung": true,
-   "trang_thai": "Chưa dựng",
-   "diem_qa": null,
-   "xep_loai": "",
-   "loi_can_sua": [],
-   "bang_chung_qa": "",
-   "tu_kiem_tra": ""
+   "trang_thai": "Đạt QA",
+   "diem_qa": 5.4,
+   "xep_loai": "PASS BASIC",
+   "loi_can_sua": [
+    "Mũ trông phẳng, giống mũ cảnh sát/mũ lưỡi trai hơn là fedora với vành và nếp lõm đặc trưng",
+    "Hình khối rất thô, low-poly, mặt gần như không có biểu cảm nên khó thấy vẻ nghiêm nghị",
+    "Ánh sáng phẳng, thiếu đổ bóng và tương phản điện ảnh, không khí bí ẩn yếu",
+    "Vai và tay áo phồng, tỷ lệ cứng; cổ áo và cà vạt đơn giản, chất liệu vải không thuyết phục",
+    "Sổ tay nhỏ, cầm kém tự nhiên, tư thế đứng cứng",
+    "Chân và giày thiếu chi tiết, nền trống"
+   ],
+   "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
+   "tu_kiem_tra": "đã xem preview: thám tử ~41, áo măng tô be hai hàng khuy, cà vạt, mũ, tay trái nâng sổ ghi chép."
   },
   {
    "id": "NV035",
    "hang_muc": "Nhân vật 3D",
    "ten": "Thiếu niên cắm trại Phần Lan 1960",
    "mo_ta": "Thiếu niên nam và nữ khoảng 15–18 tuổi, mặc áo len, dáng tự nhiên.",
-   "duong_dan": "",
-   "preview": "",
-   "nguon": "",
-   "giay_phep": "",
-   "nguon_goc": "",
-   "tai_su_dung_tu": "",
+   "duong_dan": "cine3d/kinhdi/nv.js#NV035",
+   "preview": "cine3d/kinhdi/previews/NV035.jpg",
+   "nguon": "procedural three.js (kinhdi/lib/human.js, kinhdi/tp.js OUTFIT)",
+   "giay_phep": "MIT (mã của dự án)",
+   "nguon_goc": "Mới",
+   "tai_su_dung_tu": "TP028 + TP028f",
    "video_su_dung": [
     "KA20"
    ],
    "dung_chung": false,
-   "trang_thai": "Chưa dựng",
-   "diem_qa": null,
-   "xep_loai": "",
-   "loi_can_sua": [],
-   "bang_chung_qa": "",
-   "tu_kiem_tra": ""
+   "trang_thai": "Đạt QA",
+   "diem_qa": 5.6,
+   "xep_loai": "PASS BASIC",
+   "loi_can_sua": [
+    "Hình khối rất thô, kiểu búp bê low-poly, mặt gần như không có chi tiết",
+    "Áo len của nam là một khối phẳng xanh xám, thiếu kết cấu len và nếp vải; tay áo cứng, có vết cắt/xuyên mesh ở gấu áo",
+    "Tư thế cứng như T-pose thu nhỏ, hai tay thẳng đơ, thiếu dáng tự nhiên",
+    "Tuổi trông không rõ là 15–18, nhân vật nữ có phần thân dưới giống áo bó sát (bodysuit) nên trông lạ",
+    "Ánh sáng phẳng, nền tối trống, thiếu không khí bí ẩn/điện ảnh và thiếu bối cảnh cắm trại",
+    "Chân/ủng dài ống cứng, tỷ lệ chân hơi dài và không tự nhiên"
+   ],
+   "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
+   "tu_kiem_tra": "đã xem preview: cặp thiếu niên Phần Lan 1960 đi cắm trại: nam áo gió xanh nhạt, nữ áo len hoa văn Bắc Âu, mũ len đỏ, tóc tết vàng."
   },
   {
    "id": "NV036",
    "hang_muc": "Nhân vật 3D",
    "ten": "Cảnh sát Phần Lan 1960",
    "mo_ta": "Nam trung niên, mặc đồng phục tối màu, đội mũ kepi.",
-   "duong_dan": "",
-   "preview": "",
-   "nguon": "",
-   "giay_phep": "",
-   "nguon_goc": "",
-   "tai_su_dung_tu": "",
+   "duong_dan": "cine3d/kinhdi/nv.js#NV036",
+   "preview": "cine3d/kinhdi/previews/NV036.jpg",
+   "nguon": "procedural three.js (kinhdi/lib/human.js, kinhdi/tp.js OUTFIT)",
+   "giay_phep": "MIT (mã của dự án)",
+   "nguon_goc": "Mới",
+   "tai_su_dung_tu": "OUTFIT fin60police",
    "video_su_dung": [
     "KA20"
    ],
    "dung_chung": false,
-   "trang_thai": "Chưa dựng",
-   "diem_qa": null,
-   "xep_loai": "",
-   "loi_can_sua": [],
-   "bang_chung_qa": "",
-   "tu_kiem_tra": ""
+   "trang_thai": "Cần sửa (FAIL)",
+   "diem_qa": 4.5,
+   "xep_loai": "FAIL",
+   "loi_can_sua": [
+    "Không thấy mũ kepi rõ ràng, đầu chỉ có dải trắng/đen nhỏ nên không đúng mô tả",
+    "Trông giống mục sư hoặc luật sư (cổ áo trắng dạng băng) hơn là cảnh sát",
+    "Thiếu huy hiệu, cầu vai, thắt lưng và các chi tiết đồng phục cảnh sát đặc trưng",
+    "Cơ thể cứng, tư thế T-pose, tay dài và mảnh, khớp nối thô",
+    "Chất liệu phẳng, tối và thiếu chi tiết, nhân vật hòa vào nền",
+    "Khuôn mặt trống, không có chi tiết, không thể hiện được nam trung niên",
+    "Ánh sáng phẳng, thiếu điểm nhấn điện ảnh",
+    "đồng phục tối, chi tiết ít nổi"
+   ],
+   "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
+   "tu_kiem_tra": "đã xem preview: cảnh sát Phần Lan 1960, đồng phục tối cổ sơ mi, cà vạt, mũ kepi; đứng nghiêm."
   },
   {
    "id": "NV037",
    "hang_muc": "Nhân vật 3D",
    "ten": "Người đàn ông lớn tuổi Sligo 2009",
    "mo_ta": "Nam khoảng 60 tuổi, chỉ thấy bóng lưng, đội mũ lưỡi trai, xách túi nilon.",
-   "duong_dan": "",
-   "preview": "",
-   "nguon": "",
-   "giay_phep": "",
-   "nguon_goc": "",
-   "tai_su_dung_tu": "",
+   "duong_dan": "cine3d/kinhdi/nv.js#NV037",
+   "preview": "cine3d/kinhdi/previews/NV037.jpg",
+   "nguon": "procedural three.js (kinhdi/lib/human.js, kinhdi/tp.js OUTFIT)",
+   "giay_phep": "MIT (mã của dự án)",
+   "nguon_goc": "Mới",
+   "tai_su_dung_tu": "TP029",
    "video_su_dung": [
     "KA21"
    ],
    "dung_chung": false,
-   "trang_thai": "Chưa dựng",
-   "diem_qa": null,
-   "xep_loai": "",
-   "loi_can_sua": [],
-   "bang_chung_qa": "",
-   "tu_kiem_tra": ""
+   "trang_thai": "Đạt QA",
+   "diem_qa": 5.2,
+   "xep_loai": "PASS BASIC",
+   "loi_can_sua": [
+    "Không có mũ lưỡi trai: đầu chỉ thấy tóc xám/mũ đen nhỏ, không rõ vành mũ",
+    "Túi nilon trông như quả trứng/bình trắng cứng, không có độ nhăn hay trong suốt của túi nilon",
+    "Tỷ lệ cơ thể cứng, chân dưới mờ tối, áo khoác thiếu chi tiết",
+    "Ánh sáng quá tối, nhân vật hòa vào nền, thiếu rim light",
+    "Bố cục: khung bên phải là góc nghiêng, không hoàn toàn là bóng lưng",
+    "Chân bị cắt khung ở dưới, bàn chân khó thấy"
+   ],
+   "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
+   "tu_kiem_tra": "đã xem preview: đàn ông lớn tuổi ~61 nhìn từ sau, áo khoác tối, mũ lưỡi trai, xách túi nilon; tóc bạc dưới mũ."
   },
   {
    "id": "NV038",
    "hang_muc": "Nhân vật 3D",
    "ten": "Gia đình Mỹ chuyển nhà",
    "mo_ta": "Cha mẹ và hai con dạng bóng mờ, không lộ mặt; trang phục đổi theo năm 1975 hoặc 2014.",
-   "duong_dan": "",
-   "preview": "",
-   "nguon": "",
-   "giay_phep": "",
-   "nguon_goc": "",
-   "tai_su_dung_tu": "",
+   "duong_dan": "cine3d/kinhdi/nv.js#NV038",
+   "preview": "cine3d/kinhdi/previews/NV038.jpg",
+   "nguon": "procedural three.js (kinhdi/lib/human.js, kinhdi/tp.js OUTFIT)",
+   "giay_phep": "MIT (mã của dự án)",
+   "nguon_goc": "Mới",
+   "tai_su_dung_tu": "OUTFIT fam75m/f/boy/girl",
    "video_su_dung": [
     "KA22",
     "KA23"
    ],
    "dung_chung": true,
-   "trang_thai": "Chưa dựng",
-   "diem_qa": null,
-   "xep_loai": "",
-   "loi_can_sua": [],
-   "bang_chung_qa": "",
-   "tu_kiem_tra": ""
+   "trang_thai": "Đạt QA",
+   "diem_qa": 5.8,
+   "xep_loai": "PASS BASIC",
+   "loi_can_sua": [
+    "Hình ảnh quá tối, độ tương phản thấp nên khó thấy chi tiết trang phục",
+    "Chi tiết trang phục theo năm 1975 hoặc 2014 chưa rõ, thiếu dấu hiệu đặc trưng của thời kỳ",
+    "Hình khối thô, tay chân cứng và dáng đứng đơn điệu",
+    "Thiếu đạo cụ chuyển nhà như hộp hay vali nên ý nghĩa chuyển nhà chưa rõ",
+    "Hai nửa khung stereo gần giống nhau, ít khác biệt thể hiện chuyển động"
+   ],
+   "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
+   "tu_kiem_tra": "đã xem preview: gia đình 4 người dạng bóng đen (silhouette) trong sương — bố, mẹ, 2 con; minh họa trung tính không lộ danh tính."
   },
   {
    "id": "NV039",
    "hang_muc": "Nhân vật 3D",
    "ten": "Nhà khoa học phả hệ ADN 2022",
    "mo_ta": "Nữ khoảng 35 tuổi, mặc áo lab, đeo găng tay xanh, tóc buộc.",
-   "duong_dan": "",
-   "preview": "",
-   "nguon": "",
-   "giay_phep": "",
-   "nguon_goc": "",
-   "tai_su_dung_tu": "",
+   "duong_dan": "cine3d/kinhdi/nv.js#NV039",
+   "preview": "cine3d/kinhdi/previews/NV039.jpg",
+   "nguon": "procedural three.js (kinhdi/lib/human.js, kinhdi/tp.js OUTFIT)",
+   "giay_phep": "MIT (mã của dự án)",
+   "nguon_goc": "Mới",
+   "tai_su_dung_tu": "OUTFIT lab",
    "video_su_dung": [
     "KA02",
     "KA25"
    ],
    "dung_chung": true,
-   "trang_thai": "Chưa dựng",
-   "diem_qa": null,
-   "xep_loai": "",
-   "loi_can_sua": [],
-   "bang_chung_qa": "",
-   "tu_kiem_tra": ""
+   "trang_thai": "Đạt QA",
+   "diem_qa": 5.8,
+   "xep_loai": "PASS BASIC",
+   "loi_can_sua": [
+    "Găng tay xanh nhỏ, khó thấy, chỉ lộ ở bàn tay",
+    "Khuôn mặt thô, mắt phát sáng/lạ, thiếu chi tiết",
+    "Áo lab có xẻ giữa và đường cắt lạ, giống áo khoác dài hơn là áo lab; cổ nơ không hợp",
+    "Chân và giày tối, chìm vào nền, mất chi tiết",
+    "Tóc buộc chỉ rõ ở góc sau, mặt trước khó nhận ra",
+    "Tay áo có chi tiết phồng lạ, tư thế cứng như tượng",
+    "Ánh sáng viền trắng làm cháy áo, mất nếp vải",
+    "áo trắng sáng mạnh"
+   ],
+   "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
+   "tu_kiem_tra": "đã xem preview: nhà khoa học nữ ~35, áo blouse phòng lab, găng xanh, kính, thẻ tên."
   },
   {
    "id": "NV040",
    "hang_muc": "Nhân vật 3D",
    "ten": "Cảnh sát Ý 1970s–80s",
    "mo_ta": "Nam khoảng 40 tuổi, mặc đồng phục carabinieri đen có sọc đỏ.",
-   "duong_dan": "",
-   "preview": "",
-   "nguon": "",
-   "giay_phep": "",
-   "nguon_goc": "",
-   "tai_su_dung_tu": "",
+   "duong_dan": "cine3d/kinhdi/nv.js#NV040",
+   "preview": "cine3d/kinhdi/previews/NV040.jpg",
+   "nguon": "procedural three.js (kinhdi/lib/human.js, kinhdi/tp.js OUTFIT)",
+   "giay_phep": "MIT (mã của dự án)",
+   "nguon_goc": "Mới",
+   "tai_su_dung_tu": "TP030",
    "video_su_dung": [
     "KA28"
    ],
    "dung_chung": false,
-   "trang_thai": "Chưa dựng",
-   "diem_qa": null,
-   "xep_loai": "",
-   "loi_can_sua": [],
-   "bang_chung_qa": "",
-   "tu_kiem_tra": ""
+   "trang_thai": "Đạt QA",
+   "diem_qa": 5.6,
+   "xep_loai": "PASS BASIC",
+   "loi_can_sua": [
+    "Hình khối người còn thô, đầu nhỏ và khuôn mặt thiếu chi tiết, không thể hiện rõ tuổi khoảng 40",
+    "Mũ kepi nhỏ và bị cắt ở mép khung hình phía trên",
+    "Dây đeo chéo trắng và cà vạt/nơ trắng phẳng, thiếu chất liệu vải",
+    "Sọc đỏ ở quần mảnh, khó thấy ở phía trước",
+    "Tư thế đứng cứng như T-pose, tay thẳng đơ",
+    "Ánh sáng phẳng, nền tối đơn điệu, thiếu không khí điện ảnh bí ẩn",
+    "Thiếu phụ kiện đặc trưng như đai, bao súng, huy hiệu ngọn lửa"
+   ],
+   "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
+   "tu_kiem_tra": "đã xem preview: cảnh sát Ý 1970s–80s, đồng phục đen, dải chéo trắng, thắt lưng trắng, sọc đỏ ống quần (đã sửa sọc lơ lửng), mũ kepi viền đỏ."
   },
   {
    "id": "BC001",
@@ -2211,165 +2547,171 @@
    "hang_muc": "Trang phục",
    "ten": "Áo trượt tuyết Liên Xô 1959",
    "mo_ta": "Áo khoác vải bạt có mũ trùm, quần len, găng len.",
-   "duong_dan": "",
-   "preview": "",
-   "nguon": "",
-   "giay_phep": "",
-   "nguon_goc": "",
+   "duong_dan": "cine3d/kinhdi/tp.js#TP001",
+   "preview": "cine3d/kinhdi/previews/TP001.jpg",
+   "nguon": "procedural three.js (kinhdi/lib/human.js)",
+   "giay_phep": "MIT (mã của dự án)",
+   "nguon_goc": "Mới",
    "tai_su_dung_tu": "",
    "video_su_dung": [
     "KA01"
    ],
    "dung_chung": false,
-   "trang_thai": "Chưa dựng",
+   "trang_thai": "Đã dựng, chờ QA",
    "diem_qa": null,
    "xep_loai": "",
-   "loi_can_sua": [],
+   "loi_can_sua": [
+    "vạt áo ngắn hơi phồng ở hông"
+   ],
    "bang_chung_qa": "",
-   "tu_kiem_tra": ""
+   "tu_kiem_tra": "đã xem preview: áo khoác vải bạt ô liu có mũ trùm sau gáy, túi, thắt lưng, quần len xám, găng len; mặc trên ma-nơ-canh nam, nhìn rõ trước/sau."
   },
   {
    "id": "TP002",
    "hang_muc": "Trang phục",
    "ten": "Đồ len mỏng đi tất",
    "mo_ta": "Áo len mỏng, quần nỉ và tất len, không đi giày.",
-   "duong_dan": "",
-   "preview": "",
-   "nguon": "",
-   "giay_phep": "",
-   "nguon_goc": "",
+   "duong_dan": "cine3d/kinhdi/tp.js#TP002",
+   "preview": "cine3d/kinhdi/previews/TP002.jpg",
+   "nguon": "procedural three.js (kinhdi/lib/human.js)",
+   "giay_phep": "MIT (mã của dự án)",
+   "nguon_goc": "Mới",
    "tai_su_dung_tu": "",
    "video_su_dung": [
     "KA01"
    ],
    "dung_chung": false,
-   "trang_thai": "Chưa dựng",
+   "trang_thai": "Đã dựng, chờ QA",
    "diem_qa": null,
    "xep_loai": "",
    "loi_can_sua": [],
    "bang_chung_qa": "",
-   "tu_kiem_tra": ""
+   "tu_kiem_tra": "đã xem preview: áo len mỏng xám dệt kim, quần len, đi tất len (không giày) đúng mô tả; 2 góc rõ."
   },
   {
    "id": "TP003",
    "hang_muc": "Trang phục",
    "ten": "Suit Úc 1948 không nhãn",
    "mo_ta": "Bộ suit len xám nâu, áo len đan, cà vạt đỏ, toàn bộ nhãn đã bị cắt.",
-   "duong_dan": "",
-   "preview": "",
-   "nguon": "",
-   "giay_phep": "",
-   "nguon_goc": "",
+   "duong_dan": "cine3d/kinhdi/tp.js#TP003",
+   "preview": "cine3d/kinhdi/previews/TP003.jpg",
+   "nguon": "procedural three.js (kinhdi/lib/human.js)",
+   "giay_phep": "MIT (mã của dự án)",
+   "nguon_goc": "Mới",
    "tai_su_dung_tu": "",
    "video_su_dung": [
     "KA02"
    ],
    "dung_chung": false,
-   "trang_thai": "Chưa dựng",
+   "trang_thai": "Đã dựng, chờ QA",
    "diem_qa": null,
    "xep_loai": "",
    "loi_can_sua": [],
    "bang_chung_qa": "",
-   "tu_kiem_tra": ""
+   "tu_kiem_tra": "đã xem preview: bộ suit vải tweed nâu nhạt 1948 hai khuy, sơ mi trắng, cà vạt đỏ, quần cùng màu, giày da; không nhãn mác."
   },
   {
    "id": "TP004",
    "hang_muc": "Trang phục",
    "ten": "Quân phục cảnh sát Úc 1940s",
    "mo_ta": "Áo khoác xanh đậm có khuy đồng và mũ có vành.",
-   "duong_dan": "",
-   "preview": "",
-   "nguon": "",
-   "giay_phep": "",
-   "nguon_goc": "",
+   "duong_dan": "cine3d/kinhdi/tp.js#TP004",
+   "preview": "cine3d/kinhdi/previews/TP004.jpg",
+   "nguon": "procedural three.js (kinhdi/lib/human.js)",
+   "giay_phep": "MIT (mã của dự án)",
+   "nguon_goc": "Mới",
    "tai_su_dung_tu": "",
    "video_su_dung": [
     "KA02"
    ],
    "dung_chung": false,
-   "trang_thai": "Chưa dựng",
+   "trang_thai": "Đã dựng, chờ QA",
    "diem_qa": null,
    "xep_loai": "",
-   "loi_can_sua": [],
+   "loi_can_sua": [
+    "thân áo hơi khối"
+   ],
    "bang_chung_qa": "",
-   "tu_kiem_tra": ""
+   "tu_kiem_tra": "đã xem preview: quân phục cảnh sát xanh đậm cổ đứng, 5 khuy đồng, túi ngực, thắt lưng, mũ kepi có huy hiệu."
   },
   {
    "id": "TP005",
    "hang_muc": "Trang phục",
    "ten": "Áo khoác nữ châu Âu 1970",
    "mo_ta": "Áo dạ dáng chữ A, khăn trùm đầu, đi kèm tóc giả màu sẫm.",
-   "duong_dan": "",
-   "preview": "",
-   "nguon": "",
-   "giay_phep": "",
-   "nguon_goc": "",
+   "duong_dan": "cine3d/kinhdi/tp.js#TP005",
+   "preview": "cine3d/kinhdi/previews/TP005.jpg",
+   "nguon": "procedural three.js (kinhdi/lib/human.js)",
+   "giay_phep": "MIT (mã của dự án)",
+   "nguon_goc": "Mới",
    "tai_su_dung_tu": "",
    "video_su_dung": [
     "KA03"
    ],
    "dung_chung": false,
-   "trang_thai": "Chưa dựng",
+   "trang_thai": "Đã dựng, chờ QA",
    "diem_qa": null,
    "xep_loai": "",
    "loi_can_sua": [],
    "bang_chung_qa": "",
-   "tu_kiem_tra": ""
+   "tu_kiem_tra": "đã xem preview: áo khoác nữ dài gối màu nâu bò, ve áo, 4 khuy, khăn trùm đầu, bốt; ma-nơ-canh nữ."
   },
   {
    "id": "TP006",
    "hang_muc": "Trang phục",
    "ten": "Đồ nông dân Bavaria 1920s",
    "mo_ta": "Áo vải thô, gilet len, quần dạ, ủng da và mũ nỉ.",
-   "duong_dan": "",
-   "preview": "",
-   "nguon": "",
-   "giay_phep": "",
-   "nguon_goc": "",
+   "duong_dan": "cine3d/kinhdi/tp.js#TP006",
+   "preview": "cine3d/kinhdi/previews/TP006.jpg",
+   "nguon": "procedural three.js (kinhdi/lib/human.js)",
+   "giay_phep": "MIT (mã của dự án)",
+   "nguon_goc": "Mới",
    "tai_su_dung_tu": "",
    "video_su_dung": [
     "KA04"
    ],
    "dung_chung": false,
-   "trang_thai": "Chưa dựng",
+   "trang_thai": "Đã dựng, chờ QA",
    "diem_qa": null,
    "xep_loai": "",
    "loi_can_sua": [],
    "bang_chung_qa": "",
-   "tu_kiem_tra": ""
+   "tu_kiem_tra": "đã xem preview: đồ nông dân Bavaria: gi-lê nâu 5 khuy, sơ mi sáng, quần nâu, ủng, mũ phớt nỉ."
   },
   {
    "id": "TP007",
    "hang_muc": "Trang phục",
    "ten": "Váy hầu gái Đức 1920s",
    "mo_ta": "Váy len dài màu tối, tạp dề trắng và khăn choàng.",
-   "duong_dan": "",
-   "preview": "",
-   "nguon": "",
-   "giay_phep": "",
-   "nguon_goc": "",
+   "duong_dan": "cine3d/kinhdi/tp.js#TP007",
+   "preview": "cine3d/kinhdi/previews/TP007.jpg",
+   "nguon": "procedural three.js (kinhdi/lib/human.js)",
+   "giay_phep": "MIT (mã của dự án)",
+   "nguon_goc": "Mới",
    "tai_su_dung_tu": "",
    "video_su_dung": [
     "KA04"
    ],
    "dung_chung": false,
-   "trang_thai": "Chưa dựng",
+   "trang_thai": "Đã dựng, chờ QA",
    "diem_qa": null,
    "xep_loai": "",
-   "loi_can_sua": [],
+   "loi_can_sua": [
+    "khăn choàng vai dạng khối"
+   ],
    "bang_chung_qa": "",
-   "tu_kiem_tra": ""
+   "tu_kiem_tra": "đã xem preview: váy hầu gái đen dài, tạp dề trắng có yếm ôm theo váy, khăn choàng vai."
   },
   {
    "id": "TP008",
    "hang_muc": "Trang phục",
    "ten": "Vest & fedora Mỹ 1940s",
    "mo_ta": "Vest hai hàng khuy màu xám, mũ fedora nỉ, áo trench.",
-   "duong_dan": "",
-   "preview": "",
-   "nguon": "",
-   "giay_phep": "",
-   "nguon_goc": "",
+   "duong_dan": "cine3d/kinhdi/tp.js#TP008",
+   "preview": "cine3d/kinhdi/previews/TP008.jpg",
+   "nguon": "procedural three.js (kinhdi/lib/human.js)",
+   "giay_phep": "MIT (mã của dự án)",
+   "nguon_goc": "Mới",
    "tai_su_dung_tu": "",
    "video_su_dung": [
     "KA19",
@@ -2377,23 +2719,25 @@
     "KA27"
    ],
    "dung_chung": true,
-   "trang_thai": "Chưa dựng",
+   "trang_thai": "Đã dựng, chờ QA",
    "diem_qa": null,
    "xep_loai": "",
-   "loi_can_sua": [],
+   "loi_can_sua": [
+    "vạt măng tô hơi loe"
+   ],
    "bang_chung_qa": "",
-   "tu_kiem_tra": ""
+   "tu_kiem_tra": "đã xem preview: áo măng tô be hai hàng khuy dài gối, sơ mi, cà vạt, mũ fedora, quần xám."
   },
   {
    "id": "TP009",
    "hang_muc": "Trang phục",
    "ten": "Đồ thám tử Mỹ 1960s–70s",
    "mo_ta": "Áo khoác vải tweed, sơ mi cổ nhọn, cà vạt mảnh.",
-   "duong_dan": "",
-   "preview": "",
-   "nguon": "",
-   "giay_phep": "",
-   "nguon_goc": "",
+   "duong_dan": "cine3d/kinhdi/tp.js#TP009",
+   "preview": "cine3d/kinhdi/previews/TP009.jpg",
+   "nguon": "procedural three.js (kinhdi/lib/human.js)",
+   "giay_phep": "MIT (mã của dự án)",
+   "nguon_goc": "Mới",
    "tai_su_dung_tu": "",
    "video_su_dung": [
     "KA05",
@@ -2403,356 +2747,366 @@
     "KA25"
    ],
    "dung_chung": true,
-   "trang_thai": "Chưa dựng",
+   "trang_thai": "Đã dựng, chờ QA",
    "diem_qa": null,
    "xep_loai": "",
    "loi_can_sua": [],
    "bang_chung_qa": "",
-   "tu_kiem_tra": ""
+   "tu_kiem_tra": "đã xem preview: áo khoác tweed nâu có túi, sơ mi + cà vạt, quần tối; vải hoa văn tweed rõ."
   },
   {
    "id": "TP010",
    "hang_muc": "Trang phục",
    "ten": "Đồ nhạc công jazz 1919",
    "mo_ta": "Gilet sọc, nơ đen, mũ boater rơm, quần dây đeo.",
-   "duong_dan": "",
-   "preview": "",
-   "nguon": "",
-   "giay_phep": "",
-   "nguon_goc": "",
+   "duong_dan": "cine3d/kinhdi/tp.js#TP010",
+   "preview": "cine3d/kinhdi/previews/TP010.jpg",
+   "nguon": "procedural three.js (kinhdi/lib/human.js)",
+   "giay_phep": "MIT (mã của dự án)",
+   "nguon_goc": "Mới",
    "tai_su_dung_tu": "",
    "video_su_dung": [
     "KA06"
    ],
    "dung_chung": false,
-   "trang_thai": "Chưa dựng",
+   "trang_thai": "Đã dựng, chờ QA",
    "diem_qa": null,
    "xep_loai": "",
    "loi_can_sua": [],
    "bang_chung_qa": "",
-   "tu_kiem_tra": ""
+   "tu_kiem_tra": "đã xem preview: gi-lê kẻ sọc nâu-đỏ, sơ mi trắng, quần đen, mũ boater rơm — trang phục nhạc công jazz."
   },
   {
    "id": "TP011",
    "hang_muc": "Trang phục",
    "ten": "Váy phụ nữ Mỹ 1910s",
    "mo_ta": "Váy dài cổ cao, áo blouse ren và tạp dề vải.",
-   "duong_dan": "",
-   "preview": "",
-   "nguon": "",
-   "giay_phep": "",
-   "nguon_goc": "",
+   "duong_dan": "cine3d/kinhdi/tp.js#TP011",
+   "preview": "cine3d/kinhdi/previews/TP011.jpg",
+   "nguon": "procedural three.js (kinhdi/lib/human.js)",
+   "giay_phep": "MIT (mã của dự án)",
+   "nguon_goc": "Mới",
    "tai_su_dung_tu": "",
    "video_su_dung": [
     "KA06",
     "KA16"
    ],
    "dung_chung": true,
-   "trang_thai": "Chưa dựng",
+   "trang_thai": "Đã dựng, chờ QA",
    "diem_qa": null,
    "xep_loai": "",
-   "loi_can_sua": [],
+   "loi_can_sua": [
+    "blouse trắng sáng mạnh"
+   ],
    "bang_chung_qa": "",
-   "tu_kiem_tra": ""
+   "tu_kiem_tra": "đã xem preview: blouse trắng cổ đứng, váy dài nâu, tạp dề trắng (đã sửa xuyên mesh), tóc búi ma-nơ-canh nữ."
   },
   {
    "id": "TP012",
    "hang_muc": "Trang phục",
    "ten": "Suit & áo mưa Brazil 1966",
    "mo_ta": "Suit mỏng màu xám và áo mưa nhựa trong mờ.",
-   "duong_dan": "",
-   "preview": "",
-   "nguon": "",
-   "giay_phep": "",
-   "nguon_goc": "",
+   "duong_dan": "cine3d/kinhdi/tp.js#TP012",
+   "preview": "cine3d/kinhdi/previews/TP012.jpg",
+   "nguon": "procedural three.js (kinhdi/lib/human.js)",
+   "giay_phep": "MIT (mã của dự án)",
+   "nguon_goc": "Mới",
    "tai_su_dung_tu": "",
    "video_su_dung": [
     "KA07"
    ],
    "dung_chung": false,
-   "trang_thai": "Chưa dựng",
+   "trang_thai": "Đã dựng, chờ QA",
    "diem_qa": null,
    "xep_loai": "",
-   "loi_can_sua": [],
+   "loi_can_sua": [
+    "áo mưa nhựa sáng, phẳng"
+   ],
    "bang_chung_qa": "",
-   "tu_kiem_tra": ""
+   "tu_kiem_tra": "đã xem preview: suit xám, sơ mi, cà vạt mảnh, áo mưa nhựa mờ dài gối mở vạt (bán trong suốt 0,72)."
   },
   {
    "id": "TP013",
    "hang_muc": "Trang phục",
    "ten": "Đồng phục cảnh sát Brazil 1960s",
    "mo_ta": "Áo kaki ngắn tay, mũ kepi, thắt lưng da.",
-   "duong_dan": "",
-   "preview": "",
-   "nguon": "",
-   "giay_phep": "",
-   "nguon_goc": "",
+   "duong_dan": "cine3d/kinhdi/tp.js#TP013",
+   "preview": "cine3d/kinhdi/previews/TP013.jpg",
+   "nguon": "procedural three.js (kinhdi/lib/human.js)",
+   "giay_phep": "MIT (mã của dự án)",
+   "nguon_goc": "Mới",
    "tai_su_dung_tu": "",
    "video_su_dung": [
     "KA07"
    ],
    "dung_chung": false,
-   "trang_thai": "Chưa dựng",
+   "trang_thai": "Đã dựng, chờ QA",
    "diem_qa": null,
    "xep_loai": "",
    "loi_can_sua": [],
    "bang_chung_qa": "",
-   "tu_kiem_tra": ""
+   "tu_kiem_tra": "đã xem preview: đồng phục kaki ngắn tay túi ngực, thắt lưng nâu, quần kaki, mũ kepi, bốt."
   },
   {
    "id": "TP014",
    "hang_muc": "Trang phục",
    "ten": "Đồ thủy thủ thế kỷ 19",
    "mo_ta": "Áo len dày, quần vải bạt, mũ len và ủng.",
-   "duong_dan": "",
-   "preview": "",
-   "nguon": "",
-   "giay_phep": "",
-   "nguon_goc": "",
+   "duong_dan": "cine3d/kinhdi/tp.js#TP014",
+   "preview": "cine3d/kinhdi/previews/TP014.jpg",
+   "nguon": "procedural three.js (kinhdi/lib/human.js)",
+   "giay_phep": "MIT (mã của dự án)",
+   "nguon_goc": "Mới",
    "tai_su_dung_tu": "",
    "video_su_dung": [
     "KA08",
     "KA09"
    ],
    "dung_chung": true,
-   "trang_thai": "Chưa dựng",
+   "trang_thai": "Đã dựng, chờ QA",
    "diem_qa": null,
    "xep_loai": "",
-   "loi_can_sua": [],
+   "loi_can_sua": [
+    "gấu áo sau răng cưa nhẹ"
+   ],
    "bang_chung_qa": "",
-   "tu_kiem_tra": ""
+   "tu_kiem_tra": "đã xem preview: áo len thủy thủ xanh đen dệt kim cổ lọ, quần vải sáng, mũ len, bốt."
   },
   {
    "id": "TP015",
    "hang_muc": "Trang phục",
    "ten": "Áo thuyền trưởng 1870s",
    "mo_ta": "Áo khoác dạ xanh đậm hai hàng khuy đồng, mũ lưỡi trai thủy thủ.",
-   "duong_dan": "",
-   "preview": "",
-   "nguon": "",
-   "giay_phep": "",
-   "nguon_goc": "",
+   "duong_dan": "cine3d/kinhdi/tp.js#TP015",
+   "preview": "cine3d/kinhdi/previews/TP015.jpg",
+   "nguon": "procedural three.js (kinhdi/lib/human.js)",
+   "giay_phep": "MIT (mã của dự án)",
+   "nguon_goc": "Mới",
    "tai_su_dung_tu": "",
    "video_su_dung": [
     "KA08"
    ],
    "dung_chung": false,
-   "trang_thai": "Chưa dựng",
+   "trang_thai": "Đã dựng, chờ QA",
    "diem_qa": null,
    "xep_loai": "",
    "loi_can_sua": [],
    "bang_chung_qa": "",
-   "tu_kiem_tra": ""
+   "tu_kiem_tra": "đã xem preview: áo khoác thuyền trưởng xanh đen hai hàng khuy đồng dài đùi, sơ mi, cà vạt mảnh, mũ lưỡi trai thuyền trưởng."
   },
   {
    "id": "TP016",
    "hang_muc": "Trang phục",
    "ten": "Áo mưa dầu gác hải đăng",
    "mo_ta": "Áo oilskin màu vàng sẫm, mũ sou'wester.",
-   "duong_dan": "",
-   "preview": "",
-   "nguon": "",
-   "giay_phep": "",
-   "nguon_goc": "",
+   "duong_dan": "cine3d/kinhdi/tp.js#TP016",
+   "preview": "cine3d/kinhdi/previews/TP016.jpg",
+   "nguon": "procedural three.js (kinhdi/lib/human.js)",
+   "giay_phep": "MIT (mã của dự án)",
+   "nguon_goc": "Mới",
    "tai_su_dung_tu": "",
    "video_su_dung": [
     "KA09"
    ],
    "dung_chung": false,
-   "trang_thai": "Chưa dựng",
+   "trang_thai": "Đã dựng, chờ QA",
    "diem_qa": null,
    "xep_loai": "",
-   "loi_can_sua": [],
+   "loi_can_sua": [
+    "vạt áo loe rộng"
+   ],
    "bang_chung_qa": "",
-   "tu_kiem_tra": ""
+   "tu_kiem_tra": "đã xem preview: áo mưa dầu vàng dài gối, mũ sou'wester vành rộng, quần tối, ủng — đặc trưng gác hải đăng."
   },
   {
    "id": "TP017",
    "hang_muc": "Trang phục",
    "ten": "Đồng phục cảnh sát Nhật",
    "mo_ta": "Áo xanh dương, mũ có vành và găng trắng, dùng cho năm 1984 và 2000.",
-   "duong_dan": "",
-   "preview": "",
-   "nguon": "",
-   "giay_phep": "",
-   "nguon_goc": "",
+   "duong_dan": "cine3d/kinhdi/tp.js#TP017",
+   "preview": "cine3d/kinhdi/previews/TP017.jpg",
+   "nguon": "procedural three.js (kinhdi/lib/human.js)",
+   "giay_phep": "MIT (mã của dự án)",
+   "nguon_goc": "Mới",
    "tai_su_dung_tu": "",
    "video_su_dung": [
     "KA10",
     "KA18"
    ],
    "dung_chung": true,
-   "trang_thai": "Chưa dựng",
+   "trang_thai": "Đã dựng, chờ QA",
    "diem_qa": null,
    "xep_loai": "",
    "loi_can_sua": [],
    "bang_chung_qa": "",
-   "tu_kiem_tra": ""
+   "tu_kiem_tra": "đã xem preview: đồng phục cảnh sát xanh dương, khuy kim loại, túi ngực, mũ kepi, găng trắng."
   },
   {
    "id": "TP018",
    "hang_muc": "Trang phục",
    "ten": "Đồ thường ngày Nhật 1984",
    "mo_ta": "Áo khoác gió, quần ống rộng, mũ lưỡi trai, đeo khẩu trang vải.",
-   "duong_dan": "",
-   "preview": "",
-   "nguon": "",
-   "giay_phep": "",
-   "nguon_goc": "",
+   "duong_dan": "cine3d/kinhdi/tp.js#TP018",
+   "preview": "cine3d/kinhdi/previews/TP018.jpg",
+   "nguon": "procedural three.js (kinhdi/lib/human.js)",
+   "giay_phep": "MIT (mã của dự án)",
+   "nguon_goc": "Mới",
    "tai_su_dung_tu": "",
    "video_su_dung": [
     "KA10"
    ],
    "dung_chung": false,
-   "trang_thai": "Chưa dựng",
+   "trang_thai": "Đã dựng, chờ QA",
    "diem_qa": null,
    "xep_loai": "",
    "loi_can_sua": [],
    "bang_chung_qa": "",
-   "tu_kiem_tra": ""
+   "tu_kiem_tra": "đã xem preview: áo khoác xanh xám có túi, quần nâu, giày thể thao trắng, mũ lưỡi trai — đồ thường ngày 1984."
   },
   {
    "id": "TP019",
    "hang_muc": "Trang phục",
    "ten": "Vest đen & áo mưa 1971",
    "mo_ta": "Vest đen, sơ mi trắng, cà vạt đen, áo mưa be và kính râm.",
-   "duong_dan": "",
-   "preview": "",
-   "nguon": "",
-   "giay_phep": "",
-   "nguon_goc": "",
+   "duong_dan": "cine3d/kinhdi/tp.js#TP019",
+   "preview": "cine3d/kinhdi/previews/TP019.jpg",
+   "nguon": "procedural three.js (kinhdi/lib/human.js)",
+   "giay_phep": "MIT (mã của dự án)",
+   "nguon_goc": "Mới",
    "tai_su_dung_tu": "",
    "video_su_dung": [
     "KA11"
    ],
    "dung_chung": false,
-   "trang_thai": "Chưa dựng",
+   "trang_thai": "Đã dựng, chờ QA",
    "diem_qa": null,
    "xep_loai": "",
    "loi_can_sua": [],
    "bang_chung_qa": "",
-   "tu_kiem_tra": ""
+   "tu_kiem_tra": "đã xem preview: vest đen, sơ mi trắng, cà vạt, áo mưa be dài gối mở vạt."
   },
   {
    "id": "TP020",
    "hang_muc": "Trang phục",
    "ten": "Đồng phục tiếp viên 1971",
    "mo_ta": "Váy liền màu xanh có thắt lưng và mũ nhỏ.",
-   "duong_dan": "",
-   "preview": "",
-   "nguon": "",
-   "giay_phep": "",
-   "nguon_goc": "",
+   "duong_dan": "cine3d/kinhdi/tp.js#TP020",
+   "preview": "cine3d/kinhdi/previews/TP020.jpg",
+   "nguon": "procedural three.js (kinhdi/lib/human.js)",
+   "giay_phep": "MIT (mã của dự án)",
+   "nguon_goc": "Mới",
    "tai_su_dung_tu": "",
    "video_su_dung": [
     "KA11"
    ],
    "dung_chung": false,
-   "trang_thai": "Chưa dựng",
+   "trang_thai": "Đã dựng, chờ QA",
    "diem_qa": null,
    "xep_loai": "",
    "loi_can_sua": [],
    "bang_chung_qa": "",
-   "tu_kiem_tra": ""
+   "tu_kiem_tra": "đã xem preview: váy đồng phục xanh dương cổ sơ mi, ngắn tay, thắt lưng mảnh, váy xòe dưới gối; ma-nơ-canh nữ."
   },
   {
    "id": "TP021",
    "hang_muc": "Trang phục",
    "ten": "Parka & jeans Mỹ 1978",
    "mo_ta": "Áo parka có viền lông, quần jeans ống loe, giày thể thao.",
-   "duong_dan": "",
-   "preview": "",
-   "nguon": "",
-   "giay_phep": "",
-   "nguon_goc": "",
+   "duong_dan": "cine3d/kinhdi/tp.js#TP021",
+   "preview": "cine3d/kinhdi/previews/TP021.jpg",
+   "nguon": "procedural three.js (kinhdi/lib/human.js)",
+   "giay_phep": "MIT (mã của dự án)",
+   "nguon_goc": "Mới",
    "tai_su_dung_tu": "",
    "video_su_dung": [
     "KA12"
    ],
    "dung_chung": false,
-   "trang_thai": "Chưa dựng",
+   "trang_thai": "Đã dựng, chờ QA",
    "diem_qa": null,
    "xep_loai": "",
    "loi_can_sua": [],
    "bang_chung_qa": "",
-   "tu_kiem_tra": ""
+   "tu_kiem_tra": "đã xem preview: áo parka xanh rêu có mũ trùm, quần jean, giày thể thao — thanh niên 1970s; dùng lại trong NV024 cùng 4 biến thể."
   },
   {
    "id": "TP022",
    "hang_muc": "Trang phục",
    "ten": "Đồ trẻ em Anh 1940s",
    "mo_ta": "Quần soóc len, áo len cổ V, tất cao và mũ vải.",
-   "duong_dan": "",
-   "preview": "",
-   "nguon": "",
-   "giay_phep": "",
-   "nguon_goc": "",
+   "duong_dan": "cine3d/kinhdi/tp.js#TP022",
+   "preview": "cine3d/kinhdi/previews/TP022.jpg",
+   "nguon": "procedural three.js (kinhdi/lib/human.js)",
+   "giay_phep": "MIT (mã của dự án)",
+   "nguon_goc": "Mới",
    "tai_su_dung_tu": "",
    "video_su_dung": [
     "KA13"
    ],
    "dung_chung": false,
-   "trang_thai": "Chưa dựng",
+   "trang_thai": "Đã dựng, chờ QA",
    "diem_qa": null,
    "xep_loai": "",
    "loi_can_sua": [],
    "bang_chung_qa": "",
-   "tu_kiem_tra": ""
+   "tu_kiem_tra": "đã xem preview: đồ thiếu niên: áo len nâu cổ sơ mi, quần soóc, tất cao, mũ lưỡi trai, trên ma-nơ-canh trẻ (kid)."
   },
   {
    "id": "TP023",
    "hang_muc": "Trang phục",
    "ten": "Đồng phục cảnh sát Anh 1940s",
    "mo_ta": "Áo dạ đen, mũ custodian và áo choàng mưa.",
-   "duong_dan": "",
-   "preview": "",
-   "nguon": "",
-   "giay_phep": "",
-   "nguon_goc": "",
+   "duong_dan": "cine3d/kinhdi/tp.js#TP023",
+   "preview": "cine3d/kinhdi/previews/TP023.jpg",
+   "nguon": "procedural three.js (kinhdi/lib/human.js)",
+   "giay_phep": "MIT (mã của dự án)",
+   "nguon_goc": "Mới",
    "tai_su_dung_tu": "",
    "video_su_dung": [
     "KA13"
    ],
    "dung_chung": false,
-   "trang_thai": "Chưa dựng",
+   "trang_thai": "Đã dựng, chờ QA",
    "diem_qa": null,
    "xep_loai": "",
    "loi_can_sua": [],
    "bang_chung_qa": "",
-   "tu_kiem_tra": ""
+   "tu_kiem_tra": "đã xem preview: đồng phục cảnh sát Anh 1940s: áo cổ đứng khuy bạc, áo choàng vai len đen (đã sửa phồng/bóng), mũ custodian."
   },
   {
    "id": "TP024",
    "hang_muc": "Trang phục",
    "ten": "Blouse dược sĩ 1980s",
    "mo_ta": "Áo blouse trắng, sơ mi họa tiết bên trong, đeo thẻ tên trống.",
-   "duong_dan": "",
-   "preview": "",
-   "nguon": "",
-   "giay_phep": "",
-   "nguon_goc": "",
+   "duong_dan": "cine3d/kinhdi/tp.js#TP024",
+   "preview": "cine3d/kinhdi/previews/TP024.jpg",
+   "nguon": "procedural three.js (kinhdi/lib/human.js)",
+   "giay_phep": "MIT (mã của dự án)",
+   "nguon_goc": "Mới",
    "tai_su_dung_tu": "",
    "video_su_dung": [
     "KA14"
    ],
    "dung_chung": false,
-   "trang_thai": "Chưa dựng",
+   "trang_thai": "Đã dựng, chờ QA",
    "diem_qa": null,
    "xep_loai": "",
-   "loi_can_sua": [],
+   "loi_can_sua": [
+    "áo trắng sáng mạnh"
+   ],
    "bang_chung_qa": "",
-   "tu_kiem_tra": ""
+   "tu_kiem_tra": "đã xem preview: blouse dược sĩ trắng dài, khăn cổ, ma-nơ-canh nữ tóc bob xám."
   },
   {
    "id": "TP025",
    "hang_muc": "Trang phục",
    "ten": "Frock coat & mũ chóp",
    "mo_ta": "Áo frock coat đen, gilet, mũ chóp và găng tay của nam giới thế kỷ 19.",
-   "duong_dan": "",
-   "preview": "",
-   "nguon": "",
-   "giay_phep": "",
-   "nguon_goc": "",
+   "duong_dan": "cine3d/kinhdi/tp.js#TP025",
+   "preview": "cine3d/kinhdi/previews/TP025.jpg",
+   "nguon": "procedural three.js (kinhdi/lib/human.js)",
+   "giay_phep": "MIT (mã của dự án)",
+   "nguon_goc": "Mới",
    "tai_su_dung_tu": "",
    "video_su_dung": [
     "KA15",
@@ -2760,45 +3114,45 @@
     "KA30"
    ],
    "dung_chung": true,
-   "trang_thai": "Chưa dựng",
+   "trang_thai": "Đã dựng, chờ QA",
    "diem_qa": null,
    "xep_loai": "",
    "loi_can_sua": [],
    "bang_chung_qa": "",
-   "tu_kiem_tra": ""
+   "tu_kiem_tra": "đã xem preview: frock coat đen dài gối, cravat nâu, mũ chóp cao, quần tối."
   },
   {
    "id": "TP026",
    "hang_muc": "Trang phục",
    "ten": "Đồng phục bobby London 1888",
    "mo_ta": "Áo dạ xanh đen cổ đứng, mũ custodian và thắt lưng có đèn.",
-   "duong_dan": "",
-   "preview": "",
-   "nguon": "",
-   "giay_phep": "",
-   "nguon_goc": "",
+   "duong_dan": "cine3d/kinhdi/tp.js#TP026",
+   "preview": "cine3d/kinhdi/previews/TP026.jpg",
+   "nguon": "procedural three.js (kinhdi/lib/human.js)",
+   "giay_phep": "MIT (mã của dự án)",
+   "nguon_goc": "Mới",
    "tai_su_dung_tu": "",
    "video_su_dung": [
     "KA17"
    ],
    "dung_chung": false,
-   "trang_thai": "Chưa dựng",
+   "trang_thai": "Đã dựng, chờ QA",
    "diem_qa": null,
    "xep_loai": "",
    "loi_can_sua": [],
    "bang_chung_qa": "",
-   "tu_kiem_tra": ""
+   "tu_kiem_tra": "đã xem preview: đồng phục bobby London 1888: áo cổ đứng xanh đen khuy kim loại, thắt lưng, mũ custodian."
   },
   {
    "id": "TP027",
    "hang_muc": "Trang phục",
    "ten": "Váy nữ thế kỷ 19",
    "mo_ta": "Váy dài có bustle, áo cổ cao, mũ bonnet và khăn len.",
-   "duong_dan": "",
-   "preview": "",
-   "nguon": "",
-   "giay_phep": "",
-   "nguon_goc": "",
+   "duong_dan": "cine3d/kinhdi/tp.js#TP027",
+   "preview": "cine3d/kinhdi/previews/TP027.jpg",
+   "nguon": "procedural three.js (kinhdi/lib/human.js)",
+   "giay_phep": "MIT (mã của dự án)",
+   "nguon_goc": "Mới",
    "tai_su_dung_tu": "",
    "video_su_dung": [
     "KA17",
@@ -2807,78 +3161,82 @@
     "KA30"
    ],
    "dung_chung": true,
-   "trang_thai": "Chưa dựng",
+   "trang_thai": "Đã dựng, chờ QA",
    "diem_qa": null,
    "xep_loai": "",
-   "loi_can_sua": [],
+   "loi_can_sua": [
+    "khăn choàng dạng khối"
+   ],
    "bang_chung_qa": "",
-   "tu_kiem_tra": ""
+   "tu_kiem_tra": "đã xem preview: váy nữ thế kỷ 19 tím mận dài chạm đất có độn sau, áo 6 khuy, khăn choàng, mũ bonnet (đã sửa)."
   },
   {
    "id": "TP028",
    "hang_muc": "Trang phục",
    "ten": "Đồ cắm trại Phần Lan 1960",
    "mo_ta": "Áo len họa tiết Bắc Âu, quần dạ và áo gió.",
-   "duong_dan": "",
-   "preview": "",
-   "nguon": "",
-   "giay_phep": "",
-   "nguon_goc": "",
+   "duong_dan": "cine3d/kinhdi/tp.js#TP028",
+   "preview": "cine3d/kinhdi/previews/TP028.jpg",
+   "nguon": "procedural three.js (kinhdi/lib/human.js)",
+   "giay_phep": "MIT (mã của dự án)",
+   "nguon_goc": "Mới",
    "tai_su_dung_tu": "",
    "video_su_dung": [
     "KA20"
    ],
    "dung_chung": false,
-   "trang_thai": "Chưa dựng",
+   "trang_thai": "Đã dựng, chờ QA",
    "diem_qa": null,
    "xep_loai": "",
    "loi_can_sua": [],
    "bang_chung_qa": "",
-   "tu_kiem_tra": ""
+   "tu_kiem_tra": "đã xem preview: áo gió xanh nhạt, quần nâu, bốt — đồ cắm trại 1960; biến thể nữ áo len Bắc Âu dùng cho NV035."
   },
   {
    "id": "TP029",
    "hang_muc": "Trang phục",
    "ten": "Áo khoác tối & mũ lưỡi trai 2009",
    "mo_ta": "Áo khoác đen, quần tối màu, mũ lưỡi trai và giày da.",
-   "duong_dan": "",
-   "preview": "",
-   "nguon": "",
-   "giay_phep": "",
-   "nguon_goc": "",
+   "duong_dan": "cine3d/kinhdi/tp.js#TP029",
+   "preview": "cine3d/kinhdi/previews/TP029.jpg",
+   "nguon": "procedural three.js (kinhdi/lib/human.js)",
+   "giay_phep": "MIT (mã của dự án)",
+   "nguon_goc": "Mới",
    "tai_su_dung_tu": "",
    "video_su_dung": [
     "KA21"
    ],
    "dung_chung": false,
-   "trang_thai": "Chưa dựng",
+   "trang_thai": "Đã dựng, chờ QA",
    "diem_qa": null,
    "xep_loai": "",
-   "loi_can_sua": [],
+   "loi_can_sua": [
+    "toàn màu tối, ít chi tiết"
+   ],
    "bang_chung_qa": "",
-   "tu_kiem_tra": ""
+   "tu_kiem_tra": "đã xem preview: áo khoác tối, quần tối, mũ lưỡi trai — người lớn tuổi 2009."
   },
   {
    "id": "TP030",
    "hang_muc": "Trang phục",
    "ten": "Đồng phục carabinieri 1970s",
    "mo_ta": "Áo đen có sọc đỏ dọc quần, mũ kepi và thắt lưng trắng.",
-   "duong_dan": "",
-   "preview": "",
-   "nguon": "",
-   "giay_phep": "",
-   "nguon_goc": "",
+   "duong_dan": "cine3d/kinhdi/tp.js#TP030",
+   "preview": "cine3d/kinhdi/previews/TP030.jpg",
+   "nguon": "procedural three.js (kinhdi/lib/human.js)",
+   "giay_phep": "MIT (mã của dự án)",
+   "nguon_goc": "Mới",
    "tai_su_dung_tu": "",
    "video_su_dung": [
     "KA28"
    ],
    "dung_chung": false,
-   "trang_thai": "Chưa dựng",
+   "trang_thai": "Đã dựng, chờ QA",
    "diem_qa": null,
    "xep_loai": "",
    "loi_can_sua": [],
    "bang_chung_qa": "",
-   "tu_kiem_tra": ""
+   "tu_kiem_tra": "đã xem preview: đồng phục carabinieri: áo đen ve, dải chéo trắng, thắt lưng trắng, sọc đỏ ống quần (đã sửa), cầu vai bạc, mũ kepi viền đỏ."
   },
   {
    "id": "DC001",
@@ -2936,7 +3294,7 @@
     "Ảnh và giấy phẳng như dán lên bảng, thiếu độ dày, góc cong và bóng đổ"
    ],
    "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
-   "tu_kiem_tra": "đã xem preview: Bảng bần khung gỗ dựng tường; 4 ảnh phong cảnh viền trắng, 2 giấy note vàng, thẻ đánh máy, mẩu bản đồ khoanh đỏ; đinh ghim đỏ + 8 sợi chỉ đỏ võng nhẹ nối các điểm. Nhận ra ngay là bảng manh mối. · 3280 tam giác (gồm bề mặt preview), build 137 ms"
+   "tu_kiem_tra": "đã xem preview: Bảng bần khung gỗ dựng tường; 4 ảnh phong cảnh viền trắng, 2 giấy note vàng, thẻ đánh máy, mẩu bản đồ khoanh đỏ; đinh ghim đỏ + 8 sợi chỉ đỏ võng nhẹ nối các điểm. Nhận ra ngay là bảng manh mối. · 3280 tam giác (gồm bề mặt preview), build 439 ms"
   },
   {
    "id": "DC002",
@@ -2996,7 +3354,7 @@
     "dây buộc mảnh, nhìn xa khó thấy"
    ],
    "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
-   "tu_kiem_tra": "đã xem preview: Bìa kraft nâu có nhãn đánh máy \"HỒ SƠ VỤ VIỆC · Số KA-0417\", dấu đỏ \"LƯU TRỮ\", nút + dây buộc, 4 tờ giấy ngả vàng lộ mép; chữ Việt đủ dấu. · 3108 tam giác (gồm bề mặt preview), build 195 ms"
+   "tu_kiem_tra": "đã xem preview: Bìa kraft nâu có nhãn đánh máy \"HỒ SƠ VỤ VIỆC · Số KA-0417\", dấu đỏ \"LƯU TRỮ\", nút + dây buộc, 4 tờ giấy ngả vàng lộ mép; chữ Việt đủ dấu. · 3108 tam giác (gồm bề mặt preview), build 206 ms"
   },
   {
    "id": "DC003",
@@ -3055,7 +3413,7 @@
     "Bóng đổ của kính lúp lên giấy yếu, cảm giác vật thể chưa tiếp xúc rõ với giấy"
    ],
    "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
-   "tu_kiem_tra": "đã xem preview: Kính lúp vành đồng xỉn, thấu kính lồi trong suốt, cán gỗ tiện; đặt trên trang ghi chép viết tay đọc được. · 3572 tam giác (gồm bề mặt preview), build 221 ms"
+   "tu_kiem_tra": "đã xem preview: Kính lúp vành đồng xỉn, thấu kính lồi trong suốt, cán gỗ tiện; đặt trên trang ghi chép viết tay đọc được. · 3572 tam giác (gồm bề mặt preview), build 211 ms"
   },
   {
    "id": "DC004",
@@ -3114,7 +3472,7 @@
     "The pull chain is a stiff rod rather than a chain, and it floats awkwardly beside the stem"
    ],
    "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
-   "tu_kiem_tra": "đã xem preview: Đèn banker chao thủy tinh xanh lục, thân + đế đồng, dây kéo, bóng sáng ấm chiếu vũng sáng lên tờ giấy. Bộ desk Poly Haven chỉ có đèn tay gập nên làm mới procedural. · 2636 tam giác (gồm bề mặt preview), build 178 ms"
+   "tu_kiem_tra": "đã xem preview: Đèn banker chao thủy tinh xanh lục, thân + đế đồng, dây kéo, bóng sáng ấm chiếu vũng sáng lên tờ giấy. Bộ desk Poly Haven chỉ có đèn tay gập nên làm mới procedural. · 2636 tam giác (gồm bề mặt preview), build 279 ms"
   },
   {
    "id": "DC005",
@@ -3159,7 +3517,7 @@
     "kiểu dáng chung 1940–1960, chưa có biến thể theo thời kỳ"
    ],
    "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
-   "tu_kiem_tra": "đã xem preview: Đèn pin thân crom, vòng khía, đầu loe, kính phát sáng + chùm sáng thể tích mờ dần (cộng màu) và SpotLight thật hắt lên sàn. · 3496 tam giác (gồm bề mặt preview), build 199 ms"
+   "tu_kiem_tra": "đã xem preview: Đèn pin thân crom, vòng khía, đầu loe, kính phát sáng + chùm sáng thể tích mờ dần (cộng màu) và SpotLight thật hắt lên sàn. · 3496 tam giác (gồm bề mặt preview), build 254 ms"
   },
   {
    "id": "DC006",
@@ -3197,7 +3555,7 @@
     "Bóng đổ dưới đế hơi cứng và mờ, ánh sáng cam chưa đủ tương phản điện ảnh"
    ],
    "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
-   "tu_kiem_tra": "đã xem preview: Đèn bão: bình dầu thiếc gỉ đỏ, bóng thủy tinh, lồng dây thép 4 thanh + 2 vòng, quai xách, ngọn lửa phát sáng có nhấp nháy (update), PointLight đổ bóng lồng lên sàn. · 4036 tam giác (gồm bề mặt preview), build 218 ms"
+   "tu_kiem_tra": "đã xem preview: Đèn bão: bình dầu thiếc gỉ đỏ, bóng thủy tinh, lồng dây thép 4 thanh + 2 vòng, quai xách, ngọn lửa phát sáng có nhấp nháy (update), PointLight đổ bóng lồng lên sàn. · 4036 tam giác (gồm bề mặt preview), build 208 ms"
   },
   {
    "id": "DC007",
@@ -3244,7 +3602,7 @@
     "chỉ một biến thể (1920s–1950s), chưa có biến thể 1985"
    ],
    "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
-   "tu_kiem_tra": "đã xem preview: Máy đánh chữ thân thép đen bóng, 42 phím tròn viền crom có chữ, thanh cách, trục cuốn + tay gạt, rổ cần chữ, tờ giấy cuộn có dòng đánh máy tiếng Việt tự viết. · 9876 tam giác (gồm bề mặt preview), build 198 ms"
+   "tu_kiem_tra": "đã xem preview: Máy đánh chữ thân thép đen bóng, 42 phím tròn viền crom có chữ, thanh cách, trục cuốn + tay gạt, rổ cần chữ, tờ giấy cuộn có dòng đánh máy tiếng Việt tự viết. · 9876 tam giác (gồm bề mặt preview), build 188 ms"
   },
   {
    "id": "DC008",
@@ -3277,10 +3635,11 @@
     "Dây xoắn ngắn, rời rạc, không nối với ống nghe hay thân máy",
     "Đĩa quay số bị cháy sáng ở vùng phản xạ và có ánh sáng điểm gắt",
     "Chất liệu bóng như nhựa hoặc kim loại, chưa giống bakelite, thiếu vết xước và bụi",
-    "Mặt bàn gỗ lặp họa tiết và hơi mờ, vật thể nhỏ trong khung hình, bố cục chưa tạo được không khí bí ẩn"
+    "Mặt bàn gỗ lặp họa tiết và hơi mờ, vật thể nhỏ trong khung hình, bố cục chưa tạo được không khí bí ẩn",
+    "chưa có vết xước/bụi trên bakelite"
    ],
    "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
-   "tu_kiem_tra": "đã xem preview: Điện thoại bakelite đen bóng, mặt nghiêng có đĩa quay 10 lỗ (alphaMap) + mặt số, tổ hợp nằm trên giá, dây xoắn. · 5500 tam giác (gồm bề mặt preview), build 195 ms"
+   "tu_kiem_tra": "đã xem preview: Nâng cấp sau QA: thân bakelite đen mờ (bớt bóng nhựa), đĩa quay số đen có 10 lỗ ngón tay lộ số 1–0 trên nền ngà, chốt chặn kim loại, tổ hợp dày hơn trên hai giá đỡ, dây xoắn nối từ tổ hợp xuống thân + dây điện ra sau. · 8460 tam giác (gồm bề mặt preview), build 226 ms"
   },
   {
    "id": "DC009",
@@ -3315,7 +3674,7 @@
     "quả lắc sau kính tối, khó thấy trong preview tĩnh"
    ],
    "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
-   "tu_kiem_tra": "đã xem preview: Đồng hồ quả lắc treo tường vỏ gỗ gụ, đỉnh vòm, mặt số La Mã viền đồng, kim, cửa kính dưới, quả lắc đồng đung đưa (update); treo trên tường giấy dán cổ. · 2640 tam giác (gồm bề mặt preview), build 301 ms"
+   "tu_kiem_tra": "đã xem preview: Đồng hồ quả lắc treo tường vỏ gỗ gụ, đỉnh vòm, mặt số La Mã viền đồng, kim, cửa kính dưới, quả lắc đồng đung đưa (update); treo trên tường giấy dán cổ. · 2640 tam giác (gồm bề mặt preview), build 309 ms"
   },
   {
    "id": "DC010",
@@ -3351,7 +3710,7 @@
     "Bố cục lệch, vật thể nhỏ và chưa tạo điểm nhấn"
    ],
    "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
-   "tu_kiem_tra": "đã xem preview: Phong bì ngả vàng có tem + dấu bưu điện, dòng địa chỉ viết tay, lá thư gấp 3 viết nguệch ngoạc không đọc được nội dung (đúng yêu cầu). · 1712 tam giác (gồm bề mặt preview), build 179 ms"
+   "tu_kiem_tra": "đã xem preview: Phong bì ngả vàng có tem + dấu bưu điện, dòng địa chỉ viết tay, lá thư gấp 3 viết nguệch ngoạc không đọc được nội dung (đúng yêu cầu). · 1712 tam giác (gồm bề mặt preview), build 214 ms"
   },
   {
    "id": "DC011",
@@ -3382,7 +3741,7 @@
     "Mặt bàn gỗ lặp vân, hơi nhiễu hạt, thiếu độ sâu"
    ],
    "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
-   "tu_kiem_tra": "đã xem preview: Tờ giấy gấp tư kín lưới 17×13 ký hiệu mực xanh đen: ký hiệu hình học + chữ cái lật ngược TỰ SÁNG TÁC (không chép mật mã vụ án), kèm bút. · 1484 tam giác (gồm bề mặt preview), build 180 ms"
+   "tu_kiem_tra": "đã xem preview: Tờ giấy gấp tư kín lưới 17×13 ký hiệu mực xanh đen: ký hiệu hình học + chữ cái lật ngược TỰ SÁNG TÁC (không chép mật mã vụ án), kèm bút. · 1484 tam giác (gồm bề mặt preview), build 191 ms"
   },
   {
    "id": "DC012",
@@ -3424,7 +3783,7 @@
     "Bóng đổ yếu, hộp thiếu độ tiếp xúc với mặt nền"
    ],
    "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
-   "tu_kiem_tra": "đã xem preview: Hộp các-tông nắp chụp, băng đỏ chữ \"VẬT CHỨNG · NIÊM PHONG\", nhãn \"VẬT CHỨNG SỐ 27-B\", thẻ treo #0419; không lộ vật bên trong. · 1252 tam giác (gồm bề mặt preview), build 134 ms"
+   "tu_kiem_tra": "đã xem preview: Hộp các-tông nắp chụp, băng đỏ chữ \"VẬT CHỨNG · NIÊM PHONG\", nhãn \"VẬT CHỨNG SỐ 27-B\", thẻ treo #0419; không lộ vật bên trong. · 1252 tam giác (gồm bề mặt preview), build 142 ms"
   },
   {
    "id": "DC013",
@@ -3466,10 +3825,10 @@
     "Ánh sáng phẳng, chưa có không khí điện ảnh tối, thiếu vignette",
     "Bàn gỗ lặp họa tiết, giấy thiếu nếp nhăn và vết ố",
     "Ảnh minh họa nhà quá đơn giản",
-    "kiểu chữ chưa đổi theo thời kỳ"
+    "kiểu chữ chưa đổi theo thời kỳ (một mẫu chung)"
    ],
    "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
-   "tu_kiem_tra": "đã xem preview: Tờ báo gấp đôi ngả vàng, măng-sét tự đặt \"THE GREYHAVEN COURIER\" (tên hư cấu), tít \"BÍ ẨN CHƯA CÓ LỜI GIẢI\" mờ, ảnh căn nhà, cột chữ giả. · 1636 tam giác (gồm bề mặt preview), build 188 ms"
+   "tu_kiem_tra": "đã xem preview: Sửa sau QA: tờ báo GẤP ĐÔI (nửa trên có măng-sét nằm trên nửa dưới, mép gấp tròn), giấy ngả vàng có vết ố + mép cháy, măng-sét hư cấu \"THE GREYHAVEN COURIER\" vừa khổ, tít \"BÍ ẨN CHƯA CÓ LỜI GIẢI\" làm mờ, cột chữ là câu tiếng Việt nhỏ thật (không còn vạch giả). · 1868 tam giác (gồm bề mặt preview), build 220 ms"
   },
   {
    "id": "DC014",
@@ -3527,7 +3886,7 @@
     "Chữ năm 1959 nhỏ, mờ và không rõ ràng"
    ],
    "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
-   "tu_kiem_tra": "đã xem preview: Bốn ảnh đen trắng viền trắng (con đường, rừng thông, núi tuyết, biển + hải đăng), hạt nhiễu + vignette, không có khuôn mặt; đã sửa z-fighting với mặt bàn. · 1252 tam giác (gồm bề mặt preview), build 202 ms"
+   "tu_kiem_tra": "đã xem preview: Bốn ảnh đen trắng viền trắng (con đường, rừng thông, núi tuyết, biển + hải đăng), hạt nhiễu + vignette, không có khuôn mặt; đã sửa z-fighting với mặt bàn. · 1252 tam giác (gồm bề mặt preview), build 178 ms"
   },
   {
    "id": "DC015",
@@ -3556,10 +3915,10 @@
     "Cạnh bạt bị cong lượn như tấm nhựa, không giống vải nặng",
     "Nền tuyết mờ, như sương hoặc mây, nhìn như đang ở trên không",
     "Ánh sáng phẳng, thiếu tương phản điện ảnh và không khí bí ẩn",
-    "vải bạt chưa có nếp gấp mềm như vải thật"
+    "tuyết trên mái là lớp loang (decal) chứ không có độ dày thật"
    ],
    "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
-   "tu_kiem_tra": "đã xem preview: Lều bạt dài 4 m màu xám, mái chữ A võng giữa, 3 vết rạch tối + mép vải lật ở sườn trước, gậy trượt dựng hai đầu, dây néo, nửa sau bị tuyết vun phủ; đêm tuyết rơi. · 16621 tam giác (gồm bề mặt preview), build 230 ms"
+   "tu_kiem_tra": "đã xem preview: Dựng lại sau QA FAIL: lều chữ A 3,6 m vải xám có nếp, hai đầu có cột (gậy trượt) chéo + cây nóc, 4 dây néo xuống cọc gỗ cắm tuyết; mép đáy lún vào ụ tuyết vun (chạm đất, có bóng); 3 vết rách là LỖ THẬT (alphaMap) lộ bên trong tối + mép vải lật; tuyết phủ loang nửa sau mái; đêm tuyết rơi. · 18414 tam giác (gồm bề mặt preview), build 251 ms"
   },
   {
    "id": "DC016",
@@ -3589,7 +3948,7 @@
     "Bóng đổ yếu, ván cắm vào tuyết chưa tự nhiên"
    ],
    "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
-   "tu_kiem_tra": "đã xem preview: Đôi ván trượt gỗ dài 2 m mũi cong, dây da + khóa kim loại, cắm chéo trong tuyết, đêm tuyết rơi. · 7736 tam giác (gồm bề mặt preview), build 202 ms"
+   "tu_kiem_tra": "đã xem preview: Nâng cấp sau QA: ván dày/rộng hơn, dựng chéo hình chữ X cắm vào ụ tuyết, dây da quai + gót và khóa kim loại rõ hơn; sửa lỗi mảng sáng hình vuông trên nền tuyết (drift/bóng). · 10832 tam giác (gồm bề mặt preview), build 221 ms"
   },
   {
    "id": "DC017",
@@ -3617,10 +3976,10 @@
     "Chất liệu nỉ thiếu sợi và bề mặt mờ, ảnh nhiễu hạt nhiều",
     "Bố cục lộn xộn, vật thể nhỏ ở giữa khung, tỷ lệ các vật không hợp lý",
     "Ánh sáng phẳng, thiếu điểm nhấn điện ảnh",
-    "hình ủng còn đơn giản (ống + bàn chân ghép khối)"
+    "bề mặt nỉ chưa có sợi lông tơ thật"
    ],
    "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
-   "tu_kiem_tra": "đã xem preview: Hai chiếc ủng nỉ valenki xám (một đứng, một nằm) + hai chiếc tất len có sọc đỏ trên sàn vải lều. · 10922 tam giác (gồm bề mặt preview), build 98 ms"
+   "tu_kiem_tra": "đã xem preview: Dựng lại sau QA FAIL: hai chiếc ủng valenki nỉ xám liền khối (ống cao tới gối, gót, bàn chân dài, mũi tròn, đế mòn sẫm, miệng ủng có viền và lòng tối) đứng cạnh nhau nhìn nghiêng; đôi tất len dệt có cổ bo đỏ nằm cạnh; sau lưng là vách vải lều có nếp. · 15184 tam giác (gồm bề mặt preview), build 109 ms"
   },
   {
    "id": "DC018",
@@ -3649,7 +4008,7 @@
     "Nhãn 'Nhật ký' trông như miếng dán phẳng, chữ nhỏ và mờ"
    ],
    "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
-   "tu_kiem_tra": "đã xem preview: Sổ nhật ký bìa vải xanh rêu có nhãn viết tay \"Nhật ký\" + máy ảnh ngắm khung 1950s (thân bọc da đen, nắp crom, ống kính, cửa sổ đo khoảng cách) — không ghi nhãn hiệu thật. · 7500 tam giác (gồm bề mặt preview), build 168 ms"
+   "tu_kiem_tra": "đã xem preview: Sổ nhật ký bìa vải xanh rêu có nhãn viết tay \"Nhật ký\" + máy ảnh ngắm khung 1950s (thân bọc da đen, nắp crom, ống kính, cửa sổ đo khoảng cách) — không ghi nhãn hiệu thật. · 7500 tam giác (gồm bề mặt preview), build 100 ms"
   },
   {
    "id": "DC019",
@@ -3678,7 +4037,7 @@
     "Tre thiếu độ chi tiết: đốt tre ít, màu đồng đều"
    ],
    "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
-   "tu_kiem_tra": "đã xem preview: Ba lô bạt xanh rêu (thân phồng, nắp, túi hông, quai da, khóa) + đôi gậy trượt tre có vòng da, đứng trong tuyết đêm. · 9676 tam giác (gồm bề mặt preview), build 100 ms"
+   "tu_kiem_tra": "đã xem preview: Ba lô bạt xanh rêu (thân phồng, nắp, túi hông, quai da, khóa) + đôi gậy trượt tre có vòng da, đứng trong tuyết đêm. · 9676 tam giác (gồm bề mặt preview), build 103 ms"
   },
   {
    "id": "DC020",
@@ -3711,7 +4070,7 @@
     "kích cỡ cố định, chưa có biến thể theo thời kỳ"
    ],
    "bang_chung_qa": "render preview + kiểm tra tự động + Claude vision",
-   "tu_kiem_tra": "đã xem preview: Vali da nâu bo góc, hai dây đai da, khóa đồng, bịt góc đồng, quai xách, thẻ hành lý viết tay. · 3254 tam giác (gồm bề mặt preview), build 220 ms"
+   "tu_kiem_tra": "đã xem preview: Vali da nâu bo góc, hai dây đai da, khóa đồng, bịt góc đồng, quai xách, thẻ hành lý viết tay. · 3254 tam giác (gồm bề mặt preview), build 210 ms"
   },
   {
    "id": "DC021",
@@ -6495,57 +6854,57 @@
    "hang_muc": "Hiệu ứng hình ảnh",
    "ten": "Ánh lửa trại",
    "mo_ta": "Lửa nhỏ có tàn bay, hắt ánh cam lên các khuôn mặt.",
-   "duong_dan": "",
-   "preview": "",
-   "nguon": "",
-   "giay_phep": "",
-   "nguon_goc": "",
+   "duong_dan": "cine3d/kinhdi/fx.js#FX009",
+   "preview": "cine3d/kinhdi/previews/FX009.jpg",
+   "nguon": "procedural three.js (kinhdi/fx.js: Points/InstancedMesh/shader GLSL tự viết)",
+   "giay_phep": "MIT (mã của dự án)",
+   "nguon_goc": "Mới",
    "tai_su_dung_tu": "",
    "video_su_dung": [
     "KA01",
     "KA20"
    ],
    "dung_chung": true,
-   "trang_thai": "Chưa dựng",
+   "trang_thai": "Đã dựng, chờ QA",
    "diem_qa": null,
    "xep_loai": "",
    "loi_can_sua": [],
    "bang_chung_qa": "",
-   "tu_kiem_tra": ""
+   "tu_kiem_tra": "đã xem 4 mốc: 4 tấm lửa shader cộng màu chập chờn, tàn lửa bay lên, khói mỏng, đèn điểm cam dao động hắt lên khúc gỗ/lều"
   },
   {
    "id": "FX010",
    "hang_muc": "Hiệu ứng hình ảnh",
    "ten": "Diễn hoạt mật mã",
    "mo_ta": "Ký tự bay lên, xoay và xếp lại thành bản giải, phát sáng trắng xanh.",
-   "duong_dan": "",
-   "preview": "",
-   "nguon": "",
-   "giay_phep": "",
-   "nguon_goc": "",
+   "duong_dan": "cine3d/kinhdi/fx.js#FX010",
+   "preview": "cine3d/kinhdi/previews/FX010.jpg",
+   "nguon": "procedural three.js (kinhdi/fx.js: Points/InstancedMesh/shader GLSL tự viết)",
+   "giay_phep": "MIT (mã của dự án)",
+   "nguon_goc": "Mới",
    "tai_su_dung_tu": "",
    "video_su_dung": [
     "KA02",
     "KA05"
    ],
    "dung_chung": true,
-   "trang_thai": "Chưa dựng",
+   "trang_thai": "Đã dựng, chờ QA",
    "diem_qa": null,
    "xep_loai": "",
    "loi_can_sua": [],
    "bang_chung_qa": "",
-   "tu_kiem_tra": ""
+   "tu_kiem_tra": "đã xem 4 mốc: ký hiệu mật mã phát sáng bay lên từ tờ giấy, xoay, rồi xếp thành dòng giải mã có dấu tiếng Việt (\"BẢN GIẢI MÃ\", đổi bằng opts.text)"
   },
   {
    "id": "FX011",
    "hang_muc": "Hiệu ứng hình ảnh",
    "ten": "Neon nhấp nháy",
    "mo_ta": "Biển neon chớp tắt, phản chiếu trên mặt đường ướt.",
-   "duong_dan": "",
-   "preview": "",
-   "nguon": "",
-   "giay_phep": "",
-   "nguon_goc": "",
+   "duong_dan": "cine3d/kinhdi/fx.js#FX011",
+   "preview": "cine3d/kinhdi/previews/FX011.jpg",
+   "nguon": "procedural three.js (kinhdi/fx.js: Points/InstancedMesh/shader GLSL tự viết)",
+   "giay_phep": "MIT (mã của dự án)",
+   "nguon_goc": "Mới",
    "tai_su_dung_tu": "",
    "video_su_dung": [
     "KA05",
@@ -6553,23 +6912,23 @@
     "KA26"
    ],
    "dung_chung": true,
-   "trang_thai": "Chưa dựng",
+   "trang_thai": "Đã dựng, chờ QA",
    "diem_qa": null,
    "xep_loai": "",
    "loi_can_sua": [],
    "bang_chung_qa": "",
-   "tu_kiem_tra": ""
+   "tu_kiem_tra": "đã xem 4 mốc: biển neon chớp theo nhịp lỗi, quầng sáng + vệt phản chiếu lật ngược gợn sóng trên đường ướt (opts.text, opts.color)"
   },
   {
    "id": "FX012",
    "hang_muc": "Hiệu ứng hình ảnh",
    "ten": "Đèn xoay cảnh sát",
    "mo_ta": "Ánh đỏ xanh quét lên tường và cây; màu đổi theo quốc gia.",
-   "duong_dan": "",
-   "preview": "",
-   "nguon": "",
-   "giay_phep": "",
-   "nguon_goc": "",
+   "duong_dan": "cine3d/kinhdi/fx.js#FX012",
+   "preview": "cine3d/kinhdi/previews/FX012.jpg",
+   "nguon": "procedural three.js (kinhdi/fx.js: Points/InstancedMesh/shader GLSL tự viết)",
+   "giay_phep": "MIT (mã của dự án)",
+   "nguon_goc": "Mới",
    "tai_su_dung_tu": "",
    "video_su_dung": [
     "KA05",
@@ -6584,23 +6943,25 @@
     "KA28"
    ],
    "dung_chung": true,
-   "trang_thai": "Chưa dựng",
+   "trang_thai": "Đã dựng, chờ QA",
    "diem_qa": null,
    "xep_loai": "",
-   "loi_can_sua": [],
+   "loi_can_sua": [
+    "thân xe tối giản"
+   ],
    "bang_chung_qa": "",
-   "tu_kiem_tra": ""
+   "tu_kiem_tra": "đã xem 4 mốc: 2 đèn xoay đỏ/xanh quét lên hàng cây và tường, bóng đổ chạy theo; opts.colors cho Nhật (đỏ/đỏ); xe là khối tối không huy hiệu"
   },
   {
    "id": "FX013",
    "hang_muc": "Hiệu ứng hình ảnh",
    "ten": "Chớp flash máy ảnh",
    "mo_ta": "Chớp trắng ngắn rồi lóa mờ, phủ màu đen trắng.",
-   "duong_dan": "",
-   "preview": "",
-   "nguon": "",
-   "giay_phep": "",
-   "nguon_goc": "",
+   "duong_dan": "cine3d/kinhdi/fx.js#FX013",
+   "preview": "cine3d/kinhdi/previews/FX013.jpg",
+   "nguon": "procedural three.js (kinhdi/fx.js: Points/InstancedMesh/shader GLSL tự viết)",
+   "giay_phep": "MIT (mã của dự án)",
+   "nguon_goc": "Mới",
    "tai_su_dung_tu": "",
    "video_su_dung": [
     "KA02",
@@ -6612,23 +6973,25 @@
     "KA27"
    ],
    "dung_chung": true,
-   "trang_thai": "Chưa dựng",
+   "trang_thai": "Đã dựng, chờ QA",
    "diem_qa": null,
    "xep_loai": "",
-   "loi_can_sua": [],
+   "loi_can_sua": [
+    "cảnh nền tối, máy ảnh khó nhận ra"
+   ],
    "bang_chung_qa": "",
-   "tu_kiem_tra": ""
+   "tu_kiem_tra": "đã xem 4 mốc: tối → lóe trắng (đèn điểm + lớp phủ trắng) → lóa giảm dần, tông xám mờ sau flash"
   },
   {
    "id": "FX014",
    "hang_muc": "Hiệu ứng hình ảnh",
    "ten": "Ánh đèn dầu lay động",
    "mo_ta": "Nguồn sáng ấm dao động nhẹ, đổ bóng rung trên tường.",
-   "duong_dan": "",
-   "preview": "",
-   "nguon": "",
-   "giay_phep": "",
-   "nguon_goc": "",
+   "duong_dan": "cine3d/kinhdi/fx.js#FX014",
+   "preview": "cine3d/kinhdi/previews/FX014.jpg",
+   "nguon": "procedural three.js (kinhdi/fx.js: Points/InstancedMesh/shader GLSL tự viết)",
+   "giay_phep": "MIT (mã của dự án)",
+   "nguon_goc": "Mới",
    "tai_su_dung_tu": "meadow",
    "video_su_dung": [
     "KA04",
@@ -6643,23 +7006,25 @@
     "KA30"
    ],
    "dung_chung": true,
-   "trang_thai": "Chưa dựng",
+   "trang_thai": "Đã dựng, chờ QA",
    "diem_qa": null,
    "xep_loai": "",
-   "loi_can_sua": [],
+   "loi_can_sua": [
+    "chuyển động bóng tinh tế, cần xem video để thấy rõ"
+   ],
    "bang_chung_qa": "",
-   "tu_kiem_tra": ""
+   "tu_kiem_tra": "đã xem 4 mốc: đèn bão trên bàn, cường độ và vị trí nguồn sáng dao động → độ sáng tường/bóng chai đổi giữa các khung"
   },
   {
    "id": "FX015",
    "hang_muc": "Hiệu ứng hình ảnh",
    "ten": "Hơi thở lạnh",
    "mo_ta": "Làn hơi trắng phả ra từ miệng nhân vật trong trời lạnh.",
-   "duong_dan": "",
-   "preview": "",
-   "nguon": "",
-   "giay_phep": "",
-   "nguon_goc": "",
+   "duong_dan": "cine3d/kinhdi/fx.js#FX015",
+   "preview": "cine3d/kinhdi/previews/FX015.jpg",
+   "nguon": "procedural three.js (kinhdi/fx.js: Points/InstancedMesh/shader GLSL tự viết)",
+   "giay_phep": "MIT (mã của dự án)",
+   "nguon_goc": "Mới",
    "tai_su_dung_tu": "",
    "video_su_dung": [
     "KA01",
@@ -6668,46 +7033,48 @@
     "KA12"
    ],
    "dung_chung": true,
-   "trang_thai": "Chưa dựng",
+   "trang_thai": "Đã dựng, chờ QA",
    "diem_qa": null,
    "xep_loai": "",
-   "loi_can_sua": [],
+   "loi_can_sua": [
+    "ma-nơ-canh khối đơn giản (nhân vật thật lấy từ NV)"
+   ],
    "bang_chung_qa": "",
-   "tu_kiem_tra": ""
+   "tu_kiem_tra": "đã xem 4 mốc: nhân vật minh họa trung tính (ma-nơ-canh, không danh tính) nhìn nghiêng, luồng hơi thở trắng phả ra theo chu kỳ, nền rừng tuyết"
   },
   {
    "id": "FX016",
    "hang_muc": "Hiệu ứng hình ảnh",
    "ten": "Chữ phấn hiện dần",
    "mo_ta": "Nét phấn trắng tự vẽ lên tường gạch, bụi phấn rơi nhẹ.",
-   "duong_dan": "",
-   "preview": "",
-   "nguon": "",
-   "giay_phep": "",
-   "nguon_goc": "",
+   "duong_dan": "cine3d/kinhdi/fx.js#FX016",
+   "preview": "cine3d/kinhdi/previews/FX016.jpg",
+   "nguon": "procedural three.js (kinhdi/fx.js: Points/InstancedMesh/shader GLSL tự viết)",
+   "giay_phep": "MIT (mã của dự án)",
+   "nguon_goc": "Mới",
    "tai_su_dung_tu": "",
    "video_su_dung": [
     "KA13",
     "KA17"
    ],
    "dung_chung": true,
-   "trang_thai": "Chưa dựng",
+   "trang_thai": "Đã dựng, chờ QA",
    "diem_qa": null,
    "xep_loai": "",
    "loi_can_sua": [],
    "bang_chung_qa": "",
-   "tu_kiem_tra": ""
+   "tu_kiem_tra": "đã xem 4 mốc: chữ phấn tiếng Việt có dấu hiện dần từ trái sang phải trên tường gạch, đầu phấn di chuyển, bụi phấn rơi (opts.text)"
   },
   {
    "id": "FX017",
    "hang_muc": "Hiệu ứng hình ảnh",
    "ten": "Tách lớp sự thật/truyền thuyết",
    "mo_ta": "Màn hình tách đôi: bên trái giữ màu, bên phải chuyển sepia có nhãn 'truyền thuyết'.",
-   "duong_dan": "",
-   "preview": "",
-   "nguon": "",
-   "giay_phep": "",
-   "nguon_goc": "",
+   "duong_dan": "cine3d/kinhdi/fx.js#FX017",
+   "preview": "cine3d/kinhdi/previews/FX017.jpg",
+   "nguon": "procedural three.js (kinhdi/fx.js: Points/InstancedMesh/shader GLSL tự viết)",
+   "giay_phep": "MIT (mã của dự án)",
+   "nguon_goc": "Mới",
    "tai_su_dung_tu": "",
    "video_su_dung": [
     "KA08",
@@ -6716,23 +7083,23 @@
     "KA23"
    ],
    "dung_chung": true,
-   "trang_thai": "Chưa dựng",
+   "trang_thai": "Đã dựng, chờ QA",
    "diem_qa": null,
    "xep_loai": "",
    "loi_can_sua": [],
    "bang_chung_qa": "",
-   "tu_kiem_tra": ""
+   "tu_kiem_tra": "đã xem 4 mốc: đường chia trượt từ phải vào giữa, nửa phải phủ sepia + hạt, nhãn \"SỰ THẬT\" / \"TRUYỀN THUYẾT\" hiện dần (lớp phủ dùng được trên mọi cảnh)"
   },
   {
    "id": "FX018",
    "hang_muc": "Hiệu ứng hình ảnh",
    "ten": "Hologram chuỗi ADN",
    "mo_ta": "Chuỗi xoắn kép phát sáng xanh lam xoay chậm, có các nút dữ liệu.",
-   "duong_dan": "",
-   "preview": "",
-   "nguon": "",
-   "giay_phep": "",
-   "nguon_goc": "",
+   "duong_dan": "cine3d/kinhdi/fx.js#FX018",
+   "preview": "cine3d/kinhdi/previews/FX018.jpg",
+   "nguon": "procedural three.js (kinhdi/fx.js: Points/InstancedMesh/shader GLSL tự viết)",
+   "giay_phep": "MIT (mã của dự án)",
+   "nguon_goc": "Mới",
    "tai_su_dung_tu": "",
    "video_su_dung": [
     "KA02",
@@ -6741,23 +7108,23 @@
     "KA25"
    ],
    "dung_chung": true,
-   "trang_thai": "Chưa dựng",
+   "trang_thai": "Đã dựng, chờ QA",
    "diem_qa": null,
    "xep_loai": "",
    "loi_can_sua": [],
    "bang_chung_qa": "",
-   "tu_kiem_tra": ""
+   "tu_kiem_tra": "đã xem 4 mốc: chuỗi xoắn kép InstancedMesh phát sáng xoay, vòng quét chạy lên, nhãn A-T/G-C/STR/SNP bay quanh"
   },
   {
    "id": "FX019",
    "hang_muc": "Hiệu ứng hình ảnh",
    "ten": "Chớp sáng xa trên trời",
    "mo_ta": "Vệt chớp sáng ở chân trời, chiếu sáng mây trong chốc lát.",
-   "duong_dan": "",
-   "preview": "",
-   "nguon": "",
-   "giay_phep": "",
-   "nguon_goc": "",
+   "duong_dan": "cine3d/kinhdi/fx.js#FX019",
+   "preview": "cine3d/kinhdi/previews/FX019.jpg",
+   "nguon": "procedural three.js (kinhdi/fx.js: Points/InstancedMesh/shader GLSL tự viết)",
+   "giay_phep": "MIT (mã của dự án)",
+   "nguon_goc": "Mới",
    "tai_su_dung_tu": "",
    "video_su_dung": [
     "KA07",
@@ -6765,23 +7132,23 @@
     "KA23"
    ],
    "dung_chung": true,
-   "trang_thai": "Chưa dựng",
+   "trang_thai": "Đã dựng, chờ QA",
    "diem_qa": null,
    "xep_loai": "",
    "loi_can_sua": [],
    "bang_chung_qa": "",
-   "tu_kiem_tra": ""
+   "tu_kiem_tra": "đã xem 4 mốc: trời tối → cú chớp với tia sét gấp khúc, mây sáng lên theo khoảng cách, nhá lại rồi tắt dần; đồi đen viền chân trời"
   },
   {
    "id": "FX020",
    "hang_muc": "Hiệu ứng hình ảnh",
    "ten": "Nhấp nháy máy chiếu cổ",
    "mo_ta": "Khung hình rung, đốm cháy phim và tốc độ khung không đều.",
-   "duong_dan": "",
-   "preview": "",
-   "nguon": "",
-   "giay_phep": "",
-   "nguon_goc": "",
+   "duong_dan": "cine3d/kinhdi/fx.js#FX020",
+   "preview": "cine3d/kinhdi/previews/FX020.jpg",
+   "nguon": "procedural three.js (kinhdi/fx.js: Points/InstancedMesh/shader GLSL tự viết)",
+   "giay_phep": "MIT (mã của dự án)",
+   "nguon_goc": "Mới",
    "tai_su_dung_tu": "",
    "video_su_dung": [
     "KA06",
@@ -6789,23 +7156,23 @@
     "KA30"
    ],
    "dung_chung": true,
-   "trang_thai": "Chưa dựng",
+   "trang_thai": "Đã dựng, chờ QA",
    "diem_qa": null,
    "xep_loai": "",
    "loi_can_sua": [],
    "bang_chung_qa": "",
-   "tu_kiem_tra": ""
+   "tu_kiem_tra": "đã xem 4 mốc: độ sáng giật theo khung 18 fps, vệt xước dọc, đốm sáng, camera rung nhẹ, cuối cùng vết cháy phim lan (lỗ trắng viền cam, mép cháy nâu)"
   },
   {
    "id": "FX021",
    "hang_muc": "Hiệu ứng hình ảnh",
    "ten": "Bóng người dài trên tường",
    "mo_ta": "Bóng đổ méo kéo dài trên tường hoặc sàn, không lộ chủ thể.",
-   "duong_dan": "",
-   "preview": "",
-   "nguon": "",
-   "giay_phep": "",
-   "nguon_goc": "",
+   "duong_dan": "cine3d/kinhdi/fx.js#FX021",
+   "preview": "cine3d/kinhdi/previews/FX021.jpg",
+   "nguon": "procedural three.js (kinhdi/fx.js: Points/InstancedMesh/shader GLSL tự viết)",
+   "giay_phep": "MIT (mã của dự án)",
+   "nguon_goc": "Mới",
    "tai_su_dung_tu": "",
    "video_su_dung": [
     "KA04",
@@ -6818,46 +7185,48 @@
     "KA23"
    ],
    "dung_chung": true,
-   "trang_thai": "Chưa dựng",
+   "trang_thai": "Đã dựng, chờ QA",
    "diem_qa": null,
    "xep_loai": "",
    "loi_can_sua": [],
    "bang_chung_qa": "",
-   "tu_kiem_tra": ""
+   "tu_kiem_tra": "đã xem 4 mốc: bóng người đội mũ mặc áo dài bước dọc tường (ma-nơ-canh vô hình chỉ đổ bóng, không lộ chủ thể), tay chân đánh nhịp"
   },
   {
    "id": "FX022",
    "hang_muc": "Hiệu ứng hình ảnh",
    "ten": "Mặt nước gợn đêm",
    "mo_ta": "Mặt hồ hoặc sông phản chiếu ánh trăng, gợn lăn tăn.",
-   "duong_dan": "",
-   "preview": "",
-   "nguon": "",
-   "giay_phep": "",
-   "nguon_goc": "",
-   "tai_su_dung_tu": "",
+   "duong_dan": "cine3d/kinhdi/fx.js#FX022",
+   "preview": "cine3d/kinhdi/previews/FX022.jpg",
+   "nguon": "procedural three.js (kinhdi/fx.js: Points/InstancedMesh/shader GLSL tự viết)",
+   "giay_phep": "MIT (mã của dự án)",
+   "nguon_goc": "Điều chỉnh từ có sẵn",
+   "tai_su_dung_tu": "cine3d/engine/sets.js#skyDome (bầu trời sao)",
    "video_su_dung": [
     "KA20",
     "KA30"
    ],
    "dung_chung": true,
-   "trang_thai": "Chưa dựng",
+   "trang_thai": "Đã dựng, chờ QA",
    "diem_qa": null,
    "xep_loai": "",
-   "loi_can_sua": [],
+   "loi_can_sua": [
+    "mặt nước hơi xám"
+   ],
    "bang_chung_qa": "",
-   "tu_kiem_tra": ""
+   "tu_kiem_tra": "đã xem 4 mốc: mặt hồ lưới dịch đỉnh gợn sóng, dải trăng lấp lánh thay đổi, trời sao, bờ cây đen"
   },
   {
    "id": "FX023",
    "hang_muc": "Hiệu ứng hình ảnh",
    "ten": "Chuyển cảnh giấy cũ cháy viền",
    "mo_ta": "Khung hình co lại như trang giấy, viền xém nâu, lật sang cảnh mới.",
-   "duong_dan": "",
-   "preview": "",
-   "nguon": "",
-   "giay_phep": "",
-   "nguon_goc": "",
+   "duong_dan": "cine3d/kinhdi/fx.js#FX023",
+   "preview": "cine3d/kinhdi/previews/FX023.jpg",
+   "nguon": "procedural three.js (kinhdi/fx.js: Points/InstancedMesh/shader GLSL tự viết)",
+   "giay_phep": "MIT (mã của dự án)",
+   "nguon_goc": "Mới",
    "tai_su_dung_tu": "",
    "video_su_dung": [
     "KA03",
@@ -6868,23 +7237,23 @@
     "KA30"
    ],
    "dung_chung": true,
-   "trang_thai": "Chưa dựng",
+   "trang_thai": "Đã dựng, chờ QA",
    "diem_qa": null,
    "xep_loai": "",
    "loi_can_sua": [],
    "bang_chung_qa": "",
-   "tu_kiem_tra": ""
+   "tu_kiem_tra": "đã xem 4 mốc: ảnh cũ sepia cháy từ viền vào tâm (mép nâu, viền lửa cam, tàn bay) để lộ cảnh mới phía sau"
   },
   {
    "id": "FX024",
    "hang_muc": "Hiệu ứng hình ảnh",
    "ten": "Băng giá trên kính",
    "mo_ta": "Hoa văn băng giá lan dần trên kính cửa sổ.",
-   "duong_dan": "",
-   "preview": "",
-   "nguon": "",
-   "giay_phep": "",
-   "nguon_goc": "",
+   "duong_dan": "cine3d/kinhdi/fx.js#FX024",
+   "preview": "cine3d/kinhdi/previews/FX024.jpg",
+   "nguon": "procedural three.js (kinhdi/fx.js: Points/InstancedMesh/shader GLSL tự viết)",
+   "giay_phep": "MIT (mã của dự án)",
+   "nguon_goc": "Mới",
    "tai_su_dung_tu": "",
    "video_su_dung": [
     "KA01",
@@ -6892,36 +7261,36 @@
     "KA12"
    ],
    "dung_chung": true,
-   "trang_thai": "Chưa dựng",
+   "trang_thai": "Đã dựng, chờ QA",
    "diem_qa": null,
    "xep_loai": "",
    "loi_can_sua": [],
    "bang_chung_qa": "",
-   "tu_kiem_tra": ""
+   "tu_kiem_tra": "đã xem 4 mốc: băng giá lan từ khung vào giữa kính, hoa văn tinh thể, cảnh tuyết bên ngoài mờ dần"
   },
   {
    "id": "FX025",
    "hang_muc": "Hiệu ứng hình ảnh",
    "ten": "Hoàng hôn chuyển đêm",
    "mo_ta": "Bầu trời chuyển từ cam đỏ sang xanh đen bằng time-lapse.",
-   "duong_dan": "",
-   "preview": "",
-   "nguon": "",
-   "giay_phep": "",
-   "nguon_goc": "",
-   "tai_su_dung_tu": "",
+   "duong_dan": "cine3d/kinhdi/fx.js#FX025",
+   "preview": "cine3d/kinhdi/previews/FX025.jpg",
+   "nguon": "procedural three.js (kinhdi/fx.js: Points/InstancedMesh/shader GLSL tự viết)",
+   "giay_phep": "MIT (mã của dự án)",
+   "nguon_goc": "Điều chỉnh từ có sẵn",
+   "tai_su_dung_tu": "cine3d/engine/sets.js#skyDome (gradient + mặt trời + sao)",
    "video_su_dung": [
     "KA19",
     "KA21",
     "KA28"
    ],
    "dung_chung": true,
-   "trang_thai": "Chưa dựng",
+   "trang_thai": "Đã dựng, chờ QA",
    "diem_qa": null,
    "xep_loai": "",
    "loi_can_sua": [],
    "bang_chung_qa": "",
-   "tu_kiem_tra": ""
+   "tu_kiem_tra": "đã xem 4 mốc: bầu trời hoàng hôn cam → tím → đêm sao, mặt trời lặn, đèn cửa sổ bật lần lượt"
   },
   {
    "id": "AT001",
@@ -8126,7 +8495,7 @@
    "xep_loai": "",
    "loi_can_sua": [],
    "bang_chung_qa": "",
-   "tu_kiem_tra": "đo: -20.0 LUFS, TP -8.3 dBTP, 96.0 s, im lặng 0%, chênh mức đầu/cuối 0.06 dB (50 ms); chưa xem ảnh phổ"
+   "tu_kiem_tra": "đo: -20.0 LUFS, TP -8.3 dBTP, 96.0 s, im lặng 0%, chênh mức đầu/cuối 0.06 dB (50 ms); đã xem ảnh phổ: drone D1/D2/A2 dày 40–300 Hz với bội âm chuyển chậm, pad 150–1500 Hz đổi hợp âm 16 s, chuông xa thưa trên 2 kHz; không clip, không im lặng, nối vòng 0,06 dB"
   },
   {
    "id": "NH002",
@@ -8155,7 +8524,7 @@
    "xep_loai": "",
    "loi_can_sua": [],
    "bang_chung_qa": "",
-   "tu_kiem_tra": "đo: -19.9 LUFS, TP -4.2 dBTP, 60.63 s, im lặng 0%, chênh mức đầu/cuối 0.56 dB (50 ms); chưa xem ảnh phổ"
+   "tu_kiem_tra": "đo: -19.9 LUFS, TP -4.2 dBTP, 60.63 s, im lặng 0%, chênh mức đầu/cuối 0.56 dB (50 ms); đã xem ảnh phổ: cue photoreal hạ 4 cung, tối (phần lớn dưới 2 kHz), đuôi fade gốc đã cắt; LRA ban đầu 13,6 LU quá động → thêm nén chậm 2 s, còn 7,9 LU; nối crossfade 3 s mịn"
   },
   {
    "id": "NH003",
@@ -8177,7 +8546,7 @@
    "xep_loai": "",
    "loi_can_sua": [],
    "bang_chung_qa": "",
-   "tu_kiem_tra": "đo: -20.1 LUFS, TP -10.8 dBTP, 64.0 s, im lặng 0%, chênh mức đầu/cuối 0.08 dB (50 ms); chưa xem ảnh phổ"
+   "tu_kiem_tra": "đo: -20.1 LUFS, TP -10.8 dBTP, 64.0 s, im lặng 0%, chênh mức đầu/cuối 0.08 dB (50 ms); đã xem ảnh phổ: tuba/banjo/snare theo phách đều, kèn và clarinet 250–4500 Hz, rè/lạo xạo đĩa than mức thấp; không clip, L/R corr 0,71 (đơn âm kiểu đĩa cũ nhưng vẫn có không gian)"
   },
   {
    "id": "NH004",
@@ -8207,7 +8576,7 @@
    "xep_loai": "",
    "loi_can_sua": [],
    "bang_chung_qa": "",
-   "tu_kiem_tra": "đo: -20.0 LUFS, TP -5.3 dBTP, 80.0 s, im lặng 0%, chênh mức đầu/cuối 0.05 dB (50 ms); chưa xem ảnh phổ"
+   "tu_kiem_tra": "đo: -20.0 LUFS, TP -5.3 dBTP, 80.0 s, im lặng 0%, chênh mức đầu/cuối 0.05 dB (50 ms); đã xem ảnh phổ: cello móc đơn 80–1000 Hz đều, contrabass ngân, hi-hat chỉ có ở nửa sau (dải >5 kHz trống ở phần đầu là đúng ý đồ), violin tremolo cao"
   },
   {
    "id": "NH005",
@@ -8231,7 +8600,7 @@
    "xep_loai": "",
    "loi_can_sua": [],
    "bang_chung_qa": "",
-   "tu_kiem_tra": "đo: -20.0 LUFS, TP -8.0 dBTP, 80.0 s, im lặng 0%, chênh mức đầu/cuối 0.14 dB (50 ms); chưa xem ảnh phổ"
+   "tu_kiem_tra": "đo: -20.0 LUFS, TP -8.0 dBTP, 80.0 s, im lặng 0%, chênh mức đầu/cuối 0.14 dB (50 ms); đã xem ảnh phổ: pad sine 250–1500 Hz, chuông mỏng 2,4–5 kHz; thiếu nền trầm → thêm drone gốc hợp âm; lọc 7 kHz lớp chuông; vệt >5 kHz theo câu sáo là tiếng hơi thở của sáo"
   },
   {
    "id": "NH006",
@@ -8256,7 +8625,7 @@
    "xep_loai": "",
    "loi_can_sua": [],
    "bang_chung_qa": "",
-   "tu_kiem_tra": "đo: -20.0 LUFS, TP -7.5 dBTP, 96.0 s, im lặng 0%, chênh mức đầu/cuối 0.42 dB (50 ms); chưa xem ảnh phổ"
+   "tu_kiem_tra": "đo: -20.0 LUFS, TP -7.5 dBTP, 96.0 s, im lặng 0%, chênh mức đầu/cuối 0.42 dB (50 ms); đã xem ảnh phổ: drone Rê 70–400 Hz, cello câu dài, sóng xa dưới 1,8 kHz, chuông phao thưa; không clip, không im lặng"
   },
   {
    "id": "NH007",
@@ -8278,11 +8647,9 @@
    "trang_thai": "Đã dựng, chờ QA",
    "diem_qa": null,
    "xep_loai": "",
-   "loi_can_sua": [
-    "chỉ số đo chưa đạt"
-   ],
+   "loi_can_sua": [],
    "bang_chung_qa": "",
-   "tu_kiem_tra": "đo: -19.9 LUFS, TP -5.7 dBTP, 64.0 s, im lặng 2%, chênh mức đầu/cuối 23.92 dB (50 ms); chưa xem ảnh phổ"
+   "tu_kiem_tra": "đo: -19.9 LUFS, TP -5.7 dBTP, 64.0 s, im lặng 0%, chênh mức đầu/cuối 1.03 dB (50 ms); đã xem ảnh phổ: giai điệu răng lược 600 Hz–4 kHz, bè đệm 200–450 Hz; ban đầu ritardando tràn quá độ dài nên không có đoạn lên dây → rút còn 28 ô; thêm tiếng rít chìa vặn làm cầu nối, giữ điểm nối cố định (không xoay), chênh đầu/cuối 1,0 dB"
   },
   {
    "id": "NH008",
@@ -8306,7 +8673,7 @@
    "xep_loai": "",
    "loi_can_sua": [],
    "bang_chung_qa": "",
-   "tu_kiem_tra": "đo: -20.0 LUFS, TP -5.3 dBTP, 76.8 s, im lặng 0%, chênh mức đầu/cuối 0.17 dB (50 ms); chưa xem ảnh phổ"
+   "tu_kiem_tra": "đo: -20.0 LUFS, TP -5.3 dBTP, 76.8 s, im lặng 0%, chênh mức đầu/cuối 0.17 dB (50 ms); đã xem ảnh phổ: arpeggio có lọc quét, bass vuông dưới 700 Hz, snare nửa nhịp (vệt dọc đều), hi-hat khẽ; mức đều LRA 1,8"
   },
   {
    "id": "NH009",
@@ -8332,7 +8699,7 @@
    "xep_loai": "",
    "loi_can_sua": [],
    "bang_chung_qa": "",
-   "tu_kiem_tra": "đo: -20.0 LUFS, TP -7.8 dBTP, 80.0 s, im lặng 0%, chênh mức đầu/cuối 0.04 dB (50 ms); chưa xem ảnh phổ"
+   "tu_kiem_tra": "đo: -20.0 LUFS, TP -7.8 dBTP, 80.0 s, im lặng 0%, chênh mức đầu/cuối 0.04 dB (50 ms); đã xem ảnh phổ: harmonium 200–3000 Hz phồng theo ô nhịp, violin giai điệu; pizzicato trầm quá nổi (khối dưới 300 Hz) → giảm 45 %; dải 120–6500 Hz kiểu thu âm cũ"
   },
   {
    "id": "NH010",
@@ -8355,7 +8722,7 @@
    "xep_loai": "",
    "loi_can_sua": [],
    "bang_chung_qa": "",
-   "tu_kiem_tra": "đo: -20.0 LUFS, TP -6.0 dBTP, 96.0 s, im lặng 0%, chênh mức đầu/cuối 0.1 dB (50 ms); chưa xem ảnh phổ"
+   "tu_kiem_tra": "đo: -20.0 LUFS, TP -6.0 dBTP, 96.0 s, im lặng 0%, chênh mức đầu/cuối 0.1 dB (50 ms); đã xem ảnh phổ: pad sine tối giản, vocalise formant 500–1200 Hz; có cục to ở ~58 s và ~80 s (gió + câu hát) → chuẩn hóa từng câu hát, thu hẹp biên độ gió, giảm drone gốc; LRA 10,2 → 7,6"
   },
   {
    "id": "DH001",

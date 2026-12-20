@@ -1,0 +1,19 @@
+{
+ "id": "TP023",
+ "name": "Đồng phục cảnh sát Anh 1940s",
+ "buildMs": 81,
+ "tris": 15674,
+ "meshes": 100,
+ "size": [
+  16,
+  6.01,
+  16
+ ],
+ "times": [
+  0,
+  1
+ ],
+ "ok": true,
+ "renderMs": 1719,
+ "errors": []
+}

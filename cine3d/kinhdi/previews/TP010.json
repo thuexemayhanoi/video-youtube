@@ -1,0 +1,19 @@
+{
+ "id": "TP010",
+ "name": "Đồ nhạc công jazz 1919",
+ "buildMs": 91,
+ "tris": 13312,
+ "meshes": 91,
+ "size": [
+  16,
+  6.01,
+  16
+ ],
+ "times": [
+  0,
+  1
+ ],
+ "ok": true,
+ "renderMs": 2033,
+ "errors": []
+}

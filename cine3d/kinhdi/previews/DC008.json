@@ -1,18 +1,18 @@
 {
  "id": "DC008",
  "name": "Điện thoại quay số bakelite",
- "buildMs": 195,
- "tris": 5500,
- "meshes": 26,
+ "buildMs": 226,
+ "tris": 8460,
+ "meshes": 27,
  "size": [
-  13.08,
-  7.45,
-  10.06
+  13.21,
+  6.74,
+  8
  ],
  "times": [
   0
  ],
  "ok": true,
- "renderMs": 2049,
+ "renderMs": 2699,
  "errors": []
 }

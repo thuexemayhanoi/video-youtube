@@ -35,6 +35,23 @@ FX = {  # id: (self_check, issues, origin, reuse_of)
  'FX006': ('đã xem 4 mốc: vệt mưa xiên rơi, bắn tóe sát đất, giọt nước + vệt chảy trên kính phía trước camera, đèn đường nhòe xa', [], 'new', None),
  'FX007': ('đã xem 4 mốc: sóng chạy vào bờ, ngọn sóng trắng theo độ dốc, dải bọt ren tiến lùi trên cát, đá ven bờ', [], 'adapted', 'cine3d/engine/sets.js#island (ý tưởng biển dịch đỉnh, viết lại)'),
  'FX008': ('đã xem 4 mốc: hai tia đèn hải đăng quét vòng trong sương, khung cuối đèn tắt đột ngột (opts.offAt)', [], 'adapted', 'cine3d/engine/sets.js#island (biển) + kinhdi/lib/ptkit waterPlane'),
+ 'FX009': ('đã xem 4 mốc: 4 tấm lửa shader cộng màu chập chờn, tàn lửa bay lên, khói mỏng, đèn điểm cam dao động hắt lên khúc gỗ/lều', [], 'new', None),
+ 'FX010': ('đã xem 4 mốc: ký hiệu mật mã phát sáng bay lên từ tờ giấy, xoay, rồi xếp thành dòng giải mã có dấu tiếng Việt ("BẢN GIẢI MÃ", đổi bằng opts.text)', [], 'new', None),
+ 'FX011': ('đã xem 4 mốc: biển neon chớp theo nhịp lỗi, quầng sáng + vệt phản chiếu lật ngược gợn sóng trên đường ướt (opts.text, opts.color)', [], 'new', None),
+ 'FX012': ('đã xem 4 mốc: 2 đèn xoay đỏ/xanh quét lên hàng cây và tường, bóng đổ chạy theo; opts.colors cho Nhật (đỏ/đỏ); xe là khối tối không huy hiệu', ['thân xe tối giản'], 'new', None),
+ 'FX013': ('đã xem 4 mốc: tối → lóe trắng (đèn điểm + lớp phủ trắng) → lóa giảm dần, tông xám mờ sau flash', ['cảnh nền tối, máy ảnh khó nhận ra'], 'new', None),
+ 'FX014': ('đã xem 4 mốc: đèn bão trên bàn, cường độ và vị trí nguồn sáng dao động → độ sáng tường/bóng chai đổi giữa các khung', ['chuyển động bóng tinh tế, cần xem video để thấy rõ'], 'new', None),
+ 'FX015': ('đã xem 4 mốc: nhân vật minh họa trung tính (ma-nơ-canh, không danh tính) nhìn nghiêng, luồng hơi thở trắng phả ra theo chu kỳ, nền rừng tuyết', ['ma-nơ-canh khối đơn giản (nhân vật thật lấy từ NV)'], 'new', None),
+ 'FX016': ('đã xem 4 mốc: chữ phấn tiếng Việt có dấu hiện dần từ trái sang phải trên tường gạch, đầu phấn di chuyển, bụi phấn rơi (opts.text)', [], 'new', None),
+ 'FX017': ('đã xem 4 mốc: đường chia trượt từ phải vào giữa, nửa phải phủ sepia + hạt, nhãn "SỰ THẬT" / "TRUYỀN THUYẾT" hiện dần (lớp phủ dùng được trên mọi cảnh)', [], 'new', None),
+ 'FX018': ('đã xem 4 mốc: chuỗi xoắn kép InstancedMesh phát sáng xoay, vòng quét chạy lên, nhãn A-T/G-C/STR/SNP bay quanh', [], 'new', None),
+ 'FX019': ('đã xem 4 mốc: trời tối → cú chớp với tia sét gấp khúc, mây sáng lên theo khoảng cách, nhá lại rồi tắt dần; đồi đen viền chân trời', [], 'new', None),
+ 'FX020': ('đã xem 4 mốc: độ sáng giật theo khung 18 fps, vệt xước dọc, đốm sáng, camera rung nhẹ, cuối cùng vết cháy phim lan (lỗ trắng viền cam, mép cháy nâu)', [], 'new', None),
+ 'FX021': ('đã xem 4 mốc: bóng người đội mũ mặc áo dài bước dọc tường (ma-nơ-canh vô hình chỉ đổ bóng, không lộ chủ thể), tay chân đánh nhịp', [], 'new', None),
+ 'FX022': ('đã xem 4 mốc: mặt hồ lưới dịch đỉnh gợn sóng, dải trăng lấp lánh thay đổi, trời sao, bờ cây đen', ['mặt nước hơi xám'], 'adapted', 'cine3d/engine/sets.js#skyDome (bầu trời sao)'),
+ 'FX023': ('đã xem 4 mốc: ảnh cũ sepia cháy từ viền vào tâm (mép nâu, viền lửa cam, tàn bay) để lộ cảnh mới phía sau', [], 'new', None),
+ 'FX024': ('đã xem 4 mốc: băng giá lan từ khung vào giữa kính, hoa văn tinh thể, cảnh tuyết bên ngoài mờ dần', [], 'new', None),
+ 'FX025': ('đã xem 4 mốc: bầu trời hoàng hôn cam → tím → đêm sao, mặt trời lặn, đèn cửa sổ bật lần lượt', [], 'adapted', 'cine3d/engine/sets.js#skyDome (gradient + mặt trời + sao)'),
 }
 
 DH_SRC = 'vẽ bằng Python PIL (cine3d/kinhdi/graphics/make_dh.py), font DejaVu (Bitstream Vera/DejaVu license)'

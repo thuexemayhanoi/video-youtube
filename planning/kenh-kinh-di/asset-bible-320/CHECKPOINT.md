@@ -1,18 +1,18 @@
 # CHECKPOINT · Asset Bible 320
 
-Cập nhật 2026-12-20 15:55 UTC · nhánh `kenh-kinh-di/asset-bible-320` (tạo từ `kenh-kinh-di/matrix-30-vu-an`). Sinh bởi `tools/build_bible.py`.
+Cập nhật 2026-12-20 15:59 UTC · nhánh `kenh-kinh-di/asset-bible-320` (tạo từ `kenh-kinh-di/matrix-30-vu-an`). Sinh bởi `tools/build_bible.py`.
 
-**Tổng: 108/320 đã dựng · 96/320 đạt QA ≥ 5 · video có ánh xạ: 30/30.**
+**Tổng: 195/320 đã dựng · 130/320 đạt QA ≥ 5 · video có ánh xạ: 30/30.**
 
 | Hạng mục | Kế hoạch | Đã dựng | Đạt QA | Còn thiếu (ID) |
 |---|---|---|---|---|
-| NV Nhân vật 3D | 40 | 0 | 0 | NV001, NV002, NV003, NV004, NV005, NV006, NV007, NV008, NV009, NV010 … |
+| NV Nhân vật 3D | 40 | 40 | 34 | NV017, NV022, NV026, NV029, NV031, NV036 |
 | BC Bối cảnh 3D | 45 | 20 | 20 | BC021, BC022, BC023, BC024, BC025, BC026, BC027, BC028, BC029, BC030 … |
-| TP Trang phục | 30 | 0 | 0 | TP001, TP002, TP003, TP004, TP005, TP006, TP007, TP008, TP009, TP010 … |
+| TP Trang phục | 30 | 30 | 0 | TP001, TP002, TP003, TP004, TP005, TP006, TP007, TP008, TP009, TP010 … |
 | DC Đạo cụ, đồ vật | 75 | 20 | 18 | DC015, DC017, DC021, DC022, DC023, DC024, DC025, DC026, DC027, DC028 … |
 | PT Phương tiện | 15 | 15 | 15 | — |
 | HC Hoạt cảnh nhân vật | 30 | 0 | 0 | HC001, HC002, HC003, HC004, HC005, HC006, HC007, HC008, HC009, HC010 … |
-| FX Hiệu ứng hình ảnh | 25 | 8 | 8 | FX009, FX010, FX011, FX012, FX013, FX014, FX015, FX016, FX017, FX018 … |
+| FX Hiệu ứng hình ảnh | 25 | 25 | 8 | FX009, FX010, FX011, FX012, FX013, FX014, FX015, FX016, FX017, FX018 … |
 | AT Hiệu ứng âm thanh | 35 | 35 | 35 | — |
 | NH Nhạc nền | 10 | 10 | 0 | NH001, NH002, NH003, NH004, NH005, NH006, NH007, NH008, NH009, NH010 |
 | DH Đồ họa, bản đồ, hồ sơ | 15 | 0 | 0 | DH001, DH002, DH003, DH004, DH005, DH006, DH007, DH008, DH009, DH010 … |
@@ -26,6 +26,7 @@ Cập nhật 2026-12-20 15:55 UTC · nhánh `kenh-kinh-di/asset-bible-320` (tạ
 | 2 (AT001–AT020) | 2026-12-20 15:48 | 20 hiệu ứng âm thanh procedural, đo QA |  |
 | 3 (BC001–BC020) | 2026-12-20 15:53 | 20 bối cảnh + setkit.js; QA âm thanh siết lại (thông số ≤6,5 + Claude đọc phổ, trần 7,5) |  |
 | 4 (PT001–PT015, FX001–FX005) | 2026-12-20 15:55 | 15 phương tiện + 5 hiệu ứng, ptkit.js |  |
+| 5 (NV001–NV040) | 2026-12-20 15:59 | 40 nhân vật + rig người lớn human.js |  |
 
 ## Tiếp tục từ đây (phiên mới)
 

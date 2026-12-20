@@ -1,0 +1,891 @@
+[
+ {
+  "id": "NV001",
+  "name": "Nhà nghiên cứu dẫn chuyện",
+  "desc": "Người trưởng thành hiện đại, trung tính, mặc áo len xám, đeo kính, xuất hiện tại bàn hồ sơ trong mọi tập.",
+  "path": "cine3d/kinhdi/nv.js#NV001",
+  "preview": "cine3d/kinhdi/previews/NV001.jpg",
+  "source": "procedural three.js (kinhdi/lib/human.js, kinhdi/tp.js OUTFIT)",
+  "license": "MIT (mã của dự án)",
+  "origin": "new",
+  "reuse_of": "OUTFIT narrator (tp.js)",
+  "videos": [
+   "KA01",
+   "KA02",
+   "KA03",
+   "KA04",
+   "KA05",
+   "KA06",
+   "KA07",
+   "KA08",
+   "KA09",
+   "KA10",
+   "KA11",
+   "KA12",
+   "KA13",
+   "KA14",
+   "KA15",
+   "KA16",
+   "KA17",
+   "KA18",
+   "KA19",
+   "KA20",
+   "KA21",
+   "KA22",
+   "KA23",
+   "KA24",
+   "KA25",
+   "KA26",
+   "KA27",
+   "KA28",
+   "KA29",
+   "KA30"
+  ],
+  "shared": true,
+  "status": "built",
+  "tris": 15888,
+  "build_ms": 139,
+  "self_check": "đã xem preview: phụ nữ ~38 tuổi, tóc bob nâu, kính gọng mảnh, áo len xám cổ sơ mi, quần tối; tỷ lệ tự nhiên, đứng thả lỏng, 2 góc trước/sau rõ.",
+  "issues": [
+   "gấu áo len hơi loe ở hông",
+   "mặt tối giản, nhỏ trong khung toàn thân"
+  ]
+ },
+ {
+  "id": "NV002",
+  "name": "Người leo núi nam Liên Xô 1959",
+  "desc": "Sinh viên nam khoảng 20 tuổi, dáng gầy, tóc ngắn, mặc áo len dày, mang ba lô vải.",
+  "path": "cine3d/kinhdi/nv.js#NV002",
+  "preview": "cine3d/kinhdi/previews/NV002.jpg",
+  "source": "procedural three.js (kinhdi/lib/human.js, kinhdi/tp.js OUTFIT)",
+  "license": "MIT (mã của dự án)",
+  "origin": "new",
+  "reuse_of": "OUTFIT climberM",
+  "videos": [
+   "KA01"
+  ],
+  "shared": false,
+  "status": "built",
+  "tris": 15392,
+  "build_ms": 143,
+  "self_check": "đã xem preview: nam leo núi 1959, áo len cổ lọ xám-xanh, quần len, giày ủng, ba lô vải; env sương mù; tỷ lệ đúng.",
+  "issues": [
+   "ba lô dạng hộp đơn giản"
+  ]
+ },
+ {
+  "id": "NV003",
+  "name": "Người leo núi nữ Liên Xô 1959",
+  "desc": "Sinh viên nữ khoảng 20 tuổi, tóc tết, đội mũ len, mặc áo khoác trượt tuyết.",
+  "path": "cine3d/kinhdi/nv.js#NV003",
+  "preview": "cine3d/kinhdi/previews/NV003.jpg",
+  "source": "procedural three.js (kinhdi/lib/human.js, kinhdi/tp.js OUTFIT)",
+  "license": "MIT (mã của dự án)",
+  "origin": "new",
+  "reuse_of": "TP001 (biến thể nữ TP001f)",
+  "videos": [
+   "KA01"
+  ],
+  "shared": false,
+  "status": "built",
+  "tris": 21466,
+  "build_ms": 133,
+  "self_check": "đã xem preview: nữ leo núi 1959, áo khoác bạt ô liu có mũ trùm sau gáy, mũ len đỏ, găng đỏ, thắt lưng; tóc tết; env sương mù.",
+  "issues": [
+   "vạt áo khoác ngắn hơi phồng ở hông"
+  ]
+ },
+ {
+  "id": "NV004",
+  "name": "Nhân viên tìm kiếm Liên Xô",
+  "desc": "Nam trung niên, đội mũ lông có vành tai, mặc áo bông, cầm gậy dò tuyết.",
+  "path": "cine3d/kinhdi/nv.js#NV004",
+  "preview": "cine3d/kinhdi/previews/NV004.jpg",
+  "source": "procedural three.js (kinhdi/lib/human.js, kinhdi/tp.js OUTFIT)",
+  "license": "MIT (mã của dự án)",
+  "origin": "new",
+  "reuse_of": "OUTFIT searcher",
+  "videos": [
+   "KA01"
+  ],
+  "shared": false,
+  "status": "built",
+  "tris": 17290,
+  "build_ms": 216,
+  "self_check": "đã xem preview: nam tìm kiếm ~47 tuổi, áo khoác dày vải nhung kẻ, mũ lông, ria, cầm sào dò tuyết; env sương mù.",
+  "issues": [
+   "mũ lông đọc tối ở góc sau"
+  ]
+ },
+ {
+  "id": "NV005",
+  "name": "Cảnh sát Nam Úc 1948",
+  "desc": "Nam khoảng 40 tuổi, mặc quân phục cảnh sát Úc thập niên 1940, dáng chắc nịch.",
+  "path": "cine3d/kinhdi/nv.js#NV005",
+  "preview": "cine3d/kinhdi/previews/NV005.jpg",
+  "source": "procedural three.js (kinhdi/lib/human.js, kinhdi/tp.js OUTFIT)",
+  "license": "MIT (mã của dự án)",
+  "origin": "new",
+  "reuse_of": "TP004",
+  "videos": [
+   "KA02"
+  ],
+  "shared": false,
+  "status": "built",
+  "tris": 16770,
+  "build_ms": 93,
+  "self_check": "đã xem preview: cảnh sát Nam Úc 1948, quân phục xanh đậm cổ đứng, khuy đồng, mũ kepi, ria mép; tư thế đứng nghiêm thả lỏng.",
+  "issues": [
+   "thân áo hơi khối ở bụng"
+  ]
+ },
+ {
+  "id": "NV006",
+  "name": "Nhân chứng bãi biển Úc 1948",
+  "desc": "Cặp đôi trung niên dạo biển, mặc trang phục thường ngày thập niên 1940.",
+  "path": "cine3d/kinhdi/nv.js#NV006",
+  "preview": "cine3d/kinhdi/previews/NV006.jpg",
+  "source": "procedural three.js (kinhdi/lib/human.js, kinhdi/tp.js OUTFIT)",
+  "license": "MIT (mã của dự án)",
+  "origin": "new",
+  "reuse_of": "OUTFIT aus48m/aus48f",
+  "videos": [
+   "KA02"
+  ],
+  "shared": false,
+  "status": "built",
+  "tris": 22756,
+  "build_ms": 90,
+  "self_check": "đã xem preview: cặp nhân chứng bãi biển 1948: nam sơ mi trắng quần kaki dây đeo quần, mũ boater; nữ váy chấm hoa xanh, cầm túi xách; hai người tỷ lệ khác nhau.",
+  "issues": [
+   "dây đeo quần dạng sọc phẳng"
+  ]
+ },
+ {
+  "id": "NV007",
+  "name": "Du khách nữ bí ẩn 1970",
+  "desc": "Phụ nữ khoảng 30 tuổi, chỉ thấy bóng lưng, đội tóc giả màu sẫm, kéo vali; không lộ mặt.",
+  "path": "cine3d/kinhdi/nv.js#NV007",
+  "preview": "cine3d/kinhdi/previews/NV007.jpg",
+  "source": "procedural three.js (kinhdi/lib/human.js, kinhdi/tp.js OUTFIT)",
+  "license": "MIT (mã của dự án)",
+  "origin": "new",
+  "reuse_of": "TP005",
+  "videos": [
+   "KA03"
+  ],
+  "shared": false,
+  "status": "built",
+  "tris": 13408,
+  "build_ms": 80,
+  "self_check": "đã xem preview: nữ du khách 1970 nhìn từ sau (không lộ mặt, đúng mô tả bí ẩn), áo khoác dài nâu, khăn trùm, xách vali; góc 3/4 sau.",
+  "issues": [
+   "vali hơi gần vạt áo khi xoay"
+  ]
+ },
+ {
+  "id": "NV008",
+  "name": "Điều tra viên Na Uy 1970",
+  "desc": "Nam trung niên, mặc áo khoác dạ xám, đội mũ len, cầm sổ tay.",
+  "path": "cine3d/kinhdi/nv.js#NV008",
+  "preview": "cine3d/kinhdi/previews/NV008.jpg",
+  "source": "procedural three.js (kinhdi/lib/human.js, kinhdi/tp.js OUTFIT)",
+  "license": "MIT (mã của dự án)",
+  "origin": "new",
+  "reuse_of": "OUTFIT nor70",
+  "videos": [
+   "KA03"
+  ],
+  "shared": false,
+  "status": "built",
+  "tris": 18490,
+  "build_ms": 93,
+  "self_check": "đã xem preview: điều tra viên Na Uy 1970, áo măng tô vải tweed xám dài gối, mũ, cầm sổ; khuy cài.",
+  "issues": [
+   "vạt măng tô hơi loe"
+  ]
+ },
+ {
+  "id": "NV009",
+  "name": "Nông dân Bavaria 1920s",
+  "desc": "Nam lớn tuổi, râu rậm, mặc áo vải thô, đội mũ nỉ, cầm đèn dầu.",
+  "path": "cine3d/kinhdi/nv.js#NV009",
+  "preview": "cine3d/kinhdi/previews/NV009.jpg",
+  "source": "procedural three.js (kinhdi/lib/human.js, kinhdi/tp.js OUTFIT)",
+  "license": "MIT (mã của dự án)",
+  "origin": "new",
+  "reuse_of": "TP006",
+  "videos": [
+   "KA04"
+  ],
+  "shared": false,
+  "status": "built",
+  "tris": 14936,
+  "build_ms": 91,
+  "self_check": "đã xem preview: nông dân Bavaria 1920s, gi-lê nâu, sơ mi sáng, quần ống túm, ủng, mũ phớt nỉ, cầm đèn bão (có PointLight ấm).",
+  "issues": []
+ },
+ {
+  "id": "NV010",
+  "name": "Người hầu gái Bavaria 1920s",
+  "desc": "Phụ nữ trẻ, tóc búi, mặc váy tạp dề, mang túi hành lý nhỏ.",
+  "path": "cine3d/kinhdi/nv.js#NV010",
+  "preview": "cine3d/kinhdi/previews/NV010.jpg",
+  "source": "procedural three.js (kinhdi/lib/human.js, kinhdi/tp.js OUTFIT)",
+  "license": "MIT (mã của dự án)",
+  "origin": "new",
+  "reuse_of": "TP007",
+  "videos": [
+   "KA04"
+  ],
+  "shared": false,
+  "status": "built",
+  "tris": 12660,
+  "build_ms": 83,
+  "self_check": "đã xem preview: người hầu gái Đức 1920s, váy đen dài, tạp dề trắng có yếm, khăn choàng vai, tóc búi, cầm túi.",
+  "issues": [
+   "khăn choàng vai dạng khối"
+  ]
+ },
+ {
+  "id": "NV011",
+  "name": "Thám tử Mỹ 1960s–70s",
+  "desc": "Nam khoảng 45 tuổi, tóc chải gọn, mặc áo khoác, thắt cà vạt mảnh, dáng mệt mỏi.",
+  "path": "cine3d/kinhdi/nv.js#NV011",
+  "preview": "cine3d/kinhdi/previews/NV011.jpg",
+  "source": "procedural three.js (kinhdi/lib/human.js, kinhdi/tp.js OUTFIT)",
+  "license": "MIT (mã của dự án)",
+  "origin": "new",
+  "reuse_of": "TP009",
+  "videos": [
+   "KA05",
+   "KA11",
+   "KA12"
+  ],
+  "shared": true,
+  "status": "built",
+  "tris": 15544,
+  "build_ms": 90,
+  "self_check": "đã xem preview: nam trung niên áo khoác tweed nâu, sơ mi + cà vạt, tóc chải, dáng hơi cúi (mệt mỏi).",
+  "issues": []
+ },
+ {
+  "id": "NV012",
+  "name": "Phóng viên tòa soạn Mỹ",
+  "desc": "Nữ khoảng 30 tuổi, xắn tay áo sơ mi, kẹp bút chì sau tai; trang phục đổi theo thập niên 1940–60.",
+  "path": "cine3d/kinhdi/nv.js#NV012",
+  "preview": "cine3d/kinhdi/previews/NV012.jpg",
+  "source": "procedural three.js (kinhdi/lib/human.js, kinhdi/tp.js OUTFIT)",
+  "license": "MIT (mã của dự án)",
+  "origin": "new",
+  "reuse_of": "OUTFIT reporter",
+  "videos": [
+   "KA05",
+   "KA19",
+   "KA26"
+  ],
+  "shared": true,
+  "status": "built",
+  "tris": 13116,
+  "build_ms": 83,
+  "self_check": "đã xem preview: nữ phóng viên ~30, blouse trắng, chân váy xám dài bắp chân, tóc búi thấp đỏ nâu, bút chì sau tai.",
+  "issues": []
+ },
+ {
+  "id": "NV013",
+  "name": "Nhạc công jazz New Orleans 1919",
+  "desc": "Nam da màu trẻ, mặc gilet, thắt nơ, đội mũ boater, cầm kèn trumpet.",
+  "path": "cine3d/kinhdi/nv.js#NV013",
+  "preview": "cine3d/kinhdi/previews/NV013.jpg",
+  "source": "procedural three.js (kinhdi/lib/human.js, kinhdi/tp.js OUTFIT)",
+  "license": "MIT (mã của dự án)",
+  "origin": "new",
+  "reuse_of": "TP010",
+  "videos": [
+   "KA06"
+  ],
+  "shared": false,
+  "status": "built",
+  "tris": 14336,
+  "build_ms": 96,
+  "self_check": "đã xem preview: nhạc công jazz trẻ da nâu, gi-lê kẻ sọc, sơ mi trắng, mũ, cầm kèn trumpet bên hông.",
+  "issues": [
+   "kèn trumpet nhỏ trong khung toàn thân"
+  ]
+ },
+ {
+  "id": "NV014",
+  "name": "Cư dân nữ New Orleans 1919",
+  "desc": "Phụ nữ trung niên, mặc váy dài thập niên 1910, đứng bên cửa sổ.",
+  "path": "cine3d/kinhdi/nv.js#NV014",
+  "preview": "cine3d/kinhdi/previews/NV014.jpg",
+  "source": "procedural three.js (kinhdi/lib/human.js, kinhdi/tp.js OUTFIT)",
+  "license": "MIT (mã của dự án)",
+  "origin": "new",
+  "reuse_of": "TP011",
+  "videos": [
+   "KA06"
+  ],
+  "shared": false,
+  "status": "built",
+  "tris": 11904,
+  "build_ms": 81,
+  "self_check": "đã xem preview: phụ nữ ~46 tuổi, blouse trắng cổ đứng, váy dài nâu, tạp dề trắng ôm theo váy (đã sửa lỗi xuyên mesh), tóc búi, nét lo lắng.",
+  "issues": []
+ },
+ {
+  "id": "NV015",
+  "name": "Kỹ thuật viên điện tử Brazil 1966",
+  "desc": "Nam khoảng 30 tuổi, chỉ thấy bóng dáng từ xa, mặc suit và khoác áo mưa.",
+  "path": "cine3d/kinhdi/nv.js#NV015",
+  "preview": "cine3d/kinhdi/previews/NV015.jpg",
+  "source": "procedural three.js (kinhdi/lib/human.js, kinhdi/tp.js OUTFIT)",
+  "license": "MIT (mã của dự án)",
+  "origin": "new",
+  "reuse_of": "TP012",
+  "videos": [
+   "KA07"
+  ],
+  "shared": false,
+  "status": "built",
+  "tris": 18696,
+  "build_ms": 90,
+  "self_check": "đã xem preview: nam ~31 nhìn từ sau, áo mưa nhạt phủ suit, đúng vai trò nhân vật bí ẩn Brazil 1966.",
+  "issues": [
+   "áo mưa màu sáng hơi phẳng"
+  ]
+ },
+ {
+  "id": "NV016",
+  "name": "Cảnh sát Brazil 1966",
+  "desc": "Nam trung niên, mặc đồng phục kaki thập niên 1960, đội mũ kepi.",
+  "path": "cine3d/kinhdi/nv.js#NV016",
+  "preview": "cine3d/kinhdi/previews/NV016.jpg",
+  "source": "procedural three.js (kinhdi/lib/human.js, kinhdi/tp.js OUTFIT)",
+  "license": "MIT (mã của dự án)",
+  "origin": "new",
+  "reuse_of": "TP013",
+  "videos": [
+   "KA07"
+  ],
+  "shared": false,
+  "status": "built",
+  "tris": 11978,
+  "build_ms": 92,
+  "self_check": "đã xem preview: cảnh sát Brazil 1960s, áo kaki ngắn tay túi ngực, thắt lưng, mũ kepi, ria; đã sửa hở da ở vai.",
+  "issues": [
+   "mũ cùng màu áo nên ít nổi"
+  ]
+ },
+ {
+  "id": "NV017",
+  "name": "Thủy thủ thế kỷ 19",
+  "desc": "Nam rắn rỏi, râu quai nón, mặc áo len và áo dầu, đội mũ len.",
+  "path": "cine3d/kinhdi/nv.js#NV017",
+  "preview": "cine3d/kinhdi/previews/NV017.jpg",
+  "source": "procedural three.js (kinhdi/lib/human.js, kinhdi/tp.js OUTFIT)",
+  "license": "MIT (mã của dự án)",
+  "origin": "new",
+  "reuse_of": "TP014",
+  "videos": [
+   "KA08",
+   "KA09"
+  ],
+  "shared": true,
+  "status": "built",
+  "tris": 13030,
+  "build_ms": 134,
+  "self_check": "đã xem preview: thủy thủ thế kỷ 19, áo len xanh đen, quần vải sáng, mũ len, râu quai nón.",
+  "issues": [
+   "gấu áo sau hở nhẹ trên cạp quần"
+  ]
+ },
+ {
+  "id": "NV018",
+  "name": "Thuyền trưởng tàu buồm 1872",
+  "desc": "Nam khoảng 40 tuổi, râu tỉa gọn, mặc áo khoác hai hàng khuy màu xanh đậm.",
+  "path": "cine3d/kinhdi/nv.js#NV018",
+  "preview": "cine3d/kinhdi/previews/NV018.jpg",
+  "source": "procedural three.js (kinhdi/lib/human.js, kinhdi/tp.js OUTFIT)",
+  "license": "MIT (mã của dự án)",
+  "origin": "new",
+  "reuse_of": "TP015",
+  "videos": [
+   "KA08"
+  ],
+  "shared": false,
+  "status": "built",
+  "tris": 16450,
+  "build_ms": 93,
+  "self_check": "đã xem preview: thuyền trưởng 1870s, áo khoác hai hàng khuy đồng, cà vạt, mũ thuyền trưởng, râu tỉa.",
+  "issues": []
+ },
+ {
+  "id": "NV019",
+  "name": "Người gác hải đăng Scotland 1900",
+  "desc": "Nam ở nhiều độ tuổi (dùng 3 biến thể), mặc áo len, khoác áo mưa dầu.",
+  "path": "cine3d/kinhdi/nv.js#NV019",
+  "preview": "cine3d/kinhdi/previews/NV019.jpg",
+  "source": "procedural three.js (kinhdi/lib/human.js, kinhdi/tp.js OUTFIT)",
+  "license": "MIT (mã của dự án)",
+  "origin": "new",
+  "reuse_of": "TP016 + OUTFIT keeperKnit/keeperOld",
+  "videos": [
+   "KA09"
+  ],
+  "shared": false,
+  "status": "built",
+  "tris": 46490,
+  "build_ms": 108,
+  "self_check": "đã xem preview: 3 người gác hải đăng 3 độ tuổi (26/43/64): áo len, áo mưa dầu vàng, mũ sou'wester, tóc bạc/râu ở người già; xếp hàng.",
+  "issues": [
+   "áo mưa dầu xẻ trước loe rộng"
+  ]
+ },
+ {
+  "id": "NV020",
+  "name": "Cảnh sát Nhật 1980s–2000",
+  "desc": "Nam khoảng 35 tuổi, mặc đồng phục xanh, đeo găng trắng, dáng nghiêm.",
+  "path": "cine3d/kinhdi/nv.js#NV020",
+  "preview": "cine3d/kinhdi/previews/NV020.jpg",
+  "source": "procedural three.js (kinhdi/lib/human.js, kinhdi/tp.js OUTFIT)",
+  "license": "MIT (mã của dự án)",
+  "origin": "new",
+  "reuse_of": "TP017",
+  "videos": [
+   "KA10",
+   "KA18"
+  ],
+  "shared": true,
+  "status": "built",
+  "tris": 13050,
+  "build_ms": 90,
+  "self_check": "đã xem preview: cảnh sát Nhật, đồng phục xanh dương khuy kim loại, mũ kepi, găng trắng; đứng nghiêm.",
+  "issues": []
+ },
+ {
+  "id": "NV021",
+  "name": "Người mua sắm Nhật 1984",
+  "desc": "Phụ nữ nội trợ khoảng 40 tuổi, tóc uốn, xách giỏ đi chợ.",
+  "path": "cine3d/kinhdi/nv.js#NV021",
+  "preview": "cine3d/kinhdi/previews/NV021.jpg",
+  "source": "procedural three.js (kinhdi/lib/human.js, kinhdi/tp.js OUTFIT)",
+  "license": "MIT (mã của dự án)",
+  "origin": "new",
+  "reuse_of": "OUTFIT jp84f",
+  "videos": [
+   "KA10"
+  ],
+  "shared": false,
+  "status": "built",
+  "tris": 18572,
+  "build_ms": 86,
+  "self_check": "đã xem preview: phụ nữ Nhật 1984 ~41, tóc uốn, áo khoác be ngắn, chân váy xám, cầm giỏ mây.",
+  "issues": []
+ },
+ {
+  "id": "NV022",
+  "name": "Hành khách đeo kính râm 1971",
+  "desc": "Nam trung niên, mặc vest tối màu, đeo kính râm, khoác áo mưa; chỉ dựng theo vai trò, không theo chân dung người thật.",
+  "path": "cine3d/kinhdi/nv.js#NV022",
+  "preview": "cine3d/kinhdi/previews/NV022.jpg",
+  "source": "procedural three.js (kinhdi/lib/human.js, kinhdi/tp.js OUTFIT)",
+  "license": "MIT (mã của dự án)",
+  "origin": "new",
+  "reuse_of": "TP019",
+  "videos": [
+   "KA11"
+  ],
+  "shared": false,
+  "status": "built",
+  "tris": 19504,
+  "build_ms": 94,
+  "self_check": "đã xem preview: nam ~44 vest đen, sơ mi trắng cà vạt, áo mưa be dài; dáng thẳng.",
+  "issues": [
+   "áo mưa sáng hơi phẳng"
+  ]
+ },
+ {
+  "id": "NV023",
+  "name": "Tiếp viên hàng không 1971",
+  "desc": "Phụ nữ trẻ, mặc đồng phục tiếp viên thập niên 1970, tóc búi.",
+  "path": "cine3d/kinhdi/nv.js#NV023",
+  "preview": "cine3d/kinhdi/previews/NV023.jpg",
+  "source": "procedural three.js (kinhdi/lib/human.js, kinhdi/tp.js OUTFIT)",
+  "license": "MIT (mã của dự án)",
+  "origin": "new",
+  "reuse_of": "TP020",
+  "videos": [
+   "KA11"
+  ],
+  "shared": false,
+  "status": "built",
+  "tris": 12520,
+  "build_ms": 82,
+  "self_check": "đã xem preview: nữ tiếp viên ~25, váy đồng phục xanh dương cổ sơ mi, thắt lưng, tóc búi thấp.",
+  "issues": []
+ },
+ {
+  "id": "NV024",
+  "name": "Thanh niên Mỹ 1978",
+  "desc": "Nam khoảng 25–30 tuổi, mặc áo khoác parka và quần jeans (dùng 5 biến thể).",
+  "path": "cine3d/kinhdi/nv.js#NV024",
+  "preview": "cine3d/kinhdi/previews/NV024.jpg",
+  "source": "procedural three.js (kinhdi/lib/human.js, kinhdi/tp.js OUTFIT)",
+  "license": "MIT (mã của dự án)",
+  "origin": "new",
+  "reuse_of": "TP021 + biến thể TP021b–e",
+  "videos": [
+   "KA12"
+  ],
+  "shared": false,
+  "status": "built",
+  "tris": 80460,
+  "build_ms": 118,
+  "self_check": "đã xem preview: nhóm 5 thanh niên 1970s (đa dạng màu da, kiểu tóc, chiều cao), áo khoác dù/len/da, quần jean, giày thể thao; khung rộng.",
+  "issues": [
+   "mặt nhỏ trong khung nhóm"
+  ]
+ },
+ {
+  "id": "NV025",
+  "name": "Cậu bé Anh 1943",
+  "desc": "Cậu bé 12–14 tuổi, mặc quần soóc, áo len, đội mũ lưỡi trai vải.",
+  "path": "cine3d/kinhdi/nv.js#NV025",
+  "preview": "cine3d/kinhdi/previews/NV025.jpg",
+  "source": "procedural three.js (kinhdi/lib/human.js, kinhdi/tp.js OUTFIT)",
+  "license": "MIT (mã của dự án)",
+  "origin": "new",
+  "reuse_of": "TP022",
+  "videos": [
+   "KA13"
+  ],
+  "shared": false,
+  "status": "built",
+  "tris": 14992,
+  "build_ms": 83,
+  "self_check": "đã xem preview: thiếu niên ~13 (tham số kid), áo len, quần soóc, tất cao, mũ lưỡi trai; tỷ lệ đầu/thân trẻ em hợp lý.",
+  "issues": []
+ },
+ {
+  "id": "NV026",
+  "name": "Cảnh sát Anh thời chiến",
+  "desc": "Nam trung niên, mặc đồng phục cảnh sát Anh thập niên 1940 và áo choàng.",
+  "path": "cine3d/kinhdi/nv.js#NV026",
+  "preview": "cine3d/kinhdi/previews/NV026.jpg",
+  "source": "procedural three.js (kinhdi/lib/human.js, kinhdi/tp.js OUTFIT)",
+  "license": "MIT (mã của dự án)",
+  "origin": "new",
+  "reuse_of": "TP023",
+  "videos": [
+   "KA13"
+  ],
+  "shared": false,
+  "status": "built",
+  "tris": 16162,
+  "build_ms": 88,
+  "self_check": "đã xem preview: cảnh sát Anh 1940s, áo choàng vai len đen (đã sửa áo choàng phồng/bóng), khuy bạc, mũ custodian.",
+  "issues": []
+ },
+ {
+  "id": "NV027",
+  "name": "Dược sĩ Mỹ 1982",
+  "desc": "Nữ khoảng 50 tuổi, mặc blouse trắng, đeo kính gọng to.",
+  "path": "cine3d/kinhdi/nv.js#NV027",
+  "preview": "cine3d/kinhdi/previews/NV027.jpg",
+  "source": "procedural three.js (kinhdi/lib/human.js, kinhdi/tp.js OUTFIT)",
+  "license": "MIT (mã của dự án)",
+  "origin": "new",
+  "reuse_of": "TP024",
+  "videos": [
+   "KA14"
+  ],
+  "shared": false,
+  "status": "built",
+  "tris": 16088,
+  "build_ms": 90,
+  "self_check": "đã xem preview: dược sĩ nữ ~51, áo blouse trắng (đã giảm cháy sáng), kính to, tóc bob xám.",
+  "issues": [
+   "áo trắng vẫn sáng mạnh dưới đèn studio"
+  ]
+ },
+ {
+  "id": "NV028",
+  "name": "Điều tra viên Mỹ 1970s–2020s",
+  "desc": "Nữ khoảng 40 tuổi, mặc blazer, đeo thẻ ngành; trang phục đổi theo thời kỳ.",
+  "path": "cine3d/kinhdi/nv.js#NV028",
+  "preview": "cine3d/kinhdi/previews/NV028.jpg",
+  "source": "procedural three.js (kinhdi/lib/human.js, kinhdi/tp.js OUTFIT)",
+  "license": "MIT (mã của dự án)",
+  "origin": "new",
+  "reuse_of": "OUTFIT investigatorF",
+  "videos": [
+   "KA12",
+   "KA14",
+   "KA23",
+   "KA25"
+  ],
+  "shared": true,
+  "status": "built",
+  "tris": 15728,
+  "build_ms": 109,
+  "self_check": "đã xem preview: nữ điều tra viên da nâu ~41, áo vest tối, sơ mi, tóc búi thấp, nét tập trung.",
+  "issues": []
+ },
+ {
+  "id": "NV029",
+  "name": "Nhà phát minh Pháp 1890",
+  "desc": "Nam khoảng 50 tuổi, râu rậm, mặc áo frock coat, dáng cao.",
+  "path": "cine3d/kinhdi/nv.js#NV029",
+  "preview": "cine3d/kinhdi/previews/NV029.jpg",
+  "source": "procedural three.js (kinhdi/lib/human.js, kinhdi/tp.js OUTFIT)",
+  "license": "MIT (mã của dự án)",
+  "origin": "new",
+  "reuse_of": "OUTFIT frock",
+  "videos": [
+   "KA15"
+  ],
+  "shared": false,
+  "status": "built",
+  "tris": 18100,
+  "build_ms": 96,
+  "self_check": "đã xem preview: quý ông thế kỷ 19 cao 1,86 m, áo frock coat đen dài gối, cravat, râu rậm, tóc thưa.",
+  "issues": []
+ },
+ {
+  "id": "NV030",
+  "name": "Thị dân nam thế kỷ 19",
+  "desc": "Nam trưởng thành, đội mũ chóp, mặc áo khoác dài, dùng làm người qua đường hoặc hành khách.",
+  "path": "cine3d/kinhdi/nv.js#NV030",
+  "preview": "cine3d/kinhdi/previews/NV030.jpg",
+  "source": "procedural three.js (kinhdi/lib/human.js, kinhdi/tp.js OUTFIT)",
+  "license": "MIT (mã của dự án)",
+  "origin": "new",
+  "reuse_of": "TP025",
+  "videos": [
+   "KA15",
+   "KA24",
+   "KA30"
+  ],
+  "shared": true,
+  "status": "built",
+  "tris": 18064,
+  "build_ms": 90,
+  "self_check": "đã xem preview: nam ~34 frock coat đen, mũ chóp cao, tóc mai dài, cravat nâu.",
+  "issues": []
+ },
+ {
+  "id": "NV031",
+  "name": "Cảnh sát London 1888",
+  "desc": "Nam khoảng 30 tuổi, mặc đồng phục bobby, đội mũ custodian cao.",
+  "path": "cine3d/kinhdi/nv.js#NV031",
+  "preview": "cine3d/kinhdi/previews/NV031.jpg",
+  "source": "procedural three.js (kinhdi/lib/human.js, kinhdi/tp.js OUTFIT)",
+  "license": "MIT (mã của dự án)",
+  "origin": "new",
+  "reuse_of": "TP026",
+  "videos": [
+   "KA17"
+  ],
+  "shared": false,
+  "status": "built",
+  "tris": 15878,
+  "build_ms": 114,
+  "self_check": "đã xem preview: cảnh sát London 1888 (bobby), áo cổ đứng xanh đen, khuy kim loại, thắt lưng, mũ custodian, ria mép.",
+  "issues": []
+ },
+ {
+  "id": "NV032",
+  "name": "Thị dân nữ thế kỷ 19",
+  "desc": "Phụ nữ trẻ, mặc váy dài, đội mũ bonnet, khoác khăn len.",
+  "path": "cine3d/kinhdi/nv.js#NV032",
+  "preview": "cine3d/kinhdi/previews/NV032.jpg",
+  "source": "procedural three.js (kinhdi/lib/human.js, kinhdi/tp.js OUTFIT)",
+  "license": "MIT (mã của dự án)",
+  "origin": "new",
+  "reuse_of": "TP027",
+  "videos": [
+   "KA17",
+   "KA24",
+   "KA30"
+  ],
+  "shared": true,
+  "status": "built",
+  "tris": 13378,
+  "build_ms": 135,
+  "self_check": "đã xem preview: phụ nữ trẻ thế kỷ 19, váy dài tím mận có độn sau (bustle), khăn choàng, mũ bonnet (đã sửa mũ che nửa mặt), tóc búi.",
+  "issues": [
+   "khăn choàng dạng khối"
+  ]
+ },
+ {
+  "id": "NV033",
+  "name": "Cư dân thị trấn Mỹ 1880s–1910s",
+  "desc": "Nam và nữ trung niên mặc đồ lao động, dùng làm người dân thị trấn.",
+  "path": "cine3d/kinhdi/nv.js#NV033",
+  "preview": "cine3d/kinhdi/previews/NV033.jpg",
+  "source": "procedural three.js (kinhdi/lib/human.js, kinhdi/tp.js OUTFIT)",
+  "license": "MIT (mã của dự án)",
+  "origin": "new",
+  "reuse_of": "OUTFIT townM/townF",
+  "videos": [
+   "KA16",
+   "KA24",
+   "KA29"
+  ],
+  "shared": true,
+  "status": "built",
+  "tris": 26946,
+  "build_ms": 116,
+  "self_check": "đã xem preview: cặp vợ chồng thị trấn thế kỷ 19: nam gi-lê, quần ống túm, râu rậm; nữ áo kẻ caro, tạp dề, váy dài.",
+  "issues": []
+ },
+ {
+  "id": "NV034",
+  "name": "Điều tra viên Mỹ thập niên 1940",
+  "desc": "Nam khoảng 40 tuổi, mặc vest, đội mũ fedora, cầm sổ tay, mặt nghiêm.",
+  "path": "cine3d/kinhdi/nv.js#NV034",
+  "preview": "cine3d/kinhdi/previews/NV034.jpg",
+  "source": "procedural three.js (kinhdi/lib/human.js, kinhdi/tp.js OUTFIT)",
+  "license": "MIT (mã của dự án)",
+  "origin": "new",
+  "reuse_of": "TP008",
+  "videos": [
+   "KA19",
+   "KA26",
+   "KA27"
+  ],
+  "shared": true,
+  "status": "built",
+  "tris": 19384,
+  "build_ms": 134,
+  "self_check": "đã xem preview: thám tử ~41, áo măng tô be hai hàng khuy, cà vạt, mũ, tay trái nâng sổ ghi chép.",
+  "issues": []
+ },
+ {
+  "id": "NV035",
+  "name": "Thiếu niên cắm trại Phần Lan 1960",
+  "desc": "Thiếu niên nam và nữ khoảng 15–18 tuổi, mặc áo len, dáng tự nhiên.",
+  "path": "cine3d/kinhdi/nv.js#NV035",
+  "preview": "cine3d/kinhdi/previews/NV035.jpg",
+  "source": "procedural three.js (kinhdi/lib/human.js, kinhdi/tp.js OUTFIT)",
+  "license": "MIT (mã của dự án)",
+  "origin": "new",
+  "reuse_of": "TP028 + TP028f",
+  "videos": [
+   "KA20"
+  ],
+  "shared": false,
+  "status": "built",
+  "tris": 31466,
+  "build_ms": 164,
+  "self_check": "đã xem preview: cặp thiếu niên Phần Lan 1960 đi cắm trại: nam áo gió xanh nhạt, nữ áo len hoa văn Bắc Âu, mũ len đỏ, tóc tết vàng.",
+  "issues": []
+ },
+ {
+  "id": "NV036",
+  "name": "Cảnh sát Phần Lan 1960",
+  "desc": "Nam trung niên, mặc đồng phục tối màu, đội mũ kepi.",
+  "path": "cine3d/kinhdi/nv.js#NV036",
+  "preview": "cine3d/kinhdi/previews/NV036.jpg",
+  "source": "procedural three.js (kinhdi/lib/human.js, kinhdi/tp.js OUTFIT)",
+  "license": "MIT (mã của dự án)",
+  "origin": "new",
+  "reuse_of": "OUTFIT fin60police",
+  "videos": [
+   "KA20"
+  ],
+  "shared": false,
+  "status": "built",
+  "tris": 15386,
+  "build_ms": 87,
+  "self_check": "đã xem preview: cảnh sát Phần Lan 1960, đồng phục tối cổ sơ mi, cà vạt, mũ kepi; đứng nghiêm.",
+  "issues": [
+   "đồng phục tối, chi tiết ít nổi"
+  ]
+ },
+ {
+  "id": "NV037",
+  "name": "Người đàn ông lớn tuổi Sligo 2009",
+  "desc": "Nam khoảng 60 tuổi, chỉ thấy bóng lưng, đội mũ lưỡi trai, xách túi nilon.",
+  "path": "cine3d/kinhdi/nv.js#NV037",
+  "preview": "cine3d/kinhdi/previews/NV037.jpg",
+  "source": "procedural three.js (kinhdi/lib/human.js, kinhdi/tp.js OUTFIT)",
+  "license": "MIT (mã của dự án)",
+  "origin": "new",
+  "reuse_of": "TP029",
+  "videos": [
+   "KA21"
+  ],
+  "shared": false,
+  "status": "built",
+  "tris": 15658,
+  "build_ms": 148,
+  "self_check": "đã xem preview: đàn ông lớn tuổi ~61 nhìn từ sau, áo khoác tối, mũ lưỡi trai, xách túi nilon; tóc bạc dưới mũ.",
+  "issues": []
+ },
+ {
+  "id": "NV038",
+  "name": "Gia đình Mỹ chuyển nhà",
+  "desc": "Cha mẹ và hai con dạng bóng mờ, không lộ mặt; trang phục đổi theo năm 1975 hoặc 2014.",
+  "path": "cine3d/kinhdi/nv.js#NV038",
+  "preview": "cine3d/kinhdi/previews/NV038.jpg",
+  "source": "procedural three.js (kinhdi/lib/human.js, kinhdi/tp.js OUTFIT)",
+  "license": "MIT (mã của dự án)",
+  "origin": "new",
+  "reuse_of": "OUTFIT fam75m/f/boy/girl",
+  "videos": [
+   "KA22",
+   "KA23"
+  ],
+  "shared": true,
+  "status": "built",
+  "tris": 49128,
+  "build_ms": 99,
+  "self_check": "đã xem preview: gia đình 4 người dạng bóng đen (silhouette) trong sương — bố, mẹ, 2 con; minh họa trung tính không lộ danh tính.",
+  "issues": []
+ },
+ {
+  "id": "NV039",
+  "name": "Nhà khoa học phả hệ ADN 2022",
+  "desc": "Nữ khoảng 35 tuổi, mặc áo lab, đeo găng tay xanh, tóc buộc.",
+  "path": "cine3d/kinhdi/nv.js#NV039",
+  "preview": "cine3d/kinhdi/previews/NV039.jpg",
+  "source": "procedural three.js (kinhdi/lib/human.js, kinhdi/tp.js OUTFIT)",
+  "license": "MIT (mã của dự án)",
+  "origin": "new",
+  "reuse_of": "OUTFIT lab",
+  "videos": [
+   "KA02",
+   "KA25"
+  ],
+  "shared": true,
+  "status": "built",
+  "tris": 16908,
+  "build_ms": 98,
+  "self_check": "đã xem preview: nhà khoa học nữ ~35, áo blouse phòng lab, găng xanh, kính, thẻ tên.",
+  "issues": [
+   "áo trắng sáng mạnh"
+  ]
+ },
+ {
+  "id": "NV040",
+  "name": "Cảnh sát Ý 1970s–80s",
+  "desc": "Nam khoảng 40 tuổi, mặc đồng phục carabinieri đen có sọc đỏ.",
+  "path": "cine3d/kinhdi/nv.js#NV040",
+  "preview": "cine3d/kinhdi/previews/NV040.jpg",
+  "source": "procedural three.js (kinhdi/lib/human.js, kinhdi/tp.js OUTFIT)",
+  "license": "MIT (mã của dự án)",
+  "origin": "new",
+  "reuse_of": "TP030",
+  "videos": [
+   "KA28"
+  ],
+  "shared": false,
+  "status": "built",
+  "tris": 15686,
+  "build_ms": 88,
+  "self_check": "đã xem preview: cảnh sát Ý 1970s–80s, đồng phục đen, dải chéo trắng, thắt lưng trắng, sọc đỏ ống quần (đã sửa sọc lơ lửng), mũ kepi viền đỏ.",
+  "issues": []
+ }
+]

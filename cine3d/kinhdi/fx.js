@@ -454,7 +454,7 @@ export const ASSETS = {
   FX019: { name: 'Chớp sáng xa ở chân trời, rọi sáng mây', build(K, o = {}) {
     const G = new THREE.Group(); const hm = hemi(G, '#1a2234', '#06070a', .25);
     const hills = new THREE.Mesh(new THREE.PlaneGeometry(200, 60, 80, 1), M('ground', '#07090c')); const hp = hills.geometry.attributes.position; for (let i = 0; i < hp.count; i++) if (hp.getY(i) > 0) hp.setY(i, 2 + noise1(hp.getX(i) * .08, 3) * 4 + noise1(hp.getX(i) * .3, 4)); hills.position.set(0, -2, -60); G.add(hills);
-    const ground = new THREE.Mesh(new THREE.PlaneGeometry(200, 120), M('ground', '#040506')); ground.rotation.x = -Math.PI / 2; G.add(ground);
+    const ground = new THREE.Mesh(new THREE.PlaneGeometry(200, 120), new THREE.MeshBasicMaterial({ color: '#06070a' })); ground.rotation.x = -Math.PI / 2; G.add(ground);
     const clouds = new THREE.Group(), r = rng(4), CM = []; for (let i = 0; i < 40; i++) { const m = new THREE.SpriteMaterial({ map: puffTex(), color: '#2a3040', transparent: true, opacity: .9, depthWrite: false }); const s = new THREE.Sprite(m); const sc = 18 + r() * 25; s.scale.set(sc * 1.8, sc * .6, 1); s.position.set(-90 + r() * 180, 16 + r() * 14, -80 - r() * 40); clouds.add(s); CM.push({ m, d: Math.abs(s.position.x - 20) }); } G.add(clouds);
     // tia chớp: đường gấp khúc ngẫu nhiên (tạo lại cho mỗi cú chớp)
     const bolt = new THREE.Group(); G.add(bolt); const bm = new THREE.LineBasicMaterial({ color: '#e8f0ff', transparent: true, opacity: 1 });
@@ -512,12 +512,12 @@ export const ASSETS = {
 
   // ------------------------------------------------------------- FX022 mặt nước gợn đêm
   FX022: { name: 'Mặt hồ đêm gợn lăn tăn phản chiếu trăng', build(K, o = {}) {
-    const G = new THREE.Group(); hemi(G, '#1a2438', '#05060a', .2); const moonL = dirLight(G, '#cdd8ee', 1.3, [0, 10, -40], 30);
-    const sky = skyDome('#050814', '#1a2440', '#050608', [0, .25, -1], '#e8eeff', .015); sky.userData.u.stars.value = .8; G.add(sky);
-    const moon = new THREE.Mesh(new THREE.CircleGeometry(4, 32), new THREE.MeshBasicMaterial({ color: '#f2f4ff', fog: false })); moon.position.set(0, 26, -110); G.add(moon);
-    const halo = new THREE.Sprite(new THREE.SpriteMaterial({ map: dotTex(), color: '#8090c0', transparent: true, opacity: .5, fog: false, depthWrite: false, blending: THREE.AdditiveBlending })); halo.scale.set(30, 30, 1); halo.position.copy(moon.position); G.add(halo);
+    const G = new THREE.Group(); hemi(G, '#1a2438', '#05060a', .2); const moonL = dirLight(G, '#cdd8ee', .7, [0, 10, -40], 30);
+    const sky = skyDome('#03050c', '#121a30', '#050608', [0, .25, -1], '#2a3450', .006); sky.userData.u.stars.value = .8; G.add(sky);
+    const moon = new THREE.Mesh(new THREE.CircleGeometry(2.6, 32), new THREE.MeshBasicMaterial({ color: '#cdd4e6', fog: false })); moon.position.set(0, 26, -110); G.add(moon);
+    const halo = new THREE.Sprite(new THREE.SpriteMaterial({ map: dotTex(), color: '#5a6890', transparent: true, opacity: .22, fog: false, depthWrite: false, blending: THREE.AdditiveBlending })); halo.scale.set(16, 16, 1); halo.position.copy(moon.position); G.add(halo);
     const g = new THREE.PlaneGeometry(120, 120, 160, 160); g.rotateX(-Math.PI / 2); const p = g.attributes.position, base = Float32Array.from(p.array);
-    const water = new THREE.Mesh(g, new THREE.MeshPhysicalMaterial({ color: '#05080e', roughness: .12, metalness: .9, clearcoat: 1, clearcoatRoughness: .05 })); G.add(water);
+    const water = new THREE.Mesh(g, new THREE.MeshPhysicalMaterial({ color: '#03050a', roughness: .3, metalness: .5, clearcoat: 1, clearcoatRoughness: .04 })); G.add(water);
     const shore = new THREE.Mesh(new THREE.PlaneGeometry(200, 30, 60, 1), M('ground', '#06080a')); const sp = shore.geometry.attributes.position; for (let i = 0; i < sp.count; i++) if (sp.getY(i) > 0) sp.setY(i, 15 + 3 + noise1(sp.getX(i) * .05, 2) * 5); shore.position.set(0, -15, -60); G.add(shore);
     trees(G, 30, 11, { rx: [-50, 50], rz: [-62, -56], col: '#05070a' });
     // lấp lánh trên dải trăng
@@ -568,11 +568,11 @@ export const ASSETS = {
         float n(vec2 p){ vec2 i = floor(p), f = fract(p); f = f*f*(3.-2.*f); return mix(mix(h(i), h(i+vec2(1,0)), f.x), mix(h(i+vec2(0,1)), h(i+vec2(1,1)), f.x), f.y); }
         float fb(vec2 p){ float s = 0., a = .5; for (int i = 0; i < 6; i++){ s += a * n(p); p = p * 2.1 + vec2(1.7, 9.2); a *= .5; } return s; }
         float fern(vec2 p){ float s = 0.; for (int i = 0; i < 4; i++){ p = abs(fract(p * 1.9) - .5); s += smoothstep(.06, .0, min(p.x, p.y) - .002) * .4; } return s; }
-        void main(){ vec2 uv = vUv; float e = min(min(uv.x, 1. - uv.x), min(uv.y, 1. - uv.y)); float grow = prog * .55;
+        void main(){ vec2 uv = vUv; float e = min(min(uv.x, 1. - uv.x), min(uv.y, 1. - uv.y)); float grow = prog * .36;
           float f = fb(uv * 7.); float front = e - grow + (f - .5) * .18;
           float cover = smoothstep(.02, -.02, front); float cryst = fern(uv * 6. + f * 2.) * smoothstep(.1, -.02, front);
-          float a = cover * (.45 + .4 * fb(uv * 30.)) + cryst * .5; vec3 c = vec3(.86, .92, 1.);
-          gl_FragColor = vec4(c, clamp(a, 0., .92)); }` }));
+          float a = cover * (.28 + .32 * fb(uv * 30.)) * (.5 + .5 * smoothstep(.0, .2, grow - e + .1)) + cryst * .55; vec3 c = vec3(.86, .92, 1.);
+          gl_FragColor = vec4(c, clamp(a, 0., .85)); }` }));
     frost.position.set(0, 1.55, .02); G.add(frost);
     const glassP = new THREE.Mesh(new THREE.PlaneGeometry(2.4, 2.0), new THREE.MeshPhysicalMaterial({ color: '#a8b8c8', roughness: .05, transparent: true, opacity: .12 })); glassP.position.set(0, 1.55, .0); G.add(glassP);
     const fall = boxParticles(1500, [-10, 10, 0, 8, -20, -2], { size: .06, color: '#eef2f8', opacity: .8, vel: [.5, -1, 0], seed: 9 }); G.add(fall); setShadow(frame);

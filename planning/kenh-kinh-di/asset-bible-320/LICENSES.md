@@ -17,10 +17,12 @@ Mọi tài sản đều dựng procedural bằng mã của dự án, tự sáng 
 
 | Giấy phép | Nguồn | Số lượng | ID |
 |---|---|---|---|
+| MIT (mã của dự án) | procedural three.js (kinhdi/lib/human.js, kinhdi/tp.js OUTFIT) | 40 | NV001, NV002, NV003, NV004, NV005, NV006, NV007, NV008, NV009, NV010, NV011, NV012 … |
+| MIT (mã của dự án) | procedural three.js (kinhdi/lib/human.js) | 30 | TP001, TP002, TP003, TP004, TP005, TP006, TP007, TP008, TP009, TP010, TP011, TP012 … |
+| MIT (mã của dự án) | procedural three.js (kinhdi/fx.js: Points/InstancedMesh/shader GLSL tự viết) | 25 | FX001, FX002, FX003, FX004, FX005, FX006, FX007, FX008, FX009, FX010, FX011, FX012 … |
 | MIT (mã của dự án) | procedural three.js (kinhdi/dc.js + kinhdi/lib/propkit.js), chữ/ký hiệu tự sáng tác bằng canvas | 20 | DC001, DC002, DC003, DC004, DC005, DC006, DC007, DC008, DC009, DC010, DC011, DC012 … |
 | MIT (mã dự án) | procedural three.js (cine3d/kinhdi/lib/setkit.js; skyDome từ cine3d/engine/sets.js) | 19 | BC002, BC003, BC004, BC005, BC006, BC007, BC008, BC009, BC010, BC011, BC012, BC013 … |
 | MIT (mã của dự án) | procedural three.js (kinhdi/pt.js + kinhdi/lib/ptkit.js), không logo/huy hiệu thật | 15 | PT001, PT002, PT003, PT004, PT005, PT006, PT007, PT008, PT009, PT010, PT011, PT012 … |
-| MIT (mã của dự án) | procedural three.js (kinhdi/fx.js: Points/InstancedMesh/shader GLSL tự viết) | 8 | FX001, FX002, FX003, FX004, FX005, FX006, FX007, FX008 |
 | CC0 (Poly Haven) + MIT (mã dự án) | engine/sets.js desk (Poly Haven CC0: tea_set_01, desk_lamp_arm_01, vân gỗ walnut) + thêm hồ sơ/bảng ghim/ghế procedural | 1 | BC001 |
 | MIT (mã dự án), âm thanh thuộc dự án | procedural numpy (kinhdi/audio/sfx.py#AT001, dsp.py) | 1 | AT001 |
 | MIT (mã dự án), âm thanh thuộc dự án | procedural numpy (kinhdi/audio/sfx.py#AT002, dsp.py) | 1 | AT002 |

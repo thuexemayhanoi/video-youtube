@@ -1,7 +1,7 @@
 {
  "id": "DC014",
  "name": "Ảnh đen trắng mờ",
- "buildMs": 202,
+ "buildMs": 178,
  "tris": 1252,
  "meshes": 20,
  "size": [
@@ -13,6 +13,6 @@
   0
  ],
  "ok": true,
- "renderMs": 1444,
+ "renderMs": 1397,
  "errors": []
 }

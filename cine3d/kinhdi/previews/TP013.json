@@ -1,0 +1,19 @@
+{
+ "id": "TP013",
+ "name": "Đồng phục cảnh sát Brazil 1960s",
+ "buildMs": 107,
+ "tris": 11490,
+ "meshes": 82,
+ "size": [
+  16,
+  6.01,
+  16
+ ],
+ "times": [
+  0,
+  1
+ ],
+ "ok": true,
+ "renderMs": 3116,
+ "errors": []
+}

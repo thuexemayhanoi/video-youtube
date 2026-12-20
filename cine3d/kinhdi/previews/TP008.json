@@ -1,0 +1,19 @@
+{
+ "id": "TP008",
+ "name": "Vest & fedora Mỹ 1940s",
+ "buildMs": 98,
+ "tris": 19080,
+ "meshes": 125,
+ "size": [
+  16,
+  6.01,
+  16
+ ],
+ "times": [
+  0,
+  1
+ ],
+ "ok": true,
+ "renderMs": 2240,
+ "errors": []
+}

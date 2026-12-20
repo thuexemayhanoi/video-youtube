@@ -1,0 +1,638 @@
+[
+ {
+  "id": "TP001",
+  "name": "Áo trượt tuyết Liên Xô 1959",
+  "desc": "Áo khoác vải bạt có mũ trùm, quần len, găng len.",
+  "path": "cine3d/kinhdi/tp.js#TP001",
+  "preview": "cine3d/kinhdi/previews/TP001.jpg",
+  "source": "procedural three.js (kinhdi/lib/human.js)",
+  "license": "MIT (mã của dự án)",
+  "origin": "new",
+  "reuse_of": null,
+  "videos": [
+   "KA01"
+  ],
+  "shared": false,
+  "status": "built",
+  "tris": 18736,
+  "build_ms": 96,
+  "self_check": "đã xem preview: áo khoác vải bạt ô liu có mũ trùm sau gáy, túi, thắt lưng, quần len xám, găng len; mặc trên ma-nơ-canh nam, nhìn rõ trước/sau.",
+  "issues": [
+   "vạt áo ngắn hơi phồng ở hông"
+  ]
+ },
+ {
+  "id": "TP002",
+  "name": "Đồ len mỏng đi tất",
+  "desc": "Áo len mỏng, quần nỉ và tất len, không đi giày.",
+  "path": "cine3d/kinhdi/tp.js#TP002",
+  "preview": "cine3d/kinhdi/previews/TP002.jpg",
+  "source": "procedural three.js (kinhdi/lib/human.js)",
+  "license": "MIT (mã của dự án)",
+  "origin": "new",
+  "reuse_of": null,
+  "videos": [
+   "KA01"
+  ],
+  "shared": false,
+  "status": "built",
+  "tris": 11820,
+  "build_ms": 120,
+  "self_check": "đã xem preview: áo len mỏng xám dệt kim, quần len, đi tất len (không giày) đúng mô tả; 2 góc rõ.",
+  "issues": []
+ },
+ {
+  "id": "TP003",
+  "name": "Suit Úc 1948 không nhãn",
+  "desc": "Bộ suit len xám nâu, áo len đan, cà vạt đỏ, toàn bộ nhãn đã bị cắt.",
+  "path": "cine3d/kinhdi/tp.js#TP003",
+  "preview": "cine3d/kinhdi/previews/TP003.jpg",
+  "source": "procedural three.js (kinhdi/lib/human.js)",
+  "license": "MIT (mã của dự án)",
+  "origin": "new",
+  "reuse_of": null,
+  "videos": [
+   "KA02"
+  ],
+  "shared": false,
+  "status": "built",
+  "tris": 16168,
+  "build_ms": 122,
+  "self_check": "đã xem preview: bộ suit vải tweed nâu nhạt 1948 hai khuy, sơ mi trắng, cà vạt đỏ, quần cùng màu, giày da; không nhãn mác.",
+  "issues": []
+ },
+ {
+  "id": "TP004",
+  "name": "Quân phục cảnh sát Úc 1940s",
+  "desc": "Áo khoác xanh đậm có khuy đồng và mũ có vành.",
+  "path": "cine3d/kinhdi/tp.js#TP004",
+  "preview": "cine3d/kinhdi/previews/TP004.jpg",
+  "source": "procedural three.js (kinhdi/lib/human.js)",
+  "license": "MIT (mã của dự án)",
+  "origin": "new",
+  "reuse_of": null,
+  "videos": [
+   "KA02"
+  ],
+  "shared": false,
+  "status": "built",
+  "tris": 16282,
+  "build_ms": 82,
+  "self_check": "đã xem preview: quân phục cảnh sát xanh đậm cổ đứng, 5 khuy đồng, túi ngực, thắt lưng, mũ kepi có huy hiệu.",
+  "issues": [
+   "thân áo hơi khối"
+  ]
+ },
+ {
+  "id": "TP005",
+  "name": "Áo khoác nữ châu Âu 1970",
+  "desc": "Áo dạ dáng chữ A, khăn trùm đầu, đi kèm tóc giả màu sẫm.",
+  "path": "cine3d/kinhdi/tp.js#TP005",
+  "preview": "cine3d/kinhdi/previews/TP005.jpg",
+  "source": "procedural three.js (kinhdi/lib/human.js)",
+  "license": "MIT (mã của dự án)",
+  "origin": "new",
+  "reuse_of": null,
+  "videos": [
+   "KA03"
+  ],
+  "shared": false,
+  "status": "built",
+  "tris": 13204,
+  "build_ms": 87,
+  "self_check": "đã xem preview: áo khoác nữ dài gối màu nâu bò, ve áo, 4 khuy, khăn trùm đầu, bốt; ma-nơ-canh nữ.",
+  "issues": []
+ },
+ {
+  "id": "TP006",
+  "name": "Đồ nông dân Bavaria 1920s",
+  "desc": "Áo vải thô, gilet len, quần dạ, ủng da và mũ nỉ.",
+  "path": "cine3d/kinhdi/tp.js#TP006",
+  "preview": "cine3d/kinhdi/previews/TP006.jpg",
+  "source": "procedural three.js (kinhdi/lib/human.js)",
+  "license": "MIT (mã của dự án)",
+  "origin": "new",
+  "reuse_of": null,
+  "videos": [
+   "KA04"
+  ],
+  "shared": false,
+  "status": "built",
+  "tris": 13636,
+  "build_ms": 92,
+  "self_check": "đã xem preview: đồ nông dân Bavaria: gi-lê nâu 5 khuy, sơ mi sáng, quần nâu, ủng, mũ phớt nỉ.",
+  "issues": []
+ },
+ {
+  "id": "TP007",
+  "name": "Váy hầu gái Đức 1920s",
+  "desc": "Váy len dài màu tối, tạp dề trắng và khăn choàng.",
+  "path": "cine3d/kinhdi/tp.js#TP007",
+  "preview": "cine3d/kinhdi/previews/TP007.jpg",
+  "source": "procedural three.js (kinhdi/lib/human.js)",
+  "license": "MIT (mã của dự án)",
+  "origin": "new",
+  "reuse_of": null,
+  "videos": [
+   "KA04"
+  ],
+  "shared": false,
+  "status": "built",
+  "tris": 12552,
+  "build_ms": 88,
+  "self_check": "đã xem preview: váy hầu gái đen dài, tạp dề trắng có yếm ôm theo váy, khăn choàng vai.",
+  "issues": [
+   "khăn choàng vai dạng khối"
+  ]
+ },
+ {
+  "id": "TP008",
+  "name": "Vest & fedora Mỹ 1940s",
+  "desc": "Vest hai hàng khuy màu xám, mũ fedora nỉ, áo trench.",
+  "path": "cine3d/kinhdi/tp.js#TP008",
+  "preview": "cine3d/kinhdi/previews/TP008.jpg",
+  "source": "procedural three.js (kinhdi/lib/human.js)",
+  "license": "MIT (mã của dự án)",
+  "origin": "new",
+  "reuse_of": null,
+  "videos": [
+   "KA19",
+   "KA26",
+   "KA27"
+  ],
+  "shared": true,
+  "status": "built",
+  "tris": 19080,
+  "build_ms": 98,
+  "self_check": "đã xem preview: áo măng tô be hai hàng khuy dài gối, sơ mi, cà vạt, mũ fedora, quần xám.",
+  "issues": [
+   "vạt măng tô hơi loe"
+  ]
+ },
+ {
+  "id": "TP009",
+  "name": "Đồ thám tử Mỹ 1960s–70s",
+  "desc": "Áo khoác vải tweed, sơ mi cổ nhọn, cà vạt mảnh.",
+  "path": "cine3d/kinhdi/tp.js#TP009",
+  "preview": "cine3d/kinhdi/previews/TP009.jpg",
+  "source": "procedural three.js (kinhdi/lib/human.js)",
+  "license": "MIT (mã của dự án)",
+  "origin": "new",
+  "reuse_of": null,
+  "videos": [
+   "KA05",
+   "KA11",
+   "KA12",
+   "KA23",
+   "KA25"
+  ],
+  "shared": true,
+  "status": "built",
+  "tris": 14760,
+  "build_ms": 99,
+  "self_check": "đã xem preview: áo khoác tweed nâu có túi, sơ mi + cà vạt, quần tối; vải hoa văn tweed rõ.",
+  "issues": []
+ },
+ {
+  "id": "TP010",
+  "name": "Đồ nhạc công jazz 1919",
+  "desc": "Gilet sọc, nơ đen, mũ boater rơm, quần dây đeo.",
+  "path": "cine3d/kinhdi/tp.js#TP010",
+  "preview": "cine3d/kinhdi/previews/TP010.jpg",
+  "source": "procedural three.js (kinhdi/lib/human.js)",
+  "license": "MIT (mã của dự án)",
+  "origin": "new",
+  "reuse_of": null,
+  "videos": [
+   "KA06"
+  ],
+  "shared": false,
+  "status": "built",
+  "tris": 13312,
+  "build_ms": 91,
+  "self_check": "đã xem preview: gi-lê kẻ sọc nâu-đỏ, sơ mi trắng, quần đen, mũ boater rơm — trang phục nhạc công jazz.",
+  "issues": []
+ },
+ {
+  "id": "TP011",
+  "name": "Váy phụ nữ Mỹ 1910s",
+  "desc": "Váy dài cổ cao, áo blouse ren và tạp dề vải.",
+  "path": "cine3d/kinhdi/tp.js#TP011",
+  "preview": "cine3d/kinhdi/previews/TP011.jpg",
+  "source": "procedural three.js (kinhdi/lib/human.js)",
+  "license": "MIT (mã của dự án)",
+  "origin": "new",
+  "reuse_of": null,
+  "videos": [
+   "KA06",
+   "KA16"
+  ],
+  "shared": true,
+  "status": "built",
+  "tris": 11904,
+  "build_ms": 86,
+  "self_check": "đã xem preview: blouse trắng cổ đứng, váy dài nâu, tạp dề trắng (đã sửa xuyên mesh), tóc búi ma-nơ-canh nữ.",
+  "issues": [
+   "blouse trắng sáng mạnh"
+  ]
+ },
+ {
+  "id": "TP012",
+  "name": "Suit & áo mưa Brazil 1966",
+  "desc": "Suit mỏng màu xám và áo mưa nhựa trong mờ.",
+  "path": "cine3d/kinhdi/tp.js#TP012",
+  "preview": "cine3d/kinhdi/previews/TP012.jpg",
+  "source": "procedural three.js (kinhdi/lib/human.js)",
+  "license": "MIT (mã của dự án)",
+  "origin": "new",
+  "reuse_of": null,
+  "videos": [
+   "KA07"
+  ],
+  "shared": false,
+  "status": "built",
+  "tris": 17912,
+  "build_ms": 129,
+  "self_check": "đã xem preview: suit xám, sơ mi, cà vạt mảnh, áo mưa nhựa mờ dài gối mở vạt (bán trong suốt 0,72).",
+  "issues": [
+   "áo mưa nhựa sáng, phẳng"
+  ]
+ },
+ {
+  "id": "TP013",
+  "name": "Đồng phục cảnh sát Brazil 1960s",
+  "desc": "Áo kaki ngắn tay, mũ kepi, thắt lưng da.",
+  "path": "cine3d/kinhdi/tp.js#TP013",
+  "preview": "cine3d/kinhdi/previews/TP013.jpg",
+  "source": "procedural three.js (kinhdi/lib/human.js)",
+  "license": "MIT (mã của dự án)",
+  "origin": "new",
+  "reuse_of": null,
+  "videos": [
+   "KA07"
+  ],
+  "shared": false,
+  "status": "built",
+  "tris": 11490,
+  "build_ms": 107,
+  "self_check": "đã xem preview: đồng phục kaki ngắn tay túi ngực, thắt lưng nâu, quần kaki, mũ kepi, bốt.",
+  "issues": []
+ },
+ {
+  "id": "TP014",
+  "name": "Đồ thủy thủ thế kỷ 19",
+  "desc": "Áo len dày, quần vải bạt, mũ len và ủng.",
+  "path": "cine3d/kinhdi/tp.js#TP014",
+  "preview": "cine3d/kinhdi/previews/TP014.jpg",
+  "source": "procedural three.js (kinhdi/lib/human.js)",
+  "license": "MIT (mã của dự án)",
+  "origin": "new",
+  "reuse_of": null,
+  "videos": [
+   "KA08",
+   "KA09"
+  ],
+  "shared": true,
+  "status": "built",
+  "tris": 12302,
+  "build_ms": 180,
+  "self_check": "đã xem preview: áo len thủy thủ xanh đen dệt kim cổ lọ, quần vải sáng, mũ len, bốt.",
+  "issues": [
+   "gấu áo sau răng cưa nhẹ"
+  ]
+ },
+ {
+  "id": "TP015",
+  "name": "Áo thuyền trưởng 1870s",
+  "desc": "Áo khoác dạ xanh đậm hai hàng khuy đồng, mũ lưỡi trai thủy thủ.",
+  "path": "cine3d/kinhdi/tp.js#TP015",
+  "preview": "cine3d/kinhdi/previews/TP015.jpg",
+  "source": "procedural three.js (kinhdi/lib/human.js)",
+  "license": "MIT (mã của dự án)",
+  "origin": "new",
+  "reuse_of": null,
+  "videos": [
+   "KA08"
+  ],
+  "shared": false,
+  "status": "built",
+  "tris": 15698,
+  "build_ms": 119,
+  "self_check": "đã xem preview: áo khoác thuyền trưởng xanh đen hai hàng khuy đồng dài đùi, sơ mi, cà vạt mảnh, mũ lưỡi trai thuyền trưởng.",
+  "issues": []
+ },
+ {
+  "id": "TP016",
+  "name": "Áo mưa dầu gác hải đăng",
+  "desc": "Áo oilskin màu vàng sẫm, mũ sou'wester.",
+  "path": "cine3d/kinhdi/tp.js#TP016",
+  "preview": "cine3d/kinhdi/previews/TP016.jpg",
+  "source": "procedural three.js (kinhdi/lib/human.js)",
+  "license": "MIT (mã của dự án)",
+  "origin": "new",
+  "reuse_of": null,
+  "videos": [
+   "KA09"
+  ],
+  "shared": false,
+  "status": "built",
+  "tris": 16006,
+  "build_ms": 95,
+  "self_check": "đã xem preview: áo mưa dầu vàng dài gối, mũ sou'wester vành rộng, quần tối, ủng — đặc trưng gác hải đăng.",
+  "issues": [
+   "vạt áo loe rộng"
+  ]
+ },
+ {
+  "id": "TP017",
+  "name": "Đồng phục cảnh sát Nhật",
+  "desc": "Áo xanh dương, mũ có vành và găng trắng, dùng cho năm 1984 và 2000.",
+  "path": "cine3d/kinhdi/tp.js#TP017",
+  "preview": "cine3d/kinhdi/previews/TP017.jpg",
+  "source": "procedural three.js (kinhdi/lib/human.js)",
+  "license": "MIT (mã của dự án)",
+  "origin": "new",
+  "reuse_of": null,
+  "videos": [
+   "KA10",
+   "KA18"
+  ],
+  "shared": true,
+  "status": "built",
+  "tris": 12770,
+  "build_ms": 98,
+  "self_check": "đã xem preview: đồng phục cảnh sát xanh dương, khuy kim loại, túi ngực, mũ kepi, găng trắng.",
+  "issues": []
+ },
+ {
+  "id": "TP018",
+  "name": "Đồ thường ngày Nhật 1984",
+  "desc": "Áo khoác gió, quần ống rộng, mũ lưỡi trai, đeo khẩu trang vải.",
+  "path": "cine3d/kinhdi/tp.js#TP018",
+  "preview": "cine3d/kinhdi/previews/TP018.jpg",
+  "source": "procedural three.js (kinhdi/lib/human.js)",
+  "license": "MIT (mã của dự án)",
+  "origin": "new",
+  "reuse_of": null,
+  "videos": [
+   "KA10"
+  ],
+  "shared": false,
+  "status": "built",
+  "tris": 15146,
+  "build_ms": 84,
+  "self_check": "đã xem preview: áo khoác xanh xám có túi, quần nâu, giày thể thao trắng, mũ lưỡi trai — đồ thường ngày 1984.",
+  "issues": []
+ },
+ {
+  "id": "TP019",
+  "name": "Vest đen & áo mưa 1971",
+  "desc": "Vest đen, sơ mi trắng, cà vạt đen, áo mưa be và kính râm.",
+  "path": "cine3d/kinhdi/tp.js#TP019",
+  "preview": "cine3d/kinhdi/previews/TP019.jpg",
+  "source": "procedural three.js (kinhdi/lib/human.js)",
+  "license": "MIT (mã của dự án)",
+  "origin": "new",
+  "reuse_of": null,
+  "videos": [
+   "KA11"
+  ],
+  "shared": false,
+  "status": "built",
+  "tris": 18720,
+  "build_ms": 86,
+  "self_check": "đã xem preview: vest đen, sơ mi trắng, cà vạt, áo mưa be dài gối mở vạt.",
+  "issues": []
+ },
+ {
+  "id": "TP020",
+  "name": "Đồng phục tiếp viên 1971",
+  "desc": "Váy liền màu xanh có thắt lưng và mũ nhỏ.",
+  "path": "cine3d/kinhdi/tp.js#TP020",
+  "preview": "cine3d/kinhdi/previews/TP020.jpg",
+  "source": "procedural three.js (kinhdi/lib/human.js)",
+  "license": "MIT (mã của dự án)",
+  "origin": "new",
+  "reuse_of": null,
+  "videos": [
+   "KA11"
+  ],
+  "shared": false,
+  "status": "built",
+  "tris": 12520,
+  "build_ms": 103,
+  "self_check": "đã xem preview: váy đồng phục xanh dương cổ sơ mi, ngắn tay, thắt lưng mảnh, váy xòe dưới gối; ma-nơ-canh nữ.",
+  "issues": []
+ },
+ {
+  "id": "TP021",
+  "name": "Parka & jeans Mỹ 1978",
+  "desc": "Áo parka có viền lông, quần jeans ống loe, giày thể thao.",
+  "path": "cine3d/kinhdi/tp.js#TP021",
+  "preview": "cine3d/kinhdi/previews/TP021.jpg",
+  "source": "procedural three.js (kinhdi/lib/human.js)",
+  "license": "MIT (mã của dự án)",
+  "origin": "new",
+  "reuse_of": null,
+  "videos": [
+   "KA12"
+  ],
+  "shared": false,
+  "status": "built",
+  "tris": 15232,
+  "build_ms": 102,
+  "self_check": "đã xem preview: áo parka xanh rêu có mũ trùm, quần jean, giày thể thao — thanh niên 1970s; dùng lại trong NV024 cùng 4 biến thể.",
+  "issues": []
+ },
+ {
+  "id": "TP022",
+  "name": "Đồ trẻ em Anh 1940s",
+  "desc": "Quần soóc len, áo len cổ V, tất cao và mũ vải.",
+  "path": "cine3d/kinhdi/tp.js#TP022",
+  "preview": "cine3d/kinhdi/previews/TP022.jpg",
+  "source": "procedural three.js (kinhdi/lib/human.js)",
+  "license": "MIT (mã của dự án)",
+  "origin": "new",
+  "reuse_of": null,
+  "videos": [
+   "KA13"
+  ],
+  "shared": false,
+  "status": "built",
+  "tris": 14712,
+  "build_ms": 84,
+  "self_check": "đã xem preview: đồ thiếu niên: áo len nâu cổ sơ mi, quần soóc, tất cao, mũ lưỡi trai, trên ma-nơ-canh trẻ (kid).",
+  "issues": []
+ },
+ {
+  "id": "TP023",
+  "name": "Đồng phục cảnh sát Anh 1940s",
+  "desc": "Áo dạ đen, mũ custodian và áo choàng mưa.",
+  "path": "cine3d/kinhdi/tp.js#TP023",
+  "preview": "cine3d/kinhdi/previews/TP023.jpg",
+  "source": "procedural three.js (kinhdi/lib/human.js)",
+  "license": "MIT (mã của dự án)",
+  "origin": "new",
+  "reuse_of": null,
+  "videos": [
+   "KA13"
+  ],
+  "shared": false,
+  "status": "built",
+  "tris": 15674,
+  "build_ms": 81,
+  "self_check": "đã xem preview: đồng phục cảnh sát Anh 1940s: áo cổ đứng khuy bạc, áo choàng vai len đen (đã sửa phồng/bóng), mũ custodian.",
+  "issues": []
+ },
+ {
+  "id": "TP024",
+  "name": "Blouse dược sĩ 1980s",
+  "desc": "Áo blouse trắng, sơ mi họa tiết bên trong, đeo thẻ tên trống.",
+  "path": "cine3d/kinhdi/tp.js#TP024",
+  "preview": "cine3d/kinhdi/previews/TP024.jpg",
+  "source": "procedural three.js (kinhdi/lib/human.js)",
+  "license": "MIT (mã của dự án)",
+  "origin": "new",
+  "reuse_of": null,
+  "videos": [
+   "KA14"
+  ],
+  "shared": false,
+  "status": "built",
+  "tris": 15692,
+  "build_ms": 83,
+  "self_check": "đã xem preview: blouse dược sĩ trắng dài, khăn cổ, ma-nơ-canh nữ tóc bob xám.",
+  "issues": [
+   "áo trắng sáng mạnh"
+  ]
+ },
+ {
+  "id": "TP025",
+  "name": "Frock coat & mũ chóp",
+  "desc": "Áo frock coat đen, gilet, mũ chóp và găng tay của nam giới thế kỷ 19.",
+  "path": "cine3d/kinhdi/tp.js#TP025",
+  "preview": "cine3d/kinhdi/previews/TP025.jpg",
+  "source": "procedural three.js (kinhdi/lib/human.js)",
+  "license": "MIT (mã của dự án)",
+  "origin": "new",
+  "reuse_of": null,
+  "videos": [
+   "KA15",
+   "KA24",
+   "KA30"
+  ],
+  "shared": true,
+  "status": "built",
+  "tris": 17544,
+  "build_ms": 83,
+  "self_check": "đã xem preview: frock coat đen dài gối, cravat nâu, mũ chóp cao, quần tối.",
+  "issues": []
+ },
+ {
+  "id": "TP026",
+  "name": "Đồng phục bobby London 1888",
+  "desc": "Áo dạ xanh đen cổ đứng, mũ custodian và thắt lưng có đèn.",
+  "path": "cine3d/kinhdi/tp.js#TP026",
+  "preview": "cine3d/kinhdi/previews/TP026.jpg",
+  "source": "procedural three.js (kinhdi/lib/human.js)",
+  "license": "MIT (mã của dự án)",
+  "origin": "new",
+  "reuse_of": null,
+  "videos": [
+   "KA17"
+  ],
+  "shared": false,
+  "status": "built",
+  "tris": 15390,
+  "build_ms": 84,
+  "self_check": "đã xem preview: đồng phục bobby London 1888: áo cổ đứng xanh đen khuy kim loại, thắt lưng, mũ custodian.",
+  "issues": []
+ },
+ {
+  "id": "TP027",
+  "name": "Váy nữ thế kỷ 19",
+  "desc": "Váy dài có bustle, áo cổ cao, mũ bonnet và khăn len.",
+  "path": "cine3d/kinhdi/tp.js#TP027",
+  "preview": "cine3d/kinhdi/previews/TP027.jpg",
+  "source": "procedural three.js (kinhdi/lib/human.js)",
+  "license": "MIT (mã của dự án)",
+  "origin": "new",
+  "reuse_of": null,
+  "videos": [
+   "KA17",
+   "KA24",
+   "KA29",
+   "KA30"
+  ],
+  "shared": true,
+  "status": "built",
+  "tris": 13378,
+  "build_ms": 84,
+  "self_check": "đã xem preview: váy nữ thế kỷ 19 tím mận dài chạm đất có độn sau, áo 6 khuy, khăn choàng, mũ bonnet (đã sửa).",
+  "issues": [
+   "khăn choàng dạng khối"
+  ]
+ },
+ {
+  "id": "TP028",
+  "name": "Đồ cắm trại Phần Lan 1960",
+  "desc": "Áo len họa tiết Bắc Âu, quần dạ và áo gió.",
+  "path": "cine3d/kinhdi/tp.js#TP028",
+  "preview": "cine3d/kinhdi/previews/TP028.jpg",
+  "source": "procedural three.js (kinhdi/lib/human.js)",
+  "license": "MIT (mã của dự án)",
+  "origin": "new",
+  "reuse_of": null,
+  "videos": [
+   "KA20"
+  ],
+  "shared": false,
+  "status": "built",
+  "tris": 15060,
+  "build_ms": 85,
+  "self_check": "đã xem preview: áo gió xanh nhạt, quần nâu, bốt — đồ cắm trại 1960; biến thể nữ áo len Bắc Âu dùng cho NV035.",
+  "issues": []
+ },
+ {
+  "id": "TP029",
+  "name": "Áo khoác tối & mũ lưỡi trai 2009",
+  "desc": "Áo khoác đen, quần tối màu, mũ lưỡi trai và giày da.",
+  "path": "cine3d/kinhdi/tp.js#TP029",
+  "preview": "cine3d/kinhdi/previews/TP029.jpg",
+  "source": "procedural three.js (kinhdi/lib/human.js)",
+  "license": "MIT (mã của dự án)",
+  "origin": "new",
+  "reuse_of": null,
+  "videos": [
+   "KA21"
+  ],
+  "shared": false,
+  "status": "built",
+  "tris": 15082,
+  "build_ms": 83,
+  "self_check": "đã xem preview: áo khoác tối, quần tối, mũ lưỡi trai — người lớn tuổi 2009.",
+  "issues": [
+   "toàn màu tối, ít chi tiết"
+  ]
+ },
+ {
+  "id": "TP030",
+  "name": "Đồng phục carabinieri 1970s",
+  "desc": "Áo đen có sọc đỏ dọc quần, mũ kepi và thắt lưng trắng.",
+  "path": "cine3d/kinhdi/tp.js#TP030",
+  "preview": "cine3d/kinhdi/previews/TP030.jpg",
+  "source": "procedural three.js (kinhdi/lib/human.js)",
+  "license": "MIT (mã của dự án)",
+  "origin": "new",
+  "reuse_of": null,
+  "videos": [
+   "KA28"
+  ],
+  "shared": false,
+  "status": "built",
+  "tris": 15198,
+  "build_ms": 98,
+  "self_check": "đã xem preview: đồng phục carabinieri: áo đen ve, dải chéo trắng, thắt lưng trắng, sọc đỏ ống quần (đã sửa), cầu vai bạc, mũ kepi viền đỏ.",
+  "issues": []
+ }
+]

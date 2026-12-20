@@ -1,7 +1,7 @@
 {
  "id": "DC018",
  "name": "Nhật ký & máy ảnh Liên Xô 1950s",
- "buildMs": 168,
+ "buildMs": 100,
  "tris": 7500,
  "meshes": 31,
  "size": [
@@ -13,6 +13,6 @@
   0
  ],
  "ok": true,
- "renderMs": 3003,
+ "renderMs": 2072,
  "errors": []
 }

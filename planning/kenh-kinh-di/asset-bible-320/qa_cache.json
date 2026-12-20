@@ -1927,5 +1927,867 @@
    "Tương phản tốt giữa tháp sáng và nền tối",
    "Không có vấn đề về an toàn hay thời kỳ"
   ]
+ },
+ "NV001:b27a89b2856c1a99:v1": {
+  "score": 5.4,
+  "recognizable": true,
+  "safety_ok": true,
+  "period_ok": true,
+  "issues": [
+   "Kính chỉ là hai vòng mờ nhạt trên khuôn mặt, khó nhận ra",
+   "Khuôn mặt rất đơn giản, thiếu chi tiết và biểu cảm",
+   "Dáng đứng cứng kiểu T-pose, tay buông thẳng, không tự nhiên",
+   "Áo len thiếu họa tiết đan và nếp vải, trông như áo khoác có cầu vai",
+   "Phần eo, hông phình bất thường, tỷ lệ thân trên và dưới chưa hợp lý",
+   "Ánh sáng phẳng, thiếu điểm nhấn điện ảnh và không khí bí ẩn",
+   "Không có bàn hồ sơ trong khung, nhân vật đứng giữa nền trống"
+  ],
+  "strengths": [
+   "Nhận ra là người trưởng thành trung tính mặc áo xám",
+   "Có cả hai góc nhìn trước và sau để kiểm tra",
+   "Trang phục hiện đại, không vi phạm an toàn",
+   "Nền tối phù hợp phong cách phim tài liệu bí ẩn",
+   "Tỷ lệ tổng thể tạm chấp nhận được"
+  ]
+ },
+ "NV002:93aeb5398ee50057:v1": {
+  "score": 5.4,
+  "recognizable": true,
+  "safety_ok": true,
+  "period_ok": true,
+  "issues": [
+   "Hình khối rất thô, mặt không có chi tiết",
+   "Áo len thiếu họa tiết dệt và độ dày, trông giống áo khoác quân phục",
+   "Ba lô là một tấm phẳng, thiếu quai, nắp và khóa",
+   "Tay quá dài và cứng, tư thế đứng thẳng như tượng",
+   "Ánh sáng phẳng, thiếu không khí điện ảnh bí ẩn",
+   "Tóc ở mặt trước nhìn như đầu hói, không khớp với mặt sau",
+   "Không có đồ leo núi như mũ len, găng tay, giày bốt rõ nét"
+  ],
+  "strengths": [
+   "Có hai góc nhìn trước và sau để kiểm tra",
+   "Tỷ lệ cơ thể gầy khá hợp lý",
+   "Màu sắc xanh olive và xám tối phù hợp thời kỳ Liên Xô",
+   "Không có yếu tố vi phạm an toàn, nền sạch"
+  ]
+ },
+ "NV003:157219f580c466b3:v1": {
+  "score": 5.6,
+  "recognizable": true,
+  "safety_ok": true,
+  "period_ok": true,
+  "issues": [
+   "Hình khối rất thô, đầu và mặt trống như ma-nơ-canh, không có chi tiết khuôn mặt",
+   "Bím tóc tết nhỏ, khó nhận ra rõ từ phía sau, trông như một cục tròn",
+   "Cổ và thân trên tỷ lệ chưa tự nhiên, tay áo cứng và phần hông hơi lạ",
+   "Ánh sáng phẳng, thiếu tương phản điện ảnh và không khí bí ẩn",
+   "Chất liệu vải thiếu chi tiết, không có nếp gấp hay họa tiết đặc trưng",
+   "Tư thế đứng thẳng cứng như tượng, chân và giày thô"
+  ],
+  "strengths": [
+   "Mũ len đỏ có bông nhận ra ngay",
+   "Áo khoác màu ô liu có thắt lưng và túi phù hợp trang phục thập niên 1950",
+   "Có góc nhìn trước và sau để kiểm tra mô hình",
+   "Găng tay đỏ và quần tối màu hợp phong cách leo núi",
+   "Không có yếu tố vi phạm an toàn, nền tối phù hợp tông phim tài liệu"
+  ]
+ },
+ "NV004:f9028663ab337a8d:v1": {
+  "score": 5.2,
+  "recognizable": true,
+  "safety_ok": true,
+  "period_ok": true,
+  "issues": [
+   "Mũ lông có vành tai không rõ, trông giống tóc bob hoặc mũ hộp thô",
+   "Gương mặt quá đơn giản, không thể hiện được tuổi trung niên",
+   "Cây gậy dò tuyết quá mảnh, không có đầu kim loại và nhìn như cây gậy đi bộ",
+   "Tay cầm gậy chưa rõ ràng, tư thế cứng như tượng",
+   "Áo bông thiếu độ dày và chi tiết như đường chần, cổ áo, thắt lưng",
+   "Mặt sau lộ gậy xuyên qua hoặc dính vào lưng, nhìn như xuyên mesh",
+   "Nền xám trống, thiếu tuyết và chưa có ánh sáng điện ảnh rõ rệt"
+  ],
+  "strengths": [
+   "Có hai góc nhìn trước và sau giúp kiểm tra tài sản",
+   "Tông màu xanh rêu xám phù hợp với trang phục Liên Xô",
+   "Có ủng cao và áo dài đến đùi hợp thời kỳ",
+   "Tỷ lệ cơ thể tạm ổn",
+   "Không có yếu tố vi phạm an toàn"
+  ]
+ },
+ "NV005:2d6b03e699f870cd:v1": {
+  "score": 5.3,
+  "recognizable": true,
+  "safety_ok": true,
+  "period_ok": true,
+  "issues": [
+   "Hình khối rất thô, giống manequin low-poly",
+   "Không thấy mũ cảnh sát; đầu có vành trắng lạ trên trán",
+   "Khuôn mặt mờ, thiếu chi tiết, biểu cảm kỳ quặc",
+   "Tay và vai phồng bất tự nhiên, chân thẳng cứng, dáng chưa chắc nịch",
+   "Quân phục tối màu thiếu chi tiết đặc trưng như huy hiệu, thắt lưng rõ, cà vạt",
+   "Ánh sáng phẳng, nhân vật hòa vào nền tối, thiếu rim light",
+   "Nền sân khấu trống, nhiễu hạt"
+  ],
+  "strengths": [
+   "Nhận ra là nam mặc đồng phục tối màu kiểu cảnh sát",
+   "Có hàng cúc, cổ áo trắng và thắt lưng gợi thập niên 1940",
+   "Có góc nhìn trước và sau để kiểm tra",
+   "Tông màu tối phù hợp phong cách bí ẩn",
+   "Không vi phạm an toàn"
+  ]
+ },
+ "NV006:165361f5a62fd67c:v1": {
+  "score": 5.6,
+  "recognizable": true,
+  "safety_ok": true,
+  "period_ok": true,
+  "issues": [
+   "Hình khối thô, tay chân như ống, khớp vai và khuỷu cứng",
+   "Khuôn mặt thiếu chi tiết, biểu cảm trống rỗng",
+   "Quần ngắn của nam có hông và đùi phồng không tự nhiên, cẳng chân quá mảnh",
+   "Ánh sáng viền trắng bị cháy trên vai và mũ của nam",
+   "Tư thế đứng thẳng cứng như tượng, không có cảm giác đi dạo biển",
+   "Không có bối cảnh bãi biển nên khó nhận ra là Úc",
+   "Mũ và giày nam nhỏ, thiếu chi tiết; túi của nữ quá đơn giản",
+   "Chất liệu vải phẳng, họa tiết chấm lặp lại"
+  ],
+  "strengths": [
+   "Váy hoa xanh chấm trắng, cổ ve và tay ngắn đúng phong cách thập niên 1940",
+   "Nam mặc áo sơ mi trắng, dây đeo quần và mũ rộng vành hợp thời kỳ",
+   "Có cả hai góc nhìn trước và sau để kiểm tra mô hình",
+   "Tông màu hài hòa, nền tối tạo không khí điện ảnh",
+   "Không có yếu tố vi phạm an toàn"
+  ]
+ },
+ "NV007:ebefe78b6354d49e:v1": {
+  "score": 5.8,
+  "recognizable": true,
+  "safety_ok": true,
+  "period_ok": true,
+  "issues": [
+   "Khung phải là góc nghiêng/profile, lộ một phần mặt (xám trơn), chưa hoàn toàn chỉ thấy bóng lưng",
+   "Vali bị che/lệch ở khung trái, nằm sau chân, trông không giống đang kéo; không có tay kéo hay bánh xe",
+   "Hình khối thô, tay và bàn tay ngô nghê, giày và chân đơn giản",
+   "Tóc giả trông như mũ bảo hiểm, chưa rõ kiểu tóc thập niên 70",
+   "Nền tối phẳng, ánh sáng đều, thiếu rim light và sương khói tạo bí ẩn",
+   "Mặt đầu xám nhạt trông giống mặt nạ, hơi kỳ lạ"
+  ],
+  "strengths": [
+   "Áo khoác dáng dài màu nâu hợp phong cách thập niên 70",
+   "Vali cứng nâu có dây đai da đúng thời kỳ",
+   "Tỷ lệ cơ thể khá hợp lý, tư thế đứng tự nhiên",
+   "Hai góc nhìn giúp kiểm tra mô hình, tông màu u tối phù hợp thể loại bí ẩn",
+   "Không có yếu tố vi phạm an toàn"
+  ]
+ },
+ "NV008:299392bc2cc17260:v1": {
+  "score": 5.4,
+  "recognizable": true,
+  "safety_ok": true,
+  "period_ok": false,
+  "issues": [
+   "Áo khoác có cổ cồn trắng và dáng dài giống áo giáo sĩ/thế kỷ 19, không giống điều tra viên năm 1970",
+   "Mũ trông như mũ bowler/mũ cứng chứ không rõ là mũ len",
+   "Hình khối thô, vai phồng và tay áo kỳ lạ, mặt thiếu chi tiết",
+   "Sổ tay nhỏ, mờ, khó nhận ra; tư thế cứng đờ",
+   "Ánh sáng phẳng, thiếu ánh sáng điện ảnh và chiều sâu, nền trống",
+   "Chân và giày gần như chìm vào bóng tối"
+  ],
+  "strengths": [
+   "Nhận ra nhân vật nam mặc áo khoác dạ xám cầm vật giống sổ tay",
+   "Có hai góc nhìn trước và sau để kiểm tra",
+   "Tông màu tối phù hợp không khí bí ẩn",
+   "Tỷ lệ cơ thể tương đối hợp lý, không lỗi mesh nặng"
+  ]
+ },
+ "NV009:ea4a618229d12666:v1": {
+  "score": 5.3,
+  "recognizable": true,
+  "safety_ok": true,
+  "period_ok": true,
+  "issues": [
+   "Không thấy râu rậm như yêu cầu, mặt nhẵn và không rõ nét",
+   "Nhân vật không có vẻ lớn tuổi, thiếu nếp nhăn và tóc bạc ở chính diện",
+   "Mũ nỉ bị cắt mất ở mép khung hình trên, đầu sát mép",
+   "Chân bị cắt ở mép dưới khung, bàn chân không thấy rõ",
+   "Cánh tay trắng nhợt như đất nặn, tách rời khỏi thân áo, chất liệu thiếu thuyết phục",
+   "Áo gile và quần màu tối đồng nhất, không có kết cấu vải thô",
+   "Đèn dầu quá nhỏ, thô và khó nhận ra, nằm sát tay",
+   "Tư thế đứng cứng như người mẫu, tay còn lại thẳng đơ",
+   "Thiếu sơ mi dài tay và chi tiết nông thôn, trang phục còn đơn giản"
+  ],
+  "strengths": [
+   "Có cả hai góc nhìn trước và sau để kiểm tra mô hình",
+   "Trang phục gile cài cúc, cổ áo trắng và quần ống cao gợi đúng thời kỳ",
+   "Đèn dầu phát sáng ấm tạo điểm nhấn trên nền tối",
+   "Nền tối, ánh sáng lạnh tạo không khí bí ẩn",
+   "Tỷ lệ cơ thể tương đối hợp lý"
+  ]
+ },
+ "NV010:d7924620d5d8856e:v1": {
+  "score": 5.6,
+  "recognizable": true,
+  "safety_ok": true,
+  "period_ok": true,
+  "issues": [
+   "Hình khối rất thô, low-poly, mặt gần như không có chi tiết",
+   "Tạp dề trắng sáng chói, bị cháy sáng và thiếu chất liệu vải",
+   "Vòng sáng mỏng ở thắt lưng trông như lỗi render/vật nổi",
+   "Tóc búi chỉ thấy rõ ở góc nhìn sau, phía trước gần như không thấy",
+   "Túi hành lý nhỏ, đơn giản, khó nhận ra là túi du lịch",
+   "Nền và ánh sáng phẳng, thiếu không khí bí ẩn điện ảnh",
+   "Không có chi tiết đặc trưng Bavaria như khăn choàng hoặc corset kiểu dirndl"
+  ],
+  "strengths": [
+   "Nhận ra là người hầu gái với váy dài đen và tạp dề trắng",
+   "Tỷ lệ cơ thể hợp lý, tư thế đứng tự nhiên",
+   "Hiển thị hai góc nhìn trước và sau hữu ích",
+   "Tông màu tối phù hợp phong cách phim tài liệu bí ẩn",
+   "Trang phục kín đáo hợp thập niên 1920"
+  ]
+ },
+ "NV011:068a0c90225cdcec:v1": {
+  "score": 5.3,
+  "recognizable": true,
+  "safety_ok": true,
+  "period_ok": true,
+  "issues": [
+   "Cà vạt không rõ, trông giống nơ/cravat trắng dài thay vì cà vạt mảnh",
+   "Khuôn mặt trống, thiếu chi tiết, trông như hình nộm",
+   "Tóc không rõ là chải gọn, mặt trước gần như hói",
+   "Dáng đứng cứng, thẳng, chưa thể hiện vẻ mệt mỏi",
+   "Vai độn phồng, áo khoác ngắn giống áo len/áo thô hơn là áo khoác thám tử",
+   "Thiếu đặc trưng 1960s-70s như mũ phớt, áo trench hoặc ve áo rộng",
+   "Ánh sáng phẳng, thiếu không khí điện ảnh bí ẩn",
+   "Tay và bàn tay thô, nhợt nhạt"
+  ],
+  "strengths": [
+   "Tỷ lệ cơ thể tương đối hợp lý",
+   "Màu áo nâu tweed hợp bối cảnh thập niên 60-70",
+   "Có hai góc nhìn trước và sau",
+   "Nền tối tạo không khí ban đầu",
+   "Không có vấn đề an toàn"
+  ]
+ },
+ "NV012:8e8199c971e85f46:v1": {
+  "score": 5.6,
+  "recognizable": true,
+  "safety_ok": true,
+  "period_ok": true,
+  "issues": [
+   "Không thấy rõ kẹp bút chì sau tai ở cả hai góc nhìn",
+   "Tay áo xắn chỉ thể hiện mờ nhạt, khuỷu tay không rõ nếp xắn",
+   "Khuôn mặt gần như trống, thiếu chi tiết và biểu cảm",
+   "Tư thế cứng như tượng (A-pose), thiếu sức sống",
+   "Chất liệu vải phẳng, ít nếp gấp, ít chi tiết",
+   "Bàn tay và bàn chân thô, chân gần như bị cắt mất ở mép khung",
+   "Nhân vật nhỏ trong khung hình, nền trống, ánh sáng chưa tạo được không khí bí ẩn",
+   "Chưa có đạo cụ nhận diện nghề phóng viên như sổ tay hay máy ảnh"
+  ],
+  "strengths": [
+   "Váy chữ A dài qua bắp chân và áo sơ mi cổ bẻ đúng phong cách thập niên 1940–50",
+   "Tóc búi sau gáy đúng thời kỳ",
+   "Tỷ lệ cơ thể hợp lý",
+   "Có ảnh trước và sau để kiểm tra mặt sau",
+   "Tương phản áo trắng với nền tối làm nhân vật nổi bật",
+   "Không vi phạm an toàn"
+  ]
+ },
+ "NV013:18f115a49193dcb0:v1": {
+  "score": 5.3,
+  "recognizable": true,
+  "safety_ok": true,
+  "period_ok": true,
+  "issues": [
+   "Trumpet chỉ thấy phần loa nhỏ, thân kèn và van không rõ, nhận diện nhạc cụ yếu",
+   "Bộ gilet sọc có vẻ giống áo liền thân, thiếu chi tiết túi, cổ áo",
+   "Nơ cổ nhỏ, khó thấy, trông như cổ áo trắng",
+   "Tư thế đứng cứng như tượng, tay không giữ kèn tự nhiên",
+   "Mũ boater bị cắt khỏi khung hình ở phía trên",
+   "Ánh sáng phẳng, tối, ít chiều sâu, chưa có không khí điện ảnh bí ẩn",
+   "Khuôn mặt thô, ít chi tiết, giày/ủng đen khó đọc trên nền tối",
+   "Có các vệt đỏ trên ngực (dây đeo/nơ?) gây khó hiểu"
+  ],
+  "strengths": [
+   "Nhận ra nhạc công nam da màu mặc gilet sọc và đội mũ boater",
+   "Tỷ lệ cơ thể hợp lý",
+   "Trang phục sơ mi trắng, gilet, quần tối hợp thời kỳ 1919",
+   "Có hai góc nhìn trước và sau rõ ràng",
+   "Không có vấn đề an toàn"
+  ]
+ },
+ "NV014:e82e6e1b6f893a40:v1": {
+  "score": 5.2,
+  "recognizable": true,
+  "safety_ok": true,
+  "period_ok": true,
+  "issues": [
+   "Không có cửa sổ hay bối cảnh trong cảnh, không đúng mô tả 'đứng bên cửa sổ'",
+   "Hình khối rất thô, khuôn mặt gần như không có chi tiết, tay chân đơn giản",
+   "Vòng đai ở eo trôi nổi tách khỏi cơ thể, trông như vòng dây mảnh",
+   "Tạp dề trắng và váy nâu bị lệch, phần váy hình nón cứng, không có nếp vải",
+   "Cơ thể cứng đờ, tư thế đứng thẳng như tượng, không tự nhiên",
+   "Ánh sáng phẳng, thiếu cảm giác điện ảnh bí ẩn, nền trống",
+   "Tuổi trung niên không thể hiện rõ, tóc búi nhỏ đơn giản"
+  ],
+  "strengths": [
+   "Silhouette váy dài, cổ cao, tay dài gợi thời kỳ thập niên 1910",
+   "Có cả góc nhìn trước và sau để kiểm tra",
+   "Tông màu trắng nâu hợp phong cách tối, tương phản rõ với nền",
+   "An toàn, không có yếu tố nhạy cảm"
+  ]
+ },
+ "NV015:f257ebf3a7fc2281:v1": {
+  "score": 5.2,
+  "recognizable": true,
+  "safety_ok": true,
+  "period_ok": true,
+  "issues": [
+   "Áo mưa trắng dạng khối thô, trông giống áo blouse/áo khoác phòng thí nghiệm hơn là áo mưa",
+   "Không thấy rõ bộ suit bên trong, chỉ thấy quần sáng màu",
+   "Chi tiết mặt và tóc rất sơ sài, đầu nhỏ so với thân",
+   "Tay áo và vai dạng hộp cứng, tỷ lệ cơ thể hơi cứng đờ",
+   "Không có chi tiết gợi kỹ thuật viên điện tử hay thập niên 1966",
+   "Nhân vật không ở xa như mô tả, chưa có hiệu ứng bóng dáng; ánh sáng phẳng, thiếu không khí bí ẩn",
+   "Bóng đổ yếu, vài mảng bán trong suốt/lỗi mesh ở vạt áo nhìn nghiêng"
+  ],
+  "strengths": [
+   "Nền tối và sàn xám tạo không khí điện ảnh cơ bản",
+   "Có hai góc nhìn (sau và nghiêng) cho thấy hình khối nhân vật",
+   "Dáng nam, tóc ngắn tối màu, nhận ra là nhân vật mặc áo khoác dài",
+   "Không vi phạm an toàn, không logo"
+  ]
+ },
+ "NV016:c17a6591132f50aa:v1": {
+  "score": 5.3,
+  "recognizable": true,
+  "safety_ok": true,
+  "period_ok": true,
+  "issues": [
+   "Hình khối rất thô, low-poly, mặt gần như không có chi tiết",
+   "Mũ kepi bị cắt mất ở mép khung hình, đầu sát mép trên",
+   "Tỷ lệ cơ thể hơi lạ: thân phình, chân ngắn, tay cứng",
+   "Tư thế đứng thẳng đơ như T-pose, thiếu tự nhiên",
+   "Ánh sáng phẳng, thiếu tương phản điện ảnh, nền trống",
+   "Thiếu chi tiết đặc trưng như huy hiệu, cầu vai, túi áo rõ nét",
+   "Bố cục hai góc nhìn trước-sau bị chia đôi, nhân vật nhỏ trong khung"
+  ],
+  "strengths": [
+   "Đồng phục màu kaki và ủng đen phù hợp cảnh sát thập niên 1960",
+   "Có cả góc nhìn trước và sau để kiểm tra",
+   "Thắt lưng nâu và nút áo tạo chút chi tiết",
+   "Nền tối tạo không khí bí ẩn, không có yếu tố vi phạm an toàn"
+  ]
+ },
+ "NV017:c793968f7a60b0a5:v1": {
+  "score": 4.5,
+  "recognizable": false,
+  "safety_ok": true,
+  "period_ok": true,
+  "issues": [
+   "Không thấy râu quai nón rõ ràng; khuôn mặt thô, có vẻ bị lỗi mesh/texture ở mặt",
+   "Không có áo dầu (oilskin) rõ ràng, chỉ thấy áo len tối màu",
+   "Mũ len nhỏ, giống mũ bóng chày/mũ cứng hơn là mũ len thủy thủ",
+   "Tỷ lệ cơ thể kỳ lạ: thân trên to, chân ngắn và phình, khớp gối giống búp bê",
+   "Xuyên mesh/rách ở vùng eo, áo len và quần bị cắt lộ lớp bên trong",
+   "Tư thế đứng cứng, tay thẳng, không có đặc trưng thủy thủ",
+   "Ánh sáng phẳng, nhiễu hạt, thiếu chiều sâu điện ảnh"
+  ],
+  "strengths": [
+   "Nền tối tạo không khí bí ẩn",
+   "Màu áo len xanh đen và quần be hợp thời kỳ",
+   "Có hai góc nhìn trước và sau để kiểm tra",
+   "Không vi phạm an toàn"
+  ]
+ },
+ "NV018:0e6588e13a4f5f02:v1": {
+  "score": 5.6,
+  "recognizable": true,
+  "safety_ok": true,
+  "period_ok": true,
+  "issues": [
+   "Nhân vật bị cắt mất đỉnh đầu và chân ở mép khung hình",
+   "Tư thế đứng thẳng cứng như chữ T, thiếu tự nhiên",
+   "Mặt quá nhỏ và mờ, râu tỉa gọn khó nhìn rõ, tuổi khoảng 40 không rõ",
+   "Thiếu đặc trưng thuyền trưởng như mũ, huy hiệu, nút vàng rõ hơn",
+   "Ánh sáng phẳng, thiếu độ tương phản điện ảnh và không khí bí ẩn",
+   "Nền trống, không có bối cảnh tàu buồm; nhân vật nhỏ trong khung hình"
+  ],
+  "strengths": [
+   "Áo khoác hai hàng khuy màu xanh đậm đúng mô tả",
+   "Cà vạt/cravat trắng và ủng đen hợp phong cách thế kỷ 19",
+   "Có cả hai góc nhìn trước và sau để kiểm tra",
+   "Tỷ lệ cơ thể tương đối hợp lý",
+   "Không có vấn đề an toàn"
+  ]
+ },
+ "NV019:aa588d4e9f70fb32:v1": {
+  "score": 5.4,
+  "recognizable": true,
+  "safety_ok": true,
+  "period_ok": true,
+  "issues": [
+   "Hình khối rất thô, áo mưa dầu như khối nhựa trơn thiếu nếp gấp và chất liệu dầu bóng",
+   "Áo len trắng quá phẳng, không có họa tiết đan hay cổ cao đặc trưng",
+   "Quần của nhân vật trái có lỗi mesh: viền răng cưa/xuyên ở eo",
+   "Tay và vai phồng như ống, tỷ lệ cứng, tư thế đứng thẳng đơ",
+   "Biến thể độ tuổi khó phân biệt, chỉ khác râu/tóc",
+   "Nhân vật trái không mặc áo mưa nên không đồng bộ bộ ba",
+   "Ánh sáng phẳng, thiếu không khí bí ẩn điện ảnh, nền trống"
+  ],
+  "strengths": [
+   "Có 3 biến thể với râu, tóc bạc và mũ khác nhau",
+   "Áo mưa vàng và mũ rộng vành gợi đúng hình ảnh người gác hải đăng",
+   "Có cả góc nhìn trước và sau",
+   "Không có vấn đề an toàn, trang phục hợp thời kỳ"
+  ]
+ },
+ "NV020:9f121a0051da3c0e:v1": {
+  "score": 5.2,
+  "recognizable": true,
+  "safety_ok": true,
+  "period_ok": true,
+  "issues": [
+   "Không có mũ cảnh sát rõ ràng; đầu chỉ có dải trắng mờ, khó nhận ra là mũ kepi",
+   "Găng tay trắng giống tay trần/tay trắng nhợt, không thể hiện rõ là găng",
+   "Hình khối thô, đầu nhỏ, cổ dài, vai phồng không tự nhiên",
+   "Mặt thiếu chi tiết, không thấy được tuổi khoảng 35",
+   "Thiếu phù hiệu, huy hiệu, cravat hoặc dây đai nên khó nhận ra là cảnh sát Nhật",
+   "Chất liệu vải phẳng, ánh sáng tối và đều, nhân vật hơi chìm vào nền",
+   "Đôi giày gần như không thấy, chân hơi thẳng cứng"
+  ],
+  "strengths": [
+   "Đồng phục xanh navy đúng mô tả, có hàng cúc và thắt lưng",
+   "Tư thế đứng nghiêm, có cả hai góc nhìn trước và sau",
+   "Nền tối tạo không khí điện ảnh, bí ẩn",
+   "Không có yếu tố vi phạm an toàn, không logo thật",
+   "Tỷ lệ tổng thể tương đối ổn định, không vỡ hình"
+  ]
+ },
+ "NV021:6190de9cd3aad419:v1": {
+  "score": 5.6,
+  "recognizable": true,
+  "safety_ok": true,
+  "period_ok": true,
+  "issues": [
+   "Hình khối thô, mặt gần như không có chi tiết",
+   "Mảng trắng cháy sáng ở cổ áo/ngực trông như lỗi ánh sáng",
+   "Tóc uốn chỉ thấy rõ ở góc nhìn sau, phía trước còn mờ nhạt",
+   "Giỏ nhỏ, đơn giản, ít chi tiết đồ đi chợ",
+   "Mép váy/áo có đường cắt lởm chởm, gần như xuyên mesh",
+   "Nền tối trống, thiếu không khí bí ẩn và ánh sáng điện ảnh",
+   "Chân và giày quá nhỏ, tư thế cứng"
+  ],
+  "strengths": [
+   "Nhận ra đúng người phụ nữ nội trợ xách giỏ",
+   "Trang phục áo khoác be và váy xám dài phù hợp thập niên 80",
+   "Tỷ lệ cơ thể tương đối hợp lý",
+   "Có hai góc nhìn trước và sau hữu ích",
+   "Bảng màu trầm hợp phong cách tài liệu"
+  ]
+ },
+ "NV022:6b4b0fae34da489c:v1": {
+  "score": 4.6,
+  "recognizable": false,
+  "safety_ok": true,
+  "period_ok": true,
+  "issues": [
+   "Không thấy kính râm: mặt chỉ có hai chấm mắt đen và trông như mắt trống, không có gọng kính",
+   "Không thấy rõ vest tối màu: phần thân trên bị áo khoác màu be che hết, chỉ lộ cà vạt và sơ mi trắng",
+   "Áo khoác trông giống áo blouse hoặc áo choàng cứng hơn là áo mưa: vai phồng, tay áo cứng như khối, không có nếp vải hay thắt lưng",
+   "Tỷ lệ cơ thể cứng và thiếu tự nhiên: đầu nhỏ, thân dài, vai vuông, tay thẳng đơ",
+   "Mặt và đầu quá đơn giản, không có chi tiết tóc hay khuôn mặt",
+   "Ánh sáng phẳng, nền trống, thiếu không khí bí ẩn điện ảnh và thiếu bóng đổ rõ",
+   "Chất liệu vải không có texture hay độ nhăn"
+  ],
+  "strengths": [
+   "Hai góc nhìn trước và sau giúp kiểm tra được hình dáng",
+   "Tông màu be của áo khoác tương phản tốt với nền tối",
+   "Quần tối màu, cà vạt và cổ áo sơ mi tạo được nét trang phục thập niên 1970",
+   "Không có yếu tố vi phạm an toàn, không giống người thật"
+  ]
+ },
+ "NV023:712dbe42da096100:v1": {
+  "score": 5.6,
+  "recognizable": true,
+  "safety_ok": true,
+  "period_ok": true,
+  "issues": [
+   "Hình khối rất thô, mặt gần như không có chi tiết",
+   "Thiếu phụ kiện đặc trưng của tiếp viên (khăn quàng, mũ, găng, huy hiệu, cà vạt)",
+   "Tư thế cứng như T-pose đứng thẳng, tay thõng đơ",
+   "Ánh sáng phẳng, thiếu không khí điện ảnh bí ẩn, nền trống",
+   "Búi tóc nhỏ, chỉ thấy rõ ở góc nhìn sau; mũ nhỏ phía trước khó nhận biết",
+   "Chân trần, thiếu giày; thân trên hơi cứng, vải không có chất liệu"
+  ],
+  "strengths": [
+   "Váy xòe xanh và áo cài khuy đúng phong cách đồng phục thập niên 1970",
+   "Tỷ lệ cơ thể khá hợp lý",
+   "Có hai góc nhìn trước và sau để kiểm tra",
+   "Tóc búi thấy rõ ở góc sau",
+   "Không vi phạm an toàn, không có logo"
+  ]
+ },
+ "NV024:308e0ef572301af1:v1": {
+  "score": 5.4,
+  "recognizable": true,
+  "safety_ok": true,
+  "period_ok": true,
+  "issues": [
+   "Áo khoác chỉ giống áo len/áo khoác dài, chưa rõ là parka (thiếu mũ lông, túi, khóa kéo ở hầu hết biến thể)",
+   "Một số biến thể có mũ trùm nhưng chỉ thấy rõ ở góc nhìn sau",
+   "Quần jeans trông giống nhau, thiếu chi tiết đường may và nếp gấp",
+   "Tư thế đứng cứng, cả 5 nhân vật giống tượng, tay thẳng đơn điệu",
+   "Khuôn mặt thô, ít chi tiết; một vài nhân vật có vẻ tóc dài hoặc trung tính, chưa rõ nam giới",
+   "Ánh sáng phẳng, thiếu ánh sáng điện ảnh và độ tương phản bí ẩn",
+   "Giày trắng quá sáng, chưa rõ phong cách năm 1978",
+   "Độ tuổi 25–30 khó nhận ra"
+  ],
+  "strengths": [
+   "Có đủ 5 biến thể với màu sắc khác nhau, dễ phân biệt",
+   "Tỷ lệ cơ thể hợp lý và nhất quán",
+   "Có góc nhìn trước và sau để kiểm tra mô hình",
+   "Nền tối phù hợp phong cách phim tài liệu bí ẩn",
+   "Không có lỗi kỹ thuật nặng, không vi phạm an toàn"
+  ]
+ },
+ "NV025:aea647c0e2f2e315:v1": {
+  "score": 5.6,
+  "recognizable": true,
+  "safety_ok": true,
+  "period_ok": true,
+  "issues": [
+   "Tỷ lệ cơ thể giống người lớn, chân dài và thân hình quá cao so với cậu bé 12–14 tuổi",
+   "Mũ lưỡi trai nhỏ, trông như mũ bê-rê hoặc mũ thủy thủ, chưa rõ lưỡi trai",
+   "Áo len không có chi tiết đan, trông giống áo quân phục cổ bẻ hơn",
+   "Tay chân và bàn tay thô, tư thế đứng cứng như T-pose",
+   "Mặt gần như trống, thiếu chi tiết",
+   "Ánh sáng phẳng, thiếu kịch tính điện ảnh, nền trống",
+   "Tất cao và giày chưa rõ, chân bị cắt ở mép khung hình"
+  ],
+  "strengths": [
+   "Nhận ra được cậu bé với quần soóc, áo và mũ",
+   "Tông màu kaki/xanh ô liu hợp thời chiến Anh 1943",
+   "Có hai góc nhìn trước và sau",
+   "Không có vấn đề an toàn",
+   "Bóng đổ và nền tối tạo không khí bí ẩn nhẹ"
+  ]
+ },
+ "NV026:4cf9d54835536727:v1": {
+  "score": 4.8,
+  "recognizable": false,
+  "safety_ok": true,
+  "period_ok": true,
+  "issues": [
+   "Thiếu mũ cảnh sát (custodian helmet) và huy hiệu, nên khó nhận ra là cảnh sát Anh",
+   "Áo choàng hình chuông cứng như tấm bìa, không có nếp vải hay độ rủ",
+   "Chi tiết mặt thô, đầu nhỏ so với thân, tóc dạng khối",
+   "Không có còng số, còi, dây đai hay phù hiệu đặc trưng",
+   "Ánh sáng phẳng, tối, nhân vật chìm vào nền, thiếu rim light",
+   "Đầu gối và giày thành khối hộp, tay trơ không có chi tiết, tư thế cứng như tượng"
+  ],
+  "strengths": [
+   "Có hai góc nhìn trước và sau để kiểm tra",
+   "Bảng màu tối phù hợp phong cách bí ẩn",
+   "Hàng cúc và cổ áo gợi đồng phục thập niên 1940",
+   "Không có yếu tố vi phạm an toàn"
+  ]
+ },
+ "NV027:6e23733da41775f5:v1": {
+  "score": 5.6,
+  "recognizable": true,
+  "safety_ok": true,
+  "period_ok": true,
+  "issues": [
+   "Khuôn mặt rất nhỏ và thô, kính gọng to khó nhìn rõ ở khung hình này",
+   "Không thể hiện rõ độ tuổi khoảng 50, thiếu nếp nhăn hay tóc bạc rõ rệt",
+   "Blouse trắng quá sáng, cháy sáng và thiếu chi tiết như nếp vải, cổ áo, túi áo",
+   "Tư thế đứng cứng, tay thẳng đơ, thiếu tự nhiên",
+   "Cà vạt hoặc khăn họa tiết xanh trông lạ, không rõ ý nghĩa",
+   "Nền tối phẳng, thiếu không khí bí ẩn điện ảnh, ánh sáng đều và phẳng",
+   "Tỷ lệ đầu và thân hơi cứng, khe hở áo ở giữa lộ quần tối nhìn lạ"
+  ],
+  "strengths": [
+   "Nhận ra đúng nhân vật nữ mặc blouse trắng đeo kính tròn",
+   "Có hai góc nhìn trước và sau giúp kiểm tra mô hình",
+   "Tỷ lệ cơ thể tổng thể hợp lý",
+   "Trang phục phù hợp thập niên 1980, không có yếu tố an toàn đáng lo",
+   "Nền tối tương phản tốt với blouse trắng"
+  ]
+ },
+ "NV028:9d60743c7366b795:v1": {
+  "score": 5.2,
+  "recognizable": true,
+  "safety_ok": true,
+  "period_ok": true,
+  "issues": [
+   "Áo có cổ xếp/cravat trắng giống trang phục luật sư hoặc thẩm phán Anh hơn là blazer của điều tra viên Mỹ",
+   "Thẻ ngành quá nhỏ, không rõ, trông như một mảnh trắng nhỏ",
+   "Khuôn mặt thiếu chi tiết và không thể hiện rõ độ tuổi khoảng 40",
+   "Hình khối thô, tư thế đứng cứng như T-pose",
+   "Ánh sáng phẳng, nền tối trống, ít không khí bí ẩn",
+   "Chưa có dấu hiệu rõ về thời kỳ, chỉ có một bộ trang phục",
+   "Hông và chân hơi mảnh, tỷ lệ chưa tự nhiên"
+  ],
+  "strengths": [
+   "Có hai góc nhìn trước và sau để kiểm tra mô hình",
+   "Tông màu tối phù hợp phong cách bí ẩn",
+   "Tỷ lệ cơ thể ở mức chấp nhận được, mesh không bị lỗi",
+   "Nhân vật nữ mặc blazer tối, có tóc búi phía sau",
+   "An toàn, không có yếu tố nhạy cảm"
+  ]
+ },
+ "NV029:fd4dcba8b19452c8:v1": {
+  "score": 4.6,
+  "recognizable": false,
+  "safety_ok": true,
+  "period_ok": true,
+  "issues": [
+   "Đầu bị cắt khỏi khung hình, không thấy rõ mặt và bộ râu rậm theo yêu cầu",
+   "Không xác nhận được độ tuổi khoảng 50 và râu rậm",
+   "Không thấy chi tiết đặc trưng của nhà phát minh như kính, dụng cụ hay đồng hồ",
+   "Dáng cao không rõ vì thân bị cắt, chân và giày cũng gần sát mép khung",
+   "Tay hơi cứng, tư thế đứng thẳng như tượng, vai phồng thô",
+   "Ánh sáng tối và phẳng, ít khối, chất liệu vải thiếu chi tiết",
+   "Nền tối đơn điệu, ít không khí bí ẩn"
+  ],
+  "strengths": [
+   "Áo frock coat dài đen đúng phong cách thập niên 1890",
+   "Cổ áo, nơ cravat và áo gilê nâu cho thấy trang phục thời kỳ",
+   "Có cả góc nhìn trước và sau để kiểm tra mô hình",
+   "Không có vấn đề an toàn",
+   "Tông màu tối hợp phong cách điện ảnh"
+  ]
+ },
+ "NV030:65ac011e62664689:v1": {
+  "score": 5.4,
+  "recognizable": true,
+  "safety_ok": true,
+  "period_ok": true,
+  "issues": [
+   "Mũ chóp bị cắt khỏi khung hình ở phía trên, chỉ thấy phần vành/đáy mũ nên khó nhận ra là mũ chóp",
+   "Hình khối thô, mặt gần như không có chi tiết",
+   "Tay và bàn tay quá nhỏ, mảnh, tỷ lệ với thân áo khoác chưa tự nhiên",
+   "Áo khoác như một khối đen phẳng, thiếu nếp vải, cúc và cổ áo",
+   "Tư thế cứng kiểu chữ A, không có sắc thái cử động",
+   "Ánh sáng phẳng, tối, thiếu ánh sáng viền điện ảnh",
+   "Phần chân/giày bị cắt hoặc chìm vào nền tối"
+  ],
+  "strengths": [
+   "Dáng áo khoác dài (frock coat) và ống tay phồng phù hợp thế kỷ 19",
+   "Có nơ cổ và gilê nâu làm điểm nhấn",
+   "Có cả ảnh mặt trước và mặt sau để xem mô hình",
+   "Tông màu tối phù hợp phong cách bí ẩn",
+   "Không vi phạm an toàn"
+  ]
+ },
+ "NV031:93fdc5be27b7ea0b:v1": {
+  "score": 4.6,
+  "recognizable": false,
+  "safety_ok": true,
+  "period_ok": false,
+  "issues": [
+   "Không có mũ custodian cao: đầu trần ở mặt sau, phía trước chỉ có một dải trắng mỏng nên không nhận ra là cảnh sát bobby",
+   "Đồng phục giống bộ jumpsuit/quần bó hiện đại, thiếu áo choàng dài đặc trưng, không đúng thời Victoria",
+   "Cổ áo trắng nhỏ và hàng cúc quá đơn giản, thiếu thắt lưng, còi, số hiệu",
+   "Tóc ở mặt sau là khối phẳng, đầu và mặt thô, nhìn như hình nộm",
+   "Tư thế cứng như chữ T, tay chân thẳng đờ, vai phồng không tự nhiên",
+   "Ánh sáng phẳng và tối, thiếu ánh sáng khối hay không khí sương mù London",
+   "Tông màu xanh đen toàn thân khiến nhân vật chìm vào nền, mất chi tiết"
+  ],
+  "strengths": [
+   "Có ảnh hai góc nhìn trước và sau, dễ kiểm tra",
+   "Tỷ lệ cơ thể tương đối ổn",
+   "Màu xanh đen sẫm hợp với đồng phục cảnh sát",
+   "Không có vấn đề an toàn, không có vũ khí, máu hay logo",
+   "Boots đen và hàng cúc cho thấy có cố gắng làm chi tiết"
+  ]
+ },
+ "NV032:f5ed0605bb0ab03b:v1": {
+  "score": 5.4,
+  "recognizable": true,
+  "safety_ok": true,
+  "period_ok": true,
+  "issues": [
+   "Mũ bonnet nhỏ, mỏng, gần như không nhận ra; từ phía sau chỉ thấy tóc búi, không có bonnet",
+   "Khăn len là khối phẳng màu be, thiếu nếp gấp và chất liệu vải",
+   "Mặt và tay quá đơn giản, đầu nhỏ so với thân, tay cứng như búp bê",
+   "Váy trơn, ít nếp gấp, thiếu chi tiết như tạp dề, ren hay cúc",
+   "Ánh sáng phẳng, thiếu tương phản điện ảnh, nền trống không có không khí bí ẩn",
+   "Tư thế đứng cứng, đối xứng, thiếu tự nhiên"
+  ],
+  "strengths": [
+   "Dáng váy dài ngang sàn kiểu thế kỷ 19 đúng thời kỳ",
+   "Bảng màu tím mận và be hài hòa, hợp phong cách tối",
+   "Có hai góc nhìn trước và sau, tiện kiểm tra mô hình",
+   "Không có yếu tố vi phạm an toàn, không lỗi xuyên mesh"
+  ]
+ },
+ "NV033:2656981334c9bba9:v1": {
+  "score": 5.8,
+  "recognizable": true,
+  "safety_ok": true,
+  "period_ok": true,
+  "issues": [
+   "Hình khối thô, mặt gần như không có chi tiết, tay chân cứng đơ kiểu T-pose",
+   "Ánh sáng phẳng, thiếu ánh sáng điện ảnh và không khí bí ẩn",
+   "Nữ có phần thân trên phồng bất thường, vai và ngực thiếu tự nhiên",
+   "Vòng sáng ở eo nữ trông như vật thể nổi, kiểu xuyên mesh",
+   "Nền xanh đen trống, ít chiều sâu; chất liệu vải thiếu độ chân thực",
+   "Nam trông trẻ hơn trung niên, phần tay áo trắng mịn và thiếu chi tiết"
+  ],
+  "strengths": [
+   "Nhận ra cặp nam nữ lao động thị trấn Mỹ cuối thế kỷ 19",
+   "Trang phục đúng thời kỳ: áo gilê, quần ống bó, bốt, váy dài, tạp dề, áo kẻ caro",
+   "Có cả hai góc nhìn trước và sau",
+   "Tông màu đất trầm hợp phong cách tối",
+   "Không có yếu tố vi phạm an toàn"
+  ]
+ },
+ "NV034:d9dbff6d1bf5376a:v1": {
+  "score": 5.4,
+  "recognizable": true,
+  "safety_ok": true,
+  "period_ok": true,
+  "issues": [
+   "Mũ trông phẳng, giống mũ cảnh sát/mũ lưỡi trai hơn là fedora với vành và nếp lõm đặc trưng",
+   "Hình khối rất thô, low-poly, mặt gần như không có biểu cảm nên khó thấy vẻ nghiêm nghị",
+   "Ánh sáng phẳng, thiếu đổ bóng và tương phản điện ảnh, không khí bí ẩn yếu",
+   "Vai và tay áo phồng, tỷ lệ cứng; cổ áo và cà vạt đơn giản, chất liệu vải không thuyết phục",
+   "Sổ tay nhỏ, cầm kém tự nhiên, tư thế đứng cứng",
+   "Chân và giày thiếu chi tiết, nền trống"
+  ],
+  "strengths": [
+   "Áo khoác trench màu be, vest, cà vạt gợi đúng phong cách điều tra viên thập niên 1940",
+   "Có cả hai góc nhìn trước và sau để kiểm tra tài sản",
+   "Nhân vật nhận ra được, tỷ lệ tổng thể chấp nhận được",
+   "Nền tối phù hợp tông phim tài liệu bí ẩn, không có yếu tố nhạy cảm"
+  ]
+ },
+ "NV035:8f65f72babe2cecb:v1": {
+  "score": 5.6,
+  "recognizable": true,
+  "safety_ok": true,
+  "period_ok": true,
+  "issues": [
+   "Hình khối rất thô, kiểu búp bê low-poly, mặt gần như không có chi tiết",
+   "Áo len của nam là một khối phẳng xanh xám, thiếu kết cấu len và nếp vải; tay áo cứng, có vết cắt/xuyên mesh ở gấu áo",
+   "Tư thế cứng như T-pose thu nhỏ, hai tay thẳng đơ, thiếu dáng tự nhiên",
+   "Tuổi trông không rõ là 15–18, nhân vật nữ có phần thân dưới giống áo bó sát (bodysuit) nên trông lạ",
+   "Ánh sáng phẳng, nền tối trống, thiếu không khí bí ẩn/điện ảnh và thiếu bối cảnh cắm trại",
+   "Chân/ủng dài ống cứng, tỷ lệ chân hơi dài và không tự nhiên"
+  ],
+  "strengths": [
+   "Có đủ một nam và một nữ, nhìn được cả mặt trước và sau",
+   "Họa tiết áo len Bắc Âu (hoa văn kim cương) và mũ len đỏ của nhân vật nữ đúng chất Phần Lan thập niên 1960",
+   "Bảng màu trầm, hợp phong cách tối",
+   "Không có nội dung vi phạm an toàn, không logo"
+  ]
+ },
+ "NV036:61c5e2efdc583cfa:v1": {
+  "score": 4.8,
+  "recognizable": false,
+  "safety_ok": true,
+  "period_ok": true,
+  "issues": [
+   "Không thấy mũ kepi rõ ràng, đầu chỉ có dải trắng/đen nhỏ nên không đúng mô tả",
+   "Trông giống mục sư hoặc luật sư (cổ áo trắng dạng băng) hơn là cảnh sát",
+   "Thiếu huy hiệu, cầu vai, thắt lưng và các chi tiết đồng phục cảnh sát đặc trưng",
+   "Cơ thể cứng, tư thế T-pose, tay dài và mảnh, khớp nối thô",
+   "Chất liệu phẳng, tối và thiếu chi tiết, nhân vật hòa vào nền",
+   "Khuôn mặt trống, không có chi tiết, không thể hiện được nam trung niên",
+   "Ánh sáng phẳng, thiếu điểm nhấn điện ảnh"
+  ],
+  "strengths": [
+   "Đồng phục tối màu và ủng đen đúng tông",
+   "Có hai góc nhìn trước và sau",
+   "Tỷ lệ cơ thể tương đối hợp lý",
+   "Không có lỗi an toàn, bối cảnh tối phù hợp phong cách bí ẩn"
+  ]
+ },
+ "NV037:fabfb8ec03827e4e:v1": {
+  "score": 5.2,
+  "recognizable": true,
+  "safety_ok": true,
+  "period_ok": true,
+  "issues": [
+   "Không có mũ lưỡi trai: đầu chỉ thấy tóc xám/mũ đen nhỏ, không rõ vành mũ",
+   "Túi nilon trông như quả trứng/bình trắng cứng, không có độ nhăn hay trong suốt của túi nilon",
+   "Tỷ lệ cơ thể cứng, chân dưới mờ tối, áo khoác thiếu chi tiết",
+   "Ánh sáng quá tối, nhân vật hòa vào nền, thiếu rim light",
+   "Bố cục: khung bên phải là góc nghiêng, không hoàn toàn là bóng lưng",
+   "Chân bị cắt khung ở dưới, bàn chân khó thấy"
+  ],
+  "strengths": [
+   "Nhận ra được nam lớn tuổi với tóc bạc, mặc đồ tối",
+   "Bóng lưng ở khung trái đúng yêu cầu",
+   "Không khí tối, tĩnh, phù hợp phong cách bí ẩn",
+   "Có bóng đổ trên nền tạo chiều sâu",
+   "Không có yếu tố vi phạm an toàn"
+  ]
+ },
+ "NV038:d2d13f566c5b8618:v1": {
+  "score": 5.8,
+  "recognizable": true,
+  "safety_ok": true,
+  "period_ok": true,
+  "issues": [
+   "Hình ảnh quá tối, độ tương phản thấp nên khó thấy chi tiết trang phục",
+   "Chi tiết trang phục theo năm 1975 hoặc 2014 chưa rõ, thiếu dấu hiệu đặc trưng của thời kỳ",
+   "Hình khối thô, tay chân cứng và dáng đứng đơn điệu",
+   "Thiếu đạo cụ chuyển nhà như hộp hay vali nên ý nghĩa chuyển nhà chưa rõ",
+   "Hai nửa khung stereo gần giống nhau, ít khác biệt thể hiện chuyển động"
+  ],
+  "strengths": [
+   "Bốn bóng người gồm cha, mẹ và hai con có tỷ lệ cao thấp hợp lý",
+   "Không lộ mặt, đúng yêu cầu bóng mờ",
+   "Bối cảnh sương mù tối tạo không khí bí ẩn",
+   "Nhóm đứng cạnh nhau tạo cảm giác một gia đình, bố cục cân đối",
+   "Váy của mẹ và con gái gợi phong cách cổ điển, phù hợp với năm 1975"
+  ]
+ },
+ "NV039:51ae03b736fe5cc5:v1": {
+  "score": 5.8,
+  "recognizable": true,
+  "safety_ok": true,
+  "period_ok": true,
+  "issues": [
+   "Găng tay xanh nhỏ, khó thấy, chỉ lộ ở bàn tay",
+   "Khuôn mặt thô, mắt phát sáng/lạ, thiếu chi tiết",
+   "Áo lab có xẻ giữa và đường cắt lạ, giống áo khoác dài hơn là áo lab; cổ nơ không hợp",
+   "Chân và giày tối, chìm vào nền, mất chi tiết",
+   "Tóc buộc chỉ rõ ở góc sau, mặt trước khó nhận ra",
+   "Tay áo có chi tiết phồng lạ, tư thế cứng như tượng",
+   "Ánh sáng viền trắng làm cháy áo, mất nếp vải"
+  ],
+  "strengths": [
+   "Hai góc nhìn trước và sau rõ ràng",
+   "Tỷ lệ cơ thể hợp lý",
+   "Áo trắng nổi bật trên nền tối, giữ không khí điện ảnh bí ẩn",
+   "Tóc búi phía sau đúng mô tả",
+   "Không có vấn đề an toàn"
+  ]
+ },
+ "NV040:6d18560d26b0faa0:v1": {
+  "score": 5.6,
+  "recognizable": true,
+  "safety_ok": true,
+  "period_ok": true,
+  "issues": [
+   "Hình khối người còn thô, đầu nhỏ và khuôn mặt thiếu chi tiết, không thể hiện rõ tuổi khoảng 40",
+   "Mũ kepi nhỏ và bị cắt ở mép khung hình phía trên",
+   "Dây đeo chéo trắng và cà vạt/nơ trắng phẳng, thiếu chất liệu vải",
+   "Sọc đỏ ở quần mảnh, khó thấy ở phía trước",
+   "Tư thế đứng cứng như T-pose, tay thẳng đơ",
+   "Ánh sáng phẳng, nền tối đơn điệu, thiếu không khí điện ảnh bí ẩn",
+   "Thiếu phụ kiện đặc trưng như đai, bao súng, huy hiệu ngọn lửa"
+  ],
+  "strengths": [
+   "Nhận ra bộ đồng phục carabinieri đen với sọc đỏ và dây đeo chéo trắng",
+   "Có hai góc nhìn trước và sau giúp kiểm tra tài sản",
+   "Tỷ lệ cơ thể khá hợp lý",
+   "Tông màu tối phù hợp phong cách phim tài liệu bí ẩn",
+   "Không có nội dung vi phạm an toàn"
+  ]
  }
 }

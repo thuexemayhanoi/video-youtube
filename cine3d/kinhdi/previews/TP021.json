@@ -1,0 +1,19 @@
+{
+ "id": "TP021",
+ "name": "Parka & jeans Mỹ 1978",
+ "buildMs": 102,
+ "tris": 15232,
+ "meshes": 91,
+ "size": [
+  16,
+  6.01,
+  16
+ ],
+ "times": [
+  0,
+  1
+ ],
+ "ok": true,
+ "renderMs": 2079,
+ "errors": []
+}

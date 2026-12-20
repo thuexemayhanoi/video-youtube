@@ -1,7 +1,7 @@
 {
  "id": "DC005",
  "name": "Đèn pin kim loại",
- "buildMs": 199,
+ "buildMs": 254,
  "tris": 3496,
  "meshes": 26,
  "size": [
@@ -13,6 +13,6 @@
   0
  ],
  "ok": true,
- "renderMs": 1437,
+ "renderMs": 1897,
  "errors": []
 }

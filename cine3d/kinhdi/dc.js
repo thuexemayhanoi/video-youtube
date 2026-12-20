@@ -165,27 +165,31 @@ def('DC007', 'Máy đánh chữ cơ', (K, P) => {
 });
 
 def('DC008', 'Điện thoại quay số bakelite', (K, P) => {
-  const { THREE } = K, G = P.g(), bak = P.m('dark', '#0c0c0c'), chrome = P.m('metal', '#d0d0d0', { rough: .2 });
+  const { THREE } = K, G = P.g(), bak = new THREE.MeshStandardMaterial({ color: '#0d0c0b', roughness: .42, metalness: 0, envMapIntensity: .35 }), chrome = P.m('metal', '#d0d0d0', { rough: .2 });
   const sh = new THREE.Shape(); sh.moveTo(-.1, 0); sh.lineTo(.11, 0); sh.quadraticCurveTo(.115, .01, .105, .02); sh.lineTo(.06, .085); sh.quadraticCurveTo(.045, .1, .02, .1); sh.lineTo(-.08, .1); sh.quadraticCurveTo(-.1, .1, -.1, .08); sh.closePath();
   const geo = new THREE.ExtrudeGeometry(sh, { depth: .2, bevelEnabled: true, bevelSize: .01, bevelThickness: .012, bevelSegments: 3, curveSegments: 8 }); geo.rotateY(-Math.PI / 2); geo.translate(.1, 0, 0);
   G.add(P.mesh(geo, bak));
   // mặt số + đĩa quay có lỗ (alphaMap)
-  const face = P.tex('dialface', 256, 256, (g, w, h) => { g.fillStyle = '#efe9da'; g.beginPath(); g.arc(128, 128, 126, 0, 7); g.fill(); g.fillStyle = '#111'; g.font = 'bold 22px "Liberation Sans"'; g.textAlign = 'center'; g.textBaseline = 'middle';
-    for (let i = 0; i < 10; i++) { const a = -Math.PI * .35 - i * .3; g.fillText(String((i + 1) % 10), 128 + Math.cos(a) * 96, 128 - Math.sin(a) * 96); } g.fillStyle = '#c9c1aa'; g.beginPath(); g.arc(128, 128, 50, 0, 7); g.fill(); });
+  const face = P.tex('dialface', 256, 256, (g, w, h) => { g.fillStyle = '#b8ae94'; g.beginPath(); g.arc(128, 128, 126, 0, 7); g.fill(); g.fillStyle = '#111'; g.font = 'bold 28px "Liberation Sans"'; g.textAlign = 'center'; g.textBaseline = 'middle';
+    for (let i = 0; i < 10; i++) { const a = -Math.PI * .3 - i * .5; g.fillText(String((i + 1) % 10), 128 + Math.cos(a) * 96, 128 - Math.sin(a) * 96); } g.fillStyle = '#c9c1aa'; g.beginPath(); g.arc(128, 128, 50, 0, 7); g.fill(); });
   const holes = P.tex('dialholes', 256, 256, (g, w, h) => { g.fillStyle = '#000'; g.fillRect(0, 0, w, h); g.fillStyle = '#fff'; g.beginPath(); g.arc(128, 128, 126, 0, 7); g.fill(); g.fillStyle = '#000';
-    for (let i = 0; i < 10; i++) { const a = -Math.PI * .35 - i * .3; g.beginPath(); g.arc(128 + Math.cos(a) * 96, 128 - Math.sin(a) * 96, 17, 0, 7); g.fill(); } g.beginPath(); g.arc(128, 128, 50, 0, 7); g.fill(); }, { srgb: false });
+    for (let i = 0; i < 10; i++) { const a = -Math.PI * .3 - i * .5; g.beginPath(); g.arc(128 + Math.cos(a) * 96, 128 - Math.sin(a) * 96, 17, 0, 7); g.fill(); } g.beginPath(); g.arc(128, 128, 50, 0, 7); g.fill(); }, { srgb: false });
   const dial = P.g(); const f = P.mesh(new THREE.CircleGeometry(.055, 40), new THREE.MeshStandardMaterial({ map: face, roughness: .5 })); dial.add(f);
-  const ring = P.mesh(new THREE.CylinderGeometry(.056, .056, .006, 40), new THREE.MeshPhysicalMaterial({ color: '#d8d8d8', metalness: 1, roughness: .2, alphaMap: holes, alphaTest: .5 })); ring.rotation.x = Math.PI / 2; ring.position.z = .004; dial.add(ring);
+  const ring = P.mesh(new THREE.CylinderGeometry(.056, .056, .006, 40), new THREE.MeshStandardMaterial({ color: '#141414', metalness: 0, roughness: .4, envMapIntensity: .4, alphaMap: holes, alphaTest: .5 })); ring.rotation.x = Math.PI / 2; ring.position.z = .004; dial.add(ring);
   const stop = P.box(.004, .02, .006, chrome, .045, -.035, .008); stop.rotation.z = .6; dial.add(stop);
-  dial.position.set(0, .052, .095); dial.rotation.x = -.6; G.add(dial);
+  dial.position.set(0, .062, .108); dial.rotation.x = -.6; G.add(dial);
   // giá đỡ và tổ hợp
   [-1, 1].forEach(s => { G.add(P.rbox(.03, .035, .05, .008, bak, s * .07, .115, -.03)); });
-  const hs = P.g(); hs.add(P.tube([[-.1, 0, 0], [-.06, .02, 0], [.06, .02, 0], [.1, 0, 0]], .011, bak, 20, 10));
-  [-1, 1].forEach(s => { const c = P.lathe([[0, 0], [.025, 0], [.028, .012], [.018, .03], [.008, .035]], bak, 20); c.rotation.x = Math.PI; c.position.set(s * .1, .005, 0); hs.add(c); });
+  const hs = P.g(); hs.add(P.tube([[-.1, 0, 0], [-.06, .022, 0], [.06, .022, 0], [.1, 0, 0]], .015, bak, 20, 10));
+  [-1, 1].forEach(s => { const c = P.lathe([[0, 0], [.03, 0], [.033, .012], [.022, .03], [.01, .038]], bak, 20); c.rotation.x = Math.PI; c.position.set(s * .1, .005, 0); hs.add(c); });
   hs.position.set(0, .145, -.03); G.add(hs);
-  const pts = []; for (let i = 0; i <= 120; i++) { const t = i / 120; pts.push([.11 + t * .15, .012 + Math.sin(t * 50) * .007, -.06 + t * .06 + Math.cos(t * 50) * .007]); }
-  G.add(P.tube(pts, .002, bak, 240, 5));
-  return [G, { surface: 'desk', el: .42, az: .5, fit: .82 }];
+  // dây xoắn: từ đầu tổ hợp vòng xuống hông máy
+  const curve = new THREE.CatmullRomCurve3([[-.1, .14, -.03], [-.15, .1, .02], [-.17, .03, .06], [-.13, .012, .1], [-.09, .02, .04]].map(p => new THREE.Vector3(...p)));
+  const pts = []; for (let i = 0; i <= 260; i++) { const t = i / 260, c = curve.getPointAt(t), T = curve.getTangentAt(t), N = new THREE.Vector3().crossVectors(T, new THREE.Vector3(0, 1, 0)).normalize(), B = new THREE.Vector3().crossVectors(N, T); const a = t * 70;
+    pts.push([c.x + (N.x * Math.cos(a) + B.x * Math.sin(a)) * .007, c.y + (N.y * Math.cos(a) + B.y * Math.sin(a)) * .007, c.z + (N.z * Math.cos(a) + B.z * Math.sin(a)) * .007]); }
+  const coil = P.tube(pts, .0022, bak, 520, 5); G.add(coil);
+  const line = P.tube([[.1, .02, -.1], [.15, .006, -.16], [.3, .004, -.2]], .003, P.m('cloth', '#2a2622'), 16, 5); line.userData.noFit = true; G.add(line);
+  return [G, { surface: 'desk', el: .5, az: .2, fit: .9, keyDir: [-.7, .8, .3] }];
 });
 
 def('DC009', 'Đồng hồ treo tường quả lắc', (K, P) => {

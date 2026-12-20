@@ -1,7 +1,7 @@
 {
  "id": "DC015",
  "name": "Lều bạt rách 1959",
- "buildMs": 113,
+ "buildMs": 251,
  "tris": 18414,
  "meshes": 25,
  "size": [
@@ -13,6 +13,6 @@
   0
  ],
  "ok": true,
- "renderMs": 2333,
+ "renderMs": 3301,
  "errors": []
 }

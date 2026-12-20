@@ -43,7 +43,7 @@
   ],
   "shared": true,
   "status": "built",
-  "self_check": "đo: -20.0 LUFS, TP -8.3 dBTP, 96.0 s, im lặng 0%, chênh mức đầu/cuối 0.06 dB (50 ms); chưa xem ảnh phổ",
+  "self_check": "đo: -20.0 LUFS, TP -8.3 dBTP, 96.0 s, im lặng 0%, chênh mức đầu/cuối 0.06 dB (50 ms); đã xem ảnh phổ: drone D1/D2/A2 dày 40–300 Hz với bội âm chuyển chậm, pad 150–1500 Hz đổi hợp âm 16 s, chuông xa thưa trên 2 kHz; không clip, không im lặng, nối vòng 0,06 dB",
   "issues": []
  },
  {
@@ -68,7 +68,7 @@
   ],
   "shared": true,
   "status": "built",
-  "self_check": "đo: -19.9 LUFS, TP -4.2 dBTP, 60.63 s, im lặng 0%, chênh mức đầu/cuối 0.56 dB (50 ms); chưa xem ảnh phổ",
+  "self_check": "đo: -19.9 LUFS, TP -4.2 dBTP, 60.63 s, im lặng 0%, chênh mức đầu/cuối 0.56 dB (50 ms); đã xem ảnh phổ: cue photoreal hạ 4 cung, tối (phần lớn dưới 2 kHz), đuôi fade gốc đã cắt; LRA ban đầu 13,6 LU quá động → thêm nén chậm 2 s, còn 7,9 LU; nối crossfade 3 s mịn",
   "issues": []
  },
  {
@@ -86,7 +86,7 @@
   ],
   "shared": false,
   "status": "built",
-  "self_check": "đo: -20.1 LUFS, TP -10.8 dBTP, 64.0 s, im lặng 0%, chênh mức đầu/cuối 0.08 dB (50 ms); chưa xem ảnh phổ",
+  "self_check": "đo: -20.1 LUFS, TP -10.8 dBTP, 64.0 s, im lặng 0%, chênh mức đầu/cuối 0.08 dB (50 ms); đã xem ảnh phổ: tuba/banjo/snare theo phách đều, kèn và clarinet 250–4500 Hz, rè/lạo xạo đĩa than mức thấp; không clip, L/R corr 0,71 (đơn âm kiểu đĩa cũ nhưng vẫn có không gian)",
   "issues": []
  },
  {
@@ -112,7 +112,7 @@
   ],
   "shared": true,
   "status": "built",
-  "self_check": "đo: -20.0 LUFS, TP -5.3 dBTP, 80.0 s, im lặng 0%, chênh mức đầu/cuối 0.05 dB (50 ms); chưa xem ảnh phổ",
+  "self_check": "đo: -20.0 LUFS, TP -5.3 dBTP, 80.0 s, im lặng 0%, chênh mức đầu/cuối 0.05 dB (50 ms); đã xem ảnh phổ: cello móc đơn 80–1000 Hz đều, contrabass ngân, hi-hat chỉ có ở nửa sau (dải >5 kHz trống ở phần đầu là đúng ý đồ), violin tremolo cao",
   "issues": []
  },
  {
@@ -132,7 +132,7 @@
   ],
   "shared": true,
   "status": "built",
-  "self_check": "đo: -20.0 LUFS, TP -8.0 dBTP, 80.0 s, im lặng 0%, chênh mức đầu/cuối 0.14 dB (50 ms); chưa xem ảnh phổ",
+  "self_check": "đo: -20.0 LUFS, TP -8.0 dBTP, 80.0 s, im lặng 0%, chênh mức đầu/cuối 0.14 dB (50 ms); đã xem ảnh phổ: pad sine 250–1500 Hz, chuông mỏng 2,4–5 kHz; thiếu nền trầm → thêm drone gốc hợp âm; lọc 7 kHz lớp chuông; vệt >5 kHz theo câu sáo là tiếng hơi thở của sáo",
   "issues": []
  },
  {
@@ -153,7 +153,7 @@
   ],
   "shared": true,
   "status": "built",
-  "self_check": "đo: -20.0 LUFS, TP -7.5 dBTP, 96.0 s, im lặng 0%, chênh mức đầu/cuối 0.42 dB (50 ms); chưa xem ảnh phổ",
+  "self_check": "đo: -20.0 LUFS, TP -7.5 dBTP, 96.0 s, im lặng 0%, chênh mức đầu/cuối 0.42 dB (50 ms); đã xem ảnh phổ: drone Rê 70–400 Hz, cello câu dài, sóng xa dưới 1,8 kHz, chuông phao thưa; không clip, không im lặng",
   "issues": []
  },
  {
@@ -172,11 +172,9 @@
    "KA23"
   ],
   "shared": true,
-  "status": "needs_fix",
-  "self_check": "đo: -19.9 LUFS, TP -5.7 dBTP, 64.0 s, im lặng 2%, chênh mức đầu/cuối 23.92 dB (50 ms); chưa xem ảnh phổ",
-  "issues": [
-   "chỉ số đo chưa đạt"
-  ]
+  "status": "built",
+  "self_check": "đo: -19.9 LUFS, TP -5.7 dBTP, 64.0 s, im lặng 0%, chênh mức đầu/cuối 1.03 dB (50 ms); đã xem ảnh phổ: giai điệu răng lược 600 Hz–4 kHz, bè đệm 200–450 Hz; ban đầu ritardando tràn quá độ dài nên không có đoạn lên dây → rút còn 28 ô; thêm tiếng rít chìa vặn làm cầu nối, giữ điểm nối cố định (không xoay), chênh đầu/cuối 1,0 dB",
+  "issues": []
  },
  {
   "id": "NH008",
@@ -195,7 +193,7 @@
   ],
   "shared": true,
   "status": "built",
-  "self_check": "đo: -20.0 LUFS, TP -5.3 dBTP, 76.8 s, im lặng 0%, chênh mức đầu/cuối 0.17 dB (50 ms); chưa xem ảnh phổ",
+  "self_check": "đo: -20.0 LUFS, TP -5.3 dBTP, 76.8 s, im lặng 0%, chênh mức đầu/cuối 0.17 dB (50 ms); đã xem ảnh phổ: arpeggio có lọc quét, bass vuông dưới 700 Hz, snare nửa nhịp (vệt dọc đều), hi-hat khẽ; mức đều LRA 1,8",
   "issues": []
  },
  {
@@ -217,7 +215,7 @@
   ],
   "shared": true,
   "status": "built",
-  "self_check": "đo: -20.0 LUFS, TP -7.8 dBTP, 80.0 s, im lặng 0%, chênh mức đầu/cuối 0.04 dB (50 ms); chưa xem ảnh phổ",
+  "self_check": "đo: -20.0 LUFS, TP -7.8 dBTP, 80.0 s, im lặng 0%, chênh mức đầu/cuối 0.04 dB (50 ms); đã xem ảnh phổ: harmonium 200–3000 Hz phồng theo ô nhịp, violin giai điệu; pizzicato trầm quá nổi (khối dưới 300 Hz) → giảm 45 %; dải 120–6500 Hz kiểu thu âm cũ",
   "issues": []
  },
  {
@@ -236,7 +234,7 @@
   ],
   "shared": true,
   "status": "built",
-  "self_check": "đo: -20.0 LUFS, TP -6.0 dBTP, 96.0 s, im lặng 0%, chênh mức đầu/cuối 0.1 dB (50 ms); chưa xem ảnh phổ",
+  "self_check": "đo: -20.0 LUFS, TP -6.0 dBTP, 96.0 s, im lặng 0%, chênh mức đầu/cuối 0.1 dB (50 ms); đã xem ảnh phổ: pad sine tối giản, vocalise formant 500–1200 Hz; có cục to ở ~58 s và ~80 s (gió + câu hát) → chuẩn hóa từng câu hát, thu hẹp biên độ gió, giảm drone gốc; LRA 10,2 → 7,6",
   "issues": []
  }
 ]

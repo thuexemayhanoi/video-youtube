@@ -276,7 +276,7 @@ export function makePK(K) {
     spot.position.copy(aim).addScaledVector(keyDir, kd); spot.target.position.copy(aim); spot.castShadow = true; spot.shadow.mapSize.set(1024, 1024);
     spot.shadow.radius = 4; spot.shadow.bias = -.0003; spot.shadow.normalBias = .01; spot.shadow.camera.near = kd * .3; spot.shadow.camera.far = kd * 10;
     G.add(spot, spot.target);
-    if (o.rim !== false) { const rim = new THREE.DirectionalLight(o.rimCol || '#8ea6ff', o.rimI ?? 1.1); rim.position.copy(aim).add(new THREE.Vector3(.6, .7, -1)); rim.target.position.copy(aim); G.add(rim, rim.target); }
+    if (o.rim !== false) { const rim = new THREE.DirectionalLight(o.rimCol || '#8ea6ff', o.rimI ?? 1.6); rim.position.copy(aim).add(new THREE.Vector3(.6, .7, -1)); rim.target.position.copy(aim); G.add(rim, rim.target); }
     if (o.fill !== false) { const fl = new THREE.PointLight(o.fillCol || '#8a8a9a', (o.fillI ?? .25) * d * d * 4, d * 6, 2); fl.position.copy(pos).add(new THREE.Vector3(0, R, 0)); G.add(fl); }
     (o.extra || []).forEach(l => G.add(l));
     if (o.snowfall) { const n = 500, pp = new Float32Array(n * 3), r = rng(17); for (let i = 0; i < n; i++) { pp[i * 3] = aim.x + (r() - .5) * R * 3.5; pp[i * 3 + 1] = r() * R * 2.2; pp[i * 3 + 2] = aim.z + (r() - .5) * R * 3.5; }
@@ -292,7 +292,7 @@ export function makePK(K) {
     if (o.bokeh !== false) { const r = rng(o.seed || 9), back = fwd.clone().setY(0).normalize();
       for (let i = 0; i < 14; i++) { const b = new THREE.Mesh(new THREE.SphereGeometry(R * (.04 + r() * .05), 8, 6), new THREE.MeshBasicMaterial({ color: new THREE.Color().setHSL(.07 + r() * .06, .7, .45 + r() * .3) }));
         b.position.copy(aim).addScaledVector(back, R * (7 + r() * 5)).addScaledVector(right, (r() - .5) * R * 14).add(new THREE.Vector3(0, R * (.5 + r() * 3), 0)); b.castShadow = false; G.add(b); } }
-    return { object: G, view: { pos: pos.toArray(), aim: aim.toArray(), fov }, env: o.env || 'night', light: { sunI: .3, fill: .12, sky: 0x77727a, ground: 0x1a1410, rim: 0x9aa6c8, rimI: .5, ...(o.light || {}) },
+    return { object: G, view: { pos: pos.toArray(), aim: aim.toArray(), fov }, env: o.env || 'night', light: { sunI: .18, fill: .07, sky: 0x77727a, ground: 0x1a1410, rim: 0x9aa6c8, rimI: .6, ...(o.light || {}) },
       aper: o.aper ?? Math.min(8, Math.max(1.5, d * 4)), floor: false, times: o.times, update: o.update, _d: d };
   };
   return P;

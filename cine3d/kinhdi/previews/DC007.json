@@ -1,18 +1,18 @@
 {
  "id": "DC007",
  "name": "Máy đánh chữ cơ",
- "buildMs": 198,
+ "buildMs": 188,
  "tris": 9876,
  "meshes": 175,
  "size": [
-  18.37,
+  17.39,
   10.2,
-  12.83
+  13.55
  ],
  "times": [
   0
  ],
  "ok": true,
- "renderMs": 1930,
+ "renderMs": 1956,
  "errors": []
 }

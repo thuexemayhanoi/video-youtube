@@ -221,5 +221,380 @@
   "status": "built",
   "self_check": "đã xem 4 mốc: hai tia đèn hải đăng quét vòng trong sương, khung cuối đèn tắt đột ngột (opts.offAt)",
   "issues": []
+ },
+ {
+  "id": "FX009",
+  "name": "Ánh lửa trại",
+  "desc": "Lửa nhỏ có tàn bay, hắt ánh cam lên các khuôn mặt.",
+  "path": "cine3d/kinhdi/fx.js#FX009",
+  "preview": "cine3d/kinhdi/previews/FX009.jpg",
+  "source": "procedural three.js (kinhdi/fx.js: Points/InstancedMesh/shader GLSL tự viết)",
+  "license": "MIT (mã của dự án)",
+  "origin": "new",
+  "reuse_of": null,
+  "videos": [
+   "KA01",
+   "KA20"
+  ],
+  "shared": true,
+  "status": "built",
+  "self_check": "đã xem 4 mốc: 4 tấm lửa shader cộng màu chập chờn, tàn lửa bay lên, khói mỏng, đèn điểm cam dao động hắt lên khúc gỗ/lều",
+  "issues": []
+ },
+ {
+  "id": "FX010",
+  "name": "Diễn hoạt mật mã",
+  "desc": "Ký tự bay lên, xoay và xếp lại thành bản giải, phát sáng trắng xanh.",
+  "path": "cine3d/kinhdi/fx.js#FX010",
+  "preview": "cine3d/kinhdi/previews/FX010.jpg",
+  "source": "procedural three.js (kinhdi/fx.js: Points/InstancedMesh/shader GLSL tự viết)",
+  "license": "MIT (mã của dự án)",
+  "origin": "new",
+  "reuse_of": null,
+  "videos": [
+   "KA02",
+   "KA05"
+  ],
+  "shared": true,
+  "status": "built",
+  "self_check": "đã xem 4 mốc: ký hiệu mật mã phát sáng bay lên từ tờ giấy, xoay, rồi xếp thành dòng giải mã có dấu tiếng Việt (\"BẢN GIẢI MÃ\", đổi bằng opts.text)",
+  "issues": []
+ },
+ {
+  "id": "FX011",
+  "name": "Neon nhấp nháy",
+  "desc": "Biển neon chớp tắt, phản chiếu trên mặt đường ướt.",
+  "path": "cine3d/kinhdi/fx.js#FX011",
+  "preview": "cine3d/kinhdi/previews/FX011.jpg",
+  "source": "procedural three.js (kinhdi/fx.js: Points/InstancedMesh/shader GLSL tự viết)",
+  "license": "MIT (mã của dự án)",
+  "origin": "new",
+  "reuse_of": null,
+  "videos": [
+   "KA05",
+   "KA10",
+   "KA26"
+  ],
+  "shared": true,
+  "status": "built",
+  "self_check": "đã xem 4 mốc: biển neon chớp theo nhịp lỗi, quầng sáng + vệt phản chiếu lật ngược gợn sóng trên đường ướt (opts.text, opts.color)",
+  "issues": []
+ },
+ {
+  "id": "FX012",
+  "name": "Đèn xoay cảnh sát",
+  "desc": "Ánh đỏ xanh quét lên tường và cây; màu đổi theo quốc gia.",
+  "path": "cine3d/kinhdi/fx.js#FX012",
+  "preview": "cine3d/kinhdi/previews/FX012.jpg",
+  "source": "procedural three.js (kinhdi/fx.js: Points/InstancedMesh/shader GLSL tự viết)",
+  "license": "MIT (mã của dự án)",
+  "origin": "new",
+  "reuse_of": null,
+  "videos": [
+   "KA05",
+   "KA10",
+   "KA12",
+   "KA14",
+   "KA18",
+   "KA19",
+   "KA22",
+   "KA23",
+   "KA25",
+   "KA28"
+  ],
+  "shared": true,
+  "status": "built",
+  "self_check": "đã xem 4 mốc: 2 đèn xoay đỏ/xanh quét lên hàng cây và tường, bóng đổ chạy theo; opts.colors cho Nhật (đỏ/đỏ); xe là khối tối không huy hiệu",
+  "issues": [
+   "thân xe tối giản"
+  ]
+ },
+ {
+  "id": "FX013",
+  "name": "Chớp flash máy ảnh",
+  "desc": "Chớp trắng ngắn rồi lóa mờ, phủ màu đen trắng.",
+  "path": "cine3d/kinhdi/fx.js#FX013",
+  "preview": "cine3d/kinhdi/previews/FX013.jpg",
+  "source": "procedural three.js (kinhdi/fx.js: Points/InstancedMesh/shader GLSL tự viết)",
+  "license": "MIT (mã của dự án)",
+  "origin": "new",
+  "reuse_of": null,
+  "videos": [
+   "KA02",
+   "KA03",
+   "KA07",
+   "KA13",
+   "KA19",
+   "KA26",
+   "KA27"
+  ],
+  "shared": true,
+  "status": "built",
+  "self_check": "đã xem 4 mốc: tối → lóe trắng (đèn điểm + lớp phủ trắng) → lóa giảm dần, tông xám mờ sau flash",
+  "issues": [
+   "cảnh nền tối, máy ảnh khó nhận ra"
+  ]
+ },
+ {
+  "id": "FX014",
+  "name": "Ánh đèn dầu lay động",
+  "desc": "Nguồn sáng ấm dao động nhẹ, đổ bóng rung trên tường.",
+  "path": "cine3d/kinhdi/fx.js#FX014",
+  "preview": "cine3d/kinhdi/previews/FX014.jpg",
+  "source": "procedural three.js (kinhdi/fx.js: Points/InstancedMesh/shader GLSL tự viết)",
+  "license": "MIT (mã của dự án)",
+  "origin": "new",
+  "reuse_of": null,
+  "videos": [
+   "KA04",
+   "KA06",
+   "KA08",
+   "KA09",
+   "KA15",
+   "KA16",
+   "KA17",
+   "KA24",
+   "KA29",
+   "KA30"
+  ],
+  "shared": true,
+  "status": "built",
+  "self_check": "đã xem 4 mốc: đèn bão trên bàn, cường độ và vị trí nguồn sáng dao động → độ sáng tường/bóng chai đổi giữa các khung",
+  "issues": [
+   "chuyển động bóng tinh tế, cần xem video để thấy rõ"
+  ]
+ },
+ {
+  "id": "FX015",
+  "name": "Hơi thở lạnh",
+  "desc": "Làn hơi trắng phả ra từ miệng nhân vật trong trời lạnh.",
+  "path": "cine3d/kinhdi/fx.js#FX015",
+  "preview": "cine3d/kinhdi/previews/FX015.jpg",
+  "source": "procedural three.js (kinhdi/fx.js: Points/InstancedMesh/shader GLSL tự viết)",
+  "license": "MIT (mã của dự án)",
+  "origin": "new",
+  "reuse_of": null,
+  "videos": [
+   "KA01",
+   "KA04",
+   "KA09",
+   "KA12"
+  ],
+  "shared": true,
+  "status": "built",
+  "self_check": "đã xem 4 mốc: nhân vật minh họa trung tính (ma-nơ-canh, không danh tính) nhìn nghiêng, luồng hơi thở trắng phả ra theo chu kỳ, nền rừng tuyết",
+  "issues": [
+   "ma-nơ-canh khối đơn giản (nhân vật thật lấy từ NV)"
+  ]
+ },
+ {
+  "id": "FX016",
+  "name": "Chữ phấn hiện dần",
+  "desc": "Nét phấn trắng tự vẽ lên tường gạch, bụi phấn rơi nhẹ.",
+  "path": "cine3d/kinhdi/fx.js#FX016",
+  "preview": "cine3d/kinhdi/previews/FX016.jpg",
+  "source": "procedural three.js (kinhdi/fx.js: Points/InstancedMesh/shader GLSL tự viết)",
+  "license": "MIT (mã của dự án)",
+  "origin": "new",
+  "reuse_of": null,
+  "videos": [
+   "KA13",
+   "KA17"
+  ],
+  "shared": true,
+  "status": "built",
+  "self_check": "đã xem 4 mốc: chữ phấn tiếng Việt có dấu hiện dần từ trái sang phải trên tường gạch, đầu phấn di chuyển, bụi phấn rơi (opts.text)",
+  "issues": []
+ },
+ {
+  "id": "FX017",
+  "name": "Tách lớp sự thật/truyền thuyết",
+  "desc": "Màn hình tách đôi: bên trái giữ màu, bên phải chuyển sepia có nhãn 'truyền thuyết'.",
+  "path": "cine3d/kinhdi/fx.js#FX017",
+  "preview": "cine3d/kinhdi/previews/FX017.jpg",
+  "source": "procedural three.js (kinhdi/fx.js: Points/InstancedMesh/shader GLSL tự viết)",
+  "license": "MIT (mã của dự án)",
+  "origin": "new",
+  "reuse_of": null,
+  "videos": [
+   "KA08",
+   "KA09",
+   "KA19",
+   "KA23"
+  ],
+  "shared": true,
+  "status": "built",
+  "self_check": "đã xem 4 mốc: đường chia trượt từ phải vào giữa, nửa phải phủ sepia + hạt, nhãn \"SỰ THẬT\" / \"TRUYỀN THUYẾT\" hiện dần (lớp phủ dùng được trên mọi cảnh)",
+  "issues": []
+ },
+ {
+  "id": "FX018",
+  "name": "Hologram chuỗi ADN",
+  "desc": "Chuỗi xoắn kép phát sáng xanh lam xoay chậm, có các nút dữ liệu.",
+  "path": "cine3d/kinhdi/fx.js#FX018",
+  "preview": "cine3d/kinhdi/previews/FX018.jpg",
+  "source": "procedural three.js (kinhdi/fx.js: Points/InstancedMesh/shader GLSL tự viết)",
+  "license": "MIT (mã của dự án)",
+  "origin": "new",
+  "reuse_of": null,
+  "videos": [
+   "KA02",
+   "KA18",
+   "KA20",
+   "KA25"
+  ],
+  "shared": true,
+  "status": "built",
+  "self_check": "đã xem 4 mốc: chuỗi xoắn kép InstancedMesh phát sáng xoay, vòng quét chạy lên, nhãn A-T/G-C/STR/SNP bay quanh",
+  "issues": []
+ },
+ {
+  "id": "FX019",
+  "name": "Chớp sáng xa trên trời",
+  "desc": "Vệt chớp sáng ở chân trời, chiếu sáng mây trong chốc lát.",
+  "path": "cine3d/kinhdi/fx.js#FX019",
+  "preview": "cine3d/kinhdi/previews/FX019.jpg",
+  "source": "procedural three.js (kinhdi/fx.js: Points/InstancedMesh/shader GLSL tự viết)",
+  "license": "MIT (mã của dự án)",
+  "origin": "new",
+  "reuse_of": null,
+  "videos": [
+   "KA07",
+   "KA11",
+   "KA23"
+  ],
+  "shared": true,
+  "status": "built",
+  "self_check": "đã xem 4 mốc: trời tối → cú chớp với tia sét gấp khúc, mây sáng lên theo khoảng cách, nhá lại rồi tắt dần; đồi đen viền chân trời",
+  "issues": []
+ },
+ {
+  "id": "FX020",
+  "name": "Nhấp nháy máy chiếu cổ",
+  "desc": "Khung hình rung, đốm cháy phim và tốc độ khung không đều.",
+  "path": "cine3d/kinhdi/fx.js#FX020",
+  "preview": "cine3d/kinhdi/previews/FX020.jpg",
+  "source": "procedural three.js (kinhdi/fx.js: Points/InstancedMesh/shader GLSL tự viết)",
+  "license": "MIT (mã của dự án)",
+  "origin": "new",
+  "reuse_of": null,
+  "videos": [
+   "KA06",
+   "KA15",
+   "KA30"
+  ],
+  "shared": true,
+  "status": "built",
+  "self_check": "đã xem 4 mốc: độ sáng giật theo khung 18 fps, vệt xước dọc, đốm sáng, camera rung nhẹ, cuối cùng vết cháy phim lan (lỗ trắng viền cam, mép cháy nâu)",
+  "issues": []
+ },
+ {
+  "id": "FX021",
+  "name": "Bóng người dài trên tường",
+  "desc": "Bóng đổ méo kéo dài trên tường hoặc sàn, không lộ chủ thể.",
+  "path": "cine3d/kinhdi/fx.js#FX021",
+  "preview": "cine3d/kinhdi/previews/FX021.jpg",
+  "source": "procedural three.js (kinhdi/fx.js: Points/InstancedMesh/shader GLSL tự viết)",
+  "license": "MIT (mã của dự án)",
+  "origin": "new",
+  "reuse_of": null,
+  "videos": [
+   "KA04",
+   "KA06",
+   "KA16",
+   "KA17",
+   "KA18",
+   "KA19",
+   "KA22",
+   "KA23"
+  ],
+  "shared": true,
+  "status": "built",
+  "self_check": "đã xem 4 mốc: bóng người đội mũ mặc áo dài bước dọc tường (ma-nơ-canh vô hình chỉ đổ bóng, không lộ chủ thể), tay chân đánh nhịp",
+  "issues": []
+ },
+ {
+  "id": "FX022",
+  "name": "Mặt nước gợn đêm",
+  "desc": "Mặt hồ hoặc sông phản chiếu ánh trăng, gợn lăn tăn.",
+  "path": "cine3d/kinhdi/fx.js#FX022",
+  "preview": "cine3d/kinhdi/previews/FX022.jpg",
+  "source": "procedural three.js (kinhdi/fx.js: Points/InstancedMesh/shader GLSL tự viết)",
+  "license": "MIT (mã của dự án)",
+  "origin": "adapted",
+  "reuse_of": "cine3d/engine/sets.js#skyDome (bầu trời sao)",
+  "videos": [
+   "KA20",
+   "KA30"
+  ],
+  "shared": true,
+  "status": "built",
+  "self_check": "đã xem 4 mốc: mặt hồ lưới dịch đỉnh gợn sóng, dải trăng lấp lánh thay đổi, trời sao, bờ cây đen",
+  "issues": [
+   "mặt nước hơi xám"
+  ]
+ },
+ {
+  "id": "FX023",
+  "name": "Chuyển cảnh giấy cũ cháy viền",
+  "desc": "Khung hình co lại như trang giấy, viền xém nâu, lật sang cảnh mới.",
+  "path": "cine3d/kinhdi/fx.js#FX023",
+  "preview": "cine3d/kinhdi/previews/FX023.jpg",
+  "source": "procedural three.js (kinhdi/fx.js: Points/InstancedMesh/shader GLSL tự viết)",
+  "license": "MIT (mã của dự án)",
+  "origin": "new",
+  "reuse_of": null,
+  "videos": [
+   "KA03",
+   "KA24",
+   "KA27",
+   "KA28",
+   "KA29",
+   "KA30"
+  ],
+  "shared": true,
+  "status": "built",
+  "self_check": "đã xem 4 mốc: ảnh cũ sepia cháy từ viền vào tâm (mép nâu, viền lửa cam, tàn bay) để lộ cảnh mới phía sau",
+  "issues": []
+ },
+ {
+  "id": "FX024",
+  "name": "Băng giá trên kính",
+  "desc": "Hoa văn băng giá lan dần trên kính cửa sổ.",
+  "path": "cine3d/kinhdi/fx.js#FX024",
+  "preview": "cine3d/kinhdi/previews/FX024.jpg",
+  "source": "procedural three.js (kinhdi/fx.js: Points/InstancedMesh/shader GLSL tự viết)",
+  "license": "MIT (mã của dự án)",
+  "origin": "new",
+  "reuse_of": null,
+  "videos": [
+   "KA01",
+   "KA04",
+   "KA12"
+  ],
+  "shared": true,
+  "status": "built",
+  "self_check": "đã xem 4 mốc: băng giá lan từ khung vào giữa kính, hoa văn tinh thể, cảnh tuyết bên ngoài mờ dần",
+  "issues": []
+ },
+ {
+  "id": "FX025",
+  "name": "Hoàng hôn chuyển đêm",
+  "desc": "Bầu trời chuyển từ cam đỏ sang xanh đen bằng time-lapse.",
+  "path": "cine3d/kinhdi/fx.js#FX025",
+  "preview": "cine3d/kinhdi/previews/FX025.jpg",
+  "source": "procedural three.js (kinhdi/fx.js: Points/InstancedMesh/shader GLSL tự viết)",
+  "license": "MIT (mã của dự án)",
+  "origin": "adapted",
+  "reuse_of": "cine3d/engine/sets.js#skyDome (gradient + mặt trời + sao)",
+  "videos": [
+   "KA19",
+   "KA21",
+   "KA28"
+  ],
+  "shared": true,
+  "status": "built",
+  "self_check": "đã xem 4 mốc: bầu trời hoàng hôn cam → tím → đêm sao, mặt trời lặn, đèn cửa sổ bật lần lượt",
+  "issues": []
  }
 ]

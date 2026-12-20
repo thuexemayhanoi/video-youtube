@@ -1,0 +1,19 @@
+{
+ "id": "TP020",
+ "name": "Đồng phục tiếp viên 1971",
+ "buildMs": 103,
+ "tris": 12520,
+ "meshes": 78,
+ "size": [
+  16,
+  6,
+  16
+ ],
+ "times": [
+  0,
+  1
+ ],
+ "ok": true,
+ "renderMs": 2206,
+ "errors": []
+}

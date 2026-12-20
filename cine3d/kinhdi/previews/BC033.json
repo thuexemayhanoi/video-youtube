@@ -1,0 +1,19 @@
+{
+ "id": "BC033",
+ "name": "Rừng Hagley & cây du rỗng ruột",
+ "buildMs": 181,
+ "tris": 32955,
+ "meshes": 27,
+ "size": [
+  600,
+  600,
+  600
+ ],
+ "times": [
+  0,
+  3
+ ],
+ "ok": true,
+ "renderMs": 3024,
+ "errors": []
+}

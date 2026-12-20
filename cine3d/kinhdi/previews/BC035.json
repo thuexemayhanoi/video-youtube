@@ -1,0 +1,18 @@
+{
+ "id": "BC035",
+ "name": "Hiệu thuốc Mỹ 1982",
+ "buildMs": 80,
+ "tris": 372,
+ "meshes": 36,
+ "size": [
+  10,
+  3.12,
+  12
+ ],
+ "times": [
+  0
+ ],
+ "ok": true,
+ "renderMs": 1503,
+ "errors": []
+}
