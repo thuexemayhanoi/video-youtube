@@ -1,0 +1,21 @@
+{
+  "about": "Bộ 9 giọng kinh dị đã dùng cho 90 Shorts kênh Ma & Kinh Dị (12/2026). Tất cả là preset VieNeu v3 Turbo (Apache-2.0). Không dùng 6 giọng v2 (CC BY-NC). Nghe mẫu: studio/samples/horror-voice/mau-9-giong-kinh-di.mp3, đúng thứ tự dưới đây.",
+  "speed": {"default": 1.07, "ma gọi": 0.97},
+  "short_length_hint": "Shorts 50–55 s ≈ 105–125 từ tùy giọng; giọng nhanh: Quốc Tuấn, Thanh Bình, Thùy Dung; giọng chậm: Thái Sơn.",
+  "cast": [
+    {"voice": "Thái Sơn",  "role": "người kể nam trầm, miền Nam", "emotion": "kể chuyện"},
+    {"voice": "Quang Sơn", "role": "người kể nam, giọng đều, lạnh", "emotion": "kể chuyện"},
+    {"voice": "Thiện Minh", "role": "nam trẻ, nhân vật sợ hãi", "emotion": "sợ hãi"},
+    {"voice": "Đức Trí",   "role": "nam trung niên, thầy cúng / ông cụ", "emotion": "nghiêm"},
+    {"voice": "Phạm Tuyên", "role": "người kể nam, thì thầm đêm khuya", "emotion": "thì thầm"},
+    {"voice": "Ngọc Huyền", "role": "người kể nữ / người mẹ", "emotion": "thì thầm"},
+    {"voice": "Mai Anh",   "role": "nữ trẻ, nhân vật chính", "emotion": "hoảng loạn"},
+    {"voice": "Ngọc Trân", "role": "nữ, giọng mềm, dễ nghe", "emotion": "kể chuyện"},
+    {"voice": "Đoan Trang", "role": "GIỌNG MA (ma gọi, tiếng vọng ngược)", "emotion": "ma gọi", "speed": 0.97, "fx_amount": 0.7}
+  ],
+  "rules": [
+    "Không dùng giọng khàn/rè nặng: chủ kênh thấy khó nghe; ưu tiên rùng rợn nhưng dễ nghe.",
+    "Giọng ma chỉ dùng cho câu ngắn (≤ 8 từ), xen giữa lời kể.",
+    "Không nhân bản giọng người thật khi chưa có đồng ý bằng văn bản (--i-have-consent)."
+  ]
+}

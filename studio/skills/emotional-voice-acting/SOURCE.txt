@@ -1,0 +1,1 @@
+source: in-house (studio, 12/2026). numpy/scipy + FFmpeg (rubberband) only; no model, no network. Ghost-voice FX (ma gọi, reverse echo, possession double voice, whisper, radio, cave).
