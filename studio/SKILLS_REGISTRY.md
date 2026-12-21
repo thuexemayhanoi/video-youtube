@@ -100,6 +100,19 @@ retention.py on Short AN-01: score 73 (ad defaults) / 92 (`--max-shot 6`); real 
 | iamaanahmad/agents-video-editing-skills (other 13 skills) | MIT | duplicate existing ffmpeg tooling | SKIP |
 | vision_art_creator (other 8 creator-* skills) | MIT | overlap cinematic-director | SKIP |
 
+## Round 3 (2026-12-21): horror voice (giọng ma kinh dị)
+
+In-house, vendored in `studio/skills/` (installed by `install_skills.sh`, never overwrites). Built on `vendor/vieneu-tts`
+(VieNeu v3 Turbo presets only, Apache-2.0; v2 voices CC BY-NC are never loaded). Used for 90 horror Shorts on @bianmakinhdi.
+
+| Skill | Job | Test | Status |
+|---|---|---|---|
+| vietnamese-horror-narration | lines.json → one WAV per line with suspense pauses `...`, `—`, `[pause=1.5]`, `(thở)`; real measured durations; 9-voice horror cast in `references/horror_voice_cast.json` | from this repo: 2 lines (Thái Sơn narrator + Đoan Trang `ma gọi`) in 26 s on CPU; resolves `vendor/vieneu-tts` + `emotional-voice-acting` inside the repo | PASS |
+| emotional-voice-acting | ghost-voice FX on any TTS/recorded line: ma gọi (−3 st + reverse echo), possession (double voice), whisper, fear tremble, distant call, phone/radio, cave; numpy/scipy + FFmpeg only | same run; 90 Shorts QA PASS | PASS |
+
+Voice sample (9 voices, 2:18, 64 kbps mono): `studio/samples/horror-voice/mau-9-giong-kinh-di.mp3`.
+Known: `ma gọi` lines keep a long reverb tail below −45 dB (inaudible) inside the WAV; trim at assembly if timing must be tight.
+
 ## Benchmarks (4 vCPU container, load ≈ 9 from parallel Toon + Cine3D renders)
 
 | Tool | Sample | Output | Wall time | RTF | RAM | Cost |

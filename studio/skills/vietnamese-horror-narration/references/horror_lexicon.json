@@ -1,0 +1,15 @@
+{
+ "_doc": "Lexicon kinh dị cho vieneu-tts. Dùng: vieneu_tts.py script kichban.txt --lexicon <skill>/references/horror_lexicon.json",
+ "words": {
+  "15/7": "rằm tháng Bảy",
+  "ÂL": "âm lịch",
+  "12h đêm": "mười hai giờ đêm",
+  "3h sáng": "ba giờ sáng",
+  "23h": "hai mươi ba giờ",
+  "49 ngày": "bốn mươi chín ngày",
+  "100 ngày": "một trăm ngày",
+  "mùng 1": "mùng Một"
+ },
+ "regex": [],
+ "phoneme": {}
+}

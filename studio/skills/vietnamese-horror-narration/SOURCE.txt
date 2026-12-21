@@ -1,0 +1,1 @@
+source: in-house (studio, 12/2026). Depends on vendor/vieneu-tts (VieNeu-TTS v3 Turbo, Apache-2.0) and studio/skills/emotional-voice-acting. Used for 90 horror Shorts (SH-01..SH-90) on @bianmakinhdi.

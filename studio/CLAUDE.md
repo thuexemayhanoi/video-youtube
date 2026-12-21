@@ -22,6 +22,7 @@ Scope: the film-production studio in this repo (`toon/`, `cine3d/`, `studio/`). 
 | Science / maths / diagrams / whiteboard-science | manim venv `/root/studio/manim-venv` | – |
 | Comic-history panels, captions, data-driven titles | Remotion (`remotion-best-practices`) — licence CHỜ DUYỆT, until then Lemo/Cine3D titles | – |
 | English VO | Kokoro (Lemo venv) · Vietnamese VO: `vieneu-tts` | paid TTS |
+| Horror / ghost voice (giọng ma kinh dị) | `vietnamese-horror-narration` (+ `emotional-voice-acting` FX), cast in its `references/horror_voice_cast.json` | v2 voices (CC BY-NC), raspy FX |
 | Music | ACE-Step (local) | – |
 | QA before delivery | `python3 studio/qa/film_qa.py FILM.mp4` (exit 0/2/1) | LLM frame-by-frame review |
 
