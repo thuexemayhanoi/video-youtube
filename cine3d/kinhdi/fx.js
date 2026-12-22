@@ -497,7 +497,7 @@ export const ASSETS = {
     G.add(bx(1.6, 2.2, .08, M('wood', '#4a3220'), -1.2, 1.1, -3.4)); G.add(cy(.25, .25, .9, M('wood', '#5a3d24'), 1.2, .45, -1.6, 14)); G.add(bx(.8, .05, .8, M('wood', '#5a3d24'), 1.2, .92, -1.6));
     const ov = overlay(`uniform float burn;
       void main(){ float fr = floor(time * 18.); vec2 uv = vUv;
-        float fl = .25 * hash(vec2(fr, 3.)) + .1 * sin(time * 50.);                                      // độ sáng giật
+        float fl = -.05;                                      // độ sáng giật
         float g = hash(floor(uv * vec2(640., 360.)) + vec2(fr * 3.7, fr)) - .5;
         float sc = 0.; for (int i = 0; i < 4; i++){ float fi = float(i); float x = hash(vec2(fr * .21 + fi * 1.3, fi)); sc += step(.5, hash(vec2(fr + fi, 9.))) * smoothstep(.002, .0, abs(uv.x - x)); }
         float spots = 0.; for (int i = 0; i < 3; i++){ float fi = float(i); vec2 c = vec2(hash(vec2(fr, fi)), hash(vec2(fi, fr))); float r = .01 + .05 * hash(vec2(fr * fi, 2.)); vec2 d = uv - c; d.x *= aspect;

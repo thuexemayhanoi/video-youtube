@@ -789,7 +789,7 @@ const BC029 = { name: 'Cabin máy bay chở khách 1971', build(K, o = {}) {
 
 const BC030 = { name: 'Đường băng sân bay đêm mưa 1971', async build(K, o = {}) {
   const G = new THREE.Group(); G.add(night('#05070c', '#1a2030', '#060709', 0, [.3, .3, 1]));
-  G.add(floorPlane(K, 400, 400, M.std(K, 'ground', '#2a2e24')).translateY(-.02));
+  const grass = floorPlane(K, 400, 400, M.std(K, 'ground', '#2a2e24'), -.25); G.add(grass); // thấp hơn mặt đường băng, trùng nhau sẽ nháy hình
   // đường băng bê tông nhựa ướt: vá sẫm, vệt lốp, phản chiếu đèn
   const rwyT = S.tex(K, 'rwy2', 256, 1024, (g, w, h) => { const r = K.rng(30); g.fillStyle = '#3e3e42'; g.fillRect(0, 0, w, h); for (let k = 0; k < 3000; k++) { const v = 50 + r() * 30 | 0; g.fillStyle = `rgba(${v},${v},${v + 3},.35)`; g.fillRect(r() * w, r() * h, 2, 2); }
     for (let k = 0; k < 30; k++) { g.fillStyle = 'rgba(20,20,22,.35)'; g.fillRect(r() * w, r() * h, 20 + r() * 60, 30 + r() * 120); } for (let k = 0; k < 40; k++) { g.fillStyle = 'rgba(15,15,15,.25)'; g.fillRect(w * .5 + (r() < .5 ? -1 : 1) * (20 + r() * 30), r() * h, 6, 40 + r() * 200); } });
@@ -818,7 +818,7 @@ const BC030 = { name: 'Đường băng sân bay đêm mưa 1971', async build(K,
   for (const z of [3.3, -1, -3.3]) for (const sx of [-1, 1]) tr.add(K.cyl(.48, .48, .35, K.mat('dark', '#111'), sx * 1.15, .48, z, 14).rotateZ(Math.PI / 2));
   for (const sx of [-1, 1]) tr.add(K.cyl(.14, .14, .06, M.glow('#fff4d8', { tm: false }), sx * .8, 1.1, 4.72, 12).rotateX(Math.PI / 2));
   addLight(tr, spotL('#ffe8c0', 30, 40, [0, 1.1, 4.9], [0, 0, 22], .45, {})); const bea = K.sph(.16, M.glow('#ff8a20', { tm: false }), 0, 3.1, 3.6, 10); tr.add(bea); const beL = pointL('#ff7a20', 4, 10, [0, 3.3, 3.6], { decay: 1.6 }); tr.add(beL); G.add(tr);
-  if (o.plane !== false) { try { const pl = await K.get('PT007'); pl.object.position.set(12, 0, -62); pl.object.rotation.y = -.55; G.add(pl.object); } catch (e) { } }
+  if (o.plane !== false) { try { const pl = await K.get('PT007'); pl.object.position.set(12, -.03, -62); pl.object.rotation.y = -.55; G.add(pl.object); } catch (e) { } }
   // tháp điều khiển: cửa kính sáng xanh, đèn đỉnh đỏ, đèn pha chân tháp
   const tw = new THREE.Group(); tw.position.set(55, 0, -120); tw.add(K.box(4, 24, 4, K.mat('stone', '#8a8a86'), 0, 12, 0)); for (let y = 3; y < 22; y += 3) tw.add(plane(K, 1, .8, M.glow(y % 6 ? '#ffd890' : '#141820', { tm: !(y % 6) }), 0, y, 2.01));
   tw.add(K.cyl(5, 4, 4, new THREE.MeshStandardMaterial({ color: '#203040', emissive: '#6ab09a', emissiveIntensity: 1.2 }), 0, 26, 0, 8)); tw.add(K.cyl(5.3, 5.3, .5, K.mat('stone', '#6a6a68'), 0, 28.2, 0, 8)); tw.add(K.sph(.4, M.glow('#ff2020', { tm: false }), 0, 29.5, 0, 8));
@@ -829,7 +829,7 @@ const BC030 = { name: 'Đường băng sân bay đêm mưa 1971', async build(K,
   const sN = 300, sp = new Float32Array(sN * 3), sg = new THREE.BufferGeometry(); sg.setAttribute('position', new THREE.BufferAttribute(sp, 3)); const spl = new THREE.Points(sg, new THREE.PointsMaterial({ color: '#d8e0ec', size: .06, transparent: true, opacity: .6, depthWrite: false })); spl.frustumCulled = false; const rs = K.rng(77);
   const sseed = Array.from({ length: sN }, () => [rs() * 26 - 10, 22 - rs() * 40, rs()]); spl.userData.update = t => { for (let i = 0; i < sN; i++) { const [x, z, ph] = sseed[i], f = (t * 3 + ph) % 1; sp.set([x + Math.sin(i) * f * .1, f * .12 * (1 - f) * 4, z], i * 3); } sg.attributes.position.needsUpdate = true; }; G.add(spl);
   G.add(fogLayers(K, { n: 10, area: [120, 160], y: [1, 8], size: [40, 6], color: '#2a3038', op: .22, c: [0, -80] })); hemi(G, '#4a5670', '#101010', .6); G.add(pointL('#ffd8a0', 30, 50, [14, 7, 12], {})); addLight(G, spotL('#ffe6c0', 45, 120, [40, 18, -40], [12, 0, -62], .45, { shadow: false })); addLight(G, spotL('#c8d8ff', 25, 90, [-20, 14, 10], [-4, 0, -30], .7, {}));
-  return finish(G, { view: { pos: [6, 1.7, 26], aim: [-2, 2.6, -60], fov: 44 }, env: 'night', light: { sun: '#9aaac8', sunI: .9, sunDir: [10, 14, 20], fill: .5, sky: '#3a4660', ground: '#141414', rim: '#ffc070', rimI: .6, rimDir: [0, 3, -20], shadowExtent: 40 }, times: [0, 1.2], aper: 3, atmo: atmo({ fog: ['#1a2028', 24, 240], envI: .1 }),
+  return finish(G, { view: { pos: [6, 1.7, 26], aim: [-2, 2.6, -60], fov: 44 }, env: 'night', light: { sun: '#9aaac8', sunI: .9, sunDir: [10, 14, 20], fill: .5, sky: '#3a4660', ground: '#141414', rim: '#ffc070', rimI: .5, rimDir: [0, 3, -20], shadowExtent: 40 }, times: [0, 1.2], aper: 3, atmo: atmo({ fog: ['#1a2028', 24, 240], envI: .1 }),
     extra: t => { bea.visible = Math.sin(t * 9) > 0; beL.intensity = bea.visible ? 4 : .5; } });
 } };
 

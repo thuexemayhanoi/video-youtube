@@ -39,6 +39,8 @@ async function main() {
     grp.position.set(0, -3.2, -1.5); camera.add(grp); overlays.push(FB); }
   if (overlays.length) scene.add(camera);
   const post = makePost(renderer, scene, camera, W, H, LOOK);
+  // chặn đốm chói tức thời (điểm sáng nhỏ hơn một pixel, giá trị tràn hoặc NaN) để quầng sáng không nháy giữa các khung
+  if (post.bloom) { const m = post.bloom.materialHighPassFilter; m.fragmentShader = m.fragmentShader.replace('vec4 texel = texture2D( tDiffuse, vUv );', `vec4 texel = vec4(0.); for (int i = -1; i <= 1; i++) for (int j = -1; j <= 1; j++) { vec4 q = texture2D( tDiffuse, vUv + vec2(float(i), float(j)) * vec2(${(1 / W).toFixed(7)}, ${(1 / H).toFixed(7)}) ); q.rgb = vec3(q.r > 0. ? min(q.r, 2.5) : 0., q.g > 0. ? min(q.g, 2.5) : 0., q.b > 0. ? min(q.b, 2.5) : 0.); texel += vec4(q.rgb, 1.) / 9.; }`); m.needsUpdate = true; }
   const aim = B.view ? new THREE.Vector3(...B.view.aim) : ctr; post.sp.focus = camera.position.distanceTo(aim); post.sp.aper = B.aper ?? 8;
   let tris = 0, meshes = 0; B.object.traverse(o => { if (o.isMesh) { meshes++; const g = o.geometry; tris += (g.index ? g.index.count : g.attributes.position.count) / 3; } });
   window.META = { id: ID, name: A.name, buildMs: Math.round(performance.now() - t0), tris: Math.round(tris), meshes, size: size.toArray().map(v => +v.toFixed(2)), times: B.times || [0] };
