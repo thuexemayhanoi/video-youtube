@@ -1,0 +1,9 @@
+lib/
+out/
+*.log
+voice/
+seg/
+__pycache__/
+# repo công khai: kịch bản + hồ sơ giữ riêng, giao qua phiên làm việc
+kichban/
+hoso/
