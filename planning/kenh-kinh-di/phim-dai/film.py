@@ -33,7 +33,7 @@ def voice(K, S):
     L = ['[voice=Thiện Minh]']
     for c in S['chuong']: L += [f"# {c['ten']}"] + [x for b in c['beats'] for x in (b['t'].replace('\n', ' ').strip(), '')]
     txt = '\n'.join(L); (vd / 'narration.txt').write_text(txt); (vd / 'lex.json').write_text(json.dumps({'words': S.get('phien_am', {})}, ensure_ascii=False))
-    r = subprocess.run([os.path.expanduser('~/.vieneu-tts/venv/bin/python'), REPO / 'vendor/vieneu-tts/scripts/vieneu_tts.py', 'script', vd / 'narration.txt', '-o', vd, '--lexicon', vd / 'lex.json', '--formats', 'wav,mp3', '--threads', os.environ.get('TTS_THREADS', '4')], capture_output=True, text=True)
+    r = subprocess.run([os.path.expanduser('~/.vieneu-tts/venv/bin/python'), REPO / 'vendor/vieneu-tts/scripts/vieneu_tts.py', 'script', vd / 'narration.txt', '-o', vd, '--lexicon', vd / 'lex.json', '--formats', 'wav,mp3', '--speed', '0.94', '--threads', os.environ.get('TTS_THREADS', '4')], capture_output=True, text=True)
     if r.returncode == 1: raise SystemExit('TTS lỗi ' + r.stderr[-800:])
     if r.returncode == 2: print(K, 'CẢNH BÁO QA giọng: xem voice/%s/qa_report.md' % K)
 
@@ -49,6 +49,7 @@ def beats_time(K, S):
 
 # ---------- thẻ đồ họa: trả về các lớp PNG (hiện lần lượt) ----------
 LAND = json.load(open(REPO / 'cine3d/kinhdi/graphics/data/ne_simpl.json'))
+LAND['lakes50'] = json.load(open(HERE / 'ne_lakes50.json'))  # Natural Earth 1:50m lakes, phạm vi công cộng
 def card(v, d):
     k = v['card']; L = []
     if k in ('fact', 'name'):
@@ -79,8 +80,9 @@ def card(v, d):
 def mapimg(v):
     S2 = 2; WW, HH = W * S2, H * S2; P = [(p[0], float(p[1]), float(p[2])) for p in v['points']]
     lats = [p[1] for p in P]; lons = [p[2] for p in P]; cy = (min(lats) + max(lats)) / 2; cx = (min(lons) + max(lons)) / 2; kx = max(.25, math.cos(math.radians(cy)))
-    span = max((max(lons) - min(lons)) * kx * 1.9, (max(lats) - min(lats)) * 1.9 * W / H, 30 if len(P) == 1 else 12); sc = WW / span
-    X = lambda lon, lat: (WW / 2 + (lon - cx) * kx * sc, HH / 2 - (lat - cy) * sc)
+    need = max((max(lons) - min(lons)) * kx, (max(lats) - min(lats)) * 1.4); lens = len(P) > 1 and need < 1.9
+    span = max((max(lons) - min(lons)) * kx * 1.9, (max(lats) - min(lats)) * 1.9 * W / H, 30 if len(P) == 1 else 16 if lens else 12); sc = WW / span
+    ox = .33 if lens else .5; X = lambda lon, lat: (WW * ox + (lon - cx) * kx * sc, HH / 2 - (lat - cy) * sc)
     im = Image.new('RGB', (WW, HH), (15, 21, 28)); g = ImageDraw.Draw(im)
     def poly(R, fill, line):
         for r in R:
@@ -91,13 +93,25 @@ def mapimg(v):
     for a in range(-180, 181, st): x = X(a, cy)[0]; g.line([x, 0, x, HH], fill=(30, 38, 45), width=1)
     for a in range(-90, 91, st): y = X(cx, a)[1]; g.line([0, y, WW, y], fill=(30, 38, 45), width=1)
     pts = [X(p[2], p[1]) for p in P]
-    if len(pts) > 1: g.line(pts, fill=RED, width=5)
-    used = []
+    if lens: # các điểm quá gần nhau: chấm 1 điểm trên bản đồ vùng + ống kính phóng to có thước tỷ lệ
+        x0, y0 = WW * ox, HH / 2; LX, LY, R = WW * .70, HH * .5, 760; q = 2 * R * .62 / max(need, .002)
+        g.line([x0, y0, LX, LY], fill=(150, 146, 138), width=4); g.ellipse([x0 - 40, y0 - 40, x0 + 40, y0 + 40], outline=RED, width=6); g.ellipse([x0 - 14, y0 - 14, x0 + 14, y0 + 14], fill=RED)
+        g.ellipse([LX - R, LY - R, LX + R, LY + R], fill=(26, 32, 37), outline=(196, 190, 178), width=6)
+        for t in range(-5, 6):
+            o = t * R / 5; h = math.sqrt(max(0, R * R - o * o)) - 8
+            if h > 0: g.line([LX + o, LY - h, LX + o, LY + h], fill=(40, 48, 54), width=2); g.line([LX - h, LY + o, LX + h, LY + o], fill=(40, 48, 54), width=2)
+        pts = [(LX + (p[2] - cx) * kx * q, LY - (p[1] - cy) * q) for p in P]
+        km = next((k for k in (100, 50, 20, 10, 5, 2, 1, .5, .2, .1, .05) if k / 111.2 * q < R * .7), .05); bw = km / 111.2 * q; by = LY + R * .80
+        g.line([LX - bw / 2, by, LX + bw / 2, by], fill=PAPER, width=6); g.line([LX - bw / 2, by - 14, LX - bw / 2, by + 14], fill=PAPER, width=6); g.line([LX + bw / 2, by - 14, LX + bw / 2, by + 14], fill=PAPER, width=6)
+        g.text((LX, by - 40), (f'{km:g} km' if km >= 1 else f'{int(km*1000)} m'), font=F('r', 52), fill=DIM, anchor='mm')
+    if len(pts) > 1 and not lens: g.line(pts, fill=RED, width=5)
+    used = []; box = lambda p: (p[0] - 40, p[1] - 40, p[0] + 40, p[1] + 40)
+    edge = lambda y: WW * .70 + math.sqrt(max(0, 760 ** 2 - (y - HH / 2) ** 2)) - 20 if lens else WW - 160
     for (n, _, _), (x, y) in zip(P, pts):
         g.ellipse([x - 34, y - 34, x + 34, y + 34], outline=RED, width=5); g.ellipse([x - 13, y - 13, x + 13, y + 13], fill=RED); f = F('b', 76); tw = g.textlength(n, font=f)
-        for dx, dy, an in ((55, 0, 'lm'), (-55, 0, 'rm'), (0, 95, 'mm'), (0, -95, 'mm'), (55, 110, 'lm'), (55, -110, 'lm'), (-55, 110, 'rm'), (-55, -110, 'rm')):
+        for dx, dy, an in ((55, 0, 'lm'), (-55, 0, 'rm'), (0, -95, 'mm'), (0, 95, 'mm'), (55, 110, 'lm'), (55, -110, 'lm'), (-55, 110, 'rm'), (-55, -110, 'rm')):
             tx, ty = x + dx, y + dy; x0 = tx - (tw if an == 'rm' else tw / 2 if an == 'mm' else 0); bx = (x0, ty - 45, x0 + tw, ty + 45)
-            if x0 > 160 and x0 + tw < WW - 160 and not any(bx[0] < u[2] and bx[2] > u[0] and bx[1] < u[3] and bx[3] > u[1] for u in used): break
+            if x0 > (WW * .70 - 800 if lens else 160) and x0 + tw < edge(ty) and (not lens or x0 > 2 * WW * .70 - edge(ty)) and not any(bx[0] < u[2] and bx[2] > u[0] and bx[1] < u[3] and bx[3] > u[1] for u in used + [box(q) for q in pts if q != (x, y)]): break
         used.append(bx); g.text((tx, ty), n, font=f, fill=PAPER, anchor=an, stroke_width=6, stroke_fill=(12, 16, 20))
     # bản đồ thế giới thu nhỏ để định vị
     iw, ih, ix, iy = 860, 430, 340, HH - 430 - 300

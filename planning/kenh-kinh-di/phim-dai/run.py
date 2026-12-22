@@ -9,6 +9,8 @@ def log(*a): print(time.strftime('%H:%M:%S'), *a, flush=True)
 def clips(S):
     n = collections.Counter(i for c in S['chuong'] for b in c['beats'] for i in b['v'].get('a', [])); n[S['thumb']['asset']] += 1; n['BC001'] += 1
     return [f'{i}_{v}' for i, q in n.items() for v in VAR[i[:2]][:q]]
+# cảnh render dở của lần chạy trước: bỏ
+for f in LIB.glob("_*.mp4"): f.unlink()
 run, fails, t0s = {}, collections.Counter(), {}   # key -> (proc, suất)
 def start(key, cmd, w, cwd=H, env=None, lg=None):
     p = subprocess.Popen(cmd, cwd=cwd, env={**os.environ, **(env or {})}, stdout=open(H / 'lib' / f'{lg or key.replace(":", "_")}.log', 'w'), stderr=subprocess.STDOUT, start_new_session=True); run[key] = (p, w); t0s[key] = time.time()
