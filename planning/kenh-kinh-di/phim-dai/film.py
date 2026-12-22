@@ -147,7 +147,7 @@ def seg_card(v, bg, ss, n, out, tmp):
         vf += f";[{q+1}:v]format=rgba,fade=t=in:st={.15+q*st:.2f}:d=0.5:alpha=1[l{q}];[v{q}][l{q}]overlay=x={bb[0]}:y='{bb[1]}+18*max(0,1-(t-{.15+q*st:.2f})/0.7)'[v{q+1}]"
     run(c + ['-filter_complex', vf + f';[v{len(L)}]noise=alls=3:allf=t,drawbox=y=0:h=62:color=black:t=fill,drawbox=y=ih-62:h=62:color=black:t=fill,format=yuv420p', '-frames:v', n, *ENC, out])
 
-BO = {'HC004_B'}  # góc cận bị cắt đầu nhân vật
+BO = {'HC004_B', 'HC006_B', 'HC013_B', 'HC015_B', 'HC024_B', 'BC015_C', 'BC026_C', 'BC027_C', 'BC029_C', 'BC034_B', 'BC035_B', 'DC054_B', 'DC066_B', 'DC075_B'}  # góc cắt đầu nhân vật/đồ vật, lộ mép phim trường hoặc bị che ống kính
 def variants(i): return [p for p in (LIB / f'{i}_{x}.mp4' for x in 'ABC') if p.exists() and p.stem not in BO]
 def need(S): return sorted({i for c in S['chuong'] for b in c['beats'] for i in b['v'].get('a', [])})
 def over_png(p, lines, kind):

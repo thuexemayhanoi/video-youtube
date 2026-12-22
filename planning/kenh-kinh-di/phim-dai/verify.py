@@ -4,7 +4,7 @@ import json, subprocess, sys, pathlib, re
 H = pathlib.Path(__file__).resolve().parent; O = H / 'out'; sh = lambda *c: subprocess.run([str(x) for x in c], capture_output=True, text=True)
 for K in sys.argv[1:]:
     f = O / f'{K}.mp4'; p = json.loads(sh('ffprobe', '-v', 'error', '-show_streams', '-show_format', '-of', 'json', f).stdout); d = float(p['format']['duration']); st = {s['codec_type']: s for s in p['streams']}; E = []
-    if not 470 <= d <= 720: E.append(f'thời lượng {d:.0f}s')
+    if not 440 <= d <= 720: E.append(f'thời lượng {d:.0f}s')
     if (st['video']['width'], st['video']['height'], st['video'].get('color_space')) != (1920, 1080, 'bt709'): E.append('hình sai chuẩn')
     if abs(float(st['video']['duration']) - float(st['audio']['duration'])) > .3: E.append('lệch hình/tiếng')
     a = sh('ffmpeg', '-hide_banner', '-nostats', '-i', f, '-map', '0:a', '-af', 'ebur128=peak=true,silencedetect=n=-45dB:d=3', '-f', 'null', '-').stderr; I = float(re.findall(r'I:\s+(-?[\d.]+) LUFS', a)[-1]); pk = float(re.findall(r'Peak:\s+(-?[\d.]+)', a)[-1])

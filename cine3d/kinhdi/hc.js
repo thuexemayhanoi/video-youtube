@@ -4,6 +4,7 @@
 import * as THREE from 'three';
 import { pose, idlePose, walkPose, runPose, keyPose, addPose, mixPose, lookAt, blink, prop, holdProp, stageFloor, backdrop, M } from './lib/human.js';
 import { CAST, buildChar } from './nv.js';
+import { OUTFIT } from './tp.js';
 
 const TAU = Math.PI * 2, sm = x => x * x * (3 - 2 * x), cl = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x));
 const pulse = (t, a, b, T) => { const u = ((t % T) + T) % T; return u < a || u > b ? 0 : Math.sin((u - a) / (b - a) * Math.PI); };
@@ -286,7 +287,7 @@ A.HC013 = { name: 'Leo cầu thang xoắn', build(K) {
     pose(C(a), addPose(P, { shoulderR: [-.7 - P.shoulderR[0], 0, .1], elbowR: [-.9 - P.elbowR[0], 0, 0] })); blink(C(a), t, 'focused'); }); } };
 
 A.HC014 = { name: 'Lấy hàng trên kệ', build(K) {
-  const root = stage(K, { wallC: '#2b2d30', floorC: '#5c5a55' }), a = actor(K, 'NV021', { hold: null }); a.rotation.y = -Math.PI / 2; root.add(a);
+  const root = stage(K, { wallC: '#2b2d30', floorC: '#5c5a55' }), a = actor(K, 'NV021', { hold: null, outfit: OUTFIT.jp84f.map(l => l.t === 'coat' ? { ...l, c: '#3f6b66' } : l) }); a.rotation.y = -Math.PI / 2; root.add(a);
   const shelf = new THREE.Group(); shelf.position.set(-.75, 0, 0); root.add(shelf); for (let i = 0; i < 4; i++) shelf.add(box(K, .45, .03, 2.2, 'wood', '#cfc8ba', [0, .3 + i * .45, 0]));
   shelf.add(box(K, .45, 1.8, .03, 'wood', '#bdb6a8', [0, .9, -1.1]), box(K, .45, 1.8, .03, 'wood', '#bdb6a8', [0, .9, 1.1]));
   const cols = ['#c0392b', '#d4ac0d', '#2e86c1', '#28b463', '#e67e22', '#d5d8dc'];
@@ -398,7 +399,7 @@ A.HC021 = { name: 'Tuần tra phố sương', build(K) {
     pose(C(a), P); blink(C(a), t, 'focused'); posts.forEach((p, i) => p.position.x = 6 - ((i * 3 + t * .9) % 12)); walls.forEach((w, i) => w.position.x = 4.2 - ((i * 1.4 + t * .9) % 8.4)); }); } };
 
 A.HC022 = { name: 'Khóa cửa kéo rèm', build(K) {
-  const root = stage(K, { wallC: '#2b2420', floorC: '#3d3026' }), a = actor(K, 'NV010', { hold: null }); a.rotation.y = Math.PI; root.add(a);
+  const root = stage(K, { wallC: '#2b2420', floorC: '#3d3026' }), a = actor(K, 'NV010', { hold: null, outfit: OUTFIT.TP007.filter(l => l.t !== 'apron') }); a.rotation.y = Math.PI; root.add(a);
   root.add(box(K, 4, 2.8, .1, 'wood', '#5a4a3c', [0, 1.4, -.65]), box(K, .85, 2.0, .05, 'wood', '#3a2a1e', [-.65, 1.0, -.58]), box(K, .9, 1.0, .02, 'emissive', '#2a4060', [.75, 1.45, -.59]));
   const bolt = box(K, .14, .03, .03, 'metal', '#a89a70', [-.33, 1.1, -.54]); root.add(bolt);
   const cL = box(K, .5, 1.25, .03, 'cloth', '#6a2a2a', [.1, 1.45, -.52]), cR = box(K, .5, 1.25, .03, 'cloth', '#6a2a2a', [1.4, 1.45, -.52]); root.add(box(K, 1.5, .04, .05, 'wood', '#2a1e14', [.75, 2.1, -.53])); root.add(cL, cR);
