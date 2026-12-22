@@ -120,7 +120,7 @@ def mapimg(v):
         for q in LAND['land110']: g.polygon([(ix + (q[n] / 100 + 180) / 360 * iw, iy + (90 - q[n + 1] / 100) / 180 * ih) for n in range(0, len(q), 2)], fill=(74, 78, 76))
         px, py = ix + (cx + 180) / 360 * iw, iy + (90 - cy) / 180 * ih; g.ellipse([px - 26, py - 26, px + 26, py + 26], outline=RED, width=6); g.ellipse([px - 7, py - 7, px + 7, py + 7], fill=RED)
     vg = Image.new('L', (WW // 8, HH // 8), 0); ImageDraw.Draw(vg).ellipse([-40, -40, WW // 8 + 40, HH // 8 + 40], fill=255); vg = vg.filter(ImageFilter.GaussianBlur(50)).resize((WW, HH)); im = Image.composite(im, ImageEnhance.Brightness(im).enhance(.35), vg)
-    i, g = layer(); f = fit(g, v.get('title', '') or ' ', 'b', 56, 1500); g.rectangle([90, 78, 98, 150], fill=RED); g.text((125, 114), v.get('title', ''), font=f, fill=PAPER, anchor='lm'); g.text((W - 60, H - 92), 'Bản đồ: Natural Earth', font=F('r', 24), fill=DIM, anchor='rm')
+    i, g = layer(); f = fit(g, v.get('title', '') or ' ', 'b', 56, 1500); g.rectangle([90, 112, 98, 184], fill=RED); g.text((125, 148), v.get('title', ''), font=f, fill=PAPER, anchor='lm'); g.text((W - 60, H - 92), 'Bản đồ: Natural Earth', font=F('r', 24), fill=DIM, anchor='rm')
     return im, i
 
 # ---------- cảnh ----------
@@ -147,7 +147,8 @@ def seg_card(v, bg, ss, n, out, tmp):
         vf += f";[{q+1}:v]format=rgba,fade=t=in:st={.15+q*st:.2f}:d=0.5:alpha=1[l{q}];[v{q}][l{q}]overlay=x={bb[0]}:y='{bb[1]}+18*max(0,1-(t-{.15+q*st:.2f})/0.7)'[v{q+1}]"
     run(c + ['-filter_complex', vf + f';[v{len(L)}]noise=alls=3:allf=t,drawbox=y=0:h=62:color=black:t=fill,drawbox=y=ih-62:h=62:color=black:t=fill,format=yuv420p', '-frames:v', n, *ENC, out])
 
-def variants(i): return [p for p in (LIB / f'{i}_{x}.mp4' for x in 'ABC') if p.exists()]
+BO = {'HC004_B'}  # góc cận bị cắt đầu nhân vật
+def variants(i): return [p for p in (LIB / f'{i}_{x}.mp4' for x in 'ABC') if p.exists() and p.stem not in BO]
 def need(S): return sorted({i for c in S['chuong'] for b in c['beats'] for i in b['v'].get('a', [])})
 def over_png(p, lines, kind):
     i, g = layer()
@@ -187,7 +188,7 @@ def video(K, S):
             o = None
             if ov: over_png(tmp + '_o.png', ov[1], ov[0]); o = (tmp + '_o.png', ov[2])
             elif z == 0:
-                i, g = layer(); g.text((60, 60), 'Hình ảnh tái dựng minh họa bằng 3D · giọng đọc tạo bằng AI', font=F('r', 30), fill=(225, 222, 214, 190), anchor='lm'); i.save(tmp + '_o.png'); o = (tmp + '_o.png', 6.0)
+                i, g = layer(); g.text((60, 32), 'Hình ảnh tái dựng minh họa bằng 3D · giọng đọc tạo bằng AI', font=F('r', 30), fill=(225, 222, 214, 190), anchor='lm'); i.save(tmp + '_o.png'); o = (tmp + '_o.png', 6.0)
             seg_clip(c, rnd2(z) * max(0, 7.95 - n / FPS), n, out, o, fi, fo)
         return out
     rr = [rnd.random() for _ in range(len(jobs) + 5)]; rnd2 = lambda z: rr[z]
@@ -216,14 +217,14 @@ def video(K, S):
     chap = [(cs[c], S['chuong'][c]['ten']) for c in range(len(S['chuong']))]; (O / f'{K}.chapters.json').write_text(json.dumps(chap, ensure_ascii=False)); shutil.rmtree(sd)
 
 def thumb(K, S):
-    t = S['thumb']; v = variants(t['asset']); p = HERE / 'out' / f'_{K}.png'; run(['ffmpeg', '-y', '-v', 'error', '-ss', 4, '-i', v[1 if len(v) > 1 and t.get('gan') else 0], '-frames:v', 1, p]); im = Image.open(p).convert('RGB').resize((W, H), Image.LANCZOS); p.unlink()
+    t = S['thumb']; v = variants(t['asset']); p = HERE / 'out' / f'_{K}.png'; run(['ffmpeg', '-y', '-v', 'error', '-ss', 4, '-i', v[1 if len(v) > 1 and t.get('gan') else 0], '-frames:v', 1, p]); im = Image.open(p).convert('RGB'); b = round(im.height * .062); im = im.crop((round(b * 16 / 9), b, im.width - round(b * 16 / 9), im.height - b)).resize((W, H), Image.LANCZOS); p.unlink()
     g0 = im.convert('L'); mean = sum(g0.resize((32, 18)).getdata()) / 576; im = ImageEnhance.Brightness(im).enhance(min(1.7, max(.75, 85 / max(mean, 1)))); im = ImageEnhance.Contrast(im).enhance(1.25); im = ImageEnhance.Color(im).enhance(1.15)
     m = Image.linear_gradient('L').rotate(90).resize((W, H)); m = m.point(lambda q: int(q * .85)); im = Image.composite(Image.new('RGB', (W, H), (6, 8, 11)), im, m if m.getpixel((5, 5)) > 100 else m.transpose(Image.FLIP_LEFT_RIGHT)); g = ImageDraw.Draw(im)
     f = None; z = 230; big = t['chu_lon'].upper()
-    while z > 90 and (len(wrap(g, big, F('x', z), 1080)) > 3 or max(g.textlength(l, font=F('x', z)) for l in wrap(g, big, F('x', z), 1080)) > 1080): z -= 6
-    f = F('x', z); ls = wrap(g, big, f, 1080); y = 500 - (len(ls) - 1) * z * .54
-    for l in ls: g.text((90, y), l, font=f, fill=(250, 246, 236), anchor='lm', stroke_width=5, stroke_fill=(8, 8, 10)); y += z * 1.08
-    f2 = fit(g, t['chu_nho'], 'b', 74, 1000); y += 10; tw = g.textlength(t['chu_nho'], font=f2); g.rectangle([90, y - 58, 90 + tw + 60, y + 58], fill=RED); g.text((120, y), t['chu_nho'], font=f2, fill=(255, 255, 255), anchor='lm')
+    while z > 90 and (len(wrap(g, big, F('x', z), 1080)) > 3 or len(wrap(g, big, F('x', z), 1080)) * z * 1.27 > 760 or max(g.textlength(l, font=F('x', z)) for l in wrap(g, big, F('x', z), 1080)) > 1080): z -= 6
+    f = F('x', z); ls = wrap(g, big, f, 1080); y = 480 - (len(ls) - 1) * z * .635
+    for l in ls: g.text((90, y), l, font=f, fill=(250, 246, 236), anchor='lm', stroke_width=5, stroke_fill=(8, 8, 10)); y += z * 1.27
+    f2 = fit(g, t['chu_nho'], 'b', 74, 1000); y = min(y + 10, 960); tw = g.textlength(t['chu_nho'], font=f2); g.rectangle([90, y - 58, 90 + tw + 60, y + 58], fill=RED); g.text((120, y), t['chu_nho'], font=f2, fill=(255, 255, 255), anchor='lm')
     im.resize((1280, 720), Image.LANCZOS).save(HERE / 'out' / f'{K}.jpg', quality=90)
 if __name__ == '__main__':
     ap = argparse.ArgumentParser(); ap.add_argument('k'); ap.add_argument('--stage', default='all'); a = ap.parse_args(); S = json.load(open(HERE / f'kichban/{a.k}.json'))

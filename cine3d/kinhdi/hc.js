@@ -63,7 +63,12 @@ function typewriterLocal(K) {
 function particles(K, { n = 900, box: B = [6, 4, 4], c = '#ffffff', size = .025, vel = [1.5, -.6, 0], center = [0, 2, 0], opacity = .9 }) {
   const pos = new Float32Array(n * 3), r = K.rng(77); for (let i = 0; i < n * 3; i++) pos[i] = (r() - .5) * B[i % 3];
   const geo = new THREE.BufferGeometry(); geo.setAttribute('position', new THREE.BufferAttribute(pos.slice(), 3));
-  const pts = new THREE.Points(geo, new THREE.PointsMaterial({ color: c, size, transparent: true, opacity, depthWrite: false })); pts.position.set(...center); pts.frustumCulled = false;
+  // hạt tròn mềm, giới hạn cỡ khi sát ống kính (không map thì hạt thành ô vuông trắng)
+  const cv = document.createElement('canvas'); cv.width = cv.height = 64; const g2 = cv.getContext('2d'), gr = g2.createRadialGradient(32, 32, 0, 32, 32, 32);
+  gr.addColorStop(0, 'rgba(255,255,255,1)'); gr.addColorStop(.45, 'rgba(255,255,255,.85)'); gr.addColorStop(1, 'rgba(255,255,255,0)'); g2.fillStyle = gr; g2.fillRect(0, 0, 64, 64);
+  const pm = new THREE.PointsMaterial({ color: c, size: size * 1.25, map: new THREE.CanvasTexture(cv), transparent: true, opacity, depthWrite: false });
+  pm.onBeforeCompile = sh => { sh.vertexShader = sh.vertexShader.replace('#include <logdepthbuf_vertex>', 'gl_PointSize = min(gl_PointSize, 16.0);\n#include <logdepthbuf_vertex>'); };
+  const pts = new THREE.Points(geo, pm); pts.position.set(...center); pts.frustumCulled = false;
   pts.userData.update = t => { const a = geo.attributes.position.array; for (let i = 0; i < n; i++) for (let k = 0; k < 3; k++) { const h = B[k] / 2; let v = pos[i * 3 + k] + vel[k] * t + Math.sin(i * 1.7 + t * (k + 1)) * .05; a[i * 3 + k] = ((v + h) % B[k] + B[k]) % B[k] - h; } geo.attributes.position.needsUpdate = true; };
   return pts;
 }
