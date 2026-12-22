@@ -16,7 +16,7 @@ env:
 jobs:
   render:
     runs-on: ubuntu-24.04
-    timeout-minutes: 120
+    timeout-minutes: 240
     strategy:
       fail-fast: false
       max-parallel: 8
@@ -39,10 +39,21 @@ jobs:
           npm ci --no-audit --no-fund --silent
           npx playwright-core install --with-deps chromium
           sudo apt-get -qq install -y ffmpeg >/dev/null
-      - name: Render shard ${{ matrix.shard }}
+      - name: Render shard ${{ matrix.shard }} · nửa 1
+        if: always()
+        env: { HALF: "1" }
         run: |
           q=$(git diff --name-only --diff-filter=AM HEAD~1 HEAD -- 'cine3d/kinhdi/queue/*.json' | head -1)
-          python3 cine3d/kinhdi/tools/render_shard.py "$q" ${{ matrix.shard }} 8 "$RUNNER_TEMP/out"
+          python3 cine3d/kinhdi/tools/render_shard.py "$q" ${{ matrix.shard }} 8 "$RUNNER_TEMP/out1"
       - uses: actions/upload-artifact@v4
         if: always()
-        with: { name: "shots-${{ matrix.shard }}", path: "${{ runner.temp }}/out/*.mp4", retention-days: 3, compression-level: 0 }
+        with: { name: "shots-1-${{ matrix.shard }}", path: "${{ runner.temp }}/out1/*.mp4", retention-days: 3, compression-level: 0 }
+      - name: Render shard ${{ matrix.shard }} · nửa 2
+        if: always()
+        env: { HALF: "2" }
+        run: |
+          q=$(git diff --name-only --diff-filter=AM HEAD~1 HEAD -- 'cine3d/kinhdi/queue/*.json' | head -1)
+          python3 cine3d/kinhdi/tools/render_shard.py "$q" ${{ matrix.shard }} 8 "$RUNNER_TEMP/out2"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: "shots-2-${{ matrix.shard }}", path: "${{ runner.temp }}/out2/*.mp4", retention-days: 3, compression-level: 0 }
