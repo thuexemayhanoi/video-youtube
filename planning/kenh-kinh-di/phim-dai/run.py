@@ -35,10 +35,10 @@ while True:
         if vo and not miss and fails[f'f:{K}'] < 2: F.append(K)
     for K in F:
         if free >= 2 and f'f:{K}' not in run: start(f'f:{K}', ['python3', 'film.py', K, '--stage', 'video'], 2, env={'FJ': '2'}); free -= 2
-    nv = sum(k.startswith('v:') for k in run); capv = 2 if C else 4
+    nv = sum(k.startswith('v:') for k in run); capv = 2 if C and not (H / 'NOCLIP').exists() else 4
     for K in V:
         if free and nv < capv and f'v:{K}' not in run: start(f'v:{K}', ['python3', 'film.py', K, '--stage', 'voice'], 1, env={'TTS_THREADS': '1', 'OMP_NUM_THREADS': '1'}); free -= 1; nv += 1
-    for c in C:
+    for c in ([] if (H / 'NOCLIP').exists() else C):
         if free and f'c:{c}' not in run:
             i, v = c.split('_'); cam = json.dumps({'rel': CAM[v], 'shake': .008, 'dur': 8})
             start(f'c:{c}', ['node', 'kinhdi/tools/shot.mjs', '--asset', i, '--dur', '8', '--fps', '24', '--w', '1280', '--h', '720', '--t0', str(T0[v]), '--cam', cam, '--out', str(LIB / f'_{c}.mp4')], 1, cwd=CINE); free -= 1

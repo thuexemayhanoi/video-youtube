@@ -1,0 +1,48 @@
+name: Kinh dị · thư viện cảnh quay 3D (three.js, CPU runner)
+
+# Render các clip tài sản dùng chung của cine3d/kinhdi (công khai, không có kịch bản/lời thoại) song song trên tối đa 8 runner miễn phí.
+# Kích hoạt: push cine3d/kinhdi/queue/<tên>.json = {"clips": ["BC001_A", ...]} lên nhánh kenh-kinh-di/**. Không API trả phí, không commit ngược.
+on:
+  push:
+    branches: ["kenh-kinh-di/**"]
+    paths: ["cine3d/kinhdi/queue/*.json"]
+
+permissions:
+  contents: read
+
+env:
+  LEMO_SHA: 439b98af08b04400f8fd8a8dd19cd773c0c96532
+
+jobs:
+  render:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      max-parallel: 8
+      matrix:
+        shard: [0, 1, 2, 3, 4, 5, 6, 7]
+    env:
+      LEMO_ROOT: ${{ github.workspace }}/../lemo
+      PLAYWRIGHT_BROWSERS_PATH: ${{ github.workspace }}/../pw
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 2 }
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - name: Lemo-Opuscar (pinned) + Chromium + FFmpeg
+        run: |
+          git init -q "$LEMO_ROOT" && cd "$LEMO_ROOT"
+          git remote add origin https://github.com/lemomo-ai/lemo-opuscar.git
+          git sparse-checkout set --no-cone /core/assets/polyhaven/ /core/fonts/ /package.json /package-lock.json
+          git fetch -q --depth 1 --filter=blob:none origin "$LEMO_SHA" && git checkout -q FETCH_HEAD
+          npm ci --no-audit --no-fund --silent
+          npx playwright-core install --with-deps chromium
+          sudo apt-get -qq install -y ffmpeg >/dev/null
+      - name: Render shard ${{ matrix.shard }}
+        run: |
+          q=$(git diff --name-only --diff-filter=AM HEAD~1 HEAD -- 'cine3d/kinhdi/queue/*.json' | head -1)
+          python3 cine3d/kinhdi/tools/render_shard.py "$q" ${{ matrix.shard }} 8 "$RUNNER_TEMP/out"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: "shots-${{ matrix.shard }}", path: "${{ runner.temp }}/out/*.mp4", retention-days: 3, compression-level: 0 }
