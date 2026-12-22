@@ -24,7 +24,7 @@ for n, K in enumerate(sorted(R), 2):
     J = dict(id=K, vu_an=r['Vụ án'], tieu_de=s['tieu_de'], mo_ta=mo, tu_khoa_chinh=s['tu_khoa_chinh'], tu_khoa=s['tu_khoa'], hashtag=tags, slug=s['slug'], ngon_ngu='vi', danh_muc='Giáo dục', thoi_luong=mmss(dur), chuong=[dict(moc=mmss(t), ten=x) for t, x in ch], nhan_ai='Có: giọng đọc AI, hình 3D tái dựng', danh_cho_tre_em=False, thumbnail=f'{K}.jpg', phu_de=f'{K}.srt', video=f'{K}.mp4', nguon=S['nguon']); js = json.dumps(J, ensure_ascii=False, indent=1); (O / f'{K}.json').write_text(js)
     put(A, n, [K, '', r['Vụ án'], r['Quốc gia'], r['Năm'], int(r['Ưu tiên']), mmss(dur), s['tieu_de'], mo, s['tu_khoa_chinh'], ', '.join(s['tu_khoa']), ' '.join(tags), s['slug'], 'Xong', f'{K}.mp4']); A.row_dimensions[n].height = 145
     t = O / f'_t_{K}.jpg'; Image.open(O / f'{K}.jpg').resize((480, 270)).save(t, quality=85); im = XI(str(t)); im.width, im.height = 248, 140; A.add_image(im, f'B{n}')
-    put(B, n, [K, s['tieu_de'], None, mo, ', '.join(s['tu_khoa']), ' '.join(tags), 'vi', 'Giáo dục', J['nhan_ai'], '\n'.join(f"{q['ten']}: {q['url']}" for q in S['nguon']), js[:32000]]); B.cell(n, 3, f'=LEN(B{n})').font = BF; B.row_dimensions[n].height = 145
+    put(B, n, [K, s['tieu_de'], len(s['tieu_de']), mo, ', '.join(s['tu_khoa']), ' '.join(tags), 'vi', 'Giáo dục', J['nhan_ai'], '\n'.join(f"{q['ten']}: {q['url']}" for q in S['nguon']), js[:32000]]); B.row_dimensions[n].height = 145
     srt = (O / f'{K}.srt').read_text().strip(); cues = [c.split('\n') for c in srt.split('\n\n')]; cut = len(srt)
     if cut > 32000: cut = srt.rfind('\n\n', 0, 32000)
     put(C, n, [K, r['Vụ án'], len(cues), srt[:cut], srt[cut:].strip()]); C.row_dimensions[n].height = 145
