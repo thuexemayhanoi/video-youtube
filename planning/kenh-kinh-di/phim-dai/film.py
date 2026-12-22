@@ -218,6 +218,9 @@ def video(K, S):
 
 def thumb(K, S):
     t = S['thumb']; v = variants(t['asset']); p = HERE / 'out' / f'_{K}.png'; run(['ffmpeg', '-y', '-v', 'error', '-ss', 4, '-i', v[1 if len(v) > 1 and t.get('gan') else 0], '-frames:v', 1, p]); im = Image.open(p).convert('RGB'); b = round(im.height * .062); im = im.crop((round(b * 16 / 9), b, im.width - round(b * 16 / 9), im.height - b)).resize((W, H), Image.LANCZOS); p.unlink()
+    if t['asset'][:2] in ('DC', 'PT', 'NV'): # vật thể ở giữa: dời sang phải để chữ không che, mép trái là ảnh soi gương (sẽ bị lớp tối phủ)
+        from PIL import ImageOps
+        o = 420; j = Image.new('RGB', (W, H)); j.paste(ImageOps.mirror(im.crop((0, 0, o, H))), (0, 0)); j.paste(im, (o, 0)); im = j
     g0 = im.convert('L'); mean = sum(g0.resize((32, 18)).getdata()) / 576; im = ImageEnhance.Brightness(im).enhance(min(1.7, max(.75, 85 / max(mean, 1)))); im = ImageEnhance.Contrast(im).enhance(1.25); im = ImageEnhance.Color(im).enhance(1.15)
     m = Image.linear_gradient('L').rotate(90).resize((W, H)); m = m.point(lambda q: int(q * .85)); im = Image.composite(Image.new('RGB', (W, H), (6, 8, 11)), im, m if m.getpixel((5, 5)) > 100 else m.transpose(Image.FLIP_LEFT_RIGHT)); g = ImageDraw.Draw(im)
     f = None; z = 230; big = t['chu_lon'].upper()
