@@ -1,5 +1,18 @@
 # Cine3D / Opus3D — checkpoint
 
+## v3 — 2026-12-23: bộ dựng phim dài từ kịch bản chữ + máy GitHub kín
+| Hạng mục | Trạng thái | Bằng chứng |
+|---|---|---|
+| Kịch bản chữ `film.txt` → phim 12 phút (`films/_lib/`: compile.py tự đạo diễn, film.js vẽ, mix.py nhạc + tiếng động) | ✅ | hướng dẫn `docs/FILM-DSL.md` |
+| Bộ kiểm khung hình `films/_lib/check.mjs` (mặt bị che, ra ngoài khung, khung trống) | ✅ | chạy trước mỗi lần render |
+| Nhân vật: mắt, mũi, lông mày vẽ lại; 20+ loài vật; bối cảnh làng, cung, biển, hang, thủy cung | ✅ | `films/_lib/actors3.js`, `world.js` |
+| Làm trọn phim trên GitHub Actions từ gói mã hoá (`cloud/`) | ✅ | nhánh `c3-queue`, cần secret `CINE3D_RUN_KEY` |
+| 30 phim dài 23/12 (H01-11 … H07-04) | 🔄 đang render | SEO trên Drive, MP4 gửi qua app |
+
+Kịch bản và nguồn phim không commit (repo công khai). Các prerelease `c3-*` là gói mã hoá, xoá được sau khi đã tải phim.
+
+---
+
 ## v2 — 2026-12-11 17:00 (+07)
 | Hạng mục | Trạng thái | Bằng chứng |
 |---|---|---|
