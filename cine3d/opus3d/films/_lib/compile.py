@@ -175,7 +175,8 @@ for it in items:
     elif k == 'line':
         _, n, who, mods, text = it; d = dur[li]
         kw = apply_mods(mods, n) if mods else {}
-        if who != 'N':
+        off = who != 'N' and who not in cur and nextshot and next((x for x in nextshot[1:] if x in cur), None)   # tiếng nói ngoài khung (sau cửa, trong tủ): viết `! cỡ người-đang-có-mặt` ngay trước câu
+        if who != 'N' and not off:
             if who not in cur: die(n, f'{who} nói nhưng không có mặt trên sân khấu (thêm @ {who} …)')
             old = dict(cur[who]); keep = old.get('pose', '')
             if kw:
@@ -212,11 +213,11 @@ for it in items:
                 nx = next((x for x in items[items.index(it) + 1:] if x[0] in ('line', 'scene') and (x[0] == 'scene' or x[2] not in ('N', who))), None)
                 if nx and nx[0] == 'line' and nx[2] in cur: prtn = nx[2]
         lines.append({**({'expr': kw.get('expr') or (cur.get(who) or {}).get('expr'), 'mods': mods, **({'gain': DIR[li_id]['gain']} if DIR else {})} if meta.get('thoai') == '2' else {}), 'to': prtn, 'id': li_id, 'who': who, 'text': text, 'at': at, 'dur': round(d, 3), 'scene': si, **({'chunks': ck} if ck else {})})
-        tend = fr(at + d + .12); beats.append({'scene': si, 't0': fr(t), 't1': tend, 'who': who, 'shot': nextshot, 'text': text, 'dur': d, 'expr': kw.get('expr') or (cur.get(who) or {}).get('expr')}); nextshot = None
+        tend = fr(at + d + .12); beats.append({'scene': si, 't0': fr(t), 't1': tend, 'who': off or who, 'shot': nextshot, 'text': text, 'dur': d, 'expr': kw.get('expr') or (cur.get(who) or {}).get('expr')}); nextshot = None
         for f in oncefx: f['t0'] = fr(max(scenes[si]['t0'], f['t0'])); f['t1'] = tend; fxs.append(f)
         oncefx = []
         t = tend; li += 1; prevwho = who
-        if who != 'N' and kw.get('pose') and keep != kw.get('pose'): new_seg(who, t, pose=keep, seat=old.get('seat', 0))
+        if who != 'N' and not off and kw.get('pose') and keep != kw.get('pose'): new_seg(who, t, pose=keep, seat=old.get('seat', 0))
 end = fr(max(t, pend_end) + .9); end_scene(end); scenes[si]['t1'] = end; outd = 6.0
 for sc in scenes: sc['t1'] = fr(sc['t1'])
 # ra khỏi sân khấu thì thôi có mặt

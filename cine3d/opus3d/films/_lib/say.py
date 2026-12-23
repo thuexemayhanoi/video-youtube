@@ -17,7 +17,13 @@ def synth(text, voice, seed, T):
     k = hashlib.sha1(f'{text}|{voice}|{seed}|{T}|2'.encode()).hexdigest()[:16]; f = f'voice/takes/{k}.wav'
     if os.path.exists(f): return sf.read(f, dtype='float32')[0]
     if eng is None: eng = vt.Engine()
-    v = eng.resolve(voice); v = v[0] if isinstance(v, tuple) else v; q0 = time.time(); w = np.asarray(eng.synth(eng.norm(text), v, seed, T, {}), np.float32); T_['tts'] += time.time() - q0; a = np.where(np.abs(w) > .006 * max(1e-6, np.abs(w).max() / .5))[0]
+    v = eng.resolve(voice); v = v[0] if isinstance(v, tuple) else v; q0 = time.time(); tx = text
+    for r in range(6):                               # thỉnh thoảng bộ đọc trả về tiếng rỗng với một hạt giống: đổi hạt giống, lần cuối bỏ thẻ và dấu lửng
+        if r == 4: tx = re.sub(r'^\s*\[[^\]]*\]\s*|[…—–]', ' ', text).strip() or text
+        w = np.asarray(eng.synth(eng.norm(tx), v, seed + 31 * r, T, {}), np.float32).reshape(-1)
+        if len(w) > .15 * SR and np.abs(w).max() > 1e-4: break
+    else: w = np.zeros(int(.4 * SR), np.float32); print('  tiếng rỗng:', text)
+    T_['tts'] += time.time() - q0; a = np.where(np.abs(w) > .006 * max(1e-6, np.abs(w).max() / .5))[0]
     w = w[max(0, a[0] - 480):a[-1] + 1440] if len(a) else w; sf.write(f, w, SR); return w
 def feat(w):
     x = np.convolve(w, np.ones(6) / 6, 'same')[::6].astype(np.float64); f, _ = pw.harvest(x, SR // 6, f0_floor=65, f0_ceil=520, frame_period=10); v = f[f > 0]   # 8 kHz là đủ đo cao độ
