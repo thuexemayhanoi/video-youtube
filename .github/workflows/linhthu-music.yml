@@ -1,0 +1,52 @@
+name: Linh Thú · nhạc O01–O40 (ACE-Step 1.5, CPU)
+
+# Đẩy channels/linh-thu-thuy-mac/music/jobs/<tên>.json = {"cues": []} (rỗng = tất cả) → tạo nhạc, −14 LUFS, nối vòng → Release linh-thu-nhac-v1.
+on:
+  push:
+    branches: ["claude/**"]
+    paths: ["channels/linh-thu-thuy-mac/music/jobs/*.json"]
+permissions:
+  contents: write
+jobs:
+  plan:
+    runs-on: ubuntu-24.04
+    outputs: { groups: "${{ steps.c.outputs.groups }}" }
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 2 }
+      - id: c
+        run: |
+          python3 - >> "$GITHUB_OUTPUT" <<'PY'
+          import json, glob, os
+          D = 'channels/linh-thu-thuy-mac/music'; f = max(glob.glob(f'{D}/jobs/*.json'), key=lambda p: int(''.join(c for c in p.split('-')[-1] if c.isdigit())))
+          w = json.load(open(f))['cues'] or [c['name'] for c in json.load(open(f'{D}/cues.json'))]
+          print('groups=' + json.dumps([' '.join(w[i:i + 3]) for i in range(0, len(w), 3)]))
+          PY
+          cat "$GITHUB_OUTPUT"
+  gen:
+    needs: plan
+    runs-on: ubuntu-24.04
+    timeout-minutes: 180
+    strategy: { fail-fast: false, matrix: { cues: "${{ fromJSON(needs.plan.outputs.groups) }}" } }
+    env: { VIDEO_KIT: "${{ github.workspace }}/../video-kit", GH_TOKEN: "${{ github.token }}" }
+    steps:
+      - uses: actions/checkout@v4
+      - name: Dọn đĩa
+        run: sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc /opt/hostedtoolcache/CodeQL /usr/local/share/boost || true
+      - name: Cài ACE-Step 1.5
+        run: |
+          sudo apt-get -qq update && sudo apt-get -qq install -y ffmpeg python3-numpy >/dev/null
+          curl -LsSf https://astral.sh/uv/install.sh | sh; echo "$HOME/.local/bin" >> "$GITHUB_PATH"; export PATH="$HOME/.local/bin:$PATH"
+          bash production-kit/install.sh acestep
+      - name: Tạo nhạc ${{ matrix.cues }}
+        run: |
+          export ACESTEP_DIR="$VIDEO_KIT/src/ACE-Step-1.5" ACESTEP_PY="$VIDEO_KIT/acestep-venv/bin/python" CUES_OUT="$RUNNER_TEMP/cues"
+          D=channels/linh-thu-thuy-mac/music; cp $D/cues.json cine3d/music/cues_linhthu.json
+          "$ACESTEP_PY" cine3d/music/gen_cues.py linhthu ${{ matrix.cues }} || true
+          mkdir -p out; for w in "$CUES_OUT"/*.wav; do /usr/bin/python3 $D/post_cue.py "$w" "out/$(basename "$w" .wav).ogg"; done; ls -la out
+      - name: Đưa lên Release
+        run: |
+          gh release view linh-thu-nhac-v1 >/dev/null 2>&1 || gh release create linh-thu-nhac-v1 --prerelease --title "Linh Thú · nhạc O01–O40" --notes "Nhạc nền tạo bằng ACE-Step 1.5 (MIT). Danh sách: channels/linh-thu-thuy-mac/music/cues.json" || true
+          for i in 1 2 3; do gh release upload linh-thu-nhac-v1 out/* --clobber && break; sleep 10; done
+      - uses: actions/upload-artifact@v4
+        with: { name: "nhac-${{ strategy.job-index }}", path: out, retention-days: 14 }
