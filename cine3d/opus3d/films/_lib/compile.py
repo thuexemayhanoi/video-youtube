@@ -105,7 +105,7 @@ for it in items:
     k, n = it[0], it[1]
     if k == 'scene':
         if si >= 0: t = max(t + (0 if scenes[si]['intro'] else 1.2 + GX), pend_end + .3); t = fr(t); end_scene(t); scenes[si]['t1'] = t
-        si = it[2]; scenes[si]['t0'] = fr(t); pend_end = t; t += 0 if scenes[si]['intro'] else 1.0 + GX; nextshot = None; prevwho = None
+        si = it[2]; scenes[si]['t0'] = fr(t); pend_end = t; t += 0 if scenes[si]['intro'] else 1.0 + GX; nextshot = None; prevwho = None; fresh = True   # fresh: chưa có câu nào trong cảnh → đạo cụ, đám đông, hiệu ứng có mặt ngay từ khung đầu
         if scenes[si]['intro']: t0i = scenes[si]['t0']; t = t0i + float(meta.get('introdur', 2.8))
     elif k == 'stage':
         t0 = scenes[si]['t0'] if not any(l['scene'] == si for l in lines) and not any(b['scene'] == si for b in beats) else t
@@ -139,7 +139,7 @@ for it in items:
             new_seg(cid, t0, **kw)
     elif k == 'shot': nextshot = it[2]
     elif k == 'fx':
-        toks = it[2].split(); once = it[2].startswith('!'); toks = it[2].lstrip('!').split(); t0 = scenes[si]['t0'] if t - scenes[si]['t0'] < .75 else t
+        toks = it[2].split(); once = it[2].startswith('!'); toks = it[2].lstrip('!').split(); t0 = scenes[si]['t0'] if t - scenes[si]['t0'] < .75 or meta.get('nguoi') == '2' and fresh else t
         if not once:
             for f in openfx: f['t1'] = fr(t0); fxs.append(f)
             openfx = []
@@ -150,7 +150,7 @@ for it in items:
             if once: oncefx.append(f)
             else: openfx.append(f)
     elif k == 'prop':
-        t0 = scenes[si]['t0'] if t - scenes[si]['t0'] < .75 else t
+        t0 = scenes[si]['t0'] if t - scenes[si]['t0'] < .75 or meta.get('nguoi') == '2' and fresh else t
         for x in it[2]:
             if x.startswith('-'):
                 for p in [p for p in openprop if p['name'] == x[1:]]: p['t1'] = fr(t0); props.append(p); openprop.remove(p)
@@ -159,7 +159,7 @@ for it in items:
             if not m: die(n, f'đạo cụ: {x}')
             m[1] in PROPS or die(n, 'đạo cụ lạ ' + m[1]); p = posxz(m[2], n) or die(n, x); openprop.append({'scene': si, 'name': m[1], 'x': p[0], 'z': p[1], 's': float(m[3] or 1), 'y': float(m[4] or 0), 'ry': float(m[5] or 0) * math.pi / 180, 't0': fr(t0)})
     elif k == 'crowd':
-        t0 = scenes[si]['t0'] if t - scenes[si]['t0'] < .75 else t
+        t0 = scenes[si]['t0'] if t - scenes[si]['t0'] < .75 or meta.get('nguoi') == '2' and fresh else t
         if opencrowd: opencrowd['t1'] = fr(t0); crowds.append(opencrowd); opencrowd = None
         if it[2][0] != '0' or len(it[2]) > 1:
             c = {'scene': si, 't0': fr(t0), 'n': int(it[2][0]), 'troop': 0}
@@ -171,9 +171,10 @@ for it in items:
                 else: die(n, f'dam: {x}')
             opencrowd = c
     elif k == 'pause':
+        fresh = False
         a = fr(t); t = fr(t + it[2]); beats.append({'scene': si, 't0': a, 't1': t, 'who': None, 'shot': nextshot, 'text': '', 'dur': it[2]}); nextshot = None
     elif k == 'line':
-        _, n, who, mods, text = it; d = dur[li]
+        _, n, who, mods, text = it; d = dur[li]; fresh = False
         kw = apply_mods(mods, n) if mods else {}
         off = who != 'N' and who not in cur and nextshot and next((x for x in nextshot[1:] if x in cur), None)   # tiếng nói ngoài khung (sau cửa, trong tủ): viết `! cỡ người-đang-có-mặt` ngay trước câu
         if who != 'N' and not off:
