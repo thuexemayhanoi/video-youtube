@@ -1,0 +1,4 @@
+// F22 · Người vẽ bản đồ: Áo lửng xắn tay, ống tranh sau lưng, túi dụng cụ, la bàn
+import { phuc, THREE, mat, grp, xam } from '../bo.js'; import { mesh, tui, treo, ongTranh } from './phukien.js'; import './F05_lu_khach.js'; import '../hair/mu_phu.js';
+const them = c => { ongTranh(c, 3); tui(c, .3, -1, .9, { det: 'hide' }); const g = treo(c, 'tien', 1, .35); g.visible = false; const p = c.tool.tp(.35, -.21, 1.25), q = grp({ parent: c.J.spine, p: [p.x, -.06, p.z + .01] }); mesh(q, new THREE.CylinderGeometry(.034, .034, .012, 26).rotateX(Math.PI / 2), mat(c.S, .8, { metal: .6, rough: .3 })); mesh(q, new THREE.BoxGeometry(.004, .05, .003), mat(c.S, .06), [0, 0, .008], [0, 0, .6]); };
+export const asset = phuc('F22', 'Người vẽ bản đồ', { do: 'lt_lu', mu: 'lt_bang', toc: 'bui', mat: 'thuong', c: { ao: xam(.45), quan: xam(.22), khan: xam(.75), xacap: xam(.3), muL: .15 }, them });

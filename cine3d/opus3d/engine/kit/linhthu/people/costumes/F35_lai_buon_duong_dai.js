@@ -1,0 +1,5 @@
+// F35 · Lái buôn đường dài: Áo khoác đường xa viền lông, khăn quấn đầu, túi yên, ủng
+import { phuc, DO, mat, xam } from '../bo.js'; import { tui, dao, treo, longVai, longGau } from './phukien.js'; import '../hair/G09_khan_van.js';
+DO.lt_xa = c => { const a = c.fb('ao', xam(.78)), k = c.fb('khoac', xam(.26)); c.torso(a); c.skirt(a, { r1: .22, len: .5, folds: 7, dep: .04 }); c.vest(k, .1, .5); if (!c.seated) c.skirt(k, { r1: .265, len: .62, folds: 7, dep: .04, open: .7 }); c.legs(c.fb('quan', xam(.4)), { r: 1.15, len: .8 }); c.sleeves('hep', k, mat(c.S, .7, { det: 'fur' })); c.sash(mat(c.S, .1, { det: 'hide' }), { w: .055, khoa: 1 }); c.feet('ung', xam(.12), .26); };
+const them = c => { longVai(c, .7, { n: 200, y0: .17, y1: .25, k: 1.13, l: .05 }); longGau(c, .7, -.6, .262); tui(c, .55, 1, 1.15, { det: 'hide' }); dao(c, -1); treo(c, 'tien', 1, .4); };
+export const asset = phuc('F35', 'Lái buôn đường dài', { do: 'lt_xa', mu: 'lt_khanvan', rau: 'quainon', mat: 'vuong', c: { ao: xam(.78), khoac: xam(.26), quan: xam(.4), muL: .88 }, them });
