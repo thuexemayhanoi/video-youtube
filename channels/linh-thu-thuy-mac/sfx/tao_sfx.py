@@ -94,7 +94,12 @@ def dac(x):   # dấu vân: năng lượng theo 20 dải + hình bao 12 đoạn
 def mot(R):
     import wave, tempfile
     x = tao(R); O = os.environ.get('SFX_OUT'); w = os.path.join(O, R['id'] + '.wav') if O else tempfile.mktemp('.wav'); f = wave.open(w, 'wb'); f.setparams((1, 2, SR, 0, 'NONE', '')); f.writeframes((x * 32767).astype('<i2').tobytes()); f.close(); m = os.path.join(HERE, 'mau'); os.makedirs(m, exist_ok=True)
-    subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-i', w, '-c:a', 'libmp3lame', '-b:a', '80k', '-metadata', f'title={R["id"]} {R["ten"]}', os.path.join(m, R['id'] + '.mp3')], check=True)
+    ha = 0
+    for _ in range(3):   # MP3 có thể vọt đỉnh sau khi nén: đo lại, hạ đến khi ≤ −1 dBFS
+        subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-i', w, '-af', f'volume={-ha}dB', '-c:a', 'libmp3lame', '-b:a', '80k', '-metadata', f'title={R["id"]} {R["ten"]}', os.path.join(m, R['id'] + '.mp3')], check=True)
+        y = np.frombuffer(subprocess.run(['ffmpeg', '-v', 'error', '-i', os.path.join(m, R['id'] + '.mp3'), '-f', 'f32le', '-ac', '1', '-'], capture_output=True).stdout, 'f4'); p = 20 * np.log10(np.abs(y).max())
+        if p <= -1.05: break
+        ha += p + 1.25
     if not O: os.unlink(w)
     e = np.array([np.sqrt(np.mean(q ** 2)) for q in np.array_split(x, max(4, int(len(x) / SR * 10)))]); n = int(.01 * SR)
     return R['id'], {'dinh': round(20 * np.log10(np.max(np.abs(x))), 2), 'rms': round(20 * np.log10(np.sqrt(np.mean(x ** 2)) + 1e-9), 1), 'giay': round(len(x) / SR, 2), 'im': round(float(np.mean(e < .001)), 2), 'noi': round(float(abs(x[0] - x[-1])), 3) if R.get('vong') else None}, dac(x)
