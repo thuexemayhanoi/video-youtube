@@ -7,7 +7,7 @@ Thêm vào đầu `film.txt`:
 ```
 nguoi: 2
 ```
-42 loại người cũ (`nam nu vua quan tnam …`) tự chuyển sang dáng mới, giữ nguyên tên loại, giọng và chỗ đứng. Không khai `nguoi: 2` mà chỉ muốn một vai mới thì thêm số 4 vào tên loại: `vua4`, `gai4`.
+42 loại người cũ (`nam nu vua quan tnam …`) tự chuyển sang dáng mới, giữ nguyên tên loại, giọng và chỗ đứng. Đầu người mới to hơn nên chỗ đứng tự giãn 1,2 lần (ghi `spread:` để đổi), máy quay tự tránh góc có đầu người khác choán tiền cảnh. Không khai `nguoi: 2` mà chỉ muốn một vai mới thì thêm số 4 vào tên loại: `vua4`, `gai4`.
 
 Tự pha một vai ngay ở dòng cast:
 ```
@@ -77,4 +77,4 @@ Cầm tay (`hold=`) hoặc đặt sân khấu (`p đồ@x,z`): `nothan aolong ri
 ## Biết trước khi dùng
 - Nhân vật đứng gần thú to (rùa `o.s=1.5` trở lên) thì đặt `L2`/`R2`, đừng đặt `L1`/`R1`, nếu không cận cảnh bị che.
 - Dưới nước (`thuycung`) da người mới hơi xám; cảnh nàng tiên cá nói chuyện nên dùng `bien` + tông `biendem`.
-- Phim cũ đổi sang `nguoi: 2` thì chạy lại `check.mjs`: 6 phim thử có 8/1.045 khung cần chỉnh chỗ đứng.
+- Phim cũ đổi sang `nguoi: 2` thì chạy lại `check.mjs`: 6 phim thử có 8/1.045 khung cần chỉnh chỗ đứng (đo trước khi thêm phần giãn chỗ và tránh đầu).

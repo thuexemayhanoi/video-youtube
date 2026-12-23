@@ -2,6 +2,9 @@
 
 Bật cho một phim bằng dòng `thoai: 2` ở đầu `film.txt`. Phim không có dòng này chạy y như trước.
 
+
+**Luật cứng:** giọng đọc không đọc tên MC, tên giọng dẫn hay nhãn vai; người dẫn không tự giới thiệu ([AGENTS.md](../AGENTS.md)).
+
 ## Vì sao cần
 Đo trên 30 phim lô 23/12 bằng `films/_lib/dialogue_check.py`:
 

@@ -3,6 +3,7 @@
 
 ## 23/12/2026 — Gói tài sản 138
 Đã làm 164 món (kế hoạch 138), điểm tự chấm thấp nhất 7/10, trung bình 8,9/10. 31 kịch bản cũ dịch lại không đổi một file; 93 khung hình phim cũ giống hệt từng điểm ảnh. Cách dùng: `docs/TAISAN-138.md`.
+**Luật mới (24/12):** giọng đọc không đọc tên MC, xem `AGENTS.md`; `compile.py` tự chặn.
 **Việc tiếp theo:** chủ kênh xem bảng nhân vật và clip thử, rồi mới làm lô 10 phim mới (`nguoi: 2`, `thoai: 2`), chạy thử 1 phim trên GitHub trước.
 
 ## v3 — 2026-12-23: bộ dựng phim dài từ kịch bản chữ + máy GitHub kín

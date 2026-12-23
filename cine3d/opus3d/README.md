@@ -8,6 +8,8 @@ không tạo ảnh AI từng khung, không API trả phí. Giọng Việt offlin
 > Dùng chung `~/lemo-opuscar` (pin `439b98af`). Khác biệt chính so với `cine3d/`: giọng Việt VieNeu, nhạc ngũ cung/đàn tranh, font tiếng Việt,
 > nhân vật & bối cảnh cổ tích Việt, hàng đợi render đa tác nhân có checkpoint, cầu Blender Cycles, danh mục + grade OPUSCAR 98.
 
+> **Agent viết kịch bản đọc [AGENTS.md](AGENTS.md) trước.**
+
 ## Bắt đầu nhanh (phiên mới)
 
 ```sh

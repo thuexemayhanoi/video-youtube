@@ -21,7 +21,7 @@ die = lambda n, m: (_ for _ in ()).throw(SystemExit(f'{D}/film.txt:{n}: {m}'))
 src = open(f'{D}/film.txt', encoding='utf-8').read().split('\n')
 meta, cast, scenes, items = {}, {}, [], []; mode = 'meta'
 def posxz(tok, n):
-    if tok in SLOT: k = float(meta.get('spread', 1)); x, z = SLOT[tok]; return (x * (k if abs(x) < 4 else 1), z * (1 + (k - 1) * .7))
+    if tok in SLOT: k = float(meta.get('spread', 1.2 if meta.get('nguoi') == '2' else 1)); x, z = SLOT[tok]; return (x * (k if abs(x) < 4 else 1), z * (1 + (k - 1) * .7))
     m = re.fullmatch(r'(-?[\d.]+),(-?[\d.]+)', tok)
     return (float(m[1]), float(m[2])) if m else None
 for n, raw in enumerate(src, 1):
@@ -61,6 +61,8 @@ L = [x for x in items if x[0] == 'line']; segs = []; dur = {}
 for i, (_, n, who, mods, text) in enumerate(L):
     v = meta.get('narrator', 'Thiện Minh') if who == 'N' else cast[who]['voice']
     if not v: die(n, f'vai {who} chưa có giọng')
+    # luật kênh: giọng đọc không bao giờ đọc tên MC, tên giọng dẫn hay nhãn vai (tên chỉ nằm ở đầu file, không nằm trong câu)
+    if re.search(r'(?<!\w)(MC|Mc|em[ -]?xi)(?!\w)', text) or re.match(r'(người dẫn( chuyện)?|lời dẫn|dẫn chuyện|mc) *[:–—-]', text, re.I) or who == 'N' and re.search(r'(?<!\w)(?<!núi )' + re.escape(v) + r'(?!\w)', text): die(n, f'câu đọc có tên MC/người dẫn, bỏ đi: {text[:60]}')
     segs.append({'text': re.sub(r'\s+', ' ', text), 'voice': v})
     f = f'{D}/voice/l{i:03d}.wav'
     if not FAKE and os.path.exists(f):
