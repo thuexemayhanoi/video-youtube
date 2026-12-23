@@ -3,5 +3,5 @@
 <style>html,body{margin:0;background:#000;overflow:hidden}canvas{display:block}</style>
 <script type="importmap">{"imports":{"three":"/node_modules/three/build/three.module.js","three/addons/":"/node_modules/three/examples/jsm/"}}</script>
 </head><body>
-<script type="module" src="sheet.js"></script>
+<script type="module">const q = new URLSearchParams(location.search); import(q.has('asset') || q.has('qa') ? './asset.js' : './sheet.js').catch(e => { console.error(e.stack || e); throw e; });</script>
 </body></html>

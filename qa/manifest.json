@@ -1,0 +1,3901 @@
+{
+"A01": {
+"ten": "Gộp cine3d/opus3d từ nhánh cine3d-film-dsl, chạy thử trên GitHub (secret CINE3D_RUN_KEY)",
+"nhom": "Engine & công cụ",
+"file": "cine3d/opus3d/ (engine, films/_lib, tools)",
+"dot": "Đợt 1",
+"mota": null
+},
+"A02": {
+"ten": "Look đen trắng điện ảnh (nâng silver-bw): ngược sáng, sương thể tích, hạt phim, vignette, halation",
+"nhom": "Engine & công cụ",
+"file": "cine3d/opus3d/ (engine, films/_lib, tools)",
+"dot": "Đợt 1",
+"mota": null
+},
+"A03": {
+"ten": "Bộ kiểm độ tách sáng tối giữa nhân vật và nền, thêm vào check.mjs",
+"nhom": "Engine & công cụ",
+"file": "cine3d/opus3d/ (engine, films/_lib, tools)",
+"dot": "Đợt 1",
+"mota": null
+},
+"A04": {
+"ten": "Cấu trúc chương và hồi cho phim 12–40 phút, thêm vào compile.py",
+"nhom": "Engine & công cụ",
+"file": "cine3d/opus3d/ (engine, films/_lib, tools)",
+"dot": "Đợt 1",
+"mota": null
+},
+"A05": {
+"ten": "Chia đoạn dựng song song và ghép cho phim dài hơn 20 phút",
+"nhom": "Engine & công cụ",
+"file": "cine3d/opus3d/ (engine, films/_lib, tools)",
+"dot": "Đợt 1",
+"mota": null
+},
+"A06": {
+"ten": "Góc máy dọc 9:16 với look inkwash cho short cắt từ cảnh đinh",
+"nhom": "Engine & công cụ",
+"file": "cine3d/opus3d/ (engine, films/_lib, tools)",
+"dot": "Đợt 1",
+"mota": null
+},
+"A07": {
+"ten": "Sổ đăng ký vai chống trùng giữa các phim (cast_registry)",
+"nhom": "Engine & công cụ",
+"file": "cine3d/opus3d/ (engine, films/_lib, tools)",
+"dot": "Đợt 1",
+"mota": null
+},
+"A08": {
+"ten": "Sổ tài sản (manifest) và bảng mẫu xem từng tài sản (modelsheet)",
+"nhom": "Engine & công cụ",
+"file": "cine3d/opus3d/ (engine, films/_lib, tools)",
+"dot": "Đợt 1",
+"mota": null
+},
+"A09": {
+"ten": "Khung bộ lắp linh thú (creature builder)",
+"nhom": "Engine & công cụ",
+"file": "cine3d/opus3d/ (engine, films/_lib, tools)",
+"dot": "Đợt 1",
+"mota": null
+},
+"A10": {
+"ten": "Bộ sinh nhân vật cổ trang Trung Hoa (mặt, dáng, tuổi)",
+"nhom": "Engine & công cụ",
+"file": "cine3d/opus3d/ (engine, films/_lib, tools)",
+"dot": "Đợt 1",
+"mota": null
+},
+"A11": {
+"ten": "Thêm góc máy: cận mắt, góc thấp, bám theo, xuyên mặt nước, cẩu cao",
+"nhom": "Engine & công cụ",
+"file": "cine3d/opus3d/ (engine, films/_lib, tools)",
+"dot": "Đợt 1",
+"mota": null
+},
+"A12": {
+"ten": "Giọng riêng cho vai chính bằng Voice Director (VieNeu, chạy offline)",
+"nhom": "Engine & công cụ",
+"file": "cine3d/opus3d/ (engine, films/_lib, tools)",
+"dot": "Đợt 1",
+"mota": null
+},
+"A13": {
+"ten": "Quy trình tạo nhạc nhạc cụ Trung Hoa (ACE-Step trên GitHub)",
+"nhom": "Engine & công cụ",
+"file": "cine3d/opus3d/ (engine, films/_lib, tools)",
+"dot": "Đợt 1",
+"mota": null
+},
+"B1": {
+"ten": "Thân dài kiểu rồng và rắn (uốn lượn, cuộn, bay)",
+"nhom": "Dạng thân linh thú",
+"file": "cine3d/opus3d/engine/kit/linhthu/body/B1_*.js",
+"dot": "Đợt 1",
+"mota": "Khung xương, IK, hệ động tác riêng của dạng thân; nhận tham số kích thước, tỉ lệ, bộ phận gắn."
+},
+"B2": {
+"ten": "Thú bốn chân (đi, chạy, vồ, ngồi, nằm)",
+"nhom": "Dạng thân linh thú",
+"file": "cine3d/opus3d/engine/kit/linhthu/body/B2_*.js",
+"dot": "Đợt 1",
+"mota": "Khung xương, IK, hệ động tác riêng của dạng thân; nhận tham số kích thước, tỉ lệ, bộ phận gắn."
+},
+"B3": {
+"ten": "Chim (bay, lượn, đậu, sải cánh)",
+"nhom": "Dạng thân linh thú",
+"file": "cine3d/opus3d/engine/kit/linhthu/body/B3_*.js",
+"dot": "Đợt 1",
+"mota": "Khung xương, IK, hệ động tác riêng của dạng thân; nhận tham số kích thước, tỉ lệ, bộ phận gắn."
+},
+"B4": {
+"ten": "Thủy quái (cá lớn, vượn nước, rùa)",
+"nhom": "Dạng thân linh thú",
+"file": "cine3d/opus3d/engine/kit/linhthu/body/B4_*.js",
+"dot": "Đợt 1",
+"mota": "Khung xương, IK, hệ động tác riêng của dạng thân; nhận tham số kích thước, tỉ lệ, bộ phận gắn."
+},
+"B5": {
+"ten": "Vô định (khối túi, khối mực xoắn)",
+"nhom": "Dạng thân linh thú",
+"file": "cine3d/opus3d/engine/kit/linhthu/body/B5_*.js",
+"dot": "Đợt 1",
+"mota": "Khung xương, IK, hệ động tác riêng của dạng thân; nhận tham số kích thước, tỉ lệ, bộ phận gắn."
+},
+"B6": {
+"ten": "Yêu quái hình người (người lai thú, bộ xương, quỷ đội lốt)",
+"nhom": "Dạng thân linh thú",
+"file": "cine3d/opus3d/engine/kit/linhthu/body/B6_*.js",
+"dot": "Đợt 1",
+"mota": "Khung xương, IK, hệ động tác riêng của dạng thân; nhận tham số kích thước, tỉ lệ, bộ phận gắn."
+},
+"C01": {
+"ten": "Nhiều đuôi (1–9)",
+"nhom": "Bộ phận linh thú",
+"file": "cine3d/opus3d/engine/kit/linhthu/parts/C01_*.js",
+"dot": "Đợt 2",
+"mota": "Mô-đun gắn lên dạng thân qua điểm neo; có tham số."
+},
+"C02": {
+"ten": "Đuôi lông xòe quạt",
+"nhom": "Bộ phận linh thú",
+"file": "cine3d/opus3d/engine/kit/linhthu/parts/C02_*.js",
+"dot": "Đợt 2",
+"mota": "Mô-đun gắn lên dạng thân qua điểm neo; có tham số."
+},
+"C03": {
+"ten": "Nhiều đầu (tới 9)",
+"nhom": "Bộ phận linh thú",
+"file": "cine3d/opus3d/engine/kit/linhthu/parts/C03_*.js",
+"dot": "Đợt 2",
+"mota": "Mô-đun gắn lên dạng thân qua điểm neo; có tham số."
+},
+"C04": {
+"ten": "Đôi cánh lông",
+"nhom": "Bộ phận linh thú",
+"file": "cine3d/opus3d/engine/kit/linhthu/parts/C04_*.js",
+"dot": "Đợt 2",
+"mota": "Mô-đun gắn lên dạng thân qua điểm neo; có tham số."
+},
+"C05": {
+"ten": "Bốn cánh",
+"nhom": "Bộ phận linh thú",
+"file": "cine3d/opus3d/engine/kit/linhthu/parts/C05_*.js",
+"dot": "Đợt 2",
+"mota": "Mô-đun gắn lên dạng thân qua điểm neo; có tham số."
+},
+"C06": {
+"ten": "Cánh da kiểu dơi",
+"nhom": "Bộ phận linh thú",
+"file": "cine3d/opus3d/engine/kit/linhthu/parts/C06_*.js",
+"dot": "Đợt 2",
+"mota": "Mô-đun gắn lên dạng thân qua điểm neo; có tham số."
+},
+"C07": {
+"ten": "Một sừng",
+"nhom": "Bộ phận linh thú",
+"file": "cine3d/opus3d/engine/kit/linhthu/parts/C07_*.js",
+"dot": "Đợt 2",
+"mota": "Mô-đun gắn lên dạng thân qua điểm neo; có tham số."
+},
+"C08": {
+"ten": "Sừng rồng phân nhánh",
+"nhom": "Bộ phận linh thú",
+"file": "cine3d/opus3d/engine/kit/linhthu/parts/C08_*.js",
+"dot": "Đợt 2",
+"mota": "Mô-đun gắn lên dạng thân qua điểm neo; có tham số."
+},
+"C09": {
+"ten": "Sừng trâu",
+"nhom": "Bộ phận linh thú",
+"file": "cine3d/opus3d/engine/kit/linhthu/parts/C09_*.js",
+"dot": "Đợt 2",
+"mota": "Mô-đun gắn lên dạng thân qua điểm neo; có tham số."
+},
+"C10": {
+"ten": "Râu rồng và râu cằm",
+"nhom": "Bộ phận linh thú",
+"file": "cine3d/opus3d/engine/kit/linhthu/parts/C10_*.js",
+"dot": "Đợt 2",
+"mota": "Mô-đun gắn lên dạng thân qua điểm neo; có tham số."
+},
+"C11": {
+"ten": "Vảy",
+"nhom": "Bộ phận linh thú",
+"file": "cine3d/opus3d/engine/kit/linhthu/parts/C11_*.js",
+"dot": "Đợt 2",
+"mota": "Mô-đun gắn lên dạng thân qua điểm neo; có tham số."
+},
+"C12": {
+"ten": "Bờm và lông dài",
+"nhom": "Bộ phận linh thú",
+"file": "cine3d/opus3d/engine/kit/linhthu/parts/C12_*.js",
+"dot": "Đợt 2",
+"mota": "Mô-đun gắn lên dạng thân qua điểm neo; có tham số."
+},
+"C13": {
+"ten": "Mặt người trên thân thú",
+"nhom": "Bộ phận linh thú",
+"file": "cine3d/opus3d/engine/kit/linhthu/parts/C13_*.js",
+"dot": "Đợt 2",
+"mota": "Mô-đun gắn lên dạng thân qua điểm neo; có tham số."
+},
+"C14": {
+"ten": "Một chân",
+"nhom": "Bộ phận linh thú",
+"file": "cine3d/opus3d/engine/kit/linhthu/parts/C14_*.js",
+"dot": "Đợt 2",
+"mota": "Mô-đun gắn lên dạng thân qua điểm neo; có tham số."
+},
+"C15": {
+"ten": "Ba chân",
+"nhom": "Bộ phận linh thú",
+"file": "cine3d/opus3d/engine/kit/linhthu/parts/C15_*.js",
+"dot": "Đợt 2",
+"mota": "Mô-đun gắn lên dạng thân qua điểm neo; có tham số."
+},
+"C16": {
+"ten": "Nhiều mắt (6)",
+"nhom": "Bộ phận linh thú",
+"file": "cine3d/opus3d/engine/kit/linhthu/parts/C16_*.js",
+"dot": "Đợt 2",
+"mota": "Mô-đun gắn lên dạng thân qua điểm neo; có tham số."
+},
+"C17": {
+"ten": "Không mặt",
+"nhom": "Bộ phận linh thú",
+"file": "cine3d/opus3d/engine/kit/linhthu/parts/C17_*.js",
+"dot": "Đợt 2",
+"mota": "Mô-đun gắn lên dạng thân qua điểm neo; có tham số."
+},
+"C18": {
+"ten": "Mai rùa",
+"nhom": "Bộ phận linh thú",
+"file": "cine3d/opus3d/engine/kit/linhthu/parts/C18_*.js",
+"dot": "Đợt 2",
+"mota": "Mô-đun gắn lên dạng thân qua điểm neo; có tham số."
+},
+"C19": {
+"ten": "Thân rắn quấn",
+"nhom": "Bộ phận linh thú",
+"file": "cine3d/opus3d/engine/kit/linhthu/parts/C19_*.js",
+"dot": "Đợt 2",
+"mota": "Mô-đun gắn lên dạng thân qua điểm neo; có tham số."
+},
+"C20": {
+"ten": "Móng vuốt rồng",
+"nhom": "Bộ phận linh thú",
+"file": "cine3d/opus3d/engine/kit/linhthu/parts/C20_*.js",
+"dot": "Đợt 2",
+"mota": "Mô-đun gắn lên dạng thân qua điểm neo; có tham số."
+},
+"C21": {
+"ten": "Vây và đuôi cá lớn",
+"nhom": "Bộ phận linh thú",
+"file": "cine3d/opus3d/engine/kit/linhthu/parts/C21_*.js",
+"dot": "Đợt 2",
+"mota": "Mô-đun gắn lên dạng thân qua điểm neo; có tham số."
+},
+"C22": {
+"ten": "Hoa văn thân (vằn, đốm, đồ hình)",
+"nhom": "Bộ phận linh thú",
+"file": "cine3d/opus3d/engine/kit/linhthu/parts/C22_*.js",
+"dot": "Đợt 2",
+"mota": "Mô-đun gắn lên dạng thân qua điểm neo; có tham số."
+},
+"C23": {
+"ten": "Ngọc phát sáng",
+"nhom": "Bộ phận linh thú",
+"file": "cine3d/opus3d/engine/kit/linhthu/parts/C23_*.js",
+"dot": "Đợt 2",
+"mota": "Mô-đun gắn lên dạng thân qua điểm neo; có tham số."
+},
+"C24": {
+"ten": "Biến hình người ↔ thú",
+"nhom": "Bộ phận linh thú",
+"file": "cine3d/opus3d/engine/kit/linhthu/parts/C24_*.js",
+"dot": "Đợt 2",
+"mota": "Mô-đun gắn lên dạng thân qua điểm neo; có tham số."
+},
+"C25": {
+"ten": "Thân bằng mực và khói",
+"nhom": "Bộ phận linh thú",
+"file": "cine3d/opus3d/engine/kit/linhthu/parts/C25_*.js",
+"dot": "Đợt 2",
+"mota": "Mô-đun gắn lên dạng thân qua điểm neo; có tham số."
+},
+"D01": {
+"ten": "Cửu Vĩ Hồ",
+"nhom": "Linh thú chính",
+"file": "cine3d/opus3d/engine/kit/linhthu/creatures/D01_*.js",
+"dot": "Đợt 3",
+"mota": "Cáo thon, chín đuôi xòe quạt tách từng chiếc, tiếng như trẻ khóc (Nam Sơn Kinh, núi Thanh Khâu). Động tác: xòe đuôi lần lượt, ẩn sau vách đá, ngoái đầu."
+},
+"D02": {
+"ten": "Chúc Long",
+"nhom": "Linh thú chính",
+"file": "cine3d/opus3d/engine/kit/linhthu/creatures/D02_*.js",
+"dot": "Đợt 3",
+"mota": "Thân rắn cực dài, mặt người, mắt dọc: nhắm thì tối, mở thì sáng. Không chân."
+},
+"D03": {
+"ten": "Tinh Vệ",
+"nhom": "Linh thú chính",
+"file": "cine3d/opus3d/engine/kit/linhthu/creatures/D03_*.js",
+"dot": "Đợt 3",
+"mota": "Chim nhỏ dáng quạ, đầu có hoa văn, mỏ trắng, chân sáng; ngậm đá/cành ném xuống biển."
+},
+"D04": {
+"ten": "Tất Phương",
+"nhom": "Linh thú chính",
+"file": "cine3d/opus3d/engine/kit/linhthu/creatures/D04_*.js",
+"dot": "Đợt 3",
+"mota": "Chim dáng hạc một chân, thân có vằn, mỏ trắng; xuất hiện thì có lửa lạ."
+},
+"D05": {
+"ten": "Đế Giang",
+"nhom": "Linh thú chính",
+"file": "cine3d/opus3d/engine/kit/linhthu/creatures/D05_*.js",
+"dot": "Đợt 3",
+"mota": "Như chiếc túi tròn, sáu chân, bốn cánh, không mặt mũi; biết ca múa theo nhịp trống."
+},
+"D06": {
+"ten": "Lục Ngô",
+"nhom": "Linh thú chính",
+"file": "cine3d/opus3d/engine/kit/linhthu/creatures/D06_*.js",
+"dot": "Đợt 3",
+"mota": "Thân hổ, mặt người, chín đuôi, móng hổ; thần giữ Côn Lôn."
+},
+"D07": {
+"ten": "Lộc Thục",
+"nhom": "Linh thú chính",
+"file": "cine3d/opus3d/engine/kit/linhthu/creatures/D07_*.js",
+"dot": "Đợt 3",
+"mota": "Như ngựa, đầu trắng, vằn hổ, đuôi sẫm/đỏ; tiếng như người hát."
+},
+"D08": {
+"ten": "Tranh",
+"nhom": "Linh thú chính",
+"file": "cine3d/opus3d/engine/kit/linhthu/creatures/D08_*.js",
+"dot": "Đợt 3",
+"mota": "Như báo, năm đuôi, một sừng; tiếng như đá va."
+},
+"D09": {
+"ten": "Bác",
+"nhom": "Linh thú chính",
+"file": "cine3d/opus3d/engine/kit/linhthu/creatures/D09_*.js",
+"dot": "Đợt 3",
+"mota": "Như ngựa trắng, đuôi đen, một sừng, răng và móng như hổ, tiếng như trống; ăn hổ báo."
+},
+"D10": {
+"ten": "Toan Dữ",
+"nhom": "Linh thú chính",
+"file": "cine3d/opus3d/engine/kit/linhthu/creatures/D10_*.js",
+"dot": "Đợt 3",
+"mota": "Như rắn, bốn cánh, sáu mắt, ba chân; điềm sợ hãi."
+},
+"D11": {
+"ten": "Quỳ",
+"nhom": "Linh thú chính",
+"file": "cine3d/opus3d/engine/kit/linhthu/creatures/D11_*.js",
+"dot": "Đợt 3",
+"mota": "Như trâu, không sừng, một chân, thân xám xanh; ra vào nước có gió mưa, tiếng như sấm."
+},
+"D12": {
+"ten": "Giao Long",
+"nhom": "Linh thú chính",
+"file": "cine3d/opus3d/engine/kit/linhthu/creatures/D12_*.js",
+"dot": "Đợt 3",
+"mota": "Giống rồng sống ở vực sâu/giếng, sừng nhú, vảy, bốn chân, móng cào."
+},
+"D13": {
+"ten": "Ứng Long",
+"nhom": "Linh thú chính",
+"file": "cine3d/opus3d/engine/kit/linhthu/creatures/D13_*.js",
+"dot": "Đợt 3",
+"mota": "Rồng có đôi cánh lông lớn, mang mưa."
+},
+"D14": {
+"ten": "Cá chép hóa rồng",
+"nhom": "Linh thú chính",
+"file": "cine3d/opus3d/engine/kit/linhthu/creatures/D14_*.js",
+"dot": "Đợt 3",
+"mota": "Cá chép vảy lớn bơi ngược thác, biến hình thành rồng."
+},
+"D15": {
+"ten": "Đông Hải Long Vương (dạng rồng)",
+"nhom": "Linh thú chính",
+"file": "cine3d/opus3d/engine/kit/linhthu/creatures/D15_*.js",
+"dot": "Đợt 3",
+"mota": "Rồng vương biển Đông, to, uy nghi; hình bóng khác hẳn D16."
+},
+"D16": {
+"ten": "Kính Hà Long Vương (dạng rồng)",
+"nhom": "Linh thú chính",
+"file": "cine3d/opus3d/engine/kit/linhthu/creatures/D16_*.js",
+"dot": "Đợt 3",
+"mota": "Long Vương sông Kính, thân gầy dài hơn, sừng khác D15."
+},
+"D17": {
+"ten": "Bồ Lao",
+"nhom": "Linh thú chính",
+"file": "cine3d/opus3d/engine/kit/linhthu/creatures/D17_*.js",
+"dot": "Đợt 3",
+"mota": "Con rồng nhỏ thích kêu vang, hình đúc trên quai chuông; miệng há."
+},
+"D18": {
+"ten": "Tù Ngưu",
+"nhom": "Linh thú chính",
+"file": "cine3d/opus3d/engine/kit/linhthu/creatures/D18_*.js",
+"dot": "Đợt 3",
+"mota": "Con rồng mê nhạc, hình khắc trên đầu cần đàn."
+},
+"D19": {
+"ten": "Ly Long",
+"nhom": "Linh thú chính",
+"file": "cine3d/opus3d/engine/kit/linhthu/creatures/D19_*.js",
+"dot": "Đợt 3",
+"mota": "Rồng đen ngủ dưới vực sâu, viên ngọc dưới cằm."
+},
+"D20": {
+"ten": "Long Mã",
+"nhom": "Linh thú chính",
+"file": "cine3d/opus3d/engine/kit/linhthu/creatures/D20_*.js",
+"dot": "Đợt 3",
+"mota": "Đầu rồng mình ngựa, bờm ướt, trên lưng có dấu nối thành đồ hình (Hà đồ)."
+},
+"D21": {
+"ten": "Vô Chi Kỳ",
+"nhom": "Linh thú chính",
+"file": "cine3d/opus3d/engine/kit/linhthu/creatures/D21_*.js",
+"dot": "Đợt 3",
+"mota": "Thủy quái hình vượn, trán cao mũi hếch, sức mạnh lớn, bị xích dưới sông Hoài."
+},
+"D22": {
+"ten": "Nhai Tí",
+"nhom": "Linh thú chính",
+"file": "cine3d/opus3d/engine/kit/linhthu/creatures/D22_*.js",
+"dot": "Đợt 3",
+"mota": "Thân sói/báo đầu rồng, tính dữ, hình khắc trên chuôi kiếm."
+},
+"D23": {
+"ten": "Thanh Long",
+"nhom": "Linh thú chính",
+"file": "cine3d/opus3d/engine/kit/linhthu/creatures/D23_*.js",
+"dot": "Đợt 4",
+"mota": "Rồng thanh mảnh dài, gắn bảy chòm sao phương Đông (M13)."
+},
+"D24": {
+"ten": "Bạch Hổ",
+"nhom": "Linh thú chính",
+"file": "cine3d/opus3d/engine/kit/linhthu/creatures/D24_*.js",
+"dot": "Đợt 4",
+"mota": "Hổ trắng lớn, vằn sẫm, trấn phương Tây."
+},
+"D25": {
+"ten": "Chu Tước",
+"nhom": "Linh thú chính",
+"file": "cine3d/opus3d/engine/kit/linhthu/creatures/D25_*.js",
+"dot": "Đợt 4",
+"mota": "Chim lửa phương Nam, đuôi dài, cánh rộng; trong phim đen trắng đuôi phát sáng."
+},
+"D26": {
+"ten": "Huyền Vũ",
+"nhom": "Linh thú chính",
+"file": "cine3d/opus3d/engine/kit/linhthu/creatures/D26_*.js",
+"dot": "Đợt 4",
+"mota": "Rùa lớn có rắn quấn quanh mai, phương Bắc, dưới hồ băng."
+},
+"D27": {
+"ten": "Kỳ Lân",
+"nhom": "Linh thú chính",
+"file": "cine3d/opus3d/engine/kit/linhthu/creatures/D27_*.js",
+"dot": "Đợt 4",
+"mota": "Thân như hươu/ngựa có vảy, một sừng, móng guốc; đi không giẫm cỏ."
+},
+"D28": {
+"ten": "Phượng Hoàng",
+"nhom": "Linh thú chính",
+"file": "cine3d/opus3d/engine/kit/linhthu/creatures/D28_*.js",
+"dot": "Đợt 4",
+"mota": "Mào cao, đuôi dài nhiều lông có vân mắt, dáng quý phái."
+},
+"D29": {
+"ten": "Bạch Trạch",
+"nhom": "Linh thú chính",
+"file": "cine3d/opus3d/engine/kit/linhthu/creatures/D29_*.js",
+"dot": "Đợt 4",
+"mota": "Thú trắng biết nói, hiểu hết yêu quái trong thiên hạ."
+},
+"D30": {
+"ten": "Tỳ Hưu",
+"nhom": "Linh thú chính",
+"file": "cine3d/opus3d/engine/kit/linhthu/creatures/D30_*.js",
+"dot": "Đợt 4",
+"mota": "Thú đá miệng to, một sừng, thân chắc; sống dậy rời bệ."
+},
+"D31": {
+"ten": "Giải Trãi",
+"nhom": "Linh thú chính",
+"file": "cine3d/opus3d/engine/kit/linhthu/creatures/D31_*.js",
+"dot": "Đợt 4",
+"mota": "Như dê/trâu một sừng, phân biệt đúng sai, húc kẻ gian."
+},
+"D32": {
+"ten": "Tam Túc Ô",
+"nhom": "Linh thú chính",
+"file": "cine3d/opus3d/engine/kit/linhthu/creatures/D32_*.js",
+"dot": "Đợt 4",
+"mota": "Quạ ba chân trong mặt trời."
+},
+"D33": {
+"ten": "Ngọc Thố",
+"nhom": "Linh thú chính",
+"file": "cine3d/opus3d/engine/kit/linhthu/creatures/D33_*.js",
+"dot": "Đợt 4",
+"mota": "Thỏ ngọc giã thuốc trên cung trăng, đứng hai chân cầm chày (L55)."
+},
+"D34": {
+"ten": "Thao Thiết",
+"nhom": "Linh thú chính",
+"file": "cine3d/opus3d/engine/kit/linhthu/creatures/D34_*.js",
+"dot": "Đợt 4",
+"mota": "Mặt thú hoa văn lớn, miệng rộng ăn mãi không no; dị bản thân dê mặt người, mắt dưới nách."
+},
+"D35": {
+"ten": "Cùng Kỳ",
+"nhom": "Linh thú chính",
+"file": "cine3d/opus3d/engine/kit/linhthu/creatures/D35_*.js",
+"dot": "Đợt 4",
+"mota": "Hổ có cánh, khen kẻ ác, ăn người ngay."
+},
+"D36": {
+"ten": "Đào Ngột",
+"nhom": "Linh thú chính",
+"file": "cine3d/opus3d/engine/kit/linhthu/creatures/D36_*.js",
+"dot": "Đợt 4",
+"mota": "Như hổ lông dài, mặt người, nanh lợn, đuôi rất dài; ngang bướng."
+},
+"D37": {
+"ten": "Hỗn Độn",
+"nhom": "Linh thú chính",
+"file": "cine3d/opus3d/engine/kit/linhthu/creatures/D37_*.js",
+"dot": "Đợt 4",
+"mota": "Khối hỗn mang như chó lông dài, có mắt mà không thấy, có tai mà không nghe; làm cảnh gập xoắn."
+},
+"D38": {
+"ten": "Niên Thú",
+"nhom": "Linh thú chính",
+"file": "cine3d/opus3d/engine/kit/linhthu/creatures/D38_*.js",
+"dot": "Đợt 4",
+"mota": "Thú đầu sừng, bờm, hiện đêm cuối năm; sợ màu đỏ, đèn và tiếng pháo."
+},
+"D39": {
+"ten": "Bạch Xà",
+"nhom": "Linh thú chính",
+"file": "cine3d/opus3d/engine/kit/linhthu/creatures/D39_*.js",
+"dot": "Đợt 4",
+"mota": "Rắn trắng hóa thiếu nữ (dạng người dùng F32 + G02)."
+},
+"D40": {
+"ten": "Họa Bì",
+"nhom": "Linh thú chính",
+"file": "cine3d/opus3d/engine/kit/linhthu/creatures/D40_*.js",
+"dot": "Đợt 4",
+"mota": "Quỷ dữ khoác lớp da người vẽ; cảnh lột da tranh."
+},
+"D41": {
+"ten": "Ngưu Ma Vương",
+"nhom": "Linh thú chính",
+"file": "cine3d/opus3d/engine/kit/linhthu/creatures/D41_*.js",
+"dot": "Đợt 4",
+"mota": "Người đầu trâu lực lưỡng, giáp, côn; chủ núi lửa."
+},
+"D42": {
+"ten": "Bạch Cốt Tinh",
+"nhom": "Linh thú chính",
+"file": "cine3d/opus3d/engine/kit/linhthu/creatures/D42_*.js",
+"dot": "Đợt 4",
+"mota": "Yêu tinh xương trắng, ba lốt: thiếu nữ, bà lão, ông lão."
+},
+"D43": {
+"ten": "Hoàng Bào Quái",
+"nhom": "Linh thú chính",
+"file": "cine3d/opus3d/engine/kit/linhthu/creatures/D43_*.js",
+"dot": "Đợt 4",
+"mota": "Yêu quái áo bào vàng (đen trắng: áo sáng nhất khung hình), mặt dữ, nanh."
+},
+"D44": {
+"ten": "Cửu Đầu Trùng",
+"nhom": "Linh thú chính",
+"file": "cine3d/opus3d/engine/kit/linhthu/creatures/D44_*.js",
+"dot": "Đợt 4",
+"mota": "Quái điểu chín đầu quay nhiều hướng."
+},
+"D45": {
+"ten": "Linh xà canh mực",
+"nhom": "Linh thú chính",
+"file": "cine3d/opus3d/engine/kit/linhthu/creatures/D45_*.js",
+"dot": "Đợt 4",
+"mota": "Rắn bằng mực bò ra từ bản đồ, chảy thành sông."
+},
+"D46": {
+"ten": "Hạc sương",
+"nhom": "Linh thú chính",
+"file": "cine3d/opus3d/engine/kit/linhthu/creatures/D46_*.js",
+"dot": "Đợt 4",
+"mota": "Hạc lớn, sương quanh thân, gọi tên người."
+},
+"D47": {
+"ten": "Hổ đèn",
+"nhom": "Linh thú chính",
+"file": "cine3d/opus3d/engine/kit/linhthu/creatures/D47_*.js",
+"dot": "Đợt 4",
+"mota": "Hổ chỉ hiện trong khoảng tối, viền sáng như ánh đèn vừa tắt."
+},
+"D48": {
+"ten": "Thú đeo mặt nạ",
+"nhom": "Linh thú chính",
+"file": "cine3d/opus3d/engine/kit/linhthu/creatures/D48_*.js",
+"dot": "Đợt 4",
+"mota": "Thú hình bóng đeo mặt nạ gỗ, ẩn trong chủ sạp."
+},
+"D49": {
+"ten": "Kình mực",
+"nhom": "Linh thú chính",
+"file": "cine3d/opus3d/engine/kit/linhthu/creatures/D49_*.js",
+"dot": "Đợt 4",
+"mota": "Cá khổng lồ bằng mực bơi dưới phố cổ."
+},
+"D50": {
+"ten": "Cáo giữ ký ức",
+"nhom": "Linh thú chính",
+"file": "cine3d/opus3d/engine/kit/linhthu/creatures/D50_*.js",
+"dot": "Đợt 4",
+"mota": "Cáo già giữ ký ức, đuôi như cuộn giấy, đèn treo cổ."
+},
+"D51": {
+"ten": "Rùa chở đảo",
+"nhom": "Linh thú chính",
+"file": "cine3d/opus3d/engine/kit/linhthu/creatures/D51_*.js",
+"dot": "Đợt 4",
+"mota": "Rùa chở đảo, trên mai có rừng tre."
+},
+"D52": {
+"ten": "Nghê đá",
+"nhom": "Linh thú chính",
+"file": "cine3d/opus3d/engine/kit/linhthu/creatures/D52_*.js",
+"dot": "Đợt 4",
+"mota": "Tượng nghê đá sống dậy, bóng đổi hướng."
+},
+"D53": {
+"ten": "Chim chở lửa",
+"nhom": "Linh thú chính",
+"file": "cine3d/opus3d/engine/kit/linhthu/creatures/D53_*.js",
+"dot": "Đợt 4",
+"mota": "Chim nhỏ ngậm tia lửa phát sáng, bay thành bầy."
+},
+"D54": {
+"ten": "Long thú cát",
+"nhom": "Linh thú chính",
+"file": "cine3d/opus3d/engine/kit/linhthu/creatures/D54_*.js",
+"dot": "Đợt 4",
+"mota": "Rồng nằm dưới cồn cát, thở làm cát phồng, cát chảy khỏi vảy."
+},
+"D55": {
+"ten": "Thú giữ tên trên mực",
+"nhom": "Linh thú chính",
+"file": "cine3d/opus3d/engine/kit/linhthu/creatures/D55_*.js",
+"dot": "Đợt 4",
+"mota": "Thân thú gồm các chữ mực bị xóa tụ lại."
+},
+"E01": {
+"ten": "Đông Hải Long Vương (dạng người)",
+"nhom": "Thần thoại phụ",
+"file": "cine3d/opus3d/engine/kit/linhthu/mythic/E01_*.js",
+"dot": "Đợt 5",
+"mota": "Thiết kế riêng của kênh, không giống tạo hình phim/game đã có. Dạng người + bộ phận biển (vảy, sừng rồng nhỏ)."
+},
+"E02": {
+"ten": "Kính Hà Long Vương (dạng người)",
+"nhom": "Thần thoại phụ",
+"file": "cine3d/opus3d/engine/kit/linhthu/mythic/E02_*.js",
+"dot": "Đợt 5",
+"mota": "Thiết kế riêng của kênh, không giống tạo hình phim/game đã có. Dạng người + bộ phận biển (vảy, sừng rồng nhỏ)."
+},
+"E03": {
+"ten": "Thủy binh tôm",
+"nhom": "Thần thoại phụ",
+"file": "cine3d/opus3d/engine/kit/linhthu/mythic/E03_*.js",
+"dot": "Đợt 5",
+"mota": "Thiết kế riêng của kênh, không giống tạo hình phim/game đã có. "
+},
+"E04": {
+"ten": "Thủy binh cua",
+"nhom": "Thần thoại phụ",
+"file": "cine3d/opus3d/engine/kit/linhthu/mythic/E04_*.js",
+"dot": "Đợt 5",
+"mota": "Thiết kế riêng của kênh, không giống tạo hình phim/game đã có. "
+},
+"E05": {
+"ten": "Đàn cá chép",
+"nhom": "Thần thoại phụ",
+"file": "cine3d/opus3d/engine/kit/linhthu/mythic/E05_*.js",
+"dot": "Đợt 5",
+"mota": "Thiết kế riêng của kênh, không giống tạo hình phim/game đã có. "
+},
+"E06": {
+"ten": "Đường Tăng",
+"nhom": "Thần thoại phụ",
+"file": "cine3d/opus3d/engine/kit/linhthu/mythic/E06_*.js",
+"dot": "Đợt 5",
+"mota": "Thiết kế riêng của kênh, không giống tạo hình phim/game đã có. "
+},
+"E07": {
+"ten": "Tôn Ngộ Không",
+"nhom": "Thần thoại phụ",
+"file": "cine3d/opus3d/engine/kit/linhthu/mythic/E07_*.js",
+"dot": "Đợt 5",
+"mota": "Thiết kế riêng của kênh, không giống tạo hình phim/game đã có. "
+},
+"E08": {
+"ten": "Trư Bát Giới",
+"nhom": "Thần thoại phụ",
+"file": "cine3d/opus3d/engine/kit/linhthu/mythic/E08_*.js",
+"dot": "Đợt 5",
+"mota": "Thiết kế riêng của kênh, không giống tạo hình phim/game đã có. "
+},
+"E09": {
+"ten": "Sa Tăng",
+"nhom": "Thần thoại phụ",
+"file": "cine3d/opus3d/engine/kit/linhthu/mythic/E09_*.js",
+"dot": "Đợt 5",
+"mota": "Thiết kế riêng của kênh, không giống tạo hình phim/game đã có. "
+},
+"E10": {
+"ten": "Hằng Nga",
+"nhom": "Thần thoại phụ",
+"file": "cine3d/opus3d/engine/kit/linhthu/mythic/E10_*.js",
+"dot": "Đợt 5",
+"mota": "Thiết kế riêng của kênh, không giống tạo hình phim/game đã có. "
+},
+"E11": {
+"ten": "Đại Vũ",
+"nhom": "Thần thoại phụ",
+"file": "cine3d/opus3d/engine/kit/linhthu/mythic/E11_*.js",
+"dot": "Đợt 5",
+"mota": "Thiết kế riêng của kênh, không giống tạo hình phim/game đã có. "
+},
+"E12": {
+"ten": "Hoàng Đế",
+"nhom": "Thần thoại phụ",
+"file": "cine3d/opus3d/engine/kit/linhthu/mythic/E12_*.js",
+"dot": "Đợt 5",
+"mota": "Thiết kế riêng của kênh, không giống tạo hình phim/game đã có. "
+},
+"E13": {
+"ten": "Viêm Đế",
+"nhom": "Thần thoại phụ",
+"file": "cine3d/opus3d/engine/kit/linhthu/mythic/E13_*.js",
+"dot": "Đợt 5",
+"mota": "Thiết kế riêng của kênh, không giống tạo hình phim/game đã có. "
+},
+"E14": {
+"ten": "Hứa Tiên",
+"nhom": "Thần thoại phụ",
+"file": "cine3d/opus3d/engine/kit/linhthu/mythic/E14_*.js",
+"dot": "Đợt 5",
+"mota": "Thiết kế riêng của kênh, không giống tạo hình phim/game đã có. "
+},
+"E15": {
+"ten": "Pháp Hải",
+"nhom": "Thần thoại phụ",
+"file": "cine3d/opus3d/engine/kit/linhthu/mythic/E15_*.js",
+"dot": "Đợt 5",
+"mota": "Thiết kế riêng của kênh, không giống tạo hình phim/game đã có. "
+},
+"E16": {
+"ten": "Tiểu Thanh",
+"nhom": "Thần thoại phụ",
+"file": "cine3d/opus3d/engine/kit/linhthu/mythic/E16_*.js",
+"dot": "Đợt 5",
+"mota": "Thiết kế riêng của kênh, không giống tạo hình phim/game đã có. "
+},
+"E17": {
+"ten": "Ngụy Trưng",
+"nhom": "Thần thoại phụ",
+"file": "cine3d/opus3d/engine/kit/linhthu/mythic/E17_*.js",
+"dot": "Đợt 5",
+"mota": "Thiết kế riêng của kênh, không giống tạo hình phim/game đã có. "
+},
+"E18": {
+"ten": "Viên Thủ Thành",
+"nhom": "Thần thoại phụ",
+"file": "cine3d/opus3d/engine/kit/linhthu/mythic/E18_*.js",
+"dot": "Đợt 5",
+"mota": "Thiết kế riêng của kênh, không giống tạo hình phim/game đã có. "
+},
+"E19": {
+"ten": "Ngọc Hoàng",
+"nhom": "Thần thoại phụ",
+"file": "cine3d/opus3d/engine/kit/linhthu/mythic/E19_*.js",
+"dot": "Đợt 5",
+"mota": "Thiết kế riêng của kênh, không giống tạo hình phim/game đã có. "
+},
+"E20": {
+"ten": "Thiết Phiến công chúa",
+"nhom": "Thần thoại phụ",
+"file": "cine3d/opus3d/engine/kit/linhthu/mythic/E20_*.js",
+"dot": "Đợt 5",
+"mota": "Thiết kế riêng của kênh, không giống tạo hình phim/game đã có. "
+},
+"E21": {
+"ten": "Công chúa Bách Hoa Tu",
+"nhom": "Thần thoại phụ",
+"file": "cine3d/opus3d/engine/kit/linhthu/mythic/E21_*.js",
+"dot": "Đợt 5",
+"mota": "Thiết kế riêng của kênh, không giống tạo hình phim/game đã có. "
+},
+"F01": {
+"ten": "Nông dân",
+"nhom": "Trang phục",
+"file": "cine3d/opus3d/engine/kit/linhthu/people/costumes/F01_*.js",
+"dot": "Đợt 5",
+"mota": "Trang phục cổ trang Trung Hoa, áo rộng chuyển động theo dáng đi; tách sáng tối rõ khi đen trắng."
+},
+"F02": {
+"ten": "Ngư phủ áo tơi",
+"nhom": "Trang phục",
+"file": "cine3d/opus3d/engine/kit/linhthu/people/costumes/F02_*.js",
+"dot": "Đợt 5",
+"mota": "Trang phục cổ trang Trung Hoa, áo rộng chuyển động theo dáng đi; tách sáng tối rõ khi đen trắng."
+},
+"F03": {
+"ten": "Thợ săn da thú",
+"nhom": "Trang phục",
+"file": "cine3d/opus3d/engine/kit/linhthu/people/costumes/F03_*.js",
+"dot": "Đợt 5",
+"mota": "Trang phục cổ trang Trung Hoa, áo rộng chuyển động theo dáng đi; tách sáng tối rõ khi đen trắng."
+},
+"F04": {
+"ten": "Tiều phu",
+"nhom": "Trang phục",
+"file": "cine3d/opus3d/engine/kit/linhthu/people/costumes/F04_*.js",
+"dot": "Đợt 5",
+"mota": "Trang phục cổ trang Trung Hoa, áo rộng chuyển động theo dáng đi; tách sáng tối rõ khi đen trắng."
+},
+"F05": {
+"ten": "Lữ khách",
+"nhom": "Trang phục",
+"file": "cine3d/opus3d/engine/kit/linhthu/people/costumes/F05_*.js",
+"dot": "Đợt 5",
+"mota": "Trang phục cổ trang Trung Hoa, áo rộng chuyển động theo dáng đi; tách sáng tối rõ khi đen trắng."
+},
+"F06": {
+"ten": "Thư sinh",
+"nhom": "Trang phục",
+"file": "cine3d/opus3d/engine/kit/linhthu/people/costumes/F06_*.js",
+"dot": "Đợt 5",
+"mota": "Trang phục cổ trang Trung Hoa, áo rộng chuyển động theo dáng đi; tách sáng tối rõ khi đen trắng."
+},
+"F07": {
+"ten": "Quan văn",
+"nhom": "Trang phục",
+"file": "cine3d/opus3d/engine/kit/linhthu/people/costumes/F07_*.js",
+"dot": "Đợt 5",
+"mota": "Trang phục cổ trang Trung Hoa, áo rộng chuyển động theo dáng đi; tách sáng tối rõ khi đen trắng."
+},
+"F08": {
+"ten": "Tướng mặc giáp",
+"nhom": "Trang phục",
+"file": "cine3d/opus3d/engine/kit/linhthu/people/costumes/F08_*.js",
+"dot": "Đợt 5",
+"mota": "Trang phục cổ trang Trung Hoa, áo rộng chuyển động theo dáng đi; tách sáng tối rõ khi đen trắng."
+},
+"F09": {
+"ten": "Lính",
+"nhom": "Trang phục",
+"file": "cine3d/opus3d/engine/kit/linhthu/people/costumes/F09_*.js",
+"dot": "Đợt 5",
+"mota": "Trang phục cổ trang Trung Hoa, áo rộng chuyển động theo dáng đi; tách sáng tối rõ khi đen trắng."
+},
+"F10": {
+"ten": "Vua",
+"nhom": "Trang phục",
+"file": "cine3d/opus3d/engine/kit/linhthu/people/costumes/F10_*.js",
+"dot": "Đợt 5",
+"mota": "Trang phục cổ trang Trung Hoa, áo rộng chuyển động theo dáng đi; tách sáng tối rõ khi đen trắng."
+},
+"F11": {
+"ten": "Hoàng hậu",
+"nhom": "Trang phục",
+"file": "cine3d/opus3d/engine/kit/linhthu/people/costumes/F11_*.js",
+"dot": "Đợt 5",
+"mota": "Trang phục cổ trang Trung Hoa, áo rộng chuyển động theo dáng đi; tách sáng tối rõ khi đen trắng."
+},
+"F12": {
+"ten": "Cung nữ",
+"nhom": "Trang phục",
+"file": "cine3d/opus3d/engine/kit/linhthu/people/costumes/F12_*.js",
+"dot": "Đợt 5",
+"mota": "Trang phục cổ trang Trung Hoa, áo rộng chuyển động theo dáng đi; tách sáng tối rõ khi đen trắng."
+},
+"F13": {
+"ten": "Thái giám",
+"nhom": "Trang phục",
+"file": "cine3d/opus3d/engine/kit/linhthu/people/costumes/F13_*.js",
+"dot": "Đợt 5",
+"mota": "Trang phục cổ trang Trung Hoa, áo rộng chuyển động theo dáng đi; tách sáng tối rõ khi đen trắng."
+},
+"F14": {
+"ten": "Đạo sĩ",
+"nhom": "Trang phục",
+"file": "cine3d/opus3d/engine/kit/linhthu/people/costumes/F14_*.js",
+"dot": "Đợt 5",
+"mota": "Trang phục cổ trang Trung Hoa, áo rộng chuyển động theo dáng đi; tách sáng tối rõ khi đen trắng."
+},
+"F15": {
+"ten": "Hòa thượng",
+"nhom": "Trang phục",
+"file": "cine3d/opus3d/engine/kit/linhthu/people/costumes/F15_*.js",
+"dot": "Đợt 5",
+"mota": "Trang phục cổ trang Trung Hoa, áo rộng chuyển động theo dáng đi; tách sáng tối rõ khi đen trắng."
+},
+"F16": {
+"ten": "Ni cô",
+"nhom": "Trang phục",
+"file": "cine3d/opus3d/engine/kit/linhthu/people/costumes/F16_*.js",
+"dot": "Đợt 5",
+"mota": "Trang phục cổ trang Trung Hoa, áo rộng chuyển động theo dáng đi; tách sáng tối rõ khi đen trắng."
+},
+"F17": {
+"ten": "Thầy bói",
+"nhom": "Trang phục",
+"file": "cine3d/opus3d/engine/kit/linhthu/people/costumes/F17_*.js",
+"dot": "Đợt 5",
+"mota": "Trang phục cổ trang Trung Hoa, áo rộng chuyển động theo dáng đi; tách sáng tối rõ khi đen trắng."
+},
+"F18": {
+"ten": "Thầy thuốc",
+"nhom": "Trang phục",
+"file": "cine3d/opus3d/engine/kit/linhthu/people/costumes/F18_*.js",
+"dot": "Đợt 5",
+"mota": "Trang phục cổ trang Trung Hoa, áo rộng chuyển động theo dáng đi; tách sáng tối rõ khi đen trắng."
+},
+"F19": {
+"ten": "Thợ rèn",
+"nhom": "Trang phục",
+"file": "cine3d/opus3d/engine/kit/linhthu/people/costumes/F19_*.js",
+"dot": "Đợt 5",
+"mota": "Trang phục cổ trang Trung Hoa, áo rộng chuyển động theo dáng đi; tách sáng tối rõ khi đen trắng."
+},
+"F20": {
+"ten": "Thương nhân",
+"nhom": "Trang phục",
+"file": "cine3d/opus3d/engine/kit/linhthu/people/costumes/F20_*.js",
+"dot": "Đợt 5",
+"mota": "Trang phục cổ trang Trung Hoa, áo rộng chuyển động theo dáng đi; tách sáng tối rõ khi đen trắng."
+},
+"F21": {
+"ten": "Người chép sử",
+"nhom": "Trang phục",
+"file": "cine3d/opus3d/engine/kit/linhthu/people/costumes/F21_*.js",
+"dot": "Đợt 5",
+"mota": "Trang phục cổ trang Trung Hoa, áo rộng chuyển động theo dáng đi; tách sáng tối rõ khi đen trắng."
+},
+"F22": {
+"ten": "Người vẽ bản đồ",
+"nhom": "Trang phục",
+"file": "cine3d/opus3d/engine/kit/linhthu/people/costumes/F22_*.js",
+"dot": "Đợt 5",
+"mota": "Trang phục cổ trang Trung Hoa, áo rộng chuyển động theo dáng đi; tách sáng tối rõ khi đen trắng."
+},
+"F23": {
+"ten": "Thợ lặn",
+"nhom": "Trang phục",
+"file": "cine3d/opus3d/engine/kit/linhthu/people/costumes/F23_*.js",
+"dot": "Đợt 5",
+"mota": "Trang phục cổ trang Trung Hoa, áo rộng chuyển động theo dáng đi; tách sáng tối rõ khi đen trắng."
+},
+"F24": {
+"ten": "Người gác cổng",
+"nhom": "Trang phục",
+"file": "cine3d/opus3d/engine/kit/linhthu/people/costumes/F24_*.js",
+"dot": "Đợt 5",
+"mota": "Trang phục cổ trang Trung Hoa, áo rộng chuyển động theo dáng đi; tách sáng tối rõ khi đen trắng."
+},
+"F25": {
+"ten": "Đầu bếp cung",
+"nhom": "Trang phục",
+"file": "cine3d/opus3d/engine/kit/linhthu/people/costumes/F25_*.js",
+"dot": "Đợt 5",
+"mota": "Trang phục cổ trang Trung Hoa, áo rộng chuyển động theo dáng đi; tách sáng tối rõ khi đen trắng."
+},
+"F26": {
+"ten": "Nhạc công",
+"nhom": "Trang phục",
+"file": "cine3d/opus3d/engine/kit/linhthu/people/costumes/F26_*.js",
+"dot": "Đợt 5",
+"mota": "Trang phục cổ trang Trung Hoa, áo rộng chuyển động theo dáng đi; tách sáng tối rõ khi đen trắng."
+},
+"F27": {
+"ten": "Bé trai",
+"nhom": "Trang phục",
+"file": "cine3d/opus3d/engine/kit/linhthu/people/costumes/F27_*.js",
+"dot": "Đợt 5",
+"mota": "Trang phục cổ trang Trung Hoa, áo rộng chuyển động theo dáng đi; tách sáng tối rõ khi đen trắng."
+},
+"F28": {
+"ten": "Bé gái",
+"nhom": "Trang phục",
+"file": "cine3d/opus3d/engine/kit/linhthu/people/costumes/F28_*.js",
+"dot": "Đợt 5",
+"mota": "Trang phục cổ trang Trung Hoa, áo rộng chuyển động theo dáng đi; tách sáng tối rõ khi đen trắng."
+},
+"F29": {
+"ten": "Ông lão",
+"nhom": "Trang phục",
+"file": "cine3d/opus3d/engine/kit/linhthu/people/costumes/F29_*.js",
+"dot": "Đợt 5",
+"mota": "Trang phục cổ trang Trung Hoa, áo rộng chuyển động theo dáng đi; tách sáng tối rõ khi đen trắng."
+},
+"F30": {
+"ten": "Bà lão",
+"nhom": "Trang phục",
+"file": "cine3d/opus3d/engine/kit/linhthu/people/costumes/F30_*.js",
+"dot": "Đợt 5",
+"mota": "Trang phục cổ trang Trung Hoa, áo rộng chuyển động theo dáng đi; tách sáng tối rõ khi đen trắng."
+},
+"F31": {
+"ten": "Tiên nữ",
+"nhom": "Trang phục",
+"file": "cine3d/opus3d/engine/kit/linhthu/people/costumes/F31_*.js",
+"dot": "Đợt 5",
+"mota": "Trang phục cổ trang Trung Hoa, áo rộng chuyển động theo dáng đi; tách sáng tối rõ khi đen trắng."
+},
+"F32": {
+"ten": "Thiếu nữ làng",
+"nhom": "Trang phục",
+"file": "cine3d/opus3d/engine/kit/linhthu/people/costumes/F32_*.js",
+"dot": "Đợt 5",
+"mota": "Trang phục cổ trang Trung Hoa, áo rộng chuyển động theo dáng đi; tách sáng tối rõ khi đen trắng."
+},
+"F33": {
+"ten": "Phu nhân nhà giàu",
+"nhom": "Trang phục",
+"file": "cine3d/opus3d/engine/kit/linhthu/people/costumes/F33_*.js",
+"dot": "Đợt 5",
+"mota": "Trang phục cổ trang Trung Hoa, áo rộng chuyển động theo dáng đi; tách sáng tối rõ khi đen trắng."
+},
+"F34": {
+"ten": "Người lái đò",
+"nhom": "Trang phục",
+"file": "cine3d/opus3d/engine/kit/linhthu/people/costumes/F34_*.js",
+"dot": "Đợt 5",
+"mota": "Trang phục cổ trang Trung Hoa, áo rộng chuyển động theo dáng đi; tách sáng tối rõ khi đen trắng."
+},
+"F35": {
+"ten": "Lái buôn đường dài",
+"nhom": "Trang phục",
+"file": "cine3d/opus3d/engine/kit/linhthu/people/costumes/F35_*.js",
+"dot": "Đợt 5",
+"mota": "Trang phục cổ trang Trung Hoa, áo rộng chuyển động theo dáng đi; tách sáng tối rõ khi đen trắng."
+},
+"G01": {
+"ten": "Búi tóc nam",
+"nhom": "Tóc & mũ",
+"file": "cine3d/opus3d/engine/kit/linhthu/people/hair/G01_*.js",
+"dot": "Đợt 5",
+"mota": "Gắn lên đầu, nhận tỉ lệ đầu."
+},
+"G02": {
+"ten": "Búi tóc nữ cài trâm",
+"nhom": "Tóc & mũ",
+"file": "cine3d/opus3d/engine/kit/linhthu/people/hair/G02_*.js",
+"dot": "Đợt 5",
+"mota": "Gắn lên đầu, nhận tỉ lệ đầu."
+},
+"G03": {
+"ten": "Tóc xõa",
+"nhom": "Tóc & mũ",
+"file": "cine3d/opus3d/engine/kit/linhthu/people/hair/G03_*.js",
+"dot": "Đợt 5",
+"mota": "Gắn lên đầu, nhận tỉ lệ đầu."
+},
+"G04": {
+"ten": "Đầu cạo trọc",
+"nhom": "Tóc & mũ",
+"file": "cine3d/opus3d/engine/kit/linhthu/people/hair/G04_*.js",
+"dot": "Đợt 5",
+"mota": "Gắn lên đầu, nhận tỉ lệ đầu."
+},
+"G05": {
+"ten": "Mũ quan cánh chuồn",
+"nhom": "Tóc & mũ",
+"file": "cine3d/opus3d/engine/kit/linhthu/people/hair/G05_*.js",
+"dot": "Đợt 5",
+"mota": "Gắn lên đầu, nhận tỉ lệ đầu."
+},
+"G06": {
+"ten": "Mũ miện vua",
+"nhom": "Tóc & mũ",
+"file": "cine3d/opus3d/engine/kit/linhthu/people/hair/G06_*.js",
+"dot": "Đợt 5",
+"mota": "Gắn lên đầu, nhận tỉ lệ đầu."
+},
+"G07": {
+"ten": "Mũ trụ tướng",
+"nhom": "Tóc & mũ",
+"file": "cine3d/opus3d/engine/kit/linhthu/people/hair/G07_*.js",
+"dot": "Đợt 5",
+"mota": "Gắn lên đầu, nhận tỉ lệ đầu."
+},
+"G08": {
+"ten": "Nón lá rộng vành",
+"nhom": "Tóc & mũ",
+"file": "cine3d/opus3d/engine/kit/linhthu/people/hair/G08_*.js",
+"dot": "Đợt 5",
+"mota": "Gắn lên đầu, nhận tỉ lệ đầu."
+},
+"G09": {
+"ten": "Khăn vấn",
+"nhom": "Tóc & mũ",
+"file": "cine3d/opus3d/engine/kit/linhthu/people/hair/G09_*.js",
+"dot": "Đợt 5",
+"mota": "Gắn lên đầu, nhận tỉ lệ đầu."
+},
+"G10": {
+"ten": "Mũ đạo sĩ",
+"nhom": "Tóc & mũ",
+"file": "cine3d/opus3d/engine/kit/linhthu/people/hair/G10_*.js",
+"dot": "Đợt 5",
+"mota": "Gắn lên đầu, nhận tỉ lệ đầu."
+},
+"G11": {
+"ten": "Mũ phu nhân",
+"nhom": "Tóc & mũ",
+"file": "cine3d/opus3d/engine/kit/linhthu/people/hair/G11_*.js",
+"dot": "Đợt 5",
+"mota": "Gắn lên đầu, nhận tỉ lệ đầu."
+},
+"G12": {
+"ten": "Mũ lông thợ săn",
+"nhom": "Tóc & mũ",
+"file": "cine3d/opus3d/engine/kit/linhthu/people/hair/G12_*.js",
+"dot": "Đợt 5",
+"mota": "Gắn lên đầu, nhận tỉ lệ đầu."
+},
+"G13": {
+"ten": "Mũ lính",
+"nhom": "Tóc & mũ",
+"file": "cine3d/opus3d/engine/kit/linhthu/people/hair/G13_*.js",
+"dot": "Đợt 5",
+"mota": "Gắn lên đầu, nhận tỉ lệ đầu."
+},
+"G14": {
+"ten": "Khăn trùm đầu bà lão",
+"nhom": "Tóc & mũ",
+"file": "cine3d/opus3d/engine/kit/linhthu/people/hair/G14_*.js",
+"dot": "Đợt 5",
+"mota": "Gắn lên đầu, nhận tỉ lệ đầu."
+},
+"G15": {
+"ten": "Mũ tiên nữ có dải lụa",
+"nhom": "Tóc & mũ",
+"file": "cine3d/opus3d/engine/kit/linhthu/people/hair/G15_*.js",
+"dot": "Đợt 5",
+"mota": "Gắn lên đầu, nhận tỉ lệ đầu."
+},
+"H01": {
+"ten": "Bé trai",
+"nhom": "Kiểu mặt",
+"file": "cine3d/opus3d/engine/kit/linhthu/people/faces/H01_*.js",
+"dot": "Đợt 5",
+"mota": "Tham số mặt cho bộ sinh nhân vật (sọ, gò má, mắt, mũi, râu, nếp nhăn)."
+},
+"H02": {
+"ten": "Thanh niên nam",
+"nhom": "Kiểu mặt",
+"file": "cine3d/opus3d/engine/kit/linhthu/people/faces/H02_*.js",
+"dot": "Đợt 5",
+"mota": "Tham số mặt cho bộ sinh nhân vật (sọ, gò má, mắt, mũi, râu, nếp nhăn)."
+},
+"H03": {
+"ten": "Trung niên nam",
+"nhom": "Kiểu mặt",
+"file": "cine3d/opus3d/engine/kit/linhthu/people/faces/H03_*.js",
+"dot": "Đợt 5",
+"mota": "Tham số mặt cho bộ sinh nhân vật (sọ, gò má, mắt, mũi, râu, nếp nhăn)."
+},
+"H04": {
+"ten": "Ông già",
+"nhom": "Kiểu mặt",
+"file": "cine3d/opus3d/engine/kit/linhthu/people/faces/H04_*.js",
+"dot": "Đợt 5",
+"mota": "Tham số mặt cho bộ sinh nhân vật (sọ, gò má, mắt, mũi, râu, nếp nhăn)."
+},
+"H05": {
+"ten": "Bé gái",
+"nhom": "Kiểu mặt",
+"file": "cine3d/opus3d/engine/kit/linhthu/people/faces/H05_*.js",
+"dot": "Đợt 5",
+"mota": "Tham số mặt cho bộ sinh nhân vật (sọ, gò má, mắt, mũi, râu, nếp nhăn)."
+},
+"H06": {
+"ten": "Thiếu nữ",
+"nhom": "Kiểu mặt",
+"file": "cine3d/opus3d/engine/kit/linhthu/people/faces/H06_*.js",
+"dot": "Đợt 5",
+"mota": "Tham số mặt cho bộ sinh nhân vật (sọ, gò má, mắt, mũi, râu, nếp nhăn)."
+},
+"H07": {
+"ten": "Trung niên nữ",
+"nhom": "Kiểu mặt",
+"file": "cine3d/opus3d/engine/kit/linhthu/people/faces/H07_*.js",
+"dot": "Đợt 5",
+"mota": "Tham số mặt cho bộ sinh nhân vật (sọ, gò má, mắt, mũi, râu, nếp nhăn)."
+},
+"H08": {
+"ten": "Bà già",
+"nhom": "Kiểu mặt",
+"file": "cine3d/opus3d/engine/kit/linhthu/people/faces/H08_*.js",
+"dot": "Đợt 5",
+"mota": "Tham số mặt cho bộ sinh nhân vật (sọ, gò má, mắt, mũi, râu, nếp nhăn)."
+},
+"H09": {
+"ten": "Mặt gầy khắc khổ",
+"nhom": "Kiểu mặt",
+"file": "cine3d/opus3d/engine/kit/linhthu/people/faces/H09_*.js",
+"dot": "Đợt 5",
+"mota": "Tham số mặt cho bộ sinh nhân vật (sọ, gò má, mắt, mũi, râu, nếp nhăn)."
+},
+"H10": {
+"ten": "Mặt tròn phúc hậu",
+"nhom": "Kiểu mặt",
+"file": "cine3d/opus3d/engine/kit/linhthu/people/faces/H10_*.js",
+"dot": "Đợt 5",
+"mota": "Tham số mặt cho bộ sinh nhân vật (sọ, gò má, mắt, mũi, râu, nếp nhăn)."
+},
+"H11": {
+"ten": "Mặt nhà sư hiền",
+"nhom": "Kiểu mặt",
+"file": "cine3d/opus3d/engine/kit/linhthu/people/faces/H11_*.js",
+"dot": "Đợt 5",
+"mota": "Tham số mặt cho bộ sinh nhân vật (sọ, gò má, mắt, mũi, râu, nếp nhăn)."
+},
+"H12": {
+"ten": "Mặt dữ, mày rậm",
+"nhom": "Kiểu mặt",
+"file": "cine3d/opus3d/engine/kit/linhthu/people/faces/H12_*.js",
+"dot": "Đợt 5",
+"mota": "Tham số mặt cho bộ sinh nhân vật (sọ, gò má, mắt, mũi, râu, nếp nhăn)."
+},
+"I01": {
+"ten": "Núi tuyết",
+"nhom": "Địa hình",
+"file": "cine3d/opus3d/engine/kit/linhthu/sets/terrain/I01_*.js",
+"dot": "Đợt 6",
+"mota": "Địa hình mô-đun, có height(x,z), sương và ánh sáng hợp đen trắng."
+},
+"I02": {
+"ten": "Rừng rậm",
+"nhom": "Địa hình",
+"file": "cine3d/opus3d/engine/kit/linhthu/sets/terrain/I02_*.js",
+"dot": "Đợt 6",
+"mota": "Địa hình mô-đun, có height(x,z), sương và ánh sáng hợp đen trắng."
+},
+"I03": {
+"ten": "Rừng khô",
+"nhom": "Địa hình",
+"file": "cine3d/opus3d/engine/kit/linhthu/sets/terrain/I03_*.js",
+"dot": "Đợt 6",
+"mota": "Địa hình mô-đun, có height(x,z), sương và ánh sáng hợp đen trắng."
+},
+"I04": {
+"ten": "Khe đá và vực",
+"nhom": "Địa hình",
+"file": "cine3d/opus3d/engine/kit/linhthu/sets/terrain/I04_*.js",
+"dot": "Đợt 6",
+"mota": "Địa hình mô-đun, có height(x,z), sương và ánh sáng hợp đen trắng."
+},
+"I05": {
+"ten": "Bờ biển vách đá",
+"nhom": "Địa hình",
+"file": "cine3d/opus3d/engine/kit/linhthu/sets/terrain/I05_*.js",
+"dot": "Đợt 6",
+"mota": "Địa hình mô-đun, có height(x,z), sương và ánh sáng hợp đen trắng."
+},
+"I06": {
+"ten": "Sông và bến",
+"nhom": "Địa hình",
+"file": "cine3d/opus3d/engine/kit/linhthu/sets/terrain/I06_*.js",
+"dot": "Đợt 6",
+"mota": "Địa hình mô-đun, có height(x,z), sương và ánh sáng hợp đen trắng."
+},
+"I07": {
+"ten": "Thác Long Môn",
+"nhom": "Địa hình",
+"file": "cine3d/opus3d/engine/kit/linhthu/sets/terrain/I07_*.js",
+"dot": "Đợt 6",
+"mota": "Địa hình mô-đun, có height(x,z), sương và ánh sáng hợp đen trắng."
+},
+"I08": {
+"ten": "Hồ băng",
+"nhom": "Địa hình",
+"file": "cine3d/opus3d/engine/kit/linhthu/sets/terrain/I08_*.js",
+"dot": "Đợt 6",
+"mota": "Địa hình mô-đun, có height(x,z), sương và ánh sáng hợp đen trắng."
+},
+"I09": {
+"ten": "Đầm lầy",
+"nhom": "Địa hình",
+"file": "cine3d/opus3d/engine/kit/linhthu/sets/terrain/I09_*.js",
+"dot": "Đợt 6",
+"mota": "Địa hình mô-đun, có height(x,z), sương và ánh sáng hợp đen trắng."
+},
+"I10": {
+"ten": "Sa mạc cồn cát",
+"nhom": "Địa hình",
+"file": "cine3d/opus3d/engine/kit/linhthu/sets/terrain/I10_*.js",
+"dot": "Đợt 6",
+"mota": "Địa hình mô-đun, có height(x,z), sương và ánh sáng hợp đen trắng."
+},
+"I11": {
+"ten": "Núi lửa",
+"nhom": "Địa hình",
+"file": "cine3d/opus3d/engine/kit/linhthu/sets/terrain/I11_*.js",
+"dot": "Đợt 6",
+"mota": "Địa hình mô-đun, có height(x,z), sương và ánh sáng hợp đen trắng."
+},
+"I12": {
+"ten": "Đồng hạn nứt nẻ",
+"nhom": "Địa hình",
+"file": "cine3d/opus3d/engine/kit/linhthu/sets/terrain/I12_*.js",
+"dot": "Đợt 6",
+"mota": "Địa hình mô-đun, có height(x,z), sương và ánh sáng hợp đen trắng."
+},
+"I13": {
+"ten": "Dưới nước",
+"nhom": "Địa hình",
+"file": "cine3d/opus3d/engine/kit/linhthu/sets/terrain/I13_*.js",
+"dot": "Đợt 6",
+"mota": "Địa hình mô-đun, có height(x,z), sương và ánh sáng hợp đen trắng."
+},
+"I14": {
+"ten": "Biển mây",
+"nhom": "Địa hình",
+"file": "cine3d/opus3d/engine/kit/linhthu/sets/terrain/I14_*.js",
+"dot": "Đợt 6",
+"mota": "Địa hình mô-đun, có height(x,z), sương và ánh sáng hợp đen trắng."
+},
+"I15": {
+"ten": "Cung trăng",
+"nhom": "Địa hình",
+"file": "cine3d/opus3d/engine/kit/linhthu/sets/terrain/I15_*.js",
+"dot": "Đợt 6",
+"mota": "Địa hình mô-đun, có height(x,z), sương và ánh sáng hợp đen trắng."
+},
+"J01": {
+"ten": "Làng mái ngói",
+"nhom": "Kiến trúc",
+"file": "cine3d/opus3d/engine/kit/linhthu/sets/arch/J01_*.js",
+"dot": "Đợt 6",
+"mota": "Khối kiến trúc cổ Trung Hoa ghép được."
+},
+"J02": {
+"ten": "Thành cổ bốn cổng",
+"nhom": "Kiến trúc",
+"file": "cine3d/opus3d/engine/kit/linhthu/sets/arch/J02_*.js",
+"dot": "Đợt 6",
+"mota": "Khối kiến trúc cổ Trung Hoa ghép được."
+},
+"J03": {
+"ten": "Cung điện",
+"nhom": "Kiến trúc",
+"file": "cine3d/opus3d/engine/kit/linhthu/sets/arch/J03_*.js",
+"dot": "Đợt 6",
+"mota": "Khối kiến trúc cổ Trung Hoa ghép được."
+},
+"J04": {
+"ten": "Chùa có lầu chuông",
+"nhom": "Kiến trúc",
+"file": "cine3d/opus3d/engine/kit/linhthu/sets/arch/J04_*.js",
+"dot": "Đợt 6",
+"mota": "Khối kiến trúc cổ Trung Hoa ghép được."
+},
+"J05": {
+"ten": "Đền thờ",
+"nhom": "Kiến trúc",
+"file": "cine3d/opus3d/engine/kit/linhthu/sets/arch/J05_*.js",
+"dot": "Đợt 6",
+"mota": "Khối kiến trúc cổ Trung Hoa ghép được."
+},
+"J06": {
+"ten": "Long cung",
+"nhom": "Kiến trúc",
+"file": "cine3d/opus3d/engine/kit/linhthu/sets/arch/J06_*.js",
+"dot": "Đợt 6",
+"mota": "Khối kiến trúc cổ Trung Hoa ghép được."
+},
+"J07": {
+"ten": "Phố cổ",
+"nhom": "Kiến trúc",
+"file": "cine3d/opus3d/engine/kit/linhthu/sets/arch/J07_*.js",
+"dot": "Đợt 6",
+"mota": "Khối kiến trúc cổ Trung Hoa ghép được."
+},
+"J08": {
+"ten": "Chợ phiên",
+"nhom": "Kiến trúc",
+"file": "cine3d/opus3d/engine/kit/linhthu/sets/arch/J08_*.js",
+"dot": "Đợt 6",
+"mota": "Khối kiến trúc cổ Trung Hoa ghép được."
+},
+"J09": {
+"ten": "Giếng cổ",
+"nhom": "Kiến trúc",
+"file": "cine3d/opus3d/engine/kit/linhthu/sets/arch/J09_*.js",
+"dot": "Đợt 6",
+"mota": "Khối kiến trúc cổ Trung Hoa ghép được."
+},
+"J10": {
+"ten": "Cầu đá",
+"nhom": "Kiến trúc",
+"file": "cine3d/opus3d/engine/kit/linhthu/sets/arch/J10_*.js",
+"dot": "Đợt 6",
+"mota": "Khối kiến trúc cổ Trung Hoa ghép được."
+},
+"J11": {
+"ten": "Bến thuyền",
+"nhom": "Kiến trúc",
+"file": "cine3d/opus3d/engine/kit/linhthu/sets/arch/J11_*.js",
+"dot": "Đợt 6",
+"mota": "Khối kiến trúc cổ Trung Hoa ghép được."
+},
+"J12": {
+"ten": "Côn Lôn và cổng đá bậc thang",
+"nhom": "Kiến trúc",
+"file": "cine3d/opus3d/engine/kit/linhthu/sets/arch/J12_*.js",
+"dot": "Đợt 6",
+"mota": "Khối kiến trúc cổ Trung Hoa ghép được."
+},
+"K01": {
+"ten": "Thư phòng",
+"nhom": "Nội thất",
+"file": "cine3d/opus3d/engine/kit/linhthu/sets/interior/K01_*.js",
+"dot": "Đợt 6",
+"mota": "Nội thất có đèn trong nhà."
+},
+"K02": {
+"ten": "Bếp cung",
+"nhom": "Nội thất",
+"file": "cine3d/opus3d/engine/kit/linhthu/sets/interior/K02_*.js",
+"dot": "Đợt 6",
+"mota": "Nội thất có đèn trong nhà."
+},
+"K03": {
+"ten": "Nhà hoang",
+"nhom": "Nội thất",
+"file": "cine3d/opus3d/engine/kit/linhthu/sets/interior/K03_*.js",
+"dot": "Đợt 6",
+"mota": "Nội thất có đèn trong nhà."
+},
+"K04": {
+"ten": "Phòng ngủ",
+"nhom": "Nội thất",
+"file": "cine3d/opus3d/engine/kit/linhthu/sets/interior/K04_*.js",
+"dot": "Đợt 6",
+"mota": "Nội thất có đèn trong nhà."
+},
+"K05": {
+"ten": "Tiệm đèn",
+"nhom": "Nội thất",
+"file": "cine3d/opus3d/engine/kit/linhthu/sets/interior/K05_*.js",
+"dot": "Đợt 6",
+"mota": "Nội thất có đèn trong nhà."
+},
+"K06": {
+"ten": "Điện xử án",
+"nhom": "Nội thất",
+"file": "cine3d/opus3d/engine/kit/linhthu/sets/interior/K06_*.js",
+"dot": "Đợt 6",
+"mota": "Nội thất có đèn trong nhà."
+},
+"K07": {
+"ten": "Kho kiếm",
+"nhom": "Nội thất",
+"file": "cine3d/opus3d/engine/kit/linhthu/sets/interior/K07_*.js",
+"dot": "Đợt 6",
+"mota": "Nội thất có đèn trong nhà."
+},
+"K08": {
+"ten": "Nhà thuốc",
+"nhom": "Nội thất",
+"file": "cine3d/opus3d/engine/kit/linhthu/sets/interior/K08_*.js",
+"dot": "Đợt 6",
+"mota": "Nội thất có đèn trong nhà."
+},
+"K09": {
+"ten": "Hang đá",
+"nhom": "Nội thất",
+"file": "cine3d/opus3d/engine/kit/linhthu/sets/interior/K09_*.js",
+"dot": "Đợt 6",
+"mota": "Nội thất có đèn trong nhà."
+},
+"K10": {
+"ten": "Lễ đường cung",
+"nhom": "Nội thất",
+"file": "cine3d/opus3d/engine/kit/linhthu/sets/interior/K10_*.js",
+"dot": "Đợt 6",
+"mota": "Nội thất có đèn trong nhà."
+},
+"K11": {
+"ten": "Đài thiên văn",
+"nhom": "Nội thất",
+"file": "cine3d/opus3d/engine/kit/linhthu/sets/interior/K11_*.js",
+"dot": "Đợt 6",
+"mota": "Nội thất có đèn trong nhà."
+},
+"K12": {
+"ten": "Thư viện",
+"nhom": "Nội thất",
+"file": "cine3d/opus3d/engine/kit/linhthu/sets/interior/K12_*.js",
+"dot": "Đợt 6",
+"mota": "Nội thất có đèn trong nhà."
+},
+"K13": {
+"ten": "Kho báu",
+"nhom": "Nội thất",
+"file": "cine3d/opus3d/engine/kit/linhthu/sets/interior/K13_*.js",
+"dot": "Đợt 6",
+"mota": "Nội thất có đèn trong nhà."
+},
+"K14": {
+"ten": "Phòng vẽ bản đồ",
+"nhom": "Nội thất",
+"file": "cine3d/opus3d/engine/kit/linhthu/sets/interior/K14_*.js",
+"dot": "Đợt 6",
+"mota": "Nội thất có đèn trong nhà."
+},
+"K15": {
+"ten": "Khoang thuyền",
+"nhom": "Nội thất",
+"file": "cine3d/opus3d/engine/kit/linhthu/sets/interior/K15_*.js",
+"dot": "Đợt 6",
+"mota": "Nội thất có đèn trong nhà."
+},
+"L01": {
+"ten": "Đỉnh đồng",
+"nhom": "Đạo cụ",
+"file": "cine3d/opus3d/engine/kit/linhthu/props/L01_*.js",
+"dot": "Đợt 7",
+"mota": "Mô hình đạo cụ có điểm bám tay."
+},
+"L02": {
+"ten": "Chuông chùa lớn",
+"nhom": "Đạo cụ",
+"file": "cine3d/opus3d/engine/kit/linhthu/props/L02_*.js",
+"dot": "Đợt 7",
+"mota": "Mô hình đạo cụ có điểm bám tay."
+},
+"L03": {
+"ten": "Chuông nhỏ",
+"nhom": "Đạo cụ",
+"file": "cine3d/opus3d/engine/kit/linhthu/props/L03_*.js",
+"dot": "Đợt 7",
+"mota": "Mô hình đạo cụ có điểm bám tay."
+},
+"L04": {
+"ten": "Khánh đá",
+"nhom": "Đạo cụ",
+"file": "cine3d/opus3d/engine/kit/linhthu/props/L04_*.js",
+"dot": "Đợt 7",
+"mota": "Mô hình đạo cụ có điểm bám tay."
+},
+"L05": {
+"ten": "Trống lớn",
+"nhom": "Đạo cụ",
+"file": "cine3d/opus3d/engine/kit/linhthu/props/L05_*.js",
+"dot": "Đợt 7",
+"mota": "Mô hình đạo cụ có điểm bám tay."
+},
+"L06": {
+"ten": "Trống trận",
+"nhom": "Đạo cụ",
+"file": "cine3d/opus3d/engine/kit/linhthu/props/L06_*.js",
+"dot": "Đợt 7",
+"mota": "Mô hình đạo cụ có điểm bám tay."
+},
+"L07": {
+"ten": "Lư hương",
+"nhom": "Đạo cụ",
+"file": "cine3d/opus3d/engine/kit/linhthu/props/L07_*.js",
+"dot": "Đợt 7",
+"mota": "Mô hình đạo cụ có điểm bám tay."
+},
+"L08": {
+"ten": "Nến",
+"nhom": "Đạo cụ",
+"file": "cine3d/opus3d/engine/kit/linhthu/props/L08_*.js",
+"dot": "Đợt 7",
+"mota": "Mô hình đạo cụ có điểm bám tay."
+},
+"L09": {
+"ten": "Đèn lồng giấy",
+"nhom": "Đạo cụ",
+"file": "cine3d/opus3d/engine/kit/linhthu/props/L09_*.js",
+"dot": "Đợt 7",
+"mota": "Mô hình đạo cụ có điểm bám tay."
+},
+"L10": {
+"ten": "Đèn dầu",
+"nhom": "Đạo cụ",
+"file": "cine3d/opus3d/engine/kit/linhthu/props/L10_*.js",
+"dot": "Đợt 7",
+"mota": "Mô hình đạo cụ có điểm bám tay."
+},
+"L11": {
+"ten": "Đèn cung đình",
+"nhom": "Đạo cụ",
+"file": "cine3d/opus3d/engine/kit/linhthu/props/L11_*.js",
+"dot": "Đợt 7",
+"mota": "Mô hình đạo cụ có điểm bám tay."
+},
+"L12": {
+"ten": "Ngai vàng",
+"nhom": "Đạo cụ",
+"file": "cine3d/opus3d/engine/kit/linhthu/props/L12_*.js",
+"dot": "Đợt 7",
+"mota": "Mô hình đạo cụ có điểm bám tay."
+},
+"L13": {
+"ten": "Bình phong",
+"nhom": "Đạo cụ",
+"file": "cine3d/opus3d/engine/kit/linhthu/props/L13_*.js",
+"dot": "Đợt 7",
+"mota": "Mô hình đạo cụ có điểm bám tay."
+},
+"L14": {
+"ten": "Ấn ngọc",
+"nhom": "Đạo cụ",
+"file": "cine3d/opus3d/engine/kit/linhthu/props/L14_*.js",
+"dot": "Đợt 7",
+"mota": "Mô hình đạo cụ có điểm bám tay."
+},
+"L15": {
+"ten": "Cuộn lệnh trời",
+"nhom": "Đạo cụ",
+"file": "cine3d/opus3d/engine/kit/linhthu/props/L15_*.js",
+"dot": "Đợt 7",
+"mota": "Mô hình đạo cụ có điểm bám tay."
+},
+"L16": {
+"ten": "Thẻ hốt",
+"nhom": "Đạo cụ",
+"file": "cine3d/opus3d/engine/kit/linhthu/props/L16_*.js",
+"dot": "Đợt 7",
+"mota": "Mô hình đạo cụ có điểm bám tay."
+},
+"L17": {
+"ten": "Bia đá",
+"nhom": "Đạo cụ",
+"file": "cine3d/opus3d/engine/kit/linhthu/props/L17_*.js",
+"dot": "Đợt 7",
+"mota": "Mô hình đạo cụ có điểm bám tay."
+},
+"L18": {
+"ten": "Cặp thú đá",
+"nhom": "Đạo cụ",
+"file": "cine3d/opus3d/engine/kit/linhthu/props/L18_*.js",
+"dot": "Đợt 7",
+"mota": "Mô hình đạo cụ có điểm bám tay."
+},
+"L19": {
+"ten": "Tượng nghê",
+"nhom": "Đạo cụ",
+"file": "cine3d/opus3d/engine/kit/linhthu/props/L19_*.js",
+"dot": "Đợt 7",
+"mota": "Mô hình đạo cụ có điểm bám tay."
+},
+"L20": {
+"ten": "Cột rồng chạm",
+"nhom": "Đạo cụ",
+"file": "cine3d/opus3d/engine/kit/linhthu/props/L20_*.js",
+"dot": "Đợt 7",
+"mota": "Mô hình đạo cụ có điểm bám tay."
+},
+"L21": {
+"ten": "Sách cổ đóng chỉ",
+"nhom": "Đạo cụ",
+"file": "cine3d/opus3d/engine/kit/linhthu/props/L21_*.js",
+"dot": "Đợt 7",
+"mota": "Mô hình đạo cụ có điểm bám tay."
+},
+"L22": {
+"ten": "Sách trắng",
+"nhom": "Đạo cụ",
+"file": "cine3d/opus3d/engine/kit/linhthu/props/L22_*.js",
+"dot": "Đợt 7",
+"mota": "Mô hình đạo cụ có điểm bám tay."
+},
+"L23": {
+"ten": "Bản đồ cuộn",
+"nhom": "Đạo cụ",
+"file": "cine3d/opus3d/engine/kit/linhthu/props/L23_*.js",
+"dot": "Đợt 7",
+"mota": "Mô hình đạo cụ có điểm bám tay."
+},
+"L24": {
+"ten": "Bút lông",
+"nhom": "Đạo cụ",
+"file": "cine3d/opus3d/engine/kit/linhthu/props/L24_*.js",
+"dot": "Đợt 7",
+"mota": "Mô hình đạo cụ có điểm bám tay."
+},
+"L25": {
+"ten": "Nghiên mực",
+"nhom": "Đạo cụ",
+"file": "cine3d/opus3d/engine/kit/linhthu/props/L25_*.js",
+"dot": "Đợt 7",
+"mota": "Mô hình đạo cụ có điểm bám tay."
+},
+"L26": {
+"ten": "Giá bút",
+"nhom": "Đạo cụ",
+"file": "cine3d/opus3d/engine/kit/linhthu/props/L26_*.js",
+"dot": "Đợt 7",
+"mota": "Mô hình đạo cụ có điểm bám tay."
+},
+"L27": {
+"ten": "Tranh treo",
+"nhom": "Đạo cụ",
+"file": "cine3d/opus3d/engine/kit/linhthu/props/L27_*.js",
+"dot": "Đợt 7",
+"mota": "Mô hình đạo cụ có điểm bám tay."
+},
+"L28": {
+"ten": "Bức chân dung",
+"nhom": "Đạo cụ",
+"file": "cine3d/opus3d/engine/kit/linhthu/props/L28_*.js",
+"dot": "Đợt 7",
+"mota": "Mô hình đạo cụ có điểm bám tay."
+},
+"L29": {
+"ten": "Sổ chép sử",
+"nhom": "Đạo cụ",
+"file": "cine3d/opus3d/engine/kit/linhthu/props/L29_*.js",
+"dot": "Đợt 7",
+"mota": "Mô hình đạo cụ có điểm bám tay."
+},
+"L30": {
+"ten": "La bàn",
+"nhom": "Đạo cụ",
+"file": "cine3d/opus3d/engine/kit/linhthu/props/L30_*.js",
+"dot": "Đợt 7",
+"mota": "Mô hình đạo cụ có điểm bám tay."
+},
+"L31": {
+"ten": "Đồng hồ nước",
+"nhom": "Đạo cụ",
+"file": "cine3d/opus3d/engine/kit/linhthu/props/L31_*.js",
+"dot": "Đợt 7",
+"mota": "Mô hình đạo cụ có điểm bám tay."
+},
+"L32": {
+"ten": "Hồn thiên nghi",
+"nhom": "Đạo cụ",
+"file": "cine3d/opus3d/engine/kit/linhthu/props/L32_*.js",
+"dot": "Đợt 7",
+"mota": "Mô hình đạo cụ có điểm bám tay."
+},
+"L33": {
+"ten": "Thư niêm phong",
+"nhom": "Đạo cụ",
+"file": "cine3d/opus3d/engine/kit/linhthu/props/L33_*.js",
+"dot": "Đợt 7",
+"mota": "Mô hình đạo cụ có điểm bám tay."
+},
+"L34": {
+"ten": "Ống thư",
+"nhom": "Đạo cụ",
+"file": "cine3d/opus3d/engine/kit/linhthu/props/L34_*.js",
+"dot": "Đợt 7",
+"mota": "Mô hình đạo cụ có điểm bám tay."
+},
+"L35": {
+"ten": "Kiếm chuôi rồng",
+"nhom": "Đạo cụ",
+"file": "cine3d/opus3d/engine/kit/linhthu/props/L35_*.js",
+"dot": "Đợt 7",
+"mota": "Mô hình đạo cụ có điểm bám tay."
+},
+"L36": {
+"ten": "Đao",
+"nhom": "Đạo cụ",
+"file": "cine3d/opus3d/engine/kit/linhthu/props/L36_*.js",
+"dot": "Đợt 7",
+"mota": "Mô hình đạo cụ có điểm bám tay."
+},
+"L37": {
+"ten": "Giáo",
+"nhom": "Đạo cụ",
+"file": "cine3d/opus3d/engine/kit/linhthu/props/L37_*.js",
+"dot": "Đợt 7",
+"mota": "Mô hình đạo cụ có điểm bám tay."
+},
+"L38": {
+"ten": "Cung tên",
+"nhom": "Đạo cụ",
+"file": "cine3d/opus3d/engine/kit/linhthu/props/L38_*.js",
+"dot": "Đợt 7",
+"mota": "Mô hình đạo cụ có điểm bám tay."
+},
+"L39": {
+"ten": "Khiên",
+"nhom": "Đạo cụ",
+"file": "cine3d/opus3d/engine/kit/linhthu/props/L39_*.js",
+"dot": "Đợt 7",
+"mota": "Mô hình đạo cụ có điểm bám tay."
+},
+"L40": {
+"ten": "Gậy Như Ý",
+"nhom": "Đạo cụ",
+"file": "cine3d/opus3d/engine/kit/linhthu/props/L40_*.js",
+"dot": "Đợt 7",
+"mota": "Mô hình đạo cụ có điểm bám tay."
+},
+"L41": {
+"ten": "Đinh ba",
+"nhom": "Đạo cụ",
+"file": "cine3d/opus3d/engine/kit/linhthu/props/L41_*.js",
+"dot": "Đợt 7",
+"mota": "Mô hình đạo cụ có điểm bám tay."
+},
+"L42": {
+"ten": "Nguyệt nha sạn",
+"nhom": "Đạo cụ",
+"file": "cine3d/opus3d/engine/kit/linhthu/props/L42_*.js",
+"dot": "Đợt 7",
+"mota": "Mô hình đạo cụ có điểm bám tay."
+},
+"L43": {
+"ten": "Quạt Ba Tiêu",
+"nhom": "Đạo cụ",
+"file": "cine3d/opus3d/engine/kit/linhthu/props/L43_*.js",
+"dot": "Đợt 7",
+"mota": "Mô hình đạo cụ có điểm bám tay."
+},
+"L44": {
+"ten": "Thiền trượng",
+"nhom": "Đạo cụ",
+"file": "cine3d/opus3d/engine/kit/linhthu/props/L44_*.js",
+"dot": "Đợt 7",
+"mota": "Mô hình đạo cụ có điểm bám tay."
+},
+"L45": {
+"ten": "Bộ giáp treo",
+"nhom": "Đạo cụ",
+"file": "cine3d/opus3d/engine/kit/linhthu/props/L45_*.js",
+"dot": "Đợt 7",
+"mota": "Mô hình đạo cụ có điểm bám tay."
+},
+"L46": {
+"ten": "Ô giấy",
+"nhom": "Đạo cụ",
+"file": "cine3d/opus3d/engine/kit/linhthu/props/L46_*.js",
+"dot": "Đợt 7",
+"mota": "Mô hình đạo cụ có điểm bám tay."
+},
+"L47": {
+"ten": "Gùi",
+"nhom": "Đạo cụ",
+"file": "cine3d/opus3d/engine/kit/linhthu/props/L47_*.js",
+"dot": "Đợt 7",
+"mota": "Mô hình đạo cụ có điểm bám tay."
+},
+"L48": {
+"ten": "Giỏ",
+"nhom": "Đạo cụ",
+"file": "cine3d/opus3d/engine/kit/linhthu/props/L48_*.js",
+"dot": "Đợt 7",
+"mota": "Mô hình đạo cụ có điểm bám tay."
+},
+"L49": {
+"ten": "Thúng",
+"nhom": "Đạo cụ",
+"file": "cine3d/opus3d/engine/kit/linhthu/props/L49_*.js",
+"dot": "Đợt 7",
+"mota": "Mô hình đạo cụ có điểm bám tay."
+},
+"L50": {
+"ten": "Chum",
+"nhom": "Đạo cụ",
+"file": "cine3d/opus3d/engine/kit/linhthu/props/L50_*.js",
+"dot": "Đợt 7",
+"mota": "Mô hình đạo cụ có điểm bám tay."
+},
+"L51": {
+"ten": "Vò rượu",
+"nhom": "Đạo cụ",
+"file": "cine3d/opus3d/engine/kit/linhthu/props/L51_*.js",
+"dot": "Đợt 7",
+"mota": "Mô hình đạo cụ có điểm bám tay."
+},
+"L52": {
+"ten": "Bát",
+"nhom": "Đạo cụ",
+"file": "cine3d/opus3d/engine/kit/linhthu/props/L52_*.js",
+"dot": "Đợt 7",
+"mota": "Mô hình đạo cụ có điểm bám tay."
+},
+"L53": {
+"ten": "Mâm",
+"nhom": "Đạo cụ",
+"file": "cine3d/opus3d/engine/kit/linhthu/props/L53_*.js",
+"dot": "Đợt 7",
+"mota": "Mô hình đạo cụ có điểm bám tay."
+},
+"L54": {
+"ten": "Ấm trà",
+"nhom": "Đạo cụ",
+"file": "cine3d/opus3d/engine/kit/linhthu/props/L54_*.js",
+"dot": "Đợt 7",
+"mota": "Mô hình đạo cụ có điểm bám tay."
+},
+"L55": {
+"ten": "Cối chày giã thuốc",
+"nhom": "Đạo cụ",
+"file": "cine3d/opus3d/engine/kit/linhthu/props/L55_*.js",
+"dot": "Đợt 7",
+"mota": "Mô hình đạo cụ có điểm bám tay."
+},
+"L56": {
+"ten": "Hộp thuốc",
+"nhom": "Đạo cụ",
+"file": "cine3d/opus3d/engine/kit/linhthu/props/L56_*.js",
+"dot": "Đợt 7",
+"mota": "Mô hình đạo cụ có điểm bám tay."
+},
+"L57": {
+"ten": "Rìu",
+"nhom": "Đạo cụ",
+"file": "cine3d/opus3d/engine/kit/linhthu/props/L57_*.js",
+"dot": "Đợt 7",
+"mota": "Mô hình đạo cụ có điểm bám tay."
+},
+"L58": {
+"ten": "Cuốc",
+"nhom": "Đạo cụ",
+"file": "cine3d/opus3d/engine/kit/linhthu/props/L58_*.js",
+"dot": "Đợt 7",
+"mota": "Mô hình đạo cụ có điểm bám tay."
+},
+"L59": {
+"ten": "Lưới",
+"nhom": "Đạo cụ",
+"file": "cine3d/opus3d/engine/kit/linhthu/props/L59_*.js",
+"dot": "Đợt 7",
+"mota": "Mô hình đạo cụ có điểm bám tay."
+},
+"L60": {
+"ten": "Cần câu",
+"nhom": "Đạo cụ",
+"file": "cine3d/opus3d/engine/kit/linhthu/props/L60_*.js",
+"dot": "Đợt 7",
+"mota": "Mô hình đạo cụ có điểm bám tay."
+},
+"L61": {
+"ten": "Mái chèo",
+"nhom": "Đạo cụ",
+"file": "cine3d/opus3d/engine/kit/linhthu/props/L61_*.js",
+"dot": "Đợt 7",
+"mota": "Mô hình đạo cụ có điểm bám tay."
+},
+"L62": {
+"ten": "Neo",
+"nhom": "Đạo cụ",
+"file": "cine3d/opus3d/engine/kit/linhthu/props/L62_*.js",
+"dot": "Đợt 7",
+"mota": "Mô hình đạo cụ có điểm bám tay."
+},
+"L63": {
+"ten": "Xích sắt",
+"nhom": "Đạo cụ",
+"file": "cine3d/opus3d/engine/kit/linhthu/props/L63_*.js",
+"dot": "Đợt 7",
+"mota": "Mô hình đạo cụ có điểm bám tay."
+},
+"L64": {
+"ten": "Dây thừng",
+"nhom": "Đạo cụ",
+"file": "cine3d/opus3d/engine/kit/linhthu/props/L64_*.js",
+"dot": "Đợt 7",
+"mota": "Mô hình đạo cụ có điểm bám tay."
+},
+"L65": {
+"ten": "Đèn lồng đỏ Tết",
+"nhom": "Đạo cụ",
+"file": "cine3d/opus3d/engine/kit/linhthu/props/L65_*.js",
+"dot": "Đợt 7",
+"mota": "Mô hình đạo cụ có điểm bám tay."
+},
+"L66": {
+"ten": "Pháo",
+"nhom": "Đạo cụ",
+"file": "cine3d/opus3d/engine/kit/linhthu/props/L66_*.js",
+"dot": "Đợt 7",
+"mota": "Mô hình đạo cụ có điểm bám tay."
+},
+"L67": {
+"ten": "Câu đối",
+"nhom": "Đạo cụ",
+"file": "cine3d/opus3d/engine/kit/linhthu/props/L67_*.js",
+"dot": "Đợt 7",
+"mota": "Mô hình đạo cụ có điểm bám tay."
+},
+"L68": {
+"ten": "Đuốc",
+"nhom": "Đạo cụ",
+"file": "cine3d/opus3d/engine/kit/linhthu/props/L68_*.js",
+"dot": "Đợt 7",
+"mota": "Mô hình đạo cụ có điểm bám tay."
+},
+"L69": {
+"ten": "Cổ cầm",
+"nhom": "Đạo cụ",
+"file": "cine3d/opus3d/engine/kit/linhthu/props/L69_*.js",
+"dot": "Đợt 7",
+"mota": "Mô hình đạo cụ có điểm bám tay."
+},
+"L70": {
+"ten": "Tỳ bà",
+"nhom": "Đạo cụ",
+"file": "cine3d/opus3d/engine/kit/linhthu/props/L70_*.js",
+"dot": "Đợt 7",
+"mota": "Mô hình đạo cụ có điểm bám tay."
+},
+"L71": {
+"ten": "Sáo",
+"nhom": "Đạo cụ",
+"file": "cine3d/opus3d/engine/kit/linhthu/props/L71_*.js",
+"dot": "Đợt 7",
+"mota": "Mô hình đạo cụ có điểm bám tay."
+},
+"L72": {
+"ten": "Nhị",
+"nhom": "Đạo cụ",
+"file": "cine3d/opus3d/engine/kit/linhthu/props/L72_*.js",
+"dot": "Đợt 7",
+"mota": "Mô hình đạo cụ có điểm bám tay."
+},
+"L73": {
+"ten": "Ngọc rồng",
+"nhom": "Đạo cụ",
+"file": "cine3d/opus3d/engine/kit/linhthu/props/L73_*.js",
+"dot": "Đợt 7",
+"mota": "Mô hình đạo cụ có điểm bám tay."
+},
+"L74": {
+"ten": "Dạ minh châu",
+"nhom": "Đạo cụ",
+"file": "cine3d/opus3d/engine/kit/linhthu/props/L74_*.js",
+"dot": "Đợt 7",
+"mota": "Mô hình đạo cụ có điểm bám tay."
+},
+"L75": {
+"ten": "Gương đồng",
+"nhom": "Đạo cụ",
+"file": "cine3d/opus3d/engine/kit/linhthu/props/L75_*.js",
+"dot": "Đợt 7",
+"mota": "Mô hình đạo cụ có điểm bám tay."
+},
+"L76": {
+"ten": "Bùa giấy",
+"nhom": "Đạo cụ",
+"file": "cine3d/opus3d/engine/kit/linhthu/props/L76_*.js",
+"dot": "Đợt 7",
+"mota": "Mô hình đạo cụ có điểm bám tay."
+},
+"L77": {
+"ten": "Bát khất thực",
+"nhom": "Đạo cụ",
+"file": "cine3d/opus3d/engine/kit/linhthu/props/L77_*.js",
+"dot": "Đợt 7",
+"mota": "Mô hình đạo cụ có điểm bám tay."
+},
+"L78": {
+"ten": "Tràng hạt",
+"nhom": "Đạo cụ",
+"file": "cine3d/opus3d/engine/kit/linhthu/props/L78_*.js",
+"dot": "Đợt 7",
+"mota": "Mô hình đạo cụ có điểm bám tay."
+},
+"L79": {
+"ten": "Bình ngọc",
+"nhom": "Đạo cụ",
+"file": "cine3d/opus3d/engine/kit/linhthu/props/L79_*.js",
+"dot": "Đợt 7",
+"mota": "Mô hình đạo cụ có điểm bám tay."
+},
+"L80": {
+"ten": "Mặt nạ gỗ số 1",
+"nhom": "Đạo cụ",
+"file": "cine3d/opus3d/engine/kit/linhthu/props/L80_*.js",
+"dot": "Đợt 7",
+"mota": "Mô hình đạo cụ có điểm bám tay."
+},
+"L81": {
+"ten": "Mặt nạ gỗ số 2",
+"nhom": "Đạo cụ",
+"file": "cine3d/opus3d/engine/kit/linhthu/props/L81_*.js",
+"dot": "Đợt 7",
+"mota": "Mô hình đạo cụ có điểm bám tay."
+},
+"L82": {
+"ten": "Mặt nạ gỗ số 3",
+"nhom": "Đạo cụ",
+"file": "cine3d/opus3d/engine/kit/linhthu/props/L82_*.js",
+"dot": "Đợt 7",
+"mota": "Mô hình đạo cụ có điểm bám tay."
+},
+"L83": {
+"ten": "Mặt nạ gỗ số 4",
+"nhom": "Đạo cụ",
+"file": "cine3d/opus3d/engine/kit/linhthu/props/L83_*.js",
+"dot": "Đợt 7",
+"mota": "Mô hình đạo cụ có điểm bám tay."
+},
+"L84": {
+"ten": "Mặt nạ gỗ số 5",
+"nhom": "Đạo cụ",
+"file": "cine3d/opus3d/engine/kit/linhthu/props/L84_*.js",
+"dot": "Đợt 7",
+"mota": "Mô hình đạo cụ có điểm bám tay."
+},
+"L85": {
+"ten": "Mặt nạ gỗ số 6",
+"nhom": "Đạo cụ",
+"file": "cine3d/opus3d/engine/kit/linhthu/props/L85_*.js",
+"dot": "Đợt 7",
+"mota": "Mô hình đạo cụ có điểm bám tay."
+},
+"L86": {
+"ten": "Mặt nạ gỗ số 7",
+"nhom": "Đạo cụ",
+"file": "cine3d/opus3d/engine/kit/linhthu/props/L86_*.js",
+"dot": "Đợt 7",
+"mota": "Mô hình đạo cụ có điểm bám tay."
+},
+"L87": {
+"ten": "Mặt nạ gỗ số 8",
+"nhom": "Đạo cụ",
+"file": "cine3d/opus3d/engine/kit/linhthu/props/L87_*.js",
+"dot": "Đợt 7",
+"mota": "Mô hình đạo cụ có điểm bám tay."
+},
+"L88": {
+"ten": "Mặt nạ gỗ số 9",
+"nhom": "Đạo cụ",
+"file": "cine3d/opus3d/engine/kit/linhthu/props/L88_*.js",
+"dot": "Đợt 7",
+"mota": "Mô hình đạo cụ có điểm bám tay."
+},
+"L89": {
+"ten": "Mặt nạ gỗ số 10",
+"nhom": "Đạo cụ",
+"file": "cine3d/opus3d/engine/kit/linhthu/props/L89_*.js",
+"dot": "Đợt 7",
+"mota": "Mô hình đạo cụ có điểm bám tay."
+},
+"L90": {
+"ten": "Thuyền nhỏ",
+"nhom": "Đạo cụ",
+"file": "cine3d/opus3d/engine/kit/linhthu/props/L90_*.js",
+"dot": "Đợt 7",
+"mota": "Mô hình đạo cụ có điểm bám tay."
+},
+"L91": {
+"ten": "Thuyền buồm",
+"nhom": "Đạo cụ",
+"file": "cine3d/opus3d/engine/kit/linhthu/props/L91_*.js",
+"dot": "Đợt 7",
+"mota": "Mô hình đạo cụ có điểm bám tay."
+},
+"L92": {
+"ten": "Xe ngựa",
+"nhom": "Đạo cụ",
+"file": "cine3d/opus3d/engine/kit/linhthu/props/L92_*.js",
+"dot": "Đợt 7",
+"mota": "Mô hình đạo cụ có điểm bám tay."
+},
+"L93": {
+"ten": "Kiệu",
+"nhom": "Đạo cụ",
+"file": "cine3d/opus3d/engine/kit/linhthu/props/L93_*.js",
+"dot": "Đợt 7",
+"mota": "Mô hình đạo cụ có điểm bám tay."
+},
+"M01": {
+"ten": "Tuyết rơi",
+"nhom": "Hiệu ứng",
+"file": "cine3d/opus3d/engine/kit/linhthu/fx/M01_*.js",
+"dot": "Đợt 7",
+"mota": "Hiệu ứng không trạng thái (tính theo t), dùng chung mọi look."
+},
+"M02": {
+"ten": "Mưa",
+"nhom": "Hiệu ứng",
+"file": "cine3d/opus3d/engine/kit/linhthu/fx/M02_*.js",
+"dot": "Đợt 7",
+"mota": "Hiệu ứng không trạng thái (tính theo t), dùng chung mọi look."
+},
+"M03": {
+"ten": "Giông sét",
+"nhom": "Hiệu ứng",
+"file": "cine3d/opus3d/engine/kit/linhthu/fx/M03_*.js",
+"dot": "Đợt 7",
+"mota": "Hiệu ứng không trạng thái (tính theo t), dùng chung mọi look."
+},
+"M04": {
+"ten": "Sương thể tích",
+"nhom": "Hiệu ứng",
+"file": "cine3d/opus3d/engine/kit/linhthu/fx/M04_*.js",
+"dot": "Đợt 7",
+"mota": "Hiệu ứng không trạng thái (tính theo t), dùng chung mọi look."
+},
+"M05": {
+"ten": "Khói hương",
+"nhom": "Hiệu ứng",
+"file": "cine3d/opus3d/engine/kit/linhthu/fx/M05_*.js",
+"dot": "Đợt 7",
+"mota": "Hiệu ứng không trạng thái (tính theo t), dùng chung mọi look."
+},
+"M06": {
+"ten": "Lửa và đuốc",
+"nhom": "Hiệu ứng",
+"file": "cine3d/opus3d/engine/kit/linhthu/fx/M06_*.js",
+"dot": "Đợt 7",
+"mota": "Hiệu ứng không trạng thái (tính theo t), dùng chung mọi look."
+},
+"M07": {
+"ten": "Tro và dung nham",
+"nhom": "Hiệu ứng",
+"file": "cine3d/opus3d/engine/kit/linhthu/fx/M07_*.js",
+"dot": "Đợt 7",
+"mota": "Hiệu ứng không trạng thái (tính theo t), dùng chung mọi look."
+},
+"M08": {
+"ten": "Sóng lớn",
+"nhom": "Hiệu ứng",
+"file": "cine3d/opus3d/engine/kit/linhthu/fx/M08_*.js",
+"dot": "Đợt 7",
+"mota": "Hiệu ứng không trạng thái (tính theo t), dùng chung mọi look."
+},
+"M09": {
+"ten": "Xoáy nước",
+"nhom": "Hiệu ứng",
+"file": "cine3d/opus3d/engine/kit/linhthu/fx/M09_*.js",
+"dot": "Đợt 7",
+"mota": "Hiệu ứng không trạng thái (tính theo t), dùng chung mọi look."
+},
+"M10": {
+"ten": "Thác nước",
+"nhom": "Hiệu ứng",
+"file": "cine3d/opus3d/engine/kit/linhthu/fx/M10_*.js",
+"dot": "Đợt 7",
+"mota": "Hiệu ứng không trạng thái (tính theo t), dùng chung mọi look."
+},
+"M11": {
+"ten": "Bão cát",
+"nhom": "Hiệu ứng",
+"file": "cine3d/opus3d/engine/kit/linhthu/fx/M11_*.js",
+"dot": "Đợt 7",
+"mota": "Hiệu ứng không trạng thái (tính theo t), dùng chung mọi look."
+},
+"M12": {
+"ten": "Băng nứt",
+"nhom": "Hiệu ứng",
+"file": "cine3d/opus3d/engine/kit/linhthu/fx/M12_*.js",
+"dot": "Đợt 7",
+"mota": "Hiệu ứng không trạng thái (tính theo t), dùng chung mọi look."
+},
+"M13": {
+"ten": "Chòm sao nối hình",
+"nhom": "Hiệu ứng",
+"file": "cine3d/opus3d/engine/kit/linhthu/fx/M13_*.js",
+"dot": "Đợt 7",
+"mota": "Hiệu ứng không trạng thái (tính theo t), dùng chung mọi look."
+},
+"M14": {
+"ten": "Nhật thực và trăng tròn",
+"nhom": "Hiệu ứng",
+"file": "cine3d/opus3d/engine/kit/linhthu/fx/M14_*.js",
+"dot": "Đợt 7",
+"mota": "Hiệu ứng không trạng thái (tính theo t), dùng chung mọi look."
+},
+"M15": {
+"ten": "Mực loang chuyển cảnh",
+"nhom": "Hiệu ứng",
+"file": "cine3d/opus3d/engine/kit/linhthu/fx/M15_*.js",
+"dot": "Đợt 7",
+"mota": "Hiệu ứng không trạng thái (tính theo t), dùng chung mọi look."
+},
+"M16": {
+"ten": "Thần thú phát sáng",
+"nhom": "Hiệu ứng",
+"file": "cine3d/opus3d/engine/kit/linhthu/fx/M16_*.js",
+"dot": "Đợt 7",
+"mota": "Hiệu ứng không trạng thái (tính theo t), dùng chung mọi look."
+},
+"M17": {
+"ten": "Biến hình",
+"nhom": "Hiệu ứng",
+"file": "cine3d/opus3d/engine/kit/linhthu/fx/M17_*.js",
+"dot": "Đợt 7",
+"mota": "Hiệu ứng không trạng thái (tính theo t), dùng chung mọi look."
+},
+"M18": {
+"ten": "Bóng đổ lên tường",
+"nhom": "Hiệu ứng",
+"file": "cine3d/opus3d/engine/kit/linhthu/fx/M18_*.js",
+"dot": "Đợt 7",
+"mota": "Hiệu ứng không trạng thái (tính theo t), dùng chung mọi look."
+},
+"M19": {
+"ten": "Mực bò, chữ tự viết",
+"nhom": "Hiệu ứng",
+"file": "cine3d/opus3d/engine/kit/linhthu/fx/M19_*.js",
+"dot": "Đợt 7",
+"mota": "Hiệu ứng không trạng thái (tính theo t), dùng chung mọi look."
+},
+"M20": {
+"ten": "Lá và cánh hoa bay",
+"nhom": "Hiệu ứng",
+"file": "cine3d/opus3d/engine/kit/linhthu/fx/M20_*.js",
+"dot": "Đợt 7",
+"mota": "Hiệu ứng không trạng thái (tính theo t), dùng chung mọi look."
+},
+"N01": {
+"ten": "Người kể chuyện",
+"nhom": "Giọng",
+"file": "channels/linh-thu-thuy-mac/voices/voice_bible.json",
+"dot": "Đợt 8",
+"mota": "Định nghĩa giọng: model, voice id, tốc độ, cao độ, mẫu 3 câu."
+},
+"N02": {
+"ten": "Nam trẻ",
+"nhom": "Giọng",
+"file": "channels/linh-thu-thuy-mac/voices/voice_bible.json",
+"dot": "Đợt 8",
+"mota": "Định nghĩa giọng: model, voice id, tốc độ, cao độ, mẫu 3 câu."
+},
+"N03": {
+"ten": "Nam trung niên trầm",
+"nhom": "Giọng",
+"file": "channels/linh-thu-thuy-mac/voices/voice_bible.json",
+"dot": "Đợt 8",
+"mota": "Định nghĩa giọng: model, voice id, tốc độ, cao độ, mẫu 3 câu."
+},
+"N04": {
+"ten": "Ông lão khàn",
+"nhom": "Giọng",
+"file": "channels/linh-thu-thuy-mac/voices/voice_bible.json",
+"dot": "Đợt 8",
+"mota": "Định nghĩa giọng: model, voice id, tốc độ, cao độ, mẫu 3 câu."
+},
+"N05": {
+"ten": "Quan uy nghiêm",
+"nhom": "Giọng",
+"file": "channels/linh-thu-thuy-mac/voices/voice_bible.json",
+"dot": "Đợt 8",
+"mota": "Định nghĩa giọng: model, voice id, tốc độ, cao độ, mẫu 3 câu."
+},
+"N06": {
+"ten": "Tướng",
+"nhom": "Giọng",
+"file": "channels/linh-thu-thuy-mac/voices/voice_bible.json",
+"dot": "Đợt 8",
+"mota": "Định nghĩa giọng: model, voice id, tốc độ, cao độ, mẫu 3 câu."
+},
+"N07": {
+"ten": "Đạo sĩ",
+"nhom": "Giọng",
+"file": "channels/linh-thu-thuy-mac/voices/voice_bible.json",
+"dot": "Đợt 8",
+"mota": "Định nghĩa giọng: model, voice id, tốc độ, cao độ, mẫu 3 câu."
+},
+"N08": {
+"ten": "Nhà sư",
+"nhom": "Giọng",
+"file": "channels/linh-thu-thuy-mac/voices/voice_bible.json",
+"dot": "Đợt 8",
+"mota": "Định nghĩa giọng: model, voice id, tốc độ, cao độ, mẫu 3 câu."
+},
+"N09": {
+"ten": "Thư sinh",
+"nhom": "Giọng",
+"file": "channels/linh-thu-thuy-mac/voices/voice_bible.json",
+"dot": "Đợt 8",
+"mota": "Định nghĩa giọng: model, voice id, tốc độ, cao độ, mẫu 3 câu."
+},
+"N10": {
+"ten": "Thương nhân",
+"nhom": "Giọng",
+"file": "channels/linh-thu-thuy-mac/voices/voice_bible.json",
+"dot": "Đợt 8",
+"mota": "Định nghĩa giọng: model, voice id, tốc độ, cao độ, mẫu 3 câu."
+},
+"N11": {
+"ten": "Ngư phủ",
+"nhom": "Giọng",
+"file": "channels/linh-thu-thuy-mac/voices/voice_bible.json",
+"dot": "Đợt 8",
+"mota": "Định nghĩa giọng: model, voice id, tốc độ, cao độ, mẫu 3 câu."
+},
+"N12": {
+"ten": "Bé trai",
+"nhom": "Giọng",
+"file": "channels/linh-thu-thuy-mac/voices/voice_bible.json",
+"dot": "Đợt 8",
+"mota": "Định nghĩa giọng: model, voice id, tốc độ, cao độ, mẫu 3 câu."
+},
+"N13": {
+"ten": "Nữ trẻ",
+"nhom": "Giọng",
+"file": "channels/linh-thu-thuy-mac/voices/voice_bible.json",
+"dot": "Đợt 8",
+"mota": "Định nghĩa giọng: model, voice id, tốc độ, cao độ, mẫu 3 câu."
+},
+"N14": {
+"ten": "Nữ trung niên",
+"nhom": "Giọng",
+"file": "channels/linh-thu-thuy-mac/voices/voice_bible.json",
+"dot": "Đợt 8",
+"mota": "Định nghĩa giọng: model, voice id, tốc độ, cao độ, mẫu 3 câu."
+},
+"N15": {
+"ten": "Bà lão",
+"nhom": "Giọng",
+"file": "channels/linh-thu-thuy-mac/voices/voice_bible.json",
+"dot": "Đợt 8",
+"mota": "Định nghĩa giọng: model, voice id, tốc độ, cao độ, mẫu 3 câu."
+},
+"N16": {
+"ten": "Tiên nữ",
+"nhom": "Giọng",
+"file": "channels/linh-thu-thuy-mac/voices/voice_bible.json",
+"dot": "Đợt 8",
+"mota": "Định nghĩa giọng: model, voice id, tốc độ, cao độ, mẫu 3 câu."
+},
+"N17": {
+"ten": "Công chúa",
+"nhom": "Giọng",
+"file": "channels/linh-thu-thuy-mac/voices/voice_bible.json",
+"dot": "Đợt 8",
+"mota": "Định nghĩa giọng: model, voice id, tốc độ, cao độ, mẫu 3 câu."
+},
+"N18": {
+"ten": "Yêu nữ",
+"nhom": "Giọng",
+"file": "channels/linh-thu-thuy-mac/voices/voice_bible.json",
+"dot": "Đợt 8",
+"mota": "Định nghĩa giọng: model, voice id, tốc độ, cao độ, mẫu 3 câu."
+},
+"N19": {
+"ten": "Bé gái",
+"nhom": "Giọng",
+"file": "channels/linh-thu-thuy-mac/voices/voice_bible.json",
+"dot": "Đợt 8",
+"mota": "Định nghĩa giọng: model, voice id, tốc độ, cao độ, mẫu 3 câu."
+},
+"N20": {
+"ten": "Rồng trầm vang",
+"nhom": "Giọng",
+"file": "channels/linh-thu-thuy-mac/voices/voice_bible.json",
+"dot": "Đợt 8",
+"mota": "Định nghĩa giọng: model, voice id, tốc độ, cao độ, mẫu 3 câu."
+},
+"N21": {
+"ten": "Thú gầm",
+"nhom": "Giọng",
+"file": "channels/linh-thu-thuy-mac/voices/voice_bible.json",
+"dot": "Đợt 8",
+"mota": "Định nghĩa giọng: model, voice id, tốc độ, cao độ, mẫu 3 câu."
+},
+"N22": {
+"ten": "Quái khàn rè",
+"nhom": "Giọng",
+"file": "channels/linh-thu-thuy-mac/voices/voice_bible.json",
+"dot": "Đợt 8",
+"mota": "Định nghĩa giọng: model, voice id, tốc độ, cao độ, mẫu 3 câu."
+},
+"N23": {
+"ten": "Chim cao vút",
+"nhom": "Giọng",
+"file": "channels/linh-thu-thuy-mac/voices/voice_bible.json",
+"dot": "Đợt 8",
+"mota": "Định nghĩa giọng: model, voice id, tốc độ, cao độ, mẫu 3 câu."
+},
+"N24": {
+"ten": "Giọng nhiều đầu chồng nhau",
+"nhom": "Giọng",
+"file": "channels/linh-thu-thuy-mac/voices/voice_bible.json",
+"dot": "Đợt 8",
+"mota": "Định nghĩa giọng: model, voice id, tốc độ, cao độ, mẫu 3 câu."
+},
+"N25": {
+"ten": "Giọng hát không lời",
+"nhom": "Giọng",
+"file": "channels/linh-thu-thuy-mac/voices/voice_bible.json",
+"dot": "Đợt 8",
+"mota": "Định nghĩa giọng: model, voice id, tốc độ, cao độ, mẫu 3 câu."
+},
+"N26": {
+"ten": "Long Vương",
+"nhom": "Giọng",
+"file": "channels/linh-thu-thuy-mac/voices/voice_bible.json",
+"dot": "Đợt 8",
+"mota": "Định nghĩa giọng: model, voice id, tốc độ, cao độ, mẫu 3 câu."
+},
+"N27": {
+"ten": "Ngộ Không",
+"nhom": "Giọng",
+"file": "channels/linh-thu-thuy-mac/voices/voice_bible.json",
+"dot": "Đợt 8",
+"mota": "Định nghĩa giọng: model, voice id, tốc độ, cao độ, mẫu 3 câu."
+},
+"N28": {
+"ten": "Bát Giới",
+"nhom": "Giọng",
+"file": "channels/linh-thu-thuy-mac/voices/voice_bible.json",
+"dot": "Đợt 8",
+"mota": "Định nghĩa giọng: model, voice id, tốc độ, cao độ, mẫu 3 câu."
+},
+"N29": {
+"ten": "Sa Tăng",
+"nhom": "Giọng",
+"file": "channels/linh-thu-thuy-mac/voices/voice_bible.json",
+"dot": "Đợt 8",
+"mota": "Định nghĩa giọng: model, voice id, tốc độ, cao độ, mẫu 3 câu."
+},
+"N30": {
+"ten": "Đường Tăng",
+"nhom": "Giọng",
+"file": "channels/linh-thu-thuy-mac/voices/voice_bible.json",
+"dot": "Đợt 8",
+"mota": "Định nghĩa giọng: model, voice id, tốc độ, cao độ, mẫu 3 câu."
+},
+"O01": {
+"ten": "Bí ẩn và hồi hộp #1",
+"nhom": "Nhạc",
+"file": "channels/linh-thu-thuy-mac/music/cues.json (audio ở GitHub Release)",
+"dot": "Đợt 8",
+"mota": "Đoạn nhạc cổ cầm/nhị/sáo/trống, tạo bằng ACE-Step trên GitHub."
+},
+"O02": {
+"ten": "Bí ẩn và hồi hộp #2",
+"nhom": "Nhạc",
+"file": "channels/linh-thu-thuy-mac/music/cues.json (audio ở GitHub Release)",
+"dot": "Đợt 8",
+"mota": "Đoạn nhạc cổ cầm/nhị/sáo/trống, tạo bằng ACE-Step trên GitHub."
+},
+"O03": {
+"ten": "Bí ẩn và hồi hộp #3",
+"nhom": "Nhạc",
+"file": "channels/linh-thu-thuy-mac/music/cues.json (audio ở GitHub Release)",
+"dot": "Đợt 8",
+"mota": "Đoạn nhạc cổ cầm/nhị/sáo/trống, tạo bằng ACE-Step trên GitHub."
+},
+"O04": {
+"ten": "Bí ẩn và hồi hộp #4",
+"nhom": "Nhạc",
+"file": "channels/linh-thu-thuy-mac/music/cues.json (audio ở GitHub Release)",
+"dot": "Đợt 8",
+"mota": "Đoạn nhạc cổ cầm/nhị/sáo/trống, tạo bằng ACE-Step trên GitHub."
+},
+"O05": {
+"ten": "Bí ẩn và hồi hộp #5",
+"nhom": "Nhạc",
+"file": "channels/linh-thu-thuy-mac/music/cues.json (audio ở GitHub Release)",
+"dot": "Đợt 8",
+"mota": "Đoạn nhạc cổ cầm/nhị/sáo/trống, tạo bằng ACE-Step trên GitHub."
+},
+"O06": {
+"ten": "Bí ẩn và hồi hộp #6",
+"nhom": "Nhạc",
+"file": "channels/linh-thu-thuy-mac/music/cues.json (audio ở GitHub Release)",
+"dot": "Đợt 8",
+"mota": "Đoạn nhạc cổ cầm/nhị/sáo/trống, tạo bằng ACE-Step trên GitHub."
+},
+"O07": {
+"ten": "Bí ẩn và hồi hộp #7",
+"nhom": "Nhạc",
+"file": "channels/linh-thu-thuy-mac/music/cues.json (audio ở GitHub Release)",
+"dot": "Đợt 8",
+"mota": "Đoạn nhạc cổ cầm/nhị/sáo/trống, tạo bằng ACE-Step trên GitHub."
+},
+"O08": {
+"ten": "Bí ẩn và hồi hộp #8",
+"nhom": "Nhạc",
+"file": "channels/linh-thu-thuy-mac/music/cues.json (audio ở GitHub Release)",
+"dot": "Đợt 8",
+"mota": "Đoạn nhạc cổ cầm/nhị/sáo/trống, tạo bằng ACE-Step trên GitHub."
+},
+"O09": {
+"ten": "Hùng tráng #1",
+"nhom": "Nhạc",
+"file": "channels/linh-thu-thuy-mac/music/cues.json (audio ở GitHub Release)",
+"dot": "Đợt 8",
+"mota": "Đoạn nhạc cổ cầm/nhị/sáo/trống, tạo bằng ACE-Step trên GitHub."
+},
+"O10": {
+"ten": "Hùng tráng #2",
+"nhom": "Nhạc",
+"file": "channels/linh-thu-thuy-mac/music/cues.json (audio ở GitHub Release)",
+"dot": "Đợt 8",
+"mota": "Đoạn nhạc cổ cầm/nhị/sáo/trống, tạo bằng ACE-Step trên GitHub."
+},
+"O11": {
+"ten": "Hùng tráng #3",
+"nhom": "Nhạc",
+"file": "channels/linh-thu-thuy-mac/music/cues.json (audio ở GitHub Release)",
+"dot": "Đợt 8",
+"mota": "Đoạn nhạc cổ cầm/nhị/sáo/trống, tạo bằng ACE-Step trên GitHub."
+},
+"O12": {
+"ten": "Hùng tráng #4",
+"nhom": "Nhạc",
+"file": "channels/linh-thu-thuy-mac/music/cues.json (audio ở GitHub Release)",
+"dot": "Đợt 8",
+"mota": "Đoạn nhạc cổ cầm/nhị/sáo/trống, tạo bằng ACE-Step trên GitHub."
+},
+"O13": {
+"ten": "Hùng tráng #5",
+"nhom": "Nhạc",
+"file": "channels/linh-thu-thuy-mac/music/cues.json (audio ở GitHub Release)",
+"dot": "Đợt 8",
+"mota": "Đoạn nhạc cổ cầm/nhị/sáo/trống, tạo bằng ACE-Step trên GitHub."
+},
+"O14": {
+"ten": "Hùng tráng #6",
+"nhom": "Nhạc",
+"file": "channels/linh-thu-thuy-mac/music/cues.json (audio ở GitHub Release)",
+"dot": "Đợt 8",
+"mota": "Đoạn nhạc cổ cầm/nhị/sáo/trống, tạo bằng ACE-Step trên GitHub."
+},
+"O15": {
+"ten": "Buồn #1",
+"nhom": "Nhạc",
+"file": "channels/linh-thu-thuy-mac/music/cues.json (audio ở GitHub Release)",
+"dot": "Đợt 8",
+"mota": "Đoạn nhạc cổ cầm/nhị/sáo/trống, tạo bằng ACE-Step trên GitHub."
+},
+"O16": {
+"ten": "Buồn #2",
+"nhom": "Nhạc",
+"file": "channels/linh-thu-thuy-mac/music/cues.json (audio ở GitHub Release)",
+"dot": "Đợt 8",
+"mota": "Đoạn nhạc cổ cầm/nhị/sáo/trống, tạo bằng ACE-Step trên GitHub."
+},
+"O17": {
+"ten": "Buồn #3",
+"nhom": "Nhạc",
+"file": "channels/linh-thu-thuy-mac/music/cues.json (audio ở GitHub Release)",
+"dot": "Đợt 8",
+"mota": "Đoạn nhạc cổ cầm/nhị/sáo/trống, tạo bằng ACE-Step trên GitHub."
+},
+"O18": {
+"ten": "Buồn #4",
+"nhom": "Nhạc",
+"file": "channels/linh-thu-thuy-mac/music/cues.json (audio ở GitHub Release)",
+"dot": "Đợt 8",
+"mota": "Đoạn nhạc cổ cầm/nhị/sáo/trống, tạo bằng ACE-Step trên GitHub."
+},
+"O19": {
+"ten": "Buồn #5",
+"nhom": "Nhạc",
+"file": "channels/linh-thu-thuy-mac/music/cues.json (audio ở GitHub Release)",
+"dot": "Đợt 8",
+"mota": "Đoạn nhạc cổ cầm/nhị/sáo/trống, tạo bằng ACE-Step trên GitHub."
+},
+"O20": {
+"ten": "Hành trình #1",
+"nhom": "Nhạc",
+"file": "channels/linh-thu-thuy-mac/music/cues.json (audio ở GitHub Release)",
+"dot": "Đợt 8",
+"mota": "Đoạn nhạc cổ cầm/nhị/sáo/trống, tạo bằng ACE-Step trên GitHub."
+},
+"O21": {
+"ten": "Hành trình #2",
+"nhom": "Nhạc",
+"file": "channels/linh-thu-thuy-mac/music/cues.json (audio ở GitHub Release)",
+"dot": "Đợt 8",
+"mota": "Đoạn nhạc cổ cầm/nhị/sáo/trống, tạo bằng ACE-Step trên GitHub."
+},
+"O22": {
+"ten": "Hành trình #3",
+"nhom": "Nhạc",
+"file": "channels/linh-thu-thuy-mac/music/cues.json (audio ở GitHub Release)",
+"dot": "Đợt 8",
+"mota": "Đoạn nhạc cổ cầm/nhị/sáo/trống, tạo bằng ACE-Step trên GitHub."
+},
+"O23": {
+"ten": "Hành trình #4",
+"nhom": "Nhạc",
+"file": "channels/linh-thu-thuy-mac/music/cues.json (audio ở GitHub Release)",
+"dot": "Đợt 8",
+"mota": "Đoạn nhạc cổ cầm/nhị/sáo/trống, tạo bằng ACE-Step trên GitHub."
+},
+"O24": {
+"ten": "Cung đình và lễ nghi #1",
+"nhom": "Nhạc",
+"file": "channels/linh-thu-thuy-mac/music/cues.json (audio ở GitHub Release)",
+"dot": "Đợt 8",
+"mota": "Đoạn nhạc cổ cầm/nhị/sáo/trống, tạo bằng ACE-Step trên GitHub."
+},
+"O25": {
+"ten": "Cung đình và lễ nghi #2",
+"nhom": "Nhạc",
+"file": "channels/linh-thu-thuy-mac/music/cues.json (audio ở GitHub Release)",
+"dot": "Đợt 8",
+"mota": "Đoạn nhạc cổ cầm/nhị/sáo/trống, tạo bằng ACE-Step trên GitHub."
+},
+"O26": {
+"ten": "Cung đình và lễ nghi #3",
+"nhom": "Nhạc",
+"file": "channels/linh-thu-thuy-mac/music/cues.json (audio ở GitHub Release)",
+"dot": "Đợt 8",
+"mota": "Đoạn nhạc cổ cầm/nhị/sáo/trống, tạo bằng ACE-Step trên GitHub."
+},
+"O27": {
+"ten": "Cung đình và lễ nghi #4",
+"nhom": "Nhạc",
+"file": "channels/linh-thu-thuy-mac/music/cues.json (audio ở GitHub Release)",
+"dot": "Đợt 8",
+"mota": "Đoạn nhạc cổ cầm/nhị/sáo/trống, tạo bằng ACE-Step trên GitHub."
+},
+"O28": {
+"ten": "Giao tranh #1",
+"nhom": "Nhạc",
+"file": "channels/linh-thu-thuy-mac/music/cues.json (audio ở GitHub Release)",
+"dot": "Đợt 8",
+"mota": "Đoạn nhạc cổ cầm/nhị/sáo/trống, tạo bằng ACE-Step trên GitHub."
+},
+"O29": {
+"ten": "Giao tranh #2",
+"nhom": "Nhạc",
+"file": "channels/linh-thu-thuy-mac/music/cues.json (audio ở GitHub Release)",
+"dot": "Đợt 8",
+"mota": "Đoạn nhạc cổ cầm/nhị/sáo/trống, tạo bằng ACE-Step trên GitHub."
+},
+"O30": {
+"ten": "Giao tranh #3",
+"nhom": "Nhạc",
+"file": "channels/linh-thu-thuy-mac/music/cues.json (audio ở GitHub Release)",
+"dot": "Đợt 8",
+"mota": "Đoạn nhạc cổ cầm/nhị/sáo/trống, tạo bằng ACE-Step trên GitHub."
+},
+"O31": {
+"ten": "Giao tranh #4",
+"nhom": "Nhạc",
+"file": "channels/linh-thu-thuy-mac/music/cues.json (audio ở GitHub Release)",
+"dot": "Đợt 8",
+"mota": "Đoạn nhạc cổ cầm/nhị/sáo/trống, tạo bằng ACE-Step trên GitHub."
+},
+"O32": {
+"ten": "Huyền ảo #1",
+"nhom": "Nhạc",
+"file": "channels/linh-thu-thuy-mac/music/cues.json (audio ở GitHub Release)",
+"dot": "Đợt 8",
+"mota": "Đoạn nhạc cổ cầm/nhị/sáo/trống, tạo bằng ACE-Step trên GitHub."
+},
+"O33": {
+"ten": "Huyền ảo #2",
+"nhom": "Nhạc",
+"file": "channels/linh-thu-thuy-mac/music/cues.json (audio ở GitHub Release)",
+"dot": "Đợt 8",
+"mota": "Đoạn nhạc cổ cầm/nhị/sáo/trống, tạo bằng ACE-Step trên GitHub."
+},
+"O34": {
+"ten": "Huyền ảo #3",
+"nhom": "Nhạc",
+"file": "channels/linh-thu-thuy-mac/music/cues.json (audio ở GitHub Release)",
+"dot": "Đợt 8",
+"mota": "Đoạn nhạc cổ cầm/nhị/sáo/trống, tạo bằng ACE-Step trên GitHub."
+},
+"O35": {
+"ten": "Làng quê yên bình #1",
+"nhom": "Nhạc",
+"file": "channels/linh-thu-thuy-mac/music/cues.json (audio ở GitHub Release)",
+"dot": "Đợt 8",
+"mota": "Đoạn nhạc cổ cầm/nhị/sáo/trống, tạo bằng ACE-Step trên GitHub."
+},
+"O36": {
+"ten": "Làng quê yên bình #2",
+"nhom": "Nhạc",
+"file": "channels/linh-thu-thuy-mac/music/cues.json (audio ở GitHub Release)",
+"dot": "Đợt 8",
+"mota": "Đoạn nhạc cổ cầm/nhị/sáo/trống, tạo bằng ACE-Step trên GitHub."
+},
+"O37": {
+"ten": "Làng quê yên bình #3",
+"nhom": "Nhạc",
+"file": "channels/linh-thu-thuy-mac/music/cues.json (audio ở GitHub Release)",
+"dot": "Đợt 8",
+"mota": "Đoạn nhạc cổ cầm/nhị/sáo/trống, tạo bằng ACE-Step trên GitHub."
+},
+"O38": {
+"ten": "Kết phim #1",
+"nhom": "Nhạc",
+"file": "channels/linh-thu-thuy-mac/music/cues.json (audio ở GitHub Release)",
+"dot": "Đợt 8",
+"mota": "Đoạn nhạc cổ cầm/nhị/sáo/trống, tạo bằng ACE-Step trên GitHub."
+},
+"O39": {
+"ten": "Kết phim #2",
+"nhom": "Nhạc",
+"file": "channels/linh-thu-thuy-mac/music/cues.json (audio ở GitHub Release)",
+"dot": "Đợt 8",
+"mota": "Đoạn nhạc cổ cầm/nhị/sáo/trống, tạo bằng ACE-Step trên GitHub."
+},
+"O40": {
+"ten": "Kết phim #3",
+"nhom": "Nhạc",
+"file": "channels/linh-thu-thuy-mac/music/cues.json (audio ở GitHub Release)",
+"dot": "Đợt 8",
+"mota": "Đoạn nhạc cổ cầm/nhị/sáo/trống, tạo bằng ACE-Step trên GitHub."
+},
+"P001": {
+"ten": "Thiên nhiên #1",
+"nhom": "Tiếng động",
+"file": "channels/linh-thu-thuy-mac/sfx/recipes.json (sfxkit.py)",
+"dot": "Đợt 8",
+"mota": "Công thức tiếng động trong sfxkit.py hoặc nguồn CC0 có ghi giấy phép."
+},
+"P002": {
+"ten": "Thiên nhiên #2",
+"nhom": "Tiếng động",
+"file": "channels/linh-thu-thuy-mac/sfx/recipes.json (sfxkit.py)",
+"dot": "Đợt 8",
+"mota": "Công thức tiếng động trong sfxkit.py hoặc nguồn CC0 có ghi giấy phép."
+},
+"P003": {
+"ten": "Thiên nhiên #3",
+"nhom": "Tiếng động",
+"file": "channels/linh-thu-thuy-mac/sfx/recipes.json (sfxkit.py)",
+"dot": "Đợt 8",
+"mota": "Công thức tiếng động trong sfxkit.py hoặc nguồn CC0 có ghi giấy phép."
+},
+"P004": {
+"ten": "Thiên nhiên #4",
+"nhom": "Tiếng động",
+"file": "channels/linh-thu-thuy-mac/sfx/recipes.json (sfxkit.py)",
+"dot": "Đợt 8",
+"mota": "Công thức tiếng động trong sfxkit.py hoặc nguồn CC0 có ghi giấy phép."
+},
+"P005": {
+"ten": "Thiên nhiên #5",
+"nhom": "Tiếng động",
+"file": "channels/linh-thu-thuy-mac/sfx/recipes.json (sfxkit.py)",
+"dot": "Đợt 8",
+"mota": "Công thức tiếng động trong sfxkit.py hoặc nguồn CC0 có ghi giấy phép."
+},
+"P006": {
+"ten": "Thiên nhiên #6",
+"nhom": "Tiếng động",
+"file": "channels/linh-thu-thuy-mac/sfx/recipes.json (sfxkit.py)",
+"dot": "Đợt 8",
+"mota": "Công thức tiếng động trong sfxkit.py hoặc nguồn CC0 có ghi giấy phép."
+},
+"P007": {
+"ten": "Thiên nhiên #7",
+"nhom": "Tiếng động",
+"file": "channels/linh-thu-thuy-mac/sfx/recipes.json (sfxkit.py)",
+"dot": "Đợt 8",
+"mota": "Công thức tiếng động trong sfxkit.py hoặc nguồn CC0 có ghi giấy phép."
+},
+"P008": {
+"ten": "Thiên nhiên #8",
+"nhom": "Tiếng động",
+"file": "channels/linh-thu-thuy-mac/sfx/recipes.json (sfxkit.py)",
+"dot": "Đợt 8",
+"mota": "Công thức tiếng động trong sfxkit.py hoặc nguồn CC0 có ghi giấy phép."
+},
+"P009": {
+"ten": "Thiên nhiên #9",
+"nhom": "Tiếng động",
+"file": "channels/linh-thu-thuy-mac/sfx/recipes.json (sfxkit.py)",
+"dot": "Đợt 8",
+"mota": "Công thức tiếng động trong sfxkit.py hoặc nguồn CC0 có ghi giấy phép."
+},
+"P010": {
+"ten": "Thiên nhiên #10",
+"nhom": "Tiếng động",
+"file": "channels/linh-thu-thuy-mac/sfx/recipes.json (sfxkit.py)",
+"dot": "Đợt 8",
+"mota": "Công thức tiếng động trong sfxkit.py hoặc nguồn CC0 có ghi giấy phép."
+},
+"P011": {
+"ten": "Thiên nhiên #11",
+"nhom": "Tiếng động",
+"file": "channels/linh-thu-thuy-mac/sfx/recipes.json (sfxkit.py)",
+"dot": "Đợt 8",
+"mota": "Công thức tiếng động trong sfxkit.py hoặc nguồn CC0 có ghi giấy phép."
+},
+"P012": {
+"ten": "Thiên nhiên #12",
+"nhom": "Tiếng động",
+"file": "channels/linh-thu-thuy-mac/sfx/recipes.json (sfxkit.py)",
+"dot": "Đợt 8",
+"mota": "Công thức tiếng động trong sfxkit.py hoặc nguồn CC0 có ghi giấy phép."
+},
+"P013": {
+"ten": "Thiên nhiên #13",
+"nhom": "Tiếng động",
+"file": "channels/linh-thu-thuy-mac/sfx/recipes.json (sfxkit.py)",
+"dot": "Đợt 8",
+"mota": "Công thức tiếng động trong sfxkit.py hoặc nguồn CC0 có ghi giấy phép."
+},
+"P014": {
+"ten": "Thiên nhiên #14",
+"nhom": "Tiếng động",
+"file": "channels/linh-thu-thuy-mac/sfx/recipes.json (sfxkit.py)",
+"dot": "Đợt 8",
+"mota": "Công thức tiếng động trong sfxkit.py hoặc nguồn CC0 có ghi giấy phép."
+},
+"P015": {
+"ten": "Thiên nhiên #15",
+"nhom": "Tiếng động",
+"file": "channels/linh-thu-thuy-mac/sfx/recipes.json (sfxkit.py)",
+"dot": "Đợt 8",
+"mota": "Công thức tiếng động trong sfxkit.py hoặc nguồn CC0 có ghi giấy phép."
+},
+"P016": {
+"ten": "Thiên nhiên #16",
+"nhom": "Tiếng động",
+"file": "channels/linh-thu-thuy-mac/sfx/recipes.json (sfxkit.py)",
+"dot": "Đợt 8",
+"mota": "Công thức tiếng động trong sfxkit.py hoặc nguồn CC0 có ghi giấy phép."
+},
+"P017": {
+"ten": "Thiên nhiên #17",
+"nhom": "Tiếng động",
+"file": "channels/linh-thu-thuy-mac/sfx/recipes.json (sfxkit.py)",
+"dot": "Đợt 8",
+"mota": "Công thức tiếng động trong sfxkit.py hoặc nguồn CC0 có ghi giấy phép."
+},
+"P018": {
+"ten": "Thiên nhiên #18",
+"nhom": "Tiếng động",
+"file": "channels/linh-thu-thuy-mac/sfx/recipes.json (sfxkit.py)",
+"dot": "Đợt 8",
+"mota": "Công thức tiếng động trong sfxkit.py hoặc nguồn CC0 có ghi giấy phép."
+},
+"P019": {
+"ten": "Thiên nhiên #19",
+"nhom": "Tiếng động",
+"file": "channels/linh-thu-thuy-mac/sfx/recipes.json (sfxkit.py)",
+"dot": "Đợt 8",
+"mota": "Công thức tiếng động trong sfxkit.py hoặc nguồn CC0 có ghi giấy phép."
+},
+"P020": {
+"ten": "Thiên nhiên #20",
+"nhom": "Tiếng động",
+"file": "channels/linh-thu-thuy-mac/sfx/recipes.json (sfxkit.py)",
+"dot": "Đợt 8",
+"mota": "Công thức tiếng động trong sfxkit.py hoặc nguồn CC0 có ghi giấy phép."
+},
+"P021": {
+"ten": "Thiên nhiên #21",
+"nhom": "Tiếng động",
+"file": "channels/linh-thu-thuy-mac/sfx/recipes.json (sfxkit.py)",
+"dot": "Đợt 8",
+"mota": "Công thức tiếng động trong sfxkit.py hoặc nguồn CC0 có ghi giấy phép."
+},
+"P022": {
+"ten": "Thiên nhiên #22",
+"nhom": "Tiếng động",
+"file": "channels/linh-thu-thuy-mac/sfx/recipes.json (sfxkit.py)",
+"dot": "Đợt 8",
+"mota": "Công thức tiếng động trong sfxkit.py hoặc nguồn CC0 có ghi giấy phép."
+},
+"P023": {
+"ten": "Thiên nhiên #23",
+"nhom": "Tiếng động",
+"file": "channels/linh-thu-thuy-mac/sfx/recipes.json (sfxkit.py)",
+"dot": "Đợt 8",
+"mota": "Công thức tiếng động trong sfxkit.py hoặc nguồn CC0 có ghi giấy phép."
+},
+"P024": {
+"ten": "Thiên nhiên #24",
+"nhom": "Tiếng động",
+"file": "channels/linh-thu-thuy-mac/sfx/recipes.json (sfxkit.py)",
+"dot": "Đợt 8",
+"mota": "Công thức tiếng động trong sfxkit.py hoặc nguồn CC0 có ghi giấy phép."
+},
+"P025": {
+"ten": "Thiên nhiên #25",
+"nhom": "Tiếng động",
+"file": "channels/linh-thu-thuy-mac/sfx/recipes.json (sfxkit.py)",
+"dot": "Đợt 8",
+"mota": "Công thức tiếng động trong sfxkit.py hoặc nguồn CC0 có ghi giấy phép."
+},
+"P026": {
+"ten": "Thiên nhiên #26",
+"nhom": "Tiếng động",
+"file": "channels/linh-thu-thuy-mac/sfx/recipes.json (sfxkit.py)",
+"dot": "Đợt 8",
+"mota": "Công thức tiếng động trong sfxkit.py hoặc nguồn CC0 có ghi giấy phép."
+},
+"P027": {
+"ten": "Thiên nhiên #27",
+"nhom": "Tiếng động",
+"file": "channels/linh-thu-thuy-mac/sfx/recipes.json (sfxkit.py)",
+"dot": "Đợt 8",
+"mota": "Công thức tiếng động trong sfxkit.py hoặc nguồn CC0 có ghi giấy phép."
+},
+"P028": {
+"ten": "Thiên nhiên #28",
+"nhom": "Tiếng động",
+"file": "channels/linh-thu-thuy-mac/sfx/recipes.json (sfxkit.py)",
+"dot": "Đợt 8",
+"mota": "Công thức tiếng động trong sfxkit.py hoặc nguồn CC0 có ghi giấy phép."
+},
+"P029": {
+"ten": "Thiên nhiên #29",
+"nhom": "Tiếng động",
+"file": "channels/linh-thu-thuy-mac/sfx/recipes.json (sfxkit.py)",
+"dot": "Đợt 8",
+"mota": "Công thức tiếng động trong sfxkit.py hoặc nguồn CC0 có ghi giấy phép."
+},
+"P030": {
+"ten": "Thiên nhiên #30",
+"nhom": "Tiếng động",
+"file": "channels/linh-thu-thuy-mac/sfx/recipes.json (sfxkit.py)",
+"dot": "Đợt 8",
+"mota": "Công thức tiếng động trong sfxkit.py hoặc nguồn CC0 có ghi giấy phép."
+},
+"P031": {
+"ten": "Thú #1",
+"nhom": "Tiếng động",
+"file": "channels/linh-thu-thuy-mac/sfx/recipes.json (sfxkit.py)",
+"dot": "Đợt 8",
+"mota": "Công thức tiếng động trong sfxkit.py hoặc nguồn CC0 có ghi giấy phép."
+},
+"P032": {
+"ten": "Thú #2",
+"nhom": "Tiếng động",
+"file": "channels/linh-thu-thuy-mac/sfx/recipes.json (sfxkit.py)",
+"dot": "Đợt 8",
+"mota": "Công thức tiếng động trong sfxkit.py hoặc nguồn CC0 có ghi giấy phép."
+},
+"P033": {
+"ten": "Thú #3",
+"nhom": "Tiếng động",
+"file": "channels/linh-thu-thuy-mac/sfx/recipes.json (sfxkit.py)",
+"dot": "Đợt 8",
+"mota": "Công thức tiếng động trong sfxkit.py hoặc nguồn CC0 có ghi giấy phép."
+},
+"P034": {
+"ten": "Thú #4",
+"nhom": "Tiếng động",
+"file": "channels/linh-thu-thuy-mac/sfx/recipes.json (sfxkit.py)",
+"dot": "Đợt 8",
+"mota": "Công thức tiếng động trong sfxkit.py hoặc nguồn CC0 có ghi giấy phép."
+},
+"P035": {
+"ten": "Thú #5",
+"nhom": "Tiếng động",
+"file": "channels/linh-thu-thuy-mac/sfx/recipes.json (sfxkit.py)",
+"dot": "Đợt 8",
+"mota": "Công thức tiếng động trong sfxkit.py hoặc nguồn CC0 có ghi giấy phép."
+},
+"P036": {
+"ten": "Thú #6",
+"nhom": "Tiếng động",
+"file": "channels/linh-thu-thuy-mac/sfx/recipes.json (sfxkit.py)",
+"dot": "Đợt 8",
+"mota": "Công thức tiếng động trong sfxkit.py hoặc nguồn CC0 có ghi giấy phép."
+},
+"P037": {
+"ten": "Thú #7",
+"nhom": "Tiếng động",
+"file": "channels/linh-thu-thuy-mac/sfx/recipes.json (sfxkit.py)",
+"dot": "Đợt 8",
+"mota": "Công thức tiếng động trong sfxkit.py hoặc nguồn CC0 có ghi giấy phép."
+},
+"P038": {
+"ten": "Thú #8",
+"nhom": "Tiếng động",
+"file": "channels/linh-thu-thuy-mac/sfx/recipes.json (sfxkit.py)",
+"dot": "Đợt 8",
+"mota": "Công thức tiếng động trong sfxkit.py hoặc nguồn CC0 có ghi giấy phép."
+},
+"P039": {
+"ten": "Thú #9",
+"nhom": "Tiếng động",
+"file": "channels/linh-thu-thuy-mac/sfx/recipes.json (sfxkit.py)",
+"dot": "Đợt 8",
+"mota": "Công thức tiếng động trong sfxkit.py hoặc nguồn CC0 có ghi giấy phép."
+},
+"P040": {
+"ten": "Thú #10",
+"nhom": "Tiếng động",
+"file": "channels/linh-thu-thuy-mac/sfx/recipes.json (sfxkit.py)",
+"dot": "Đợt 8",
+"mota": "Công thức tiếng động trong sfxkit.py hoặc nguồn CC0 có ghi giấy phép."
+},
+"P041": {
+"ten": "Thú #11",
+"nhom": "Tiếng động",
+"file": "channels/linh-thu-thuy-mac/sfx/recipes.json (sfxkit.py)",
+"dot": "Đợt 8",
+"mota": "Công thức tiếng động trong sfxkit.py hoặc nguồn CC0 có ghi giấy phép."
+},
+"P042": {
+"ten": "Thú #12",
+"nhom": "Tiếng động",
+"file": "channels/linh-thu-thuy-mac/sfx/recipes.json (sfxkit.py)",
+"dot": "Đợt 8",
+"mota": "Công thức tiếng động trong sfxkit.py hoặc nguồn CC0 có ghi giấy phép."
+},
+"P043": {
+"ten": "Thú #13",
+"nhom": "Tiếng động",
+"file": "channels/linh-thu-thuy-mac/sfx/recipes.json (sfxkit.py)",
+"dot": "Đợt 8",
+"mota": "Công thức tiếng động trong sfxkit.py hoặc nguồn CC0 có ghi giấy phép."
+},
+"P044": {
+"ten": "Thú #14",
+"nhom": "Tiếng động",
+"file": "channels/linh-thu-thuy-mac/sfx/recipes.json (sfxkit.py)",
+"dot": "Đợt 8",
+"mota": "Công thức tiếng động trong sfxkit.py hoặc nguồn CC0 có ghi giấy phép."
+},
+"P045": {
+"ten": "Thú #15",
+"nhom": "Tiếng động",
+"file": "channels/linh-thu-thuy-mac/sfx/recipes.json (sfxkit.py)",
+"dot": "Đợt 8",
+"mota": "Công thức tiếng động trong sfxkit.py hoặc nguồn CC0 có ghi giấy phép."
+},
+"P046": {
+"ten": "Thú #16",
+"nhom": "Tiếng động",
+"file": "channels/linh-thu-thuy-mac/sfx/recipes.json (sfxkit.py)",
+"dot": "Đợt 8",
+"mota": "Công thức tiếng động trong sfxkit.py hoặc nguồn CC0 có ghi giấy phép."
+},
+"P047": {
+"ten": "Thú #17",
+"nhom": "Tiếng động",
+"file": "channels/linh-thu-thuy-mac/sfx/recipes.json (sfxkit.py)",
+"dot": "Đợt 8",
+"mota": "Công thức tiếng động trong sfxkit.py hoặc nguồn CC0 có ghi giấy phép."
+},
+"P048": {
+"ten": "Thú #18",
+"nhom": "Tiếng động",
+"file": "channels/linh-thu-thuy-mac/sfx/recipes.json (sfxkit.py)",
+"dot": "Đợt 8",
+"mota": "Công thức tiếng động trong sfxkit.py hoặc nguồn CC0 có ghi giấy phép."
+},
+"P049": {
+"ten": "Thú #19",
+"nhom": "Tiếng động",
+"file": "channels/linh-thu-thuy-mac/sfx/recipes.json (sfxkit.py)",
+"dot": "Đợt 8",
+"mota": "Công thức tiếng động trong sfxkit.py hoặc nguồn CC0 có ghi giấy phép."
+},
+"P050": {
+"ten": "Thú #20",
+"nhom": "Tiếng động",
+"file": "channels/linh-thu-thuy-mac/sfx/recipes.json (sfxkit.py)",
+"dot": "Đợt 8",
+"mota": "Công thức tiếng động trong sfxkit.py hoặc nguồn CC0 có ghi giấy phép."
+},
+"P051": {
+"ten": "Thú #21",
+"nhom": "Tiếng động",
+"file": "channels/linh-thu-thuy-mac/sfx/recipes.json (sfxkit.py)",
+"dot": "Đợt 8",
+"mota": "Công thức tiếng động trong sfxkit.py hoặc nguồn CC0 có ghi giấy phép."
+},
+"P052": {
+"ten": "Thú #22",
+"nhom": "Tiếng động",
+"file": "channels/linh-thu-thuy-mac/sfx/recipes.json (sfxkit.py)",
+"dot": "Đợt 8",
+"mota": "Công thức tiếng động trong sfxkit.py hoặc nguồn CC0 có ghi giấy phép."
+},
+"P053": {
+"ten": "Thú #23",
+"nhom": "Tiếng động",
+"file": "channels/linh-thu-thuy-mac/sfx/recipes.json (sfxkit.py)",
+"dot": "Đợt 8",
+"mota": "Công thức tiếng động trong sfxkit.py hoặc nguồn CC0 có ghi giấy phép."
+},
+"P054": {
+"ten": "Thú #24",
+"nhom": "Tiếng động",
+"file": "channels/linh-thu-thuy-mac/sfx/recipes.json (sfxkit.py)",
+"dot": "Đợt 8",
+"mota": "Công thức tiếng động trong sfxkit.py hoặc nguồn CC0 có ghi giấy phép."
+},
+"P055": {
+"ten": "Thú #25",
+"nhom": "Tiếng động",
+"file": "channels/linh-thu-thuy-mac/sfx/recipes.json (sfxkit.py)",
+"dot": "Đợt 8",
+"mota": "Công thức tiếng động trong sfxkit.py hoặc nguồn CC0 có ghi giấy phép."
+},
+"P056": {
+"ten": "Thú #26",
+"nhom": "Tiếng động",
+"file": "channels/linh-thu-thuy-mac/sfx/recipes.json (sfxkit.py)",
+"dot": "Đợt 8",
+"mota": "Công thức tiếng động trong sfxkit.py hoặc nguồn CC0 có ghi giấy phép."
+},
+"P057": {
+"ten": "Thú #27",
+"nhom": "Tiếng động",
+"file": "channels/linh-thu-thuy-mac/sfx/recipes.json (sfxkit.py)",
+"dot": "Đợt 8",
+"mota": "Công thức tiếng động trong sfxkit.py hoặc nguồn CC0 có ghi giấy phép."
+},
+"P058": {
+"ten": "Thú #28",
+"nhom": "Tiếng động",
+"file": "channels/linh-thu-thuy-mac/sfx/recipes.json (sfxkit.py)",
+"dot": "Đợt 8",
+"mota": "Công thức tiếng động trong sfxkit.py hoặc nguồn CC0 có ghi giấy phép."
+},
+"P059": {
+"ten": "Thú #29",
+"nhom": "Tiếng động",
+"file": "channels/linh-thu-thuy-mac/sfx/recipes.json (sfxkit.py)",
+"dot": "Đợt 8",
+"mota": "Công thức tiếng động trong sfxkit.py hoặc nguồn CC0 có ghi giấy phép."
+},
+"P060": {
+"ten": "Thú #30",
+"nhom": "Tiếng động",
+"file": "channels/linh-thu-thuy-mac/sfx/recipes.json (sfxkit.py)",
+"dot": "Đợt 8",
+"mota": "Công thức tiếng động trong sfxkit.py hoặc nguồn CC0 có ghi giấy phép."
+},
+"P061": {
+"ten": "Thú #31",
+"nhom": "Tiếng động",
+"file": "channels/linh-thu-thuy-mac/sfx/recipes.json (sfxkit.py)",
+"dot": "Đợt 8",
+"mota": "Công thức tiếng động trong sfxkit.py hoặc nguồn CC0 có ghi giấy phép."
+},
+"P062": {
+"ten": "Thú #32",
+"nhom": "Tiếng động",
+"file": "channels/linh-thu-thuy-mac/sfx/recipes.json (sfxkit.py)",
+"dot": "Đợt 8",
+"mota": "Công thức tiếng động trong sfxkit.py hoặc nguồn CC0 có ghi giấy phép."
+},
+"P063": {
+"ten": "Thú #33",
+"nhom": "Tiếng động",
+"file": "channels/linh-thu-thuy-mac/sfx/recipes.json (sfxkit.py)",
+"dot": "Đợt 8",
+"mota": "Công thức tiếng động trong sfxkit.py hoặc nguồn CC0 có ghi giấy phép."
+},
+"P064": {
+"ten": "Thú #34",
+"nhom": "Tiếng động",
+"file": "channels/linh-thu-thuy-mac/sfx/recipes.json (sfxkit.py)",
+"dot": "Đợt 8",
+"mota": "Công thức tiếng động trong sfxkit.py hoặc nguồn CC0 có ghi giấy phép."
+},
+"P065": {
+"ten": "Thú #35",
+"nhom": "Tiếng động",
+"file": "channels/linh-thu-thuy-mac/sfx/recipes.json (sfxkit.py)",
+"dot": "Đợt 8",
+"mota": "Công thức tiếng động trong sfxkit.py hoặc nguồn CC0 có ghi giấy phép."
+},
+"P066": {
+"ten": "Người #1",
+"nhom": "Tiếng động",
+"file": "channels/linh-thu-thuy-mac/sfx/recipes.json (sfxkit.py)",
+"dot": "Đợt 8",
+"mota": "Công thức tiếng động trong sfxkit.py hoặc nguồn CC0 có ghi giấy phép."
+},
+"P067": {
+"ten": "Người #2",
+"nhom": "Tiếng động",
+"file": "channels/linh-thu-thuy-mac/sfx/recipes.json (sfxkit.py)",
+"dot": "Đợt 8",
+"mota": "Công thức tiếng động trong sfxkit.py hoặc nguồn CC0 có ghi giấy phép."
+},
+"P068": {
+"ten": "Người #3",
+"nhom": "Tiếng động",
+"file": "channels/linh-thu-thuy-mac/sfx/recipes.json (sfxkit.py)",
+"dot": "Đợt 8",
+"mota": "Công thức tiếng động trong sfxkit.py hoặc nguồn CC0 có ghi giấy phép."
+},
+"P069": {
+"ten": "Người #4",
+"nhom": "Tiếng động",
+"file": "channels/linh-thu-thuy-mac/sfx/recipes.json (sfxkit.py)",
+"dot": "Đợt 8",
+"mota": "Công thức tiếng động trong sfxkit.py hoặc nguồn CC0 có ghi giấy phép."
+},
+"P070": {
+"ten": "Người #5",
+"nhom": "Tiếng động",
+"file": "channels/linh-thu-thuy-mac/sfx/recipes.json (sfxkit.py)",
+"dot": "Đợt 8",
+"mota": "Công thức tiếng động trong sfxkit.py hoặc nguồn CC0 có ghi giấy phép."
+},
+"P071": {
+"ten": "Người #6",
+"nhom": "Tiếng động",
+"file": "channels/linh-thu-thuy-mac/sfx/recipes.json (sfxkit.py)",
+"dot": "Đợt 8",
+"mota": "Công thức tiếng động trong sfxkit.py hoặc nguồn CC0 có ghi giấy phép."
+},
+"P072": {
+"ten": "Người #7",
+"nhom": "Tiếng động",
+"file": "channels/linh-thu-thuy-mac/sfx/recipes.json (sfxkit.py)",
+"dot": "Đợt 8",
+"mota": "Công thức tiếng động trong sfxkit.py hoặc nguồn CC0 có ghi giấy phép."
+},
+"P073": {
+"ten": "Người #8",
+"nhom": "Tiếng động",
+"file": "channels/linh-thu-thuy-mac/sfx/recipes.json (sfxkit.py)",
+"dot": "Đợt 8",
+"mota": "Công thức tiếng động trong sfxkit.py hoặc nguồn CC0 có ghi giấy phép."
+},
+"P074": {
+"ten": "Người #9",
+"nhom": "Tiếng động",
+"file": "channels/linh-thu-thuy-mac/sfx/recipes.json (sfxkit.py)",
+"dot": "Đợt 8",
+"mota": "Công thức tiếng động trong sfxkit.py hoặc nguồn CC0 có ghi giấy phép."
+},
+"P075": {
+"ten": "Người #10",
+"nhom": "Tiếng động",
+"file": "channels/linh-thu-thuy-mac/sfx/recipes.json (sfxkit.py)",
+"dot": "Đợt 8",
+"mota": "Công thức tiếng động trong sfxkit.py hoặc nguồn CC0 có ghi giấy phép."
+},
+"P076": {
+"ten": "Người #11",
+"nhom": "Tiếng động",
+"file": "channels/linh-thu-thuy-mac/sfx/recipes.json (sfxkit.py)",
+"dot": "Đợt 8",
+"mota": "Công thức tiếng động trong sfxkit.py hoặc nguồn CC0 có ghi giấy phép."
+},
+"P077": {
+"ten": "Người #12",
+"nhom": "Tiếng động",
+"file": "channels/linh-thu-thuy-mac/sfx/recipes.json (sfxkit.py)",
+"dot": "Đợt 8",
+"mota": "Công thức tiếng động trong sfxkit.py hoặc nguồn CC0 có ghi giấy phép."
+},
+"P078": {
+"ten": "Người #13",
+"nhom": "Tiếng động",
+"file": "channels/linh-thu-thuy-mac/sfx/recipes.json (sfxkit.py)",
+"dot": "Đợt 8",
+"mota": "Công thức tiếng động trong sfxkit.py hoặc nguồn CC0 có ghi giấy phép."
+},
+"P079": {
+"ten": "Người #14",
+"nhom": "Tiếng động",
+"file": "channels/linh-thu-thuy-mac/sfx/recipes.json (sfxkit.py)",
+"dot": "Đợt 8",
+"mota": "Công thức tiếng động trong sfxkit.py hoặc nguồn CC0 có ghi giấy phép."
+},
+"P080": {
+"ten": "Người #15",
+"nhom": "Tiếng động",
+"file": "channels/linh-thu-thuy-mac/sfx/recipes.json (sfxkit.py)",
+"dot": "Đợt 8",
+"mota": "Công thức tiếng động trong sfxkit.py hoặc nguồn CC0 có ghi giấy phép."
+},
+"P081": {
+"ten": "Người #16",
+"nhom": "Tiếng động",
+"file": "channels/linh-thu-thuy-mac/sfx/recipes.json (sfxkit.py)",
+"dot": "Đợt 8",
+"mota": "Công thức tiếng động trong sfxkit.py hoặc nguồn CC0 có ghi giấy phép."
+},
+"P082": {
+"ten": "Người #17",
+"nhom": "Tiếng động",
+"file": "channels/linh-thu-thuy-mac/sfx/recipes.json (sfxkit.py)",
+"dot": "Đợt 8",
+"mota": "Công thức tiếng động trong sfxkit.py hoặc nguồn CC0 có ghi giấy phép."
+},
+"P083": {
+"ten": "Người #18",
+"nhom": "Tiếng động",
+"file": "channels/linh-thu-thuy-mac/sfx/recipes.json (sfxkit.py)",
+"dot": "Đợt 8",
+"mota": "Công thức tiếng động trong sfxkit.py hoặc nguồn CC0 có ghi giấy phép."
+},
+"P084": {
+"ten": "Người #19",
+"nhom": "Tiếng động",
+"file": "channels/linh-thu-thuy-mac/sfx/recipes.json (sfxkit.py)",
+"dot": "Đợt 8",
+"mota": "Công thức tiếng động trong sfxkit.py hoặc nguồn CC0 có ghi giấy phép."
+},
+"P085": {
+"ten": "Người #20",
+"nhom": "Tiếng động",
+"file": "channels/linh-thu-thuy-mac/sfx/recipes.json (sfxkit.py)",
+"dot": "Đợt 8",
+"mota": "Công thức tiếng động trong sfxkit.py hoặc nguồn CC0 có ghi giấy phép."
+},
+"P086": {
+"ten": "Người #21",
+"nhom": "Tiếng động",
+"file": "channels/linh-thu-thuy-mac/sfx/recipes.json (sfxkit.py)",
+"dot": "Đợt 8",
+"mota": "Công thức tiếng động trong sfxkit.py hoặc nguồn CC0 có ghi giấy phép."
+},
+"P087": {
+"ten": "Người #22",
+"nhom": "Tiếng động",
+"file": "channels/linh-thu-thuy-mac/sfx/recipes.json (sfxkit.py)",
+"dot": "Đợt 8",
+"mota": "Công thức tiếng động trong sfxkit.py hoặc nguồn CC0 có ghi giấy phép."
+},
+"P088": {
+"ten": "Người #23",
+"nhom": "Tiếng động",
+"file": "channels/linh-thu-thuy-mac/sfx/recipes.json (sfxkit.py)",
+"dot": "Đợt 8",
+"mota": "Công thức tiếng động trong sfxkit.py hoặc nguồn CC0 có ghi giấy phép."
+},
+"P089": {
+"ten": "Người #24",
+"nhom": "Tiếng động",
+"file": "channels/linh-thu-thuy-mac/sfx/recipes.json (sfxkit.py)",
+"dot": "Đợt 8",
+"mota": "Công thức tiếng động trong sfxkit.py hoặc nguồn CC0 có ghi giấy phép."
+},
+"P090": {
+"ten": "Người #25",
+"nhom": "Tiếng động",
+"file": "channels/linh-thu-thuy-mac/sfx/recipes.json (sfxkit.py)",
+"dot": "Đợt 8",
+"mota": "Công thức tiếng động trong sfxkit.py hoặc nguồn CC0 có ghi giấy phép."
+},
+"P091": {
+"ten": "Đồ vật #1",
+"nhom": "Tiếng động",
+"file": "channels/linh-thu-thuy-mac/sfx/recipes.json (sfxkit.py)",
+"dot": "Đợt 8",
+"mota": "Công thức tiếng động trong sfxkit.py hoặc nguồn CC0 có ghi giấy phép."
+},
+"P092": {
+"ten": "Đồ vật #2",
+"nhom": "Tiếng động",
+"file": "channels/linh-thu-thuy-mac/sfx/recipes.json (sfxkit.py)",
+"dot": "Đợt 8",
+"mota": "Công thức tiếng động trong sfxkit.py hoặc nguồn CC0 có ghi giấy phép."
+},
+"P093": {
+"ten": "Đồ vật #3",
+"nhom": "Tiếng động",
+"file": "channels/linh-thu-thuy-mac/sfx/recipes.json (sfxkit.py)",
+"dot": "Đợt 8",
+"mota": "Công thức tiếng động trong sfxkit.py hoặc nguồn CC0 có ghi giấy phép."
+},
+"P094": {
+"ten": "Đồ vật #4",
+"nhom": "Tiếng động",
+"file": "channels/linh-thu-thuy-mac/sfx/recipes.json (sfxkit.py)",
+"dot": "Đợt 8",
+"mota": "Công thức tiếng động trong sfxkit.py hoặc nguồn CC0 có ghi giấy phép."
+},
+"P095": {
+"ten": "Đồ vật #5",
+"nhom": "Tiếng động",
+"file": "channels/linh-thu-thuy-mac/sfx/recipes.json (sfxkit.py)",
+"dot": "Đợt 8",
+"mota": "Công thức tiếng động trong sfxkit.py hoặc nguồn CC0 có ghi giấy phép."
+},
+"P096": {
+"ten": "Đồ vật #6",
+"nhom": "Tiếng động",
+"file": "channels/linh-thu-thuy-mac/sfx/recipes.json (sfxkit.py)",
+"dot": "Đợt 8",
+"mota": "Công thức tiếng động trong sfxkit.py hoặc nguồn CC0 có ghi giấy phép."
+},
+"P097": {
+"ten": "Đồ vật #7",
+"nhom": "Tiếng động",
+"file": "channels/linh-thu-thuy-mac/sfx/recipes.json (sfxkit.py)",
+"dot": "Đợt 8",
+"mota": "Công thức tiếng động trong sfxkit.py hoặc nguồn CC0 có ghi giấy phép."
+},
+"P098": {
+"ten": "Đồ vật #8",
+"nhom": "Tiếng động",
+"file": "channels/linh-thu-thuy-mac/sfx/recipes.json (sfxkit.py)",
+"dot": "Đợt 8",
+"mota": "Công thức tiếng động trong sfxkit.py hoặc nguồn CC0 có ghi giấy phép."
+},
+"P099": {
+"ten": "Đồ vật #9",
+"nhom": "Tiếng động",
+"file": "channels/linh-thu-thuy-mac/sfx/recipes.json (sfxkit.py)",
+"dot": "Đợt 8",
+"mota": "Công thức tiếng động trong sfxkit.py hoặc nguồn CC0 có ghi giấy phép."
+},
+"P100": {
+"ten": "Đồ vật #10",
+"nhom": "Tiếng động",
+"file": "channels/linh-thu-thuy-mac/sfx/recipes.json (sfxkit.py)",
+"dot": "Đợt 8",
+"mota": "Công thức tiếng động trong sfxkit.py hoặc nguồn CC0 có ghi giấy phép."
+},
+"P101": {
+"ten": "Đồ vật #11",
+"nhom": "Tiếng động",
+"file": "channels/linh-thu-thuy-mac/sfx/recipes.json (sfxkit.py)",
+"dot": "Đợt 8",
+"mota": "Công thức tiếng động trong sfxkit.py hoặc nguồn CC0 có ghi giấy phép."
+},
+"P102": {
+"ten": "Đồ vật #12",
+"nhom": "Tiếng động",
+"file": "channels/linh-thu-thuy-mac/sfx/recipes.json (sfxkit.py)",
+"dot": "Đợt 8",
+"mota": "Công thức tiếng động trong sfxkit.py hoặc nguồn CC0 có ghi giấy phép."
+},
+"P103": {
+"ten": "Đồ vật #13",
+"nhom": "Tiếng động",
+"file": "channels/linh-thu-thuy-mac/sfx/recipes.json (sfxkit.py)",
+"dot": "Đợt 8",
+"mota": "Công thức tiếng động trong sfxkit.py hoặc nguồn CC0 có ghi giấy phép."
+},
+"P104": {
+"ten": "Đồ vật #14",
+"nhom": "Tiếng động",
+"file": "channels/linh-thu-thuy-mac/sfx/recipes.json (sfxkit.py)",
+"dot": "Đợt 8",
+"mota": "Công thức tiếng động trong sfxkit.py hoặc nguồn CC0 có ghi giấy phép."
+},
+"P105": {
+"ten": "Đồ vật #15",
+"nhom": "Tiếng động",
+"file": "channels/linh-thu-thuy-mac/sfx/recipes.json (sfxkit.py)",
+"dot": "Đợt 8",
+"mota": "Công thức tiếng động trong sfxkit.py hoặc nguồn CC0 có ghi giấy phép."
+},
+"P106": {
+"ten": "Đồ vật #16",
+"nhom": "Tiếng động",
+"file": "channels/linh-thu-thuy-mac/sfx/recipes.json (sfxkit.py)",
+"dot": "Đợt 8",
+"mota": "Công thức tiếng động trong sfxkit.py hoặc nguồn CC0 có ghi giấy phép."
+},
+"P107": {
+"ten": "Đồ vật #17",
+"nhom": "Tiếng động",
+"file": "channels/linh-thu-thuy-mac/sfx/recipes.json (sfxkit.py)",
+"dot": "Đợt 8",
+"mota": "Công thức tiếng động trong sfxkit.py hoặc nguồn CC0 có ghi giấy phép."
+},
+"P108": {
+"ten": "Đồ vật #18",
+"nhom": "Tiếng động",
+"file": "channels/linh-thu-thuy-mac/sfx/recipes.json (sfxkit.py)",
+"dot": "Đợt 8",
+"mota": "Công thức tiếng động trong sfxkit.py hoặc nguồn CC0 có ghi giấy phép."
+},
+"P109": {
+"ten": "Đồ vật #19",
+"nhom": "Tiếng động",
+"file": "channels/linh-thu-thuy-mac/sfx/recipes.json (sfxkit.py)",
+"dot": "Đợt 8",
+"mota": "Công thức tiếng động trong sfxkit.py hoặc nguồn CC0 có ghi giấy phép."
+},
+"P110": {
+"ten": "Đồ vật #20",
+"nhom": "Tiếng động",
+"file": "channels/linh-thu-thuy-mac/sfx/recipes.json (sfxkit.py)",
+"dot": "Đợt 8",
+"mota": "Công thức tiếng động trong sfxkit.py hoặc nguồn CC0 có ghi giấy phép."
+},
+"P111": {
+"ten": "Đồ vật #21",
+"nhom": "Tiếng động",
+"file": "channels/linh-thu-thuy-mac/sfx/recipes.json (sfxkit.py)",
+"dot": "Đợt 8",
+"mota": "Công thức tiếng động trong sfxkit.py hoặc nguồn CC0 có ghi giấy phép."
+},
+"P112": {
+"ten": "Đồ vật #22",
+"nhom": "Tiếng động",
+"file": "channels/linh-thu-thuy-mac/sfx/recipes.json (sfxkit.py)",
+"dot": "Đợt 8",
+"mota": "Công thức tiếng động trong sfxkit.py hoặc nguồn CC0 có ghi giấy phép."
+},
+"P113": {
+"ten": "Đồ vật #23",
+"nhom": "Tiếng động",
+"file": "channels/linh-thu-thuy-mac/sfx/recipes.json (sfxkit.py)",
+"dot": "Đợt 8",
+"mota": "Công thức tiếng động trong sfxkit.py hoặc nguồn CC0 có ghi giấy phép."
+},
+"P114": {
+"ten": "Đồ vật #24",
+"nhom": "Tiếng động",
+"file": "channels/linh-thu-thuy-mac/sfx/recipes.json (sfxkit.py)",
+"dot": "Đợt 8",
+"mota": "Công thức tiếng động trong sfxkit.py hoặc nguồn CC0 có ghi giấy phép."
+},
+"P115": {
+"ten": "Đồ vật #25",
+"nhom": "Tiếng động",
+"file": "channels/linh-thu-thuy-mac/sfx/recipes.json (sfxkit.py)",
+"dot": "Đợt 8",
+"mota": "Công thức tiếng động trong sfxkit.py hoặc nguồn CC0 có ghi giấy phép."
+},
+"P116": {
+"ten": "Đồ vật #26",
+"nhom": "Tiếng động",
+"file": "channels/linh-thu-thuy-mac/sfx/recipes.json (sfxkit.py)",
+"dot": "Đợt 8",
+"mota": "Công thức tiếng động trong sfxkit.py hoặc nguồn CC0 có ghi giấy phép."
+},
+"P117": {
+"ten": "Đồ vật #27",
+"nhom": "Tiếng động",
+"file": "channels/linh-thu-thuy-mac/sfx/recipes.json (sfxkit.py)",
+"dot": "Đợt 8",
+"mota": "Công thức tiếng động trong sfxkit.py hoặc nguồn CC0 có ghi giấy phép."
+},
+"P118": {
+"ten": "Đồ vật #28",
+"nhom": "Tiếng động",
+"file": "channels/linh-thu-thuy-mac/sfx/recipes.json (sfxkit.py)",
+"dot": "Đợt 8",
+"mota": "Công thức tiếng động trong sfxkit.py hoặc nguồn CC0 có ghi giấy phép."
+},
+"P119": {
+"ten": "Đồ vật #29",
+"nhom": "Tiếng động",
+"file": "channels/linh-thu-thuy-mac/sfx/recipes.json (sfxkit.py)",
+"dot": "Đợt 8",
+"mota": "Công thức tiếng động trong sfxkit.py hoặc nguồn CC0 có ghi giấy phép."
+},
+"P120": {
+"ten": "Đồ vật #30",
+"nhom": "Tiếng động",
+"file": "channels/linh-thu-thuy-mac/sfx/recipes.json (sfxkit.py)",
+"dot": "Đợt 8",
+"mota": "Công thức tiếng động trong sfxkit.py hoặc nguồn CC0 có ghi giấy phép."
+},
+"P121": {
+"ten": "Đồ vật #31",
+"nhom": "Tiếng động",
+"file": "channels/linh-thu-thuy-mac/sfx/recipes.json (sfxkit.py)",
+"dot": "Đợt 8",
+"mota": "Công thức tiếng động trong sfxkit.py hoặc nguồn CC0 có ghi giấy phép."
+},
+"P122": {
+"ten": "Đồ vật #32",
+"nhom": "Tiếng động",
+"file": "channels/linh-thu-thuy-mac/sfx/recipes.json (sfxkit.py)",
+"dot": "Đợt 8",
+"mota": "Công thức tiếng động trong sfxkit.py hoặc nguồn CC0 có ghi giấy phép."
+},
+"P123": {
+"ten": "Đồ vật #33",
+"nhom": "Tiếng động",
+"file": "channels/linh-thu-thuy-mac/sfx/recipes.json (sfxkit.py)",
+"dot": "Đợt 8",
+"mota": "Công thức tiếng động trong sfxkit.py hoặc nguồn CC0 có ghi giấy phép."
+},
+"P124": {
+"ten": "Đồ vật #34",
+"nhom": "Tiếng động",
+"file": "channels/linh-thu-thuy-mac/sfx/recipes.json (sfxkit.py)",
+"dot": "Đợt 8",
+"mota": "Công thức tiếng động trong sfxkit.py hoặc nguồn CC0 có ghi giấy phép."
+},
+"P125": {
+"ten": "Đồ vật #35",
+"nhom": "Tiếng động",
+"file": "channels/linh-thu-thuy-mac/sfx/recipes.json (sfxkit.py)",
+"dot": "Đợt 8",
+"mota": "Công thức tiếng động trong sfxkit.py hoặc nguồn CC0 có ghi giấy phép."
+},
+"P126": {
+"ten": "Thần kỳ và nhấn cảnh #1",
+"nhom": "Tiếng động",
+"file": "channels/linh-thu-thuy-mac/sfx/recipes.json (sfxkit.py)",
+"dot": "Đợt 8",
+"mota": "Công thức tiếng động trong sfxkit.py hoặc nguồn CC0 có ghi giấy phép."
+},
+"P127": {
+"ten": "Thần kỳ và nhấn cảnh #2",
+"nhom": "Tiếng động",
+"file": "channels/linh-thu-thuy-mac/sfx/recipes.json (sfxkit.py)",
+"dot": "Đợt 8",
+"mota": "Công thức tiếng động trong sfxkit.py hoặc nguồn CC0 có ghi giấy phép."
+},
+"P128": {
+"ten": "Thần kỳ và nhấn cảnh #3",
+"nhom": "Tiếng động",
+"file": "channels/linh-thu-thuy-mac/sfx/recipes.json (sfxkit.py)",
+"dot": "Đợt 8",
+"mota": "Công thức tiếng động trong sfxkit.py hoặc nguồn CC0 có ghi giấy phép."
+},
+"P129": {
+"ten": "Thần kỳ và nhấn cảnh #4",
+"nhom": "Tiếng động",
+"file": "channels/linh-thu-thuy-mac/sfx/recipes.json (sfxkit.py)",
+"dot": "Đợt 8",
+"mota": "Công thức tiếng động trong sfxkit.py hoặc nguồn CC0 có ghi giấy phép."
+},
+"P130": {
+"ten": "Thần kỳ và nhấn cảnh #5",
+"nhom": "Tiếng động",
+"file": "channels/linh-thu-thuy-mac/sfx/recipes.json (sfxkit.py)",
+"dot": "Đợt 8",
+"mota": "Công thức tiếng động trong sfxkit.py hoặc nguồn CC0 có ghi giấy phép."
+},
+"P131": {
+"ten": "Thần kỳ và nhấn cảnh #6",
+"nhom": "Tiếng động",
+"file": "channels/linh-thu-thuy-mac/sfx/recipes.json (sfxkit.py)",
+"dot": "Đợt 8",
+"mota": "Công thức tiếng động trong sfxkit.py hoặc nguồn CC0 có ghi giấy phép."
+},
+"P132": {
+"ten": "Thần kỳ và nhấn cảnh #7",
+"nhom": "Tiếng động",
+"file": "channels/linh-thu-thuy-mac/sfx/recipes.json (sfxkit.py)",
+"dot": "Đợt 8",
+"mota": "Công thức tiếng động trong sfxkit.py hoặc nguồn CC0 có ghi giấy phép."
+},
+"P133": {
+"ten": "Thần kỳ và nhấn cảnh #8",
+"nhom": "Tiếng động",
+"file": "channels/linh-thu-thuy-mac/sfx/recipes.json (sfxkit.py)",
+"dot": "Đợt 8",
+"mota": "Công thức tiếng động trong sfxkit.py hoặc nguồn CC0 có ghi giấy phép."
+},
+"P134": {
+"ten": "Thần kỳ và nhấn cảnh #9",
+"nhom": "Tiếng động",
+"file": "channels/linh-thu-thuy-mac/sfx/recipes.json (sfxkit.py)",
+"dot": "Đợt 8",
+"mota": "Công thức tiếng động trong sfxkit.py hoặc nguồn CC0 có ghi giấy phép."
+},
+"P135": {
+"ten": "Thần kỳ và nhấn cảnh #10",
+"nhom": "Tiếng động",
+"file": "channels/linh-thu-thuy-mac/sfx/recipes.json (sfxkit.py)",
+"dot": "Đợt 8",
+"mota": "Công thức tiếng động trong sfxkit.py hoặc nguồn CC0 có ghi giấy phép."
+},
+"P136": {
+"ten": "Thần kỳ và nhấn cảnh #11",
+"nhom": "Tiếng động",
+"file": "channels/linh-thu-thuy-mac/sfx/recipes.json (sfxkit.py)",
+"dot": "Đợt 8",
+"mota": "Công thức tiếng động trong sfxkit.py hoặc nguồn CC0 có ghi giấy phép."
+},
+"P137": {
+"ten": "Thần kỳ và nhấn cảnh #12",
+"nhom": "Tiếng động",
+"file": "channels/linh-thu-thuy-mac/sfx/recipes.json (sfxkit.py)",
+"dot": "Đợt 8",
+"mota": "Công thức tiếng động trong sfxkit.py hoặc nguồn CC0 có ghi giấy phép."
+},
+"P138": {
+"ten": "Thần kỳ và nhấn cảnh #13",
+"nhom": "Tiếng động",
+"file": "channels/linh-thu-thuy-mac/sfx/recipes.json (sfxkit.py)",
+"dot": "Đợt 8",
+"mota": "Công thức tiếng động trong sfxkit.py hoặc nguồn CC0 có ghi giấy phép."
+},
+"P139": {
+"ten": "Thần kỳ và nhấn cảnh #14",
+"nhom": "Tiếng động",
+"file": "channels/linh-thu-thuy-mac/sfx/recipes.json (sfxkit.py)",
+"dot": "Đợt 8",
+"mota": "Công thức tiếng động trong sfxkit.py hoặc nguồn CC0 có ghi giấy phép."
+},
+"P140": {
+"ten": "Thần kỳ và nhấn cảnh #15",
+"nhom": "Tiếng động",
+"file": "channels/linh-thu-thuy-mac/sfx/recipes.json (sfxkit.py)",
+"dot": "Đợt 8",
+"mota": "Công thức tiếng động trong sfxkit.py hoặc nguồn CC0 có ghi giấy phép."
+},
+"P141": {
+"ten": "Thần kỳ và nhấn cảnh #16",
+"nhom": "Tiếng động",
+"file": "channels/linh-thu-thuy-mac/sfx/recipes.json (sfxkit.py)",
+"dot": "Đợt 8",
+"mota": "Công thức tiếng động trong sfxkit.py hoặc nguồn CC0 có ghi giấy phép."
+},
+"P142": {
+"ten": "Thần kỳ và nhấn cảnh #17",
+"nhom": "Tiếng động",
+"file": "channels/linh-thu-thuy-mac/sfx/recipes.json (sfxkit.py)",
+"dot": "Đợt 8",
+"mota": "Công thức tiếng động trong sfxkit.py hoặc nguồn CC0 có ghi giấy phép."
+},
+"P143": {
+"ten": "Thần kỳ và nhấn cảnh #18",
+"nhom": "Tiếng động",
+"file": "channels/linh-thu-thuy-mac/sfx/recipes.json (sfxkit.py)",
+"dot": "Đợt 8",
+"mota": "Công thức tiếng động trong sfxkit.py hoặc nguồn CC0 có ghi giấy phép."
+},
+"P144": {
+"ten": "Thần kỳ và nhấn cảnh #19",
+"nhom": "Tiếng động",
+"file": "channels/linh-thu-thuy-mac/sfx/recipes.json (sfxkit.py)",
+"dot": "Đợt 8",
+"mota": "Công thức tiếng động trong sfxkit.py hoặc nguồn CC0 có ghi giấy phép."
+},
+"P145": {
+"ten": "Thần kỳ và nhấn cảnh #20",
+"nhom": "Tiếng động",
+"file": "channels/linh-thu-thuy-mac/sfx/recipes.json (sfxkit.py)",
+"dot": "Đợt 8",
+"mota": "Công thức tiếng động trong sfxkit.py hoặc nguồn CC0 có ghi giấy phép."
+},
+"P146": {
+"ten": "Thần kỳ và nhấn cảnh #21",
+"nhom": "Tiếng động",
+"file": "channels/linh-thu-thuy-mac/sfx/recipes.json (sfxkit.py)",
+"dot": "Đợt 8",
+"mota": "Công thức tiếng động trong sfxkit.py hoặc nguồn CC0 có ghi giấy phép."
+},
+"P147": {
+"ten": "Thần kỳ và nhấn cảnh #22",
+"nhom": "Tiếng động",
+"file": "channels/linh-thu-thuy-mac/sfx/recipes.json (sfxkit.py)",
+"dot": "Đợt 8",
+"mota": "Công thức tiếng động trong sfxkit.py hoặc nguồn CC0 có ghi giấy phép."
+},
+"P148": {
+"ten": "Thần kỳ và nhấn cảnh #23",
+"nhom": "Tiếng động",
+"file": "channels/linh-thu-thuy-mac/sfx/recipes.json (sfxkit.py)",
+"dot": "Đợt 8",
+"mota": "Công thức tiếng động trong sfxkit.py hoặc nguồn CC0 có ghi giấy phép."
+},
+"P149": {
+"ten": "Thần kỳ và nhấn cảnh #24",
+"nhom": "Tiếng động",
+"file": "channels/linh-thu-thuy-mac/sfx/recipes.json (sfxkit.py)",
+"dot": "Đợt 8",
+"mota": "Công thức tiếng động trong sfxkit.py hoặc nguồn CC0 có ghi giấy phép."
+},
+"P150": {
+"ten": "Thần kỳ và nhấn cảnh #25",
+"nhom": "Tiếng động",
+"file": "channels/linh-thu-thuy-mac/sfx/recipes.json (sfxkit.py)",
+"dot": "Đợt 8",
+"mota": "Công thức tiếng động trong sfxkit.py hoặc nguồn CC0 có ghi giấy phép."
+}
+}

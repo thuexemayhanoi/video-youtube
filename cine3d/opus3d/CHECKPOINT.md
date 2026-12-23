@@ -80,3 +80,7 @@ Drive: `Video YouTube - Thành phẩm/Cine3D – test 5 phong cách 3D (Cây Kh�
 ## Song song với engine `cine3d/` (phiên Claude khác, cùng ngày)
 Repo đã có engine Cine3D riêng ở `cine3d/` (film.json, rig kid/bot, Kokoro tiếng Anh). Bộ này nằm ở `cine3d/opus3d/`, không sửa file nào của engine kia.
 **Chờ Tổng Thống chọn**: giữ cả hai, hay hợp nhất (gợi ý: dùng `opus3d` cho phim cổ tích tiếng Việt; lấy `render_queue`/Blender bridge/grades sang engine kia nếu muốn).
+
+## Kho tài sản Linh Thú (557 món, nhánh claude/loving-hamilton-c45ulk)
+Sổ: `channels/linh-thu-thuy-mac/DANH_MUC_TAI_SAN_557.xlsx`. Mã nguồn: `engine/kit/linhthu/`. Xem một món: `node tools/qa_assets.mjs D01` → `qa/assets/D01.jpg`. Đánh dấu: `tools/so_tai_san.py`.
+- 2026-12-23 · B1–B6 (6 dạng thân) + A08 (sổ, bảng mẫu) QA đạt. Lõi: sdf (nặn khối), chain (dây thân), head, wing, tail, horn, biped, postbw.

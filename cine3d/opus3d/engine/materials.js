@@ -91,6 +91,8 @@ export function makeMaterials(P, { texBase = '_kit/assets/tex/', manager } = {})
           sheenColor: c.clone().lerp(new THREE.Color('#ffffff'), .4), clearcoat: k.clearcoat || 0, clearcoatRoughness: .25, side });
       } else m = new THREE.MeshStandardMaterial({ color: c, roughness: k.rough, metalness: k.metal || 0, side });
       if (kind === 'gold') { m.emissive = tone('#8a5a06'); m.emissiveIntensity = .25; }
+    } else if (S === 'soft') {   // Linh Thú: MeshStandard rút gọn cho CPU
+      m = new THREE.MeshStandardMaterial({ color: c, roughness: k.metal ? .42 : Math.max(.25, k.rough), metalness: k.metal ? .35 : 0, side });
     } else if (S === 'clay') {
       const glossy = kind === 'eye' || kind === 'pupil';
       m = new THREE.MeshPhysicalMaterial({ color: c, roughness: glossy ? .15 : .62, metalness: kind === 'gold' ? .55 : 0,
