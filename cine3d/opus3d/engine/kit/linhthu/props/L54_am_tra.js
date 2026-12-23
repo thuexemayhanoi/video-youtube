@@ -1,0 +1,3 @@
+// L54 · Ấm trà: ấm tử sa và bốn chén trên khay gỗ; bám quai ấm.
+import { am, chen, vat } from './_vat.js';
+export const asset = vat('L54', 'Ấm trà', K => { K.hop('go', .3, [.03, .012, 0], [.44, .024, .26]); for (const s of [1, -1]) K.hop('go', .26, [.03, .03, s * .125], [.44, .022, .012]).hop('go', .26, [.03 + s * .216, .03, 0], [.012, .022, .26]); for (let i = 0; i < 11; i++) K.hop('go', .16, [-.16 + i * .038, .0245, 0], [.004, .001, .23]); am(K.o([-.05, .024, 0]), 1.05, .32); for (const [x, z] of [[.12, .07], [.19, .02], [.12, -.03], [.19, -.08]]) chen(K.o([x, .024, z]), .82, .95); }, { ds: .4, bam: [-.18, .1, 0], views: [{ az: .4, el: .35 }, { az: 0, el: .1, nhan: 'trước' }, { az: -.9, el: .3, nhan: 'quai ấm', loc: [-.08, .09, 0], r: .15 }] });

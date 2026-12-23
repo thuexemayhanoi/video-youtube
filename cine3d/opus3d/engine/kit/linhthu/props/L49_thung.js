@@ -1,0 +1,4 @@
+// L49 · Thúng: thúng tròn cạp mây đầy thóc; bám cạp thúng.
+import { PI, R1, THREE, danTre, vat } from './_vat.js';
+const HAT = new THREE.SphereGeometry(1, 6, 4);
+export const asset = vat('L49', 'Thúng', K => { danTre(K, [[.17, 0], [.24, .06], [.29, .15], [.31, .23]], 30, 10, .56); for (const y of [.225, .205]) K.h('go', new THREE.TorusGeometry(.312, .011, 7, 56), .44, [0, y, 0], [PI / 2, 0, 0]); for (let i = 0; i < 40; i++) K.h('go', new THREE.TorusGeometry(.02, .003, 5, 10), .3, [Math.cos(i * .157) * .312, .215, Math.sin(i * .157) * .312], [0, -i * .157, 0]); K.tien('vai', .66, [[.3, .19], [.2, .235], [.1, .262], [0, .27]], [0, 0, 0], 40); for (let i = 0; i < 700; i++) { const a = R1(i) * 6.283, r = .29 * Math.sqrt(R1(i + 900)); K.h('vai', HAT, .55 + .4 * R1(i + 5), [Math.cos(a) * r, .272 - .075 * Math.pow(r / .29, 1.7) + .004, Math.sin(a) * r], [0, i, .4 * R1(i + 7)], [.0085, .0035, .0035]); } }, { ds: .5, bam: [.31, .215, 0] });

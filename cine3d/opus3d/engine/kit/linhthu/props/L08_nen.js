@@ -1,0 +1,3 @@
+// L08 · Nến: cây nến trên chân đồng, cụm nến cháy dở; bám thân chân nến.
+import { chanNen, nen, vat } from './_vat.js';
+export const asset = vat('L08', 'Nến', K => { chanNen(K, .34, { nen: .2 }); for (const [x, z, h] of [[.19, .05, .12], [.24, -.04, .08], [.15, -.09, .16]]) { nen(K.o([x, .012, z], 0, [1.5, 1, 1.5]), h); K.tien('vai', .86, [[0, .014], [.045, .012], [.05, 0]].reverse(), [x, 0, z], 16); } K.tien('gom', .22, [[.14, 0], [.15, .014], [.13, .01], [0, .008]], [.195, -.002, -.025], 26); }, { bam: [0, .17, 0], mood: 'dem', moodO: { hI: .5, kI: 1.6 }, den: [[0, .66, .04, .5, 2], [.19, .26, .06, .35, 1.6]] });

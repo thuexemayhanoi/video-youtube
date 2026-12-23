@@ -1,0 +1,3 @@
+// L76 · Bùa giấy: năm lá bùa giấy bay, nét chu sa và ấn; bám mép lá bùa.
+import { V, veBua, vat } from './_vat.js';
+export const asset = vat('L76', 'Bùa giấy', K => { for (let i = 0; i < 5; i++) { const a = (i - 2) * .42, Q = K.o([Math.sin(a) * .34, .04 + .07 * Math.cos(i * 2.2) + .1 * (i % 2), Math.cos(a) * .3 - .3], [.12 * Math.sin(i * 3), a * .8, -.16 * (i - 2) + .06 * Math.sin(i)]); Q.anh(veBua(i + 1), .1, .26, [0, 0, 0], [0, 0, 0], { px: 192, nu: 6, nv: 16, f: (u, v) => V((u - .5) * .1, (v - .5) * .26, .022 * Math.sin(v * 4 + i) + .01 * Math.sin(u * 3 + i)) }); } }, { ds: .3, bam: [0, -.05, 0], treo: .1, views: [{ az: .3, el: .1 }, { az: 0, el: .04, nhan: 'trước', loc: [0, .04, 0], r: .16 }, { az: 2.7, el: .1, nhan: 'sau' }] });

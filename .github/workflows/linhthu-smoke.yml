@@ -34,7 +34,7 @@ jobs:
         run: |
           [ -f "$LIB/core/render/video.mjs" ] || { git clone -q --filter=blob:none --no-checkout https://github.com/lemomo-ai/lemo-opuscar.git "$LIB"; cd "$LIB" && git sparse-checkout set --no-cone '/*' '!/styles/*/demo/' && git checkout -q "$LEMO_REF"; }
           cd "$LIB" && ([ -d node_modules ] || npm ci --omit=dev) && node node_modules/playwright-core/cli.js install --with-deps chromium-headless-shell >/dev/null
-          sudo apt-get -qq install -y ffmpeg fonts-noto-core >/dev/null
+          sudo apt-get -qq update && sudo apt-get -qq install -y ffmpeg fonts-noto-core >/dev/null
       - run: sh cine3d/opus3d/tools/fetch_assets.sh || true
       - name: Bảng mẫu tài sản
         run: |
@@ -55,6 +55,6 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/download-artifact@v4
         with: { path: cine3d/opus3d/films/_ci/renders, pattern: "phan-*", merge-multiple: true }
-      - run: sudo apt-get -qq install -y ffmpeg >/dev/null; cd cine3d/opus3d && node tools/chia_doan.mjs ghep films/_ci
+      - run: sudo apt-get -qq update; sudo apt-get -qq install -y ffmpeg >/dev/null; cd cine3d/opus3d && node tools/chia_doan.mjs ghep films/_ci
       - uses: actions/upload-artifact@v4
         with: { name: phim-thu, path: cine3d/opus3d/films/_ci/renders/video.mp4, retention-days: 7 }

@@ -1,0 +1,3 @@
+// L07 · Lư hương: lư đồng ba chân nắp nghê, khói trầm bay; bám hai quai.
+import { lu, suong, vat } from './_vat.js';
+export const asset = vat('L07', 'Lư hương', (K, S) => { lu(K.o([0, .055, 0]), 1.6, .42); K.tien('go', .22, [[.24, 0], [.25, .02], [.2, .035], [.22, .055], [0, .055]], [0, 0, 0], 6); const s = suong(S, 12, (i, a, b, t) => { const p = (t * .14 + i / 12) % 1; return [.05 * Math.sin(p * 7 + t * .6) * p, .56 + p * .62, .04 * Math.cos(p * 6 + t * .5) * p, .05 + p * .16, .5 * Math.sin(Math.min(1, p * 1.3) * 3.14)]; }, { L: .85 }); return { mesh: s.mesh, tick: t => s.set(t, S.look === 'inkwash' ? .5 : 1) }; }, { bam: [.248, .36, 0], views: [{ az: .5, el: .2, k: 1.35 }, { az: 0, el: .08, nhan: 'trước', k: 1.35 }, { az: 1.2, el: .5, nhan: 'nắp' }] });

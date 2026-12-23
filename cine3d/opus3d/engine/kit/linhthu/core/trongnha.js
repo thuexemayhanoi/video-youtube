@@ -1,0 +1,7 @@
+// Khuôn cảnh nội thất: phòng + đèn (điểm sáng nhấp nháy theo t, không trạng thái) + bụi + tia nắng qua cửa sổ.
+import { canh, tiaSang, roi, THREE, R1 } from './canh.js';
+import { Kien } from './kien.js';
+export * from './canh.js'; export { Kien } from './kien.js'; export * from './dodac.js';
+// dung(K, S, T, them) ; o.den = [[x,y,z,cường độ,tầm]…]; o.tia = [[x,y,z,rộng,dài,nghiêng z,xoay y]…]
+export const noi = (id, ten, dung, o) => canh(id, ten, (S, T) => { const K = new Kien(S, o.kien || {}), g = dung(K, S, T) || {}; T.add(K.xong()); const L = (o.den || []).map(([x, y, z, I = 6, r = 7]) => { const l = new THREE.PointLight(0xffffff, I, r, 1.7); l.position.set(x, y, z); l.userData.I = I; T.add(l); return l; }); T.add({ mesh: new THREE.Object3D(), tick: t => L.forEach((l, i) => { l.intensity = (S.look === 'inkwash' ? .35 : 1) * l.userData.I * (.9 + .07 * Math.sin(t * 9 + i * 2) + .05 * Math.sin(t * 23.7 + i * 5)); }) }); if (o.tia) T.add(tiaSang(S, o.tia, { k: o.tiaK ?? .2 })); if (o.bui !== 0) T.add(roi(S, { n: 90, hop: [6, 3, 6], tam: [0, 1.6, 0], v: [.03, -.02, .02], co: 5, op: o.bui ?? .5, lac: .3 })); return { h: () => 0, ...g }; },
+  { mood: 'dem', bong: 7, tamBong: [0, .5, 0], ...o, moodO: { zen: .05, hor: .16, gnd: .1, key: [-.62, .62, -.48], kI: 3, hI: .32, ...(o.moodO || {}), post: { fog: .006, fogTop: 1, fogL: .25, fogH: 9, fogS: .5, shaft: 0, hal: .4, ...((o.moodO || {}).post || {}) } } });

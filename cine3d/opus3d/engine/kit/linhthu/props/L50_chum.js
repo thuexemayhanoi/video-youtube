@@ -1,0 +1,3 @@
+// L50 · Chum: chum sành đắp nổi có nắp gỗ và gáo dừa; bám miệng chum.
+import { chum, vat } from './_vat.js';
+export const asset = vat('L50', 'Chum', K => { chum(K, 1.1, .3, 1); for (let i = 0; i < 5; i++) K.ong('gom', .42, Array.from({ length: 20 }, (_, j) => { const a = i * 1.2566 + j * .055, y = .38 + .035 * Math.sin(j * .75); return [Math.cos(a) * .478, y, Math.sin(a) * .478]; }), .009, 5); const G = K.o([.1, .955, .06], [0, .6, .12]); G.tien('go', .2, [[.0, 0], [.055, .012], [.075, .05], [.072, .075], [.066, .05], [0, .016]], [0, .0, 0], 22).tru('go', .5, [.2, .06, 0], .011, .32, 9, .8, [0, 0, -1.4]); }, { bam: [.34, .86, 0], ds: 1.4 });
