@@ -26,7 +26,7 @@ def feat(w):
 nk = lambda s: re.sub(r'[^a-z0-9 ]', '', unicodedata.normalize('NFD', s.lower().replace('đ', 'd')).encode('ascii', 'ignore').decode()).split()
 def cer(w, text):
     global asr
-    if asr is None: asr = WhisperModel('small', device='cpu', compute_type='int8')
+    if asr is None: m = os.path.join(os.environ.get('VIENEU_TTS_HOME') or os.path.expanduser('~/.vieneu-tts'), 'models'); m = next((p for p in (m + '/whisper-small', m + '/whisper-large-v3-turbo') if os.path.isdir(p)), 'small'); asr = WhisperModel(m, device='cpu', compute_type='int8')   # mô hình do vieneu-tts/install.sh --with-asr tải về
     x = np.interp(np.arange(0, len(w) / SR, 1 / 16000), np.arange(len(w)) / SR, w).astype(np.float32); h = ' '.join(s.text for s in asr.transcribe(x, language='vi', beam_size=1, temperature=0, condition_on_previous_text=False)[0]); h = eng.norm(h) if eng and re.search(r'\d', h) else h; a, b = ''.join(nk(text)), ''.join(nk(h))
     d = list(range(len(b) + 1))
     for i, ca in enumerate(a, 1):

@@ -9,7 +9,7 @@ swr() { RD=sw; SIZE=1600x900; NA=4; unset VK_ICD_FILENAMES GALLIVM_PERF LP_PERF 
 [ -n "$ICD" ] && { export LEMO_ANGLE=vulkan VK_ICD_FILENAMES=$ICD GALLIVM_PERF=no_aos_sampling LP_PERF=no_rast_linear; RD=lvp; } || swr
 cd "$F" || die "thư mục phim"
 if grep -q '^thoai: *2' film.txt; then   # thoại v2: đạo diễn từng câu, đọc nhiều lần rồi chọn (docs/DIALOGUE.md)
-python3 -m pip --python "$VPY" install -q "setuptools<80" pyworld >> "$L" 2>&1 || die "cài pyworld"
+$VPY -W ignore -c "import pyworld" 2>/dev/null || python3 -m pip --python "$VPY" install -q "setuptools<80" pyworld >> "$L" 2>&1 || die "cài pyworld"
 { python3 ../_lib/compile.py . --fake && python3 ../_lib/direct.py; } >> "$L" 2>&1 || die "kịch bản"
 VTTS=$W/vieneu-tts/scripts $VPY -I -W ignore ../_lib/say.py > say.out 2>> "$L" || { cat say.out >> "$L"; die "giọng"; }
 python3 -c "import json;r=json.load(open('voice/takes.json'));json.dump({'cer':round(sum(x[4] for x in r)/len(r),3),'bad':[x[0] for x in r if x[4]>.3]},open('$O/asr.json','w'))"
