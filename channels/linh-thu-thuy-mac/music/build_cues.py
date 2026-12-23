@@ -46,10 +46,11 @@ O39|ket-phim|Còn lại dấu mực|64|A minor|96|reflective guqin with xiao, sl
 O40|ket-phim|Ngọn đèn truyền tay|80|G major|90|hopeful dizi and erhu duet, growing ensemble, gentle uplifting finale
 """
 VI = {'bi-an': 'Bí ẩn và hồi hộp', 'hung-trang': 'Hùng tráng', 'buon': 'Buồn', 'hanh-trinh': 'Hành trình', 'cung-dinh': 'Cung đình và lễ nghi', 'giao-tranh': 'Giao tranh', 'huyen-ao': 'Huyền ảo', 'lang-que': 'Làng quê yên bình', 'ket-phim': 'Kết phim'}
-LAI = {'O03': 5, 'O09': 5}  # tạo lại: bản đầu có quãng lặng > 12 %
+LAI = {'O05': 7}   # bài phải tạo lại → đổi hạt giống
+BO = {'O09': [43, 54], 'O12': [70, 81]}   # đoạn hẫng (giây) trong bản ở Release; lay_nhac.py cắt khi tải về
 out = []
 for i, l in enumerate(x for x in R.strip().splitlines()):
     m, g, t, bpm, key, d, cap = l.split('|')
     out.append(dict(name=m, title=t, mood=g, mood_vi=VI[g], caption=f"{cap}, {NEG}", bpm=int(bpm), key=key, seed=8100 + i * 17 + LAI.get(m, 0), dur=int(d) + 6, file=f"{m}.ogg",
-                    release="linh-thu-nhac-v1", license="Tạo mới bằng ACE-Step 1.5 (MIT); không dùng bản ghi có bản quyền"))
+                    release="linh-thu-nhac-v1", license="Tạo mới bằng ACE-Step 1.5 (MIT); không dùng bản ghi có bản quyền", **({"bo": BO[m]} if m in BO else {})))
 json.dump(out, open(f'{H}/cues.json', 'w'), ensure_ascii=False, indent=1); print(len(out))

@@ -35,7 +35,7 @@
   "caption": "muted pipa plucks in irregular steps, woodblock taps, thin erhu harmonics, creeping curiosity, traditional Chinese instruments, acoustic, cinematic film score, clean recording, instrumental, no vocals",
   "bpm": 66,
   "key": "E minor",
-  "seed": 8139,
+  "seed": 8134,
   "dur": 96,
   "file": "O03.ogg",
   "release": "linh-thu-nhac-v1",
@@ -63,7 +63,7 @@
   "caption": "plucked liuqin ostinato, dry hand drum, whispering dizi trills, market at midnight, tension rising, traditional Chinese instruments, acoustic, cinematic film score, clean recording, instrumental, no vocals",
   "bpm": 72,
   "key": "G minor",
-  "seed": 8168,
+  "seed": 8175,
   "dur": 90,
   "file": "O05.ogg",
   "release": "linh-thu-nhac-v1",
@@ -119,11 +119,15 @@
   "caption": "thundering dagu war drums, soaring suona melody, low brass-like sheng chords, epic ascent, traditional Chinese instruments, acoustic, cinematic film score, clean recording, instrumental, no vocals",
   "bpm": 96,
   "key": "D minor",
-  "seed": 8241,
+  "seed": 8236,
   "dur": 96,
   "file": "O09.ogg",
   "release": "linh-thu-nhac-v1",
-  "license": "Tạo mới bằng ACE-Step 1.5 (MIT); không dùng bản ghi có bản quyền"
+  "license": "Tạo mới bằng ACE-Step 1.5 (MIT); không dùng bản ghi có bản quyền",
+  "bo": [
+   43,
+   54
+  ]
  },
  {
   "name": "O10",
@@ -165,7 +169,11 @@
   "dur": 96,
   "file": "O12.ogg",
   "release": "linh-thu-nhac-v1",
-  "license": "Tạo mới bằng ACE-Step 1.5 (MIT); không dùng bản ghi có bản quyền"
+  "license": "Tạo mới bằng ACE-Step 1.5 (MIT); không dùng bản ghi có bản quyền",
+  "bo": [
+   70,
+   81
+  ]
  },
  {
   "name": "O13",
