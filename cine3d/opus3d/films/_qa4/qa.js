@@ -1,0 +1,21 @@
+// Trang chấm tài sản: mỗi t = một khung. ?view=nguoi&set=<bộ> …  window.REPORT() trả số tam giác / lỗi.
+import * as THREE from 'three';
+import { createStudio } from './_kit/engine/studio.js';
+const V3 = (x, y, z) => new THREE.Vector3(x, y, z);
+import * as F from './_kit/engine/kit/folk.js';
+import { makeAdult } from './_kit/engine/kit/adult.js';
+import { FACE } from './_kit/films/_lib/poses.js';
+const q = new URLSearchParams(location.search), view = q.get('view') || 'nguoi';
+const S = await createStudio({ style: 'cel', W: innerWidth, H: innerHeight, quality: q.get('q') || 'fast' });
+const day = () => S.light({ sunDir: V3(.5, .85, .65), sunColor: '#fff1d6', sunI: 1, hemiSky: '#cfe3ff', hemiGround: '#8a7a5a', hemiI: 1, fillDir: V3(-.6, .4, .9), fillColor: '#ffe6cc', fillI: 1.1, rimDir: V3(-.4, .5, -1), rimColor: '#ffe0b0', rimI: .6, fog: { color: '#dfe9f0', near: 45, far: 230 }, zenith: '#6fb0ea', horizon: '#f2ead6', glow: 0, shadow: { center: V3(0, 0, 0), radius: 5 } }); day();
+const disc = S.mk(S.G.cyl(12, 12, .1, 60), S.M('ground', '#d8d0bc', { noTex: true }), { p: [0, -.05, 0], outline: false, cast: false, parent: S.scene });
+const root = S.group({ parent: S.scene }); let items = [];
+const clear = () => { root.clear(); items = []; };
+const tri = o => { let n = 0; o.traverse(m => { if (m.isMesh && m.visible) { const g = m.geometry; n += (g.index ? g.index.count : g.attributes.position.count) / 3 * (m.count ?? 1); } }); return Math.round(n); };
+const put = (a, x, z = 0, ry = 0) => { a.root.position.set(x, 0, z); const w = new THREE.Group(); w.position.set(x, 0, z); w.rotation.y = ry; a.root.position.set(0, 0, 0); w.add(a.root); root.add(w); items.push(a); return w; };
+const REST = { shL: [.06, 0, .14], shR: [.06, 0, .14], elL: [.32, 0], elR: [.32, 0] };
+const mods = await import('./sets.js').catch(e => { console.log('sets', e.message); return {}; });
+window.READY = true; window.DUR = 999;
+let stats = [];
+window.render = t => { clear(); day(); S.sky.dome.visible = true; disc.visible = view !== 'canh'; stats = []; const f = mods.PAGES[view]; f({ S, F, day, disc, makeAdult, FACE, THREE, V3, root, put, REST, q, stats, tri, mods }, Math.floor(t)); S.frame(); };
+window.REPORT = () => stats;

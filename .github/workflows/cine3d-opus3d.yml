@@ -1,0 +1,134 @@
+name: Cine3D Opus3D render (shots in parallel)
+
+# Render một phim Cine3D/Opus3D trên runner miễn phí: mỗi job một shot × một phong cách (song song), job cuối ghép + mux + QA.
+# Kích hoạt: push cine3d/opus3d/queue/<tên>.json = {"film": "cay-khe", "styles": ["stylized", "cel"], "size": "1920x1080"} lên main.
+# Không đụng Toon Universe hay cine3d-render.yml của engine cine3d/ (thư mục, trigger, cache key riêng). Không API trả phí: giọng/nhạc đã commit (voice/, music/cine3d/).
+# Repo công khai: video ra Artifacts (7 ngày) + Google Drive nếu có secret RCLONE_CONF; không tạo release công khai.
+# Trạng thái: CHƯA CHẠY THỬ trên Actions (đã kiểm cục bộ cùng lệnh: render_queue work --job, finish.sh).
+on:
+  push:
+    branches: [main]
+    paths: ["cine3d/opus3d/queue/*.json"]
+
+permissions:
+  contents: read
+
+env:
+  LEMO_REF: 439b98af08b04400f8fd8a8dd19cd773c0c96532
+
+jobs:
+  plan:
+    runs-on: ubuntu-24.04
+    outputs:
+      jobs: ${{ steps.p.outputs.jobs }}
+      film: ${{ steps.p.outputs.film }}
+      styles: ${{ steps.p.outputs.styles }}
+      size: ${{ steps.p.outputs.size }}
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 2 }
+      - id: p
+        run: |
+          f=$(git diff --name-only --diff-filter=AM HEAD~1 HEAD -- 'cine3d/opus3d/queue/*.json' | head -1)
+          python3 - "$f" >> "$GITHUB_OUTPUT" <<'PY'
+          import json, sys
+          q = json.load(open(sys.argv[1])); film = q["film"]; styles = q.get("styles", ["stylized"])
+          tl = json.load(open(f"cine3d/opus3d/films/{film}/timeline.json"))
+          jobs = [f"{s}__{sh['id']}" for s in styles for sh in tl["shots"]]
+          print("film=" + film); print("styles=" + json.dumps(styles)); print("size=" + q.get("size", "1920x1080")); print("jobs=" + json.dumps(jobs))
+          PY
+          cat "$GITHUB_OUTPUT"
+
+  shot:
+    needs: plan
+    runs-on: ubuntu-24.04
+    timeout-minutes: 240
+    strategy:
+      fail-fast: false
+      max-parallel: 20
+      matrix:
+        job: ${{ fromJSON(needs.plan.outputs.jobs) }}
+    env:
+      LIB: ${{ github.workspace }}/../lemo-opuscar
+      LEMO_ANGLE: swiftshader
+      FILM: cine3d/opus3d/films/${{ needs.plan.outputs.film }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: "22" }
+      - name: Cache Lemo-Opuscar (MIT code) + browser
+        uses: actions/cache@v4
+        with:
+          path: |
+            ${{ github.workspace }}/../lemo-opuscar
+            ~/.cache/ms-playwright
+          key: opus3d-lemo-${{ env.LEMO_REF }}-v1
+      - name: Lemo-Opuscar
+        run: |
+          if [ ! -f "$LIB/core/render/video.mjs" ]; then
+            git clone -q --filter=blob:none --no-checkout https://github.com/lemomo-ai/lemo-opuscar.git "$LIB"
+            cd "$LIB" && git sparse-checkout set --no-cone '/*' '!/styles/*/demo/' && git checkout -q "$LEMO_REF"
+          fi
+          cd "$LIB" && ([ -d node_modules ] || npm ci --omit=dev) && node node_modules/playwright-core/cli.js install --with-deps chromium-headless-shell >/dev/null
+      - name: FFmpeg (static)
+        run: |
+          mkdir -p ~/ffbin && cd ~/ffbin
+          curl -fsSL --retry 5 -o ff.tar.xz https://github.com/BtbN/FFmpeg-Builds/releases/download/latest/ffmpeg-n8.1-latest-linux64-gpl-8.1.tar.xz
+          tar -xJf ff.tar.xz --strip-components=2 --wildcards '*/bin/ffmpeg' '*/bin/ffprobe' && rm ff.tar.xz && echo "$HOME/ffbin" >> "$GITHUB_PATH"
+      - name: Cache CC0/OFL assets
+        uses: actions/cache@v4
+        with: { path: cine3d/opus3d/assets, key: "opus3d-assets-${{ hashFiles('cine3d/opus3d/assets/manifest.json') }}" }
+      - run: sh cine3d/opus3d/tools/fetch_assets.sh
+      - name: Render shot
+        run: |
+          node cine3d/opus3d/tools/render_queue.mjs plan "$FILM" --styles "$(echo '${{ matrix.job }}' | cut -d_ -f1)" --size "${{ needs.plan.outputs.size }}"
+          node cine3d/opus3d/tools/render_queue.mjs work "$FILM" --job "${{ matrix.job }}" --agent "gha-${{ strategy.job-index }}" --workers 3
+          cat "$FILM"/renders/jobs/*.done
+      - uses: actions/upload-artifact@v4
+        with: { name: "shot-${{ matrix.job }}", path: "cine3d/opus3d/films/${{ needs.plan.outputs.film }}/renders", retention-days: 3 }
+
+  finish:
+    needs: [plan, shot]
+    runs-on: ubuntu-24.04
+    env:
+      LIB: ${{ github.workspace }}/../lemo-opuscar
+      LEMO_ANGLE: swiftshader
+      FILM: cine3d/opus3d/films/${{ needs.plan.outputs.film }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: "22" }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - uses: actions/cache@v4
+        with:
+          path: |
+            ${{ github.workspace }}/../lemo-opuscar
+            ~/.cache/ms-playwright
+          key: opus3d-lemo-${{ env.LEMO_REF }}-v1
+      - name: Tools
+        run: |
+          [ -f "$LIB/core/render/video.mjs" ] || { git clone -q --filter=blob:none --no-checkout https://github.com/lemomo-ai/lemo-opuscar.git "$LIB"; cd "$LIB" && git sparse-checkout set --no-cone '/*' '!/styles/*/demo/' && git checkout -q "$LEMO_REF"; }
+          cd "$LIB" && ([ -d node_modules ] || npm ci --omit=dev) && node node_modules/playwright-core/cli.js install --with-deps chromium-headless-shell >/dev/null
+          python -m venv "$LIB/.venv" && "$LIB/.venv/bin/pip" install -q numpy scipy soundfile soxr pillow numba
+          mkdir -p ~/ffbin && cd ~/ffbin && curl -fsSL --retry 5 -o ff.tar.xz https://github.com/BtbN/FFmpeg-Builds/releases/download/latest/ffmpeg-n8.1-latest-linux64-gpl-8.1.tar.xz && tar -xJf ff.tar.xz --strip-components=2 --wildcards '*/bin/ffmpeg' '*/bin/ffprobe' && rm ff.tar.xz && echo "$HOME/ffbin" >> "$GITHUB_PATH"
+      - uses: actions/download-artifact@v4
+        with: { path: shots, pattern: "shot-*", merge-multiple: true }
+      - name: Mix + ghép + mux + QA
+        run: |
+          cp -r shots/* "$FILM/renders/" 2>/dev/null || true
+          sh cine3d/opus3d/tools/fetch_assets.sh
+          for s in $(echo '${{ needs.plan.outputs.styles }}' | python3 -c "import json,sys;print(' '.join(json.load(sys.stdin)))"); do
+            node cine3d/opus3d/tools/render_queue.mjs plan "$FILM" --styles "$s" --size "${{ needs.plan.outputs.size }}" >/dev/null
+            (cd "$FILM" && "$LIB/.venv/bin/python" mix.py "$s")
+            sh cine3d/opus3d/tools/finish.sh "$FILM" "$s"
+          done
+      - uses: actions/upload-artifact@v4
+        with: { name: "opus3d-${{ needs.plan.outputs.film }}", path: "cine3d/opus3d/films/${{ needs.plan.outputs.film }}/deliver", retention-days: 7 }
+      - name: Google Drive (tùy chọn, secret RCLONE_CONF)
+        if: env.RCLONE_CONF != ''
+        env: { RCLONE_CONF: "${{ secrets.RCLONE_CONF }}" }
+        run: |
+          curl -fsSL https://rclone.org/install.sh | sudo bash >/dev/null
+          mkdir -p ~/.config/rclone && printf '%s' "$RCLONE_CONF" > ~/.config/rclone/rclone.conf
+          rclone copy "$FILM/deliver" "gdrive:Cine3D/opus3d/${{ needs.plan.outputs.film }}" --drive-chunk-size 64M

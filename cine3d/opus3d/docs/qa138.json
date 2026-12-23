@@ -1,0 +1,2001 @@
+{
+ "tieu_chi": [
+  "nhận ra ngay",
+  "đúng văn hoá, thời kỳ",
+  "không lỗi hình/tiếng",
+  "tinh xảo (so với phim hoạt hình chuyên nghiệp)",
+  "dùng được trong film.txt và nhẹ"
+ ],
+ "nhom": {
+  "Dáng người (6)": [
+   {
+    "ten": "vua",
+    "diem": 9,
+    "chi_tiet": [
+     2,
+     2,
+     2,
+     1,
+     2
+    ],
+    "ghi_chu": ""
+   },
+   {
+    "ten": "gay",
+    "diem": 9,
+    "chi_tiet": [
+     2,
+     2,
+     2,
+     1,
+     2
+    ],
+    "ghi_chu": ""
+   },
+   {
+    "ten": "beo",
+    "diem": 9,
+    "chi_tiet": [
+     2,
+     2,
+     2,
+     1,
+     2
+    ],
+    "ghi_chu": ""
+   },
+   {
+    "ten": "lucluong",
+    "diem": 9,
+    "chi_tiet": [
+     2,
+     2,
+     2,
+     1,
+     2
+    ],
+    "ghi_chu": ""
+   },
+   {
+    "ten": "cong",
+    "diem": 9,
+    "chi_tiet": [
+     2,
+     2,
+     2,
+     1,
+     2
+    ],
+    "ghi_chu": ""
+   },
+   {
+    "ten": "thieunien",
+    "diem": 9,
+    "chi_tiet": [
+     2,
+     2,
+     2,
+     1,
+     2
+    ],
+    "ghi_chu": ""
+   }
+  ],
+  "Khuôn mặt (7)": [
+   {
+    "ten": "thuong",
+    "diem": 9,
+    "chi_tiet": [
+     2,
+     2,
+     2,
+     1,
+     2
+    ],
+    "ghi_chu": ""
+   },
+   {
+    "ten": "tron",
+    "diem": 9,
+    "chi_tiet": [
+     2,
+     2,
+     2,
+     1,
+     2
+    ],
+    "ghi_chu": ""
+   },
+   {
+    "ten": "dai",
+    "diem": 9,
+    "chi_tiet": [
+     2,
+     2,
+     2,
+     1,
+     2
+    ],
+    "ghi_chu": ""
+   },
+   {
+    "ten": "vuong",
+    "diem": 9,
+    "chi_tiet": [
+     2,
+     2,
+     2,
+     1,
+     2
+    ],
+    "ghi_chu": ""
+   },
+   {
+    "ten": "traixoan",
+    "diem": 9,
+    "chi_tiet": [
+     2,
+     2,
+     2,
+     1,
+     2
+    ],
+    "ghi_chu": ""
+   },
+   {
+    "ten": "nhan",
+    "diem": 8,
+    "chi_tiet": [
+     1,
+     2,
+     2,
+     1,
+     2
+    ],
+    "ghi_chu": "nếp nhăn mờ khi quay toàn cảnh"
+   },
+   {
+    "ten": "tretho",
+    "diem": 9,
+    "chi_tiet": [
+     2,
+     2,
+     2,
+     1,
+     2
+    ],
+    "ghi_chu": ""
+   }
+  ],
+  "Tóc (12)": [
+   {
+    "ten": "bui",
+    "diem": 9,
+    "chi_tiet": [
+     2,
+     2,
+     2,
+     1,
+     2
+    ],
+    "ghi_chu": ""
+   },
+   {
+    "ten": "buigay",
+    "diem": 9,
+    "chi_tiet": [
+     2,
+     2,
+     2,
+     1,
+     2
+    ],
+    "ghi_chu": ""
+   },
+   {
+    "ten": "xoa",
+    "diem": 9,
+    "chi_tiet": [
+     2,
+     2,
+     2,
+     1,
+     2
+    ],
+    "ghi_chu": ""
+   },
+   {
+    "ten": "tet",
+    "diem": 9,
+    "chi_tiet": [
+     2,
+     2,
+     2,
+     1,
+     2
+    ],
+    "ghi_chu": ""
+   },
+   {
+    "ten": "ngan",
+    "diem": 9,
+    "chi_tiet": [
+     2,
+     2,
+     2,
+     1,
+     2
+    ],
+    "ghi_chu": ""
+   },
+   {
+    "ten": "hoi",
+    "diem": 9,
+    "chi_tiet": [
+     2,
+     2,
+     2,
+     1,
+     2
+    ],
+    "ghi_chu": ""
+   },
+   {
+    "ten": "traidao",
+    "diem": 9,
+    "chi_tiet": [
+     2,
+     2,
+     2,
+     1,
+     2
+    ],
+    "ghi_chu": ""
+   },
+   {
+    "ten": "chum",
+    "diem": 9,
+    "chi_tiet": [
+     2,
+     2,
+     2,
+     1,
+     2
+    ],
+    "ghi_chu": ""
+   },
+   {
+    "ten": "xoan",
+    "diem": 9,
+    "chi_tiet": [
+     2,
+     2,
+     2,
+     1,
+     2
+    ],
+    "ghi_chu": ""
+   },
+   {
+    "ten": "duoingua",
+    "diem": 8,
+    "chi_tiet": [
+     1,
+     2,
+     2,
+     1,
+     2
+    ],
+    "ghi_chu": "nhìn thẳng khó thấy đuôi tóc"
+   },
+   {
+    "ten": "troc",
+    "diem": 9,
+    "chi_tiet": [
+     2,
+     2,
+     2,
+     1,
+     2
+    ],
+    "ghi_chu": ""
+   },
+   {
+    "ten": "râu 7 kiểu (rau=)",
+    "diem": 9,
+    "chi_tiet": [
+     2,
+     2,
+     2,
+     1,
+     2
+    ],
+    "ghi_chu": ""
+   }
+  ],
+  "Trang phục (35)": [
+   {
+    "ten": "aothung",
+    "diem": 9,
+    "chi_tiet": [
+     2,
+     2,
+     2,
+     1,
+     2
+    ],
+    "ghi_chu": ""
+   },
+   {
+    "ten": "aodai",
+    "diem": 9,
+    "chi_tiet": [
+     2,
+     2,
+     2,
+     1,
+     2
+    ],
+    "ghi_chu": ""
+   },
+   {
+    "ten": "tuthan",
+    "diem": 8,
+    "chi_tiet": [
+     2,
+     2,
+     2,
+     1,
+     1
+    ],
+    "ghi_chu": "nặng 67 nghìn tam giác"
+   },
+   {
+    "ten": "yem",
+    "diem": 9,
+    "chi_tiet": [
+     2,
+     2,
+     2,
+     1,
+     2
+    ],
+    "ghi_chu": ""
+   },
+   {
+    "ten": "aonau",
+    "diem": 9,
+    "chi_tiet": [
+     2,
+     2,
+     2,
+     1,
+     2
+    ],
+    "ghi_chu": ""
+   },
+   {
+    "ten": "baba",
+    "diem": 9,
+    "chi_tiet": [
+     2,
+     2,
+     2,
+     1,
+     2
+    ],
+    "ghi_chu": ""
+   },
+   {
+    "ten": "kho",
+    "diem": 9,
+    "chi_tiet": [
+     2,
+     2,
+     2,
+     1,
+     2
+    ],
+    "ghi_chu": ""
+   },
+   {
+    "ten": "aotoi",
+    "diem": 9,
+    "chi_tiet": [
+     2,
+     2,
+     2,
+     1,
+     2
+    ],
+    "ghi_chu": ""
+   },
+   {
+    "ten": "khando",
+    "diem": 8,
+    "chi_tiet": [
+     2,
+     2,
+     2,
+     1,
+     1
+    ],
+    "ghi_chu": "nặng 68 nghìn tam giác"
+   },
+   {
+    "ten": "dahoi",
+    "diem": 9,
+    "chi_tiet": [
+     2,
+     2,
+     2,
+     1,
+     2
+    ],
+    "ghi_chu": ""
+   },
+   {
+    "ten": "trengheo",
+    "diem": 9,
+    "chi_tiet": [
+     2,
+     2,
+     2,
+     1,
+     2
+    ],
+    "ghi_chu": ""
+   },
+   {
+    "ten": "nongau",
+    "diem": 9,
+    "chi_tiet": [
+     2,
+     2,
+     2,
+     1,
+     2
+    ],
+    "ghi_chu": ""
+   },
+   {
+    "ten": "vayau",
+    "diem": 9,
+    "chi_tiet": [
+     2,
+     2,
+     2,
+     1,
+     2
+    ],
+    "ghi_chu": ""
+   },
+   {
+    "ten": "thoisao",
+    "diem": 9,
+    "chi_tiet": [
+     2,
+     2,
+     2,
+     1,
+     2
+    ],
+    "ghi_chu": ""
+   },
+   {
+    "ten": "linhau",
+    "diem": 9,
+    "chi_tiet": [
+     2,
+     2,
+     2,
+     1,
+     2
+    ],
+    "ghi_chu": ""
+   },
+   {
+    "ten": "vuaau",
+    "diem": 9,
+    "chi_tiet": [
+     2,
+     2,
+     2,
+     1,
+     2
+    ],
+    "ghi_chu": ""
+   },
+   {
+    "ten": "hoangtu",
+    "diem": 9,
+    "chi_tiet": [
+     2,
+     2,
+     2,
+     1,
+     2
+    ],
+    "ghi_chu": ""
+   },
+   {
+    "ten": "batunam",
+    "diem": 9,
+    "chi_tiet": [
+     2,
+     2,
+     2,
+     1,
+     2
+    ],
+    "ghi_chu": ""
+   },
+   {
+    "ten": "batunu",
+    "diem": 10,
+    "chi_tiet": [
+     2,
+     2,
+     2,
+     2,
+     2
+    ],
+    "ghi_chu": ""
+   },
+   {
+    "ten": "cuopsm",
+    "diem": 8,
+    "chi_tiet": [
+     2,
+     2,
+     2,
+     1,
+     1
+    ],
+    "ghi_chu": "nặng 67 nghìn tam giác"
+   },
+   {
+    "ten": "kimono",
+    "diem": 9,
+    "chi_tiet": [
+     2,
+     2,
+     2,
+     1,
+     2
+    ],
+    "ghi_chu": ""
+   },
+   {
+    "ten": "hakama",
+    "diem": 9,
+    "chi_tiet": [
+     2,
+     2,
+     2,
+     1,
+     2
+    ],
+    "ghi_chu": ""
+   },
+   {
+    "ten": "hannu",
+    "diem": 10,
+    "chi_tiet": [
+     2,
+     2,
+     2,
+     2,
+     2
+    ],
+    "ghi_chu": ""
+   },
+   {
+    "ten": "hannam",
+    "diem": 9,
+    "chi_tiet": [
+     2,
+     2,
+     2,
+     1,
+     2
+    ],
+    "ghi_chu": ""
+   },
+   {
+    "ten": "thienbinh",
+    "diem": 8,
+    "chi_tiet": [
+     2,
+     2,
+     2,
+     1,
+     1
+    ],
+    "ghi_chu": "nặng 77 nghìn tam giác"
+   },
+   {
+    "ten": "tuong",
+    "diem": 9,
+    "chi_tiet": [
+     2,
+     2,
+     2,
+     2,
+     1
+    ],
+    "ghi_chu": "nặng 70 nghìn tam giác"
+   },
+   {
+    "ten": "linhviet",
+    "diem": 9,
+    "chi_tiet": [
+     2,
+     2,
+     2,
+     1,
+     2
+    ],
+    "ghi_chu": ""
+   },
+   {
+    "ten": "chiton",
+    "diem": 8,
+    "chi_tiet": [
+     2,
+     2,
+     1,
+     1,
+     2
+    ],
+    "ghi_chu": "nếp áo gãy nhẹ khi giơ tay cao"
+   },
+   {
+    "ten": "giaphylap",
+    "diem": 7,
+    "chi_tiet": [
+     1,
+     2,
+     2,
+     1,
+     1
+    ],
+    "ghi_chu": "nặng nhất: 92 nghìn tam giác; xa nhìn giống giáp La Mã"
+   },
+   {
+    "ten": "nangca",
+    "diem": 9,
+    "chi_tiet": [
+     2,
+     2,
+     2,
+     1,
+     2
+    ],
+    "ghi_chu": ""
+   },
+   {
+    "ten": "daiduong",
+    "diem": 9,
+    "chi_tiet": [
+     2,
+     2,
+     2,
+     1,
+     2
+    ],
+    "ghi_chu": ""
+   },
+   {
+    "ten": "than_ran",
+    "diem": 9,
+    "chi_tiet": [
+     2,
+     2,
+     2,
+     1,
+     2
+    ],
+    "ghi_chu": ""
+   },
+   {
+    "ten": "labai",
+    "diem": 9,
+    "chi_tiet": [
+     2,
+     2,
+     2,
+     1,
+     2
+    ],
+    "ghi_chu": ""
+   },
+   {
+    "ten": "thiecbo",
+    "diem": 9,
+    "chi_tiet": [
+     2,
+     2,
+     2,
+     1,
+     2
+    ],
+    "ghi_chu": ""
+   },
+   {
+    "ten": "hanhgia",
+    "diem": 9,
+    "chi_tiet": [
+     2,
+     2,
+     2,
+     1,
+     2
+    ],
+    "ghi_chu": ""
+   }
+  ],
+  "Vai đặc biệt (28)": [
+   {
+    "ten": "tienca",
+    "diem": 9,
+    "chi_tiet": [
+     2,
+     2,
+     2,
+     1,
+     2
+    ],
+    "ghi_chu": ""
+   },
+   {
+    "ten": "phuthuybien",
+    "diem": 9,
+    "chi_tiet": [
+     2,
+     2,
+     2,
+     1,
+     2
+    ],
+    "ghi_chu": ""
+   },
+   {
+    "ten": "coc",
+    "diem": 9,
+    "chi_tiet": [
+     2,
+     2,
+     2,
+     1,
+     2
+    ],
+    "ghi_chu": ""
+   },
+   {
+    "ten": "thienloi",
+    "diem": 8,
+    "chi_tiet": [
+     2,
+     2,
+     2,
+     1,
+     1
+    ],
+    "ghi_chu": "nặng 72 nghìn tam giác"
+   },
+   {
+    "ten": "vesau",
+    "diem": 9,
+    "chi_tiet": [
+     2,
+     2,
+     2,
+     1,
+     2
+    ],
+    "ghi_chu": ""
+   },
+   {
+    "ten": "kien",
+    "diem": 9,
+    "chi_tiet": [
+     2,
+     2,
+     2,
+     1,
+     2
+    ],
+    "ghi_chu": ""
+   },
+   {
+    "ten": "deco",
+    "diem": 9,
+    "chi_tiet": [
+     2,
+     2,
+     2,
+     1,
+     2
+    ],
+    "ghi_chu": ""
+   },
+   {
+    "ten": "meodihia",
+    "diem": 10,
+    "chi_tiet": [
+     2,
+     2,
+     2,
+     2,
+     2
+    ],
+    "ghi_chu": ""
+   },
+   {
+    "ten": "vuachuot",
+    "diem": 8,
+    "chi_tiet": [
+     1,
+     2,
+     2,
+     1,
+     2
+    ],
+    "ghi_chu": "toàn cảnh dễ lẫn với mèo"
+   },
+   {
+    "ten": "thogile",
+    "diem": 9,
+    "chi_tiet": [
+     2,
+     2,
+     2,
+     1,
+     2
+    ],
+    "ghi_chu": ""
+   },
+   {
+    "ten": "minotaur",
+    "diem": 10,
+    "chi_tiet": [
+     2,
+     2,
+     2,
+     2,
+     2
+    ],
+    "ghi_chu": ""
+   },
+   {
+    "ten": "ngokhong",
+    "diem": 10,
+    "chi_tiet": [
+     2,
+     2,
+     2,
+     2,
+     2
+    ],
+    "ghi_chu": ""
+   },
+   {
+    "ten": "pinocchio",
+    "diem": 9,
+    "chi_tiet": [
+     2,
+     2,
+     2,
+     1,
+     2
+    ],
+    "ghi_chu": ""
+   },
+   {
+    "ten": "pinocchiodai",
+    "diem": 9,
+    "chi_tiet": [
+     2,
+     2,
+     2,
+     1,
+     2
+    ],
+    "ghi_chu": ""
+   },
+   {
+    "ten": "nguoithiec",
+    "diem": 10,
+    "chi_tiet": [
+     2,
+     2,
+     2,
+     2,
+     2
+    ],
+    "ghi_chu": ""
+   },
+   {
+    "ten": "bunhin",
+    "diem": 9,
+    "chi_tiet": [
+     2,
+     2,
+     2,
+     1,
+     2
+    ],
+    "ghi_chu": ""
+   },
+   {
+    "ten": "kephatde",
+    "diem": 10,
+    "chi_tiet": [
+     2,
+     2,
+     2,
+     2,
+     2
+    ],
+    "ghi_chu": ""
+   },
+   {
+    "ten": "quynhat",
+    "diem": 9,
+    "chi_tiet": [
+     2,
+     2,
+     2,
+     1,
+     2
+    ],
+    "ghi_chu": ""
+   },
+   {
+    "ten": "bachxa",
+    "diem": 9,
+    "chi_tiet": [
+     2,
+     2,
+     2,
+     1,
+     2
+    ],
+    "ghi_chu": ""
+   },
+   {
+    "ten": "thankhonglo",
+    "diem": 8,
+    "chi_tiet": [
+     2,
+     2,
+     2,
+     1,
+     1
+    ],
+    "ghi_chu": "nặng 77 nghìn tam giác"
+   },
+   {
+    "ten": "nguoilun",
+    "diem": 9,
+    "chi_tiet": [
+     2,
+     2,
+     2,
+     1,
+     2
+    ],
+    "ghi_chu": ""
+   },
+   {
+    "ten": "quanbai",
+    "diem": 9,
+    "chi_tiet": [
+     2,
+     2,
+     2,
+     1,
+     2
+    ],
+    "ghi_chu": ""
+   },
+   {
+    "ten": "quanbaiden",
+    "diem": 9,
+    "chi_tiet": [
+     2,
+     2,
+     2,
+     1,
+     2
+    ],
+    "ghi_chu": ""
+   },
+   {
+    "ten": "chan",
+    "diem": 9,
+    "chi_tiet": [
+     2,
+     2,
+     2,
+     1,
+     2
+    ],
+    "ghi_chu": ""
+   },
+   {
+    "ten": "tay",
+    "diem": 9,
+    "chi_tiet": [
+     2,
+     2,
+     2,
+     1,
+     2
+    ],
+    "ghi_chu": ""
+   },
+   {
+    "ten": "tai",
+    "diem": 9,
+    "chi_tiet": [
+     2,
+     2,
+     2,
+     1,
+     2
+    ],
+    "ghi_chu": ""
+   },
+   {
+    "ten": "mat",
+    "diem": 9,
+    "chi_tiet": [
+     2,
+     2,
+     2,
+     1,
+     2
+    ],
+    "ghi_chu": ""
+   },
+   {
+    "ten": "mieng",
+    "diem": 8,
+    "chi_tiet": [
+     1,
+     2,
+     2,
+     1,
+     2
+    ],
+    "ghi_chu": "phải có lời giới thiệu mới rõ là Miệng"
+   }
+  ],
+  "Thú mới (4)": [
+   {
+    "ten": "gautrang",
+    "diem": 9,
+    "chi_tiet": [
+     2,
+     2,
+     2,
+     1,
+     2
+    ],
+    "ghi_chu": ""
+   },
+   {
+    "ten": "dada",
+    "diem": 9,
+    "chi_tiet": [
+     2,
+     2,
+     2,
+     1,
+     2
+    ],
+    "ghi_chu": ""
+   },
+   {
+    "ten": "sam",
+    "diem": 8,
+    "chi_tiet": [
+     1,
+     2,
+     2,
+     1,
+     2
+    ],
+    "ghi_chu": "nhỏ, cần cận cảnh"
+   },
+   {
+    "ten": "cavoi",
+    "diem": 9,
+    "chi_tiet": [
+     2,
+     2,
+     2,
+     1,
+     2
+    ],
+    "ghi_chu": ""
+   }
+  ],
+  "Bối cảnh (23)": [
+   {
+    "ten": "coloa",
+    "diem": 10,
+    "chi_tiet": [
+     2,
+     2,
+     2,
+     2,
+     2
+    ],
+    "ghi_chu": ""
+   },
+   {
+    "ten": "nhasan",
+    "diem": 9,
+    "chi_tiet": [
+     2,
+     2,
+     2,
+     1,
+     2
+    ],
+    "ghi_chu": ""
+   },
+   {
+    "ten": "bacthang",
+    "diem": 9,
+    "chi_tiet": [
+     2,
+     2,
+     2,
+     1,
+     2
+    ],
+    "ghi_chu": ""
+   },
+   {
+    "ten": "lut",
+    "diem": 9,
+    "chi_tiet": [
+     2,
+     2,
+     2,
+     1,
+     2
+    ],
+    "ghi_chu": ""
+   },
+   {
+    "ten": "vongphu",
+    "diem": 9,
+    "chi_tiet": [
+     2,
+     2,
+     2,
+     1,
+     2
+    ],
+    "ghi_chu": ""
+   },
+   {
+    "ten": "trangda",
+    "diem": 10,
+    "chi_tiet": [
+     2,
+     2,
+     2,
+     2,
+     2
+    ],
+    "ghi_chu": ""
+   },
+   {
+    "ten": "dongtien",
+    "diem": 9,
+    "chi_tiet": [
+     2,
+     2,
+     2,
+     1,
+     2
+    ],
+    "ghi_chu": ""
+   },
+   {
+    "ten": "thiendinh",
+    "diem": 9,
+    "chi_tiet": [
+     2,
+     2,
+     2,
+     1,
+     2
+    ],
+    "ghi_chu": ""
+   },
+   {
+    "ten": "tayho",
+    "diem": 9,
+    "chi_tiet": [
+     2,
+     2,
+     2,
+     1,
+     2
+    ],
+    "ghi_chu": ""
+   },
+   {
+    "ten": "honmang",
+    "diem": 8,
+    "chi_tiet": [
+     1,
+     2,
+     2,
+     1,
+     2
+    ],
+    "ghi_chu": "trừu tượng, cần lời dẫn"
+   },
+   {
+    "ten": "samac",
+    "diem": 10,
+    "chi_tiet": [
+     2,
+     2,
+     2,
+     2,
+     2
+    ],
+    "ghi_chu": ""
+   },
+   {
+    "ten": "batu",
+    "diem": 10,
+    "chi_tiet": [
+     2,
+     2,
+     2,
+     2,
+     2
+    ],
+    "ghi_chu": ""
+   },
+   {
+    "ten": "nhanhat",
+    "diem": 9,
+    "chi_tiet": [
+     2,
+     2,
+     2,
+     1,
+     2
+    ],
+    "ghi_chu": ""
+   },
+   {
+    "ten": "daoquy",
+    "diem": 10,
+    "chi_tiet": [
+     2,
+     2,
+     2,
+     2,
+     2
+    ],
+    "ghi_chu": ""
+   },
+   {
+    "ten": "mecung",
+    "diem": 10,
+    "chi_tiet": [
+     2,
+     2,
+     2,
+     2,
+     2
+    ],
+    "ghi_chu": ""
+   },
+   {
+    "ten": "hylap",
+    "diem": 10,
+    "chi_tiet": [
+     2,
+     2,
+     2,
+     2,
+     2
+    ],
+    "ghi_chu": ""
+   },
+   {
+    "ten": "phoau",
+    "diem": 9,
+    "chi_tiet": [
+     2,
+     2,
+     2,
+     2,
+     1
+    ],
+    "ghi_chu": "nặng 446 nghìn tam giác"
+   },
+   {
+    "ten": "khieuvu",
+    "diem": 10,
+    "chi_tiet": [
+     2,
+     2,
+     2,
+     2,
+     2
+    ],
+    "ghi_chu": ""
+   },
+   {
+    "ten": "xuongo",
+    "diem": 9,
+    "chi_tiet": [
+     2,
+     2,
+     2,
+     1,
+     2
+    ],
+    "ghi_chu": ""
+   },
+   {
+    "ten": "bungca",
+    "diem": 9,
+    "chi_tiet": [
+     2,
+     2,
+     2,
+     1,
+     2
+    ],
+    "ghi_chu": ""
+   },
+   {
+    "ten": "gachvang",
+    "diem": 10,
+    "chi_tiet": [
+     2,
+     2,
+     2,
+     2,
+     2
+    ],
+    "ghi_chu": ""
+   },
+   {
+    "ten": "vuonla",
+    "diem": 9,
+    "chi_tiet": [
+     2,
+     2,
+     2,
+     1,
+     2
+    ],
+    "ghi_chu": ""
+   },
+   {
+    "ten": "laubang",
+    "diem": 9,
+    "chi_tiet": [
+     2,
+     2,
+     2,
+     1,
+     2
+    ],
+    "ghi_chu": ""
+   }
+  ],
+  "Cây cối (9)": [
+   {
+    "ten": "cayda",
+    "diem": 10,
+    "chi_tiet": [
+     2,
+     2,
+     2,
+     2,
+     2
+    ],
+    "ghi_chu": ""
+   },
+   {
+    "ten": "chuoi",
+    "diem": 9,
+    "chi_tiet": [
+     2,
+     2,
+     2,
+     1,
+     2
+    ],
+    "ghi_chu": ""
+   },
+   {
+    "ten": "cayban",
+    "diem": 9,
+    "chi_tiet": [
+     2,
+     2,
+     2,
+     1,
+     2
+    ],
+    "ghi_chu": ""
+   },
+   {
+    "ten": "cuctrang",
+    "diem": 9,
+    "chi_tiet": [
+     2,
+     2,
+     2,
+     1,
+     2
+    ],
+    "ghi_chu": ""
+   },
+   {
+    "ten": "giannho",
+    "diem": 9,
+    "chi_tiet": [
+     2,
+     2,
+     2,
+     1,
+     2
+    ],
+    "ghi_chu": ""
+   },
+   {
+    "ten": "luami",
+    "diem": 9,
+    "chi_tiet": [
+     2,
+     2,
+     2,
+     1,
+     2
+    ],
+    "ghi_chu": ""
+   },
+   {
+    "ten": "anhdao",
+    "diem": 10,
+    "chi_tiet": [
+     2,
+     2,
+     2,
+     2,
+     2
+    ],
+    "ghi_chu": ""
+   },
+   {
+    "ten": "chala",
+    "diem": 9,
+    "chi_tiet": [
+     2,
+     2,
+     2,
+     1,
+     2
+    ],
+    "ghi_chu": ""
+   },
+   {
+    "ten": "xuongrong",
+    "diem": 9,
+    "chi_tiet": [
+     2,
+     2,
+     2,
+     1,
+     2
+    ],
+    "ghi_chu": ""
+   }
+  ],
+  "Đạo cụ (20)": [
+   {
+    "ten": "nothan",
+    "diem": 9,
+    "chi_tiet": [
+     2,
+     2,
+     2,
+     1,
+     2
+    ],
+    "ghi_chu": ""
+   },
+   {
+    "ten": "aolong",
+    "diem": 9,
+    "chi_tiet": [
+     2,
+     2,
+     2,
+     1,
+     2
+    ],
+    "ghi_chu": ""
+   },
+   {
+    "ten": "riuvang",
+    "diem": 9,
+    "chi_tiet": [
+     2,
+     2,
+     2,
+     1,
+     2
+    ],
+    "ghi_chu": ""
+   },
+   {
+    "ten": "riubac",
+    "diem": 9,
+    "chi_tiet": [
+     2,
+     2,
+     2,
+     1,
+     2
+    ],
+    "ghi_chu": ""
+   },
+   {
+    "ten": "ocvo",
+    "diem": 10,
+    "chi_tiet": [
+     2,
+     2,
+     2,
+     2,
+     2
+    ],
+    "ghi_chu": ""
+   },
+   {
+    "ten": "giobanh",
+    "diem": 9,
+    "chi_tiet": [
+     2,
+     2,
+     2,
+     1,
+     2
+    ],
+    "ghi_chu": ""
+   },
+   {
+    "ten": "baodiem",
+    "diem": 9,
+    "chi_tiet": [
+     2,
+     2,
+     2,
+     1,
+     2
+    ],
+    "ghi_chu": ""
+   },
+   {
+    "ten": "guongto",
+    "diem": 10,
+    "chi_tiet": [
+     2,
+     2,
+     2,
+     2,
+     2
+    ],
+    "ghi_chu": ""
+   },
+   {
+    "ten": "sao",
+    "diem": 9,
+    "chi_tiet": [
+     2,
+     2,
+     2,
+     1,
+     2
+    ],
+    "ghi_chu": ""
+   },
+   {
+    "ten": "giaymua",
+    "diem": 8,
+    "chi_tiet": [
+     1,
+     2,
+     2,
+     1,
+     2
+    ],
+    "ghi_chu": "nhỏ, chỉ rõ ở cận cảnh"
+   },
+   {
+    "ten": "luclac",
+    "diem": 9,
+    "chi_tiet": [
+     2,
+     2,
+     2,
+     1,
+     2
+    ],
+    "ghi_chu": ""
+   },
+   {
+    "ten": "bauto",
+    "diem": 9,
+    "chi_tiet": [
+     2,
+     2,
+     2,
+     1,
+     2
+    ],
+    "ghi_chu": ""
+   },
+   {
+    "ten": "daoto",
+    "diem": 9,
+    "chi_tiet": [
+     2,
+     2,
+     2,
+     1,
+     2
+    ],
+    "ghi_chu": ""
+   },
+   {
+    "ten": "gaynhuy",
+    "diem": 9,
+    "chi_tiet": [
+     2,
+     2,
+     2,
+     1,
+     2
+    ],
+    "ghi_chu": ""
+   },
+   {
+    "ten": "cuonchi",
+    "diem": 9,
+    "chi_tiet": [
+     2,
+     2,
+     2,
+     1,
+     2
+    ],
+    "ghi_chu": ""
+   },
+   {
+    "ten": "aotama",
+    "diem": 8,
+    "chi_tiet": [
+     1,
+     2,
+     2,
+     1,
+     2
+    ],
+    "ghi_chu": "lá tầm ma cần cận cảnh mới rõ"
+   },
+   {
+    "ten": "hia",
+    "diem": 9,
+    "chi_tiet": [
+     2,
+     2,
+     2,
+     1,
+     2
+    ],
+    "ghi_chu": ""
+   },
+   {
+    "ten": "botra",
+    "diem": 10,
+    "chi_tiet": [
+     2,
+     2,
+     2,
+     2,
+     2
+    ],
+    "ghi_chu": ""
+   },
+   {
+    "ten": "khungcui",
+    "diem": 10,
+    "chi_tiet": [
+     2,
+     2,
+     2,
+     2,
+     2
+    ],
+    "ghi_chu": ""
+   },
+   {
+    "ten": "chenngoc",
+    "diem": 8,
+    "chi_tiet": [
+     1,
+     2,
+     2,
+     1,
+     2
+    ],
+    "ghi_chu": "hình Trương Chi trong chén rất nhỏ"
+   }
+  ],
+  "Tông màu (6)": [
+   {
+    "ten": "langviet",
+    "diem": 10,
+    "chi_tiet": [
+     2,
+     2,
+     2,
+     2,
+     2
+    ],
+    "ghi_chu": ""
+   },
+   {
+    "ten": "cungdinh",
+    "diem": 9,
+    "chi_tiet": [
+     2,
+     2,
+     2,
+     1,
+     2
+    ],
+    "ghi_chu": ""
+   },
+   {
+    "ten": "biendem",
+    "diem": 9,
+    "chi_tiet": [
+     2,
+     2,
+     2,
+     1,
+     2
+    ],
+    "ghi_chu": ""
+   },
+   {
+    "ten": "samac",
+    "diem": 10,
+    "chi_tiet": [
+     2,
+     2,
+     2,
+     2,
+     2
+    ],
+    "ghi_chu": ""
+   },
+   {
+    "ten": "tuyet",
+    "diem": 9,
+    "chi_tiet": [
+     2,
+     2,
+     2,
+     1,
+     2
+    ],
+    "ghi_chu": ""
+   },
+   {
+    "ten": "thantien",
+    "diem": 9,
+    "chi_tiet": [
+     2,
+     2,
+     2,
+     1,
+     2
+    ],
+    "ghi_chu": ""
+   }
+  ],
+  "Nhạc nền (14)": [
+   {
+    "ten": "quevui",
+    "diem": 8,
+    "chi_tiet": [
+     1,
+     2,
+     2,
+     1,
+     2
+    ],
+    "ghi_chu": "chưa có người nghe duyệt, mới kiểm bằng số đo"
+   },
+   {
+    "ten": "queem",
+    "diem": 8,
+    "chi_tiet": [
+     1,
+     2,
+     2,
+     1,
+     2
+    ],
+    "ghi_chu": "chưa có người nghe duyệt, mới kiểm bằng số đo"
+   },
+   {
+    "ten": "hainghich",
+    "diem": 8,
+    "chi_tiet": [
+     1,
+     2,
+     2,
+     1,
+     2
+    ],
+    "ghi_chu": "chưa có người nghe duyệt, mới kiểm bằng số đo"
+   },
+   {
+    "ten": "danbau",
+    "diem": 8,
+    "chi_tiet": [
+     1,
+     2,
+     2,
+     1,
+     2
+    ],
+    "ghi_chu": "chưa có người nghe duyệt, mới kiểm bằng số đo"
+   },
+   {
+    "ten": "tranmac",
+    "diem": 8,
+    "chi_tiet": [
+     1,
+     2,
+     2,
+     1,
+     2
+    ],
+    "ghi_chu": "chưa có người nghe duyệt, mới kiểm bằng số đo"
+   },
+   {
+    "ten": "cungdinh",
+    "diem": 8,
+    "chi_tiet": [
+     1,
+     2,
+     2,
+     1,
+     2
+    ],
+    "ghi_chu": "chưa có người nghe duyệt, mới kiểm bằng số đo"
+   },
+   {
+    "ten": "huyenbi",
+    "diem": 8,
+    "chi_tiet": [
+     1,
+     2,
+     2,
+     1,
+     2
+    ],
+    "ghi_chu": "chưa có người nghe duyệt, mới kiểm bằng số đo"
+   },
+   {
+    "ten": "thantien",
+    "diem": 8,
+    "chi_tiet": [
+     1,
+     2,
+     2,
+     1,
+     2
+    ],
+    "ghi_chu": "chưa có người nghe duyệt, mới kiểm bằng số đo"
+   },
+   {
+    "ten": "auvui",
+    "diem": 8,
+    "chi_tiet": [
+     1,
+     2,
+     2,
+     1,
+     2
+    ],
+    "ghi_chu": "chưa có người nghe duyệt, mới kiểm bằng số đo"
+   },
+   {
+    "ten": "aubuon",
+    "diem": 8,
+    "chi_tiet": [
+     1,
+     2,
+     2,
+     1,
+     2
+    ],
+    "ghi_chu": "chưa có người nghe duyệt, mới kiểm bằng số đo"
+   },
+   {
+    "ten": "nhacbatu",
+    "diem": 8,
+    "chi_tiet": [
+     1,
+     2,
+     2,
+     1,
+     2
+    ],
+    "ghi_chu": "chưa có người nghe duyệt, mới kiểm bằng số đo"
+   },
+   {
+    "ten": "nhacnhat",
+    "diem": 8,
+    "chi_tiet": [
+     1,
+     2,
+     2,
+     1,
+     2
+    ],
+    "ghi_chu": "chưa có người nghe duyệt, mới kiểm bằng số đo"
+   },
+   {
+    "ten": "trunghoa",
+    "diem": 8,
+    "chi_tiet": [
+     1,
+     2,
+     2,
+     1,
+     2
+    ],
+    "ghi_chu": "chưa có người nghe duyệt, mới kiểm bằng số đo"
+   },
+   {
+    "ten": "nhachylap",
+    "diem": 8,
+    "chi_tiet": [
+     1,
+     2,
+     2,
+     1,
+     2
+    ],
+    "ghi_chu": "chưa có người nghe duyệt, mới kiểm bằng số đo"
+   }
+  ]
+ }
+}

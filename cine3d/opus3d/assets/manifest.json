@@ -1,0 +1,25 @@
+{
+  "note": "Tài sản bên thứ ba tải về khi cài đặt (không lưu trong git). Tất cả CC0 (Poly Haven) hoặc OFL (Google Fonts).",
+  "polyhaven_hdri": {
+    "kiara_1_dawn": "CC0 · https://polyhaven.com/a/kiara_1_dawn",
+    "kloofendal_48d_partly_cloudy_puresky": "CC0 · https://polyhaven.com/a/kloofendal_48d_partly_cloudy_puresky"
+  },
+  "polyhaven_tex": {
+    "aerial_grass_rock": "CC0 · https://polyhaven.com/a/aerial_grass_rock",
+    "bark_brown_02": "CC0 · https://polyhaven.com/a/bark_brown_02",
+    "thatch_roof_angled": "CC0 · https://polyhaven.com/a/thatch_roof_angled",
+    "wood_planks_grey": "CC0 · https://polyhaven.com/a/wood_planks_grey",
+    "brown_mud_leaves_01": "CC0 · https://polyhaven.com/a/brown_mud_leaves_01",
+    "fabric_pattern_07": "CC0 · https://polyhaven.com/a/fabric_pattern_07",
+    "rock_face": "CC0 · https://polyhaven.com/a/rock_face"
+  },
+  "fonts_ofl": {
+    "BeVietnamPro-SemiBold.ttf": "ofl/bevietnampro/BeVietnamPro-SemiBold.ttf",
+    "BeVietnamPro-ExtraBold.ttf": "ofl/bevietnampro/BeVietnamPro-ExtraBold.ttf",
+    "Baloo2.ttf": "ofl/baloo2/Baloo2%5Bwght%5D.ttf",
+    "PlayfairDisplay.ttf": "ofl/playfairdisplay/PlayfairDisplay%5Bwght%5D.ttf",
+    "Bangers-Regular.ttf": "ofl/bangers/Bangers-Regular.ttf",
+    "Quicksand.ttf": "ofl/quicksand/Quicksand%5Bwght%5D.ttf",
+    "CormorantGaramond.ttf": "ofl/cormorantgaramond/CormorantGaramond%5Bwght%5D.ttf"
+  }
+}

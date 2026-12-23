@@ -1,0 +1,93 @@
+name: Cine3D long films (parallel, sealed bundle)
+
+# Làm phim 3D dài 12 phút của chủ kênh trên máy GitHub miễn phí, từ gói mã hoá do phiên làm việc chuẩn bị (kịch bản + bộ máy + skill giọng).
+# Kích hoạt: chỉ khi đẩy cine3d-queue/<lô>.json = {"ids": [...], "bundle": "<lô>.bundle.enc"} lên nhánh c3-queue.
+# An toàn (repo công khai): chỉ push vào c3-queue của repo này (fork không có khoá CINE3D_RUN_KEY); gói AES-256-CBC (PBKDF2 200k);
+# kịch bản và file trung gian nằm ngoài checkout; log chỉ có trạng thái; kết quả rời máy dưới dạng gói AES-256 ở prerelease c3-<phim>.
+on:
+  push:
+    branches: [c3-queue]
+    paths: ["cine3d-queue/*.json"]
+
+permissions:
+  contents: write
+
+jobs:
+  plan:
+    if: github.repository == 'thuexemayhanoi/video-youtube'
+    runs-on: ubuntu-24.04
+    outputs:
+      ids: ${{ steps.ids.outputs.ids }}
+      bundle: ${{ steps.ids.outputs.bundle }}
+      bench: ${{ steps.ids.outputs.bench }}
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 2, persist-credentials: false }
+      - id: ids
+        env:
+          HAS_KEY: ${{ secrets.CINE3D_RUN_KEY != '' }}
+          KEY: ${{ secrets.CINE3D_RUN_KEY }}
+        run: |
+          set -eu
+          [ "$HAS_KEY" = "true" ] || { echo "::error::chưa có secret CINE3D_RUN_KEY"; exit 3; }
+          f=$(git diff --name-only --diff-filter=AM HEAD~1 HEAD -- 'cine3d-queue/*.json' | head -1); [ -n "$f" ] || { echo "ids=[]" >> "$GITHUB_OUTPUT"; exit 0; }
+          b=$(python3 -c "import json,sys,re;k=json.load(open(sys.argv[1]))['bundle'];assert re.fullmatch(r'[A-Za-z0-9_-]+\.bundle\.enc',k);print(k)" "$f")
+          printf '%s' "$KEY" | tr -d '\r\n ' > "$RUNNER_TEMP/k"; openssl enc -d -aes-256-cbc -pbkdf2 -iter 200000 -pass "file:$RUNNER_TEMP/k" -in "cine3d-queue/$b" 2>/dev/null | tar -tzf - > /dev/null || { echo "::error::khoá CINE3D_RUN_KEY không mở được gói"; exit 4; }
+          rm -f "$RUNNER_TEMP/k"; echo "khoá mở gói được"
+          python3 -c "import json,sys,re;d=json.load(open(sys.argv[1]));print('ids='+json.dumps([i for i in d['ids'] if re.fullmatch(r'[a-z0-9-]+',i)]));print('bundle='+d['bundle']);print('bench='+str(d.get('bench',0)))" "$f" >> "$GITHUB_OUTPUT"
+
+  film:
+    needs: plan
+    if: needs.plan.outputs.ids != '[]' && github.repository == 'thuexemayhanoi/video-youtube'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 340
+    strategy:
+      fail-fast: false
+      max-parallel: 20
+      matrix:
+        id: ${{ fromJSON(needs.plan.outputs.ids) }}
+    env:
+      ID: ${{ matrix.id }}
+      LIB: ${{ github.workspace }}/../lemo-opuscar
+      LEMO_REF: 439b98af08b04400f8fd8a8dd19cd773c0c96532
+      W: ${{ github.workspace }}/../w
+      MUSIC: ${{ github.workspace }}/cine3d/music/cine3d
+      BENCH: ${{ needs.plan.outputs.bench }}
+    steps:
+      - uses: actions/checkout@v4
+        with: { persist-credentials: false }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - uses: actions/setup-node@v4
+        with: { node-version: "22" }
+      - name: Lemo-Opuscar (MIT) + Chromium + FFmpeg
+        run: |
+          set -eu
+          git clone -q --filter=blob:none --no-checkout https://github.com/lemomo-ai/lemo-opuscar.git "$LIB"; cd "$LIB"; git sparse-checkout set --no-cone '/*' '!/styles/*/demo/'; git checkout -q "$LEMO_REF"
+          npm ci --omit=dev --silent; sudo apt-get update -qq; sudo apt-get install -y -qq ffmpeg mesa-vulkan-drivers >/dev/null; node node_modules/playwright-core/cli.js install --with-deps chromium >/dev/null
+          sed -i "s/'-preset', 'medium', '-crf', '14'/'-preset', 'veryfast', '-crf', '20'/" core/render/video.mjs; grep -c "'veryfast', '-crf', '20'" core/render/video.mjs
+          python -m pip install -q numpy scipy soundfile; ffmpeg -version | head -1; nproc
+      - name: Unlock bundle (outside the checkout)
+        env:
+          CINE3D_RUN_KEY: ${{ secrets.CINE3D_RUN_KEY }}
+          BUNDLE: ${{ needs.plan.outputs.bundle }}
+        run: |
+          set -eu; umask 077; mkdir -p "$W"; printf '%s' "$CINE3D_RUN_KEY" | tr -d '\r\n ' > "$RUNNER_TEMP/k"
+          openssl enc -d -aes-256-cbc -pbkdf2 -iter 200000 -pass "file:$RUNNER_TEMP/k" -in "cine3d-queue/$BUNDLE" | tar -xzf - -C "$W"; rm -f "$RUNNER_TEMP/k"
+      - name: VieNeu-TTS v3 Turbo (Apache-2.0)
+        run: sh "$W/vieneu-tts/scripts/install.sh" --with-asr --asr-model small > "$RUNNER_TEMP/tts.log" 2>&1 || { tail -n 15 "$RUNNER_TEMP/tts.log"; exit 1; }
+      - name: Film
+        run: bash "$W/runner.sh" "$ID"
+      - name: Seal and publish
+        if: always()
+        env:
+          CINE3D_RUN_KEY: ${{ secrets.CINE3D_RUN_KEY }}
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -eu; umask 077; O="$W/out"; [ -d "$O" ] || exit 0; tag="c3-$ID"; [ -s "$O/$ID.mp4" ] || tag="c3-$ID-failed"
+          printf '%s' "$CINE3D_RUN_KEY" | tr -d '\r\n ' > "$RUNNER_TEMP/k"; tar -cf - -C "$O" . | openssl enc -aes-256-cbc -pbkdf2 -iter 200000 -salt -pass "file:$RUNNER_TEMP/k" -out "$ID.out.enc"; rm -f "$RUNNER_TEMP/k"
+          sha256sum "$ID.out.enc" > "$ID.out.sha256"; gh release delete "$tag" -R "$GITHUB_REPOSITORY" -y --cleanup-tag 2>/dev/null || true
+          gh release create "$tag" -R "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --prerelease --title "$ID (encrypted)" --notes "Encrypted render. Not published anywhere." "$ID.out.enc" "$ID.out.sha256"
+      - name: Wipe
+        if: always()
+        run: rm -rf "$W" ./*.out.enc
