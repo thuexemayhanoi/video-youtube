@@ -88,3 +88,4 @@ Sổ: `channels/linh-thu-thuy-mac/DANH_MUC_TAI_SAN_557.xlsx`. Mã nguồn: `engi
 - 2026-12-23 · C01–C25 QA đạt (25 bộ phận gắn thân, `parts/`). Dùng qua `lap(S,{than,gan:[['nhieuDuoi',{n:9}]]})`.
 - A12 giọng: `voices/dung_giong.py` + `voice_bible.json` (30 giọng, mẫu trong `voices/mau`), chờ kiểm bằng ASR. A01 chạy thử: `.github/workflows/linhthu-smoke.yml` (đẩy `channels/linh-thu-thuy-mac/ci/N.json`).
 - 2026-12-23 · D01–D22 QA đạt (`creatures/`, mỗi con là một thông số `lap()` + động tác riêng; phim gọi `asset.tao(S)`). Kèm `core/lua.js` (lửa, hạt mưa), `core/xich.js` (xích).
+- 2026-12-23 · D23–D55 QA đạt: đủ 55 linh thú nhóm D. Thêm `core/xu.js` (lông xù, 10 mặt nạ gỗ), `core/phu.js` (nhiều dạng tan vào nhau, vật cầm bám tay, sương, giấy vẽ).
