@@ -16,6 +16,8 @@ export const KINDS = {
             col: { body: '#a8a29a', belly: '#f2ece2', muzzle: '#f2ece2', ear: '#e8a8a8', nose: '#e88a8a', paw: '#f2ece2', stripe: '#5a544e', iris: '#8ac030' } },
   horse:  { sc: 2.0, body: [1, .4, .45], leg: [.5, .065], neck: [.42, .55], head: [.16, .6, .1], ears: 'small', mane: 1, tail: [.7, .06, .07, 'hair'], hoof: 1,
             col: { body: '#8a4a26', belly: '#9a5a32', muzzle: '#6a3a1e', ear: '#6a3a1e', nose: '#2a1a12', paw: '#2a1a12', mane: '#2a1a12', iris: '#2a1a10' } },
+  sheep:  { sc: 1.05, body: [1, .42, .45], leg: [.31, .055], neck: [.13, .55], head: [.17, .46, .09], ears: 'side', tail: [.15, .04, .03, 'thin'], hoof: 1,
+            col: { body: '#f2eee6', belly: '#e8e2d6', muzzle: '#e8dcd0', ear: '#e8c8c0', nose: '#8a6a6a', paw: '#5a4a40', horn: '#c8b898', iris: '#c88a20' } },
   goat:   { sc: 1.05, body: [1, .42, .45], leg: [.36, .055], neck: [.22, .45], head: [.17, .46, .09], ears: 'side', horns: 'goat', beard: 1, tail: [.15, .04, .03, 'thin'], hoof: 1,
             col: { body: '#f2eee6', belly: '#e8e2d6', muzzle: '#e8dcd0', ear: '#e8c8c0', nose: '#8a6a6a', paw: '#5a4a40', horn: '#c8b898', iris: '#c88a20' } },
   dog:    { sc: .85, body: [1, .38, .42], leg: [.32, .06], neck: [.16, .65], head: [.2, .42, .11], ears: 'pointy', tail: [.45, .045, .035, 'curl'],
@@ -87,7 +89,7 @@ export function makeBeast(S, kind, o = {}) {
     mk(G.sphere(1, 14, 10), fur(C.muzzle), { p: [0, -hr * .02, jz * .5 + hr * .1], s: [jx, hr * .14, jz * .85], parent: J.jaw });
     mk(G.sphere(1, 12, 8), M('skin', '#7a2a2a'), { p: [0, hr * .06, jz * .5 + hr * .1], s: [jx * .75, hr * .05, jz * .7], parent: J.jaw, outline: false, cast: false }); }
   // mắt
-  const side = kind === 'horse' || kind === 'ox' || kind === 'goat';
+  const side = kind === 'horse' || kind === 'ox' || kind === 'goat' || kind === 'sheep';
   J.eyes = eyes(S, head, hr * (side ? .66 : .42), hr * .26, hr * (side ? .5 : .74), hr * (kind === 'rat' || kind === 'cat' || kind === 'monkey' ? .32 : side ? .24 : .28), C.iris, side ? .85 : .4);
   // tai
   J.ears = [];
