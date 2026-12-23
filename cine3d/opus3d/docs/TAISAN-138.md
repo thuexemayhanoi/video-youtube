@@ -72,7 +72,7 @@ Cầm tay (`hold=`) hoặc đặt sân khấu (`p đồ@x,z`): `nothan aolong ri
 | `films/_lib/looks4.js` | tông màu |
 | `films/_lib/props4.js` | 20 đạo cụ, cách cầm |
 | `films/_lib/music4.py`, `assets/nhac4/` | 14 bản nhạc: mã sáng tác và file ogg |
-| `films/_qa4/` | trang chấm: `?view=dang mat toc mu do vai thu canh cay do20 cam …` |
+| `films/_qa4/` | trang chấm: `?view=dang mat toc mu do vai thu canh cay do20 cam bang …` |
 
 ## Biết trước khi dùng
 - Nhân vật đứng gần thú to (rùa `o.s=1.5` trở lên) thì đặt `L2`/`R2`, đừng đặt `L1`/`R1`, nếu không cận cảnh bị che.
