@@ -9,6 +9,7 @@ E = {'vui': (1.02, .3, .5, -.08, 'hi'), 'cuoi': (1.03, .5, 1, -.12, 'hi'), 'hien
      'nghi': (.88, -.3, -1.8, .4, 'mid'), 'lo': (1.03, .2, -1, 0, 'mid'), 'ngu': (.84, -.6, -3, .3, 'lo'), 'doc': (1.0, -.4, 1.5, .1, 'hi'), 'nghiem': (.92, -.5, 1.2, .15, 'lo'),
      'thuong': (.87, -.2, -2.6, .25, 'mid'), 'gam': (.95, -1, 3, 0, 'lo'), 'dau': (.95, .5, .5, 0, 'hi')}
 NAR = {'cang': (1.0, .6), 'buon': (.88, -1.6), 'bian': (.9, -1), 'diu': (.92, -.6), 'vui': (.98, 0), 'hai': (.98, 0), 'sang': (.95, 0), 'hung': (.96, .8)}
+for _a, _b in dict(quevui='vui', queem='diu', hainghich='hai', danbau='buon', tranmac='cang', cungdinh='hung', huyenbi='bian', thantien='sang', auvui='vui', aubuon='buon', nhacbatu='diu', nhacnhat='diu', trunghoa='diu', nhachylap='diu').items(): NAR[_a] = NAR[_b]   # nhạc gói 138
 OLD = {'ong', 'ba', 'but', 'thay', 'su', 'vua', 'quan', 'quan2', 'chua', 'tba', 'tvua'}
 out = {}; used = {}; anger = {}
 for i, l in enumerate(L):

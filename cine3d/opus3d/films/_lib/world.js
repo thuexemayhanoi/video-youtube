@@ -4,6 +4,9 @@ import * as THREE from 'three';
 import { makeHut, makeFruitTree, makeBamboo, makeHaystack, makeFence, makeRocks, makeGrass, makeHills, makeClouds } from '../../engine/kit/sets.js';
 import { makeSet } from '../../engine/kit/court.js';
 import { clamp, lerp, fbm3 } from '../../engine/util.js';
+import { SETS4 } from './sets4.js';
+import { SETS4B } from './sets4b.js';
+import { CAY, FLORA } from './flora4.js';
 import { rnd, water, mixc, arecaPalm, flagPole, pavilion, stoneWall, textBoard } from './parts.js';
 
 const PALS = {   // [cỏ A, cỏ B, đất]
@@ -18,6 +21,7 @@ export function buildWorld(S, spec, seed = 1) {
   const g = group({ name: spec }); g.visible = false; scene.add(g); const R = rnd(seed * 7919 + 13); const up = [];
   const W = { spec, group: g, interior: false, marks: {}, obst: [], height: () => 0, update: t => up.forEach(f => f(t)), est: { d: 9.5, el: 13, fov: 40, ty: 1.35 }, dir: 0, waterY: -.2 };
   const wd = c => M('wood', c, { noTex: true });
+  const S4 = SETS4[base] || SETS4B[base]; if (S4) { W.look = S4.look; S4.make(S, W, { R, up, has, seed }); flora4(S, W, toks.slice(1), R, up); return W; }
   if (['nha', 'nhagiau', 'cung', 'chuatrong', 'hang', 'phongtay', 'lop', 'bep'].includes(base)) return indoor(S, W, base, feats, R, up);
 
   // —— mặt đất ——
@@ -95,10 +99,16 @@ export function buildWorld(S, spec, seed = 1) {
     else if (f === 'rungcay') { for (let i = 0; i < 20; i++) { const x = (i % 2 ? 1 : -1) * (4.4 + R() * 12), z = -2.6 - R() * 14; const o = group({ p: [x, h(x, z), z], parent: g }); const hh = 5 + R() * 3; mk(G.cyl(.16, .26, hh, 8), M('bark', '#5a4430'), { p: [0, hh / 2, 0], parent: o }); for (let k = 0; k < 3; k++) mk(G.sphere(1.1 + R() * .5, 12, 8, { jit: .1, seed: i + k }), M('leaf', ['#2f6a2a', '#3f7a34', '#4a8a3c'][k]), { p: [(R() - .5) * 1.2, hh - .3 + k * .6, (R() - .5)], parent: o }); }
       for (let i = 0; i < 6; i++) { const x = (R() - .5) * 9, z = -9 - R() * 6; const hh = 6 + R() * 2; mk(G.cyl(.2, .3, hh, 8), M('bark', '#54402c'), { p: [x, hh / 2, z], parent: g }); mk(G.sphere(2, 12, 8, { jit: .1, seed: i }), M('leaf', '#35702e'), { p: [x, hh, z], parent: g }); } }
     else if (f === 'mo') { const o = group({ p: [2.6, 0, -2.4], parent: g }); mk(G.sphere(.9, 18, 10), M('mud', '#9a7a50', { rep: .4 }), { s: [1.3, .5, .9], parent: o }); mk(G.box(.5, .7, .12, { round: .1 }), M('stone', '#b8b4a8'), { p: [0, .6, .75], parent: o }); }
+    else if (FLORA[f] === 'big') putBig(() => { const t = CAY[f](S, R); if (t.userData.sway) up.push(t.userData.sway); return t; });
+    else if (FLORA[f] === 'mid') putMid(() => { const t = CAY[f](S, R, { do: has('do') ? 1 : 0, chin: has('chin') ? 1 : 0 }); if (t.userData.sway) up.push(t.userData.sway); return t; });
+    else if (FLORA[f] === 'vat') { const t = CAY[f](S, R, { h: (x, z) => h(x, z - 3.6) }); t.position.set(0, 0, f === 'luami' ? -3.6 : -3.9); g.add(t); }
     else if (f === 'canhdong') { for (let i = 0; i < 5; i++) { const o = makeHaystack(S, {}).group; o.position.set(-12 + i * 6, 0, -9 - (i % 2) * 3); o.scale.setScalar(.7); g.add(o); } }
   }
   return W;
 }
+
+// cây mới đặt thêm vào bối cảnh mới (khe hai bên, tránh giữa sân khấu)
+function flora4(S, W, toks, R, up) { const SL = [[-6.6, -3.2], [6.8, -3.4], [-9.4, -5.6], [9.6, -5.8]]; let i = 0; for (const f of toks) { if (!FLORA[f]) continue; const t = CAY[f](S, R, { h: W.height }); if (FLORA[f] === 'vat') t.position.set(0, W.height(0, -4), -3.9); else { const [x, z] = SL[i++ % 4]; t.position.set(x, W.height(x, z), z); W.obst.push([x, z, .7]); } if (t.userData.sway) up.push(t.userData.sway); W.group.add(t); } }
 
 // ═══════════ công trình ═══════════
 function roof(S, w, d, y, col, parent, curl = .35, hgt = 1.3) { const { M, G, mk, group } = S; const m = M('ceramic', col), dk = M('ceramic', '#4a2a22');

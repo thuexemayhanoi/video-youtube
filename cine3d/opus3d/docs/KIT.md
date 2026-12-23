@@ -71,3 +71,8 @@ for (const m of set.key) m.traverse(o => o.layers.enable(2));   // vật giữ m
 ```
 Lượt stylize: `oil` (Kuwahara + impasto + canvas), `silk` (men 30 % + vân lụa + nét sâu), `bwkey` (trắng đen, layer 2 giữ màu), `ink` (giấy dó, 5 sắc độ, nét khô, sương xa, son), `none`.
 Thủy mặc: thêm `step: 12` (nhân vật 12 hình/giây) và `paperLift` (nhấc nền cảnh về phía giấy). Phim mẫu: `films/trang-quynh` (5 look × 15 s), `films/tq30` (5 preset × 30 s) — giữ trên Drive.
+
+## Gói 138 — người mới, bối cảnh, đạo cụ, nhạc (2026-12-23)
+- `makeFolk(S, {dang, mat, toc, mu, do, rau, c, fem, kid, seated, h})` trong `engine/kit/folk.js`: cùng giao diện với `makeAdult` (`root J pose face hold`), thêm `sway(t)` phải gọi mỗi khung.
+- Thêm trang phục = thêm hàm vào `DO`, thêm mũ = `MU`, thêm vai = `VAI` trong `films/_lib/roles4.js`, thêm bối cảnh = `SETS4B` (trả `W.est W.height W.obst W.look`).
+- Danh mục và cách gọi trong phim: [TAISAN-138.md](TAISAN-138.md). Điểm QA: [QA-138.md](QA-138.md).

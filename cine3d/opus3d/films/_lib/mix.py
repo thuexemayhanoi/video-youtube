@@ -33,23 +33,28 @@ for i, d in enumerate(duck): y += (d - y) * (.15 if d > y else .022); g[i] = y
 gA = np.interp(np.arange(N) / SR, np.arange(len(g)) / 100, g).astype(f32)
 # ———— nhạc theo tâm trạng cảnh ————
 MD = os.environ.get('MUSIC', '/home/claude/vy_now/cine3d/music/cine3d'); sh = [-2, -1, 0, 1, 2, -3, 3][F['seed'] % 7]; rate = 2 ** (sh / 12)
+N4 = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', 'assets', 'nhac4')   # 14 bản tự sáng tác (music4.py): ghi thẳng tên bản vào ô tâm trạng
 def bed(k):
-    x = load(f'{MD}/{k}.ogg'); L = int(len(x) / rate); i = np.linspace(0, len(x) - 1, L); return np.stack([np.interp(i, np.arange(len(x)), x[:, c]) for c in (0, 1)], 1).astype(f32)
+    x = load(f'{N4}/{k[3:]}.ogg' if k.startswith('n4:') else f'{MD}/{k}.ogg'); L = int(len(x) / rate); i = np.linspace(0, len(x) - 1, L); return np.stack([np.interp(i, np.arange(len(x)), x[:, c]) for c in (0, 1)], 1).astype(f32)
 MOOD = {'vui': ['lowpoly', 'th:vui'], 'hai': ['claymation', 'th:vui'], 'diu': ['th:diu', 'stylized'], 'buon': ['th:buon'], 'bian': ['th:bian', 'photoreal'], 'cang': ['photoreal'], 'sang': ['lowpoly', 'celshaded'], 'hung': ['celshaded', 'photoreal']}
 LV = {'photoreal': .85, 'lowpoly': .72, 'stylized': .8, 'claymation': .66, 'celshaded': .72, 'th:diu': .95, 'th:buon': 1.0, 'th:bian': 1.0, 'th:vui': .8}; TR = {}; cnt = {}
 def track(k):
     if k not in TR: TR[k] = theme(k[3:], F['seed']) if k.startswith('th:') else norm(bed(k), .5).astype(f32)
     return TR[k]
+for f4 in sorted(os.listdir(N4)) if os.path.isdir(N4) else []:
+    if f4.endswith('.ogg'): MOOD[f4[:-4]] = ['n4:' + f4[:-4]]; LV['n4:' + f4[:-4]] = .8
 music = buf(); XF = 1.6
+for x in {s['mood'] for s in F['scenes']} - set(MOOD): print(f'THIẾU NHẠC {x}: không thấy assets/nhac4/{x}.ogg, dùng tạm nhạc êm')
 for i, s in enumerate(F['scenes']):
     L = MOOD.get(s['mood'], MOOD['diu']); c = cnt.get(s['mood'], F['seed']); cnt[s['mood']] = c + 1; k = L[c % len(L)]; tr = track(k); t0, t1 = s['t0'], s['t1']; n = int((t1 - t0 + XF) * SR); off = int(((c * 23) % 36) * SR) if not k.startswith('th:') else 0; idx = (np.arange(n) + off) % len(tr); kk = np.ones(n, f32); fd = int(.9 * SR)
     for w0 in np.where(np.diff(idx) < 0)[0]: a, b = max(0, w0 - fd), min(n, w0 + fd); kk[a:b] = np.minimum(kk[a:b], np.abs(np.arange(a, b) - w0) / fd * .85 + .15)
     env = np.ones(n, f32); fi = min(int(XF * SR), n // 2); env[:fi] = np.linspace(0, 1, fi); env[-fi:] = np.minimum(env[-fi:], np.linspace(1, 0, fi)); put(music, tr[idx] * (kk * env * LV[k])[:, None], max(0, t0 - XF / 2))
 music *= ((1 - .72 * gA) * .92)[:, None]; e = int((DUR - 2.5) * SR); music[e:] *= np.linspace(1, 0, N - e)[:, None] ** .8
 # ———— nền theo bối cảnh ————
+SET4 = dict(coloa='nui', nhasan='rung', bacthang='nui', lut='bien', vongphu='nui', trangda='dem', dongtien='nui', thiendinh='may', tayho='lang', honmang='hang', samac='cat', batu='cho', nhanhat='lang', daoquy='bien', mecung='hang', hylap='nui', phoau='cho', khieuvu='cung', xuongo='nha', bungca='thuycung', gachvang='lang', vuonla='lang', laubang='tuyet')   # bối cảnh mới dùng nền tiếng của bối cảnh gần giống
 amb = buf(); NIGHT = ('night', 'dusk')
 for s in F['scenes']:
-    t0, t1 = s['t0'], s['t1']; d = t1 - t0 + .5; tk = s['set'].split(); st = tk[0]; T = s['time']; ind = st in ('nha', 'nhagiau', 'cung', 'chuatrong', 'hang', 'phongtay', 'lop', 'bep'); water = st in ('bien', 'thuycung') or 'song' in tk or 'ho' in tk; birds = st in ('lang', 'rung', 'nui', 'ruong', 'dem', 'cho', 'gach', 'kho')
+    t0, t1 = s['t0'], s['t1']; d = t1 - t0 + .5; tk = s['set'].split(); st = SET4.get(tk[0], tk[0]); T = s['time']; ind = st in ('nha', 'nhagiau', 'cung', 'chuatrong', 'hang', 'phongtay', 'lop', 'bep'); water = st in ('bien', 'thuycung') or 'song' in tk or 'ho' in tk; birds = st in ('lang', 'rung', 'nui', 'ruong', 'dem', 'cho', 'gach', 'kho')
     if not ind and st != 'thuycung':
         w = lp(brown(d), 800) * (.045 if st not in ('nui', 'tuyet', 'cat') else .075); put(amb, w, t0, 1, -.2); put(amb, np.roll(w, 5000), t0, .8, .25)
         if birds and T in ('day', 'dawn'):

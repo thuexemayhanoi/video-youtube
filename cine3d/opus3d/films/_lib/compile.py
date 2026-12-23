@@ -12,7 +12,10 @@ SLOT = {'C': (0, 0), 'L1': (-.62, .1), 'R1': (.62, .1), 'L2': (-1.45, .05), 'R2'
         'BC': (0, -1.25), 'BL1': (-.8, -1.25), 'BR1': (.8, -1.25), 'BL2': (-1.8, -1.35), 'BR2': (1.8, -1.35), 'BL3': (-3, -1.5), 'BR3': (3, -1.5), 'FC': (0, 1.05), 'FL1': (-.75, 1.0), 'FR1': (.75, 1.0), 'FL2': (-1.7, .95), 'FR2': (1.7, .95), 'XC': (0, -2.6), 'XL': (-2.2, -2.7), 'XR': (2.2, -2.7), 'WC': (0, -5.4), 'WL': (-3, -5.6), 'WR': (3, -5.6)}
 PROPS = set('bowl basket broom bucket shoe knife tray bag thi chung day mam melon melonHalf boat cloth fish brush ruler staff ba bo axe bow arrow dan pot wood snakeHead giao kiem gay gaytien duaphep trong chieng mamco hom homvang ruou sach sachmo cuon den nen guong chum nieu noi baogao caicay goto goto2 gotivun ghe ban bancom chieu bia quasaurieng quatao quabi hoabo ngoc nhan tuivang thoivang mo kieu cui quat chu da daden luoi cancau banhbao raucu nam trung nhagach nharom nhagohe hanhly long cung coi bongsen aohao thuyen chau thucan bonglau khomlau duoc tranh tranhtrang tranhcam'.split())
 ACT = set(re.findall(r'\b([a-z0-9]+): \{ role:', open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'actors3.js'), encoding='utf-8').read()))
-MOODS = set('vui hai diu buon bian cang sang hung'.split()); TIMES = set('day dawn dusk night storm'.split())
+LIB4 = os.path.dirname(os.path.abspath(__file__)); _r4 = open(os.path.join(LIB4, 'roles4.js'), encoding='utf-8').read()   # gói 138: vai, thú, đạo cụ, nhạc, tông màu mới
+DOI4 = set(re.findall(r'\b([a-z0-9]+): \{ (?:fem: 1, )?do: ', _r4.split('export const DOI')[1].split('export const TYPES4')[0])); VAI4 = set(re.findall(r'^  ([a-z0-9]+): \{ ', _r4.split('export const VAI')[1].split('\n};')[0], re.M)); ACT |= DOI4 | VAI4 | {k + '4' for k in DOI4}
+PROPS |= set(re.search(r"PROPS4 = '([^']+)'", open(os.path.join(LIB4, 'props4.js'), encoding='utf-8').read())[1].split()); NHAC4 = set('quevui queem hainghich danbau tranmac cungdinh huyenbi thantien auvui aubuon nhacbatu nhacnhat trunghoa nhachylap'.split()); TONG4 = set(re.findall(r'^  ([a-z0-9]+): \{ \.\.\.B0', open(os.path.join(LIB4, 'looks4.js'), encoding='utf-8').read(), re.M))
+MOODS = NHAC4 | set('vui hai diu buon bian cang sang hung'.split()); TIMES = set('day dawn dusk night storm'.split())
 H = lambda s: int(hashlib.md5(s.encode()).hexdigest()[:8], 16)
 die = lambda n, m: (_ for _ in ()).throw(SystemExit(f'{D}/film.txt:{n}: {m}'))
 src = open(f'{D}/film.txt', encoding='utf-8').read().split('\n')
@@ -28,7 +31,7 @@ for n, raw in enumerate(src, 1):
     if s.startswith('=='):
         mode = 'body'; p = [x.strip() for x in s.strip('= ').split('|')]
         sc = {'name': p[0], 'set': p[1] if len(p) > 1 and p[1] else 'lang hut cay', 'time': p[2] if len(p) > 2 and p[2] else 'day', 'mood': p[3] if len(p) > 3 and p[3] else 'diu', 'seed': int(p[4]) if len(p) > 4 and p[4] else 0, 'intro': p[0].startswith('@intro')}
-        sc['time'] in TIMES or die(n, 'giờ lạ ' + sc['time']); sc['mood'] in MOODS or die(n, 'nhạc lạ ' + sc['mood']); scenes.append(sc); items.append(('scene', n, len(scenes) - 1)); continue
+        (len(p) > 5 and p[5]) and sc.update(tone=p[5] if p[5] in TONG4 else die(n, 'tông màu lạ ' + p[5])); sc['time'] in TIMES or die(n, 'giờ lạ ' + sc['time']); sc['mood'] in MOODS or die(n, 'nhạc lạ ' + sc['mood']); scenes.append(sc); items.append(('scene', n, len(scenes) - 1)); continue
     if mode == 'meta': k, v = s.split(':', 1); meta[k.strip()] = v.strip(); continue
     if mode == 'cast':
         p = [x.strip() for x in s.split('|')]; cid = p[0]; c = {'type': p[1], 'voice': p[2] or None, 'names': [x.strip() for x in p[3].split(',')] if len(p) > 3 and p[3] else [], 'over': {'c': {}, 'o': {}}}
@@ -327,6 +330,7 @@ if NEED > 0 and GX < .71:
     g2 = min(.86, GX + NEED / (len(lines) + 2 * len(scenes)) + .004); os.environ['GAPX'] = f'{g2:.4f}'; os.execv(sys.executable, [sys.executable, *sys.argv])
 F = {'title': meta['title'], 'kicker': meta.get('kicker', 'Cổ tích Việt Nam · Hoạt hình 3D'), 'slug': meta['slug'], 'seed': int(meta.get('seed', 1)), 'west': meta.get('west') == '1', 'troopCol': meta.get('troop'), 'end': meta.get('end'), 'dur': endt, 'fps': FPS,
      'cast': {k: {'type': c['type'], 'animal': c.get('animal', False), 'over': c['over'], 'voice': c['voice']} for k, c in cast.items()}, 'scenes': scenes, 'shots': shots, 'tracks': {k: v for k, v in tracks.items() if v}, 'lines': lines, 'fx': fxs, 'props': props, 'crowd': crowds}
+if meta.get('nguoi') == '2': F['nguoi'] = 2   # mọi vai cũ dùng dáng người mới (gói 138)
 json.dump(F, open(f'{D}/film.json', 'w'), ensure_ascii=False, separators=(',', ':'))
 ts = lambda s: f"{int(s//3600):02d}:{int(s%3600//60):02d}:{int(s%60):02d},{int(round((s%1)*1000))%1000:03d}"
 cues = []
