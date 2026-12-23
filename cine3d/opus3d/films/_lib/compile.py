@@ -7,7 +7,7 @@ D = sys.argv[1]; FAKE = '--fake' in sys.argv; FPS = 24; GX = float(os.environ.ge
 fr = lambda s: round(s * FPS) / FPS
 EXPR = {'vui','cuoi','buon','khoc','gian','so','ngac','hien','ranh','to','nghi','lo','ngu','doc','nghiem','thuong','gam','dau'}
 POSE = set('stand clasp offer point bowl basket carry sweep scoop pour look bow kneel sit scatter sort climb pound chop weave cook write brush sew staff staffUp ride pointUp push grab rope play aim fight strike axeUp axeRest carryWood teach stretch rest scared chaptay voi omnguc chongnanh giotay haitay gai omdau quyviet cui vac dua be nghi danh cay cuoc giat quat bat docsach mua cheo trongdanh ghe chi chitroi cuoi khoc run chay nam ngoi bay an gam cuon nhay'.split())
-SHOT = {'est','full','ms','mcu','cu','two','group','ots','low','track','ins'}
+SHOT = {'est','full','ms','mcu','cu','two','group','ots','low','track','ins','mat','thap','bam','nuoc','cau'}
 SLOT = {'C': (0, 0), 'L1': (-.62, .1), 'R1': (.62, .1), 'L2': (-1.45, .05), 'R2': (1.45, .05), 'L3': (-2.4, -.05), 'R3': (2.4, -.05), 'L4': (-3.4, -.1), 'R4': (3.4, -.1), 'OL': (-8.5, .1), 'OR': (8.5, .1), 'IL': (-5.6, .1), 'IR': (5.6, .1),
         'BC': (0, -1.25), 'BL1': (-.8, -1.25), 'BR1': (.8, -1.25), 'BL2': (-1.8, -1.35), 'BR2': (1.8, -1.35), 'BL3': (-3, -1.5), 'BR3': (3, -1.5), 'FC': (0, 1.05), 'FL1': (-.75, 1.0), 'FR1': (.75, 1.0), 'FL2': (-1.7, .95), 'FR2': (1.7, .95), 'XC': (0, -2.6), 'XL': (-2.2, -2.7), 'XR': (2.2, -2.7), 'WC': (0, -5.4), 'WL': (-3, -5.6), 'WR': (3, -5.6)}
 PROPS = set('bowl basket broom bucket shoe knife tray bag thi chung day mam melon melonHalf boat cloth fish brush ruler staff ba bo axe bow arrow dan pot wood snakeHead giao kiem gay gaytien duaphep trong chieng mamco hom homvang ruou sach sachmo cuon den nen guong chum nieu noi baogao caicay goto goto2 gotivun ghe ban bancom chieu bia quasaurieng quatao quabi hoabo ngoc nhan tuivang thoivang mo kieu cui quat chu da daden luoi cancau banhbao raucu nam trung nhagach nharom nhagohe hanhly long cung coi bongsen aohao thuyen chau thucan bonglau khomlau duoc tranh tranhtrang tranhcam'.split())
@@ -19,7 +19,7 @@ MOODS = NHAC4 | set('vui hai diu buon bian cang sang hung'.split()); TIMES = set
 H = lambda s: int(hashlib.md5(s.encode()).hexdigest()[:8], 16)
 die = lambda n, m: (_ for _ in ()).throw(SystemExit(f'{D}/film.txt:{n}: {m}'))
 src = open(f'{D}/film.txt', encoding='utf-8').read().split('\n')
-meta, cast, scenes, items = {}, {}, [], []; mode = 'meta'
+meta, cast, scenes, items = {}, {}, [], []; mode = 'meta'; ACTS, CHAP = [], []
 def posxz(tok, n):
     if tok in SLOT: k = float(meta.get('spread', 1)); x, z = SLOT[tok]; return (x * (k if abs(x) < 4 else 1), z * (1 + (k - 1) * .7))
     m = re.fullmatch(r'(-?[\d.]+),(-?[\d.]+)', tok)
@@ -28,10 +28,12 @@ for n, raw in enumerate(src, 1):
     s = raw.strip()
     if not s or s.startswith('//'): continue
     if s == 'cast:': mode = 'cast'; continue
+    if s.startswith('# '): ACTS.append(s[2:].strip()); continue          # A04: '# Hồi một' mở hồi, '## Chương 1' mở chương, tính từ cảnh kế tiếp
+    if s.startswith('## '): CHAP.append(s[3:].strip()); continue
     if s.startswith('=='):
         mode = 'body'; p = [x.strip() for x in s.strip('= ').split('|')]
         sc = {'name': p[0], 'set': p[1] if len(p) > 1 and p[1] else 'lang hut cay', 'time': p[2] if len(p) > 2 and p[2] else 'day', 'mood': p[3] if len(p) > 3 and p[3] else 'diu', 'seed': int(p[4]) if len(p) > 4 and p[4] else 0, 'intro': p[0].startswith('@intro')}
-        (len(p) > 5 and p[5]) and sc.update(tone=p[5] if p[5] in TONG4 else die(n, 'tông màu lạ ' + p[5])); sc['time'] in TIMES or die(n, 'giờ lạ ' + sc['time']); sc['mood'] in MOODS or die(n, 'nhạc lạ ' + sc['mood']); scenes.append(sc); items.append(('scene', n, len(scenes) - 1)); continue
+        (len(p) > 5 and p[5]) and sc.update(tone=p[5] if p[5] in TONG4 else die(n, 'tông màu lạ ' + p[5])); ACTS and sc.update(act=len(ACTS) - 1); CHAP and sc.update(chapter=len(CHAP) - 1); sc['time'] in TIMES or die(n, 'giờ lạ ' + sc['time']); sc['mood'] in MOODS or die(n, 'nhạc lạ ' + sc['mood']); scenes.append(sc); items.append(('scene', n, len(scenes) - 1)); continue
     if mode == 'meta': k, v = s.split(':', 1); meta[k.strip()] = v.strip(); continue
     if mode == 'cast':
         p = [x.strip() for x in s.split('|')]; cid = p[0]; c = {'type': p[1], 'voice': p[2] or None, 'names': [x.strip() for x in p[3].split(',')] if len(p) > 3 and p[3] else [], 'over': {'c': {}, 'o': {}}}
@@ -331,6 +333,25 @@ if NEED > 0 and GX < .71:
 F = {'title': meta['title'], 'kicker': meta.get('kicker', 'Cổ tích Việt Nam · Hoạt hình 3D'), 'slug': meta['slug'], 'seed': int(meta.get('seed', 1)), 'west': meta.get('west') == '1', 'troopCol': meta.get('troop'), 'end': meta.get('end'), 'dur': endt, 'fps': FPS,
      'cast': {k: {'type': c['type'], 'animal': c.get('animal', False), 'over': c['over'], 'voice': c['voice']} for k, c in cast.items()}, 'scenes': scenes, 'shots': shots, 'tracks': {k: v for k, v in tracks.items() if v}, 'lines': lines, 'fx': fxs, 'props': props, 'crowd': crowds}
 if meta.get('nguoi') == '2': F['nguoi'] = 2   # mọi vai cũ dùng dáng người mới (gói 138)
+def moc(ten, khoa):   # mốc hồi/chương: cảnh đầu tiên mang số thứ tự ấy
+    R = []
+    for n_, t_ in enumerate(ten):
+        q = [x for x in scenes if x.get(khoa) == n_]
+        if q: R.append({'ten': t_, 't0': q[0]['t0'], 't1': q[-1]['t1'], 'canh': len(q)})
+    return R
+CH, HO = moc(CHAP, 'chapter'), moc(ACTS, 'act')
+if CH:
+    hms = lambda x: f'{int(x // 3600)}:{int(x // 60) % 60:02d}:{int(x) % 60:02d}' if endt >= 3600 else f'{int(x // 60):02d}:{int(x) % 60:02d}'
+    CH[0]['t0'] = 0; open(f'{D}/chapters.txt', 'w', encoding='utf-8').write(''.join(f"{hms(c['t0'])} {c['ten']}\n" for c in CH))
+    for c in CH:
+        if c['t1'] - c['t0'] < 10: print(f"cảnh báo: chương «{c['ten']}» dưới 10 giây, YouTube không nhận mốc")
+    if len(CH) < 3: print('cảnh báo: YouTube cần ít nhất 3 chương')
+if meta.get('dai'):   # dai: 12-40 → phút tối thiểu và tối đa
+    a_, b_ = [float(x) for x in meta['dai'].split('-')]
+    if not a_ <= endt / 60 <= b_: print(f'cảnh báo: phim {endt / 60:.1f} phút, ngoài khoảng {a_:g}–{b_:g}')
+if CH: F['chapters'] = CH
+if HO: F['acts'] = HO
+if meta.get('look'): F['look'] = meta['look']   # silver-bw | inkwash
 json.dump(F, open(f'{D}/film.json', 'w'), ensure_ascii=False, separators=(',', ':'))
 ts = lambda s: f"{int(s//3600):02d}:{int(s%3600//60):02d}:{int(s%60):02d},{int(round((s%1)*1000))%1000:03d}"
 cues = []

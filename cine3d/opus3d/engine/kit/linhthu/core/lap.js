@@ -1,0 +1,45 @@
+// A09 · Khung lắp linh thú: một dạng thân + danh sách bộ phận gắn theo neo.
+//   lap(S, { than: 'quad'|'long'|'chim'|'ca'|'rua'|'bao'|'muc'|'nguoi'|'quy'|'xuong'|'vuon', ...tham số thân, gan: [['nhieuDuoi', { n: 9 }], ['motSung', {}]] }) → chủ thể { root, at, pose, ACT, ticks }
+import { nhieuDuoi } from '../parts/C01_nhieu_duoi.js';
+import { duoiQuat } from '../parts/C02_duoi_quat.js';
+import { nhieuDau } from '../parts/C03_nhieu_dau.js';
+import { canh } from '../parts/C04_canh_long.js';
+import { bonCanh } from '../parts/C05_bon_canh.js';
+import { canhDa } from '../parts/C06_canh_da.js';
+import { motSung } from '../parts/C07_mot_sung.js';
+import { sungRong } from '../parts/C08_sung_rong.js';
+import { sungTrau } from '../parts/C09_sung_trau.js';
+import { rauRong } from '../parts/C10_rau_rong.js';
+import { vayLung } from '../parts/C11_vay.js';
+import { bom } from '../parts/C12_bom_long.js';
+import { matNguoi } from '../parts/C13_mat_nguoi.js';
+import { nhieuMat } from '../parts/C16_nhieu_mat.js';
+import { khongMat } from '../parts/C17_khong_mat.js';
+import { maiRua } from '../parts/C18_mai_rua.js';
+import { ranQuan } from '../parts/C19_ran_quan.js';
+import { mongVuot } from '../parts/C20_mong_vuot.js';
+import { vayCa } from '../parts/C21_vay_duoi_ca.js';
+import { ganNgoc } from '../parts/C23_ngoc_sang.js';
+import { hoaMuc } from '../parts/C25_muc_khoi.js';
+export { dtCanh } from '../parts/C04_canh_long.js';
+export { dtCanhNguoi } from '../parts/C04_canh_long.js';
+export { vayDa } from '../parts/C11_vay.js';
+export { motChan } from '../parts/C14_mot_chan.js';
+export { baChan } from '../parts/C15_ba_chan.js';
+export { conMat } from '../parts/C16_nhieu_mat.js';
+export { HV } from '../parts/C22_hoa_van.js';
+export { ngoc } from '../parts/C23_ngoc_sang.js';
+export { tan } from '../parts/C24_bien_hinh.js';
+export { bienHinh } from '../parts/C24_bien_hinh.js';
+import { makeLong } from '../body/B1_than_dai.js';
+import { makeQuad } from '../body/B2_thu_bon_chan.js';
+import { makeChim } from '../body/B3_chim.js';
+import { makeCa, makeRua, makeVuonNuoc } from '../body/B4_thuy_quai.js';
+import { makeBao, makeMuc } from '../body/B5_bao_vai.js';
+import { makeQuy, makeXuong } from '../body/B6_nguoi_thu.js';
+import { makeNguoi } from '../people/nguoi.js';
+export const THAN = { long: makeLong, quad: makeQuad, chim: makeChim, ca: makeCa, rua: makeRua, vuon: makeVuonNuoc, bao: makeBao, muc: makeMuc, nguoi: makeNguoi, quy: makeQuy, xuong: makeXuong };
+export const GAN = { nhieuDuoi, duoiQuat, nhieuDau, canh, bonCanh, canhDa, motSung, sungRong, sungTrau, rauRong, vayLung, bom, matNguoi, nhieuMat, khongMat, maiRua, ranQuan, mongVuot, vayCa, ganNgoc, hoaMuc };
+export function lap(S, sp) { const { than = 'quad', gan = [], sau, ...o } = sp, h = THAN[than](S, o); h.bp = {}; for (const [k, a = {}] of gan) { if (typeof k === 'function') k(S, h, a); else { if (!GAN[k]) throw Error('bộ phận lạ: ' + k); h.bp[k] = GAN[k](S, h, a); } } sau?.(S, h); h.pose(h.ACT.dung ? 'dung' : h.actions[0], 0); return h; }
+export const asset = { id: 'A09', ten: 'Khung lắp linh thú', build: S => dan(S, [{ than: 'quad', loai: 'cao', L: .85, tail: null, gan: [['nhieuDuoi', { n: 5 }], ['motSung', { l: .2 }]] }, { than: 'chim', loai: 'qua', L: .2, nChan: 3, gan: [['ganNgoc', { neo: 'nguc', p: [0, 0, .06], r: .05 }]] }, { than: 'nguoi', do: 'tuong', mu: null, dauThu: { kind: 'trau', L: .35 }, gan: [['sungTrau', { s: .9 }], ['mongVuot', { l: .07 }]] }, { than: 'quad', loai: 'lan', gan: [['sungRong', {}], ['canh', { span: 1.5 }], ['rauRong', {}]] }].map(s => S => lap(S, s)), [{ act: 'dung', map: ['dung', 'dau', 'dung', 'dung'] }, 'di'], 1.9, { ho: { map: ['dung', 'dau', 'dung', 'dung'] } }) };
+import { dan } from './lt.js';

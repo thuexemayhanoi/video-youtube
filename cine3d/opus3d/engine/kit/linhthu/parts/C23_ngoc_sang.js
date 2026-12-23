@@ -1,0 +1,15 @@
+// C23 · Ngọc phát sáng
+import * as THREE from 'three';
+import { V, grp, ss, qe } from '../core/rig.js';
+import { mat, gray, TIME } from '../core/detail.js';
+import { makeChain, bendCurve, tufts, spline } from '../core/chain.js';
+import { cd, LL, dinh, tim, cap, xuong } from '../core/gan.js';
+import { dan } from '../core/lt.js';
+import { makeQuad } from '../body/B2_thu_bon_chan.js';
+import { makeNguoi } from '../people/nguoi.js';
+import { makeLong } from '../body/B1_than_dai.js';
+// Ngọc phát sáng: lõi sáng, quầng, tia bụi xoay; set(t, sáng 0..1). ngoc() rời, ganNgoc() gắn vào neo hoặc lơ lửng (bay: bán kính)
+let QT; const quang = () => { if (QT) return QT; const c = document.createElement('canvas'); c.width = c.height = 128; const x = c.getContext('2d'), g = x.createRadialGradient(64, 64, 0, 64, 64, 64); g.addColorStop(0, 'rgba(255,255,255,1)'); g.addColorStop(.18, 'rgba(255,255,255,.5)'); g.addColorStop(.5, 'rgba(255,255,255,.12)'); g.addColorStop(1, 'rgba(255,255,255,0)'); x.fillStyle = g; x.fillRect(0, 0, 128, 128); QT = new THREE.CanvasTexture(c); return QT; };
+export function ngoc(S, o = {}) { const r = o.r || .06, g = grp(), co = mat(S, 1, { flat: 1 }), a = new THREE.Mesh(new THREE.SphereGeometry(r, 24, 16), mat(S, .95, { rough: .08, emis: o.phat ?? 1.4, rim: 2 })), sm = new THREE.SpriteMaterial({ map: quang(), transparent: true, opacity: .8, depthWrite: false, blending: THREE.AdditiveBlending }), sp = new THREE.Sprite(sm); sp.scale.setScalar(r * (o.quang || 7)); sp.userData.fx = 1; g.add(a, sp); const n = o.bui ?? 10, B = Array.from({ length: n }, (_, i) => { const m = new THREE.Mesh(new THREE.SphereGeometry(r * .07, 6, 4), co); m.userData.fx = 1; g.add(m); return m; }); const set = (t, k = 1) => { const s = k * (.85 + .15 * Math.sin(t * 2.3)); sm.opacity = .8 * s; sp.scale.setScalar(r * (o.quang || 7) * (.9 + .1 * Math.sin(t * 1.7))); B.forEach((b, i) => { const w = t * (.7 + .1 * (i % 3)) + i * 2.4, R = r * (1.5 + (i % 4) * .35); b.position.set(Math.cos(w) * R, Math.sin(w * .7 + i) * R * .6, Math.sin(w) * R); b.visible = k > .1; }); }; set(0); return { g, set, r }; }
+export function ganNgoc(S, h, o = {}) { const n = ngoc(S, o); const at = grp({ parent: tim(h, o.neo || 'mui'), p: o.p || [0, 0, .12] }); at.add(n.g); h.ngoc = n; h.ticks.push((t, p) => { n.set(t, p?.ngoc ?? 1); if (o.bay) n.g.position.set(Math.sin(t * .9) * o.bay, Math.sin(t * 1.3) * o.bay * .6, Math.cos(t * .9) * o.bay * .5); }); return n; }
+export const asset = { id: 'C23', ten: 'Ngọc phát sáng', build: S => dan(S, [S => { const h = makeLong(S, { len: 7, r: .24, cot: 0 }); ganNgoc(S, h, { r: .1, p: [0, -.02, .42], bay: .06 }); return h; }, S => { const h = makeNguoi(S, { fem: 1, do: 'hannu', toc: 'bui' }); ganNgoc(S, h, { neo: 'tayR', p: [0, -.05, .03], r: .045 }); return h; }, S => { const h = makeQuad(S, { loai: 'cao', L: .85 }); ganNgoc(S, h, { r: .035, p: [0, -.03, .06] }); return h; }], [{ act: 'ngoc', map: ['ngoc', 'noi', 'ngoi'] }, { act: 'bay', map: ['bay', 'dung', 'di'] }, { act: 'cuon', map: ['cuon', 'dung', 'dung'] }], 2.4, { mood: 'dem', ho: { map: ['ngoc', 'noi', 'ngoi'] } }) };

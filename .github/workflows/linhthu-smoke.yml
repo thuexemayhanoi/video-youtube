@@ -1,0 +1,60 @@
+name: Linh Thú · chạy thử máy dựng (A01, A05)
+
+# Đẩy channels/linh-thu-thuy-mac/ci/<số>.json = {"assets": ["B1","B2"], "phan": 2} → bảng mẫu tài sản + phim thử films/_ci dựng chia đoạn song song, ghép lại, kiểm số khung.
+# Chỉ báo CINE3D_RUN_KEY có hay không, không in giá trị. Không gọi API nào, không cần khoá để chạy phần thử.
+on:
+  push:
+    branches: ["claude/**"]
+    paths: ["channels/linh-thu-thuy-mac/ci/*.json"]
+permissions:
+  contents: read
+env:
+  LEMO_REF: 439b98af08b04400f8fd8a8dd19cd773c0c96532
+  LEMO_ANGLE: vulkan
+jobs:
+  dung:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 40
+    strategy: { fail-fast: false, matrix: { phan: [0, 1] } }
+    env: { LIB: "${{ github.workspace }}/../lemo-opuscar", LEMO_OPUSCAR_HOME: "${{ github.workspace }}/../lemo-opuscar" }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: "22" }
+      - name: Khoá CINE3D_RUN_KEY
+        env: { HAS: "${{ secrets.CINE3D_RUN_KEY != '' }}" }
+        run: echo "CINE3D_RUN_KEY có sẵn = $HAS"; echo "::notice::CINE3D_RUN_KEY=$HAS"
+      - uses: actions/cache@v4
+        with:
+          path: |
+            ${{ github.workspace }}/../lemo-opuscar
+            ~/.cache/ms-playwright
+          key: opus3d-lemo-${{ env.LEMO_REF }}-v1
+      - name: Lemo-Opuscar + trình duyệt
+        run: |
+          [ -f "$LIB/core/render/video.mjs" ] || { git clone -q --filter=blob:none --no-checkout https://github.com/lemomo-ai/lemo-opuscar.git "$LIB"; cd "$LIB" && git sparse-checkout set --no-cone '/*' '!/styles/*/demo/' && git checkout -q "$LEMO_REF"; }
+          cd "$LIB" && ([ -d node_modules ] || npm ci --omit=dev) && node node_modules/playwright-core/cli.js install --with-deps chromium-headless-shell >/dev/null
+          sudo apt-get -qq install -y ffmpeg fonts-noto-core >/dev/null
+      - run: sh cine3d/opus3d/tools/fetch_assets.sh || true
+      - name: Bảng mẫu tài sản
+        run: |
+          f=$(ls channels/linh-thu-thuy-mac/ci/*.json | sort -V | tail -1); A=$(python3 -c "import json,sys;a=json.load(open(sys.argv[1]))['assets'];print(' '.join(a[${{ matrix.phan }}::2]))" $f)
+          cd cine3d/opus3d && node tools/qa_assets.mjs $A
+      - name: Phim thử chia đoạn
+        run: |
+          cd cine3d/opus3d && python3 films/_lib/compile.py films/_ci --fake && node tools/chia_doan.mjs plan films/_ci --doan 7 --size 960x540 --q draft
+          node tools/chia_doan.mjs work films/_ci --song 2 --phan ${{ matrix.phan }}/2; ls -la films/_ci/renders/doan
+      - uses: actions/upload-artifact@v4
+        with: { name: "phan-${{ matrix.phan }}", path: "cine3d/opus3d/films/_ci/renders", retention-days: 7 }
+      - uses: actions/upload-artifact@v4
+        with: { name: "bang-${{ matrix.phan }}", path: qa/assets, retention-days: 7 }
+  ghep:
+    needs: dung
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: { path: cine3d/opus3d/films/_ci/renders, pattern: "phan-*", merge-multiple: true }
+      - run: sudo apt-get -qq install -y ffmpeg >/dev/null; cd cine3d/opus3d && node tools/chia_doan.mjs ghep films/_ci
+      - uses: actions/upload-artifact@v4
+        with: { name: phim-thu, path: cine3d/opus3d/films/_ci/renders/video.mp4, retention-days: 7 }

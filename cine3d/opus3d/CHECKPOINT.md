@@ -84,3 +84,6 @@ Repo đã có engine Cine3D riêng ở `cine3d/` (film.json, rig kid/bot, Kokoro
 ## Kho tài sản Linh Thú (557 món, nhánh claude/loving-hamilton-c45ulk)
 Sổ: `channels/linh-thu-thuy-mac/DANH_MUC_TAI_SAN_557.xlsx`. Mã nguồn: `engine/kit/linhthu/`. Xem một món: `node tools/qa_assets.mjs D01` → `qa/assets/D01.jpg`. Đánh dấu: `tools/so_tai_san.py`.
 - 2026-12-23 · B1–B6 (6 dạng thân) + A08 (sổ, bảng mẫu) QA đạt. Lõi: sdf (nặn khối), chain (dây thân), head, wing, tail, horn, biped, postbw.
+- 2026-12-23 · A02–A07, A09–A11 QA đạt: look đen trắng/mực trong film.js, kiểm tách sáng, hồi/chương, `tools/chia_doan.mjs`, 9:16, `tools/so_vai.py`, `core/lap.js` (lắp linh thú từ thông số), `people/A10_sinh_nguoi.js`, 5 góc máy `core/may.js`. Phim thử: `films/_ci`.
+- 2026-12-23 · C01–C25 QA đạt (25 bộ phận gắn thân, `parts/`). Dùng qua `lap(S,{than,gan:[['nhieuDuoi',{n:9}]]})`.
+- A12 giọng: `voices/dung_giong.py` + `voice_bible.json` (30 giọng, mẫu trong `voices/mau`), chờ kiểm bằng ASR. A01 chạy thử: `.github/workflows/linhthu-smoke.yml` (đẩy `channels/linh-thu-thuy-mac/ci/N.json`).

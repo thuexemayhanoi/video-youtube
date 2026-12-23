@@ -1,0 +1,29 @@
+title: Thử|Máy
+slug: ci-thu
+mindur: 0
+dai: 0.3-40
+nguoi: 2
+look: silver-bw
+cast:
+nu | nu | Mai Anh | cô |
+ong | ong | Thiện Minh | ông |
+# Hồi một
+## Chương 1: Gặp nhau
+== Mở | lang hut cay | day | buon | 1
+@ nu L1 >ong ; ong R1 >nu
+NU: Đây là câu thử máy số một.
+! mat nu
+ONG: Đây là câu thử máy số hai.
+## Chương 2: Lên đường
+== Đi | rung | night | bian | 2
+@ nu C
+! thap nu
+N: Khung hình góc thấp.
+! cau nu
+N: Khung hình cẩu cao.
+# Hồi hai
+## Chương 3: Về nhà
+== Về | lang hut cay | dusk | buon | 3
+@ ong L2 ->R2
+! bam ong
+N: Khung hình bám theo.

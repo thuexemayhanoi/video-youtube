@@ -16,3 +16,4 @@ films/*
 !films/_modelsheet/
 !films/_lib/
 !films/_qa4/
+!films/_ci/

@@ -1,0 +1,15 @@
+// C19 · Thân rắn quấn
+import * as THREE from 'three';
+import { V, grp, ss, qe } from '../core/rig.js';
+import { mat, gray, TIME } from '../core/detail.js';
+import { makeChain, bendCurve, tufts, spline } from '../core/chain.js';
+import { cd, LL, dinh, tim, cap, xuong } from '../core/gan.js';
+import { dan } from '../core/lt.js';
+import { makeCa, makeVay, makeMai, makeRua } from '../body/B4_thuy_quai.js';
+import { makeQuad } from '../body/B2_thu_bon_chan.js';
+import { makeNguoi } from '../people/nguoi.js';
+import { makeHead } from '../core/head.js';
+// Rắn quấn quanh vật chủ: tam (tâm), Rx, Rz, vong, cao, r; đầu rắn vươn ra, lưỡi miệng cử động
+export function ranQuan(S, h, o = {}) { const at = grp({ parent: o.neo ? tim(h, o.neo) : h.root, p: o.p || [0, 0, 0], r: o.nga }), Rx = o.Rx || .5, Rz = o.Rz || Rx, vg = o.vong || 2.2, cao = o.cao ?? .4, r = o.r || .055, L = o.L ?? .6, a0 = o.a0 ?? .6, hs = r * 9.5, len = Math.PI * 2 * vg * (Rx + Rz) / 2 + .8, c = makeChain(S, { n: 120, m: 10, len, r: u => r * (u < .06 ? .75 + u * 4 : 1 - .9 * Math.pow(u, 2.6)), L: (u, a) => L * (Math.cos(a) < -.3 ? 1.4 : .8 + .3 * (Math.sin(u * 160) > .2)), mat: mat(S, 1, { det: 'scale', ds: .9 / r * .3, vc: 1, rest: 1, rough: .4 }), parent: at }), hd = grp({ parent: at }), head = makeHead(S, { kind: 'ran', L, det: 'scale', ds: 5, slit: 1, iris: .95, eyeE: .6, neck: [{ a: [0, -.02, -.14], b: [0, .02, .02], r: .085, r2: .09 }] }); head.g.scale.setScalar(hs); hd.add(head.g); const N = 26; h.ran = { head, c };
+  h.ticks.push((t, p) => { const P = [], tr = o.truon ? t * .25 : Math.sin(t * .7) * .06, vuon = p?.ran?.vuon ?? 1; const A = a0 + tr, ex = V(Math.sin(A), 0, Math.cos(A)); P.push([ex.x * (Rx + (o.vx ?? .5) * vuon) + Math.sin(t * 1.1) * .03, cao + (o.vy ?? .38) * vuon + Math.sin(t * 1.4) * .02, ex.z * (Rz + (o.vx ?? .5) * vuon)], [ex.x * (Rx + (o.vx ?? .5) * .55 * vuon), cao + (o.vy ?? .38) * vuon * .95, ex.z * (Rz + (o.vx ?? .5) * .55 * vuon)]); for (let i = 0; i <= N; i++) { const u = i / N, a = A + .25 + u * vg * Math.PI * 2, y = cao * (1 - u) + (o.day0 ?? r) + (o.nhap ? Math.sin(a * 2) * o.nhap : 0), k = 1 + (o.no || 0) * Math.sin(Math.PI * u); P.push([Math.sin(a) * Rx * k, y, Math.cos(a) * Rz * k]); } c.set(spline(P), { hold: .1 }); c.place(hd, 0, 0, 0, -1); head.pose({ talk: p?.ran?.talk ?? Math.max(0, Math.sin(t * 1.3) - .7) * 2, blink: 0 }); }); return h.ran; }
+export const asset = { id: 'C19', ten: 'Thân rắn quấn', build: S => dan(S, [S => { const h = makeRua(S, { L: .35 }); ranQuan(S, h, { Rx: .56, Rz: .62, vong: 1.6, cao: .55, r: .055, L: .75, vy: .3 }); return h; }, S => { const h = makeNguoi(S, { do: 'aotoi' }); ranQuan(S, h, { neo: 'eo', p: [0, -.05, 0], Rx: .2, Rz: .17, vong: 2.6, cao: .42, r: .032, L: .8, vx: .22, vy: .2 }); return h; }, S => { const h = makeQuad(S, { loai: 'trau' }); ranQuan(S, h, { p: [0, .82, 0], nga: [Math.PI / 2, 0, 0], Rx: .34, Rz: .36, vong: 2, cao: .5, r: .045, L: .8, vx: .15, vy: .3, a0: 2.6 }); return h; }], ['dung', 'di'], 1.8) };
