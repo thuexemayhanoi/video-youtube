@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="vi"><head><meta charset="utf-8"><title>Kho tài sản Linh Thú</title>
+<meta name="claude:search" content="Bảng ảnh tổng của 557 tài sản phim Linh Thú 3D đen trắng: linh thú, nhân vật, bối cảnh, đạo cụ, hiệu ứng, giọng, nhạc, tiếng động. Lọc theo nhóm, tìm theo tên, bấm để xem lớn, nghe giọng và tiếng động, đánh dấu món cần sửa rồi chép danh sách. Nền đen, ảnh xám, điểm nhấn đỏ son. Contact sheet, asset library.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;800&display=swap">
+<style>
+:root{color-scheme:dark;--bg:#0f0f0f;--ink:#efefef;--mo:#a9a9a9;--son:#d8321f;--ke:#2e2e2e}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Be Vietnam Pro",system-ui,sans-serif;overflow-x:clip}
+header{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);align-items:end;background:#e9e9e9;color:#111}
+header div{padding:clamp(24px,4vw,56px) max(4vw,16px)}
+header img{width:100%;height:100%;max-height:460px;object-fit:cover;display:block}
+h1{font-size:clamp(32px,4.6vw,52px);line-height:1.08;font-weight:800;margin:0 0 14px}
+header p{margin:0 0 10px;max-width:60ch}header b{color:#b3210f}
+nav{position:sticky;top:0;z-index:2;background:var(--bg);border-bottom:1px solid var(--ke);padding:10px max(4vw,16px);display:grid;gap:10px}
+#nhom{display:flex;gap:8px;overflow-x:auto;scrollbar-width:thin}
+button,input{font:inherit;color:inherit;background:none;border:1px solid #555;min-height:44px;padding:0 14px;border-radius:2px}
+button{cursor:pointer;flex:none}button[aria-pressed=true]{background:var(--ink);color:#111;border-color:var(--ink)}
+:focus-visible{outline:3px solid var(--son);outline-offset:2px}
+.hang{display:flex;gap:8px;flex-wrap:wrap}.hang input{flex:1 1 200px}
+main{padding:20px max(4vw,16px) 60px}
+h2{font-size:22px;margin:30px 0 12px;font-weight:800}h2 span{color:var(--mo);font-weight:400;font-size:16px}
+section{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,230px),1fr));gap:14px 10px;content-visibility:auto;contain-intrinsic-size:auto 1200px}
+article button{display:block;width:100%;padding:0;border:0;text-align:start}
+.a{display:grid;place-items:center;aspect-ratio:16/9;background:#1c1c1c no-repeat;background-size:400% 600%;color:var(--mo);padding:8px;text-align:center;font-size:14px}
+.t{display:flex;gap:8px;justify-content:space-between;font-size:14px;padding:6px 0 2px;line-height:1.35}.t i{font-style:normal;color:var(--mo)}
+.sua .a{outline:3px solid var(--son)}.cho .t i{color:#ff7a66}
+.n{width:100%;margin-top:4px;font-size:14px;text-align:start}.n.dang{background:var(--son);border-color:var(--son);color:#fff}.t i{flex:none}
+dialog{border:0;padding:0;background:#181818;color:var(--ink);width:min(960px,94vw);max-height:92vh;overflow:auto}dialog::backdrop{background:#000c}
+dialog .a{width:100%;padding:0}dialog video{width:100%;display:block}.ct{padding:16px 18px 20px}.ct h3{margin:0 0 6px;font-size:22px}.ct p{margin:0 0 14px;color:#cfcfcf;max-width:70ch}
+#het{color:var(--mo);padding:40px 0}
+@media(max-width:640px){header{grid-template-columns:1fr}header img{order:-1;max-height:240px}section{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style></head><body>
+<header><div><h1>Kho tài sản Linh Thú</h1><p><b>__DAT__ trên 557 món</b> đạt QA, mức đạt từ 70 điểm. __CON__</p><p>Hình do máy dựng và được xem từng ảnh. Giọng, nhạc và tiếng động mới kiểm bằng số đo và máy nghe, chưa có tai người duyệt: bấm nghe, rồi đánh dấu món cần sửa.</p></div><img src="anh/mo.jpg" alt="Chùa có lầu chuông, tài sản J04"></header>
+<nav><div id="nhom"></div><div class="hang"><input id="tim" type="search" placeholder="Tìm mã hoặc tên, ví dụ D01, hồ ly" aria-label="Tìm tài sản"><button id="thap" aria-pressed="false">Điểm dưới 76</button><button id="dau" aria-pressed="false">Cần sửa</button><button id="chep">Chép danh sách cần sửa</button></div></nav>
+<main id="m"><p id="het">Đang tải danh mục…</p></main>
+<dialog id="xem"></dialog>
+<script>
+{const $=s=>document.querySelector(s),e=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+let Z=[],nhom='',thap=false,dau=false,S=new Set();try{S=new Set(JSON.parse(localStorage.linhthu_sua||'[]'))}catch{}
+const luu=()=>{try{localStorage.linhthu_sua=JSON.stringify([...S])}catch{}};
+const nen=z=>z.a==null?'':`style="background-image:url(anh/${String(z.a/24|0).padStart(2,'0')}.jpg);background-position:${z.a%24%4/3*100}% ${(z.a%24/4|0)/5*100}%"`;
+const ng=z=>z.p?`<button class="n" data-p="${z.i}">Nghe, ${z.p[2].toFixed(1).replace('.',',')} giây</button>`:'';
+const o=z=>`<article class="${S.has(z.i)?'sua ':''}${z.ok?'':'cho'}" id="x-${z.i}"><button data-i="${z.i}"><span class="a" ${nen(z)}>${z.a==null?'Công cụ, không có ảnh':''}</span><span class="t"><span>${z.i} ${e(z.t)}</span><i>${z.ok?z.d??'':'chờ'}</i></span></button>${ng(z)}</article>`;
+function ve(){const q=$('#tim').value.trim().toLowerCase(),L=Z.filter(z=>(!nhom||z.i[0]==nhom)&&(!thap||z.d<76)&&(!dau||S.has(z.i))&&(!q||(z.i+' '+z.t).toLowerCase().includes(q))),N=[...new Set(L.map(z=>z.i[0]))];
+$('#m').innerHTML=N.map(n=>{const g=L.filter(z=>z.i[0]==n);return`<h2>${n} ${e(g[0].n)} <span>${g.length} món</span></h2><section>${g.map(o).join('')}</section>`}).join('')||'<p id="het">Không có món nào khớp.</p>';
+document.querySelectorAll('#nhom button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.n==nhom));$('#thap').setAttribute('aria-pressed',thap);$('#dau').setAttribute('aria-pressed',dau);$('#dau').textContent=`Cần sửa (${S.size})`}
+function mo(i){const z=Z.find(z=>z.i==i),d=$('#xem');d.innerHTML=`${i[0]=='M'?`<video src="clip/${i}.mp4" controls loop muted autoplay playsinline></video>`:''}<div class="a" ${nen(z)}></div><div class="ct"><h3>${i} ${e(z.t)}</h3><p>${z.ok?`${z.d??'Đạt'} điểm. `:'Chưa xong. '}${e(z.g)}</p>${ng(z)}${i[0]=='O'?`<p><a style="color:inherit" href="https://github.com/thuexemayhanoi/video-youtube/releases/download/linh-thu-nhac-v1/${i}.ogg">Nghe bài nhạc trên GitHub Release</a></p>`:''}<div class="hang"><button id="sd">${S.has(i)?'Bỏ đánh dấu':'Đánh dấu cần sửa'}</button><button id="dg">Đóng</button></div></div>`;
+$('#sd').onclick=()=>{S.has(i)?S.delete(i):S.add(i);luu();d.close();const y=scrollY;ve();scrollTo(0,y)};$('#dg').onclick=()=>d.close();d.showModal()}
+$('#xem').addEventListener('close',()=>{$('#xem').innerHTML='';dung()});$('#xem').addEventListener('click',v=>v.target==$('#xem')&&$('#xem').close());
+$('#m').addEventListener('click',v=>{const b=v.target.closest('[data-i]');b&&mo(b.dataset.i)});
+const A=window.may=new Audio();let het=0,nut=null,hen=0;const dung=()=>{A.pause();clearInterval(hen);nut?.classList.remove('dang');nut=null};
+document.addEventListener('click',async v=>{const b=v.target.closest('[data-p]');if(!b)return;const cu=nut==b;dung();if(cu)return;const [g,s,d]=Z.find(z=>z.i==b.dataset.p).p,u=`am/${String(g).padStart(2,'0')}.mp3`;nut=b;b.classList.add('dang');try{if(A.dataset.u!=u){const r=await fetch(u);if(!r.ok)throw 0;const o=URL.createObjectURL(await r.blob());if(nut!=b)return;A.src=o;A.dataset.u=u;await new Promise(k=>A.onloadedmetadata=k)}A.currentTime=s;await A.play();het=s+d;hen=setInterval(()=>A.currentTime>=het&&dung(),30)}catch{dung();b.textContent='Không phát được, bấm lại'}});
+$('#nhom').addEventListener('click',v=>{const b=v.target.closest('button');if(b){nhom=b.dataset.n;ve();scrollTo({top:$('nav').offsetTop})}});
+$('#tim').oninput=ve;$('#thap').onclick=()=>{thap=!thap;ve()};$('#dau').onclick=()=>{dau=!dau;ve()};
+$('#chep').onclick=async()=>{const t=Z.filter(z=>S.has(z.i)).map(z=>z.i+' '+z.t).join('\n');try{await navigator.clipboard.writeText(t||'(chưa đánh dấu món nào)');$('#chep').textContent='Đã chép'}catch{$('#chep').textContent='Trình duyệt không cho chép'}setTimeout(()=>$('#chep').textContent='Chép danh sách cần sửa',1800)};
+fetch('data.json').then(r=>r.json()).then(d=>{Z=d;const T={};Z.forEach(z=>T[z.i[0]]??=z.n);$('#nhom').innerHTML=`<button data-n="">Tất cả</button>`+Object.entries(T).map(([k,v])=>`<button data-n="${k}">${k} ${e(v)}</button>`).join('');ve()}).catch(()=>$('#het').textContent='Không tải được danh mục, thử mở lại trang.')}
+</script></body></html>
