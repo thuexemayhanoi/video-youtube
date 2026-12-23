@@ -6,7 +6,7 @@ import { FullScreenQuad } from 'three/addons/postprocessing/Pass.js';
 const VS = 'varying vec2 vUv; void main(){ vUv = uv; gl_Position = vec4(position.xy, 0., 1.); }';
 const NOISE = `float h2(vec2 p){ p = fract(p * vec2(123.34, 456.21)); p += dot(p, p + 45.32); return fract(p.x * p.y); }
 float n2(vec2 p){ vec2 i = floor(p), f = fract(p); f = f*f*(3.-2.*f); return mix(mix(h2(i), h2(i+vec2(1,0)), f.x), mix(h2(i+vec2(0,1)), h2(i+vec2(1,1)), f.x), f.y); }`;
-export const BW = { fog: .02, fogTop: 1.2, fogL: .55, fogH: .35, fogNoise: .5, near: 0, hal: .22, shaft: .35, contrast: .34, black: .0, expo: 1, vig: .42, grain: .045, thr: .8 };
+export const BW = { fog: .02, fogTop: 1.2, fogL: .55, fogH: .35, fogNoise: .5, fogS: 1, near: 0, hal: .22, shaft: .35, contrast: .34, black: .0, expo: 1, vig: .42, grain: .045, thr: .8 };
 export function makePostBW(renderer, scene, camera, W, H, o = {}) {
   const st = { ...BW, mode: 'bw', sun: new THREE.Vector3(.4, .5, -1), t: 0, fade: 1, ink: { mist: [6, 26], line: 1, paper: [.955, .935, .885] }, ...o };
   const rt = new THREE.WebGLRenderTarget(W, H, { samples: 4, type: THREE.HalfFloatType, depthTexture: new THREE.DepthTexture(W, H, THREE.FloatType) });
@@ -19,12 +19,12 @@ export function makePostBW(renderer, scene, camera, W, H, o = {}) {
       gl_FragColor = vec4(B(vUv), s * shaft, 0., 1.); }`, { tC: U(rt.texture), sun: U(new THREE.Vector2()), thr: U(.8), shaft: U(0) });
   const blur = mk(`varying vec2 vUv; uniform sampler2D tC; uniform vec2 d; void main(){ vec4 c = texture2D(tC, vUv) * .16; for (int i = 1; i < 7; i++) { float f = float(i), w = .15 * exp(-f * f / 14.); c += (texture2D(tC, vUv + d * f * 1.6) + texture2D(tC, vUv - d * f * 1.6)) * w; } gl_FragColor = c; }`, { tC: U(null), d: U(new THREE.Vector2()) });
   const common = `#include <packing>
-    varying vec2 vUv; uniform sampler2D tC, tB, tD; uniform mat4 iVP; uniform vec3 eye, sunD; uniform vec2 res; uniform float t, near, far, fog, fogTop, fogL, fogH, fogN, hal, contrast, black, expo, vig, grain, fade; ${NOISE}
+    varying vec2 vUv; uniform sampler2D tC, tB, tD; uniform mat4 iVP; uniform vec3 eye, sunD; uniform vec2 res; uniform float t, near, far, fog, fogTop, fogL, fogH, fogN, fogS, hal, contrast, black, expo, vig, grain, fade; ${NOISE}
     float dep(vec2 u){ return -perspectiveDepthToViewZ(texture2D(tD, u).x, near, far); }
     vec3 wp(vec2 u){ vec4 p = iVP * vec4(u * 2. - 1., texture2D(tD, u).x * 2. - 1., 1.); return p.xyz / p.w; }
     float fogA(vec3 w, float z){ vec3 r = w - eye; float L = length(r); r /= L; float y0 = eye.y - fogTop, k = 1. / fogH; float a = clamp(-y0 * k, -30., 8.), e = r.y * k; float q = abs(e * L) < .01 ? L : (1. - exp(clamp(-e * L, -20., 12.))) / e; float d = fog * (exp(a) * q + L * .28);
-      float n = n2(w.xz * .22 + vec2(t * .12, 0.)) * .6 + n2(w.xz * .7 + w.y * .8 - vec2(t * .2, t * .05)) * .4; return 1. - exp(-d * mix(1., n * 1.9, fogN)); }`;
-  const unif = () => ({ tC: U(rt.texture), tB: U(a.texture), tD: U(rt.depthTexture), iVP: U(new THREE.Matrix4()), eye: U(new THREE.Vector3()), sunD: U(new THREE.Vector3()), res: U(new THREE.Vector2(W, H)), t: U(0), near: U(.1), far: U(1e3), fog: U(0), fogTop: U(1), fogL: U(.5), fogH: U(2.5), fogN: U(.5), hal: U(.2), contrast: U(.3), black: U(0), expo: U(1), vig: U(.4), grain: U(.05), fade: U(1), mist: U(new THREE.Vector2(6, 26)), paper: U(new THREE.Vector3()), line: U(1) });
+      float n = n2(w.xz * .22 + vec2(t * .12, 0.)) * .6 + n2(w.xz * .7 + w.y * .8 - vec2(t * .2, t * .05)) * .4; if (z > far * .97) return fogS < 1. ? (1. - exp(-d * .8)) * fogS * smoothstep(.55, .0, r.y) : 1. - exp(-d * mix(1., n * 1.9, fogN)); return 1. - exp(-d * mix(1., n * 1.9, fogN)); }`;
+  const unif = () => ({ tC: U(rt.texture), tB: U(a.texture), tD: U(rt.depthTexture), iVP: U(new THREE.Matrix4()), eye: U(new THREE.Vector3()), sunD: U(new THREE.Vector3()), res: U(new THREE.Vector2(W, H)), t: U(0), near: U(.1), far: U(1e3), fog: U(0), fogTop: U(1), fogL: U(.5), fogH: U(2.5), fogN: U(.5), fogS: U(1), hal: U(.2), contrast: U(.3), black: U(0), expo: U(1), vig: U(.4), grain: U(.05), fade: U(1), mist: U(new THREE.Vector2(6, 26)), paper: U(new THREE.Vector3()), line: U(1) });
   const bw = mk(common + `void main(){ vec3 c = texture2D(tC, vUv).rgb; vec2 g = texture2D(tB, vUv).rg; float z = dep(vUv), l = dot(c, vec3(.34, .55, .11)) * expo;
       if (fog > 0.) { vec3 w = wp(vUv); float s = pow(max(0., dot(normalize(w - eye), sunD)), 6.); l = mix(l, fogL * (.75 + s * 1.1), fogA(w, z)); }
       l += g.r * hal + g.g; l = max(0., l - black); l = (l * (2.51 * l + .03)) / (l * (2.43 * l + .59) + .14); l = pow(clamp(l, 0., 1.), 1. / 2.2);
@@ -44,7 +44,7 @@ export function makePostBW(renderer, scene, camera, W, H, o = {}) {
       bright.material.uniforms.sun.value.set(s.x * .5 + .5, s.y * .5 + .5); bright.material.uniforms.shaft.value = vis ? st.shaft : 0; bright.material.uniforms.thr.value = st.thr; renderer.setRenderTarget(a); bright.render(renderer);
       for (const [src, dst, x, y] of [[a, b, 1, 0], [b, a, 0, 1]]) { blur.material.uniforms.tC.value = src.texture; blur.material.uniforms.d.value.set(x / (W >> 2), y / (H >> 2)); renderer.setRenderTarget(dst); blur.render(renderer); } }
     camera.updateMatrixWorld(); u.iVP.value.copy(camera.matrixWorld).multiply(camera.projectionMatrixInverse); u.eye.value.copy(camera.position); u.sunD.value.copy(st.sun).normalize(); u.near.value = camera.near; u.far.value = camera.far; u.t.value = st.t;
-    for (const [k, s] of [['fog', 'fog'], ['fogTop', 'fogTop'], ['fogL', 'fogL'], ['hal', 'hal'], ['contrast', 'contrast'], ['black', 'black'], ['expo', 'expo'], ['vig', 'vig'], ['grain', 'grain'], ['fade', 'fade']]) u[k].value = st[s]; u.fogH.value = Math.max(.05, st.fogH * 3); u.fogN.value = st.fogNoise; u.mist.value.set(...st.ink.mist); u.paper.value.set(...st.ink.paper); u.line.value = st.ink.line;
+    for (const [k, s] of [['fog', 'fog'], ['fogTop', 'fogTop'], ['fogL', 'fogL'], ['hal', 'hal'], ['contrast', 'contrast'], ['black', 'black'], ['expo', 'expo'], ['vig', 'vig'], ['grain', 'grain'], ['fade', 'fade']]) u[k].value = st[s]; u.fogH.value = Math.max(.05, st.fogH * 3); u.fogN.value = st.fogNoise; u.fogS.value = st.fogS ?? 1; u.mist.value.set(...st.ink.mist); u.paper.value.set(...st.ink.paper); u.line.value = st.ink.line;
     renderer.setRenderTarget(target); q.render(renderer); renderer.setRenderTarget(null);
   }
   // A03 · độ tách sáng tối: vẽ mặt nạ chủ thể rồi so độ sáng dải trong và dải ngoài đường viền. Trả { tach 0..1, thap (tỉ lệ viền chìm), dien (tỉ lệ khung) }

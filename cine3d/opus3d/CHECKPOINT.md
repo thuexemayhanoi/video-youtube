@@ -91,3 +91,4 @@ Sổ: `channels/linh-thu-thuy-mac/DANH_MUC_TAI_SAN_557.xlsx`. Mã nguồn: `engi
 - 2026-12-23 · D23–D55 QA đạt: đủ 55 linh thú nhóm D. Thêm `core/xu.js` (lông xù, 10 mặt nạ gỗ), `core/phu.js` (nhiều dạng tan vào nhau, vật cầm bám tay, sương, giấy vẽ).
 - 2026-12-23 · F01–F35, G01–G15, H01–H12 QA đạt (people/costumes, hair, faces; ghép bằng ghep() trong people/bo.js, phụ kiện costumes/phukien.js).
 - 2026-12-23 · E01–E21 QA đạt (mythic/, động tác chung mythic/_chung.js, vũ khí dùng lại cho L trong props/_lam.js). Tiếp: Đợt 6 I, J, K.
+- 2026-12-23 · I01–I15 QA đạt (sets/terrain/, thư viện cảnh core/canh.js: dat, da, cay, rungCay, co, nuoc, dai, bienMay, roi, tiaSang, sao; mỗi file export h(x,z)). I02 1,03 s/khung, I06–I08 I13 0,53–0,60 s.

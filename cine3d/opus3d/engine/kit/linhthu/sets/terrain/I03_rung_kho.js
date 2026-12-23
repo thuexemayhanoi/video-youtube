@@ -1,0 +1,11 @@
+// I03 · Rừng khô: cây trụi cành xương, đất nứt phủ lá mục, gốc đổ, trời xám đục, bụi bay.
+import { canh, dat, no, song, ss, mix, R1, trong, da, matDa, rungCay, rai, roi, co, nuoc, dai, bienMay, tiaSang, sao, cay, matLa, Gom, ma, mat, grp, THREE } from '../../core/canh.js';
+import { suong } from '../../core/phu.js';
+export const h = (x, z) => ss(6, 40, Math.hypot(x, z)) * (no(x, z, .035) - .45) * 10 + .25 * (no(x, z, .3, 3) - .5);
+export const asset = canh('I03', 'Rừng khô', (S, T) => {
+  T.add(dat(S, h, { R: 150, L: (x, y, z) => .42 + .2 * no(x, z, .25, 3), det: 'crack', ds: .16, da: .42, bump: .1 }));
+  T.add(rungCay(S, 'kho', rai(84, (a, b, c) => { const x = (a - .5) * 96, z = 14 - b * 86, r = Math.hypot(x * 1.2, z); return r > 6.5 && [x, h(x, z), z, .9 + .9 * c, a * 9, 0, (b - .5) * .18]; }, 2), { go: .17, bien: 5 }));
+  const N = cay('kho', 31).go; T.add(trong(N, mat(S, .24, { det: 'wood', ds: .8, da: .6, bump: .05, vc: 1 }), [[-5.5, .25, 3.2, 1, .7, 0, 1.45], [7.5, .3, -5, 1.2, 2.2, 0, -1.5]]));
+  T.add(co(S, rai(280, (a, b, c) => { const x = (a - .5) * 44, z = 13 - b * 40; return Math.hypot(x, z) > 2.5 && [x, h(x, z), z, .3 + .5 * c, a * 9]; }, 5), 'co', .55)); const L = new THREE.PlaneGeometry(.16, .1).rotateX(-1.45); L.setAttribute('color', new THREE.Float32BufferAttribute(new Float32Array(12).fill(1), 3)); T.add(trong(L, mat(S, .26, { side: THREE.DoubleSide, vc: 1 }), rai(700, (a, b, c, i) => { const x = (a - .5) * 30, z = 12 - b * 26; return [x, h(x, z) + .03 + .03 * c, z, .7 + c, a * 40, 0, (c - .5) * .5]; }, 8), { bong: false }));
+  for (let i = 0; i < 2; i++) T.add(trong(da(i + 41), matDa(S, .4), rai(10, (a, b, c) => { const x = (a - .5) * 40, z = 11 - b * 36; return Math.hypot(x, z) > 5 && [x, h(x, z), z, .3 + 1.1 * c * c, a * 9]; }, i + 3))); T.add(roi(S, { n: 420, hop: [34, 8, 30], tam: [0, 3.5, -2], v: [1.8, -.25, .4], co: 17, L: .75, op: .55 })); return { h };
+}, { mood: 'suong', moodO: { zen: .36, hor: .72, key: [-.5, .5, -.6], kI: 2.4, hI: 1, post: { fog: .024, fogTop: 1, fogL: .7, fogH: 5, shaft: .12, hal: .2 } }, bong: 24, views: [{ pos: [3, 1.8, 12.5], target: [-1, 3.2, -10], fov: 52, nhan: 'toàn cảnh' }, { pos: [-6, .7, 6.5], target: [3, 2.8, -8], fov: 46, nhan: 'tầm thấp' }, { pos: [18, 13, 18], target: [-3, 1, -8], fov: 44, nhan: 'trên cao', bong: 40 }] });
