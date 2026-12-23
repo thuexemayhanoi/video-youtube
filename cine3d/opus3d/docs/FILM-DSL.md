@@ -54,3 +54,11 @@ Không commit `film.txt` hay phim dạng đọc được lên repo công khai, c
 
 ## Cảnh trong cung
 Người đặt trong lòng sập (|x| < 1,2 và −2,1 < z < −0,4) tự ngồi lên mặt sập; muốn đứng thì đặt z ≥ −0,3. Ngoài sân, đừng cho vua `ngoi` giữa người đứng: tay người phía trước che mặt vua.
+
+## Kinh nghiệm lô 30 phim (23/12/2026)
+- Độ dài: giọng thật ngắn hơn ước lượng 0–25 giây. Khi `try.sh` báo `nới` trên 0,60 s thì thêm 5–8 câu thoại trước khi render, nếu không phim dễ hụt mốc 12 phút.
+- Ảnh bìa: chữ nằm ở 45 % trên của khung. Người đứng cạnh nhân vật rất nhỏ hoặc rất to sẽ bị chữ che mặt; cho người đó `ngoi`, đưa ra mép (|x| ≥ 1,0). Xem ảnh bìa mọi phim trước khi đẩy lô.
+- Sửa cảnh bìa sau khi đã render: sửa dòng `@intro` rồi chạy `cloud/intro.sh <phim>` (khoảng 45 giây, chỉ thay 3 giây đầu, giữ nguyên tiếng và phần còn lại). Chỉ làm lại JPG: `cloud/intro.sh <phim> 0`.
+- App Claude chỉ gửi được tệp ≤ 400 MiB: `cloud/fit.sh <mp4>` nén lại (khoảng 15 phút trên 2 vCPU). Nên đặt `-crf 21` ngay trong `runner.sh`.
+- Quy trình lấy phim: `cloud/wait.sh` → `cloud/take.sh <phim>` → xem `res/<phim>/view.jpg` → `seo/seo.py` → Drive.
+- `seo/data.py` (tiêu đề, mô tả từng phim) giữ riêng, không commit.

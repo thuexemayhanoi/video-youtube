@@ -321,7 +321,7 @@ for tr in tracks.values():
         k.setdefault('x', 0); k.setdefault('z', 0)
 NEED = float(meta.get('mindur', 12.05)) * 60 - endt
 if NEED > 0 and GX < .71:
-    g2 = min(.72, GX + NEED / (len(lines) + 2 * len(scenes)) + .004); os.environ['GAPX'] = f'{g2:.4f}'; os.execv(sys.executable, [sys.executable, *sys.argv])
+    g2 = min(.86, GX + NEED / (len(lines) + 2 * len(scenes)) + .004); os.environ['GAPX'] = f'{g2:.4f}'; os.execv(sys.executable, [sys.executable, *sys.argv])
 F = {'title': meta['title'], 'kicker': meta.get('kicker', 'Cổ tích Việt Nam · Hoạt hình 3D'), 'slug': meta['slug'], 'seed': int(meta.get('seed', 1)), 'west': meta.get('west') == '1', 'troopCol': meta.get('troop'), 'end': meta.get('end'), 'dur': endt, 'fps': FPS,
      'cast': {k: {'type': c['type'], 'animal': c.get('animal', False), 'over': c['over'], 'voice': c['voice']} for k, c in cast.items()}, 'scenes': scenes, 'shots': shots, 'tracks': {k: v for k, v in tracks.items() if v}, 'lines': lines, 'fx': fxs, 'props': props, 'crowd': crowds}
 json.dump(F, open(f'{D}/film.json', 'w'), ensure_ascii=False, separators=(',', ':'))

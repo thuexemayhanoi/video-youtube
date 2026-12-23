@@ -39,7 +39,7 @@ ffmpeg -v error -y -f concat -safe 0 -i concat.txt -c copy video.mp4 >> "$L" 2>&
 M=$(ffmpeg -hide_banner -nostats -i out/mix.wav -af loudnorm=I=-14:TP=-3:LRA=11:print_format=json -f null - 2>&1 | sed -n '/^{/,/^}/p'); g() { echo "$M" | grep "\"$1\"" | sed 's/.*: "\(.*\)".*/\1/'; }
 AF="loudnorm=I=-14:TP=-3:LRA=11:measured_I=$(g input_i):measured_TP=$(g input_tp):measured_LRA=$(g input_lra):measured_thresh=$(g input_thresh):offset=$(g target_offset),aresample=48000"
 VF="scale=1920:1080:flags=lanczos+accurate_rnd,unsharp=5:5:0.45:5:5:0"; [ "$SIZE" = 1920x1080 ] && VF=null
-V=$O/$ID.mp4; ffmpeg -v error -y -i video.mp4 -i out/mix.wav -map 0:v -map 1:a -vf "$VF,format=yuv420p" -c:v libx264 -preset medium -tune animation -crf 19 -g 48 -colorspace bt709 -color_primaries bt709 -color_trc bt709 -af "$AF" -c:a aac -b:a 192k -aac_pns 0 -movflags +faststart "$V" >> "$L" 2>&1 || die "ghép tiếng"
+V=$O/$ID.mp4; ffmpeg -v error -y -i video.mp4 -i out/mix.wav -map 0:v -map 1:a -vf "$VF,format=yuv420p" -c:v libx264 -preset medium -tune animation -crf 21 -g 48 -colorspace bt709 -color_primaries bt709 -color_trc bt709 -af "$AF" -c:a aac -b:a 192k -aac_pns 0 -movflags +faststart "$V" >> "$L" 2>&1 || die "ghép tiếng"
 cp film.json subtitles_vi.srt "$O/"; cp voice/parts.json "$O/"
 node "$LIB/core/render/still.mjs" "$F" 1.6 --size 1280x720 --q 'q=final&thumb=1' --prefix th_ --out "$O" >> "$L" 2>&1; [ -f "$O/th_1.6.jpg" ] && ffmpeg -v error -y -i "$O/th_1.6.jpg" -vf "eq=saturation=1.1:contrast=1.04,unsharp=5:5:0.4" -q:v 2 "$O/thumb.jpg" && rm -f "$O/th_1.6.jpg"
 D=$(ffprobe -v error -show_entries format=duration -of csv=p=0 "$V"); ffmpeg -v error -y -i "$V" -vf "fps=1/$(python3 -c "print($D/30)"),scale=426:240,tile=6x5" -frames:v 1 -q:v 3 "$O/sheet.jpg" >> "$L" 2>&1
