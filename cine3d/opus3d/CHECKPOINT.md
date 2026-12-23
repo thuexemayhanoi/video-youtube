@@ -8,6 +8,7 @@
 | Nhân vật: mắt, mũi, lông mày vẽ lại; 20+ loài vật; bối cảnh làng, cung, biển, hang, thủy cung | ✅ | `films/_lib/actors3.js`, `world.js` |
 | Làm trọn phim trên GitHub Actions từ gói mã hoá (`cloud/`) | ✅ | nhánh `c3-queue`, cần secret `CINE3D_RUN_KEY` |
 | 30 phim dài 23/12 (H01-11 … H07-04) | ✅ 30/30, mỗi phim 12:03–12:36, 1080p | SEO + nguồn kịch bản trên Drive, MP4 gửi qua app |
+| Thoại v2 (`thoai: 2`): `direct.py`, `say.py`, `dialogue_check.py`, `docs/DIALOGUE.md` | ✅ thử 2 cảnh, 25 câu trên máy làm việc; ⏳ chưa chạy trên GitHub, chờ chủ kênh nghe bản so sánh | 30 phim cũ biên dịch ra y hệt (0 tệp khác) |
 
 Kịch bản và nguồn phim không commit (repo công khai). Các prerelease `c3-*` là gói mã hoá, xoá được sau khi đã tải phim.
 

@@ -37,6 +37,7 @@ for n, raw in enumerate(src, 1):
         for kv in (p[4].split() if len(p) > 4 else []):
             k, v = kv.split('=', 1); tgt = 'c'
             if k.startswith('o.'): k = k[2:]; tgt = 'o'
+            if k.startswith('v.'): c['over'].setdefault('v', {})[k[2:]] = float(v); continue   # v.speed / v.tone / v.tag: chất giọng riêng của vai (thoại v2)
             v = None if v == 'none' and k in ('beard', 'mustache') else float(v) if re.fullmatch(r'-?[\d.]+', v) else v
             if c.get('animal') and tgt == 'c': c['over']['o'].setdefault('c', {})[k] = v
             else: c['over'][tgt][k] = v
@@ -63,6 +64,7 @@ for i, (_, n, who, mods, text) in enumerate(L):
         import wave; w_ = wave.open(f); dur[i] = w_.getnframes() / w_.getframerate(); w_.close()
     else: dur[i] = max(.9, .75 * (len(text.split()) / 3.35 + .25 + .22 * len(re.findall(r'[,.!?…]', text)))) + (.42 if who == 'N' else .3) * max(0, len(re.findall(r'[.!?…]\s', text)))
 json.dump({'segments': segs}, open(f'{D}/segs.json', 'w'), ensure_ascii=False, indent=0)
+DIR = json.load(open(f'{D}/direct.json')) if meta.get('thoai') == '2' and not FAKE and os.path.exists(f'{D}/direct.json') else {}   # thoại v2: khoảng chờ riêng từng câu
 PARTS = json.load(open(f'{D}/voice/parts.json')) if not FAKE and os.path.exists(f'{D}/voice/parts.json') else {}
 # ————— dòng thời gian —————
 t = 0.0; cur = {}; tracks = {k: [] for k in cast}; lines, props, fxs, crowds, shots, beats = [], [], [], [], [], []; si = -1; li = 0; openfx, oncefx, openprop, opencrowd = [], [], [], None; nextshot = None; sc_start = 0
@@ -178,6 +180,7 @@ for it in items:
                 if mvrem and mvrem > 0: cur[who].update({a: b for a, b in kw.items() if a in ('expr',)})   # đang đi thì không cắt đường đi
                 else: new_seg(who, t, **{**{'x0': None}, **kw})
         gap = (.3 if prevwho == who else .45) + GX
+        if DIR: gap = DIR[f'l{li:03d}']['gap'] + (GX if who == 'N' else GX * .25)   # nới giờ ở lời dẫn, không nới giữa hai câu đối đáp
         at = fr(t + gap); li_id = f'l{li:03d}'; ck = None
         wd = text.split()
         pm = PARTS.get(li_id) or [[0, d, text]]; ck = []   # phụ đề: mỗi câu một mốc thật, câu dài thì chia cụm
@@ -203,7 +206,7 @@ for it in items:
             if not prtn:
                 nx = next((x for x in items[items.index(it) + 1:] if x[0] in ('line', 'scene') and (x[0] == 'scene' or x[2] not in ('N', who))), None)
                 if nx and nx[0] == 'line' and nx[2] in cur: prtn = nx[2]
-        lines.append({'to': prtn, 'id': li_id, 'who': who, 'text': text, 'at': at, 'dur': round(d, 3), 'scene': si, **({'chunks': ck} if ck else {})})
+        lines.append({**({'expr': kw.get('expr') or (cur.get(who) or {}).get('expr'), 'mods': mods, **({'gain': DIR[li_id]['gain']} if DIR else {})} if meta.get('thoai') == '2' else {}), 'to': prtn, 'id': li_id, 'who': who, 'text': text, 'at': at, 'dur': round(d, 3), 'scene': si, **({'chunks': ck} if ck else {})})
         tend = fr(at + d + .12); beats.append({'scene': si, 't0': fr(t), 't1': tend, 'who': who, 'shot': nextshot, 'text': text, 'dur': d, 'expr': kw.get('expr') or (cur.get(who) or {}).get('expr')}); nextshot = None
         for f in oncefx: f['t0'] = fr(max(scenes[si]['t0'], f['t0'])); f['t1'] = tend; fxs.append(f)
         oncefx = []

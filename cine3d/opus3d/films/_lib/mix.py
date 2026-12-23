@@ -25,7 +25,7 @@ for l in F['lines']:
     hop = sr // FPS; n = len(w) // hop; r = np.sqrt((w[:n * hop].reshape(n, hop) ** 2).mean(1)); e = np.convolve(np.clip(r / (np.percentile(r, 95) + 1e-9), 0, 1), [.2, .6, .2], 'same'); lips[l['id']] = [round(float(x), 2) for x in e]
     w = hp(w, 85); w = sfx.compress(w, thr=.3, ratio=3, att=.004, rel=.09); nar = l['who'] == 'N'
     if not nar: w = fftconvolve(w, room)[:len(w)]
-    w = norm(w, .8) * (.95 if nar else 1.0); put(voice, w, l['at'], 1.0, 0 if nar else float(np.clip(xof(l['who'], l['at']) * .05, -.16, .16))); a, b = int(l['at'] * 100), int((l['at'] + len(w) / SR) * 100); duck[max(0, a - 10):b + 35] = 1
+    w = norm(w, .8) * (.95 if nar else 1.0) if 'gain' not in l else norm(w, .56) * 10 ** (l['gain'] / 20); put(voice, w, l['at'], 1.0, 0 if nar else float(np.clip(xof(l['who'], l['at']) * .05, -.16, .16))); a, b = int(l['at'] * 100), int((l['at'] + len(w) / SR) * 100); duck[max(0, a - 10):b + 35] = 1
 json.dump(lips, open('lips.json', 'w'), separators=(',', ':'))
 if '--lips' in sys.argv: sys.exit()
 g = np.zeros_like(duck); y = 0.0

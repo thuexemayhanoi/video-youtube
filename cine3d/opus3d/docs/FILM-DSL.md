@@ -24,6 +24,8 @@ id | loại | giọng VieNeu | Tên,tên khác | robe=#hex hat=none o.s=1.2
 - Tuỳ chọn `o.`: `s` cỡ, `buou` (1 phải, 2 trái, 3 hai bên), `sung` sừng + nanh, `tai` tai to, `feather` mũ lông chim, `wings` cánh tiên, `bush` đuôi sóc, `spike` gai nhím, `wart`. Màu: `robe inner sashCol skin hair height`; thú: `body belly chest cov sec pri tail beak cheek fin shell`.
 - Nhân vật đổi hình giữa phim: khai báo hai id cùng tên, cùng giọng, rồi `@ -cu` và `@ moi C`.
 
+- `thoai: 2`: bật đạo diễn lời thoại cho phim mới (nhịp, độ to, khoảng chờ, cướp lời, đọc nhiều lần rồi chọn). Câu bị cắt ngang kết thúc bằng ` —`; `be` sau tên vai là nói nhỏ; `v.speed= v.tone= v.tag=0` ở dòng cast là chất giọng riêng. Đọc [DIALOGUE.md](DIALOGUE.md) trước khi viết thoại và chạy `films/_lib/dialogue_check.py <phim>`.
+
 ## Cảnh
 ```
 == Tên cảnh | bối cảnh | day dawn dusk night storm | vui hai diu buon bian cang sang hung

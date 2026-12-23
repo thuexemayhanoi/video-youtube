@@ -8,6 +8,13 @@ ICD=$(ls /usr/share/vulkan/icd.d/lvp_icd*.json 2>/dev/null | head -1); RD=sw
 swr() { RD=sw; SIZE=1600x900; NA=4; unset VK_ICD_FILENAMES GALLIVM_PERF LP_PERF LP_NUM_THREADS LEMO_ANGLE; say "trình vẽ: SwiftShader, 900p"; }
 [ -n "$ICD" ] && { export LEMO_ANGLE=vulkan VK_ICD_FILENAMES=$ICD GALLIVM_PERF=no_aos_sampling LP_PERF=no_rast_linear; RD=lvp; } || swr
 cd "$F" || die "thư mục phim"
+if grep -q '^thoai: *2' film.txt; then   # thoại v2: đạo diễn từng câu, đọc nhiều lần rồi chọn (docs/DIALOGUE.md)
+python3 -m pip --python "$VPY" install -q "setuptools<80" pyworld >> "$L" 2>&1 || die "cài pyworld"
+{ python3 ../_lib/compile.py . --fake && python3 ../_lib/direct.py; } >> "$L" 2>&1 || die "kịch bản"
+VTTS=$W/vieneu-tts/scripts $VPY -I -W ignore ../_lib/say.py > say.out 2>> "$L" || { cat say.out >> "$L"; die "giọng"; }
+python3 -c "import json;r=json.load(open('voice/takes.json'));json.dump({'cer':round(sum(x[4] for x in r)/len(r),3),'bad':[x[0] for x in r if x[4]>.3]},open('$O/asr.json','w'))"
+python3 ../_lib/compile.py . >> "$L" 2>&1 || die "ghép giọng"
+else
 { python3 ../_lib/compile.py . --fake && python3 "$W/parts.py" split; } >> "$L" 2>&1 || die "kịch bản"
 $VPY -I "$VT" lines lines.json voice --speed 0.88 > tts.out 2> tts.log; [ $? = 1 ] && { cat tts.log >> "$L"; die "giọng"; }
 $VPY "$W/asrqa.py" > "$O/asr.json" 2>> "$L" || die "nghe lại"
@@ -15,6 +22,7 @@ if [ "$(cat voice/bad.json)" != "[]" ]; then
   python3 -c "import json;b=set(json.load(open('voice/bad.json')));json.dump([l for l in json.load(open('lines.json')) if l['id'] in b],open('lines_bad.json','w'),ensure_ascii=False)"
   $VPY -I "$VT" lines lines_bad.json voice --speed 0.88 --asr --asr-model small --seed 777 >> tts.out 2>> tts.log; fi
 { python3 "$W/parts.py" join && python3 ../_lib/compile.py .; } >> "$L" 2>&1 || die "ghép giọng"
+fi
 say "giọng xong ($(python3 -c "import json;d=json.load(open('$O/asr.json'));print('sai số nghe lại',d['cer'],'· câu đọc lại',len(d['bad']))"))"
 python3 ../_lib/mix.py >> "$L" 2>&1 || die "mix"; say "mix xong"
 cd "$K"; node films/_lib/check.mjs "films/$ID" > "$O/check.txt" 2>&1; say "kiểm khung: $(grep -o '[0-9]* khung hình.*' "$O/check.txt" | head -1)"
