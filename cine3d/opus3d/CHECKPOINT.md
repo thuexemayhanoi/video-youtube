@@ -89,3 +89,5 @@ Sổ: `channels/linh-thu-thuy-mac/DANH_MUC_TAI_SAN_557.xlsx`. Mã nguồn: `engi
 - A12 giọng: `voices/dung_giong.py` + `voice_bible.json` (30 giọng, mẫu trong `voices/mau`), chờ kiểm bằng ASR. A01 chạy thử: `.github/workflows/linhthu-smoke.yml` (đẩy `channels/linh-thu-thuy-mac/ci/N.json`).
 - 2026-12-23 · D01–D22 QA đạt (`creatures/`, mỗi con là một thông số `lap()` + động tác riêng; phim gọi `asset.tao(S)`). Kèm `core/lua.js` (lửa, hạt mưa), `core/xich.js` (xích).
 - 2026-12-23 · D23–D55 QA đạt: đủ 55 linh thú nhóm D. Thêm `core/xu.js` (lông xù, 10 mặt nạ gỗ), `core/phu.js` (nhiều dạng tan vào nhau, vật cầm bám tay, sương, giấy vẽ).
+- 2026-12-23 · F01–F35, G01–G15, H01–H12 QA đạt (people/costumes, hair, faces; ghép bằng ghep() trong people/bo.js, phụ kiện costumes/phukien.js).
+- 2026-12-23 · E01–E21 QA đạt (mythic/, động tác chung mythic/_chung.js, vũ khí dùng lại cho L trong props/_lam.js). Tiếp: Đợt 6 I, J, K.
