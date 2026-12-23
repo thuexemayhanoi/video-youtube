@@ -1,0 +1,5 @@
+// D01 · Cửu Vĩ Hồ: cáo trắng thon, chín đuôi xoè quạt tách từng chiếc, tiếng như trẻ khóc
+import { con, ss } from './con.js';
+export const asset = con('D01', 'Cửu Vĩ Hồ', { than: 'quad', loai: 'cao', L: .86, tail: null, earS: 1.6, head: { earL: .6 }, tone: (x, y, z, n) => .86 - .5 * ss(.3, .1, y), gan: [['nhieuDuoi', { n: 9, sc: 1.18, xoe: 1.35, L: .84 }]],
+  dongtac: ({ ACT }) => ({ xoeduoi: t => ({ ...ACT.ngoi(t), duoi: { lan: ss(.1, 2.6, t), nang: .1 } }), khoc: t => { const u = ss(0, .4, t); return { ...ACT.ngoi(t), nk: [-.1 * u, 0], hd: [-.35 * u, 0, .08 * Math.sin(t * 2)], f: { talk: u * (.45 + .4 * Math.abs(Math.sin(t * 5))), blink: .5 * u, earB: .4 }, duoi: { mo: .7, wag: .22, sp: 3 } }; }, an: t => ({ ...ACT.rinh(t), hd: [-.3, .35, 0], duoi: { mo: .28, nang: -.75, wag: .06 } }), luotdi: t => ({ ...ACT.di(t), duoi: { mo: .85, nang: -.45, wag: .25, sp: 2.4 } }) }) },
+  { anims: [{ act: 'xoeduoi', t: 1.3 }, { act: 'khoc', t: .9 }, 'an', 'luotdi'], still: 'dung', inkView: { az: .5 } });

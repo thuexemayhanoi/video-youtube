@@ -1,0 +1,5 @@
+// D16 · Kính Hà Long Vương (dạng rồng): gầy, dài, sừng thẳng vút ra sau, ria rất dài, ít bờm; đối lập với D15
+import { con, ss } from './con.js';
+export const asset = con('D16', 'Kính Hà Long Vương (dạng rồng)', { than: 'long', loai: 'rong', L: .68, Lb: .92, len: 11.5, n: 180, r: .2, hs: 1.45, bom: .35, vay: .8, sungO: { s: 1.35, kieu: 2 }, rauD: 1.3, cs: 1.25, ngon: 4, seed: 9, gan: [],
+  dongtac: ({ ACT, chan }) => ({ uonsong: t => ({ ...ACT.luon(t) }), camtuc: t => { const u = ss(0, .4, t); return { ...ACT.ngoc(t), hd: [.2 - .3 * u, Math.sin(t * 2.4) * .25, 0], f: { talk: u * (.3 + .4 * Math.abs(Math.sin(t * 7))), squint: .7 } }; }, bomat: t => ACT.di(t), cuimatxin: t => { const u = ss(0, .8, t); return { ...ACT.cuon(t), hd: [.7 * u, 0, 0], f: { blink: .6 * u, talk: .2 * Math.abs(Math.sin(t * 4)) } }; } }) },
+  { anims: [{ act: 'uonsong', t: .5, el: .25 }, { act: 'camtuc', t: 1 }, { act: 'bomat', t: .4 }, { act: 'cuimatxin', t: 1 }], views: [{ act: 'ngoc', az: .75, el: .1 }, { act: 'camtuc', t: 1, az: .1, el: .05 }, { act: 'ngoc', az: 2.6, el: .2 }], inkView: { act: 'ngoc' } });

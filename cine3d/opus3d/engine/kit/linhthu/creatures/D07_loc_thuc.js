@@ -1,0 +1,6 @@
+// D07 · Lộc Thục: ngựa đầu trắng, thân vằn hổ, đuôi sẫm; tiếng như người hát
+import { con, ss } from './con.js'; import { HV } from '../core/lap.js';
+const v = HV.van({ L: .55, L2: .06, day: 12, rong: .2 });
+export const asset = con('D07', 'Lộc Thục', { than: 'quad', loai: 'ngua', L: .55, bung: 0, cell: .017, tone: (x, y, z) => y > 1.12 && z > .5 ? .55 + .4 * ss(1.12, 1.3, y) : v(x, y, z), toneHead: () => .95, head: { L: .95 }, tailTone: () => .06, tailS: 1.15, gan: [['bom', { kieu: 'ngua', L: .1 }]],
+  dongtac: ({ ACT, H }) => ({ hat: t => { const u = ss(0, .5, t); return { ...ACT.dung(t), nk: [-.12 * u, Math.sin(t * 1.4) * .1], hd: [-.3 * u + Math.sin(t * 2.2) * .06, 0, Math.sin(t * 1.4) * .08], f: { talk: u * (.35 + .4 * Math.abs(Math.sin(t * 2.6))), blink: .45 } }; }, phinuoc: t => ACT.chay(t, { v: 1 }), dungvo: t => { const u = ss(0, .5, t) * (1 - ss(1.8, 2.4, t)), P = {}; for (const k of ['TL', 'TR']) P[k] = [0, (.62 + .12 * Math.sin(t * 9 + (k === 'TL' ? 0 : 2))) * u * H, .1 * u, -.5 * u, .9 * u]; return { y: .1 * u, pitch: -.75 * u, sx: -.08 * u, P, nk: [.2 * u, 0], hd: [.25 * u, 0, 0], f: { talk: .4 * u }, tail: { wag: .3, sp: 3, lift: .1 } }; }, gamco: t => ACT.cui(t), ngoainhin: t => ACT.ngoai(t) }) },
+  { anims: [{ act: 'hat', t: 1.2 }, { act: 'phinuoc', t: .2 }, { act: 'dungvo', t: 1 }, { act: 'gamco', t: 1 }], still: 'dung' });

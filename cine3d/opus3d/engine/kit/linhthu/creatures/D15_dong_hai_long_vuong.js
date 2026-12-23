@@ -1,0 +1,5 @@
+// D15 · Đông Hải Long Vương (dạng rồng): to, uy nghi, sừng nhiều nhánh toả rộng, bờm dày, râu xồm, ôm ngọc
+import { con, ss } from './con.js';
+export const asset = con('D15', 'Đông Hải Long Vương (dạng rồng)', { than: 'long', loai: 'rong', L: .3, Lb: .85, len: 10, n: 134, r: .42, hs: 2.5, bom: 1.7, vay: 1.35, sungO: { s: 1.5, kieu: 0 }, rauD: .8, cs: 1.1, ngon: 5, seed: 2, gan: [['rauRong', { L: .95, ria: 0 }], ['ganNgoc', { neo: 'cam', p: [0, -.12, .08], r: .06 }], ['mongVuot', { l: .12 }]],
+  dongtac: ({ ACT }) => ({ ngu: t => ({ ...ACT.ngu(t), ngoc: .4 }), phan: t => { const u = ss(0, .4, t); return { ...ACT.ngoc(t), hd: [.05, Math.sin(t) * .2, 0], f: { talk: u * (.25 + .45 * Math.abs(Math.sin(t * 6))), squint: .4 } }; }, tuanbien: t => ({ ...ACT.bay(t, { y: 3.4, v: .7 }), ngoc: 1 }), noigian: t => ({ ...ACT.gam(t), ngoc: 1.6 }), ngaivang: t => ({ ...ACT.cuon(t), hd: [.05, 0, 0] }) }) },
+  { anims: [{ act: 'phan', t: 1 }, { act: 'tuanbien', t: .5, el: .28 }, { act: 'noigian', t: 1 }, { act: 'ngaivang', t: .5 }], views: [{ act: 'ngoc', az: .75, el: .1 }, { act: 'ngaivang', az: .1, el: .08 }, { act: 'ngoc', az: 2.6, el: .2 }], inkView: { act: 'ngoc' } });

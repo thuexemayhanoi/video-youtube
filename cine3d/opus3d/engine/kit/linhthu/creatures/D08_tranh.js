@@ -1,0 +1,5 @@
+// D08 · Tranh: báo năm đuôi, một sừng; tiếng như đá va
+import { con, ss } from './con.js'; import { HV } from '../core/lap.js';
+export const asset = con('D08', 'Tranh', { than: 'quad', loai: 'bao', L: .6, bung: 0, cell: .016, tail: null, tone: HV.hoa({ L: .62, L2: .06, co: 7 }), gan: [['nhieuDuoi', { n: 5, kind: 'day', sc: 1.3, xoe: 1.05, tone: (u, a) => u > .85 || Math.sin(u * 44) > .55 ? .08 : .6 }], ['motSung', { l: .38 }]],
+  dongtac: ({ ACT }) => ({ keuda: t => { const n = Math.exp(-(t % .7) * 6); return { ...ACT.dung(t), nk: [-.1, 0], hd: [-.1 - .12 * n, 0, .05 * n], f: { talk: .35 + .6 * n, squint: .5 }, duoi: { wag: .1 + .2 * n, sp: 6 } }; }, rinhda: t => ({ ...ACT.rinh(t), duoi: { mo: .5, nang: -.9, wag: .2 } }), phong: t => ({ ...ACT.vo(t, {}), duoi: { mo: .6, nang: -.5 } }), huc: t => { const u = ss(0, .3, t) * (1 - ss(.9, 1.4, t)); return { ...ACT.chay(t, {}), nk: [.7 * u, 0], hd: [.35 * u, 0, 0], duoi: { mo: .5, nang: -.3 } }; }, nam: t => ACT.nam(t) }) },
+  { anims: [{ act: 'keuda', t: .72 }, { act: 'rinhda', t: .6 }, { act: 'phong', t: .74 }, { act: 'huc', t: .5 }], still: 'dung' });

@@ -1,0 +1,7 @@
+// D04 · Tất Phương: hạc một chân, thân có vằn, mỏ trắng; đi tới đâu lửa lạ theo tới đó
+import { con, ss } from './con.js'; import { lua } from '../core/lua.js'; import { HV } from '../core/lap.js';
+const van = HV.van({ L: .55, L2: .08, day: 16, rong: .25 });
+export const asset = con('D04', 'Tất Phương', { than: 'chim', loai: 'hac', nChan: 1, L: .55, Lcanh: .5, Lduoi: .15, Lmo: .97, Lch: .2, Lb: .55, span: 1.5, tone: (x, y, z, n, w, u) => w === 'co' ? (Math.sin(u * 42) > .3 ? .1 : .6) : van(x, y, z), mao: { n: 6, l: .3, z: -.6 },
+  sau: (S, h) => { const D = []; for (let i = 0; i < 14; i++) { const a = i * 2.4, r = .28 + (i % 5) * .13; D.push([Math.cos(a) * r, 0, Math.sin(a) * r, .16 + .22 * ((i * .37) % 1)]); } const l = lua(S, D), m = lua(S, [[.2, 0, 0, .35], [-.2, 0, 0, .35], [.45, 0, -.05, .28], [-.45, 0, -.05, .28]]); h.root.add(l.mesh); h.at('lung').add(m.mesh); h.ticks.push((t, p) => { l.set(t, p?.lua ?? .8); m.set(t, p?.luaCanh || 0); }); },
+  dongtac: ({ ACT, hL }) => ({ nhaylo: t => { const u = t * 1.6 % 1, j = Math.sin(Math.PI * Math.min(1, u * 1.6)); return { ...ACT.dau(t), y: hL + .32 * Math.max(0, j), w: { gap: 1 - .5 * Math.max(0, j), vo: .4 * j } }; }, goilua: t => ({ ...ACT.xoe(t), lua: .4 + ss(.2, .8, t) * .6, luaCanh: ss(.4, 1, t) }), bay: t => ({ ...ACT.bay(t, {}), lua: 0, luaCanh: .9 }), mamoi: t => ({ ...ACT.mo(t), lua: .7 }) }) },
+  { anims: [{ act: 'nhaylo', t: .2 }, { act: 'goilua', t: 1.2 }, { act: 'bay', t: .3 }, { act: 'mamoi', t: .7 }], still: 'dau', mood: 'phong' });

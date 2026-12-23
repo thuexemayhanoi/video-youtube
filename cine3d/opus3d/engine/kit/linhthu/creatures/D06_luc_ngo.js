@@ -1,0 +1,5 @@
+// D06 · Lục Ngô: thân hổ, mặt người, chín đuôi, móng hổ; thần giữ Côn Lôn
+import { con, ss } from './con.js'; import { HV } from '../core/lap.js';
+export const asset = con('D06', 'Lục Ngô', { than: 'quad', loai: 'ho', L: .62, neck: [1.1, .66], tail: null, tone: HV.van({ L: .62, L2: .07, day: 11, rong: .15 }), scale: 1.25, gan: [['matNguoi', { s: 1.45, nguoi: { toc: 'bui', mat: 'vuong', rau: 'raudai', dang: 'lucluong', c: { toc: '#101010' } } }], ['nhieuDuoi', { n: 9, kind: 'day', sc: 1.25, xoe: 1.4, tone: (u, a) => Math.sin(u * 60) > .2 ? .62 : .08 }], ['mongVuot', { l: .1 }]],
+  dongtac: ({ ACT }) => ({ canhcua: t => ({ ...ACT.ngoi(t), hd: [0, Math.sin(t * .9) * .6, 0] }), phan: t => { const u = ss(0, .4, t); return { ...ACT.dung(t), y: .01, nk: [-.12 * u, 0], f: { talk: u * (.3 + .4 * Math.abs(Math.sin(t * 7))), angry: 1 }, duoi: { nang: .2 * u, wag: .2, sp: 3 } }; }, tuan: t => ACT.di(t), vochet: t => ({ ...ACT.vo(t, {}), duoi: { mo: .5, nang: -.4 } }) }) },
+  { anims: [{ act: 'canhcua', t: .7 }, { act: 'phan', t: 1 }, { act: 'tuan', t: .32 }, { act: 'vochet', t: .74 }], still: 'dung' });

@@ -1,0 +1,5 @@
+// D19 · Ly Long: rồng đen ngủ dưới vực sâu, viên ngọc sáng dưới cằm
+import { con, ss } from './con.js';
+export const asset = con('D19', 'Ly Long', { than: 'long', loai: 'rong', L: .06, Lb: .16, Lv: .22, len: 9, n: 140, r: .32, hs: 1.9, sungO: { s: 1.15, kieu: 1 }, bom: .9, rough: .2, rim: 2.2, rauD: .9, seed: 12, gan: [['ganNgoc', { neo: 'cam', p: [0, -.09, .02], r: .07, phat: 1.8 }]],
+  dongtac: ({ ACT }) => ({ nguvuc: t => ({ ...ACT.ngu(t), ngoc: .8 + .2 * Math.sin(t * 1.1) }), thuc: t => { const u = ss(.2, 1.4, t); const a = ACT.cuon(t); return { ...a, hd: [.35 * (1 - u) - .1 * u, .2 * Math.sin(t * .8), 0], f: { blink: 1 - u, squint: .3 }, ngoc: 1 + .5 * u }; }, giungoc: t => ({ ...ACT.gam(t), ngoc: 1.6 }), luotnuoc: t => ({ ...ACT.luon(t), ngoc: 1.2 }) }) },
+  { anims: [{ act: 'nguvuc', t: 1 }, { act: 'thuc', t: 1.3 }, { act: 'giungoc', t: 1 }, { act: 'luotnuoc', t: .6, el: .2 }], views: [{ act: 'ngoc', az: .75, el: .1 }, { act: 'thuc', t: 1.4, az: .15, el: .08 }, { act: 'ngoc', az: 2.6, el: .2 }], mood: 'nuoc', inkView: { act: 'ngoc' } });

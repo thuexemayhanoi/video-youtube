@@ -21,7 +21,7 @@ export function makeBao(S, o = {}) {
     dung: t => ({ sq: Math.sin(t * 1.6) * .025, w: { gap: .55, vo: .2, nga: .1 } }),
     di: t => { const a = t * 5; return { y: Math.abs(Math.sin(a)) * .025, ro: Math.sin(a) * .06, sq: Math.sin(a * 2) * .03, w: { gap: .5, vo: .2 + Math.sin(a) * .1 }, lg: legs.map(l => { const p = a + ((l.i % 2) ^ (Math.floor(l.i / 2) % 2) ? PI : 0); return [Math.sin(p) * .45, Math.max(0, Math.cos(p)) * .6]; }) }; },
     mua: t => { const a = t * 4.4, b = Math.abs(Math.sin(a)); return { y: b * .22, yaw: Math.sin(a * .5) * .7, ro: Math.sin(a) * .22, sq: .1 * (b - .5), w: { gap: .15, vo: .35 + .5 * Math.sin(a * 2) }, lg: legs.map(l => [Math.sin(a + l.i) * .5 * b, .7 * b]) }; },
-    bay: (t, q) => ({ y: (q.y ?? .8) + fl(t) * -.05, ng: .08, sq: fl(t) * .03, w: { gap: 0, vo: fl(t) * .85 }, w2: { gap: 0, vo: Math.sin(t * 1.6 * PI * 2 - .9) * .85 }, lg: legs.map(l => [.5 + Math.sin(t * 3 + l.i) * .15, .9]) }),
+    bay: (t, q = {}) => ({ y: (q.y ?? .8) + fl(t) * -.05, ng: .08, sq: fl(t) * .03, w: { gap: 0, vo: fl(t) * .85 }, w2: { gap: 0, vo: Math.sin(t * 1.6 * PI * 2 - .9) * .85 }, lg: legs.map(l => [.5 + Math.sin(t * 3 + l.i) * .15, .9]) }),
     ngu: t => ({ y: -s.chan * .82, sq: -.1 + Math.sin(t * 1.1) * .03, w: { gap: .7, vo: .05 }, lg: legs.map(() => [0, 1.3]) }),
     giat: t => { const k = Math.exp(-(t % 1.6) * 3); return { y: k * .15 * Math.abs(Math.sin(t * 20)), sq: k * .18 * Math.sin(t * 26), ng: -.2 * k, w: { gap: .4 - .4 * k, vo: .9 * k + .1 } }; },
   }; if (o.dongtac) Object.assign(ACT, o.dongtac({ legs, s }));

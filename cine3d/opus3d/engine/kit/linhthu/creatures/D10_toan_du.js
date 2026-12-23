@@ -1,0 +1,7 @@
+// D10 · Toan Dữ: thân rắn, bốn cánh, sáu mắt, ba chân; điềm sợ hãi
+import { con, ss } from './con.js'; import { conMat } from '../core/lap.js'; import { grp } from '../core/rig.js';
+const bon = { vo: .15, gap: .72 };
+export const asset = con('D10', 'Toan Dữ', { than: 'long', loai: 'ran', L: .28, Lb: .75, len: 5.6, r: .2, chan: 3, uc: [.2, .4], ucs: [.16, .28, .42], cs: 1.05, chanLong: 0, hs: 1.5, vay: .7, cot: 0, head: { eyes: 0 }, gan: [['canh', { doi: 2, span: 1.9, L: .16, cach: 0, cachY: .3 }]],
+  sau: (S, h) => { for (let i = 0; i < 3; i++) for (const x of [1, -1]) { const e = conMat(S, { r: .024 - i * .003, trang: .95, iris: .5, phat: .6 }), q = grp({ parent: h.head.g, p: [x * (.066 + i * .012), .066 - i * .004 + (i === 1 ? .01 : 0), .11 - i * .062], r: [-.35, x * 1.0, 0] }); q.add(e.g || e); } },
+  dongtac: ({ ACT }) => ({ dung: t => ({ ...ACT.di(t * .2), canh: bon }), truon: t => ({ ...ACT.di(t), canh: bon }), doa: t => { const k = ss(0, .4, t); return { ...ACT.ngoc(t), canh: { gap: 1 - k, vo: .35 * k + Math.sin(t * 14) * .06 }, f: { talk: k } }; }, bay: t => ({ ...ACT.bay(t, { y: 1.8 }), canh: { gap: 0, vo: Math.sin(t * 7) * .8 } }), cuonnghi: t => ({ ...ACT.cuon(t), canh: { gap: .9 } }) }) },
+  { anims: [{ act: 'truon', t: .6 }, { act: 'doa', t: 1 }, { act: 'bay', t: .3 }, { act: 'cuonnghi', t: .5 }], views: [{ act: 'dung', az: .8, el: .22 }, { act: 'doa', t: 1, az: .1, el: .05 }, { act: 'dung', az: 2.7, el: .3 }], inkView: { act: 'doa', t: 1, az: .5 } });
