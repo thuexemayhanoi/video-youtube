@@ -107,7 +107,7 @@ for f in F['fx']:
     if k in ('bao', 'sam'):
         t = .7
         while t < d: ev(a + t + .15, 'thunder', .75); t += 4.6
-    if k in ('lua', 'khoiden'): put(amb, crackle(d) * 1.8, a, 1, .1)
+    if k in ('lua', 'khoiden') and d > .3: put(amb, crackle(d) * 1.8, a, 1, .1)
     q = {'haoquang': [(0, 'magic', .7)], 'lunglinh': [(.1, 'chime', .6), (.8, 'chime', .4)], 'bum': [(0, 'boom', .8), (.1, 'magic', .5)], 'nuocban': [(.05, 'bigsplash', .7)], 'vangroi': [(0, 'coins', .7), (.7, 'coins', .6), (1.5, 'coins', .5)], 'bui': [(.05, 'thud', .7)], 'rung': [(0, 'boom', .8), (.8, 'thud', .6)], 'nhac': [(.2, 'dan', .6)], 'than': [(.05, 'tung', .5)], 'hoi': [(.05, 'hoi', .4)], 'tim': [(.1, 'chime', .4)], 'saobang': [(.2, 'chime', .5)], 'sang': [(0, 'magic', .6)]}.get(k, [])
     for dt, n, gg in q: ev(a + dt, n, gg)
 S1 = {'whoosh': lambda: whoosh(.6, .45), 'step': lambda: step(.3 + .1 * rng.random()), 'splash': lambda: splash(.6, .45), 'bigsplash': lambda: splash(1.0, 1.1), 'magic': magic, 'chime': lambda: ding(.4), 'thud': lambda: thump(.6, 90), 'boom': lambda: thump(.9, 55), 'thunder': thunder, 'clang': clang, 'dan': dan, 'snore': snore, 'laughK': lambda: laugh(3, True), 'laughA': lambda: laugh(4, False), 'chop': lambda: thump(.5, 140), 'pound': lambda: thump(.75, 70), 'drum': lambda: thump(1.0, 62), 'thwack': lambda: click(1.0, .6), 'sob': sob, 'coins': coins, 'gong': gong, 'trongmo': lambda: np.concatenate([trong(), trong() * .8, trong()]), 'quet': lambda: bp(noise(.45), 1500, 6000) * np.hanning(int(.45 * SR)) * .25, 'cheo': lambda: splash(.35, .6), 'bep': lambda: crackle(2.4), 'tung': lambda: ding(.5), 'hoi': lambda: ding(.35), 'bell': bell}

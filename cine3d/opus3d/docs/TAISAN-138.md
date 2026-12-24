@@ -78,3 +78,6 @@ Cầm tay (`hold=`) hoặc đặt sân khấu (`p đồ@x,z`): `nothan aolong ri
 - Nhân vật đứng gần thú to (rùa `o.s=1.5` trở lên) thì đặt `L2`/`R2`, đừng đặt `L1`/`R1`, nếu không cận cảnh bị che.
 - Dưới nước (`thuycung`) da người mới hơi xám; cảnh nàng tiên cá nói chuyện nên dùng `bien` + tông `biendem`.
 - Phim cũ đổi sang `nguoi: 2` thì chạy lại `check.mjs`: 6 phim thử có 8/1.045 khung cần chỉnh chỗ đứng (đo trước khi thêm phần giãn chỗ và tránh đầu).
+
+## Thêm sau 138 món (24/12/2026)
+14 đạo cụ (`cuctrang cucdai chumnho giannho khungtrong luoibay rom romvang guongquay quadao chuongvang ongtre densao caythong`), cừu (`thu:cuu`), bối cảnh hang ấm (`hang am`, `hang am can`), vải hình vịt (`vit`), vòng nhạc cho thú (`o.nhac=1`), động tác nhảy vọt cho thú (`vot`). Tất cả đã dùng trong phim đã dựng và soi hình.

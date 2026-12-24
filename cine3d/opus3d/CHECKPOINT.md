@@ -81,3 +81,7 @@ Drive: `Video YouTube - Thành phẩm/Cine3D – test 5 phong cách 3D (Cây Kh�
 ## Song song với engine `cine3d/` (phiên Claude khác, cùng ngày)
 Repo đã có engine Cine3D riêng ở `cine3d/` (film.json, rig kid/bot, Kokoro tiếng Anh). Bộ này nằm ở `cine3d/opus3d/`, không sửa file nào của engine kia.
 **Chờ Tổng Thống chọn**: giữ cả hai, hay hợp nhất (gợi ý: dùng `opus3d` cho phim cổ tích tiếng Việt; lấy `render_queue`/Blender bridge/grades sang engine kia nếu muốn).
+
+## Lô 60 phim (24/12/2026)
+- 51 phim lẻ 12 phút: dựng xong trên runner (c4-01…06), 1080p24, −14 LUFS; 9 tuyển tập H08 (c4-h08). Kết quả nằm ở prerelease mã hoá `c3-<phim>`, `c3-h08-xx`; SRT/JPG/JSON trên Drive "Mây Ngũ Sắc – Phim dài 12 phút – SEO".
+- Công cụ viết kịch bản: `cloud/viet/`. Ghép tuyển tập: `cloud/runner_h08.sh`.

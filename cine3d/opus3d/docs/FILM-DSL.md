@@ -44,7 +44,9 @@ fx mua@ai      fx! lunglinh@ai (một lần)      fx - (tắt)      p đồ@x,z*
 - Đồ vật: xem `PROPS` trong `compile.py`; từ lạ bị báo lỗi ngay.
 
 ## Độ dài
-Khoảng 1.750–2.000 từ, 105–125 câu, 15–19 cảnh cho 12 phút. `compile.py` tự nới nhịp nghỉ (tối đa 0,72 s) cho đủ 12:03.
+- Phim thoại v2 (`thoai: 2`): 1.500–1.750 từ, 130–155 câu, 17–21 cảnh cho 12 phút. `cloud/try.sh <phim>` ước độ dài bằng số đo giọng thật (51 phim: ước 12,00–12,08 phút, dựng ra 12,05–12,09). Ước tính cũ của `--fake` cao hơn thật khoảng 15 %, đừng dùng để chốt độ dài.
+- Máy dựng đọc chậm `SPEED=.90`, nới nhịp nghỉ tối đa `GAPMAX=1.2` giây. Khi viết, giữ "nới" ≤ 0,8 giây; thiếu thì thêm cảnh, đừng kéo nghỉ.
+- Cảnh không lời giúp phim thở: `~4` hoặc `~5` giữa hai dòng `@`, ví dụ `@ x OL ->OR vui` (đi ngang khung), cách 2–4 phút một lần.
 
 ## Âm thanh
 Giọng VieNeu v3 tốc độ 0,88; `parts.py` tách câu và ghép lại có nhịp nghỉ; `asrqa.py` nghe lại cả phim, câu sai đọc lại. `mix.py`: nhạc nền theo không khí cảnh, tiếng động theo `fx`, tự hạ nhạc dưới lời; bản cuối −14 LUFS.
@@ -67,3 +69,15 @@ Người đặt trong lòng sập (|x| < 1,2 và −2,1 < z < −0,4) tự ngồ
 - App Claude chỉ gửi được tệp ≤ 400 MiB: `cloud/fit.sh <mp4>` nén lại (khoảng 15 phút trên 2 vCPU). Nên đặt `-crf 21` ngay trong `runner.sh`.
 - Quy trình lấy phim: `cloud/wait.sh` → `cloud/take.sh <phim>` → xem `res/<phim>/view.jpg` → `seo/seo.py` → Drive.
 - `seo/data.py` (tiêu đề, mô tả từng phim) giữ riêng, không commit.
+
+## Kinh nghiệm lô 51 phim (24/12/2026)
+- `fx a` rồi `fx b` ở hai dòng liền nhau: dòng sau thay dòng trước, hiệu ứng đầu dài 0 giây. Muốn cả hai thì viết chung một dòng: `fx lua@.1,1 khoi@.1,1`.
+- `cau` là cây cau, `cau2` mới là cây cầu (đi với `song`). `cotrong` không phải nhà; nhà trong Việt Nam là `nha`, `nhagiau`.
+- `phoau vuonla gachvang` là bối cảnh phương Tây. `cokhong` phải đi kèm nền (`rung cokhong hoadai`).
+- `khoc` cúi mặt, nhân vật đội mũ/khăn sẽ bị che mặt: dùng `buon`.
+- Thú to đứng cạnh người (gấu, voi): đặt cách ≥ 3,5 đơn vị (`-2.1,-.7` và `1.5,.3`), nếu không máy quay qua vai chỉ thấy lông.
+- Trong nhà nhỏ (`nhanhat nha`), vào cảnh bằng `L3`, đừng dùng `OL` (cảnh toàn sẽ trống).
+- Bìa: `?thumb=1&tk=<cỡ chữ>&ty=<mép trên khung>`; `cloud/viet/thumb2.sh` vẽ lại khi chữ che đầu hoặc nhân vật chớp mắt.
+- Thú: động tác `vot` (nhảy vọt); `o.nhac=1` đeo nhạc; `o.spike=1` nhím; `o.bush=1` đuôi sóc; `thu:cuu` có `o.long`, `o.long2`.
+- Đạo cụ mới: `cuctrang cucdai chumnho giannho khungtrong luoibay rom romvang guongquay quadao chuongvang ongtre densao caythong`. Bối cảnh mới: `hang am` (hang ấm có thóc), `hang am can` (hang ấm, kho cạn).
+- Tuyển tập ~60 phút: `h08.py` (danh sách) → `portrait.py` + `cover.py` (bìa) → `bundle_h08.sh` → runner ghép 5 phim, bỏ thẻ "Hết phim" giữa chừng, thêm bìa 4 giây, SRT và chương ghép sẵn, x264 2 lượt vừa 385 MiB (SSIM 0,995 so với bản lẻ).

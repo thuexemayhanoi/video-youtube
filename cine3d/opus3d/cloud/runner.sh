@@ -8,6 +8,7 @@ ICD=$(ls /usr/share/vulkan/icd.d/lvp_icd*.json 2>/dev/null | head -1); RD=sw
 swr() { RD=sw; SIZE=1600x900; NA=4; unset VK_ICD_FILENAMES GALLIVM_PERF LP_PERF LP_NUM_THREADS LEMO_ANGLE; say "trình vẽ: SwiftShader, 900p"; }
 [ -n "$ICD" ] && { export LEMO_ANGLE=vulkan VK_ICD_FILENAMES=$ICD GALLIVM_PERF=no_aos_sampling LP_PERF=no_rast_linear; RD=lvp; } || swr
 cd "$F" || die "thư mục phim"
+export SPEED=.90 GAPMAX=1.2   # đọc chậm hơn một chút cho trẻ nhỏ; thiếu 12 phút thì nới nhịp nghỉ thêm
 if grep -q '^thoai: *2' film.txt; then   # thoại v2: đạo diễn từng câu, đọc nhiều lần rồi chọn (docs/DIALOGUE.md)
 $VPY -W ignore -c "import pyworld" 2>/dev/null || python3 -m pip --python "$VPY" install -q "setuptools<80" pyworld >> "$L" 2>&1 || die "cài pyworld"
 { python3 ../_lib/compile.py . --fake && python3 ../_lib/direct.py; } >> "$L" 2>&1 || die "kịch bản"
