@@ -85,3 +85,4 @@ Repo đã có engine Cine3D riêng ở `cine3d/` (film.json, rig kid/bot, Kokoro
 ## Lô 60 phim (24/12/2026)
 - 51 phim lẻ 12 phút: dựng xong trên runner (c4-01…06), 1080p24, −14 LUFS; 9 tuyển tập H08 (c4-h08). Kết quả nằm ở prerelease mã hoá `c3-<phim>`, `c3-h08-xx`; SRT/JPG/JSON trên Drive "Mây Ngũ Sắc – Phim dài 12 phút – SEO".
 - Công cụ viết kịch bản: `cloud/viet/`. Ghép tuyển tập: `cloud/runner_h08.sh`.
+- 24/12/2026 12:45: 60/60 đã giao (51 phim lẻ, 9 tuyển tập). SRT/JPG/JSON và Matrix trên Drive. Việc chờ chủ kênh: chọn phim đăng, merge PR, dọn prerelease `c3-*`.
