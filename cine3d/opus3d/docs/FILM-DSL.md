@@ -81,3 +81,5 @@ Người đặt trong lòng sập (|x| < 1,2 và −2,1 < z < −0,4) tự ngồ
 - Thú: động tác `vot` (nhảy vọt); `o.nhac=1` đeo nhạc; `o.spike=1` nhím; `o.bush=1` đuôi sóc; `thu:cuu` có `o.long`, `o.long2`.
 - Đạo cụ mới: `cuctrang cucdai chumnho giannho khungtrong luoibay rom romvang guongquay quadao chuongvang ongtre densao caythong`. Bối cảnh mới: `hang am` (hang ấm có thóc), `hang am can` (hang ấm, kho cạn).
 - Tuyển tập ~60 phút: `h08.py` (danh sách) → `portrait.py` + `cover.py` (bìa) → `bundle_h08.sh` → runner ghép 5 phim, bỏ thẻ "Hết phim" giữa chừng, thêm bìa 4 giây, SRT và chương ghép sẵn, x264 2 lượt vừa 385 MiB (SSIM 0,995 so với bản lẻ).
+- Tuyển tập: nhãn trên bìa (`N` trong `cover.py`) phải lấy từ tên phim, đừng đoán theo mã thư mục (`ngoc-kien` là Chàng Ngốc Được Kiện). Bìa nằm cả trong 4 giây đầu video, sai là phải mã hoá lại 45–70 phút. Soi hết 9 bìa trước khi đẩy.
+- Hạ đỉnh âm thanh cho tuyển tập dùng `peakfix.sh <mp4> 128k`, nếu để 192k thì tệp vượt 400 MB.
