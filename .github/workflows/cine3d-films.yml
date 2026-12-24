@@ -74,8 +74,10 @@ jobs:
         run: |
           set -eu; umask 077; mkdir -p "$W"; printf '%s' "$CINE3D_RUN_KEY" | tr -d '\r\n ' > "$RUNNER_TEMP/k"
           openssl enc -d -aes-256-cbc -pbkdf2 -iter 200000 -pass "file:$RUNNER_TEMP/k" -in "cine3d-queue/$BUNDLE" | tar -xzf - -C "$W"; rm -f "$RUNNER_TEMP/k"
-      - name: VieNeu-TTS v3 Turbo (Apache-2.0)
-        run: sh "$W/vieneu-tts/scripts/install.sh" --with-asr --asr-model small > "$RUNNER_TEMP/tts.log" 2>&1 || { tail -n 15 "$RUNNER_TEMP/tts.log"; exit 1; }
+      - name: Voice (VieNeu-TTS v3 Turbo or Kokoro, both Apache-2.0)
+        run: |
+          s="$W/vieneu-tts/scripts/install.sh --with-asr --asr-model small"; [ -f "$W/setup_en.sh" ] && s="$W/setup_en.sh"
+          sh $s > "$RUNNER_TEMP/tts.log" 2>&1 || { tail -n 15 "$RUNNER_TEMP/tts.log"; exit 1; }
       - name: Film
         run: bash "$W/runner.sh" "$ID"
       - name: Seal and publish
