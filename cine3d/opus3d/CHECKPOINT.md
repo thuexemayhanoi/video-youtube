@@ -100,3 +100,4 @@ Sổ: `channels/linh-thu-thuy-mac/DANH_MUC_TAI_SAN_557.xlsx`. Mã nguồn: `engi
 - 2026-12-23 · Đợt 9: 556/557 đạt (A01, A12, A13 đạt; lượt chạy lại 51441102763 còn chờ máy). Còn O05 (chờ lượt nhạc 51446884545: tải bằng lay_nhac.py, xem 'hang' ≤ 8 rồi chấm). Trang tổng: tools/trang_tong.py → qa/contact_557.jpg và trang xem/nghe.
 - 2026-12-23 · XONG 557/557. O05 tạo lại đạt (run 51446884545); chạy thử GitHub đạt trọn (run 51441102763). Việc còn lại: người nghe duyệt N, O, P.
 - 2026-12-25 · Chủ kênh duyệt bộ 557 tài sản, gồm cả N, O, P. Sẵn sàng dùng dựng phim.
+- 2026-12-25 · Gộp nhánh vào main (tiến thẳng, b8f3d35). Video thử 15 giây dựng từ D01, M17, I01, J04, N01, N18, O01 và tiếng động P: 5 cảnh, 1080p, 24 khung/giây, khoảng 1 giây/khung. Mã và phim nằm ngoài Git như quy ước.
