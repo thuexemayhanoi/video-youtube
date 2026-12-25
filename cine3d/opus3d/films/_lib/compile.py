@@ -7,14 +7,15 @@ D = sys.argv[1]; FAKE = '--fake' in sys.argv; FPS = 24; GX = float(os.environ.ge
 fr = lambda s: round(s * FPS) / FPS
 EXPR = {'vui','cuoi','buon','khoc','gian','so','ngac','hien','ranh','to','nghi','lo','ngu','doc','nghiem','thuong','gam','dau'}
 POSE = set('stand clasp offer point bowl basket carry sweep scoop pour look bow kneel sit scatter sort climb pound chop weave cook write brush sew staff staffUp ride pointUp push grab rope play aim fight strike axeUp axeRest carryWood teach stretch rest scared chaptay voi omnguc chongnanh giotay haitay gai omdau quyviet cui vac dua be nghi danh cay cuoc giat quat bat docsach mua cheo trongdanh ghe chi chitroi cuoi khoc run chay nam ngoi bay an gam cuon nhay vot'.split())
-SHOT = {'est','full','ms','mcu','cu','two','group','ots','low','track','ins'}
+SHOT = {'est','full','ms','mcu','cu','two','group','ots','low','track','ins','mo'}
+MAYMO = 'baxuong luotngang tudat quavai vatlen xoay tumay tienvao'.split(); KIEUMO = 'caotrao hoithoai cauhoi vatbiak baytroi tieng ongke dauvet hanhdong bongden'.split(); THE = 'sach go cuonthu giaydo cauvong muc saodem ruybang'.split()
 SLOT = {'C': (0, 0), 'L1': (-.62, .1), 'R1': (.62, .1), 'L2': (-1.45, .05), 'R2': (1.45, .05), 'L3': (-2.4, -.05), 'R3': (2.4, -.05), 'L4': (-3.4, -.1), 'R4': (3.4, -.1), 'OL': (-8.5, .1), 'OR': (8.5, .1), 'IL': (-5.6, .1), 'IR': (5.6, .1),
         'BC': (0, -1.25), 'BL1': (-.8, -1.25), 'BR1': (.8, -1.25), 'BL2': (-1.8, -1.35), 'BR2': (1.8, -1.35), 'BL3': (-3, -1.5), 'BR3': (3, -1.5), 'FC': (0, 1.05), 'FL1': (-.75, 1.0), 'FR1': (.75, 1.0), 'FL2': (-1.7, .95), 'FR2': (1.7, .95), 'XC': (0, -2.6), 'XL': (-2.2, -2.7), 'XR': (2.2, -2.7), 'WC': (0, -5.4), 'WL': (-3, -5.6), 'WR': (3, -5.6)}
 PROPS = set('bowl basket broom bucket shoe knife tray bag thi chung day mam melon melonHalf boat cloth fish brush ruler staff ba bo axe bow arrow dan pot wood snakeHead giao kiem gay gaytien duaphep trong chieng mamco hom homvang ruou sach sachmo cuon den nen guong chum nieu noi baogao caicay goto goto2 gotivun ghe ban bancom chieu bia quasaurieng quatao quabi hoabo ngoc nhan tuivang thoivang mo kieu cui quat chu da daden luoi cancau banhbao raucu nam trung nhagach nharom nhagohe hanhly long cung coi bongsen aohao thuyen chau thucan bonglau khomlau duoc tranh tranhtrang tranhcam'.split())
 ACT = set(re.findall(r'\b([a-z0-9]+): \{ role:', open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'actors3.js'), encoding='utf-8').read()))
 LIB4 = os.path.dirname(os.path.abspath(__file__)); _r4 = open(os.path.join(LIB4, 'roles4.js'), encoding='utf-8').read()   # gói 138: vai, thú, đạo cụ, nhạc, tông màu mới
 DOI4 = set(re.findall(r'\b([a-z0-9]+): \{ (?:fem: 1, )?do: ', _r4.split('export const DOI')[1].split('export const TYPES4')[0])); VAI4 = set(re.findall(r'^  ([a-z0-9]+): \{ ', _r4.split('export const VAI')[1].split('\n};')[0], re.M)); ACT |= DOI4 | VAI4 | {k + '4' for k in DOI4}
-PROPS |= set(re.search(r"PROPS4 = '([^']+)'", open(os.path.join(LIB4, 'props4.js'), encoding='utf-8').read())[1].split()); NHAC4 = set('quevui queem hainghich danbau tranmac cungdinh huyenbi thantien auvui aubuon nhacbatu nhacnhat trunghoa nhachylap'.split()); TONG4 = set(re.findall(r'^  ([a-z0-9]+): \{ \.\.\.B0', open(os.path.join(LIB4, 'looks4.js'), encoding='utf-8').read(), re.M))
+PROPS |= set(re.search(r"PROPS4 = '([^']+)'", open(os.path.join(LIB4, 'props4.js'), encoding='utf-8').read())[1].split()); NHAC4 = set('quevui queem hainghich danbau tranmac cungdinh huyenbi thantien auvui aubuon nhacbatu nhacnhat trunghoa nhachylap nhacando nhacnga nhachan nhacmongco nhacchauphi congchieng nhacnoel amti'.split()); TONG4 = set(re.findall(r'^  ([a-z0-9]+): \{ \.\.\.B0', open(os.path.join(LIB4, 'looks4.js'), encoding='utf-8').read(), re.M))
 MOODS = NHAC4 | set('vui hai diu buon bian cang sang hung'.split()); TIMES = set('day dawn dusk night storm'.split())
 H = lambda s: int(hashlib.md5(s.encode()).hexdigest()[:8], 16)
 die = lambda n, m: (_ for _ in ()).throw(SystemExit(f'{D}/film.txt:{n}: {m}'))
@@ -31,7 +32,7 @@ for n, raw in enumerate(src, 1):
     if s.startswith('=='):
         mode = 'body'; p = [x.strip() for x in s.strip('= ').split('|')]
         sc = {'name': p[0], 'set': p[1] if len(p) > 1 and p[1] else 'lang hut cay', 'time': p[2] if len(p) > 2 and p[2] else 'day', 'mood': p[3] if len(p) > 3 and p[3] else 'diu', 'seed': int(p[4]) if len(p) > 4 and p[4] else 0, 'intro': p[0].startswith('@intro')}
-        (len(p) > 5 and p[5]) and sc.update(tone=p[5] if p[5] in TONG4 else die(n, 'tông màu lạ ' + p[5])); sc['time'] in TIMES or die(n, 'giờ lạ ' + sc['time']); sc['mood'] in MOODS or die(n, 'nhạc lạ ' + sc['mood']); scenes.append(sc); items.append(('scene', n, len(scenes) - 1)); continue
+        (len(p) > 5 and p[5]) and sc.update(tone=p[5] if p[5] in TONG4 else die(n, 'tông màu lạ ' + p[5])); (lambda b: meta.get('vung') and 'v:' not in sc['set'] and b in ('nha','bep','lang','rung','song','ruong','ho','nui','cho','chua','dinh','bien','thanh','hut','cong','gieng','tre','nhago','nhangoi','laudai','tuyet') and sc.update(set=sc['set'] + ' v:' + meta['vung'] + (' bay:' + str((int(meta.get('bay', 0)) + sc['seed'] + ['lang','rung','song','ruong','ho','nui','cho','chua'].index(b)) % 6) if b in ('lang','rung','song','ruong','ho','nui','cho','chua') else '')))(sc['set'].split()[0]); sc['time'] in TIMES or die(n, 'giờ lạ ' + sc['time']); sc['mood'] in MOODS or die(n, 'nhạc lạ ' + sc['mood']); scenes.append(sc); items.append(('scene', n, len(scenes) - 1)); continue
     if mode == 'meta': k, v = s.split(':', 1); meta[k.strip()] = v.strip(); continue
     if mode == 'cast':
         p = [x.strip() for x in s.split('|')]; cid = p[0]; c = {'type': p[1], 'voice': p[2] or None, 'names': [x.strip() for x in p[3].split(',')] if len(p) > 3 and p[3] else [], 'over': {'c': {}, 'o': {}}}
@@ -48,6 +49,7 @@ for n, raw in enumerate(src, 1):
     if s[0] == '@': items.append(('stage', n, s[1:].strip())); continue
     if s[0] == '!': items.append(('shot', n, s[1:].split())); continue
     if s[0] == '~': items.append(('pause', n, float(s[1:]))); continue
+    if s.startswith('fx den'): scenes[-1]['den'] = float((s.split() + ['3'])[2]); continue
     if s.startswith('fx'): items.append(('fx', n, s[2:])); continue
     if s.startswith('p '): items.append(('prop', n, s[2:].split())); continue
     if s.startswith('dam '): items.append(('crowd', n, s[4:].split())); continue
@@ -67,8 +69,11 @@ for i, (_, n, who, mods, text) in enumerate(L):
     f = f'{D}/voice/l{i:03d}.wav'
     if not FAKE and os.path.exists(f):
         import wave; w_ = wave.open(f); dur[i] = w_.getnframes() / w_.getframerate(); w_.close()
-    elif not FAKE and meta.get('thoai') == '2' and (dj_ := globals().setdefault('_DJ', json.load(open(f'{D}/direct.json')) if os.path.exists(f'{D}/direct.json') else {})).get(f'l{i:03d}'):   # ước theo số đo giọng thật (24/12/2026): từ, dấu phẩy, dấu ngắt câu, ba chấm, tiếng cười/thở
+    elif not FAKE and meta.get('lang') != 'en' and meta.get('thoai') == '2' and (dj_ := globals().setdefault('_DJ', json.load(open(f'{D}/direct.json')) if os.path.exists(f'{D}/direct.json') else {})).get(f'l{i:03d}'):   # ước theo số đo giọng thật (24/12/2026): từ, dấu phẩy, dấu ngắt câu, ba chấm, tiếng cười/thở
         d_ = dj_[f'l{i:03d}']; k_ = .95 / float(os.environ.get('SPEED', .95)) / d_['speed']; dur[i] = max(.5, (.036 + .222 * len(re.findall(r'\w+', text))) * k_ + .074 * len(re.findall(r'[,;:]', text)) + .332 * len(re.findall(r'[.!?…]+\s', text)) + .377 * text.count('…') + (.793 if d_.get('tag') else 0))
+    elif meta.get('lang') == 'en':   # ước giọng Anh Kokoro theo số đo 25/12/2026
+        VE_ = globals().setdefault('_VE', json.load(open(os.path.join(LIB4, 'voices_en.json')))['voices']); sp_ = VE_[v]['speed'] * float(os.environ.get('SPEED', .93)) * (.92 if who == 'N' else .97)
+        ps_ = [x_ for x_ in re.split(r'(?<=[.!?…])\s+', text) if x_]; dur[i] = max(.5, sum((.45 + .0545 * len(re.sub(r'\W', '', x_))) / sp_ + .187 * len(re.findall(r'[,;:]', x_)) for x_ in ps_) + .2 * (len(ps_) - 1))
     else: dur[i] = max(.9, .75 * (len(text.split()) / 3.35 + .25 + .22 * len(re.findall(r'[,.!?…]', text)))) + (.42 if who == 'N' else .3) * max(0, len(re.findall(r'[.!?…]\s', text)))
 json.dump({'segments': segs}, open(f'{D}/segs.json', 'w'), ensure_ascii=False, indent=0)
 DIR = json.load(open(f'{D}/direct.json')) if meta.get('thoai') == '2' and not FAKE and os.path.exists(f'{D}/direct.json') else {}   # thoại v2: khoảng chờ riêng từng câu
@@ -259,16 +264,17 @@ for i, sc in enumerate(scenes):
     for j, b in enumerate(bs):
         a = T0 if j == 0 else b['t0']; e = T1 if j == len(bs) - 1 else b['t1']; D_ = e - a; pres = on(i, a, e); mv = [m for m in dict.fromkeys(moving(i, a, e)) if m in pres]; w = b['who']; cz += 1; az = AZ1[(cz + H(sc['name'])) % 8]; move = ['push', '', 'push', 'pan', '', 'orbit', 'pull'][(cz * 3 + H(b['text'] or 'x')) % 7]; dr = 1 if cz % 2 else -1
         if b['shot']:
-            sh = b['shot']; typ = sh[0]; sb = [x for x in sh[1:] if '=' not in x and x not in ('push', 'push2', 'pull', 'pan', 'orbit', 'crane', 'up')]; kv = {x.split('=')[0]: float(x.split('=')[1]) for x in sh[1:] if '=' in x}; mvv = [x for x in sh[1:] if x in ('push', 'push2', 'pull', 'pan', 'orbit', 'crane', 'up')]
+            sh = b['shot']; typ, *mv_ = sh[0].split(':'); mv_ and (mv_[0] in MAYMO or die(0, 'cú máy mở lạ ' + mv_[0])); sb = [x for x in sh[1:] if '=' not in x and x not in ('push', 'push2', 'pull', 'pan', 'orbit', 'crane', 'up')]; kv = {x.split('=')[0]: float(x.split('=')[1]) for x in sh[1:] if '=' in x}; mvv = [x for x in sh[1:] if x in ('push', 'push2', 'pull', 'pan', 'orbit', 'crane', 'up')]
             if typ not in SHOT: die(0, f'khung lạ {typ}')
             if typ == 'ots' and len(sb) > 1: kv['over'] = sb[1]; sb = sb[:1]
-            add(i, a, e, typ, sb, move=mvv[0] if mvv else 'push', dir=dr, **kv); continue
+            add(i, a, e, typ, sb, move=mvv[0] if mvv else 'push', dir=dr, **({'mv': mv_[0]} if mv_ else {}), **kv); continue
         first = j == 0; people = pres
         named = [c for c in pres if any(re.search(r'(?<!\w)' + re.escape(strip(nm)) + r'(?!\w)', strip(b['text'])) for nm in cast[c]['names'])] if b['text'] else []
         if not pres: add(i, a, e, 'est', move=['push', 'pan', 'crane'][est_n % 3], az=[0, 9, -9][est_n % 3], dir=dr); est_n += 1; continue
         if first:
             le = min(max(2.6, D_ * .42), 4.6) if D_ > 5.4 else D_
-            add(i, a, a + le, 'est', move=['push', 'crane', 'pan'][i % 3], az=[0, 8, -8][(i + est_n) % 3], dir=dr); est_n += 1; a += le; D_ = e - a
+            if meta.get('mo') and scenes[i]['set'].split()[0] not in ('nha', 'nhagiau', 'cung', 'chuatrong', 'hang', 'phongtay', 'lop', 'bep') and i % 3: add(i, a, a + le, 'mo', pres[:1], mv=['luotngang', 'tumay', 'quavai', 'xoay', 'tienvao', 'tudat', 'baxuong'][(i + H(meta.get('slug', 'x'))) % 7], move='', dir=dr)
+            else: add(i, a, a + le, 'est', move=['push', 'crane', 'pan'][i % 3], az=[0, 8, -8][(i + est_n) % 3], dir=dr); est_n += 1; a += le; D_ = e - a
             if D_ < .35: continue
         if w == 'N' or w is None:
             foc = named or mv or ([lastsub[0]] if lastsub and lastsub[0] in pres else pres[:1]); parts = 1 if D_ < 6.2 else 2 if D_ < 11.5 else 3; step = D_ / parts
@@ -305,7 +311,7 @@ def left_at(cid, scn, a, b):
     e = [k for k in tracks[cid] if k['scene'] == scn and k['t0'] < b and k['t1'] > a + .02]; return max((k['t1'] for k in e), default=a)
 new = []
 for s in shots:
-    if s.get('intro') or not s['subj'] or s['type'] == 'ins': new.append(s); continue
+    if s.get('intro') or not s['subj'] or s['type'] in ('ins', 'mo'): new.append(s); continue
     a, b, i = s['t0'], s['t1'], s['scene']; van = max(left_at(c, i, a, b) for c in s['subj'] if c in tracks)
     if scenes[i]['set'].split()[0] in ('nha', 'nhagiau', 'cung', 'chuatrong', 'phongtay', 'lop', 'bep') and any(k['scene'] == i and k.get('mv') and k['t0'] < b and k['t1'] > a and abs(k['x']) > 5.2 for c in s['subj'] for k in tracks[c]): s.update(type='est', subj=[], move='push', az=(-1 if (tracks[s['subj'][0]] or [{}])[-1].get('x', 0) > 0 else 1) * 8); new.append(s); continue
     if van >= b - .35: new.append(s); continue
@@ -335,8 +341,9 @@ NEED = float(meta.get('mindur', 12.05)) * 60 - endt
 GMAX = float(os.environ.get('GAPMAX', .86))   # máy dựng đặt 1.2: giọng thật ngắn hơn ước tính thì nới thêm
 if NEED > 0 and GX < GMAX - .15:
     nN_ = sum(l['who'] == 'N' for l in lines) if DIR else len(lines); g2 = min(GMAX, GX + NEED / (nN_ + (.25 * (len(lines) - nN_) if DIR else 0) + 2 * len(scenes)) + .004); os.environ['GAPX'] = f'{g2:.4f}'; os.execv(sys.executable, [sys.executable, *sys.argv])
-F = {'title': meta['title'], 'kicker': meta.get('kicker', 'Cổ tích Việt Nam · Hoạt hình 3D'), 'slug': meta['slug'], 'seed': int(meta.get('seed', 1)), 'west': meta.get('west') == '1', 'troopCol': meta.get('troop'), 'end': meta.get('end'), 'dur': endt, 'fps': FPS,
+F = {'title': meta['title'], 'kicker': meta.get('kicker', 'Cổ tích Việt Nam · Hoạt hình 3D'), 'slug': meta['slug'], 'seed': int(meta.get('seed', 1)), 'west': meta.get('west') == '1', 'troopCol': meta.get('troop'), 'end': meta.get('end'), 'the': meta.get('the'), 'mo': meta.get('mo'), 'vung': meta.get('vung'), 'dur': endt, 'fps': FPS,
      'cast': {k: {'type': c['type'], 'animal': c.get('animal', False), 'over': c['over'], 'voice': c['voice']} for k, c in cast.items()}, 'scenes': scenes, 'shots': shots, 'tracks': {k: v for k, v in tracks.items() if v}, 'lines': lines, 'fx': fxs, 'props': props, 'crowd': crowds}
+if meta.get('lang'): F['lang'] = meta['lang']
 if meta.get('nguoi') == '2': F['nguoi'] = 2   # mọi vai cũ dùng dáng người mới (gói 138)
 json.dump(F, open(f'{D}/film.json', 'w'), ensure_ascii=False, separators=(',', ':'))
 ts = lambda s: f"{int(s//3600):02d}:{int(s%3600//60):02d}:{int(s%60):02d},{int(round((s%1)*1000))%1000:03d}"
@@ -345,6 +352,6 @@ for l in lines:
     ck = l.get('chunks') or [[0, l['text']]]
     for q, (a, x) in enumerate(ck): b = ck[q + 1][0] if q + 1 < len(ck) else None; cues.append([l['at'] + a * l['dur'], l['at'] + (b * l['dur'] if b is not None else l['dur'] + .25), x])
 for a, b in zip(cues, cues[1:]): a[1] = min(a[1], b[0] - .02)
-open(f'{D}/subtitles_vi.srt', 'w', encoding='utf-8').write(''.join(f'{i}\n{ts(a)} --> {ts(b)}\n{x}\n\n' for i, (a, b, x) in enumerate(cues, 1)))
+open(f"{D}/subtitles_{meta.get('lang', 'vi')}.srt", 'w', encoding='utf-8').write(''.join(f'{i}\n{ts(a)} --> {ts(b)}\n{x}\n\n' for i, (a, b, x) in enumerate(cues, 1)))
 words = sum(len(l['text'].split()) for l in lines); sl = sorted(s['t1'] - s['t0'] for s in shots)
 print(f"{meta['slug']}: {endt/60:.2f} phút · {len(scenes)} cảnh · {len(shots)} khung hình (giữa {sl[len(sl)//2]:.1f}s, dài nhất {sl[-1]:.1f}s) · {len(lines)} câu · {words} từ · nới {GX:.2f}s")

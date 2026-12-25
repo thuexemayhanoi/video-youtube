@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
-"""14 bản nhạc nền tự sáng tác (gói 138) — tổng hợp hoàn toàn bằng toán học, không mẫu thu, không model, không bản quyền của ai khác.
+"""22 bản nhạc nền tự sáng tác (gói 138) — tổng hợp hoàn toàn bằng toán học, không mẫu thu, không model, không bản quyền của ai khác.
 Dùng:  python3 films/_lib/music4.py [ten …] [-o assets/nhac4]      → assets/nhac4/<ten>.ogg (48 kHz stereo, lặp liền mạch)
 Trong film.txt: ghi tên bản nhạc vào ô tâm trạng của cảnh, ví dụ  == Cảnh | dongtien | day | thantien
-Bản: quevui queem hainghich danbau tranmac cungdinh huyenbi thantien auvui aubuon nhacbatu nhacnhat trunghoa nhachylap"""
+Bản: quevui queem hainghich danbau tranmac cungdinh huyenbi thantien auvui aubuon nhacbatu nhacnhat trunghoa nhachylap nhacando nhacnga nhachan nhacmongco nhacchauphi congchieng nhacnoel amti"""
 import sys, os, re, subprocess, functools
 import numpy as np
 from scipy.signal import lfilter, butter, sosfilt, fftconvolve
@@ -86,7 +86,7 @@ PERC = {'dai': lambda s: drum(62, 4.2, .7, .35, (120, 1500), 1.6, s), 'chau': la
         'dum': lambda s: drum(98, 9, .45, .15, (200, 1500), .7, s), 'tek': lambda s: np.tanh(1.4 * drum(620, 38, .1, .9, (1800, 7500), .25, s)) * .8, 'ka': lambda s: np.tanh(drum(480, 45, .1, .8, (1200, 6000), .2, s)) * .5, 'tam': lambda s: filt(nz(9000, s), [4500, 13000], 'band', 1) * (np.exp(-np.arange(9000) / 1500) + .6 * np.exp(-((np.arange(9000) - 1100) / 500) ** 2)) * .5, 'giot': lambda s: np.sin(2 * PI * np.cumsum(700 + 900 * np.minimum(1, T(.35) / .05)) / SR) * np.exp(-T(.35) * 17) * .7}
 PCH = {}
 # ——— bộ trộn ———
-DYN = {'tranmac': [.4, .7, 1, 1, .85, .4, .75, 1, 1.05, .7], 'auvui': [.55, .75, .95, 1, .5, .75, 1, 1], 'quevui': [.7, .85, 1, 1, .65, .85, 1, .95], 'hainghich': [.7, .8, 1, .9, .7, .9, 1, 1], 'cungdinh': [.6, .8, 1, .8, 1, .9], 'nhacbatu': [.65, .8, 1, .7, .9, .75, 1, 1], 'trunghoa': [.7, .8, 1, .8, .75, .9, 1, 1], 'nhachylap': [.65, .8, .95, .75, 1, 1, .85, .6]}
+DYN = {'nhacando': [.65, .8, .95, .7, .9, 1, .8, 1], 'nhacnga': [.65, .75, .9, 1, .7, .9, 1, 1], 'nhachan': [.7, .8, 1, .9, .8, .95, 1, .85], 'nhacmongco': [.6, .85, 1, .75, 1, 1, .9, .7], 'nhacchauphi': [.6, .85, 1, 1, .65, .95, 1, 1], 'congchieng': [.6, .8, .9, 1, 1, .75, 1, .9], 'nhacnoel': [.65, .8, .9, 1, .8, 1, 1, .95], 'tranmac': [.4, .7, 1, 1, .85, .4, .75, 1, 1.05, .7], 'auvui': [.55, .75, .95, 1, .5, .75, 1, 1], 'quevui': [.7, .85, 1, 1, .65, .85, 1, .95], 'hainghich': [.7, .8, 1, .9, .7, .9, 1, 1], 'cungdinh': [.6, .8, 1, .8, 1, .9], 'nhacbatu': [.65, .8, 1, .7, .9, .75, 1, 1], 'trunghoa': [.7, .8, 1, .8, .75, .9, 1, 1], 'nhachylap': [.65, .8, .95, .75, 1, 1, .85, .6]}
 BALANCE = {'quevui': dict(bass=.6, com=.8, senh=3, mo=2.2, comcao=1.2), 'queem': dict(pad=.8, tranh=1.25), 'hainghich': dict(fagot=1.35, sao=1.3, senh=2.5, mo=1.2), 'danbau': dict(tranh=1.5), 'tranmac': dict(dai=.45, bass=.5, stac=1.5, chau=.8, tangsau=2.6, choir=1.3), 'cungdinh': dict(dai=.5, bass=.6, reed=1.5, tranh=1.3, senh=2.6, nhi=.8), 'huyenbi': dict(bass=.6, dai=.7, celesta=1.3, giot=1.3),
            'thantien': dict(bass=.8, celesta=.9), 'auvui': dict(bass=.5, dum=.6, accord=1.4, tam=1.7, sao=1.2), 'aubuon': dict(bass=.8), 'nhacbatu': dict(dum=.6, ney=1.3, tam=2, ka=2), 'nhacnhat': dict(dai=.7, koto=1.5, shami=1.8, mo=1.6), 'trunghoa': dict(bass=.55, zheng=1.5, chau=.7, mo=1.6, lac=3, dizi=1.2), 'nhachylap': dict(bass=.5, dum=.6, reed=1.3, lyre=1.2, tam=2)}
 class Song:
@@ -315,7 +315,104 @@ def nhachylap():
             s.hit('tam', q + 3, .16, -.3); s.hit('tam', q + 5, .16, -.3)
         tot += 28; i += 1
     return s.out()
-ALL = [quevui, queem, hainghich, danbau, tranmac, cungdinh, huyenbi, thantien, auvui, aubuon, nhacbatu, nhacnhat, trunghoa, nhachylap]
+# ═══════════ 8 bản gói 173 ═══════════
+KAFI = [0, 2, 3, 5, 7, 9, 10]; BHAI = [0, 1, 4, 5, 7, 8, 11]; HANQ = [0, 2, 5, 7, 9]; TNG = [0, 4, 5, 7, 11]; MONG = [0, 2, 4, 7, 9]; PHI = [0, 2, 4, 5, 7, 9, 10]
+def sitar(m, d, s=0): y = ks(m, max(d, 1.2), s, .95, .9974, .06, (330, 900, 2300), .6); t = np.arange(len(y)) / SR; return y + .22 * filt(np.tanh(3 * y), [1800, 6000], 'band', 1) * np.exp(-t * 1.4)
+def kalimba(m, d, s=0): return bell(m, d, s, ((1, 1, 3.2), (5.4, .16, 14), (2.0, .1, 6))) * 1.0
+def bala(m, d, s=0): return bell(m, d, s, ((1, 1, 4.5), (3.0, .3, 9), (6.2, .07, 20)))
+def khoomei(m, d, s=0):
+    n = int((d + .4) * SR); t = np.arange(n) / SR; ph = np.cumsum(hz(m + .1 * np.sin(2 * PI * 5 * t))) / SR; y = sum(np.sin(2 * PI * k * ph) / k ** .8 for k in range(1, 22)); return (.5 * filt(y, 700) + .9 * filt(y, [900, 1500], 'band', 1)) * adsr(n, .15, .35) * .3
+def nhacando():
+    s = Song(92, 128, 21, 2.0, .24); R = 60; A = "1_ 2_ 3 5_ 4_ 3 | 4_ 5_ 6 5_ 4_ 3_ 2_ | 3_ 5_ 1'_ 7_ 6_ 5_ 4 | 3_ 2_ 7,_ 2_ 1:2"; B = "5 1' 7_ 6_ 5 | 6 2' 1'_ 7_ 6 | 5_ 6_ 7_ 1'_ 2'_ 1'_ 7_ 6_ | 5_ 4_ 3_ 4_ 5:2"; C = "1':3 7_ 6_ | 5:4 | 4:2 3 2 | 1:4"
+    for i in range(8):
+        b = i * 16; m = [A, A, B, C, A, B, C, A][i]; w = m is C; line(s, dizi if w else sitar, m, KAFI, R + (12 if w else 0), b, .16 if w else .5, -.15, .92, grace=2 if w else 0)
+        if i in (2, 5): line(s, dizi, m, KAFI, R + 12, b, .1, .3)
+        arp(s, sitar, [[36, 43, 48]], b, 16, [0, 1, 2, 2], 1, .15, .4, 1.6)
+        for k in range(4): chd(s, pad, [[48, 55]], b + k * 4, 4, .11)
+        if i: s.pat('dum', 'X..x..X...x.X...', b, 4, .25, .5); s.pat('tek', '..x..x..x.x..x.x', b, 4, .25, .26, .2); s.pat('ka', 'o.oo.o.oo.o.o.o.', b, 4, .25, .12, .3)
+        if i >= 4: s.pat('tam', '....x.......x...', b, 4, .25, .2, -.4)
+    return s.out()
+def nhacnga():
+    s = Song(120, 128, 22, 1.7, .22); R = 57; A = "1 5_ 5_ 4_ 3_ 2 | 3 5_ 5_ 4_ 3_ 2 | 1_ 2_ 3_ 4_ 5 5 | 4_ 3_ 2_ 7,_ 1:2"; B = "1' 1'_ 7_ 1' 5 | 6 6_ 5_ 4:2 | 5 5_ 4_ 3 1 | 2_ 3_ 4_ 2_ 1:2"
+    H = {A: [[45, 57, 60, 64], [45, 57, 60, 64], [38, 57, 62, 65], [40, 56, 59, 64]], B: [[45, 57, 60, 64], [38, 57, 62, 65], [45, 57, 60, 64], [40, 56, 59, 64]]}
+    for i in range(8):
+        b = i * 16; m = [A, A, B, B, A, B, B, A][i]
+        N, _ = mel(m, HAR, R + 12)
+        for x, bb, d in N:   # balalaika: rung dây ở nốt dài
+            if d >= 1: [s.note(lute, x, b + bb + j * .125, .13, .3 - .012 * j, -.2) for j in range(int(d / .125))]
+            else: s.note(lute, x, b + bb, d, .42, -.2)
+        if i in (2, 3, 5, 6): line(s, accord, m, HAR, R, b, .5, .3)
+        for k, c in enumerate(H[m]):
+            for q in range(4): s.note(bass, c[0] - (5 if q == 2 else 0), b + k * 4 + q, .5, .42) if q % 2 == 0 else [s.note(accord, y, b + k * 4 + q, .35, .26, .25) for y in c[1:]]
+        if i >= 1: s.pat('tam', '.x.x.x.x', b, 2, 1, .2, -.35)
+        if i >= 4: s.pat('dum', 'X.x.X.xx', b, 2, 1, .3)
+    return s.out()
+def nhachan():
+    s = Song(78, 96, 23, 2.6, .3); R = 60; A = "5:2 6 | 5 3 2 | 1:2 2_ 3_ | 2:3"; A2 = "3:2 5 | 6 5 3 | 2_ 3_ 2 6, | 1:3"; B = "1':2 2' | 1' 6 5 | 6_ 1'_ 6 5 | 3:3"; B2 = "5 6 1' | 6 5 3 | 2:2 3_ 2_ | 1:3"
+    for i in range(8):
+        b = i * 12; m = [A, A2, B, B2, A, A2, B, B2][i]; g = i in (2, 3, 6); line(s, shaku if g else tranh, m, HANQ, R + (12 if g else 0), b, .24 if g else .42, -.2, .98, grace=2 if g else 0)
+        if i >= 4: line(s, nhi, m, HANQ, R, b, .15, .3, .98, slide=1)
+        arp(s, tranh, [[48, 55, 60], [45, 52, 57], [41, 53, 57], [43, 50, 55]], b, 3, [0, 1, 2, None, 1, None], .5, .16, .4, 1.4); chd(s, pad, [[48, 55, 60], [45, 52, 57], [41, 53, 57], [43, 50, 55]], b, 3, .1)
+        s.pat('com', 'X..x.o', b, 4, .5, .42, -.1); s.pat('mo', '....x.', b, 4, .5, .1, .4)
+        if i % 2: s.hit('dai', b, .3)
+    return s.out()
+def nhacmongco():
+    s = Song(116, 128, 24, 1.9, .25); R = 57; A = "1':2 6 5 | 6:2 5 3 | 5_ 6_ 5_ 3_ 2 1 | 2:2 1:2"; B = "3'_ 2'_ 1' 6 1' | 2'_ 1'_ 6 5:2 | 6_ 1'_ 2'_ 1'_ 6 5 | 3_ 5_ 6_ 5_ 6:2"
+    for i in range(8):
+        b = i * 16; m = [A, A, B, A, B, B, A, A][i]
+        if i: line(s, nhi, m, MONG, R, b, .32, -.15, .98, slide=1); line(s, nhi, m, MONG, R - 12, b, .2, .2, .98)
+        if i in (0, 3, 7): [s.note(khoomei, 45, b + k * 8, 7.6, .34, 0) for k in range(2)]
+        for k in range(16):   # nhịp ngựa phi
+            for q, g in ((0, .34), (.5, .16), (.75, .22)): s.note(lute, [45, 52, 45, 55][k % 4], b + k + q, .3, g, .25)
+        s.pat('chau', 'X.ox', b, 16, .25, .4); s.pat('com', '..x.', b, 16, .25, .18, .2)
+        if i in (2, 5): s.hit('chum', b, .16)
+        chd(s, pad, [[45, 52]], b, 16, .1)
+    return s.out()
+def nhacchauphi():
+    s = Song(112, 128, 25, 1.4, .18); R = 60; A = "1_ 3_ 5_ 3_ 6_ 5_ 3 | 1_ 3_ 5_ 6_ 5:2 | 4_ 6_ 1'_ 6_ 5_ 3_ 2 | 3_ 2_ 1_ 2_ 1:2"; B = "5_ 1'_ -_ 6_ 5 3 | 5_ 1'_ -_ 2'_ 1':2 | 6_ 6_ 5_ 4_ 3 5 | 2_ 3_ 2_ 6,_ 1:2".replace('-_', '-_')
+    H = [[48, 60, 64, 67], [48, 60, 64, 67], [41, 60, 65, 69], [43, 59, 62, 67]]
+    for i in range(8):
+        b = i * 16; m = [A, A, B, B, A, B, A, B][i]; line(s, kalimba if i in (0, 4) else bala, m, MAJ, R + 12, b, .42, -.15); 
+        if i in (3, 5, 7): line(s, sao, m, MAJ, R + 12, b, .15, .3, grace=2)
+        arp(s, kalimba, [c[1:] for c in H], b, 4, [0, 2, 1, None, 2, 1, 0, 2], .5, .16, .4, 1)
+        for k, c in enumerate(H): [s.note(bass, c[0] + a, b + k * 4 + q, .7, .45) for q, a in ((0, 0), (1.5, 0), (2.5, 7), (3, 0))]
+        if i: s.pat('com', 'X..x..x.X.x.x.xo', b, 4, .25, .44, -.25); s.pat('comcao', '..x.oX....x.oXo.', b, 4, .25, .3, .25); s.pat('senh', 'x.oox.oox.oox.oo', b, 4, .25, .1, .5); s.pat('mocao', 'x..x..x...x.x...', b, 4, .25, .14, .4)
+        if i >= 2: s.pat('dai', 'X.......x..x....', b, 4, .25, .36)
+    return s.out()
+def congchieng():
+    s = Song(96, 128, 26, 2.8, .3); R = 57; A = "1_ 2_ 4 4_ 5_ 4 | 2_ 4_ 5 4:2 | 5_ 4_ 2_ 1_ 2 4 | 2_ 1_ 5,_ 1_ 1:2"; B = "5 1'_ 5_ 4 5 | 4_ 5_ 4_ 2_ 1:2 | 1_ 2_ 4_ 5_ 1' 5 | 4_ 2_ 5,_ 2_ 1:2"
+    def ch(m, d, s_=0): return bell(m, d, s_, ((1, 1, 1.9), (1.52, .5, 2.6), (2.03, .4, 3.4), (2.9, .22, 5), (4.2, .1, 9)))
+    for i in range(8):
+        b = i * 16; m = [A, B, A, B, B, A, B, A][i]
+        if i: line(s, trung, m, TNG, R + 12, b, .5, -.2); 
+        if i in (3, 4, 6): line(s, sao, m, TNG, R + 12, b, .17, .3, grace=2)
+        for k in range(16): s.note(ch, [45, 52, 57, 52, 50, 57, 61, 57][k % 8], b + k, 2, .24 if k % 4 else .36, .3 - .08 * (k % 8))
+        for k in range(4): s.note(ch, 33, b + k * 4, 3.5, .42)
+        s.hit('cong', b, .3); s.pat('dai', 'X...x.x.', b, 4, .5, .5); s.pat('com', '..x...xo', b, 4, .5, .26, -.2)
+        if i >= 4: arp(s, trung, [[57, 61, 64, 69]], b, 16, [0, 1, 2, 3, 2, 1], .5, .18, .35)
+    return s.out()
+def nhacnoel():
+    s = Song(104, 128, 27, 2.4, .28); R = 65; A = "5 3_ 4_ 5 1' | 6 4_ 5_ 6:2 | 5 3 1_ 2_ 3 | 2:3 -"; A2 = "5 3_ 4_ 5 1' | 2'_ 1'_ 6 1':2 | 6_ 5_ 4_ 3_ 2 5 | 1:3 -"; B = "3' 2'_ 1'_ 2' 5 | 1' 7_ 6_ 5:2 | 6 1'_ 6_ 5 3 | 4_ 3_ 2_ 1_ 2:2"
+    H1 = [[41, 60, 65, 69], [46, 62, 65, 70], [41, 60, 65, 69], [48, 60, 64, 67]]; H2 = [[41, 60, 65, 69], [46, 62, 65, 70], [43, 58, 62, 67], [41, 60, 65, 69]]; H3 = [[43, 59, 62, 67], [41, 60, 65, 69], [46, 62, 65, 70], [48, 60, 64, 67]]
+    for i in range(8):
+        b = i * 16; m, H = [(A, H1), (A2, H2), (B, H3), (A2, H2)][i % 4]; H = fit(m, MAJ, R, H, [[45, 60, 64, 69], [38, 57, 62, 65]], 4); line(s, celesta, m, MAJ, R + 12, b, .34, -.1)
+        if i >= 2: line(s, viol, m, MAJ, R, b, .14, .25)
+        if i in (4, 5, 7): line(s, choir, m, MAJ, R, b, .12, 0)
+        for k, c in enumerate(H):
+            s.note(bass, c[0], b + k * 4, 1, .4); s.note(bass, c[0] + 7, b + k * 4 + 2, 1, .28); [s.note(pizz, x, b + k * 4 + q, .4, .16, .2) for q in (1, 3) for x in c[1:]]
+        arp(s, harp, [c[1:] for c in H], b, 4, [0, 1, 2, 3, 2, 1, 0, 1], .5, .13, .4, 1.6); s.pat('senh', 'x.o.x.o.x.o.x.o.', b, 4, .25, .11, .4); s.pat('tam', 'x...o...x...o...', b, 4, .25, .16, -.4)
+        if i % 4 == 0: s.note(chuong, 77, b, 4, .1, .4)
+    return s.out()
+def amti():
+    s = Song(54, 64, 28, 4.2, .42); R = 50; A = "1:3 2_ 1_ | 5,:4 | 1:2 3 2 | 1:4"; B = "5:3 4_ 3_ | 2:4 | 3:2 2 7, | 1:4"
+    for i in range(4):
+        b = i * 16; m = [A, B, A, B][i]; line(s, nhi if i % 2 == 0 else shaku, m, PHR, R + (0 if i % 2 == 0 else 12), b, .3 if i % 2 == 0 else .2, -.2, .99, slide=1 if i % 2 == 0 else 0)
+        chd(s, choir, [[38, 45, 50], [38, 45, 51], [36, 43, 51], [38, 45, 50]], b, 4, .16); chd(s, pad, [[26, 38]], b, 16, .3); s.hit('cong', b, .5); s.hit('cong', b + 8, .3); s.note(chuong, 50, b + 4, 6, .2, .3); s.note(chuong, 51, b + 12, 6, .14, -.3)
+        for k in range(8): s.hit('dai', b + k * 2, .42 if k % 4 == 0 else .24); s.hit('dai', b + k * 2 + .35, .16)
+        for k, q in enumerate((3, 3.5, 11, 11.33, 11.66)): s.hit('mo', b + q, .13, .4)
+        if i >= 2: arp(s, tranh, [[62, 63, 69, 70]], b, 16, [0, None, None, 2, None, 1, None, None], .5, .12, .4, 1.6)
+    return s.out()
+ALL = [quevui, queem, hainghich, danbau, tranmac, cungdinh, huyenbi, thantien, auvui, aubuon, nhacbatu, nhacnhat, trunghoa, nhachylap, nhacando, nhacnga, nhachan, nhacmongco, nhacchauphi, congchieng, nhacnoel, amti]
 if __name__ == '__main__':
     a = sys.argv[1:]; O = a[a.index('-o') + 1] if '-o' in a else os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', 'assets', 'nhac4'); names = [x for x in a if x != '-o' and x != O]; os.makedirs(O, exist_ok=True); import time
     for f in ALL:

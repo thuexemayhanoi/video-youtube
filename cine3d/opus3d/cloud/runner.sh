@@ -9,7 +9,14 @@ swr() { RD=sw; SIZE=1600x900; NA=4; unset VK_ICD_FILENAMES GALLIVM_PERF LP_PERF 
 [ -n "$ICD" ] && { export LEMO_ANGLE=vulkan VK_ICD_FILENAMES=$ICD GALLIVM_PERF=no_aos_sampling LP_PERF=no_rast_linear; RD=lvp; } || swr
 cd "$F" || die "thư mục phim"
 export SPEED=.90 GAPMAX=1.2   # đọc chậm hơn một chút cho trẻ nhỏ; thiếu 12 phút thì nới nhịp nghỉ thêm
-if grep -q '^thoai: *2' film.txt; then   # thoại v2: đạo diễn từng câu, đọc nhiều lần rồi chọn (docs/DIALOGUE.md)
+if grep -q '^lang: *en' film.txt; then   # phim tiếng Anh: giọng Kokoro; chưa đủ 12 phút thì đọc chậm lại thay vì kéo dài khoảng lặng
+python3 ../_lib/compile.py . --fake >> "$L" 2>&1 && python3 ../_lib/direct.py >> "$L" 2>&1 || die "kịch bản"
+for SPEED in .95 .90 .86; do export SPEED GAPMAX=1.1
+python3 -W ignore ../_lib/say_en.py > say.out 2>> "$L" || { cat say.out >> "$L"; die "giọng"; }
+python3 ../_lib/compile.py . >> "$L" 2>&1 || die "ghép giọng"
+D=$(python3 -c "import json;print(round(json.load(open('film.json'))['dur']))"); say "nhịp đọc $SPEED: $D giây"; [ "$D" -ge 721 ] && break; done
+python3 -c "import json;r=json.load(open('voice/takes.json'));json.dump({'cer':round(sum(x[4] for x in r)/len(r),3),'bad':[[x[0],x[4],x[1],x[5]] for x in r if x[4]>.12]},open('$O/asr.json','w'))"
+elif grep -q '^thoai: *2' film.txt; then   # thoại v2: đạo diễn từng câu, đọc nhiều lần rồi chọn (docs/DIALOGUE.md)
 $VPY -W ignore -c "import pyworld" 2>/dev/null || python3 -m pip --python "$VPY" install -q "setuptools<80" pyworld >> "$L" 2>&1 || die "cài pyworld"
 { python3 ../_lib/compile.py . --fake && python3 ../_lib/direct.py; } >> "$L" 2>&1 || die "kịch bản"
 VTTS=$W/vieneu-tts/scripts $VPY -I -W ignore ../_lib/say.py > say.out 2>> "$L" || { cat say.out >> "$L"; die "giọng"; }
@@ -49,8 +56,8 @@ M=$(ffmpeg -hide_banner -nostats -i out/mix.wav -af loudnorm=I=-14:TP=-3:LRA=11:
 AF="loudnorm=I=-14:TP=-3:LRA=11:measured_I=$(g input_i):measured_TP=$(g input_tp):measured_LRA=$(g input_lra):measured_thresh=$(g input_thresh):offset=$(g target_offset),aresample=48000"
 VF="scale=1920:1080:flags=lanczos+accurate_rnd,unsharp=5:5:0.45:5:5:0"; [ "$SIZE" = 1920x1080 ] && VF=null
 V=$O/$ID.mp4; ffmpeg -v error -y -i video.mp4 -i out/mix.wav -map 0:v -map 1:a -vf "$VF,format=yuv420p" -c:v libx264 -preset medium -tune animation -crf 21 -g 48 -colorspace bt709 -color_primaries bt709 -color_trc bt709 -af "$AF" -c:a aac -b:a 192k -aac_pns 0 -movflags +faststart "$V" >> "$L" 2>&1 || die "ghép tiếng"
-cp film.json subtitles_vi.srt "$O/"; cp voice/parts.json "$O/"
-node "$LIB/core/render/still.mjs" "$F" 1.6 --size 1280x720 --q 'q=final&thumb=1' --prefix th_ --out "$O" >> "$L" 2>&1; [ -f "$O/th_1.6.jpg" ] && ffmpeg -v error -y -i "$O/th_1.6.jpg" -vf "eq=saturation=1.1:contrast=1.04,unsharp=5:5:0.4" -q:v 2 "$O/thumb.jpg" && rm -f "$O/th_1.6.jpg"
+cp film.json subtitles_*.srt "$O/"; cp voice/parts.json "$O/"
+TI=$(python3 -c "import json;F=json.load(open('$F/film.json'));print(round(next((s['t0'] for s in F['scenes'] if s.get('intro')),0)+1.6,2))"); node "$LIB/core/render/still.mjs" "$F" $TI --size 1280x720 --q 'q=final&thumb=1' --prefix th_ --out "$O" >> "$L" 2>&1; mv "$O"/th_*.jpg "$O/th_1.6.jpg" 2>/dev/null; [ -f "$O/th_1.6.jpg" ] && ffmpeg -v error -y -i "$O/th_1.6.jpg" -vf "eq=saturation=1.1:contrast=1.04,unsharp=5:5:0.4" -q:v 2 "$O/thumb.jpg" && rm -f "$O/th_1.6.jpg"
 D=$(ffprobe -v error -show_entries format=duration -of csv=p=0 "$V"); ffmpeg -v error -y -i "$V" -vf "fps=1/$(python3 -c "print($D/30)"),scale=426:240,tile=6x5" -frames:v 1 -q:v 3 "$O/sheet.jpg" >> "$L" 2>&1
 N=$(ffprobe -v error -select_streams v:0 -count_packets -show_entries stream=nb_read_packets -of csv=p=0 "$V"); E=$(python3 -c "import json;print(json.load(open('renders/queue.json'))['frames'])")
 A=$(ffmpeg -hide_banner -nostats -i "$V" -map 0:a -af ebur128=peak=true:framelog=quiet -f null - 2>&1 | grep -E '^\s+I:|Peak:' | tail -2 | tr -s ' \n' ' '); B=$(ffmpeg -hide_banner -nostats -i "$V" -vf scale=160:-1,blackdetect=d=1.2:pix_th=0.06,freezedetect=n=0.0003:d=4 -an -f null - 2>&1 | grep -cE "black_start|freeze_start")

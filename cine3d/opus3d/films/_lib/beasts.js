@@ -16,6 +16,8 @@ export const KINDS = {
             col: { body: '#a8a29a', belly: '#f2ece2', muzzle: '#f2ece2', ear: '#e8a8a8', nose: '#e88a8a', paw: '#f2ece2', stripe: '#5a544e', iris: '#8ac030' } },
   horse:  { sc: 2.0, body: [1, .4, .45], leg: [.5, .065], neck: [.42, .55], head: [.16, .6, .1], ears: 'small', mane: 1, tail: [.7, .06, .07, 'hair'], hoof: 1,
             col: { body: '#8a4a26', belly: '#9a5a32', muzzle: '#6a3a1e', ear: '#6a3a1e', nose: '#2a1a12', paw: '#2a1a12', mane: '#2a1a12', iris: '#2a1a10' } },
+  donkey: { sc: 1.35, body: [1, .43, .47], leg: [.4, .062], neck: [.3, .6], head: [.18, .52, .11], ears: 'side', mane: 1, tail: [.6, .03, .025, 'tuft'], hoof: 1,
+            col: { body: '#9a9490', belly: '#e8e0d4', muzzle: '#f2ebe0', ear: '#8a8480', nose: '#4a4442', paw: '#4a4442', mane: '#5a5450', iris: '#2a1a10' } },
   sheep:  { sc: 1.05, body: [1, .42, .45], leg: [.31, .055], neck: [.13, .55], head: [.17, .46, .09], ears: 'side', tail: [.15, .04, .03, 'thin'], hoof: 1,
             col: { body: '#f2eee6', belly: '#e8e2d6', muzzle: '#e8dcd0', ear: '#e8c8c0', nose: '#8a6a6a', paw: '#5a4a40', horn: '#c8b898', iris: '#c88a20' } },
   goat:   { sc: 1.05, body: [1, .42, .45], leg: [.36, .055], neck: [.22, .45], head: [.17, .46, .09], ears: 'side', horns: 'goat', beard: 1, tail: [.15, .04, .03, 'thin'], hoof: 1,

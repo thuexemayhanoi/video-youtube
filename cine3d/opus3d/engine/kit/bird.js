@@ -104,7 +104,7 @@ export function makeBird(S, spec = {}) {
       let acc = 0;
       segs.forEach((g, k) => {
         const yaw = lerp(SPREAD[k], FOLD[k], fold); acc += yaw; net.push(acc);
-        g.rotation.set(0, sx * yaw, sx * (fl[k] + glide[k] + (k === 0 ? lerp(0, -.22, fold) : 0)));
+        g.rotation.set(0, sx * yaw, sx * (fl[k] + glide[k] + (k === 0 ? lerp(0, -.95, fold) : 0)));
       });
       for (const { f, k, beta } of feathers) f.rotation.y = lerp(beta, -sx * net[k], fold);
     }

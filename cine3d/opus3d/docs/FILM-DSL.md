@@ -83,3 +83,7 @@ Người đặt trong lòng sập (|x| < 1,2 và −2,1 < z < −0,4) tự ngồ
 - Tuyển tập ~60 phút: `h08.py` (danh sách) → `portrait.py` + `cover.py` (bìa) → `bundle_h08.sh` → runner ghép 5 phim, bỏ thẻ "Hết phim" giữa chừng, thêm bìa 4 giây, SRT và chương ghép sẵn, x264 2 lượt vừa 385 MiB (SSIM 0,995 so với bản lẻ).
 - Tuyển tập: nhãn trên bìa (`N` trong `cover.py`) phải lấy từ tên phim, đừng đoán theo mã thư mục (`ngoc-kien` là Chàng Ngốc Được Kiện). Bìa nằm cả trong 4 giây đầu video, sai là phải mã hoá lại 45–70 phút. Soi hết 9 bìa trước khi đẩy.
 - Hạ đỉnh âm thanh cho tuyển tập dùng `peakfix.sh <mp4> 128k`, nếu để 192k thì tệp vượt 400 MB.
+
+## Chống lặp (gói 173, 26/12/2026) — bắt buộc cho phim mới
+Đầu phim: `vung: <vùng>` · `mo: <kiểu mở>` · `the: <thẻ tên>`. Cú máy mở: `! mo:<cú máy> [vai|đạo cụ]`. Màn đen có tiếng: `fx den 3`. Tông: `| nguocsang`, `| hoico`.
+`vung:` áp cho cả cảnh ngoài trời lẫn `nha`/`bep`. Danh mục và điểm từng món: `docs/TAISAN-173.md`; 10 kiểu mở: `films/_lib/KIEU-MO.md`; soát lặp: `python3 cloud/chonglap.py <phim…>`.
