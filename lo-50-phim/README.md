@@ -1,6 +1,6 @@
 # Lô 50 phim Mây Ngũ Sắc (MN2-001 → MN2-050)
 
-Đã xong **39/50 phim**. Mỗi thư mục có 3 tệp: phụ đề `.srt`, ảnh đại diện `.jpg`, SEO `.json` (tiêu đề, mô tả, chương, tags, hashtag). File MP4 gửi trong khung chat, không đưa lên repo.
+Đã xong **50/50 phim**. Mỗi thư mục có 3 tệp: phụ đề `.srt`, ảnh đại diện `.jpg`, SEO `.json` (tiêu đề, mô tả, chương, tags, hashtag). File MP4 gửi trong khung chat, không đưa lên repo.
 
 | STT | Tiêu đề YouTube | Thời lượng | Thumbnail | Thư mục |
 |---|---|---|---|---|
@@ -37,9 +37,20 @@
 | 31 | Con Rắn Trắng: Chàng Hầu Hiểu Tiếng Muôn Loài \| Truyện Cổ Grimm 3D | 12:03 | HIỂU TIẾNG MUÔN LOÀI | [MN2-031](MN2-031_con-ran-trang/) |
 | 32 | Người Hóa Dế: Cậu Bé Hiếu Thảo Cứu Cha Mẹ \| Cổ Tích Việt Nam Hoạt Hình 3D | 12:04 | CẬU BÉ HÓA DẾ | [MN2-032](MN2-032_nguoi-hoa-de/) |
 | 33 | Cò Và Cua: Con Cò Gian Xảo Gặp Đối Thủ \| Truyện Ngụ Ngôn Hoạt Hình 3D | 12:03 | CÒ GIAN GẶP CUA KHÔN | [MN2-033](MN2-033_co-va-cua/) |
+| 34 | Ai Mua Hành Tôi: Lọ Nước Thần Và Tiếng Rao Kỳ Lạ \| Cổ Tích Việt Nam 3D | 12:03 | TIẾNG RAO KỲ LẠ | [MN2-034](MN2-034_ai-mua-hanh-toi/) |
 | 35 | Jorinda Và Joringel: Bông Hoa Đỏ Giải Lời Nguyền \| Truyện Cổ Grimm 3D | 12:22 | LÂU ĐÀI NHỐT CHIM | [MN2-035](MN2-035_jorinda-va-joringel/) |
 | 36 | Điều Ước Của Vua Midas: Chạm Đâu Cũng Hóa Vàng \| Thần Thoại Hy Lạp 3D | 12:15 | CHẠM ĐÂU HÓA VÀNG | [MN2-036](MN2-036_dieu-uoc-cua-vua-midas/) |
 | 37 | Sinh Con Rồi Mới Sinh Cha: Món Nợ Của Hai Người Bạn \| Cổ Tích Việt Nam 3D | 12:42 | MÓN NỢ BẢY NĂM | [MN2-037](MN2-037_sinh-con-roi-moi-sinh-cha/) |
+| 38 | Người Khổng Lồ Ích Kỷ: Khu Vườn Quên Mùa Xuân \| Truyện Cổ Tích 3D | 12:04 | VƯỜN KHÔNG MÙA XUÂN | [MN2-038](MN2-038_nguoi-khong-lo-ich-ky/) |
 | 39 | Sự Tích Chim Tu Hú: Người Không Giữ Được Chữ Nhẫn \| Cổ Tích Việt Nam 3D | 12:03 | TIẾNG TU HÚ GỌI HÈ | [MN2-039](MN2-039_su-tich-chim-tu-hu/) |
 | 40 | Hà Rầm Hà Rạc: Bầy Khỉ Khiêng Người Đi Chôn Vàng \| Cổ Tích Việt Nam 3D | 12:04 | KHỈ KHIÊNG ĐẾN HỐ VÀNG | [MN2-040](MN2-040_ha-ram-ha-rac/) |
+| 41 | Khỉ Và Cá Sấu: Trái Tim Để Quên Trên Cây \| Cổ Tích Ấn Độ Hoạt Hình 3D | 12:03 | ĐỂ QUÊN TRÁI TIM | [MN2-041](MN2-041_khi-va-ca-sau/) |
+| 42 | Bắc Kim Thang: Chuyện Thật Sau Bài Đồng Dao \| Cổ Tích Việt Nam 3D | 12:03 | BÍ ẨN BÀI ĐỒNG DAO | [MN2-042](MN2-042_bac-kim-thang/) |
+| 43 | Bạch Tuyết Và Hồng Hoa: Con Gấu Gõ Cửa Đêm Đông \| Truyện Cổ Grimm 3D | 12:03 | CON GẤU LÀ AI? | [MN2-043](MN2-043_bach-tuyet-va-hong-hoa/) |
+| 44 | Sự Tích Ông Bình Vôi: Kẻ Trộm Hoàn Lương Thành Phật \| Cổ Tích Việt Nam 3D | 12:03 | THẬT TÂM HAY GIẢ TÂM? | [MN2-044](MN2-044_su-tich-ong-binh-voi/) |
 | 45 | Vua Núi Vàng: Chiếc Nhẫn Ước Và Lời Hứa Bị Quên \| Truyện Cổ Grimm 3D | 12:04 | CHIẾC NHẪN ƯỚC | [MN2-045](MN2-045_vua-nui-vang/) |
+| 46 | Sự Tích Cây Lúa: Vì Sao Hạt Lúa Không Tự Về Nhà? \| Cổ Tích Việt Nam 3D | 12:22 | LÚA TỰ LĂN VỀ NHÀ | [MN2-046](MN2-046_su-tich-cay-lua/) |
+| 47 | Sự Tích Quả Dứa: Cô Bé Lười Và Trăm Con Mắt \| Cổ Tích Việt Nam 3D | 12:03 | TRĂM CON MẮT | [MN2-047](MN2-047_su-tich-qua-dua/) |
+| 48 | Trần Quốc Toản: Cậu Bé Bóp Nát Quả Cam \| Hoạt Hình Lịch Sử Việt Nam 3D | 12:04 | BÓP NÁT QUẢ CAM | [MN2-048](MN2-048_tran-quoc-toan-bop-nat-qua-cam/) |
+| 49 | Kintaro: Cậu Bé Khỏe Nhất Núi Rừng \| Cổ Tích Nhật Bản Hoạt Hình 3D | 12:03 | VẬT THẮNG CẢ GẤU | [MN2-049](MN2-049_kintaro-cau-be-khoe-nhat/) |
+| 50 | Người Dân Nghèo Và Ngọc Hoàng: Lên Trời Hỏi Số Phận \| Cổ Tích Việt Nam 3D | 12:04 | LÊN TRỜI HỎI SỐ PHẬN | [MN2-050](MN2-050_nguoi-dan-ngheo-va-ngoc-hoang/) |
