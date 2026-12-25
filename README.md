@@ -125,3 +125,11 @@
 | 119 | [Kẹp Hạt Dẻ Và Vua Chuột](https://youtu.be/V_z6X93rwhU) | Cổ Tích Thế Giới – Công Chúa | 12/04/2027 |
 | 120 | [Phía Đông Mặt Trời Phía Tây Mặt Trăng](https://youtu.be/_OeCGGMKwSk) | Cổ Tích Thế Giới – Công Chúa | 13/04/2027 |
 | 121 | [Tuyển Tập Truyền Thuyết Việt Nam](https://youtu.be/fKBEZRn84r8) | Tuyển Tập 1 Giờ | 14/04/2027 |
+
+## Matrix 200 phim mới (25/12/2026)
+
+File: `MATRIX-200-PHIM-MOI-MAY-NGU-SAC.xlsx`
+
+- 200 phim mới cho kênh Mây Ngũ Sắc: 95 truyện Việt Nam, 105 truyện nước ngoài, không trùng 120 phim cũ.
+- Mỗi phim có sẵn tiêu đề YouTube, tiêu đề B, chữ thumbnail, từ khóa, thẻ, hashtag, 2 dòng đầu mô tả, playlist, ngày đăng đề xuất.
+- Tab "Tiêu đề copy nhanh" dùng khi tải phim lên.
