@@ -1,6 +1,6 @@
 # Lô 50 phim Mây Ngũ Sắc (MN2-001 → MN2-050)
 
-Đã xong **25/50 phim**. Mỗi thư mục có 3 tệp: phụ đề `.srt`, ảnh đại diện `.jpg`, SEO `.json` (tiêu đề, mô tả, chương, tags, hashtag). File MP4 gửi trong khung chat, không đưa lên repo.
+Đã xong **39/50 phim**. Mỗi thư mục có 3 tệp: phụ đề `.srt`, ảnh đại diện `.jpg`, SEO `.json` (tiêu đề, mô tả, chương, tags, hashtag). File MP4 gửi trong khung chat, không đưa lên repo.
 
 | STT | Tiêu đề YouTube | Thời lượng | Thumbnail | Thư mục |
 |---|---|---|---|---|
@@ -25,7 +25,21 @@
 | 19 | Đúc Người: Thầy Thợ Biến Người Già Thành Trẻ \| Cổ Tích Việt Nam 3D | 12:03 | ĐÚC GIÀ THÀNH TRẺ | [MN2-019](MN2-019_duc-nguoi/) |
 | 20 | Năm Hạt Đậu Trong Một Vỏ: Hạt Đậu Bên Cửa Sổ \| Truyện Cổ Andersen 3D | 12:03 | HẠT ĐẬU BÊN CỬA SỔ | [MN2-020](MN2-020_nam-hat-dau/) |
 | 21 | Người Bạn Đồng Hành: Bí Mật Của Người Lạ Tốt Bụng \| Truyện Cổ Andersen 3D | 12:04 | NGƯỜI LẠ LÀ AI? | [MN2-021](MN2-021_nguoi-ban-dong-hanh/) |
+| 22 | Sự Tích Cây Chổi: Bà Tiên Nấu Bếp Bị Phạt Quét Nhà \| Cổ Tích Việt Nam 3D | 12:54 | VÌ SAO TẾT KIÊNG QUÉT? | [MN2-022](MN2-022_su-tich-cay-choi/) |
+| 23 | Cây Rau Có Phép: Ăn Vào Hóa Thành Lừa \| Truyện Cổ Grimm Hoạt Hình 3D | 12:20 | ĂN RAU HÓA LỪA! | [MN2-023](MN2-023_cay-rau-co-phep/) |
+| 24 | Cái Cân Thủy Ngân: Giàu Nhờ Gian Dối Và Cái Giá \| Cổ Tích Việt Nam 3D | 12:14 | CÂN ĐIÊU VÀ CÁI GIÁ | [MN2-024](MN2-024_cai-can-thuy-ngan/) |
 | 25 | Hoa Mộc Lan: Cô Gái Thay Cha Ra Trận \| Truyện Cổ Trung Hoa Hoạt Hình 3D | 12:16 | CÔ GÁI THAY CHA RA TRẬN | [MN2-025](MN2-025_hoa-moc-lan/) |
 | 26 | Cô Gái Lấy Chồng Hoàng Tử: Gã Bán Hương Lừa Đảo \| Cổ Tích Việt Nam 3D | 12:24 | TRONG HÒM CÓ GÌ? | [MN2-026](MN2-026_co-gai-lay-chong-hoang-tu/) |
+| 27 | Ếch Và Con Bò: Chú Ếch Muốn To Bằng Bò \| Truyện Ngụ Ngôn Hoạt Hình 3D | 12:03 | TO BẰNG BÒ ĐƯỢC KHÔNG? | [MN2-027](MN2-027_ech-va-con-bo/) |
+| 28 | Người Học Trò Và Ba Con Quỷ: Mưu Lấy Báu Vật \| Cổ Tích Việt Nam 3D | 12:03 | 3 CON QUỶ MẮC LỪA | [MN2-028](MN2-028_nguoi-hoc-tro-va-ba-con-quy/) |
 | 29 | Người Tí Hon Và Người Thợ Đóng Giày: Bí Mật Nửa Đêm \| Truyện Cổ Grimm 3D | 12:03 | NỬA ĐÊM AI ĐÓNG GIÀY? | [MN2-029](MN2-029_nguoi-ti-hon-va-nguoi-tho-dong-giay/) |
 | 30 | Chum Vàng Bắt Được: Của Ai Rồi Về Tay Người Ấy \| Cổ Tích Việt Nam 3D | 12:03 | VÀNG HÓA RẮN? | [MN2-030](MN2-030_chum-vang-bat-duoc/) |
+| 31 | Con Rắn Trắng: Chàng Hầu Hiểu Tiếng Muôn Loài \| Truyện Cổ Grimm 3D | 12:03 | HIỂU TIẾNG MUÔN LOÀI | [MN2-031](MN2-031_con-ran-trang/) |
+| 32 | Người Hóa Dế: Cậu Bé Hiếu Thảo Cứu Cha Mẹ \| Cổ Tích Việt Nam Hoạt Hình 3D | 12:04 | CẬU BÉ HÓA DẾ | [MN2-032](MN2-032_nguoi-hoa-de/) |
+| 33 | Cò Và Cua: Con Cò Gian Xảo Gặp Đối Thủ \| Truyện Ngụ Ngôn Hoạt Hình 3D | 12:03 | CÒ GIAN GẶP CUA KHÔN | [MN2-033](MN2-033_co-va-cua/) |
+| 35 | Jorinda Và Joringel: Bông Hoa Đỏ Giải Lời Nguyền \| Truyện Cổ Grimm 3D | 12:22 | LÂU ĐÀI NHỐT CHIM | [MN2-035](MN2-035_jorinda-va-joringel/) |
+| 36 | Điều Ước Của Vua Midas: Chạm Đâu Cũng Hóa Vàng \| Thần Thoại Hy Lạp 3D | 12:15 | CHẠM ĐÂU HÓA VÀNG | [MN2-036](MN2-036_dieu-uoc-cua-vua-midas/) |
+| 37 | Sinh Con Rồi Mới Sinh Cha: Món Nợ Của Hai Người Bạn \| Cổ Tích Việt Nam 3D | 12:42 | MÓN NỢ BẢY NĂM | [MN2-037](MN2-037_sinh-con-roi-moi-sinh-cha/) |
+| 39 | Sự Tích Chim Tu Hú: Người Không Giữ Được Chữ Nhẫn \| Cổ Tích Việt Nam 3D | 12:03 | TIẾNG TU HÚ GỌI HÈ | [MN2-039](MN2-039_su-tich-chim-tu-hu/) |
+| 40 | Hà Rầm Hà Rạc: Bầy Khỉ Khiêng Người Đi Chôn Vàng \| Cổ Tích Việt Nam 3D | 12:04 | KHỈ KHIÊNG ĐẾN HỐ VÀNG | [MN2-040](MN2-040_ha-ram-ha-rac/) |
+| 45 | Vua Núi Vàng: Chiếc Nhẫn Ước Và Lời Hứa Bị Quên \| Truyện Cổ Grimm 3D | 12:04 | CHIẾC NHẪN ƯỚC | [MN2-045](MN2-045_vua-nui-vang/) |
