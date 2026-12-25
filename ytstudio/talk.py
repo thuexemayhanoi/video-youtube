@@ -28,11 +28,11 @@ from .writer import DEFAULT_MODEL, prepare_credentials
 
 SPEAKERS = ["narrator", "creature", "traveler"]
 END_DUR, MAX_SEC = 3.0, 54.5
-# Người kể và người đi núi cố định cả series; mỗi linh thú chọn một giọng hợp tính cách.
-CAST_FIXED = {"narrator": {"voice": "Thiền Tâm Đức", "speed": 0.95}, "traveler": {"voice": "Xuân Vĩnh", "speed": 1.0}}
+# Người kể là MC nữ Thu Hà, khoá theo channels/linh-thu-thuy-mac/voices/voice_bible.json (N01). Người đi núi cố định cả series; mỗi linh thú chọn một giọng hợp tính cách, không dùng giọng nền của MC.
+CAST_FIXED = {"narrator": {"voice": "Quỳnh Anh", "speed": 0.93}, "traveler": {"voice": "Xuân Vĩnh", "speed": 1.0}}
 CREATURE_VOICES = {
     "Ngọc Linh": ("nữ, trầm, huyền bí", 0.88), "Đoan Trang": ("nữ, trong, cao ngạo", 0.92),
-    "Quỳnh Anh": ("nữ, trẻ, trong trẻo", 0.95), "Thanh Bình": ("nam, già, uy nghiêm", 0.88),
+    "Ngọc Huyền": ("nữ, trẻ, trong trẻo", 0.95), "Thanh Bình": ("nam, già, uy nghiêm", 0.88),
     "Thái Sơn": ("nam, trầm, cổ xưa", 0.86), "Quốc Tuấn": ("nam, mạnh, dữ dội", 0.92),
     "Quang Sơn": ("nam, miền Trung, hoang dã", 0.9),
 }
@@ -40,6 +40,8 @@ CREATURE_VOICES = {
 
 def cast_for(sb: dict) -> dict:
     v = sb.get("creature_voice") or "Ngọc Linh"
+    if v == CAST_FIXED["narrator"]["voice"]:  # storyboard cũ: nhường giọng này cho MC
+        v = "Ngọc Huyền"
     return {**CAST_FIXED, "creature": {"voice": v, "speed": CREATURE_VOICES.get(v, ("", 0.9))[1]}}
 SUB_COLOR = {"narrator": (255, 255, 255, 255), "creature": (246, 196, 182, 255), "traveler": (240, 226, 176, 255)}
 

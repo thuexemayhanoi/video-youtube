@@ -4,7 +4,8 @@
   "profile": {
     "niche": "Thần thoại Trung Hoa kể bằng tiếng Việt: rồng, dị thú Sơn Hải Kinh, Tứ tượng, hung thú, yêu quái Tây Du Ký, Liêu Trai và truyện kỳ ảo nguyên bản. Phong cách tranh thủy mặc.",
     "audience": "Người xem Việt Nam 16-45 tuổi thích thần thoại, cổ trang, truyện kỳ ảo",
-    "tone": "Giọng kể chuyện trầm, bí ẩn, giàu hình ảnh; không giật tít, không hù dọa rẻ tiền",
+    "host": {"name": "Thu Hà", "gender": "nữ", "voice": "N01", "note": "MC khoá: nữ, dịu dàng như kể chuyện. Dùng voices/voice_bible.json; mục tts chỉ là giọng nữ dự phòng cho bản nháp"},
+    "tone": "Giọng nữ kể chuyện dịu dàng, ấm, bí ẩn, giàu hình ảnh; không giật tít, không hù dọa rẻ tiền",
     "notes": "Mỗi short là trailer cho một phim dài 12-20 phút cùng tên trên kênh. Tách rõ điều văn bản cổ ghi chép với phần sáng tác của kênh; không bịa trích dẫn, số liệu hay tên sách. Tên linh thú viết âm Hán Việt, có thể kèm chữ Hán trên màn hình."
   },
   "formats": [
@@ -13,8 +14,8 @@
   ],
   "tts": {
     "provider": "edge",
-    "voice": "vi-VN-NamMinhNeural",
-    "rate": "-5%"
+    "voice": "vi-VN-HoaiMyNeural",
+    "rate": "-7%"
   },
   "subtitles": {
     "burn_long": false,

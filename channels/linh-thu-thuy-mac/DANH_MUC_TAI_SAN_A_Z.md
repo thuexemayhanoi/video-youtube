@@ -397,7 +397,7 @@ Tổng: **557 món, chia 16 nhóm (A–P)**. Tạo hình đều theo thiết k�
 ## N. Giọng (30)
 
 **Người kể chuyện (1)**
-- N01 Người kể chuyện
+- N01 Thu Hà, MC nữ kể chuyện (giọng chủ kênh, đã khoá)
 
 **Nam (11)**
 - N02 Nam trẻ

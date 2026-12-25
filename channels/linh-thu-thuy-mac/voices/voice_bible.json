@@ -4,42 +4,44 @@
  "giai_thich": "nen: giọng nền VieNeu; toc: tốc độ; cao: tỉ lệ cao độ; ong: cỡ ống thanh; khan/gam/run: 0..1; chong: [cao, trễ giây, mức]; vang: [giây, mức]. Đọc bằng dung_giong.py doc",
  "giong": {
   "N01": {
-   "ten": "Người kể chuyện",
-   "nen": "Thiện Minh",
-   "toc": 0.95,
+   "ten": "Thu Hà · MC kể chuyện (chủ kênh)",
+   "nen": "Quỳnh Anh",
+   "toc": 0.93,
+   "eq": "highpass=f=70,equalizer=f=220:t=q:w=1:g=1.5,equalizer=f=3500:t=q:w=1:g=-1.5",
    "vang": [
     0.5,
-    0.06
+    0.05
    ],
    "mau": [
-    "Thuở ấy, núi còn chưa có tên, sông còn chưa có bến.",
+    "Xin chào, tôi là Thu Hà. Mời bạn ngồi xuống, nghe tôi kể một câu chuyện cũ.",
     "Người ta bảo, đêm nào trăng khuyết, dưới đáy hồ có tiếng chuông.",
     "Chuyện này bắt đầu từ một dấu chân trong tuyết."
    ],
+   "khoa": 1,
    "do": {
-    "f0": 114.7,
+    "f0": 217.2,
     "mfcc": [
-     47.12,
-     15.49,
-     11.44,
-     9.55,
-     2.23,
-     -2.18,
-     0.46,
-     -6.9,
-     -4.03,
-     -0.1,
-     4.05,
-     0.73,
-     2.53
+     47.05,
+     13.63,
+     9.32,
+     -3.86,
+     0.53,
+     -2.21,
+     -11.71,
+     6.63,
+     -4.63,
+     4.67,
+     -7.19,
+     3.06,
+     -5.89
     ],
-    "giay": 11.7
+    "giay": 14.0
    },
    "gan_nhat": [
-    "N08",
-    8.52
+    "N18",
+    7.77
    ],
-   "asr": 0.91
+   "asr": 0.97
   },
   "N02": {
    "ten": "Nam trẻ",
@@ -302,8 +304,8 @@
     "giay": 14.4
    },
    "gan_nhat": [
-    "N01",
-    8.52
+    "N09",
+    10.57
    ],
    "asr": 0.74
   },
@@ -687,8 +689,8 @@
     "giay": 12.1
    },
    "gan_nhat": [
-    "N13",
-    7.82
+    "N01",
+    7.77
    ],
    "asr": 0.81
   },
@@ -1208,5 +1210,51 @@
    ],
    "asr": 0.7
   }
+ },
+ "du_phong": {
+  "N01_nam": {
+   "ten": "Người kể chuyện",
+   "nen": "Thiện Minh",
+   "toc": 0.95,
+   "vang": [
+    0.5,
+    0.06
+   ],
+   "mau": [
+    "Thuở ấy, núi còn chưa có tên, sông còn chưa có bến.",
+    "Người ta bảo, đêm nào trăng khuyết, dưới đáy hồ có tiếng chuông.",
+    "Chuyện này bắt đầu từ một dấu chân trong tuyết."
+   ],
+   "do": {
+    "f0": 114.7,
+    "mfcc": [
+     47.12,
+     15.49,
+     11.44,
+     9.55,
+     2.23,
+     -2.18,
+     0.46,
+     -6.9,
+     -4.03,
+     -0.1,
+     4.05,
+     0.73,
+     2.53
+    ],
+    "giay": 11.7
+   },
+   "gan_nhat": [
+    "N08",
+    8.52
+   ],
+   "asr": 0.91
+  }
+ },
+ "khoa": {
+  "mc": "N01",
+  "ten": "Thu Hà",
+  "gioi": "nữ",
+  "ghi_chu": "Giọng chủ kênh, khoá 2026-12-25 theo yêu cầu chủ kênh. Mọi lời dẫn đọc bằng N01; không đổi giọng nền, tốc độ hay thay bằng giọng nam khi chưa được chủ kênh cho phép."
  }
 }

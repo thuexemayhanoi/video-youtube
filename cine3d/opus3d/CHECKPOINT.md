@@ -101,3 +101,5 @@ Sổ: `channels/linh-thu-thuy-mac/DANH_MUC_TAI_SAN_557.xlsx`. Mã nguồn: `engi
 - 2026-12-23 · XONG 557/557. O05 tạo lại đạt (run 51446884545); chạy thử GitHub đạt trọn (run 51441102763). Việc còn lại: người nghe duyệt N, O, P.
 - 2026-12-25 · Chủ kênh duyệt bộ 557 tài sản, gồm cả N, O, P. Sẵn sàng dùng dựng phim.
 - 2026-12-25 · Gộp nhánh vào main (tiến thẳng, b8f3d35). Video thử 15 giây dựng từ D01, M17, I01, J04, N01, N18, O01 và tiếng động P: 5 cảnh, 1080p, 24 khung/giây, khoảng 1 giây/khung. Mã và phim nằm ngoài Git như quy ước.
+- 2026-12-25 · Cáo mới: `core/long.js` phủ lông xù nhiều lớp (bật bằng `xu: 1` trong LOAI, hiện chỉ loài `cao`; số lớp tự giảm khi cáo nhỏ trong khung), dáng chân thấp, đầu và tai riêng, đuôi kiểu `cao`. Ảnh hưởng D01, D50, C01, C24, M17, M18. Giá: D01 đầy khung khoảng 1,4 giây/khung, trong phim 0,9–2,2 giây/khung. M18: vị trí vật chiếu bóng phải đặt ở `root`, không đặt ở nhóm cha (nếu không đầu, đuôi lệch khỏi thân).
+- 2026-12-25 · Giọng chủ kênh khoá: MC nữ Thu Hà = N01 (VieNeu Quỳnh Anh 0,93). Luật ở `channels/linh-thu-thuy-mac/CLAUDE.md`; kiểm bằng `voices/kiem_mc.py`. Giọng nam cũ giữ ở `voice_bible.json › du_phong`.

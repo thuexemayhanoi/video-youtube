@@ -3,7 +3,7 @@
 ## Đã nghiệm thu
 1. 31 rig thủy mặc có bộ phận `jaw` (30 linh thú + người đi núi) do Opus 5.5 vẽ: `rigs/ink-talk/`. Hàm đi theo đầu, mở theo đường bao âm lượng từng câu.
 2. 30 storyboard có thoại (`storyboards-talk/`): 9–11 câu/clip, người kể + linh thú + người đi núi; người kể nói rõ phần nào là kênh sáng tác.
-3. Giọng VieNeu-TTS v3 Turbo (Apache-2.0, offline): người kể "Thiền Tâm Đức", người đi núi "Xuân Vĩnh" (cố định cả series), linh thú chọn 1 trong 7 giọng theo tính cách (`ytstudio/talk.py: CREATURE_VOICES`).
+3. Giọng VieNeu-TTS v3 Turbo (Apache-2.0, offline): người kể "Thiền Tâm Đức" (30 short này; từ 2026-12-25 người kể là MC nữ Thu Hà, xem `CLAUDE.md`), người đi núi "Xuân Vĩnh" (cố định cả series), linh thú chọn 1 trong 7 giọng theo tính cách (`ytstudio/talk.py: CREATURE_VOICES`).
 4. Biểu cảm: gật theo nhịp nói, ngẩng khi hỏi, hất khi kêu, nghiêng đầu khi nghe. Phông thủy mặc, tuyết/sương/mưa, nhạc gảy + gió tự tổng hợp, phụ đề màu theo người nói.
 5. Dựng: GitHub Actions `talk-render.yml` (song song nhiều máy, ~3,5 phút/clip) + máy cloud. QA 30/30 PASS: 52,2–54,5 s, 1080×1920 BT.709, −14,2…−14,8 LUFS, đỉnh ≤ −1,1 dBFS, phụ đề đủ câu, không khung đen (`ledger/QA_THUY_MAC_THOAI_30.csv`).
 6. SEO YouTube do Opus viết (`seo/`), metadata.json mỗi clip: title có từ khóa linh thú, nhãn nội dung AI, privacy private.
