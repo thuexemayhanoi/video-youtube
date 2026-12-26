@@ -4,6 +4,7 @@
 import * as THREE from 'three';
 import { makeFolk, DO, DANG, MAT, TOC, MU, fab, skirtGeo, surf } from '../../engine/kit/folk.js';
 import { animal } from './actors3.js';
+import { VAI7 } from './roles7.js';
 const PI = Math.PI, V = (x = 0, y = 0, z = 0) => new THREE.Vector3(x, y, z);
 
 // ———— đầu muông thú / đồ vật: ghép khối tròn, trả về hàm bề mặt cho mắt và miệng ————
@@ -181,6 +182,7 @@ export const DOI = {
   tbe: { do: 'nongau', kid: 1, h: .7, toc: 'ngan', c: { toc: '#a8662a', gile: '#3a6ab0' } }, tbegai: { do: 'vayau', kid: 1, fem: 1, h: .68, toc: 'tet', c: { ao: '#e07a8a', toc: '#d8a04a' }, ngan: 1 }, tvua: { do: 'vuaau', mu: 'mumien', rau: 'quainon', dang: 'beo', c: { toc: '#c8c0b4' } }, thau: { do: 'dahoi', fem: 1, mu: 'mumien', toc: 'buigay', c: { ao: '#7a2a6a', toc: '#4a2a1c' } },
   thoangtu: { do: 'hoangtu', toc: 'ngan', c: { toc: '#7a4a22' } }, tcongchua: { do: 'dahoi', fem: 1, mu: 'mumien', toc: 'xoa', c: { toc: '#e8b850' } }, tphuthuy: { do: 'vayau', fem: 1, mat: 'nhan', dang: 'cong', mu: 'muphuthuy', toc: 'xoa', c: { ao: '#3a2a4a', gile: '#2a1c34', lot: '#6a4a7a', tapde: '#4a3a5a', da: '#c8d89a', toc: '#8a8a92' } }, tlinh: { do: 'linhau', mu: 'shako', c: { toc: '#5a3a22' } },
 };
+Object.assign(VAI, VAI7);   // vai gói cờ tướng
 export const TYPES4 = { ...DOI, ...VAI };
 for (const [k, v] of Object.entries(DOI)) TYPES4[k + '4'] = v;   // gọi riêng bản mới trong phim cũ: nam4, nu4, vua4…
 

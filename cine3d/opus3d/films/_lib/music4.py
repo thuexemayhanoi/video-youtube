@@ -2,7 +2,7 @@
 """22 bản nhạc nền tự sáng tác (gói 138) — tổng hợp hoàn toàn bằng toán học, không mẫu thu, không model, không bản quyền của ai khác.
 Dùng:  python3 films/_lib/music4.py [ten …] [-o assets/nhac4]      → assets/nhac4/<ten>.ogg (48 kHz stereo, lặp liền mạch)
 Trong film.txt: ghi tên bản nhạc vào ô tâm trạng của cảnh, ví dụ  == Cảnh | dongtien | day | thantien
-Bản: quevui queem hainghich danbau tranmac cungdinh huyenbi thantien auvui aubuon nhacbatu nhacnhat trunghoa nhachylap nhacando nhacnga nhachan nhacmongco nhacchauphi congchieng nhacnoel amti"""
+Bản: quevui queem hainghich danbau tranmac cungdinh huyenbi thantien auvui aubuon nhacbatu nhacnhat trunghoa nhachylap nhacando nhacnga nhachan nhacmongco nhacchauphi congchieng nhacnoel amti kydai kydaihung"""
 import sys, os, re, subprocess, functools
 import numpy as np
 from scipy.signal import lfilter, butter, sosfilt, fftconvolve
@@ -412,7 +412,39 @@ def amti():
         for k, q in enumerate((3, 3.5, 11, 11.33, 11.66)): s.hit('mo', b + q, .13, .4)
         if i >= 2: arp(s, tranh, [[62, 63, 69, 70]], b, 16, [0, None, None, 2, None, 1, None, None], .5, .12, .4, 1.6)
     return s.out()
-ALL = [quevui, queem, hainghich, danbau, tranmac, cungdinh, huyenbi, thantien, auvui, aubuon, nhacbatu, nhacnhat, trunghoa, nhachylap, nhacando, nhacnga, nhachan, nhacmongco, nhacchauphi, congchieng, nhacnoel, amti]
+# ——— gói cờ tướng: một chủ đề, hai bản. kydai = nhẹ, hóm, tiếng quân gỗ gõ nhịp; kydaihung = cao trào bàn cờ hoá chiến trường
+KD_A = "5,_ 1_ 2 4 | 5:2 4_ 5_ 2 | 1_ 2_ 4 5_ 4_ 2 | 1:3 5,"; KD_B = "1' 5_ 4_ 5:2 | 4_ 5_ 1' 2'_ 1'_ 5 | 4 2_ 4_ 5 4_ 2_ | 1:4"
+def kydai():
+    s = Song(84, 128, 47, 2.0, .26); R = 62; ro = [38, 43, 40, 38]; rb = [38, 43, 45, 38]
+    for i in range(8):
+        b = i * 16; hai = i % 4 == 2; m = KD_B if hai or i == 7 else KD_A; r4 = rb if hai or i == 7 else ro
+        N, _ = mel(m, BAC, R)
+        if i in (0, 4): pv = None; [(s.note(tranh, p + 12, b + bb, d, .3, -.1, 1.1)) for p, bb, d in N]
+        elif i in (1, 3, 7): line(s, dizi, m, BAC, R + 12, b, .17, -.18, .95, grace=2); [s.note(nguyet, p, b + bb, d, .2, .25) for p, bb, d in N]
+        elif i == 5:
+            pv = None
+            for p, bb, d in N: s.note(bau, p + 12, b + bb, d * .97, .34, -.05, 1.1, frm=pv if pv and abs(pv - p - 12) < 6 else None); pv = p + 12
+        else: line(s, nhi, m, BAC, R + 12, b, .2, .2, .97, slide=1); [s.note(tranh, p, b + bb, d, .16, -.3) for p, bb, d in N]
+        for k, c in enumerate(r4):
+            s.note(bass, c, b + k * 4, 2.4, .34); i and s.note(bass, c + 7, b + k * 4 + 2.5, 1, .2); chd(s, pad, [[c + 12, c + 19, c + 24]], b + k * 4, 4, .1); i not in (0,) and arp(s, tranh, [[c + 24, c + 31, c + 36]], b + k * 4, 4, [None, 0, 1, 2], .5, .09, .45)
+        # quân gỗ đặt xuống bàn: nhịp hỏi – đáp giữa hai bên
+        s.pat('mo', 'x.......x.....x.' if i % 2 else 'x.....x.........', b, 2, .5, .24, -.42); s.pat('senh', '....x.....x.x...' if i % 2 else '..x.......x...x.', b, 2, .5, .15, .42)
+        if i >= 2: s.pat('chau', 'x..x..x.', b, 4, .5, .16, -.15)
+        i % 4 == 0 and s.hit('cong', b, .2); s.hit('chum', b + 15, .1, -.4)
+    return s.out()
+def kydaihung():
+    s = Song(126, 160, 48, 1.8, .22); R = 62; ro = [38, 43, 40, 38]; rb = [38, 43, 45, 38]
+    for i in range(10):
+        b = i * 16; nghi = i == 5; m = KD_B if i % 4 in (2, 3) else KD_A; r4 = rb if i % 4 in (2, 3) else ro
+        for k, c in enumerate(r4):
+            if not nghi: [s.note(stac, [c + 12, c + 24, c + 19, c + 24, c + 12, c + 24, c + 19, c + 26][j % 8], b + k * 4 + j * .5, .3, .24 if j % 2 == 0 else .15, -.2) for j in range(8)]
+            s.note(bass, c - (12 if c > 40 else 0), b + k * 4, 1.7, .5); nghi or s.note(bass, c, b + k * 4 + 2.5, 1, .36); i >= 6 and chd(s, choir, [[c + 24, c + 31, c + 36]], b + k * 4, 4, .16)
+        if i and not nghi: line(s, horn, m, BAC, R, b, .28, .1, .97); line(s, nhi if i % 2 else dizi, m, BAC, R + 12, b, .2, -.22, .96, **({'slide': 1} if i % 2 else {'grace': 2}))
+        if nghi: line(s, nhi, "5:4 | 4:3 5_ 4_ | 2:4 | 1:2 5,:2", BAC, R + 12, b, .26, 0, .99, slide=1); s.hit('mo', b, .34, -.4); s.hit('mo', b + 4, .34, .4); s.hit('mo', b + 8, .34, -.4); s.hit('mo', b + 12, .4, .4)
+        else: s.pat('dai', 'X..x..X.X..x.xX.' if i % 2 else 'X...X.x.X...X.xx', b, 4, .25, .62); s.pat('chau', '..x...x...x..xxx', b, 4, .25, .36, -.3); s.pat('senh', 'x...x...x.x.x...', b, 4, .25, .16, .42); i and s.pat('mo', '....x.......x...', b, 4, .25, .2, .3)
+        s.hit('chum', b, .34); s.hit('cong', b, .3)
+    return s.out()
+ALL = [quevui, queem, hainghich, danbau, tranmac, cungdinh, huyenbi, thantien, auvui, aubuon, nhacbatu, nhacnhat, trunghoa, nhachylap, nhacando, nhacnga, nhachan, nhacmongco, nhacchauphi, congchieng, nhacnoel, amti, kydai, kydaihung]
 if __name__ == '__main__':
     a = sys.argv[1:]; O = a[a.index('-o') + 1] if '-o' in a else os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', 'assets', 'nhac4'); names = [x for x in a if x != '-o' and x != O]; os.makedirs(O, exist_ok=True); import time
     for f in ALL:

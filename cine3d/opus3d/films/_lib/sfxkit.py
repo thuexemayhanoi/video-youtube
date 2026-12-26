@@ -173,3 +173,21 @@ def theme(mood, seed, dur=64):
     ir = np.random.default_rng(3).standard_normal((int(1.8 * SR), 2)) * np.exp(-np.arange(int(1.8 * SR)) / (SR * .42))[:, None]; wet = np.stack([fftconvolve(out[:, c], ir[:, c])[:N] for c in (0, 1)], 1); wet *= .28 * np.abs(out).max() / (np.abs(wet).max() + 1e-9) * 1.6
     x = out + wet; x = x[:int(dur * SR)]; return (x / (np.abs(x).max() + 1e-9) * .5).astype(np.float32)
 def hash_s(s): return sum(ord(c) * (i + 1) for i, c in enumerate(s))
+
+def quango(v=1.0):   # quân cờ gỗ đặt xuống bàn: hai tiếng chạm sát nhau, bàn gỗ ngân ngắn
+    n = int(.42 * SR); tt = np.arange(n) / SR; x = np.zeros(n)
+    for dt, g in ((0, 1.0), (.021 + rng.uniform(0, .008), .34)):
+        s = int(dt * SR); t2 = tt[:n - s]; f = rng.uniform(.97, 1.03)
+        x[s:] += g * (sum(a * np.sin(2 * np.pi * fr * f * t2) * np.exp(-t2 / td) for fr, a, td in ((410, .55, .05), (985, .5, .028), (1720, .34, .016), (2890, .2, .008))) + bp(noise((n - s) / SR + .01)[:n - s], 1400, 5200) * np.exp(-t2 / .004) * .7)
+    return np.tanh(x * 1.1) * .55 * v
+def bantinh(d=1.5):   # gảy bàn tính: hạt gỗ chạy lách cách, càng lúc càng nhanh
+    x = np.zeros(int((d + .2) * SR)); t = .02; gap = .13
+    while t < d - .05:
+        m = int(.06 * SR); tt = np.arange(m) / SR; f = rng.uniform(1900, 3100); s = int(t * SR); y = (np.sin(2 * np.pi * f * tt) * .5 + np.sin(2 * np.pi * f * 1.7 * tt) * .25) * np.exp(-tt / .008) + bp(noise(.07)[:m], 2500, 7000) * np.exp(-tt / .003) * .5; x[s:s + m] += y * rng.uniform(.5, 1) * .3; t += gap * rng.uniform(.6, 1.3); gap = max(.045, gap * .94)
+    return x
+def ngua(d=1.6):   # vó ngựa phi
+    x = np.zeros(int((d + .3) * SR)); t = 0
+    while t < d:
+        for k in (0, .085, .17): y = thump(.35, 150 + rng.uniform(-20, 20)); s = int((t + k) * SR); y = y[:len(x) - s]; x[s:s + len(y)] += y * rng.uniform(.6, 1)
+        t += .39
+    return x * .7

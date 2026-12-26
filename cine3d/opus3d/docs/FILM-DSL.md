@@ -26,6 +26,7 @@ id | loại | giọng VieNeu | Tên,tên khác | robe=#hex hat=none o.s=1.2
 
 - **Giọng đọc không đọc tên MC**: không câu nào nhắc "MC", tên giọng dẫn hay nhãn "Người dẫn chuyện:". Bộ dịch dừng nếu gặp. Xem [AGENTS.md](../AGENTS.md).
 - `nguoi: 2`: dùng dàn người mới (dáng, mặt, tóc, trang phục riêng từng vai). 28 vai, 23 bối cảnh, 20 đạo cụ, 14 bản nhạc và 6 tông màu mới: xem [TAISAN-138.md](TAISAN-138.md).
+- **Cờ tướng**: `theco.<Mã>:` ở đầu phim, `co <Mã> 0-2` trong cảnh, `! ban banco` quay cận bàn cờ. Bàn cờ tự chạy đúng luật, có tay đặt quân và tiếng gỗ. Vai, bối cảnh, đạo cụ, hiệu ứng: xem [TAISAN-COTUONG.md](TAISAN-COTUONG.md).
 - **Tiếng nói ngoài khung** (sau cửa, trong tủ, vọng từ xa): viết `! cỡ-cảnh người-đang-có-mặt` ngay trước câu của người vắng mặt, ví dụ `! mcu soi` rồi `BA to: Tôi ở trong tủ!`. Không có dòng `!` thì bộ dịch báo lỗi như cũ.
 - `thoai: 2`: bật đạo diễn lời thoại cho phim mới (nhịp, độ to, khoảng chờ, cướp lời, đọc nhiều lần rồi chọn). Câu bị cắt ngang kết thúc bằng ` —`; `be` sau tên vai là nói nhỏ; `v.speed= v.tone= v.tag=0` ở dòng cast là chất giọng riêng. Đọc [DIALOGUE.md](DIALOGUE.md) trước khi viết thoại và chạy `films/_lib/dialogue_check.py <phim>`.
 

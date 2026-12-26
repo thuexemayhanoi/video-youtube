@@ -17,5 +17,5 @@ const REST = { shL: [.06, 0, .14], shR: [.06, 0, .14], elL: [.32, 0], elR: [.32,
 const mods = await import('./sets.js').catch(e => { console.log('sets', e.message); return {}; });
 window.READY = true; window.DUR = 999;
 let stats = [];
-window.render = t => { clear(); day(); S.sky.dome.visible = true; disc.visible = view !== 'canh'; stats = []; const f = mods.PAGES[view]; f({ S, F, day, disc, makeAdult, FACE, THREE, V3, root, put, REST, q, stats, tri, mods }, Math.floor(t)); S.frame(); };
+window.render = t => { clear(); day(); S.sky.dome.visible = true; disc.visible = !/^canh/.test(view); stats = []; const f = mods.PAGES[view]; f({ S, F, day, disc, makeAdult, FACE, THREE, V3, root, put, REST, q, stats, tri, mods }, Math.floor(t)); S.frame(); };
 window.REPORT = () => stats;
