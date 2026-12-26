@@ -1,5 +1,25 @@
 # Cine3D / Opus3D — checkpoint
 
+
+## 23/12/2026 — Gói tài sản 138
+Đã làm 164 món (kế hoạch 138), điểm tự chấm thấp nhất 7/10, trung bình 8,9/10. 31 kịch bản cũ dịch lại không đổi một file; 93 khung hình phim cũ giống hệt từng điểm ảnh. Cách dùng: `docs/TAISAN-138.md`.
+**Luật mới (24/12):** giọng đọc không đọc tên MC, xem `AGENTS.md`; `compile.py` tự chặn.
+**Việc tiếp theo:** chủ kênh xem bảng nhân vật và clip thử, rồi mới làm lô 10 phim mới (`nguoi: 2`, `thoai: 2`), chạy thử 1 phim trên GitHub trước.
+
+## v3 — 2026-12-23: bộ dựng phim dài từ kịch bản chữ + máy GitHub kín
+| Hạng mục | Trạng thái | Bằng chứng |
+|---|---|---|
+| Kịch bản chữ `film.txt` → phim 12 phút (`films/_lib/`: compile.py tự đạo diễn, film.js vẽ, mix.py nhạc + tiếng động) | ✅ | hướng dẫn `docs/FILM-DSL.md` |
+| Bộ kiểm khung hình `films/_lib/check.mjs` (mặt bị che, ra ngoài khung, khung trống) | ✅ | chạy trước mỗi lần render |
+| Nhân vật: mắt, mũi, lông mày vẽ lại; 20+ loài vật; bối cảnh làng, cung, biển, hang, thủy cung | ✅ | `films/_lib/actors3.js`, `world.js` |
+| Làm trọn phim trên GitHub Actions từ gói mã hoá (`cloud/`) | ✅ | nhánh `c3-queue`, cần secret `CINE3D_RUN_KEY` |
+| 30 phim dài 23/12 (H01-11 … H07-04) | ✅ 30/30, mỗi phim 12:03–12:36, 1080p | SEO + nguồn kịch bản trên Drive, MP4 gửi qua app |
+| Thoại v2 (`thoai: 2`): `direct.py`, `say.py`, `dialogue_check.py`, `docs/DIALOGUE.md` | ✅ thử 2 cảnh, 25 câu; `cloud/runner.sh` chạy trọn phim 18 giây trong môi trường cài mới; ⏳ chưa chạy trên GitHub, chờ chủ kênh nghe bản so sánh | 30 phim cũ biên dịch ra y hệt (0 tệp khác) |
+
+Kịch bản và nguồn phim không commit (repo công khai). Các prerelease `c3-*` là gói mã hoá, xoá được sau khi đã tải phim.
+
+---
+
 ## v2 — 2026-12-11 17:00 (+07)
 | Hạng mục | Trạng thái | Bằng chứng |
 |---|---|---|
@@ -61,3 +81,8 @@ Drive: `Video YouTube - Thành phẩm/Cine3D – test 5 phong cách 3D (Cây Kh�
 ## Song song với engine `cine3d/` (phiên Claude khác, cùng ngày)
 Repo đã có engine Cine3D riêng ở `cine3d/` (film.json, rig kid/bot, Kokoro tiếng Anh). Bộ này nằm ở `cine3d/opus3d/`, không sửa file nào của engine kia.
 **Chờ Tổng Thống chọn**: giữ cả hai, hay hợp nhất (gợi ý: dùng `opus3d` cho phim cổ tích tiếng Việt; lấy `render_queue`/Blender bridge/grades sang engine kia nếu muốn).
+
+## Lô 60 phim (24/12/2026)
+- 51 phim lẻ 12 phút: dựng xong trên runner (c4-01…06), 1080p24, −14 LUFS; 9 tuyển tập H08 (c4-h08). Kết quả nằm ở prerelease mã hoá `c3-<phim>`, `c3-h08-xx`; SRT/JPG/JSON trên Drive "Mây Ngũ Sắc – Phim dài 12 phút – SEO".
+- Công cụ viết kịch bản: `cloud/viet/`. Ghép tuyển tập: `cloud/runner_h08.sh`.
+- 24/12/2026 12:45: 60/60 đã giao (51 phim lẻ, 9 tuyển tập). SRT/JPG/JSON và Matrix trên Drive. Việc chờ chủ kênh: chọn phim đăng, merge PR, dọn prerelease `c3-*`.

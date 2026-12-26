@@ -15,7 +15,7 @@ const FONT_FILES = {
 };
 
 export async function createStudio({ style = 'stylized', W = innerWidth, H = innerHeight, kit = '_kit/', quality = 'final', grade = null } = {}) {
-  const P = structuredClone(getPreset(style)); if (grade) applyGrade(P, grade);
+  const P = structuredClone(getPreset(style)); if (quality === 'fast' || quality === 'draft') P.lite = 1; if (grade) applyGrade(P, grade);
   const manager = new THREE.LoadingManager(); let pending = 0; const loaded = new Promise(r => { manager.onLoad = r; });
   manager.onStart = () => { pending++; };
   const renderer = new THREE.WebGLRenderer({ antialias: false, powerPreference: 'high-performance', preserveDrawingBuffer: true });
@@ -72,7 +72,7 @@ export async function createStudio({ style = 'stylized', W = innerWidth, H = inn
   }
 
   // —— hậu kỳ ——
-  const post = makePost(renderer, scene, camera, W, H, P);
+  const post = makePost(renderer, scene, camera, W, H, P, quality);
   if (quality === 'draft') { post.st.bloomOn = false; P.post.dof = 0; }
 
   // —— tạo mesh ——
@@ -108,6 +108,7 @@ export async function createStudio({ style = 'stylized', W = innerWidth, H = inn
     .o3-kicker{display:block;font-family:'${T.sub}',sans-serif;font-weight:600;font-size:${Math.round(H * .028)}px;letter-spacing:.3em;text-transform:uppercase;margin-top:${Math.round(H * .02)}px;opacity:.92}
     .o3-sub{position:absolute;left:10%;right:10%;bottom:${Math.round(H * .075)}px;text-align:center;font-weight:${T.subWeight || 600};font-size:${Math.round(H * .041)}px;
       color:${T.subColor};text-shadow:${T.subShadow};line-height:1.3;${T.subStroke ? `-webkit-text-stroke:${Math.max(2, Math.round(H * .0028))}px ${T.subStroke};paint-order:stroke fill;` : ''}}
+    .o3-title,.o3-title *{paint-order:stroke fill}
   `;
   document.head.appendChild(st);
   const layer = document.createElement('div'); layer.className = 'o3-layer';

@@ -33,8 +33,8 @@ export function makeGeo(P) {
   const c = (key, f) => { if (!cache.has(key)) cache.set(key, f()); return cache.get(key); };
   const G = {
     sphere: (r = 1, w = 28, h = 18, o = {}) => c(`s${r},${w},${h},${JSON.stringify(o)}`, () => finish(
-      S === 'flat' && !o.uv ? new THREE.IcosahedronGeometry(r, o.ico ?? 1) : new THREE.SphereGeometry(r, n(w, 6), n(h, 4), o.phiStart, o.phiLength, o.thetaStart, o.thetaLength), o, r)),
-    capsule: (r = .1, len = .3, o = {}) => c(`c${r},${len},${JSON.stringify(o)}`, () => finish(new THREE.CapsuleGeometry(r, len, n(6, 2), n(16, 5)), o, r)),
+      S === 'flat' && !o.uv ? new THREE.IcosahedronGeometry(r, o.ico ?? 1) : new THREE.SphereGeometry(r, P.lite ? n(Math.min(w, r > 1 ? 40 : r < .03 ? 10 : 34), 6) : n(w, 6), P.lite ? n(Math.min(h, r > 1 ? 28 : r < .03 ? 7 : 24), 4) : n(h, 4), o.phiStart, o.phiLength, o.thetaStart, o.thetaLength), o, r)),
+    capsule: (r = .1, len = .3, o = {}) => c(`c${r},${len},${JSON.stringify(o)}`, () => finish(new THREE.CapsuleGeometry(r, len, P.lite ? n(r < .022 ? 2 : r < .05 ? 3 : 5, 2) : n(6, 2), P.lite ? n(r < .022 ? 7 : r < .05 ? 9 : 14, 5) : n(16, 5)), o, r)),
     cyl: (rt = .1, rb = .1, h = 1, rs = 20, o = {}) => c(`y${rt},${rb},${h},${rs},${JSON.stringify(o)}`, () => finish(new THREE.CylinderGeometry(rt, rb, h, n(rs, 5), o.hs ?? 1, o.open ?? false), o, Math.max(rt, rb))),
     cone: (r = .5, h = 1, rs = 20, o = {}) => c(`k${r},${h},${rs},${JSON.stringify(o)}`, () => finish(new THREE.ConeGeometry(r, h, n(rs, 4), o.hs ?? 1, o.open ?? false), o, r)),
     box: (w = 1, h = 1, dd = 1, o = {}) => c(`b${w},${h},${dd},${JSON.stringify(o)}`, () => finish(

@@ -38,9 +38,9 @@ export function headShape(x, y, z, o = {}) {        // (x,y,z) trên mặt cầu
   if (y < -.82) Y += (-.82 - y) * .025 * Hh / Hh;     // đáy cằm phẳng hơn
   return [X, Y, Z];
 }
-function makeHeadGeo(o, shading) {
+function makeHeadGeo(o, shading, LP) {
   const flat = shading === 'flat';
-  let g = new THREE.SphereGeometry(1, flat ? 18 : 64, flat ? 14 : 48); const p = g.attributes.position;
+  let g = new THREE.SphereGeometry(1, flat ? 18 : LP?.lod ? 28 : LP?.lite ? 48 : 64, flat ? 14 : LP?.lod ? 20 : LP?.lite ? 34 : 48); const p = g.attributes.position;
   for (let i = 0; i < p.count; i++) { const v = headShape(p.getX(i), p.getY(i), p.getZ(i), o);
     if (shading === 'clay') { const k = 1 + .025 * Math.sin(v[0] * 90 + v[1] * 70) * Math.sin(v[2] * 80); v[0] *= k; v[2] *= k; }
     p.setXYZ(i, ...v); }
@@ -188,15 +188,16 @@ export function makeAdult(S, spec = {}) {
   J.head = group({ p: [0, .07, .012], parent: J.neck });
   const ho = fem ? { w: .072, h: .109, d: .094, jaw: .36 } : { w: .078, h: .116, d: .099, jaw: R.age > .2 ? .26 : .3 };
   const H = group({ p: [0, .1, .008], parent: J.head });
-  mk(makeHeadGeo(ho, S.P.shading), skin, { parent: H });
+  mk(makeHeadGeo(ho, S.P.shading, S.P), skin, { parent: H });
   // tai
   for (const sx of [-1, 1]) { const e = surf(ho, sx * .985, .02); mk(G.sphere(.026, 14, 10), skin, { p: [e[0] - sx * .002, e[1] - .006, e[2] - .01], s: [.3, 1, .58], r: [0, sx * .2, 0], parent: H }); }
   // mũi: sống mũi + đầu mũi + cánh mũi
   const nb = surf(ho, 0, .13), nt = surf(ho, 0, -.24);
   const nose = group({ parent: H });
-  mk(G.sphere(.02, 16, 12), skin, { p: [0, (nb[1] + nt[1]) / 2 + .0, (nb[2] + nt[2]) / 2 - .008], r: [-.3, 0, 0], s: [.4, 1.2, .62], parent: nose });
-  mk(G.sphere(.0112, 14, 10), skin, { p: [0, nt[1] + .002, nt[2] + .007], s: [1, .88, .9], parent: nose });
-  for (const sx of [-1, 1]) mk(G.sphere(.0075, 12, 8), skin, { p: [sx * .0105, nt[1] - .001, nt[2] - .002], s: [1, .8, .85], parent: nose });
+  mk(G.sphere(.02, 16, 12), skin, { p: [0, (nb[1] + nt[1]) / 2 + .0, (nb[2] + nt[2]) / 2 - .008], r: [-.3, 0, 0], s: [.4, 1.2, .62], parent: nose, outline: false });
+  mk(G.sphere(.0112, 14, 10), skin, { p: [0, nt[1] + .002, nt[2] + .007], s: [1, .88, .9], parent: nose, outline: false });
+  for (const sx of [-1, 1]) mk(G.sphere(.0075, 12, 8), skin, { p: [sx * .0105, nt[1] - .001, nt[2] - .002], s: [1, .8, .85], parent: nose, outline: false });
+  { const sh = M('noseline', '#' + new THREE.Color(R.skin || '#d2a07a').multiplyScalar(.52).getHexString()); mk(G.tube([[-.0125, nt[1] - .0005, nt[2] + .002], [-.008, nt[1] - .0068, nt[2] + .0085], [0, nt[1] - .0085, nt[2] + .0115], [.008, nt[1] - .0068, nt[2] + .0085], [.0125, nt[1] - .0005, nt[2] + .002]], .0011, .0011, { seg: 14, rs: 6 }), sh, { parent: nose, outline: false, cast: false }); }
   // mắt hạnh nhỏ, mí trên, mày
   const F = { eyes: [], lids: [], lowers: [], brows: [] };
   const eyeW = M('eye', '#efe8dc'), iris = M('pupil', '#2a1a10');
@@ -205,13 +206,13 @@ export function makeAdult(S, spec = {}) {
     const e = group({ p: [s0[0] - sx * .001, s0[1], s0[2] - .0045], r: [0, sx * .2, 0], parent: H });
     mk(G.sphere(.0128, 18, 12), eyeW, { s: [1.3, .74, .7], parent: e, outline: false, cast: false });
     const ir = group({ p: [0, -.0004, .0068], parent: e });
-    mk(G.sphere(.0074, 14, 10), iris, { s: [1, 1.02, .45], parent: ir, outline: false, cast: false });
+    mk(G.sphere(.0068, 16, 12), iris, { p: [0, .0007, 0], s: [1, 1, .45], parent: ir, outline: false, cast: false });
     mk(G.sphere(.0014, 6, 4), M('emissive', '#ffffff'), { p: [.002, .0022, .003], parent: ir, outline: false, cast: false });
     const lid = group({ parent: e });
-    mk(G.sphere(.0142, 18, 8, { thetaLength: Math.PI / 2, uv: true }), skin, { s: [1.3, .78, .82], parent: lid, cast: false, ow: .5 });
-    mk(G.torus(.0158, .0016, 5, 18, Math.PI), M('hair', '#1a120e'), { r: [0, 0, 0], s: [1.15, .62, .9], p: [0, .0004, .002], parent: lid, outline: false, cast: false });   // hàng mi
+    mk(G.sphere(.0142, 18, 8, { thetaLength: Math.PI / 2, uv: true }), skin, { s: [1.3, .78, .84], parent: lid, cast: false, outline: false });
+    mk(G.torus(.0155, .0021, 6, 20, Math.PI), M('hair', '#1a120e'), { r: [0, 0, 0], s: [1.18, .64, .9], p: [0, .0006, .0036], parent: lid, outline: false, cast: false });   // hàng mi
     const low = group({ parent: e });
-    mk(G.sphere(.0138, 16, 6, { thetaStart: Math.PI * .5, thetaLength: Math.PI * .5, uv: true }), skin, { s: [1.3, .7, .8], parent: low, cast: false, outline: false });
+    mk(G.sphere(.0138, 16, 6, { thetaStart: Math.PI * .5, thetaLength: Math.PI * .5, uv: true }), skin, { s: [1.3, .72, .93], parent: low, cast: false, outline: false });
     const bs = surf(ho, sx * .4, .34);
     const brow = group({ p: [bs[0], bs[1], bs[2] + .0035], parent: H });
     mk(G.capsule(.0036, .03), hairM, { r: [0, 0, Math.PI / 2 + sx * .1], s: [1, 1, .7], parent: brow, cast: false, outline: false });
@@ -222,7 +223,7 @@ export function makeAdult(S, spec = {}) {
   const mouth = group({ p: [0, ms[1], ms[2] - .004], parent: H });
   const lipM = M('skin', spec.lip || R.lip || '#a8604e');
   const hole = mk(G.sphere(.012, 16, 10), M('beak', '#2a0c0a'), { s: [1.5, .2, .5], p: [0, -.001, -.003], parent: mouth, outline: false, cast: false });
-  const half = (y, r) => { const L = []; for (const sx of [-1, 1]) { const pv = group({ p: [0, y, 0], parent: mouth }); mk(G.capsule(r, .013), lipM, { p: [sx * .0078, 0, 0], r: [0, 0, Math.PI / 2], s: [1, 1, .7], parent: pv, cast: false, outline: false }); L.push({ g: pv, sx }); } return L; };
+  const half = (y, r) => { const L = []; for (const sx of [-1, 1]) { const pv = group({ p: [0, y, 0], parent: mouth }); mk(G.capsule(r, .0115), lipM, { p: [sx * .0072, 0, 0], r: [0, 0, Math.PI / 2], s: [1, 1, .7], parent: pv, cast: false, outline: false }); L.push({ g: pv, sx }); } return L; };
   F.upper = half(.0028, .0026); F.lower = half(-.0032, .0034);
   F.mouth = { g: mouth, hole };
   // tóc (trán–thái dương), ria, râu
@@ -237,8 +238,8 @@ export function makeAdult(S, spec = {}) {
   if (R.beard === 'tuft') mk(G.cone(.009, .04, 10), beardM, { p: [0, chin[1] - .015, chin[2] + .002], r: [Math.PI + .3, 0, 0], parent: H, cast: false, outline: false });
   // —— mũ ——
   const hatM = M('ceramic', R.hatCol), gold = M('gold', '#c9a24a');
-  const hat = group({ p: [0, .056, -.006], r: [.04, 0, 0], parent: H });
   const cap = ['osa', 'xungthien', 'binhthien'].includes(R.hat);
+  const hat = group({ p: [0, cap ? .068 : .056, cap ? -.01 : -.006], r: [cap ? -.03 : .04, 0, 0], parent: H });
   if (cap) {
     mk(G.lathe([[0, -.012], [.091, -.012], [.094, 0], [.092, .045], [.08, .078], [.05, .093], [0, .095]], 32), hatM, { p: [0, 0, -.006], s: [1, 1, 1.17], parent: hat });
     mk(G.sphere(.062, 24, 14), hatM, { p: [0, .085, -.05], s: [1.05, .95, .78], parent: hat });   // bướu sau
@@ -261,9 +262,9 @@ export function makeAdult(S, spec = {}) {
     mk(G.sphere(.014, 10, 8), M('ceramic', '#b2231a'), { p: [0, .085, 0], parent: n, outline: false });
     mk(G.torus(.2, .005, 4, 40), M('wood', '#8a6a3a', { noTex: true }), { p: [0, -.035, 0], r: [Math.PI / 2, 0, 0], parent: n, outline: false });
   }
-  if (R.hat === 'khan') mk(G.torus(.083, .016, 10, 32), M('cloth', R.hatCol), { p: [0, -.004, -.012], r: [Math.PI / 2 + .12, 0, 0], s: [1.02, 1.22, 1], parent: hat });
+  if (R.hat === 'khan') mk(G.torus(.083, .016, 10, 32), M('cloth', R.hatCol), { p: [0, .017, -.014], r: [Math.PI / 2 - .14, 0, 0], s: [1.02, 1.2, 1], parent: hat });
   if (R.hat === 'khanvan') {       // khăn vấn (mấn) quấn tròn quanh đầu
-    for (let k = 0; k < 3; k++) mk(G.torus(.08 + k * .006, .018, 10, 36), M('cloth', R.hatCol), { p: [0, -.006 + k * .02, -.014 - k * .006], r: [Math.PI / 2 + .12, 0, 0], s: [1.02, 1.2, 1], parent: hat });
+    for (let k = 0; k < 3; k++) mk(G.torus(.08 + k * .006, .018, 10, 36), M('cloth', R.hatCol), { p: [0, .012 + k * .02, -.015 - k * .007], r: [Math.PI / 2 - .13, 0, 0], s: [1.02, 1.2, 1], parent: hat });
   }
   if (R.hat === 'osa') {
     for (const sx of [-1, 1]) { const w = group({ p: [sx * .06, .1, -.095], parent: hat });

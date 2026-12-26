@@ -45,7 +45,37 @@ const gradeShader = {
     }`,
 };
 
-export function makePost(renderer, scene, camera, W, H, P) {
+// q=fast: scene (không MSAA) → MỘT lượt gộp FXAA + grade + tone mapping + sRGB (bỏ DOF/bloom; bloom giả bằng nâng vùng sáng). Nhanh ~2–3 lần trên CPU.
+const fastGrade = {   // lượt 1: grade + tone mapping + sRGB (mỗi điểm ảnh một lần)
+  uniforms: { ...gradeShader.uniforms, expo: { value: 1 }, tone: { value: 1 } }, vertexShader: VS,
+  fragmentShader: `varying vec2 vUv; uniform sampler2D tDiffuse; uniform float vig, warm, contrast, sat, gain, fade, bw, expo, tone; uniform vec3 lift, fadeCol, tint, bwTint;
+    vec3 aces(vec3 c){ const mat3 A = mat3(.59719,.07600,.02840,.35458,.90834,.13383,.04823,.01566,.83777); const mat3 B = mat3(1.60475,-.10208,-.00327,-.53108,1.10813,-.07276,-.07367,-.00605,1.07602);
+      c *= expo / .6; c = A * c; c = (c * (c + .0245786) - .000090537) / (c * (.983729 * c + .4329510) + .238081); return clamp(B * c, 0., 1.); }
+    void main(){ vec3 c = texture2D(tDiffuse, vUv).rgb; c *= gain * tint; c *= mix(vec3(1.), vec3(1.07, 1., .88), warm); float l = dot(c, vec3(.2126,.7152,.0722)); c = mix(vec3(l), c, sat); c = mix(c, vec3(l) * bwTint, bw);
+      c = c * (1. + contrast) / (1. + contrast * c / (c + .6)); c += lift * (1. - clamp(l, 0., 1.)); vec2 q = vUv - .5; q.x *= 1.2; c *= 1. - vig * smoothstep(.28, .9, length(q)); c = mix(fadeCol, c, fade);
+      c = tone > .5 ? aces(c) : c * expo; c = clamp(c, 0., 1.); vec3 s = sqrt(c); c = max(.585122381 * s + .783140355 * sqrt(s) - .368262736 * sqrt(sqrt(s)), 0.); gl_FragColor = vec4(c, dot(c, vec3(.299,.587,.114))); }`,
+};
+const fastAA = {   // lượt 2: FXAA (luma ở kênh alpha)
+  uniforms: { tDiffuse: { value: null }, res: { value: new THREE.Vector2() } }, vertexShader: VS,
+  fragmentShader: `varying vec2 vUv; uniform sampler2D tDiffuse; uniform vec2 res;
+    void main(){ vec2 p = 1. / res; vec4 m = texture2D(tDiffuse, vUv); float la = texture2D(tDiffuse, vUv + p * vec2(-1.,-1.)).a, lb = texture2D(tDiffuse, vUv + p * vec2(1.,-1.)).a, lc = texture2D(tDiffuse, vUv + p * vec2(-1.,1.)).a, ld = texture2D(tDiffuse, vUv + p * vec2(1.,1.)).a;
+      float lm = m.a, mn = min(lm, min(min(la, lb), min(lc, ld))), mx = max(lm, max(max(la, lb), max(lc, ld)));
+      if (mx - mn < max(.035, mx * .09)) { gl_FragColor = vec4(m.rgb, 1.); return; }
+      vec2 dir = vec2(-((la + lb) - (lc + ld)), (la + lc) - (lb + ld)); float r = max((la + lb + lc + ld) * .03125, .0078); float k = 1. / (min(abs(dir.x), abs(dir.y)) + r); dir = clamp(dir * k, -8., 8.) * p;
+      vec4 A = .5 * (texture2D(tDiffuse, vUv + dir * (1./3. - .5)) + texture2D(tDiffuse, vUv + dir * (2./3. - .5))); vec4 B = A * .5 + .25 * (texture2D(tDiffuse, vUv - dir * .5) + texture2D(tDiffuse, vUv + dir * .5));
+      gl_FragColor = vec4((B.a < mn || B.a > mx) ? A.rgb : B.rgb, 1.); }`,
+};
+
+export function makePost(renderer, scene, camera, W, H, P, quality = 'final') {
+  if (quality === 'fast' || quality === 'fast2') {
+    const pp = P.post || {}, g = pp.grade || {}; const rt = new THREE.WebGLRenderTarget(W, H, { samples: quality === 'fast2' ? 4 : 0, type: THREE.HalfFloatType }), rtB = new THREE.WebGLRenderTarget(W, H, { type: THREE.UnsignedByteType, depthBuffer: false });
+    const q = new FullScreenQuad(new THREE.ShaderMaterial({ ...fastGrade, uniforms: THREE.UniformsUtils.clone(fastGrade.uniforms), toneMapped: false })), aa = new FullScreenQuad(new THREE.ShaderMaterial({ ...fastAA, uniforms: THREE.UniformsUtils.clone(fastAA.uniforms), toneMapped: false })); const gu = q.material.uniforms;
+    aa.material.uniforms.res.value.set(W, H); aa.material.uniforms.tDiffuse.value = rtB.texture;
+    gu.vig.value = g.vignette ?? .3; gu.warm.value = g.warm ?? 0; gu.contrast.value = g.contrast ?? 0; gu.sat.value = g.sat ?? 1; if (g.lift) gu.lift.value.set(...g.lift); if (g.tint) gu.tint.value.setRGB(...g.tint); gu.bw.value = g.bw ?? 0; if (g.bwTint) gu.bwTint.value.setRGB(...g.bwTint);
+    gu.tone.value = renderer.toneMapping === THREE.NoToneMapping ? 0 : 1;
+    const st = { focus: 5, aper: 0, maxCoc: 0, enabled: true, bloomOn: false };
+    return { st, grade: gu, bloom: null, render() { renderer.setRenderTarget(rt); renderer.clear(); renderer.render(scene, camera); renderer.setRenderTarget(rtB); gu.tDiffuse.value = rt.texture; gu.expo.value = renderer.toneMappingExposure; q.render(renderer); renderer.setRenderTarget(null); aa.render(renderer); } };
+  }
   const pp = P.post || {}, N = pp.taps ?? 32;
   const rt = new THREE.WebGLRenderTarget(W, H, { samples: 4, type: THREE.HalfFloatType, depthTexture: new THREE.DepthTexture(W, H, THREE.FloatType) });
   const rtA = new THREE.WebGLRenderTarget(W, H, { type: THREE.HalfFloatType }), rtB = rtA.clone();

@@ -14,3 +14,5 @@ films/*/music/
 # phim (kịch bản, giọng, cảnh) giữ riêng như quy ước toon/ và cine3d/ — trừ bảng mẫu nhân vật
 films/*
 !films/_modelsheet/
+!films/_lib/
+!films/_qa4/

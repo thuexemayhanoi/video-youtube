@@ -1,0 +1,310 @@
+{
+ "engine": "kokoro-onnx 0.6.1, Kokoro-82M v1.0 (Apache-2.0, chạy trên CPU, không cần mạng, dùng được cho kênh bật kiếm tiền)",
+ "source": "Lấy từ repo thuexemayhanoi/bongda (data/voices.json); thêm giọng nữ và giọng trẻ em cho phim cổ tích. Giọng tổng hợp dựng sẵn, không nhân bản giọng ai.",
+ "note": "tone: dịch cả chất giọng theo nửa cung (cộng = trẻ, trừ = già, to lớn). Tên ở cột trái dùng trong film.txt; không bao giờ xuất hiện trong lời đọc.",
+ "voices": {
+  "EN Narrator": {
+   "voice": "af_heart",
+   "lang": "en-us",
+   "speed": 0.95,
+   "tone": 0,
+   "use": "dẫn chuyện nữ Mỹ, ấm"
+  },
+  "EN Narrator 2": {
+   "voice": "bf_emma",
+   "lang": "en-gb",
+   "speed": 0.95,
+   "tone": 0,
+   "use": "dẫn chuyện nữ Anh"
+  },
+  "EN Narrator 3": {
+   "voice": "am_michael",
+   "lang": "en-us",
+   "speed": 0.95,
+   "tone": 0,
+   "use": "dẫn chuyện nam Mỹ"
+  },
+  "EN Narrator 4": {
+   "voice": "bm_george",
+   "lang": "en-gb",
+   "speed": 0.97,
+   "tone": 0,
+   "use": "dẫn chuyện nam Anh"
+  },
+  "EN Baby": {
+   "voice": "af_bella",
+   "lang": "en-us",
+   "speed": 0.95,
+   "tone": 4.6,
+   "use": "em bé, tí hon",
+   "pitch": 1.4
+  },
+  "EN Boy": {
+   "voice": "af_sarah",
+   "lang": "en-us",
+   "speed": 0.97,
+   "tone": 3.4,
+   "use": "bé trai",
+   "pitch": 1.6
+  },
+  "EN Girl": {
+   "voice": "af_aoede",
+   "lang": "en-us",
+   "speed": 0.97,
+   "tone": 3.0,
+   "use": "bé gái",
+   "pitch": 1.6
+  },
+  "EN Princess": {
+   "voice": "af_bella",
+   "lang": "en-us",
+   "speed": 0.97,
+   "tone": 0.6,
+   "use": "công chúa, thiếu nữ"
+  },
+  "EN Mother": {
+   "voice": "bf_emma",
+   "lang": "en-gb",
+   "speed": 0.95,
+   "tone": 0,
+   "use": "mẹ, bà tiên"
+  },
+  "EN Queen": {
+   "voice": "bf_isabella",
+   "lang": "en-gb",
+   "speed": 0.95,
+   "tone": -1.2,
+   "use": "hoàng hậu, phù thủy"
+  },
+  "EN Grandma": {
+   "voice": "bf_alice",
+   "lang": "en-gb",
+   "speed": 0.88,
+   "tone": -1.3,
+   "use": "bà lão"
+  },
+  "EN Youth": {
+   "voice": "am_puck",
+   "lang": "en-us",
+   "speed": 1.0,
+   "tone": 0.8,
+   "use": "chàng trai trẻ"
+  },
+  "EN Hero": {
+   "voice": "am_fenrir",
+   "lang": "en-us",
+   "speed": 0.98,
+   "tone": 0,
+   "use": "hoàng tử, tráng sĩ"
+  },
+  "EN Father": {
+   "voice": "am_michael",
+   "lang": "en-us",
+   "speed": 0.97,
+   "tone": 0,
+   "use": "cha, dân làng"
+  },
+  "EN Villager": {
+   "voice": "am_eric",
+   "lang": "en-us",
+   "speed": 1.0,
+   "tone": 0,
+   "use": "dân làng, lính"
+  },
+  "EN Grandpa": {
+   "voice": "bm_fable",
+   "lang": "en-gb",
+   "speed": 0.9,
+   "tone": -1.4,
+   "use": "ông lão"
+  },
+  "EN King": {
+   "voice": "bm_george",
+   "lang": "en-gb",
+   "speed": 0.94,
+   "tone": -1,
+   "use": "vua, quan"
+  },
+  "EN Giant": {
+   "voice": "am_onyx",
+   "lang": "en-us",
+   "speed": 0.92,
+   "tone": -3.2,
+   "use": "quỷ, khổng lồ, sói"
+  },
+  "EN Imp": {
+   "voice": "am_puck",
+   "lang": "en-us",
+   "speed": 1.05,
+   "tone": 4.5,
+   "use": "khỉ, chú lùn, thú nhỏ",
+   "pitch": 2
+  },
+  "EN Dog": {
+   "voice": "am_fenrir",
+   "lang": "en-us",
+   "speed": 1.05,
+   "tone": 1.8,
+   "use": "chó, thú vừa",
+   "pitch": 1
+  },
+  "EN Bird": {
+   "voice": "bf_lily",
+   "lang": "en-gb",
+   "speed": 1.03,
+   "tone": 3.2,
+   "use": "chim, thú nhỏ nữ",
+   "pitch": 1
+  },
+  "EN Boy 2": {
+   "voice": "af_nova",
+   "lang": "en-us",
+   "speed": 0.98,
+   "tone": 4.6,
+   "use": "bé trai khác, nghịch",
+   "pitch": 1.6
+  },
+  "EN Girl 2": {
+   "voice": "af_jessica",
+   "lang": "en-us",
+   "speed": 0.97,
+   "tone": 2.0,
+   "use": "bé gái khác",
+   "pitch": 1.0
+  },
+  "EN Lady": {
+   "voice": "af_kore",
+   "lang": "en-us",
+   "speed": 0.95,
+   "tone": 0.8,
+   "use": "cô gái, chị"
+  },
+  "EN Lady 2": {
+   "voice": "af_sky",
+   "lang": "en-us",
+   "speed": 0.97,
+   "tone": 1.2,
+   "use": "cô gái khác, nhanh nhẹn"
+  },
+  "EN Lady 3": {
+   "voice": "bf_lily",
+   "lang": "en-gb",
+   "speed": 0.95,
+   "tone": 0,
+   "use": "cô gái Anh, dịu"
+  },
+  "EN Aunt": {
+   "voice": "af_nova",
+   "lang": "en-us",
+   "speed": 0.98,
+   "tone": -0.6,
+   "use": "phụ nữ trung niên, mẹ kế"
+  },
+  "EN Woman": {
+   "voice": "af_alloy",
+   "lang": "en-us",
+   "speed": 0.97,
+   "tone": 0,
+   "use": "phụ nữ, vợ"
+  },
+  "EN Witch": {
+   "voice": "bf_alice",
+   "lang": "en-gb",
+   "speed": 0.88,
+   "tone": -2.6,
+   "use": "phù thuỷ già"
+  },
+  "EN Fairy": {
+   "voice": "af_heart",
+   "lang": "en-us",
+   "speed": 0.93,
+   "tone": 1.4,
+   "use": "tiên, thần nữ"
+  },
+  "EN Man": {
+   "voice": "am_adam",
+   "lang": "en-us",
+   "speed": 0.98,
+   "tone": 0,
+   "use": "đàn ông, lính"
+  },
+  "EN Man 2": {
+   "voice": "am_echo",
+   "lang": "en-us",
+   "speed": 0.98,
+   "tone": 0.4,
+   "use": "đàn ông khác"
+  },
+  "EN Man 3": {
+   "voice": "am_liam",
+   "lang": "en-us",
+   "speed": 1.0,
+   "tone": 0.6,
+   "use": "trai trẻ khác"
+  },
+  "EN Soldier": {
+   "voice": "bm_daniel",
+   "lang": "en-gb",
+   "speed": 1.0,
+   "tone": 0,
+   "use": "quan, lính, cận vệ"
+  },
+  "EN Old Man": {
+   "voice": "bm_lewis",
+   "lang": "en-gb",
+   "speed": 0.9,
+   "tone": -0.6,
+   "use": "ông già khác, thầy"
+  },
+  "EN Sage": {
+   "voice": "bm_george",
+   "lang": "en-gb",
+   "speed": 0.88,
+   "tone": -1.6,
+   "use": "thần, bụt, hiền giả"
+  },
+  "EN Villain": {
+   "voice": "bm_lewis",
+   "lang": "en-gb",
+   "speed": 0.95,
+   "tone": -2.2,
+   "use": "kẻ ác, sói, vua quỷ"
+  },
+  "EN Fox": {
+   "voice": "bm_daniel",
+   "lang": "en-gb",
+   "speed": 0.95,
+   "tone": 1.2,
+   "use": "cáo, kẻ láu cá"
+  },
+  "EN Mouse": {
+   "voice": "af_sky",
+   "lang": "en-us",
+   "speed": 1.02,
+   "tone": 4.6,
+   "use": "chuột, thú nhỏ",
+   "pitch": 1.2
+  },
+  "EN Cat": {
+   "voice": "am_puck",
+   "lang": "en-us",
+   "speed": 0.98,
+   "tone": 1.2,
+   "use": "mèo, thú lanh lợi"
+  },
+  "EN Bear": {
+   "voice": "am_onyx",
+   "lang": "en-us",
+   "speed": 0.93,
+   "tone": -1.2,
+   "use": "gấu, thú lớn"
+  },
+  "EN Donkey": {
+   "voice": "am_echo",
+   "lang": "en-us",
+   "speed": 0.95,
+   "tone": -1.4,
+   "use": "lừa, bò, dê đực"
+  }
+ }
+}
