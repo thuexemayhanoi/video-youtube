@@ -88,3 +88,17 @@ Người đặt trong lòng sập (|x| < 1,2 và −2,1 < z < −0,4) tự ngồ
 ## Chống lặp (gói 173, 26/12/2026) — bắt buộc cho phim mới
 Đầu phim: `vung: <vùng>` · `mo: <kiểu mở>` · `the: <thẻ tên>`. Cú máy mở: `! mo:<cú máy> [vai|đạo cụ]`. Màn đen có tiếng: `fx den 3`. Tông: `| nguocsang`, `| hoico`.
 `vung:` áp cho cả cảnh ngoài trời lẫn `nha`/`bep`. Danh mục và điểm từng món: `docs/TAISAN-173.md`; 10 kiểu mở: `films/_lib/KIEU-MO.md`; soát lặp: `python3 cloud/chonglap.py <phim…>`.
+
+## Phim cờ tướng (26/12/2026)
+
+- `theco.<tên>: <FEN> | nước 1; nước 2; …` ở phần đầu phim khai báo thế cờ. Máy kiểm từng nước theo luật cờ tướng.
+- `co <thế> a[-b] [@bàn] [nhip=giây] [dom] [do=#màu] [den=#màu]`: đặt thế sau nước `a`, rồi tự đi tới nước `b`. `do`, `den` là màu tay áo người đi quân.
+- `! ban <bàn> [d= az= el= cot= hang= ha=]`: máy quay nhìn xuống bàn cờ, có thể nhắm vào một ô.
+- `== > Tên cảnh | …`: cắt thẳng, không mờ. Các cảnh này không tính là chương.
+- `~+x`: giữ nguyên khung hình thêm x giây sau câu thoại.
+- `chu <câu chữ>` rồi `! est` và `~6`: thẻ chữ trên nền giấy.
+- `dam <số> <nét mặt> kieu=quan|tau|cungnu|be|betau`, hoặc `dan: tau` ở phần đầu phim: chọn kiểu đám đông.
+- `moi: <câu chữ>`: dòng nhỏ dưới chữ kết phim, có viền để đọc rõ trên nền sáng.
+- `! ins <đạo cụ> ha=.24`: nâng vật lên giữa khung, không bị phụ đề che. `đạo cụ@x,z*cỡ^cao/xoay` nhận cả độ cao âm.
+- Bối cảnh `cocho thuyen`: thuyền nan hai người trên hồ, sàn thuyền ở độ cao 0; thêm `sao` để mặt nước đầy sao.
+- Đạo cụ mới trong `props8.js`: nén hương, bàn hương, bát hương, bàn thờ, giàn bầu, chõng tre, cành mai, chồng giấy, ngọc bội.

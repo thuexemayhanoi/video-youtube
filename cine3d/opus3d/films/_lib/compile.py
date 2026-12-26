@@ -31,7 +31,8 @@ for n, raw in enumerate(src, 1):
     if s == 'cast:': mode = 'cast'; continue
     if s.startswith('=='):
         mode = 'body'; p = [x.strip() for x in s.strip('= ').split('|')]
-        sc = {'name': p[0], 'set': p[1] if len(p) > 1 and p[1] else 'lang hut cay', 'time': p[2] if len(p) > 2 and p[2] else 'day', 'mood': p[3] if len(p) > 3 and p[3] else 'diu', 'seed': int(p[4]) if len(p) > 4 and p[4] else 0, 'intro': p[0].startswith('@intro')}
+        cat_ = p[0].startswith('>'); p[0] = p[0].lstrip('> ')   # '== > Tên' : cắt thẳng từ cảnh trước, không tối màn
+        sc = {'name': p[0], **({'cat': True} if cat_ else {}), 'set': p[1] if len(p) > 1 and p[1] else 'lang hut cay', 'time': p[2] if len(p) > 2 and p[2] else 'day', 'mood': p[3] if len(p) > 3 and p[3] else 'diu', 'seed': int(p[4]) if len(p) > 4 and p[4] else 0, 'intro': p[0].startswith('@intro')}
         (len(p) > 5 and p[5]) and sc.update(tone=p[5] if p[5] in TONG4 else die(n, 'tông màu lạ ' + p[5])); (lambda b: meta.get('vung') and 'v:' not in sc['set'] and b in ('nha','bep','lang','rung','song','ruong','ho','nui','cho','chua','dinh','bien','thanh','hut','cong','gieng','tre','nhago','nhangoi','laudai','tuyet') and sc.update(set=sc['set'] + ' v:' + meta['vung'] + (' bay:' + str((int(meta.get('bay', 0)) + sc['seed'] + ['lang','rung','song','ruong','ho','nui','cho','chua'].index(b)) % 6) if b in ('lang','rung','song','ruong','ho','nui','cho','chua') else '')))(sc['set'].split()[0]); sc['time'] in TIMES or die(n, 'giờ lạ ' + sc['time']); sc['mood'] in MOODS or die(n, 'nhạc lạ ' + sc['mood']); scenes.append(sc); items.append(('scene', n, len(scenes) - 1)); continue
     if mode == 'meta': k, v = s.split(':', 1); meta[k.strip()] = v.strip(); continue
     if mode == 'cast':
@@ -48,7 +49,9 @@ for n, raw in enumerate(src, 1):
         cast[cid] = c; continue
     if s[0] == '@': items.append(('stage', n, s[1:].strip())); continue
     if s[0] == '!': items.append(('shot', n, s[1:].split())); continue
+    if s.startswith('~+'): items.append(('hold', n, float(s[2:]))); continue   # giữ nguyên khung máy vừa rồi thêm x giây
     if s[0] == '~': items.append(('pause', n, float(s[1:]))); continue
+    if s.startswith('chu '): items.append(('card', n, s[4:].strip())); continue   # thẻ chữ giấy dó phủ kín khung ở dòng ~ kế tiếp
     if s.startswith('fx den'): scenes[-1]['den'] = float((s.split() + ['3'])[2]); continue
     if s.startswith('fx'): items.append(('fx', n, s[2:])); continue
     if s.startswith('p '): items.append(('prop', n, s[2:].split())); continue
@@ -80,7 +83,7 @@ json.dump({'segments': segs}, open(f'{D}/segs.json', 'w'), ensure_ascii=False, i
 DIR = json.load(open(f'{D}/direct.json')) if meta.get('thoai') == '2' and not FAKE and os.path.exists(f'{D}/direct.json') else {}   # thoại v2: khoảng chờ riêng từng câu
 PARTS = json.load(open(f'{D}/voice/parts.json')) if not FAKE and os.path.exists(f'{D}/voice/parts.json') else {}
 # ————— dòng thời gian —————
-t = 0.0; cur = {}; tracks = {k: [] for k in cast}; lines, props, fxs, crowds, shots, beats = [], [], [], [], [], []; si = -1; li = 0; openfx, oncefx, openprop, opencrowd = [], [], [], None; cos = []; nextshot = None; sc_start = 0
+t = 0.0; cur = {}; tracks = {k: [] for k in cast}; lines, props, fxs, crowds, shots, beats = [], [], [], [], [], []; si = -1; li = 0; openfx, oncefx, openprop, opencrowd = [], [], [], None; cos = []; cards = []; nextshot = None; sc_start = 0
 def close_seg(cid, tt):
     k = cur.get(cid)
     if k and k.get('open'): k['t1'] = fr(tt); k['open'] = False; tracks[cid].append({a: b for a, b in k.items() if a != 'open'})
@@ -112,8 +115,8 @@ pend_end = 0.0   # việc đi lại phải xong trước khi hết cảnh
 for it in items:
     k, n = it[0], it[1]
     if k == 'scene':
-        if si >= 0: t = max(t + (0 if scenes[si]['intro'] else 1.2 + GX), pend_end + .3); t = fr(t); end_scene(t); scenes[si]['t1'] = t
-        si = it[2]; scenes[si]['t0'] = fr(t); pend_end = t; t += 0 if scenes[si]['intro'] else 1.0 + GX; nextshot = None; prevwho = None; fresh = True   # fresh: chưa có câu nào trong cảnh → đạo cụ, đám đông, hiệu ứng có mặt ngay từ khung đầu
+        if si >= 0: t = max(t + (0 if scenes[si]['intro'] else .3 if scenes[it[2]].get('cat') else 1.2 + GX), pend_end + (.05 if scenes[it[2]].get('cat') else .3)); t = fr(t); end_scene(t); scenes[si]['t1'] = t
+        si = it[2]; scenes[si]['t0'] = fr(t); pend_end = t; t += 0 if scenes[si]['intro'] else .3 if scenes[si].get('cat') else 1.0 + GX; nextshot = None; prevwho = None; fresh = True   # fresh: chưa có câu nào trong cảnh → đạo cụ, đám đông, hiệu ứng có mặt ngay từ khung đầu
         if scenes[si]['intro']: t0i = scenes[si]['t0']; t = t0i + float(meta.get('introdur', 2.8))
     elif k == 'stage':
         t0 = scenes[si]['t0'] if not any(l['scene'] == si for l in lines) and not any(b['scene'] == si for b in beats) else t
@@ -171,24 +174,28 @@ for it in items:
             if x.startswith('-'):
                 for p in [p for p in openprop if p['name'] == x[1:]]: p['t1'] = fr(t0); props.append(p); openprop.remove(p)
                 continue
-            m = re.fullmatch(r'(\w+)@([\w.,-]+?)(?:\*([\d.]+))?(?:\^([\d.]+))?(?:/(-?\d+))?', x)
+            m = re.fullmatch(r'(\w+)@([\w.,-]+?)(?:\*([\d.]+))?(?:\^(-?[\d.]+))?(?:/(-?\d+))?', x)
             if not m: die(n, f'đạo cụ: {x}')
             m[1] in PROPS or die(n, 'đạo cụ lạ ' + m[1]); p = posxz(m[2], n) or die(n, x); openprop.append({'scene': si, 'name': m[1], 'x': p[0], 'z': p[1], 's': float(m[3] or 1), 'y': float(m[4] or 0), 'ry': float(m[5] or 0) * math.pi / 180, 't0': fr(t0)})
     elif k == 'crowd':
         t0 = scenes[si]['t0'] if t - scenes[si]['t0'] < .75 or meta.get('nguoi') == '2' and fresh else t
         if opencrowd: opencrowd['t1'] = fr(t0); crowds.append(opencrowd); opencrowd = None
         if it[2][0] != '0' or len(it[2]) > 1:
-            c = {'scene': si, 't0': fr(t0), 'n': int(it[2][0]), 'troop': 0}
+            c = {'scene': si, 't0': fr(t0), 'n': int(it[2][0]), 'troop': 0, **({'kieu': meta['dan']} if meta.get('dan') else {})}
             for x in it[2][1:]:
                 if x.startswith('linh='): c['troop'] = int(x[5:])
+                elif x.startswith('kieu='): c['kieu'] = x[5:]
                 elif x == 'hang': c['mode'] = 'hang'
                 elif x in EXPR: c['expr'] = x
                 elif x in POSE: c['pose'] = x
                 else: die(n, f'dam: {x}')
             opencrowd = c
+    elif k == 'card': cards.append({'text': it[2]})
+    elif k == 'hold':
+        t = fr(t + it[2]); beats[-1]['t1'] = t
     elif k == 'pause':
         fresh = False
-        a = fr(t); t = fr(t + it[2]); beats.append({'scene': si, 't0': a, 't1': t, 'who': None, 'shot': nextshot, 'text': '', 'dur': it[2]}); nextshot = None
+        a = fr(t); t = fr(t + it[2]); cards and 't0' not in cards[-1] and cards[-1].update(t0=a, t1=t); beats.append({'scene': si, 't0': a, 't1': t, 'who': None, 'shot': nextshot, 'text': '', 'dur': it[2]}); nextshot = None
     elif k == 'line':
         _, n, who, mods, text = it; d = dur[li]; fresh = False
         kw = apply_mods(mods, n) if mods else {}
@@ -353,6 +360,8 @@ if NEED > 0 and GX < GMAX - .15:
 F = {'title': meta['title'], 'kicker': meta.get('kicker', 'Cổ tích Việt Nam · Hoạt hình 3D'), 'slug': meta['slug'], 'seed': int(meta.get('seed', 1)), 'west': meta.get('west') == '1', 'troopCol': meta.get('troop'), 'end': meta.get('end'), 'the': meta.get('the'), 'mo': meta.get('mo'), 'vung': meta.get('vung'), 'dur': endt, 'fps': FPS,
      'cast': {k: {'type': c['type'], 'animal': c.get('animal', False), 'over': c['over'], 'voice': c['voice']} for k, c in cast.items()}, 'scenes': scenes, 'shots': shots, 'tracks': {k: v for k, v in tracks.items() if v}, 'lines': lines, 'fx': fxs, 'props': props, 'crowd': crowds}
 if meta.get('lang'): F['lang'] = meta['lang']
+if cards: F['chu'] = cards
+if meta.get('moi'): F['moi'] = meta['moi']   # dòng nhỏ dưới chữ kết
 TC = {k[6:]: v for k, v in meta.items() if k.startswith('theco.')}   # theco.C1: FEN | nước ; nước ; …
 if cos or TC: F['theco'] = {k: {'fen': v.split('|')[0].strip(), 'mv': [x.strip() for x in v.split('|')[1].split(';') if x.strip()] if '|' in v else []} for k, v in TC.items()}; F['co'] = cos
 if meta.get('nguoi') == '2': F['nguoi'] = 2   # mọi vai cũ dùng dáng người mới (gói 138)
