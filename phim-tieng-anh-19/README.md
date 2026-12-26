@@ -1,7 +1,10 @@
 # 19 phim tiếng Anh (EN-44 → EN-62)
 
-Đã xong **1/19 phim**. Mỗi thư mục có 3 tệp: phụ đề `.srt`, ảnh đại diện `.jpg`, SEO `.json` (tiêu đề, mô tả, chương, tags, hashtag). File MP4 gửi trong khung chat, không đưa lên repo.
+Đã xong **4/19 phim**. Mỗi thư mục có 3 tệp: phụ đề `.srt`, ảnh đại diện `.jpg`, SEO `.json` (tiêu đề, mô tả, chương, tags, hashtag). File MP4 gửi trong khung chat, không đưa lên repo.
 
 | Mã | Tiêu đề YouTube | Thời lượng | Thumbnail | Thư mục |
 |---|---|---|---|---|
+| EN-47 | The Golden Bird \| Fairy Tale Story in English | 14:24 | FOLLOW THE FOX | [EN-47_the-golden-bird](EN-47_the-golden-bird/) |
+| EN-49 | The Red Shoes \| Fairy Tale Story in English | 13:27 | DANCE UNTIL DAWN | [EN-49_the-red-shoes](EN-49_the-red-shoes/) |
 | EN-50 | The Happy Prince \| Classic Story in English | 12:16 | WHY IS HE CRYING? | [EN-50_the-happy-prince](EN-50_the-happy-prince/) |
+| EN-51 | The Oak and the Reed \| Aesop's Fable Story in English | 13:16 | BEND OR BREAK | [EN-51_the-oak-and-the-reed](EN-51_the-oak-and-the-reed/) |
