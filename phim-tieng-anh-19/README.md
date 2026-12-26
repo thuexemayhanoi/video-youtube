@@ -1,6 +1,6 @@
 # 19 phim tiếng Anh (EN-44 → EN-62)
 
-Đã xong **16/19 phim**. Mỗi thư mục có 3 tệp: phụ đề `.srt`, ảnh đại diện `.jpg`, SEO `.json` (tiêu đề, mô tả, chương, tags, hashtag). File MP4 gửi trong khung chat, không đưa lên repo.
+Đã xong **17/19 phim**. Mỗi thư mục có 3 tệp: phụ đề `.srt`, ảnh đại diện `.jpg`, SEO `.json` (tiêu đề, mô tả, chương, tags, hashtag). File MP4 gửi trong khung chat, không đưa lên repo.
 
 | Mã | Tiêu đề YouTube | Thời lượng | Thumbnail | Thư mục |
 |---|---|---|---|---|
@@ -20,3 +20,4 @@
 | EN-57 | The White Snake \| Fairy Tale Story in English | 12:36 | THE SECRET DISH | [EN-57_the-white-snake](EN-57_the-white-snake/) |
 | EN-59 | King Midas and the Golden Touch \| Greek Myth Story in English | 14:45 | DON'T TOUCH! | [EN-59_king-midas-and-the-golden-touch](EN-59_king-midas-and-the-golden-touch/) |
 | EN-61 | Snow-White and Rose-Red \| Fairy Tale Story in English | 12:41 | A BEAR AT THE DOOR | [EN-61_snow-white-and-rose-red](EN-61_snow-white-and-rose-red/) |
+| EN-62 | The King of the Golden Mountain \| Fairy Tale Story in English | 13:29 | DON'T SAY A WORD | [EN-62_the-king-of-the-golden-mountain](EN-62_the-king-of-the-golden-mountain/) |
