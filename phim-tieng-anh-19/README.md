@@ -1,6 +1,6 @@
 # 19 phim tiếng Anh (EN-44 → EN-62)
 
-Đã xong **14/19 phim**. Mỗi thư mục có 3 tệp: phụ đề `.srt`, ảnh đại diện `.jpg`, SEO `.json` (tiêu đề, mô tả, chương, tags, hashtag). File MP4 gửi trong khung chat, không đưa lên repo.
+Đã xong **15/19 phim**. Mỗi thư mục có 3 tệp: phụ đề `.srt`, ảnh đại diện `.jpg`, SEO `.json` (tiêu đề, mô tả, chương, tags, hashtag). File MP4 gửi trong khung chat, không đưa lên repo.
 
 | Mã | Tiêu đề YouTube | Thời lượng | Thumbnail | Thư mục |
 |---|---|---|---|---|
@@ -18,3 +18,4 @@
 | EN-55 | The Frog and the Ox \| Aesop's Fable Story in English | 12:56 | TOO BIG! | [EN-55_the-frog-and-the-ox](EN-55_the-frog-and-the-ox/) |
 | EN-56 | The Elves and the Shoemaker \| Fairy Tale Story in English | 12:51 | WHO MADE THE SHOES? | [EN-56_the-elves-and-the-shoemaker](EN-56_the-elves-and-the-shoemaker/) |
 | EN-57 | The White Snake \| Fairy Tale Story in English | 12:36 | THE SECRET DISH | [EN-57_the-white-snake](EN-57_the-white-snake/) |
+| EN-59 | King Midas and the Golden Touch \| Greek Myth Story in English | 14:45 | DON'T TOUCH! | [EN-59_king-midas-and-the-golden-touch](EN-59_king-midas-and-the-golden-touch/) |
