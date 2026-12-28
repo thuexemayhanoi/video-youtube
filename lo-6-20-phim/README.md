@@ -1,6 +1,6 @@
 # Lô 6: 20 phim Mây Ngũ Sắc
 
-Đã xong **14/20 phim**, đã tải lên YouTube qua API và hẹn giờ 21:30 mỗi ngày (giờ Việt Nam). Mỗi thư mục có phụ đề `.srt`, ảnh đại diện `.jpg`, SEO `.json`.
+Đã xong **20/20 phim**, trong đó 14 phim đã tải lên YouTube và hẹn giờ 21:30 (giờ Việt Nam); phim chưa có mã video là phim chủ kênh tự tải. Mỗi thư mục có phụ đề `.srt`, ảnh đại diện `.jpg`, SEO `.json`.
 
 | Mã | Tiêu đề YouTube | Thời lượng | Công khai lúc | Video | Thư mục |
 |---|---|---|---|---|---|
@@ -17,4 +17,10 @@
 | MN2-183 | Vasilisa Xinh Đẹp Và Phù Thủy Baba Yaga \| Cổ Tích Nga Hoạt Hình 3D | 08:36 | 21:30 28/01/2027 | s_lWMy9nCkk | [mở](MN2-183_vasilisa-va-con-bup-be/) |
 | MN2-152 | Sự Tích Mặt Trời Và Mặt Trăng: Hai Anh Em Và Con Hổ \| Cổ Tích Hàn Quốc 3D | 08:36 | 21:30 29/01/2027 | RpGZbN_mP5U | [mở](MN2-152_mat-troi-mat-trang-han-quoc/) |
 | MN2-193 | Cá Chép Hóa Rồng: Vượt Vũ Môn Tranh Tài \| Truyền Thuyết Việt Nam 3D | 08:36 | 21:30 30/01/2027 | Wy_lib-gDaQ | [mở](MN2-193_ca-chep-hoa-rong/) |
+| MN2-169 | Ấm Trà Bunbuku: Chú Lửng Hóa Thành Ấm Trà \| Cổ Tích Nhật Bản Hoạt Hình 3D | 08:36 | 21:30 31/01/2027 | chủ kênh tự tải | [mở](MN2-169_am-tra-bunbuku/) |
 | MN2-153 | Hậu Nghệ Bắn Mặt Trời: Mười Mặt Trời Trên Cao \| Truyện Cổ Trung Hoa 3D | 08:37 | 21:30 01/02/2027 | lmB9V75ukuI | [mở](MN2-153_hau-nghe-ban-mat-troi/) |
+| MN2-198 | Câu Chuyện Bó Đũa: Bài Học Đoàn Kết Của Cha \| Truyện Ngụ Ngôn Hoạt Hình 3D | 08:36 | 21:30 02/02/2027 | chủ kênh tự tải | [mở](MN2-198_cau-chuyen-bo-dua/) |
+| MN2-199 | Hai Anh Em Tốt Bụng: Những Bó Lúa Trong Đêm \| Cổ Tích Hàn Quốc 3D | 08:36 | 21:30 03/02/2027 | chủ kênh tự tải | [mở](MN2-199_hai-anh-em-tot-bung/) |
+| MN2-195 | Sự Tích Hoa Đào: Hai Vị Thần Gác Cây Trừ Quỷ \| Cổ Tích Việt Nam 3D | 08:37 | 21:30 04/02/2027 | chủ kênh tự tải | [mở](MN2-195_su-tich-hoa-dao/) |
+| MN2-196 | Sự Tích Con Niên: Vì Sao Tết Đốt Pháo, Treo Đỏ? \| Truyện Cổ Trung Hoa 3D | 08:37 | 21:30 05/02/2027 | chủ kênh tự tải | [mở](MN2-196_su-tich-con-nien/) |
+| MN2-194 | Sự Tích Hoa Mai Vàng: Cô Bé Mai Diệt Quái Cứu Làng \| Cổ Tích Việt Nam 3D | 08:36 | 21:30 06/02/2027 | chủ kênh tự tải | [mở](MN2-194_su-tich-hoa-mai-vang/) |
