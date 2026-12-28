@@ -1,6 +1,6 @@
 # 85 phim tiếng Anh (EN-063 → EN-147)
 
-Đã xong **80/85 phim**. Mỗi thư mục có 3 tệp: phụ đề `.srt`, ảnh đại diện `.jpg`, SEO `.json` (tiêu đề, mô tả, chương, tags, hashtag). File MP4 gửi trong khung chat, không đưa lên repo.
+Đã xong **85/85 phim**. Mỗi thư mục có 3 tệp: phụ đề `.srt`, ảnh đại diện `.jpg`, SEO `.json` (tiêu đề, mô tả, chương, tags, hashtag). File MP4 gửi trong khung chat, không đưa lên repo.
 
 | Mã | Tiêu đề YouTube | Thời lượng | Thumbnail | Thư mục |
 |---|---|---|---|---|
@@ -70,6 +70,11 @@
 | EN-126 | The Lion and the Clever Hare \| Tale from India | 09:23 | THERE'S ANOTHER LION?! | [EN-126_the-lion-and-the-clever-hare](EN-126_the-lion-and-the-clever-hare/) |
 | EN-127 | Four Friends in the Forest \| Tale from India | 09:30 | DON'T MOVE A MUSCLE! | [EN-127_four-friends-in-the-forest](EN-127_four-friends-in-the-forest/) |
 | EN-128 | The Turtle Who Couldn't Stop Talking \| 3D Fable | 09:26 | DON'T SAY A WORD! | [EN-128_the-turtle-who-couldnt-stop-talking](EN-128_the-turtle-who-couldnt-stop-talking/) |
+| EN-129 | The Three Scholars and the Lion \| Tale from India | 09:44 | PLEASE DON'T WAKE IT UP! | [EN-129_the-three-scholars-and-the-lion](EN-129_the-three-scholars-and-the-lion/) |
+| EN-130 | Akbar and Birbal: The Emperor's Riddles \| 3D Stories | 10:20 | THE EMPEROR'S RIDDLES | [EN-130_akbar-and-birbal](EN-130_akbar-and-birbal/) |
+| EN-131 | Tenali Rama and the Cat Who Hated Milk \| 3D Story | 10:05 | A CAT WHO'S SCARED OF MILK? | [EN-131_tenali-rama-and-the-cat-who-hated-milk](EN-131_tenali-rama-and-the-cat-who-hated-milk/) |
+| EN-132 | Savitri and the God of Death \| Indian Legend | 09:43 | SHE WON'T LET HIM GO! | [EN-132_savitri-and-the-god-of-death](EN-132_savitri-and-the-god-of-death/) |
+| EN-133 | The Rabbit in the Moon \| Tale from India | 09:24 | WHO'S THAT IN THE MOON? | [EN-133_the-rabbit-in-the-moon](EN-133_the-rabbit-in-the-moon/) |
 | EN-134 | Anansi and the Pot of Wisdom \| 3D Tale | 09:22 | ALL THE WISDOM IN ONE POT! | [EN-134_anansi-and-the-pot-of-wisdom](EN-134_anansi-and-the-pot-of-wisdom/) |
 | EN-135 | Why the Sky Is So Far Away \| Nigerian Tale | 10:05 | THEY ATE THE SKY! | [EN-135_why-the-sky-is-so-far-away](EN-135_why-the-sky-is-so-far-away/) |
 | EN-136 | Tiddalik, the Frog Who Drank All the Water \| 3D Story | 10:16 | MAKE HIM LAUGH! | [EN-136_tiddalik-the-thirsty-frog](EN-136_tiddalik-the-thirsty-frog/) |
