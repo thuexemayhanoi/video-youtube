@@ -1,6 +1,6 @@
 # 85 phim tiếng Anh (EN-063 → EN-147)
 
-Đã xong **44/85 phim**. Mỗi thư mục có 3 tệp: phụ đề `.srt`, ảnh đại diện `.jpg`, SEO `.json` (tiêu đề, mô tả, chương, tags, hashtag). File MP4 gửi trong khung chat, không đưa lên repo.
+Đã xong **70/85 phim**. Mỗi thư mục có 3 tệp: phụ đề `.srt`, ảnh đại diện `.jpg`, SEO `.json` (tiêu đề, mô tả, chương, tags, hashtag). File MP4 gửi trong khung chat, không đưa lên repo.
 
 | Mã | Tiêu đề YouTube | Thời lượng | Thumbnail | Thư mục |
 |---|---|---|---|---|
@@ -39,6 +39,7 @@
 | EN-095 | Kintaro, the Golden Boy \| Japanese Folk Tale in English | 12:03 | HE WRESTLED A BEAR! | [EN-095_kintaro-the-golden-boy](EN-095_kintaro-the-golden-boy/) |
 | EN-096 | The Tongue-Cut Sparrow \| Japanese Folk Tale in English | 10:49 | BIG BASKET OR SMALL? | [EN-096_the-tongue-cut-sparrow](EN-096_the-tongue-cut-sparrow/) |
 | EN-097 | Bunbuku, the Dancing Teakettle \| Japanese Folk Tale | 08:40 | THE KETTLE HAS LEGS! | [EN-097_bunbuku-the-dancing-teakettle](EN-097_bunbuku-the-dancing-teakettle/) |
+| EN-098 | The Rolling Rice Ball \| Japanese Folk Tale in English | 10:19 | THE HOLE IS SINGING! | [EN-098_the-rolling-rice-ball](EN-098_the-rolling-rice-ball/) |
 | EN-099 | The Old Man Who Made the Trees Bloom \| Japanese Folk Tale | 09:25 | FLOWERS IN THE SNOW | [EN-099_the-old-man-who-made-the-trees-bloom](EN-099_the-old-man-who-made-the-trees-bloom/) |
 | EN-100 | Nuwa Mends the Sky \| Chinese Myth Story in English | 09:53 | THE SKY IS BROKEN! | [EN-100_nuwa-mends-the-sky](EN-100_nuwa-mends-the-sky/) |
 | EN-101 | Hou Yi and the Ten Suns \| Chinese Myth Story | 09:14 | TEN SUNS IN THE SKY! | [EN-101_hou-yi-and-the-ten-suns](EN-101_hou-yi-and-the-ten-suns/) |
@@ -46,5 +47,30 @@
 | EN-103 | Monkey King and the Flaming Mountain \| 3D Animated Story | 09:28 | 800 MILES OF FIRE! | [EN-103_the-flaming-mountain](EN-103_the-flaming-mountain/) |
 | EN-104 | The Butterfly Lovers \| Chinese Legend Story in English | 09:51 | HE NEVER GUESSED | [EN-104_the-butterfly-lovers](EN-104_the-butterfly-lovers/) |
 | EN-105 | Judge Bao and the Forgotten Promise \| Chinese Legend | 10:15 | TWO WORDS. ONE BIG LIE. | [EN-105_judge-bao-and-the-forgotten-promise](EN-105_judge-bao-and-the-forgotten-promise/) |
+| EN-106 | The Old Man Who Lost His Horse \| Chinese Fable | 09:52 | GOOD LUCK? BAD LUCK? | [EN-106_the-old-man-who-lost-his-horse](EN-106_the-old-man-who-lost-his-horse/) |
+| EN-107 | The Old Man Who Moved the Mountains \| Chinese Fable | 09:23 | HE'S DIGGING UP A MOUNTAIN! | [EN-107_the-old-man-who-moved-the-mountains](EN-107_the-old-man-who-moved-the-mountains/) |
+| EN-108 | The Farmer Who Waited for a Rabbit \| Chinese Fable | 09:00 | HE'S WAITING FOR A RABBIT | [EN-108_waiting-for-the-rabbit](EN-108_waiting-for-the-rabbit/) |
 | EN-109 | Three Stories About Loving Your Parents \| Chinese Legends | 10:28 | SEVENTY, AND STILL THEIR BOY | [EN-109_three-stories-about-loving-your-parents](EN-109_three-stories-about-loving-your-parents/) |
+| EN-110 | The Princess with a Thousand Hands \| Legend of Guanyin | 10:06 | A THOUSAND HANDS | [EN-110_the-princess-with-a-thousand-hands](EN-110_the-princess-with-a-thousand-hands/) |
 | EN-111 | Mulian Saves His Mother \| Buddhist Legend | 10:01 | THE RICE TURNED TO FIRE | [EN-111_mulian-saves-his-mother](EN-111_mulian-saves-his-mother/) |
+| EN-112 | The Sun, the Moon and the Tiger \| Korean Folk Tale | 09:30 | THAT'S NOT MAMA! | [EN-112_the-sun-the-moon-and-the-tiger](EN-112_the-sun-the-moon-and-the-tiger/) |
+| EN-113 | Shim Cheong, the Blind Man's Daughter \| Korean Tale | 11:09 | SHE'S IN THE FLOWER! | [EN-113_shim-cheong-the-blind-mans-daughter](EN-113_shim-cheong-the-blind-mans-daughter/) |
+| EN-114 | Two Brothers and the Rice in the Night \| Korean Tale | 09:09 | WHO TOOK MY RICE? | [EN-114_two-brothers-and-the-rice-in-the-night](EN-114_two-brothers-and-the-rice-in-the-night/) |
+| EN-115 | The Town Mouse and the Country Mouse \| Aesop's Fable | 08:31 | RUN FIRST, CHEW LATER! | [EN-115_the-town-mouse-and-the-country-mouse](EN-115_the-town-mouse-and-the-country-mouse/) |
+| EN-116 | The Fox and the Stork \| Aesop's Fable Story in English | 09:38 | SOUP FOR A LONG BEAK? | [EN-116_the-fox-and-the-stork](EN-116_the-fox-and-the-stork/) |
+| EN-117 | The Milkmaid and Her Pail \| Aesop's Fable Story in English | 08:24 | 80 CHICKENS IN ONE PAIL! | [EN-117_the-milkmaid-and-her-pail](EN-117_the-milkmaid-and-her-pail/) |
+| EN-118 | The Goose That Laid the Golden Eggs \| 3D Fable | 09:25 | ONE A DAY ISN'T ENOUGH? | [EN-118_the-goose-that-laid-the-golden-eggs](EN-118_the-goose-that-laid-the-golden-eggs/) |
+| EN-119 | The Fox and the Crow \| Aesop's Fable Story in English | 09:47 | SING FOR ME, CROW! | [EN-119_the-fox-and-the-crow](EN-119_the-fox-and-the-crow/) |
+| EN-120 | The Wind and the Sun \| Aesop's Fable Story in English | 09:33 | WHO'S STRONGER? | [EN-120_the-wind-and-the-sun](EN-120_the-wind-and-the-sun/) |
+| EN-121 | The Crow and the Pitcher \| Aesop's Fable Story in English | 09:07 | HOW CAN HE DRINK? | [EN-121_the-crow-and-the-pitcher](EN-121_the-crow-and-the-pitcher/) |
+| EN-122 | The Bundle of Chopsticks \| 3D Fable | 09:13 | WHO CAN BREAK IT? | [EN-122_the-bundle-of-chopsticks](EN-122_the-bundle-of-chopsticks/) |
+| EN-124 | The Monkey and the Crocodile \| Tale from India | 12:03 | I LEFT MY HEART AT HOME! | [EN-124_the-monkey-and-the-crocodile](EN-124_the-monkey-and-the-crocodile/) |
+| EN-125 | The Heron and the Crab \| 3D Fable | 13:43 | WHY IS HE CRYING? | [EN-125_the-heron-and-the-crab](EN-125_the-heron-and-the-crab/) |
+| EN-126 | The Lion and the Clever Hare \| Tale from India | 09:23 | THERE'S ANOTHER LION?! | [EN-126_the-lion-and-the-clever-hare](EN-126_the-lion-and-the-clever-hare/) |
+| EN-127 | Four Friends in the Forest \| Tale from India | 09:30 | DON'T MOVE A MUSCLE! | [EN-127_four-friends-in-the-forest](EN-127_four-friends-in-the-forest/) |
+| EN-128 | The Turtle Who Couldn't Stop Talking \| 3D Fable | 09:26 | DON'T SAY A WORD! | [EN-128_the-turtle-who-couldnt-stop-talking](EN-128_the-turtle-who-couldnt-stop-talking/) |
+| EN-134 | Anansi and the Pot of Wisdom \| 3D Tale | 09:22 | ALL THE WISDOM IN ONE POT! | [EN-134_anansi-and-the-pot-of-wisdom](EN-134_anansi-and-the-pot-of-wisdom/) |
+| EN-135 | Why the Sky Is So Far Away \| Nigerian Tale | 10:05 | THEY ATE THE SKY! | [EN-135_why-the-sky-is-so-far-away](EN-135_why-the-sky-is-so-far-away/) |
+| EN-136 | Tiddalik, the Frog Who Drank All the Water \| 3D Story | 10:16 | MAKE HIM LAUGH! | [EN-136_tiddalik-the-thirsty-frog](EN-136_tiddalik-the-thirsty-frog/) |
+| EN-137 | Malin Kundang, the Son Who Turned to Stone \| 3D Story | 09:43 | SHE'S NOT MY MOTHER? | [EN-137_malin-kundang](EN-137_malin-kundang/) |
+| EN-143 | The Star Money \| Grimm Tale | 09:18 | THE STARS ARE FALLING! | [EN-143_the-star-money](EN-143_the-star-money/) |
