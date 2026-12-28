@@ -50,6 +50,7 @@ for i, s in enumerate(S):
     lid = f'l{i:03d}'; d = D[lid]; buf = []; marks = []; pos = 0; parts = split(s['text'])
     for j, x in enumerate(parts):
         say = re.sub(r'[—–]\s*$', ',', x).lstrip('… '); tagged = (d['tag'] + ' ' + say) if d.get('tag') and j == 0 else say; C = []
+        if not re.search(r'\w', say): w = np.zeros(int(.6 * SR), np.float32); REP.append([lid, x, d['want'], 0, 0, 0, 0]); buf.append(w); marks.append([round(pos, 3), round(pos + .6, 3), x]); pos += .6; continue   # câu chỉ có dấu lặng: im thật, không để máy đọc bừa
         for k in range(d['takes']):
             w = synth(tagged, s['voice'], 4100 + 977 * k + 13 * i + j, .8 if k == 0 else 1.05); q0 = time.time(); f0, rg = feat(w); T_['f0'] += time.time() - q0; C.append([None, f0, rg, w, k])
         mf = np.mean([c[1] for c in C]); q = {'hi': lambda c: c[2] + .8 * (c[1] - mf), 'lo': lambda c: -.7 * c[2] - (c[1] - mf), 'mid': lambda c: -abs(c[2] - np.median([z[2] for z in C]))}[d['want']]; lim = .15 if len(say.split()) > 4 else .3
