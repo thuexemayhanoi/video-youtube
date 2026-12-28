@@ -1,6 +1,6 @@
 # 85 phim tiếng Anh (EN-063 → EN-147)
 
-Đã xong **70/85 phim**. Mỗi thư mục có 3 tệp: phụ đề `.srt`, ảnh đại diện `.jpg`, SEO `.json` (tiêu đề, mô tả, chương, tags, hashtag). File MP4 gửi trong khung chat, không đưa lên repo.
+Đã xong **80/85 phim**. Mỗi thư mục có 3 tệp: phụ đề `.srt`, ảnh đại diện `.jpg`, SEO `.json` (tiêu đề, mô tả, chương, tags, hashtag). File MP4 gửi trong khung chat, không đưa lên repo.
 
 | Mã | Tiêu đề YouTube | Thời lượng | Thumbnail | Thư mục |
 |---|---|---|---|---|
@@ -64,6 +64,7 @@
 | EN-120 | The Wind and the Sun \| Aesop's Fable Story in English | 09:33 | WHO'S STRONGER? | [EN-120_the-wind-and-the-sun](EN-120_the-wind-and-the-sun/) |
 | EN-121 | The Crow and the Pitcher \| Aesop's Fable Story in English | 09:07 | HOW CAN HE DRINK? | [EN-121_the-crow-and-the-pitcher](EN-121_the-crow-and-the-pitcher/) |
 | EN-122 | The Bundle of Chopsticks \| 3D Fable | 09:13 | WHO CAN BREAK IT? | [EN-122_the-bundle-of-chopsticks](EN-122_the-bundle-of-chopsticks/) |
+| EN-123 | Grandfather's Wooden Bowl \| Grimm Tale | 09:48 | WHY IS GRANDPA ALONE? | [EN-123_grandfathers-wooden-bowl](EN-123_grandfathers-wooden-bowl/) |
 | EN-124 | The Monkey and the Crocodile \| Tale from India | 12:03 | I LEFT MY HEART AT HOME! | [EN-124_the-monkey-and-the-crocodile](EN-124_the-monkey-and-the-crocodile/) |
 | EN-125 | The Heron and the Crab \| 3D Fable | 13:43 | WHY IS HE CRYING? | [EN-125_the-heron-and-the-crab](EN-125_the-heron-and-the-crab/) |
 | EN-126 | The Lion and the Clever Hare \| Tale from India | 09:23 | THERE'S ANOTHER LION?! | [EN-126_the-lion-and-the-clever-hare](EN-126_the-lion-and-the-clever-hare/) |
@@ -73,4 +74,13 @@
 | EN-135 | Why the Sky Is So Far Away \| Nigerian Tale | 10:05 | THEY ATE THE SKY! | [EN-135_why-the-sky-is-so-far-away](EN-135_why-the-sky-is-so-far-away/) |
 | EN-136 | Tiddalik, the Frog Who Drank All the Water \| 3D Story | 10:16 | MAKE HIM LAUGH! | [EN-136_tiddalik-the-thirsty-frog](EN-136_tiddalik-the-thirsty-frog/) |
 | EN-137 | Malin Kundang, the Son Who Turned to Stone \| 3D Story | 09:43 | SHE'S NOT MY MOTHER? | [EN-137_malin-kundang](EN-137_malin-kundang/) |
+| EN-138 | Timun Mas, the Golden Cucumber Girl \| 3D Story | 09:50 | RUN, TIMUN, RUN! | [EN-138_timun-mas-the-golden-cucumber-girl](EN-138_timun-mas-the-golden-cucumber-girl/) |
+| EN-139 | Kancil, the Clever Mouse Deer \| 3D Tale | 09:24 | WHY IS HE COUNTING US? | [EN-139_kancil-the-clever-mouse-deer](EN-139_kancil-the-clever-mouse-deer/) |
+| EN-140 | Xieng Mieng and the King in the Pond \| 3D Story | 09:28 | TRICK ME IF YOU CAN! | [EN-140_xieng-mieng-and-the-king-in-the-pond](EN-140_xieng-mieng-and-the-king-in-the-pond/) |
+| EN-141 | Nasreddin Hodja and the Hungry Coat \| 3D Stories | 09:56 | EAT, MY COAT, EAT! | [EN-141_nasreddin-hodja](EN-141_nasreddin-hodja/) |
+| EN-142 | Straw Hats for the Jizo Statues \| Japanese Tale | 10:30 | FIVE HATS, SIX HEADS! | [EN-142_straw-hats-for-the-jizo-statues](EN-142_straw-hats-for-the-jizo-statues/) |
 | EN-143 | The Star Money \| Grimm Tale | 09:18 | THE STARS ARE FALLING! | [EN-143_the-star-money](EN-143_the-star-money/) |
+| EN-144 | The Little Fir Tree \| Andersen Fairy Tale | 09:34 | WHY IS HE IN THE ATTIC? | [EN-144_the-little-fir-tree](EN-144_the-little-fir-tree/) |
+| EN-145 | Snegurochka, the Snow Girl \| Russian Tale | 09:44 | WHERE ARE HER FOOTPRINTS? | [EN-145_snegurochka-the-snow-girl](EN-145_snegurochka-the-snow-girl/) |
+| EN-146 | Saint Nicholas and the Three Bags of Gold \| 3D Story | 10:02 | WHO'S ON THE ROOF? | [EN-146_saint-nicholas-and-the-three-bags-of-gold](EN-146_saint-nicholas-and-the-three-bags-of-gold/) |
+| EN-147 | A Christmas Carol \| Charles Dickens | 10:10 | THREE SPIRITS TONIGHT! | [EN-147_a-christmas-carol](EN-147_a-christmas-carol/) |
