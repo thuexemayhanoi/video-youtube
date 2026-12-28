@@ -1,6 +1,6 @@
 # Lô 7: 40 phim cuối Mây Ngũ Sắc
 
-Đã xong **19/40 phim**. File MP4 gửi trong phiên chat theo số thứ tự, chủ kênh tự tải lên YouTube. Mỗi thư mục có phụ đề `.srt`, ảnh đại diện `.jpg`, SEO `.json`. Ngày đăng là ĐỀ XUẤT (21:30 giờ Việt Nam).
+Đã xong **30/40 phim**. File MP4 gửi trong phiên chat theo số thứ tự, chủ kênh tự tải lên YouTube. Mỗi thư mục có phụ đề `.srt`, ảnh đại diện `.jpg`, SEO `.json`. Ngày đăng là ĐỀ XUẤT (21:30 giờ Việt Nam).
 
 | STT | File MP4 | Mã | Tiêu đề YouTube | Thời lượng | Ngày đăng đề xuất | Thư mục |
 |---|---|---|---|---|---|---|
@@ -19,7 +19,18 @@
 | 13 | 13_19-02_Pham-Ngu-Lao.mp4 | MN2-175 | Phạm Ngũ Lão: Chàng Trai Đan Sọt Làng Phù Ủng \| Lịch Sử Việt Nam 3D | 08:55 | 19/02/2027 | [mở](MN2-175_pham-ngu-lao-dan-sot/) |
 | 14 | 14_20-02_Su-Tich-Ca-Ong.mp4 | MN2-161 | Sự Tích Cá Ông: Cá Voi Cứu Người Giữa Bão \| Cổ Tích Việt Nam Hoạt Hình 3D | 08:36 | 20/02/2027 | [mở](MN2-161_su-tich-ca-ong-ca-voi-cuu-nguoi/) |
 | 15 | 15_21-02_Tho-San-Va-Mu-Chang.mp4 | MN2-165 | Người Thợ Săn Và Mụ Chằng: Đấu Trí Giữa Rừng Sâu \| Cổ Tích Việt Nam 3D | 08:36 | 21/02/2027 | [mở](MN2-165_chang-tho-san-va-mu-chang/) |
+| 16 | 16_22-02_Gai-Ngoan-Day-Chong.mp4 | MN2-181 | Gái Ngoan Dạy Chồng: Người Vợ Khéo Cảm Hóa \| Cổ Tích Việt Nam Hoạt Hình 3D | 08:36 | 22/02/2027 | [mở](MN2-181_gai-ngoan-day-chong/) |
+| 17 | 17_23-02_Dam-Diong.mp4 | MN2-171 | Dăm Diông: Người Anh Hùng Của Núi Rừng Ba Na \| Truyền Thuyết Việt Nam 3D | 08:36 | 23/02/2027 | [mở](MN2-171_anh-hung-dam-diong/) |
 | 18 | 18_24-02_Nang-Khay.mp4 | MN2-170 | Nàng Kháy: Cô Gái Sinh Ra Từ Quả Trứng \| Cổ Tích Việt Nam Hoạt Hình 3D | 08:36 | 24/02/2027 | [mở](MN2-170_nang-khay-co-gai-trong-qua-trung/) |
 | 19 | 19_25-02_Thu-Huon.mp4 | MN2-159 | Sự Tích Sông Nhà Bè: Thủ Huồn Và Chiếc Gông Âm Phủ \| Cổ Tích Việt Nam 3D | 08:37 | 25/02/2027 | [mở](MN2-159_thu-huon-su-tich-song-nha-be/) |
 | 20 | 20_26-02_Tu-Dao-Hanh.mp4 | MN2-133 | Từ Đạo Hạnh: Thiền Sư Của Chùa Láng, Chùa Thầy \| Truyền Thuyết Việt Nam 3D | 08:36 | 26/02/2027 | [mở](MN2-133_tu-dao-hanh-cay-gay-nguoc-dong/) |
+| 21 | 21_27-02_Su-Tich-Khan-Tang.mp4 | MN2-119 | Sự Tích Khăn Tang: Vì Sao Để Tang Cha Mẹ? \| Cổ Tích Việt Nam Hoạt Hình 3D | 08:36 | 27/02/2027 | [mở](MN2-119_su-tich-khan-tang/) |
+| 22 | 22_05-06_Tiddalik.mp4 | MN2-052 | Chú Ếch Tiddalik Khát Nước: Uống Cạn Sông Hồ \| Truyền Thuyết Hoạt Hình 3D | 08:36 | 05/06/2027 | [mở](MN2-052_tiddalik-chu-ech-uong-can-song-ho/) |
+| 23 | 23_08-06_Tet-Doan-Ngo.mp4 | MN2-055 | Sự Tích Tết Đoan Ngọ: Ông Lão Đôi Truân Diệt Sâu Bọ \| Cổ Tích Việt Nam 3D | 08:36 | 08/06/2027 | [mở](MN2-055_su-tich-tet-doan-ngo/) |
+| 24 | 24_28-06_Ong-Lao-Lam-Gi-Cung-Dung.mp4 | MN2-075 | Ông Lão Làm Gì Cũng Đúng: Đổi Ngựa Lấy Túi Táo \| Truyện Cổ Andersen 3D | 08:36 | 28/06/2027 | [mở](MN2-075_ong-lao-lam-gi-cung-dung/) |
 | 25 | 25_12-08_Malin-Kundang.mp4 | MN2-120 | Malin Kundang: Đứa Con Bất Hiếu Hóa Đá \| Cổ Tích Indonesia Hoạt Hình 3D | 08:37 | 12/08/2027 | [mở](MN2-120_malin-kundang-dua-con-hoa-da/) |
+| 26 | 26_13-08_Chiec-Bat-Go.mp4 | MN2-121 | Ông Cụ Và Đứa Cháu: Chiếc Bát Gỗ Trong Góc Nhà \| Truyện Cổ Grimm 3D | 08:36 | 13/08/2027 | [mở](MN2-121_ong-cu-va-dua-chau-chiec-bat-go/) |
+| 27 | 27_14-08_Nhi-Thap-Tu-Hieu.mp4 | MN2-122 | Nhị Thập Tứ Hiếu: Những Tấm Gương Hiếu Thảo \| Truyện Cổ Trung Hoa 3D | 08:36 | 14/08/2027 | [mở](MN2-122_nhi-thap-tu-hieu-guong-hieu-thao/) |
+| 28 | 28_15-08_Shim-Cheong.mp4 | MN2-123 | Nàng Shim Cheong: Người Con Gái Hiếu Thảo \| Cổ Tích Hàn Quốc Hoạt Hình 3D | 09:31 | 15/08/2027 | [mở](MN2-123_nang-shim-cheong-vi-doi-mat-cua-cha/) |
+| 29 | 29_16-08_Muc-Kien-Lien.mp4 | MN2-124 | Mục Kiền Liên Cứu Mẹ: Sự Tích Lễ Vu Lan \| Truyện Phật Giáo Hoạt Hình 3D | 08:37 | 16/08/2027 | [mở](MN2-124_muc-kien-lien-cuu-me-su-tich-vu-lan/) |
+| 30 | 30_17-08_Quan-Am-Dieu-Thien.mp4 | MN2-125 | Quan Âm Diệu Thiện: Nàng Công Chúa Nghìn Tay Nghìn Mắt \| Truyện Phật Giáo 3D | 08:36 | 17/08/2027 | [mở](MN2-125_cong-chua-dieu-thien-nghin-mat-nghin-tay/) |
