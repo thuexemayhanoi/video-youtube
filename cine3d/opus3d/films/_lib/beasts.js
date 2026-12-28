@@ -155,7 +155,7 @@ export function makeBeast(S, kind, o = {}) {
 export function makeSnake(S, o = {}) {
   const { mk, group, M, G } = S; const C = { body: '#4a8a2a', belly: '#d8d08a', pattern: '#2a5a1a', iris: '#e8c020', ...(o.colors || {}) };
   const root = group({ name: 'snake' }); const N = 30, len = 2.2, segs = [];
-  for (let i = 0; i < N; i++) { const r = .055 * Math.sin(Math.PI * (i + 2) / (N + 3)) ** .6 + .012; const g = group({ parent: root });
+  for (let i = 0; i < N; i++) { const r = Math.max(.055 * Math.sin(Math.PI * (i + 2) / (N + 3)) ** .6 + .012, i > N * .7 ? .05 : 0); const g = group({ parent: root });
     mk(G.sphere(r, 14, 10), M('skin', i % 4 === 1 ? C.pattern : C.body), { s: [1, .82, 1.6], parent: g, outline: i % 3 === 0 });
     segs.push({ g, r }); }
   const head = group({ parent: root }); const hm = group({ parent: head });
@@ -167,11 +167,11 @@ export function makeSnake(S, o = {}) {
   const a = { kind: 'snake', root, J, beast: true, size: .35, props: {} };
   a.animate = (t, s = {}) => {
     const coil = s.coil ?? 0, prog = s.slither ?? t * .8;
-    const pts = [];
-    for (let i = 0; i <= N; i++) { const u = i / N;
+    const pts = [], cao = (s.rise ?? 0) * .25 + coil * .18;   // cổ vươn theo đầu, không để đầu rời thân
+    for (let i = 0; i <= N; i++) { const u = i / N; let w = Math.min(1, Math.max(0, (u - .74) / .26)); w = w * w * (3 - 2 * w);
       const sl = [Math.sin(u * 9 - prog * 3) * .14 * (1 - u * .3), 0, (u - 1) * len];
       const ang = u * Math.PI * 3.4, rr = .32 - u * .18; const co = [Math.cos(ang) * rr, (1 - u) * .05, Math.sin(ang) * rr];
-      pts.push(sl.map((v, k) => lerp(v, co[k], coil))); }
+      const P0 = sl.map((v, k) => lerp(v, co[k], coil)); P0[1] += cao * w; P0[2] -= cao * .45 * w * (1 - coil); pts.push(P0); }
     for (let i = 0; i < N; i++) { const p = pts[i], q = pts[i + 1]; const sg = segs[i]; sg.g.position.set(p[0], p[1] + sg.r * .75, p[2]); sg.g.lookAt(q[0], q[1] + sg.r * .75, q[2]); }
     const p = pts[N]; const q = pts[N - 1]; const rise = (s.rise ?? 0) * .25 + coil * .18;
     head.position.set(p[0], .06 + rise, p[2]); head.rotation.set(0, Math.atan2(p[0] - q[0], p[2] - q[2]) * (1 - coil) + (s.head?.[1] ?? 0), 0);
