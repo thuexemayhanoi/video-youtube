@@ -1,6 +1,6 @@
 # Lô 7: 40 phim cuối Mây Ngũ Sắc
 
-Đã xong **30/40 phim**. File MP4 gửi trong phiên chat theo số thứ tự, chủ kênh tự tải lên YouTube. Mỗi thư mục có phụ đề `.srt`, ảnh đại diện `.jpg`, SEO `.json`. Ngày đăng là ĐỀ XUẤT (21:30 giờ Việt Nam).
+Đã xong **35/40 phim**. File MP4 gửi trong phiên chat theo số thứ tự, chủ kênh tự tải lên YouTube. Mỗi thư mục có phụ đề `.srt`, ảnh đại diện `.jpg`, SEO `.json`. Ngày đăng là ĐỀ XUẤT (21:30 giờ Việt Nam).
 
 | STT | File MP4 | Mã | Tiêu đề YouTube | Thời lượng | Ngày đăng đề xuất | Thư mục |
 |---|---|---|---|---|---|---|
@@ -34,3 +34,8 @@
 | 28 | 28_15-08_Shim-Cheong.mp4 | MN2-123 | Nàng Shim Cheong: Người Con Gái Hiếu Thảo \| Cổ Tích Hàn Quốc Hoạt Hình 3D | 09:31 | 15/08/2027 | [mở](MN2-123_nang-shim-cheong-vi-doi-mat-cua-cha/) |
 | 29 | 29_16-08_Muc-Kien-Lien.mp4 | MN2-124 | Mục Kiền Liên Cứu Mẹ: Sự Tích Lễ Vu Lan \| Truyện Phật Giáo Hoạt Hình 3D | 08:37 | 16/08/2027 | [mở](MN2-124_muc-kien-lien-cuu-me-su-tich-vu-lan/) |
 | 30 | 30_17-08_Quan-Am-Dieu-Thien.mp4 | MN2-125 | Quan Âm Diệu Thiện: Nàng Công Chúa Nghìn Tay Nghìn Mắt \| Truyện Phật Giáo 3D | 08:36 | 17/08/2027 | [mở](MN2-125_cong-chua-dieu-thien-nghin-mat-nghin-tay/) |
+| 31 | 31_02-09_Ly-Thuong-Kiet.mp4 | MN2-141 | Lý Thường Kiệt: Bài Thơ Thần Bên Sông Như Nguyệt \| Lịch Sử Việt Nam 3D | 08:36 | 02/09/2027 | [mở](MN2-141_ly-thuong-kiet-bai-tho-than/) |
+| 32 | 32_15-09_Tho-Tren-Mat-Trang.mp4 | MN2-154 | Con Thỏ Trên Mặt Trăng: Sự Tích Thỏ Ngọc \| Cổ Tích Ấn Độ Hoạt Hình 3D | 08:36 | 15/09/2027 | [mở](MN2-154_con-tho-tren-mat-trang/) |
+| 33 | 33_20-10_Savitri.mp4 | MN2-182 | Savitri: Người Vợ Đấu Trí Với Thần Chết \| Cổ Tích Ấn Độ Hoạt Hình 3D | 08:36 | 20/10/2027 | [mở](MN2-182_savitri-dau-tri-voi-than-chet/) |
+| 34 | 34_19-11_Pham-Tu-Hu.mp4 | MN2-184 | Phạm Tử Hư: Theo Thầy Lên Chơi Thiên Tào \| Truyền Thuyết Việt Nam 3D | 08:36 | 19/11/2027 | [mở](MN2-184_pham-tu-hu-len-thien-tao/) |
+| 35 | 35_20-11_Dam-Muc.mp4 | MN2-185 | Sự Tích Đầm Mực: Học Trò Thủy Thần Của Thầy Chu An \| Cổ Tích Việt Nam 3D | 08:36 | 20/11/2027 | [mở](MN2-185_su-tich-dam-muc/) |
