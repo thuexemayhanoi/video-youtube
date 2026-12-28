@@ -1,6 +1,6 @@
 # Lô 7: 40 phim cuối Mây Ngũ Sắc
 
-Đã xong **35/40 phim**. File MP4 gửi trong phiên chat theo số thứ tự, chủ kênh tự tải lên YouTube. Mỗi thư mục có phụ đề `.srt`, ảnh đại diện `.jpg`, SEO `.json`. Ngày đăng là ĐỀ XUẤT (21:30 giờ Việt Nam).
+Đã xong **40/40 phim**. File MP4 gửi trong phiên chat theo số thứ tự, chủ kênh tự tải lên YouTube. Mỗi thư mục có phụ đề `.srt`, ảnh đại diện `.jpg`, SEO `.json`. Ngày đăng là ĐỀ XUẤT (21:30 giờ Việt Nam).
 
 | STT | File MP4 | Mã | Tiêu đề YouTube | Thời lượng | Ngày đăng đề xuất | Thư mục |
 |---|---|---|---|---|---|---|
@@ -39,3 +39,8 @@
 | 33 | 33_20-10_Savitri.mp4 | MN2-182 | Savitri: Người Vợ Đấu Trí Với Thần Chết \| Cổ Tích Ấn Độ Hoạt Hình 3D | 08:36 | 20/10/2027 | [mở](MN2-182_savitri-dau-tri-voi-than-chet/) |
 | 34 | 34_19-11_Pham-Tu-Hu.mp4 | MN2-184 | Phạm Tử Hư: Theo Thầy Lên Chơi Thiên Tào \| Truyền Thuyết Việt Nam 3D | 08:36 | 19/11/2027 | [mở](MN2-184_pham-tu-hu-len-thien-tao/) |
 | 35 | 35_20-11_Dam-Muc.mp4 | MN2-185 | Sự Tích Đầm Mực: Học Trò Thủy Thần Của Thầy Chu An \| Cổ Tích Việt Nam 3D | 08:36 | 20/11/2027 | [mở](MN2-185_su-tich-dam-muc/) |
+| 36 | 36_20-12_Dong-Tien-Sao.mp4 | MN2-187 | Cô Bé Và Những Đồng Tiền Sao: Đêm Trời Mưa Sao \| Truyện Cổ Grimm 3D | 08:37 | 20/12/2027 | [mở](MN2-187_co-be-va-nhung-dong-tien-sao/) |
+| 37 | 37_21-12_Cay-Thong.mp4 | MN2-188 | Cây Thông Noel: Giấc Mơ Của Cây Thông Nhỏ \| Truyện Cổ Andersen 3D | 08:36 | 21/12/2027 | [mở](MN2-188_cay-thong-noel-andersen/) |
+| 38 | 38_22-12_Co-Be-Tuyet.mp4 | MN2-189 | Cô Bé Tuyết Snegurochka: Đứa Con Của Mùa Đông \| Cổ Tích Nga Hoạt Hình 3D | 08:37 | 22/12/2027 | [mở](MN2-189_co-be-tuyet-snegurochka/) |
+| 39 | 39_23-12_Thanh-Nicholas.mp4 | MN2-190 | Sự Tích Ông Già Noel: Thánh Nicholas Và Ba Túi Vàng \| Truyện Cổ Tích 3D | 08:40 | 23/12/2027 | [mở](MN2-190_thanh-nicholas-va-ba-tui-vang/) |
+| 40 | 40_24-12_Giang-Sinh-Yeu-Thuong.mp4 | MN2-191 | Giáng Sinh Yêu Thương: Lão Scrooge Và Ba Hồn Ma \| Truyện Cổ Tích 3D | 08:36 | 24/12/2027 | [mở](MN2-191_giang-sinh-yeu-thuong-scrooge/) |
