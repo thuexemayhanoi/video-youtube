@@ -1,0 +1,8 @@
+out/
+__pycache__/
+*.pyc
+.horror/
+
+# Film scripts, prompts and matrices stay private while this repository is public (same rule as cine3d/films).
+films/*
+!films/DEMO/

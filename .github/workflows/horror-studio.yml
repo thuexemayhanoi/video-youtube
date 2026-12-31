@@ -1,0 +1,107 @@
+# American horror studio (horror_studio/). Two uses, both on free standard runners:
+#   push to horror-cinematic-studio  -> module tests only, no models, about 3 minutes
+#   ... with [demo-render] in the commit message -> also renders the 17 second DEMO on two machines
+#   Run workflow (by hand)           -> renders one film: plan -> shots on parallel machines -> join -> QA
+# It never starts from other branches, folders or queues, and has its own concurrency group.
+name: Horror studio
+on:
+  push:
+    branches: [horror-cinematic-studio]
+    paths: ["horror_studio/**", ".github/workflows/horror-studio.yml"]
+  workflow_dispatch:
+    inputs:
+      film: { description: "film folder in horror_studio/films", required: true, default: "DEMO" }
+      runners: { description: "parallel machines, 1 to 8", required: true, default: "2" }
+      ids: { description: "only these shots, comma separated (empty: whole film)", default: "" }
+permissions:
+  contents: read
+concurrency:
+  group: horror-studio-${{ github.event_name }}-${{ inputs.film || github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'push' }}
+env:
+  HORROR_HOME: ${{ github.workspace }}/.horror
+  TORCH: torch==2.16.0 --index-url https://download.pytorch.org/whl/cpu
+defaults:
+  run:
+    shell: bash
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 1, sparse-checkout: "horror_studio\nstudio/skills/emotional-voice-acting" }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.13", cache: pip, cache-dependency-path: horror_studio/requirements.txt }
+      - run: command -v ffmpeg || (sudo apt-get -qq update && sudo apt-get -qq install -y ffmpeg)
+      - run: pip install -q $TORCH && pip install -q -r horror_studio/requirements.txt
+      - run: python -W ignore tests/test_horror.py
+        working-directory: horror_studio
+      - run: python horror.py check films/DEMO/film.json
+        working-directory: horror_studio
+  plan:
+    if: github.event_name == 'workflow_dispatch' || contains(github.event.head_commit.message, '[demo-render]')
+    needs: test
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    outputs: { matrix: "${{ steps.p.outputs.matrix }}" }
+    steps:
+      - uses: actions/checkout@v4
+        with: { sparse-checkout: "horror_studio" }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.13", cache: pip, cache-dependency-path: horror_studio/requirements.txt }
+      - run: pip install -q $TORCH && pip install -q -r horror_studio/requirements.txt
+      - id: p
+        working-directory: horror_studio
+        env: { FILM: "${{ inputs.film || 'DEMO' }}", RUNNERS: "${{ inputs.runners || '2' }}", IDS: "${{ inputs.ids }}" }
+        run: |
+          [[ "$FILM" =~ ^[A-Za-z0-9_-]+$ && "$RUNNERS" =~ ^[1-8]$ && "$IDS" =~ ^[A-Z0-9,]*$ ]] || { echo "bad input"; exit 2; }
+          python horror.py check "films/$FILM/film.json"
+          python horror.py plan "films/$FILM/film.json" --runners "$RUNNERS"
+          if [ -n "$IDS" ]; then echo "matrix={\"include\":[{\"runner\":1,\"ids\":\"$IDS\"}]}" >> "$GITHUB_OUTPUT"
+          else echo "matrix=$(python horror.py plan "films/$FILM/film.json" --runners "$RUNNERS" --json)" >> "$GITHUB_OUTPUT"; fi
+  shots:
+    needs: plan
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    strategy:
+      fail-fast: false
+      max-parallel: 8
+      matrix: ${{ fromJSON(needs.plan.outputs.matrix) }}
+    steps:
+      - uses: actions/checkout@v4
+        with: { sparse-checkout: "horror_studio\nstudio/skills/emotional-voice-acting" }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.13", cache: pip, cache-dependency-path: horror_studio/requirements.txt }
+      - run: command -v ffmpeg || (sudo apt-get -qq update && sudo apt-get -qq install -y ffmpeg)
+      - run: pip install -q $TORCH && pip install -q -r horror_studio/requirements.txt
+      - uses: actions/cache@v4
+        with: { path: .horror/models, key: "horror-models-${{ hashFiles('horror_studio/setup_models.py') }}" }
+      - run: python horror_studio/setup_models.py --face --room --voice
+      - working-directory: horror_studio
+        env: { FILM: "${{ inputs.film || 'DEMO' }}", SHOTS: "${{ matrix.ids }}" }
+        run: python -W ignore horror.py shot "films/$FILM/film.json" --ids "$SHOTS" || echo "::warning::some shots are on HOLD, see their json"
+      - uses: actions/upload-artifact@v4
+        with: { name: "shots-${{ matrix.runner }}", path: .horror/work/shots, retention-days: 3 }
+  film:
+    needs: [plan, shots]
+    if: ${{ !inputs.ids }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with: { sparse-checkout: "horror_studio\nstudio/skills/emotional-voice-acting" }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.13", cache: pip, cache-dependency-path: horror_studio/requirements.txt }
+      - run: command -v ffmpeg || (sudo apt-get -qq update && sudo apt-get -qq install -y ffmpeg)
+      - run: pip install -q $TORCH && pip install -q -r horror_studio/requirements.txt
+      - uses: actions/cache@v4
+        with: { path: .horror/models, key: "horror-models-${{ hashFiles('horror_studio/setup_models.py') }}" }
+      - run: python horror_studio/setup_models.py --voice
+      - uses: actions/download-artifact@v4
+        with: { path: .horror/clips, pattern: shots-* }
+      - working-directory: horror_studio
+        env: { FILM: "${{ inputs.film || 'DEMO' }}" }
+        run: python -W ignore horror.py film "films/$FILM/film.json" --clips ../.horror/clips --out "../.horror/$FILM.mp4" || echo "::warning::film is on HOLD, see qa.json"
+      - uses: actions/upload-artifact@v4
+        with: { name: "film-${{ inputs.film || 'DEMO' }}", path: ".horror/${{ inputs.film || 'DEMO' }}.*", retention-days: 7 }

@@ -19,3 +19,5 @@ Same rules as `studio/CLAUDE.md`; this file restates them tool-neutrally.
 4. Gates: `director_lint.py` exit ≠ 1 before render; `film_qa.py` exit ≠ 1 before delivery (exit 2 = eyeball).
 5. Never commit secrets or private scripts; never call paid APIs; never publish to YouTube.
 6. Report with: PASS / FAIL / BLOCKED and ĐÃ THỰC HIỆN / ĐÃ XÁC MINH / MỚI ĐỀ XUẤT / CHỜ DUYỆT.
+7. American horror films (photoreal AI pictures, 1080p30, English dialogue) live in `horror_studio/` with their own rules:
+   read `horror_studio/AGENTS.md`. That folder reuses `studio/skills/emotional-voice-acting`; do not move or rename it.
