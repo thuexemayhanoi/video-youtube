@@ -230,16 +230,20 @@ def breath(n, speech=(), seed=0):
 # How much the body joins in, and how much it shakes (0..1).
 BODY = {"calm": 0.6, "uneasy": 0.8, "dread": 0.55, "fear": 1.0, "terror": 1.15, "grief": 0.7, "denial": 0.9, "hollow": 0.15}
 SHAKE = {"uneasy": 0.10, "dread": 0.25, "fear": 0.55, "terror": 1.0, "grief": 0.35}
+# Measured on test stills (docs/TEST_REPORT.md): fear is in the eyes and the mouth. Brows lifted by more than about
+# 16 turn soft and make the face look sleepy, so moods lift them little and `BROW_LIFT` caps the sum of everything.
+BROW_LIFT = 16.0
 MOODS = {  # resting face, head energy, blinks per minute; what the brow does through a line (start, stress, end):
-    # `arc` raises it or draws it together, `stern` presses it down over the eyes or, below zero, lets its inner ends rise
-    "calm": dict(brow=3, lid=0.0, smile=0.03, pitch=0.0, energy=0.6, blink=13, arc=(3, 6, 2), stern=(0, 0, 0)),
-    "uneasy": dict(brow=1, lid=-0.08, smile=-0.18, pitch=0.5, energy=0.8, blink=17, arc=(2, -9, -3), stern=(-6, -16, -10)),
-    "dread": dict(brow=5, lid=-0.16, smile=-0.25, pitch=0.0, energy=0.45, blink=5, arc=(4, -8, 0), stern=(-14, -26, -20)),
-    "fear": dict(brow=8, lid=-0.27, smile=-0.45, pitch=0.6, energy=1.10, blink=8, arc=(6, -16, -6), stern=(-22, -42, -32)),
-    "terror": dict(brow=16, lid=-0.38, smile=-0.60, pitch=-1.0, energy=1.35, blink=3, arc=(14, 4, 12), stern=(-26, -48, -38)),
-    "grief": dict(brow=-1, lid=0.20, smile=-0.34, pitch=3.0, energy=0.55, blink=15, arc=(-2, -14, -8), stern=(-16, -32, -24)),
-    "denial": dict(brow=-4, lid=0.04, smile=-0.12, pitch=0.0, energy=1.0, blink=16, arc=(3, -10, -3), stern=(2, 14, 6)),
-    "hollow": dict(brow=0, lid=-0.10, smile=0.06, pitch=0.0, energy=0.12, blink=0.5, arc=(0, 0, 0), stern=(0, 0, 0)),  # the thing that wears a face
+    # `lid` below zero opens the eyes (-0.4 = staring), `gape` parts the lips when not speaking,
+    # `arc` raises the brow or draws it together, `stern` presses it down or, below zero, lets its inner ends rise
+    "calm": dict(brow=2, lid=0.0, smile=0.03, gape=0, pitch=0.0, energy=0.6, blink=13, arc=(3, 6, 2), stern=(0, 0, 0)),
+    "uneasy": dict(brow=3, lid=-0.10, smile=-0.18, gape=3, pitch=0.5, energy=0.8, blink=17, arc=(2, 4, 1), stern=(2, 7, 4)),
+    "dread": dict(brow=3, lid=-0.18, smile=-0.25, gape=0, pitch=0.0, energy=0.45, blink=5, arc=(2, 3, 0), stern=(8, 13, 9)),
+    "fear": dict(brow=6, lid=-0.29, smile=-0.42, gape=13, pitch=0.6, energy=1.10, blink=8, arc=(2, 4, 2), stern=(-4, 5, -2)),
+    "terror": dict(brow=8, lid=-0.40, smile=-0.52, gape=38, pitch=-1.0, energy=1.35, blink=3, arc=(3, 5, 3), stern=(-3, 6, -2)),
+    "grief": dict(brow=-1, lid=0.14, smile=-0.42, gape=4, pitch=3.0, energy=0.55, blink=15, arc=(-1, -4, -2), stern=(-10, -14, -12)),
+    "denial": dict(brow=-3, lid=-0.04, smile=-0.12, gape=0, pitch=0.0, energy=1.0, blink=16, arc=(3, -6, -2), stern=(3, 14, 6)),
+    "hollow": dict(brow=0, lid=-0.12, smile=0.06, gape=0, pitch=0.0, energy=0.12, blink=0.5, arc=(0, 0, 0), stern=(0, 0, 0)),  # the thing that wears a face
 }
 
 
@@ -315,7 +319,7 @@ def perform(shot, n, voice=None, joy=None, seed=0):
         c += rng.uniform(0.3, 1.5)
     gx, gy = gx + gf(sac[:, 0], 0.45), gy + gf(sac[:, 1], 0.45)
     ctl = dict(brow=mood["brow"] + key("brow"), stern=mood["stern"][0] + key("stern"), smile=mood["smile"] * 0.5 + key("smile"), gaze_x=gx, gaze_y=gy)
-    speech, log = (), {}
+    speech, log, gate = (), {}, np.zeros(n)
     exp = np.zeros((n, 21, 3), np.float32)
     e = shot.get("energy", mood["energy"])
     if voice is not None:
@@ -382,6 +386,12 @@ def perform(shot, n, voice=None, joy=None, seed=0):
     # A beat, the voice and the sway add up. One still carries about 7 degrees towards the camera and 20 away;
     # past that the far cheek doubles, so the last degrees are pressed together instead of cut.
     yaw, pitch = knee(yaw, -20, 7), knee(pitch, -14, 22)
+    # Lips part with fear while nobody speaks; the breath moves them a little.
+    ctl["open"] = ctl.get("open", 0.0) + np.maximum(0, mood["gape"] + key("open")) * (1 - gate) * (0.82 + 0.25 * breath(n, speech, seed + 3))
+    lift = np.maximum(ctl["brow"], 0) + np.maximum(-ctl["stern"], 0)
+    less = BROW_LIFT * np.tanh(lift / BROW_LIFT) / np.maximum(lift, 1e-6)
+    ctl["brow"] = np.where(ctl["brow"] > 0, ctl["brow"] * less, ctl["brow"])
+    ctl["stern"] = np.where(ctl["stern"] < 0, ctl["stern"] * less, ctl["stern"])
     dy, dp = np.gradient(yaw) * FPS, np.gradient(pitch) * FPS
     sp = np.hypot(dy, dp)
     shifts = [float(t[i]) for i in range(2, n - 2) if sp[i] > 26 and sp[i] == sp[max(0, i - 8):i + 9].max()]
@@ -406,5 +416,5 @@ def perform(shot, n, voice=None, joy=None, seed=0):
         lean = lean + spring(3.0 * by * (beat - beat.mean()) * gate, 1.4, 0.45)
     log.update(blinks=[round(x, 2) for x in at_b], shifts=[round(x, 2) for x in shifts])
     perf = dict(exp=exp, pitch=pitch.astype(np.float32), yaw=(yaw * facing).astype(np.float32), roll=(roll * facing).astype(np.float32),
-                lid=np.maximum(lid, b).clip(-0.4, 1).astype(np.float32))
+                lid=(lid * (1 - b) + b).clip(-0.55, 1).astype(np.float32))
     return dict(perf=perf, breath=br, lean=lean, facing=facing, sway=still["sway"] * (1.3 + 0.7 * e), ctl={k: np.asarray(v) for k, v in ctl.items()}, log=log)

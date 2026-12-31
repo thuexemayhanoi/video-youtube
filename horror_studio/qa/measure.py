@@ -60,7 +60,8 @@ def face(nets, frames, guess, portrait, models, loud=None, stride=1):
             ident.append(who.same(ref, who.print(f, pts)))
     eye, lip, ident = np.array(eye), np.array(lip), np.array(ident)
     out = dict(eye_open=round(float(np.median(eye)), 3), blinks=int(((eye[1:] < 0.45 * np.median(eye)) & (eye[:-1] >= 0.45 * np.median(eye))).sum()),
-               lip_range=round(float(np.ptp(lip)), 3), same_person=round(float(np.median(ident)), 3), same_person_worst=round(float(ident.min()), 3))
+               lip_range=round(float(np.ptp(lip)), 3), same_person=round(float(np.median(ident)), 3), same_person_worst=round(float(ident.min()), 3),
+               eye_vs_still=round(float(np.percentile(eye, 75) / max(1e-3, float(np.mean(portrait.eye_ratio)))), 2))
     if loud is not None and loud.max() > 0:
         l = loud[::stride][: len(lip)]
         best = max(((np.corrcoef(np.roll(lip, -k)[8:-8], l[8:-8])[0, 1], k) for k in range(-6, 7)), key=lambda q: q[0])
@@ -99,6 +100,10 @@ def verdict(sh, m):
     if f:
         if f.get("same_person", 1) < 0.5 or f.get("same_person_worst", 1) < 0.363:
             bad.append("face_drift")
+        # Fear that does not reach the eyes is not fear. Lowered eyes are allowed when the action asks for them.
+        q, need = sh.get("actor", {}), {"terror": 1.22, "fear": 1.12}
+        if q.get("beat") not in ("look_down", "look_up", "nod") and q.get("mood") in need and f.get("eye_vs_still", 9) < need[q["mood"]] and f.get("eye_open", 0) < 0.46:
+            bad.append("flat_fear")
         if "lip_voice_corr" in f and f["lip_voice_corr"] < 0.25:
             bad.append("lips_off_voice")
         if abs(f.get("lip_lag_frames", 0)) > 4:

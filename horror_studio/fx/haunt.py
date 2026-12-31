@@ -118,6 +118,9 @@ class Thing:
         p = px(s["poly"])
         self.c = px([s["pivot"]])[0] if "pivot" in s else np.float32([p[:, 0].mean(), p[:, 1].max()])
         self.src = plate
+        # The hole reaches past the outline, so the object's old contact shadow leaves with it.
+        r = int(s.get("grow", 7) * K) * 2 + 1
+        self.wide = cv2.GaussianBlur(cv2.dilate(self.m, cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (r, r))), (0, 0), 2 * K)
         if s.get("clean"):
             from .room import load
 
@@ -125,9 +128,22 @@ class Thing:
         else:
             q = 4
             small = (cv2.resize(plate, (W // q, H // q), interpolation=cv2.INTER_AREA) * 255).astype(np.uint8)
-            hole = cv2.dilate((cv2.resize(self.m, (W // q, H // q)) > 0.02).astype(np.uint8), np.ones((5, 5), np.uint8))
+            hole = (cv2.resize(self.wide, (W // q, H // q)) > 0.02).astype(np.uint8)
             fill = cv2.resize(cv2.inpaint(small, hole, 5, cv2.INPAINT_TELEA), (W, H), interpolation=cv2.INTER_CUBIC).astype(np.float32) / 255
-            g = cv2.GaussianBlur(cv2.dilate(self.m, np.ones((5, 5), np.uint8)), (0, 0), 2 * K)[..., None]
+            # Painted-in areas are too smooth: borrow the fine texture of the wall beside the object.
+            fine = plate - cv2.GaussianBlur(plate, (0, 0), 7 * K)
+            (x0, y0), (x1, y1), pad = p.min(0), p.max(0), 20 * K
+            sx, sy = int((x1 - x0) + pad), int((y1 - y0) + pad)
+            on, best = self.wide > 0.05, None
+            for vx, vy in ((0, sy), (0, -sy), (sx, 0), (-sx, 0)):  # the plainest neighbour: no door frame, no crack
+                if x0 + vx >= 0 and x1 + vx <= W and y0 + vy >= 0 and y1 + vy <= H:
+                    f = np.roll(fine, (-vy, -vx), (0, 1))
+                    busy = float(np.percentile(np.abs(f[on]), 99))
+                    if best is None or busy < best[0]:
+                        best = busy, f
+            if best:
+                fill = (fill + best[1]).clip(0, 1)
+            g = self.wide[..., None]
             self.bg = plate * (1 - g) + fill * g
 
     def pose(self, t):
@@ -147,7 +163,9 @@ class Thing:
         M = cv2.getRotationMatrix2D((float(self.c[0]), float(self.c[1])), -rot, sc)
         M[:, 2] += [dx * H, dy * H]
         a = cv2.warpAffine(self.m, M, (W, H), flags=cv2.INTER_LINEAR)[..., None]
-        o = im * (1 - self.m[..., None]) + self.bg * ratio * self.m[..., None]
+        gone = max(abs(dx), abs(dy), abs(rot) / 60, abs(sc - 1)) * 400  # nothing changes until the object really moves
+        h = (self.wide * min(1.0, float(gone)))[..., None]
+        o = im * (1 - h) + self.bg * ratio * h
         if self.s.get("shadow", True):
             sh = cv2.GaussianBlur(np.roll(a[..., 0], (int(0.012 * H), int(0.010 * H)), (0, 1)), (0, 0), 9 * K)[..., None]
             o = o * (1 - 0.40 * sh * (1 - a))
@@ -249,7 +267,10 @@ class Figure:
         col = lay[..., :3] / np.maximum(lay[..., 3:], 1e-3)
         col = col * (tone / tone.mean()) * np.clip(tone.mean() * 2.6, 0.08, 1.1) * keys(s.get("dim", 0.7), t)
         rim = np.clip(A - np.roll(A, int(s.get("light_from", 1) * -3 * K), 1), 0, 1)
-        col = col + cv2.GaussianBlur(rim, (0, 0), 1.2 * K)[..., None] * tone * s.get("rim", 1.6)
+        # The edge takes the light of what is right behind it: bright at a window, almost none on a dark floor.
+        q = 8
+        behind = cv2.resize(cv2.GaussianBlur(cv2.resize(im, (W // q, H // q), interpolation=cv2.INTER_AREA), (0, 0), 14 * K / q), (W, H))
+        col = col + cv2.GaussianBlur(rim, (0, 0), 1.2 * K)[..., None] * behind * s.get("rim", 0.7)
         soft = s.get("blur", 0.8) * K
         A, col = cv2.GaussianBlur(A, (0, 0), soft), cv2.GaussianBlur(col, (0, 0), soft)
         o = im

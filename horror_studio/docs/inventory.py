@@ -12,7 +12,7 @@ R = [  # nhóm, module, nguồn, trạng thái, nằm ở, việc đã làm / c�
     ("Nhân vật", "Ảnh AI thành diễn viên, cắt nền từng sợi tóc", P5 + "/engine/cutout.py", "NGUYEN", "engine/cutout.py", "Thêm lệnh tools/cast_actor.py", "Tự viết; BEN2 MIT, MediaPipe Apache-2.0"),
     ("Nhân vật", "Kiểm tra đúng người SFace", P5 + "/engine/qa.py", "SUA", "qa/measure.py", "Dưới ngưỡng thì tự dựng lại", "Apache-2.0"),
     ("Nhân vật", "Khoá nhận diện bằng mã băm", PS + "/…/identity_lock.py", "SUA", "horror.py (key)", "Mã băm gộp ảnh, vai, bối cảnh, mã nguồn: đổi ảnh là cảnh phải dựng lại", "Tự viết"),
-    ("Khuôn mặt", "LivePortrait trên CPU", P5 + "/engine/face.py, liveportrait/", "NGUYEN", "engine/face.py", "Không dùng InsightFace vì cấm thương mại", "MIT"),
+    ("Khuôn mặt", "LivePortrait trên CPU", P5 + "/engine/face.py, liveportrait/", "SUA", "engine/face.py", "Sửa lỗi nguồn làm mất lệnh mở to mắt; mắt trợn theo mức tuyệt đối. Không dùng InsightFace vì cấm thương mại", "MIT"),
     ("Khuôn mặt", "Diễn xuất theo giọng JoyVASA", P5 + "/engine/act.py", "SUA", "engine/act.py", "8 tâm trạng kinh dị, run cơ, khoá góc quay đầu, 30 khung/giây", "MIT"),
     ("Khuôn mặt", "Khẩu hình tiếng Việt", P5 + "/engine/act.py", "SUA", "audio/speech_en.py", "Viết lại cho âm Anh-Mỹ (w, r, ch, th, ah…)", "Tự viết; eSpeak NG GPL-3.0 chỉ gọi như công cụ"),
     ("Khuôn mặt", "Hành động mắt, đầu, lông mày", P5 + "/engine/plan.py", "SUA", "engine/beats.py", "13 hành động: nghe, giật mình, chết lặng, nụ cười sai…", "Tự viết"),

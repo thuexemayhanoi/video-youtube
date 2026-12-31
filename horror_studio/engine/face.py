@@ -21,6 +21,7 @@ from .liveportrait.warping_network import WarpingNetwork
 
 SIZE = 512
 KP = 21
+STARE = 0.58  # height over width of an eye that stares in terror
 
 
 class _Flat3d(torch.nn.Module):
@@ -284,10 +285,11 @@ class Portrait:
         xd[:, :, 0] += s["t"][:, 0:1] + t("tx")[:, None]
         xd[:, :, 1] += s["t"][:, 1:2] + t("ty")[:, None]
         xs = self.xs.expand(n, -1, -1)
-        if "lid" in perf:  # 0 = as in the still, 1 = shut
+        if "lid" in perf:  # 0 = as in the still, 1 = shut, -0.4 = staring, whatever eyes the still has
             lid = t("lid")
             tgt = torch.as_tensor(self.eye_ratio)[None] * 1.0
-            cond = torch.cat([tgt.expand(n, 2), (tgt.mean() * (1 - lid))[:, None]], 1)
+            wide = tgt.mean() + (-lid).clamp(min=0) / 0.4 * (max(STARE, float(tgt.mean()) + 0.06) - tgt.mean())
+            cond = torch.cat([tgt.expand(n, 2), torch.where(lid > 0, tgt.mean() * (1 - lid), wide)[:, None]], 1)
             base = torch.cat([tgt.expand(n, 2), tgt.mean().expand(n, 1)], 1)
             eye = lambda c: self.n.S["eye"](torch.cat([xs.reshape(n, -1), c], 1)).reshape(n, KP, 3)
             xd = xd + eye(cond) - eye(base)

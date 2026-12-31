@@ -7,7 +7,7 @@
    "light": {"ambient": [0.20, 0.23, 0.30], "gain": 1.12, "lamps": [{"at": [0.673, 0.17], "reach": 0.62, "colour": [1.0, 0.92, 0.80], "kind": "bulb", "seed": 4}]},
    "things": {
      "door": {"type": "door", "quad": [[0.3445, 0.075], [0.408, 0.129], [0.406, 0.893], [0.3425, 0.92]], "hinge": "left"},
-     "frame": {"type": "thing", "poly": [[0.4825, 0.240], [0.5245, 0.268], [0.5225, 0.412], [0.4785, 0.396]], "pivot": [0.503, 0.25]}}}},
+     "frame": {"type": "thing", "poly": [[0.4825, 0.240], [0.5205, 0.268], [0.5185, 0.409], [0.4785, 0.396]], "pivot": [0.503, 0.25]}}}},
  "shots": [
   {"id": "T01", "kind": "room", "set": "hall", "secs": 5, "cam": "creep", "haunts": [{"ref": "door", "angle": [[0.8, 0], [4.2, 24]]}],
    "sfx": [{"type": "room", "bed": true, "space": "corridor"}, {"type": "lamp", "kind": "bulb", "seed": 4, "bed": true}, {"type": "door_creak", "at": 0.8, "dur": 3.4, "pan": -0.4, "dist": 0.3}]},

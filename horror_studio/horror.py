@@ -94,6 +94,7 @@ def files(film, sh):
 
 REPAIRS = {  # fault -> what the next take changes
     "face_drift": lambda s: s["actor"].setdefault("keys", {}).update(yaw=[[0, 0], [1, -4]]),
+    "flat_fear": lambda s: s["actor"].setdefault("keys", {}).update(lid=[[0, -0.15], [1, -0.15]]),
     "lips_off_voice": lambda s: s.update(seed=s["seed"] + 5000),
     "lip_lag": lambda s: s.update(seed=s["seed"] + 5000),
     "too_dark": lambda s: s.setdefault("light", {}).update(gain=round(s.get("light", {}).get("gain", 1.0) * 1.35, 3)),
@@ -145,7 +146,8 @@ COST = {"actor": 1.0, "room": 0.75, "card": 0.12}
 
 def plan(film, runners, speed=1.0, bench=None):
     """Longest work first, always to the least loaded machine."""
-    b = dict(actor=[60, 4.2], room=[8, 1.6], card=[2, 0.25]) if bench is None else bench  # start-up seconds, seconds a frame
+    # Start-up seconds and seconds a frame, measured on GitHub machines on 31 December 2026 (docs/TEST_REPORT.md), with a margin for repairs.
+    b = dict(actor=[20, 2.4], room=[10, 1.0], card=[2, 0.25]) if bench is None else bench
     job = [dict(ids=[], minutes=0.0) for _ in range(runners)]
     for s in sorted(film["shots"], key=lambda s: -(b[s["kind"]][0] + b[s["kind"]][1] * s["frames"])):
         j = min(job, key=lambda q: q["minutes"])

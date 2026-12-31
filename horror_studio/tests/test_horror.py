@@ -81,6 +81,24 @@ class Acting(unittest.TestCase):
         j = lambda m: np.abs(np.diff(act.perform(dict(mood=m), 150, seed=2)["perf"]["yaw"], 2)).mean()
         self.assertGreater(j("terror"), 2 * j("calm"))
 
+    def test_fear_opens_the_eyes_and_the_mouth_and_spares_the_brow(self):
+        run = lambda m, b="hold": act.perform(dict(mood=m, beats=beats.keys(b, 3)), 90, seed=2)
+        lid = {m: float(np.median(run(m)["perf"]["lid"])) for m in act.MOODS}
+        self.assertLess(lid["terror"], -0.3)
+        self.assertLess(lid["terror"], lid["fear"])
+        self.assertLess(lid["fear"], lid["calm"] - 0.2)
+        self.assertGreater(run("terror")["ctl"]["open"].min(), 15)
+        for m in act.MOODS:
+            for b in beats.BEATS:
+                c = run(m, b)["ctl"]
+                self.assertLessEqual((np.maximum(c["brow"], 0) + np.maximum(-c["stern"], 0)).max(), act.BROW_LIFT + 0.01, f"{m}/{b}")
+
+    def test_a_calm_face_in_a_terror_shot_is_found(self):
+        ok = dict(picture=dict(frames=90, frozen=0, unreadable=0, flicker=1), flash=dict(worst_second=0))
+        sh = dict(kind="actor", actor=dict(mood="terror", beat="hold"))
+        self.assertEqual(measure.verdict(sh, dict(ok, face=dict(eye_open=.32, eye_vs_still=1.02))), ["flat_fear"])
+        self.assertEqual(measure.verdict(sh, dict(ok, face=dict(eye_open=.44, eye_vs_still=1.4))), [])
+
 
 class Framing(unittest.TestCase):
     def test_a_cut_off_head_never_floats(self):
