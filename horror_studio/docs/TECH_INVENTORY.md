@@ -4,8 +4,8 @@ Tạo tự động từ `docs/inventory.py` bằng `tools/build_matrix.py`. Mã 
 
 | Kết luận | Số module |
 |---|---:|
-| Dùng nguyên trạng | 9 |
-| Đã sửa, đã tích hợp | 17 |
+| Dùng nguyên trạng | 8 |
+| Đã sửa, đã tích hợp | 18 |
 | Nguồn thiếu, đã viết mới | 7 |
 | Chưa chuyển | 3 |
 
@@ -19,7 +19,7 @@ Tạo tự động từ `docs/inventory.py` bằng `tools/build_matrix.py`. Mã 
 | Nhân vật | Ảnh AI thành diễn viên, cắt nền từng sợi tóc | youtube-phimtruong@3f6e7a6 motion_v5/engine/cutout.py | Dùng nguyên trạng | `engine/cutout.py` | Thêm lệnh tools/cast_actor.py | Tự viết; BEN2 MIT, MediaPipe Apache-2.0 |
 | Nhân vật | Kiểm tra đúng người SFace | youtube-phimtruong@3f6e7a6 motion_v5/engine/qa.py | Đã sửa, đã tích hợp | `qa/measure.py` | Dưới ngưỡng thì tự dựng lại | Apache-2.0 |
 | Nhân vật | Khoá nhận diện bằng mã băm | youtube-phimtruong@1803cf1 skills/…/identity_lock.py | Đã sửa, đã tích hợp | `horror.py (key)` | Mã băm gộp ảnh, vai, bối cảnh, mã nguồn: đổi ảnh là cảnh phải dựng lại | Tự viết |
-| Khuôn mặt | LivePortrait trên CPU | youtube-phimtruong@3f6e7a6 motion_v5/engine/face.py, liveportrait/ | Dùng nguyên trạng | `engine/face.py` | Không dùng InsightFace vì cấm thương mại | MIT |
+| Khuôn mặt | LivePortrait trên CPU | youtube-phimtruong@3f6e7a6 motion_v5/engine/face.py, liveportrait/ | Đã sửa, đã tích hợp | `engine/face.py` | Sửa lỗi nguồn làm mất lệnh mở to mắt; mắt trợn theo mức tuyệt đối. Không dùng InsightFace vì cấm thương mại | MIT |
 | Khuôn mặt | Diễn xuất theo giọng JoyVASA | youtube-phimtruong@3f6e7a6 motion_v5/engine/act.py | Đã sửa, đã tích hợp | `engine/act.py` | 8 tâm trạng kinh dị, run cơ, khoá góc quay đầu, 30 khung/giây | MIT |
 | Khuôn mặt | Khẩu hình tiếng Việt | youtube-phimtruong@3f6e7a6 motion_v5/engine/act.py | Đã sửa, đã tích hợp | `audio/speech_en.py` | Viết lại cho âm Anh-Mỹ (w, r, ch, th, ah…) | Tự viết; eSpeak NG GPL-3.0 chỉ gọi như công cụ |
 | Khuôn mặt | Hành động mắt, đầu, lông mày | youtube-phimtruong@3f6e7a6 motion_v5/engine/plan.py | Đã sửa, đã tích hợp | `engine/beats.py` | 13 hành động: nghe, giật mình, chết lặng, nụ cười sai… | Tự viết |
