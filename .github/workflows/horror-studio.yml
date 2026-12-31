@@ -33,7 +33,7 @@ jobs:
         with: { fetch-depth: 1, sparse-checkout: "horror_studio\nstudio/skills/emotional-voice-acting" }
       - uses: actions/setup-python@v5
         with: { python-version: "3.13", cache: pip, cache-dependency-path: horror_studio/requirements.txt }
-      - run: command -v ffmpeg || (sudo apt-get -qq update && sudo apt-get -qq install -y ffmpeg)
+      - run: command -v ffmpeg || for i in 1 2 3; do timeout 240 sudo sh -c 'apt-get -qq update && apt-get -qq install -y ffmpeg' && break; done; ffmpeg -version | head -1
       - run: pip install -q $TORCH && pip install -q -r horror_studio/requirements.txt
       - run: python -W ignore tests/test_horror.py
         working-directory: horror_studio
@@ -73,7 +73,7 @@ jobs:
         with: { sparse-checkout: "horror_studio\nstudio/skills/emotional-voice-acting" }
       - uses: actions/setup-python@v5
         with: { python-version: "3.13", cache: pip, cache-dependency-path: horror_studio/requirements.txt }
-      - run: command -v ffmpeg || (sudo apt-get -qq update && sudo apt-get -qq install -y ffmpeg)
+      - run: command -v ffmpeg || for i in 1 2 3; do timeout 240 sudo sh -c 'apt-get -qq update && apt-get -qq install -y ffmpeg' && break; done; ffmpeg -version | head -1
       - run: pip install -q $TORCH && pip install -q -r horror_studio/requirements.txt
       - uses: actions/cache@v4
         with: { path: .horror/models, key: "horror-models-${{ hashFiles('horror_studio/setup_models.py') }}" }
@@ -93,7 +93,7 @@ jobs:
         with: { sparse-checkout: "horror_studio\nstudio/skills/emotional-voice-acting" }
       - uses: actions/setup-python@v5
         with: { python-version: "3.13", cache: pip, cache-dependency-path: horror_studio/requirements.txt }
-      - run: command -v ffmpeg || (sudo apt-get -qq update && sudo apt-get -qq install -y ffmpeg)
+      - run: command -v ffmpeg || for i in 1 2 3; do timeout 240 sudo sh -c 'apt-get -qq update && apt-get -qq install -y ffmpeg' && break; done; ffmpeg -version | head -1
       - run: pip install -q $TORCH && pip install -q -r horror_studio/requirements.txt
       - uses: actions/cache@v4
         with: { path: .horror/models, key: "horror-models-${{ hashFiles('horror_studio/setup_models.py') }}" }
